@@ -1,0 +1,4 @@
+interface:
+  display_name: "AgentSwipefile Add"
+  short_description: "Research and add source-backed creative resources"
+  default_prompt: "Use $agentswipefile-add to research these links or search directions, select useful resources, and prepare verified local catalog additions."
