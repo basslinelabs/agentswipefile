@@ -37,6 +37,8 @@ def verify_html(file):
  assert 'ramon@usebassline.com' not in raw.decode(),path
  graph=json.loads(soup.select_one('script[type="application/ld+json"]').string)
  assert graph['@graph'],path
+ expected_graph=json.loads(BeautifulSoup(file.read_text(),'html.parser').select_one('script[type="application/ld+json"]').string)
+ assert graph==expected_graph,f'Deployed schema differs from reviewed artifact: {path}'
  css=soup.select_one('link[rel=stylesheet]')
  if css:assert css['href'] in file.read_text(),path
  else:assert soup.select_one('style[data-site-style]').string==(artifact/'assets/site.css').read_text(),path

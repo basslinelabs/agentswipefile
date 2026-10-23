@@ -1,0 +1,15 @@
+{
+  "base": "https://6adbb2430f9d75490064aece--agentswipefile.netlify.app",
+  "htmlRoutes": 143,
+  "indexableRoutes": 142,
+  "catalogRecords": 109,
+  "resourceMediaAndMarkdown": 327,
+  "coreAssetsHashMatched": 314,
+  "sourceIcons": 109,
+  "sourcePreviews": 109,
+  "schemaGraphs": "present on every HTML route; semantic checks passed locally",
+  "catalogAndSkill": "exact artifact hashes",
+  "wwwRedirect": "not applicable to preview",
+  "indexingHeaders": "preview noindex expected",
+  "forms": "markup retained; no new test submission or notification sent"
+}

@@ -102,7 +102,8 @@ def page_graph(title,description,path,schemas):
    node['mainEntityOfPage']={'@id':absolute+'#webpage'}
    if kind=='Article':node.update(image=SITE+'/images/social-masthead-v1.png',publisher={'@id':SITE+'/#publisher'},url=absolute,inLanguage='en')
    graph.append(node);page['mainEntity']={'@id':node['@id']}
- if path=='/about/':page['@type']='AboutPage'
+ if path=='/about/':
+  page.update({'@type':'AboutPage','about':{'@id':SITE+'/#publisher'},'mainEntity':{'@id':SITE+'/#publisher'}})
  if path in ['/sponsor/','/removal/','/suggest/']:page['@type']='ContactPage'
  if page.get('dateModified'):
   page['lastReviewed']=page['dateModified']
@@ -531,7 +532,8 @@ GUIDES=[
 
 def guide_pages():
  items=''.join(f'<a class="guide-card" href="/guides/{slug}/"><span class="tag">{CATEGORIES[cat][0]}</span><h2>{E(title)}</h2><p>{E(desc)}</p><span class="text-link">Read the field note {icon("arrow",15)}</span></a>' for slug,title,desc,cat,_ in GUIDES)
- simple_page('A few notes for the creative process.','Short, practical guides to finding useful references and turning them into original work.',f'<div class="guide-grid">{items}</div>','/guides/')
+ guide_index={'@type':'CollectionPage','mainEntity':{'@type':'ItemList','numberOfItems':len(GUIDES),'itemListElement':[{'@type':'ListItem','position':i+1,'name':title,'url':SITE+'/guides/'+slug+'/'} for i,(slug,title,desc,cat,sections) in enumerate(GUIDES)]}}
+ simple_page('A few notes for the creative process.','Short, practical guides to finding useful references and turning them into original work.',f'<div class="guide-grid">{items}</div>','/guides/',schemas=[guide_index])
  for slug,title,desc,cat,sections in GUIDES:
   related=[r for r in RES if cat in r['categories']][:3]
   content=''.join(f'<section><h2>{E(h)}</h2><p>{E(p)}</p></section>' for h,p in sections)+f'<section><h2>Sources worth exploring.</h2><div class="resource-grid related-grid">'+''.join(card(r) for r in related)+'</div></section>'

@@ -1,0 +1,101 @@
+[
+  {
+    "page": "https://agentswipefile.com/collections/website-sections/",
+    "mode": "url",
+    "status": "valid",
+    "validItems": 2,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=oueHJbUS6iQUiMLRsL8Vmg"
+  },
+  {
+    "page": "https://agentswipefile.com/guides/choose-ad-inspiration/",
+    "mode": "url",
+    "status": "valid",
+    "validItems": 3,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=WHhfv339cb2Eo2bXI8pfBA"
+  },
+  {
+    "page": "https://agentswipefile.com/libraries/ads/",
+    "mode": "url",
+    "status": "valid",
+    "validItems": 2,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=ejDzJ0GbElczxIQxUVEapQ"
+  },
+  {
+    "page": "https://agentswipefile.com/skill/",
+    "mode": "url",
+    "status": "valid",
+    "validItems": 2,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=OM8kgQucnBpDVX-P3TEgeg"
+  },
+  {
+    "page": "https://agentswipefile.com/brand/",
+    "mode": "url",
+    "status": "valid",
+    "validItems": 2,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=zROOv8BPCEc1Bd92QzAqiQ"
+  },
+  {
+    "page": "https://agentswipefile.com/for-agents/",
+    "mode": "url",
+    "status": "valid",
+    "validItems": 2,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=I-rC4DI8ihqaxRnTlkQXgw"
+  },
+  {
+    "page": "https://agentswipefile.com/suggest/",
+    "mode": "url",
+    "status": "valid",
+    "validItems": 2,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=NxCrVHkXrCR7W9GYc4HTJw"
+  },
+  {
+    "page": "https://6adbb2430f9d75490064aece--agentswipefile.netlify.app/guides/",
+    "mode": "url",
+    "status": "preview not indexable",
+    "validItems": null,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=cBWyFPhSS3Tjcg1WfF053A"
+  },
+  {
+    "page": "https://6adbb2430f9d75490064aece--agentswipefile.netlify.app/about/",
+    "mode": "url",
+    "status": "preview not indexable",
+    "validItems": null,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=OMtJ_l6_fGB0hyDZ7754fg"
+  },
+  {
+    "page": "https://agentswipefile.com/privacy/",
+    "mode": "url",
+    "status": "valid",
+    "validItems": 2,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=_vQWWq6_CsUjW_e1gPY7pw"
+  },
+  {
+    "page": "https://agentswipefile.com/",
+    "mode": "url",
+    "status": "valid",
+    "validItems": 1,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=6MJFewj3p8zTuhnnwYNxvA"
+  },
+  {
+    "page": "https://agentswipefile.com/guides/",
+    "mode": "code",
+    "status": "valid",
+    "validItems": 2,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=5SbL32h8r-ulNqKByd9RRQ"
+  },
+  {
+    "page": "https://agentswipefile.com/about/",
+    "mode": "code",
+    "status": "valid",
+    "validItems": 2,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=zbA-lOuHk8NcmSuxy4UKZA"
+  },
+  {
+    "page": "https://agentswipefile.com/resources/mobbin/",
+    "mode": "url",
+    "status": "valid",
+    "validItems": 3,
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=p_6q1dh8RrXP-s78-STk3g",
+    "observedAtPacific": "2026-10-23 12:12:31"
+  }
+]

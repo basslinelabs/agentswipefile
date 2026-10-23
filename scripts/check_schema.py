@@ -5,6 +5,7 @@ These checks validate our output, not Google rich-result eligibility or indexing
 from pathlib import Path
 from urllib.parse import urlparse
 import json
+from datetime import datetime, timezone
 import os
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
@@ -56,7 +57,7 @@ for file in OUT.rglob('*.html'):
         visible=soup.select_one('nav[aria-label=Breadcrumb]')
         assert visible, f'Schema breadcrumb missing from visible HTML: {file}'
         for item in items:assert item['name'] in visible.get_text(' ',strip=True),file
-    if page['@type']=='CollectionPage':
+    if page['@type']=='CollectionPage' and canonical!=SITE+'/guides/':
         listing=lookup[page['mainEntity']['@id']]
         cards=soup.select('[data-catalog] .resource-card')
         names=[card.select_one('.card-title').get_text(strip=True) for card in cards]
@@ -101,6 +102,19 @@ for file in OUT.rglob('*.html'):
         assert article['citation'] and article['articleSection']
         assert 'isAccessibleForFree' not in page['about'],f'Vendor access should stay in qualified pricing context, not trigger content-paywall markup: {file}'
         counts['resources']+=1
+    if canonical==SITE+'/guides/':
+        assert page['@type']=='CollectionPage'
+        listing=lookup[page['mainEntity']['@id']]
+        cards=soup.select('.guide-card')
+        entries=listing['itemListElement']
+        assert listing['@type']=='ItemList' and listing['numberOfItems']==len(cards)==len(entries)
+        assert [item['position'] for item in entries]==list(range(1,len(entries)+1))
+        assert [item['url'] for item in entries]==[SITE+card['href'] for card in cards]
+        assert [item['name'] for item in entries]==[card.h2.get_text(strip=True) for card in cards]
+        counts['collections']+=1
+    if canonical==SITE+'/about/':
+        assert page['@type']=='AboutPage'
+        assert page['about']==page['mainEntity']=={'@id':SITE+'/#publisher'}
     if '/guides/' in canonical and canonical!=SITE+'/guides/':
         article=lookup[page['mainEntity']['@id']]
         assert article['@type']=='Article' and article['headline']==soup.h1.get_text()
@@ -112,6 +126,20 @@ for file in OUT.rglob('*.html'):
         assert code['codeRepository']=='https://github.com/ramon-chanco/agentswipefile-skill'
         assert (OUT/'downloads/agentswipefile-skill.zip').is_file()
         counts['code']+=1
+    # Resolve authors and check chronology/content across all editorial templates.
+    for article in [node for node in graph if node.get('@type')=='Article']:
+        author=lookup[article['author']['@id']]
+        assert author['@type'] in ['Organization','Person'] and author['name'] and author['url']
+        published=datetime.fromisoformat(article['datePublished'].replace('Z','+00:00'))
+        modified=datetime.fromisoformat(article['dateModified'].replace('Z','+00:00'))
+        assert published.tzinfo and modified.tzinfo and published<=modified<=datetime.now(timezone.utc)
+        assert article['description'] in soup.get_text(' ',strip=True)
+        assert article['image'].startswith(SITE+'/') and (OUT/article['image'].removeprefix(SITE+'/')).is_file()
+    if crumb:
+        links=[a['href'] for a in soup.select('nav[aria-label=Breadcrumb] a[href]')]
+        assert [item['item'] for item in crumb['itemListElement'] if item.get('item')]==[SITE+url for url in links]
+    assert soup.select_one('meta[property="og:site_name"]')['content']==lookup[SITE+'/#website']['name']
+    assert publisher['logo']['url']==publisher['logo']['contentUrl']==SITE+'/images/publisher-mark-512.png'
     counts['pages']+=1
 
 # Public machine-readable facts must remain lossless after the visual redesign.
@@ -134,6 +162,8 @@ assert {node.text for node in sitemap.findall('.//{http://www.sitemaps.org/schem
 # The published branding must preserve genuine transparency and a clean bundle.
 from PIL import Image
 import zipfile
+with Image.open(OUT/'images/publisher-mark-512.png') as publisher_logo:
+    assert publisher_logo.size==(512,512)
 with Image.open(OUT/'images/brand-banner-transparent-v1.webp') as banner:
     assert banner.mode=='RGBA' and banner.getchannel('A').getextrema()==(0,255)
 home=BeautifulSoup((OUT/'index.html').read_text(),'html.parser')
