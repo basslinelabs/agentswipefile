@@ -2,9 +2,11 @@
 from pathlib import Path
 from PIL import Image
 import hashlib,json,shutil,zipfile
-from make_brand_kit import TAGS
 ROOT=Path(__file__).resolve().parents[1]
 KIT=ROOT/'branding/brand-kit'
+# Read reviewed color metadata without rerunning the layout generator on import.
+category_data=json.loads((ROOT/'static/brand-assets/brand.json').read_text())['categories']
+TAGS={key:(value['label'],value['background'],value['text']) for key,value in category_data.items()}
 assets=[]
 for file in sorted(KIT.rglob('*')):
     if not file.is_file() or file.name=='brand.json':continue
@@ -17,9 +19,15 @@ manifest={'name':'Agent Swipe File','version':'1.0','url':'https://agentswipefil
 (KIT/'brand.json').write_text(json.dumps(manifest,indent=2)+'\n')
 public=ROOT/'static/brand-assets'
 if public.exists():shutil.rmtree(public)
-for folder in ['logos','social','guidelines']:
+for folder in ['logos','social','guidelines','icons']:
     shutil.copytree(KIT/folder,public/folder)
 shutil.copyfile(KIT/'brand.json',public/'brand.json')
+# Browser assets are copied from the same reviewed icon masters as the brand kit.
+for name in ['favicon.svg','favicon.ico','favicon-16x16.png','favicon-32x32.png','favicon-48x48.png','apple-touch-icon.png','android-chrome-192x192.png','android-chrome-512x512.png','site.webmanifest']:
+    shutil.copyfile(KIT/'icons'/name,ROOT/'static'/name)
+with Image.open(KIT/'icons/logo-icon-1024.png') as image:
+    image.resize((512,512),Image.Resampling.LANCZOS).save(ROOT/'static/images/publisher-mark-512.png')
+shutil.copyfile(KIT/'icons/logo-icon.svg',ROOT/'static/images/publisher-mark-512.svg')
 dest=ROOT/'static/downloads/agentswipefile-brand-kit.zip'
 with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED) as archive:
     for file in sorted(KIT.rglob('*')):

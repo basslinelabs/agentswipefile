@@ -32,3 +32,7 @@ Edit HTML copies and category labels in `templates/social-post.html`. Native SVG
 
 ## Source formats
 Display logos: transparent PNG. Utility logos and icons: outlined SVG plus PNG. Launch graphics: PNG plus editable HTML/native SVG compositions. This kit does not include trademark clearance or claim an exact vector master for expressive raster artwork. Use the included identity assets to refer to Agent Swipe File; do not imply an endorsement or partnership.
+
+## Icon and favicon set
+
+The icons/ folder contains the refined orbital-star SVG, transparent 1024px PNGs, cobalt and ivory app tiles, an SVG favicon and 16/32/48px ICO/PNG exports, Apple and Android icons, and a web manifest. Browser favicons use a heavier orbital ring. Use ivory #FAF8F2 on cobalt #1646AC for app surfaces. Touch icons have square opaque backgrounds so the operating system supplies corner masking. The website header/footer and publisher logo use the transparent cobalt mark. Original display artwork remains unchanged.
