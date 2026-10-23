@@ -1,0 +1,167 @@
+[
+  {
+    "requested": "https://officialskills.sh/",
+    "status": 200,
+    "final": "https://officialskills.sh/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 400000,
+    "sha256": "849e661c31ae59417a4277f0d16ac02a4a8dc1a611fe26909c3a5246fd54274b",
+    "title": "officialskills.sh \u2014 Official Agent Skills Directory",
+    "text_excerpt": "officialskills.sh \u2014 Official Agent Skills Directory LaunchKit \u00b7 2026 \u2014 Production-ready starter kit for websites, SaaS, and AI tools \u2192 official skills .sh About Star ... Sign in Official Agent Skills Official skills from the dev teams of software vendors, plus handpicked &amp; community-adopted skills. Browse Official Skills \u2193 \u25b8 Quick Stats Last Updated Oct 23, 2026 Dev Teams 56 Categories 9 Official Skills 660 Claude Code Codex Gemini CLI Cursor GitHub Copilot OpenCode BOOM! BOOM! i don&#x27;t know what i&#x27;m doing here... R.I.P. 2008\u20132025 SKILLS BY DEV TEAMS OF: microsoft testmu-ai openai getsentry garrytan flutter trailofbits anthropics googleworkspace fal-ai-community veniceai auth0 apollographql huggingface WordPress firebase microsoft testmu-ai openai getsentry garrytan flutter trailofbits anthropics googleworkspace fal-ai-community veniceai auth0 apollographql huggingface WordP",
+    "path": "site-officialskills-sh.txt"
+  },
+  {
+    "requested": "https://awesome-selfhosted.net/",
+    "status": 200,
+    "final": "https://awesome-selfhosted.net/",
+    "content_type": "text/html",
+    "bytes": 400000,
+    "sha256": "ba0098fdef0191fde612601a7450420c776ea174b2285125a4787b6d7adbebe8",
+    "title": "awesome-selfhosted",
+    "text_excerpt": "awesome-selfhosted Contents Menu Expand Light mode Dark mode Auto light/dark mode Hide navigation sidebar Hide table of contents sidebar Toggle site navigation sidebar awesome-selfhosted Toggle Light / Dark / Auto color theme Toggle table of contents sidebar awesome-selfhosted Analytics Archiving and Digital Preservation (DP) Automation Backup Blogging Platforms Booking and Scheduling Bookmarks and Link Sharing Calendar &amp; Contacts Communication - Custom Communication Systems Communication - Email - Complete Solutions Communication - Email - Mail Delivery Agents Communication - Email - Mail Transfer Agents Communication - Email - Mailing Lists and Newsletters Communication - Email - Webmail Clients Communication - IRC Communication - SIP Communication - Social Networks and Forums Communication - Video Conferencing Communication - XMPP - Servers Communication - XMPP - Web Clients Commu",
+    "path": "site-awesome-selfhosted-net.txt"
+  },
+  {
+    "requested": "https://free-for.dev/",
+    "status": 200,
+    "final": "https://free-for.dev/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 3556,
+    "sha256": "2435aae70dce6a1d96e99c2a4c4f1c392ed2e8a27392df350cae3bcd24bf9320",
+    "title": "Free for Developers",
+    "text_excerpt": "Free for Developers This page requires JavaScript to work, please enable it or read here . Loading...",
+    "path": "site-free-for-dev.txt"
+  },
+  {
+    "requested": "https://openalternative.co/",
+    "status": 200,
+    "final": "https://openalternative.co/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 400000,
+    "sha256": "373cad62ee5fcfe4dcb40ee436cbc49b65b462a6309d9e8dfd887981096935ad",
+    "title": "Open Source Alternatives to Popular Software",
+    "text_excerpt": "Open Source Alternatives to Popular Software Browse Alternatives Categories Collections Latest Trending Self-hosted AI-native New Coming soon Discount codes Resources Tech stacks Tags Licenses About us Blog Advertise Advertise Submit OpenAlternative Alternatives Categories Collections Resources Advertise Submit Sign in Ad Learn more Open Source Alternatives to Popular Software Over 1 million users replaced their proprietary tools with open source software. Discover the best alternatives and join the movement. Built with Dirstarter Subscribe Trusted by 8K+ people OpenAlternative is supported by these incredible partners and sponsors. Advertise with us Filters Order by \u25bc Loading... Loading... Loading... Loading... Firecrawl AI Turn any website into clean, AI-ready data via API Stars Stars growing over the last 30 days 194,418 Last commit 12 hours ago License AGPL-3.0 API for AI agents to s",
+    "path": "site-openalternative-co.txt"
+  },
+  {
+    "requested": "https://awesome-copilot.github.com/",
+    "status": 200,
+    "final": "https://awesome-copilot.github.com/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 400000,
+    "sha256": "18bb95826e5ad1160f7c49303ce80a8f19e6d40b28f7db41ecbcd2cbfce338e0",
+    "title": "Awesome GitHub Copilot",
+    "text_excerpt": "` using the same `data-color-mode` attribute Primer Brand's CSS already keys off, so the correct theme is visible immediately. Once React hydrates, `ThemeProvider` sets its own `data-color-mode` on an inner element, which takes precedence via normal cascade/specificity \u2014 this script only needs to hold the line until then. --> Awesome GitHub Copilot <astro-island uid=\"ukDOx\" prefix=\"r1\" component-url=\"/assets/HomePage.BOMkmJQ7.js\" component-export=\"HomePage\" renderer-url=\"/assets/client.1X_VCf3I.js\" props=\"{&quot;counts&quot;:[0,{&quot;agents&quot;:[0,222],&quot;extensions&quot;:[0,53],&quot;instructions&quot;:[0,192],&quot;plugins&quot;:[0,184],&quot;skills&quot;:[0,442],&quot;learningHub&quot;:[0,407]}],&quot;searchIndex&quot;:[1,[[0,{&quot;title&quot;:[0,&quot;Home&quot;],&quot;description&quot;:[0,&quot;The Awesome GitHub Copilot library home \u2014 browse agents, instructions, skills, plu",
+    "path": "site-awesome-copilot-github-com.txt"
+  },
+  {
+    "requested": "https://www.theunwindai.com/",
+    "status": 200,
+    "final": "https://www.theunwindai.com/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 379898,
+    "sha256": "6149719ef2f95ad3f71e92d34a2b1bab4c8698ba257f3c5462683c746c1fcb60",
+    "title": "unwind ai",
+    "text_excerpt": "unwind ai unwind ai About Us Awesome LLM Apps Sponsor Us Login Subscribe AI Agents | RAG | LLMs Open-source Ecosystem for High-Leverage AI Builders Real-time Updates \u26a1\ufe0f AI Blogs AI Tutorial Daily Unwind Weekly Unwind Daily Unwind Daily Unwind Manus personal agents with phones, wallets, and computers + Anthropic releases Claude Sonnet 5.5 Shubham Saboo, +1 Daily Unwind Daily Unwind Open-source Jev that runs on CPU + Grok Bot, Muse, and Instinct agents talk to each other Gargi Gupta, +1 Daily Unwind Daily Unwind Opus 5.5, GPT-6 Sol and Luna + Model quality went up, pricing went down Gargi Gupta, +1 Daily Unwind Daily Unwind Kubernetes for Agent Execution + TypeSafe AI made Jev available to all Gargi Gupta, +1 Daily Unwind Daily Unwind Get started with Jev for free + All things SHIPPED with Jev this week Gargi Gupta, +1 Daily Unwind Daily Unwind ChatGPT co-inventor launches a super-fast AI ",
+    "path": "site-www-theunwindai-com.txt"
+  },
+  {
+    "requested": "https://cookbook.openai.com/",
+    "status": 200,
+    "final": "https://developers.openai.com/cookbook",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 354801,
+    "sha256": "00f387790f5e9d9a930ecbc942c9a50741bd4eeb93012994810c25c2b373c0f7",
+    "title": "Cookbook",
+    "text_excerpt": "Cookbook For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT Start searching API Dashboard Try ChatGPT Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio &amp; voice Build speech and realtime voice experiences Production Deploy and scale your API integrations API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user&#39;s ChatGPT plan Commerce Build commerce flows in ChatGPT Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example",
+    "path": "site-cookbook-openai-com.txt"
+  },
+  {
+    "requested": "https://developers.openai.com/cookbook",
+    "status": 200,
+    "final": "https://developers.openai.com/cookbook",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 354801,
+    "sha256": "00f387790f5e9d9a930ecbc942c9a50741bd4eeb93012994810c25c2b373c0f7",
+    "title": "Cookbook",
+    "text_excerpt": "Cookbook For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT Start searching API Dashboard Try ChatGPT Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio &amp; voice Build speech and realtime voice experiences Production Deploy and scale your API integrations API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user&#39;s ChatGPT plan Commerce Build commerce flows in ChatGPT Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example",
+    "path": "site-developers-openai-com-cookbook.txt"
+  },
+  {
+    "requested": "https://developers.openai.com/cookbook/",
+    "status": 200,
+    "final": "https://developers.openai.com/cookbook",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 354801,
+    "sha256": "00f387790f5e9d9a930ecbc942c9a50741bd4eeb93012994810c25c2b373c0f7",
+    "title": "Cookbook",
+    "text_excerpt": "Cookbook For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT Start searching API Dashboard Try ChatGPT Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio &amp; voice Build speech and realtime voice experiences Production Deploy and scale your API integrations API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user&#39;s ChatGPT plan Commerce Build commerce flows in ChatGPT Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example",
+    "path": "site-developers-openai-com-cookbook.txt"
+  },
+  {
+    "requested": "https://ray.so/prompts",
+    "status": 200,
+    "final": "https://ray.so/prompts",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 400000,
+    "sha256": "c60febc7a74839eed310bad283bc8524137b08812e5aa1b4f254e8c8d9028137",
+    "title": "Prompt Explorer by Raycast",
+    "text_excerpt": "Prompt Explorer by Raycast Prompts by Raycast Copy URL to Share About Add to Raycast Categories Code 15 Browser 3 Communication 10 Image 7 Writing 6 Music 5 Ideas 3 Fun 2 Misc 25 Raycast Prompts 13 Install AI Commands Select a prompt by clicking on it. Hold \u2318 to select multiple. Click Add to Raycast to import them directly. <button class=\"inline-flex shrink-0 items-center justify-center whitespace-nowrap font-medium transition-colors duration-100 overflow-hidden focus-visible:outline-none focus-visible:ring-1 hover:cursor-default disabled:pointer-events-none disabled:opacity-50 bg-brand/15 text-brand hover:bg-brand/30 shadow-[inset_0_0_0_1px_#4d2a2a] hover:shadow-[inset_0_0_0_1px_#6d2d2d] focus-visible:ring-[#6d2d",
+    "path": "site-ray-so-prompts.txt"
+  },
+  {
+    "requested": "https://modelcontextprotocol.io/",
+    "status": 200,
+    "final": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 310193,
+    "sha256": "92840299e1188f12ab1f42b81a9da1a8d1680c8a2fbad091137c89e9ed43a272",
+    "title": "What is the Model Context Protocol (MCP)? - Model Context Protocol",
+    "text_excerpt": "What is the Model Context Protocol (MCP)? - Model Context Protocol Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main content Model Context Protocol home page Version 2026-07-28 (latest) Search... \u2318 K Ask Assistant \u2318 I Blog GitHub Discord Search... Navigation Get started What is the Model Context Protocol (MCP)? Documentation Specification Extensions Registry SEPs Community Get started What is MCP? About MCP Architecture Servers Clients Versioning Develop with MCP Connect to local MCP servers Connect to remote MCP Servers Build with Agent Skills Build an MCP server Clients SDKs Security Developer tools Inspector Debugging Examples Example Servers On this page What can MCP enable? Why does MCP matter? Broad ecosystem support Start Building Learn more Community Get started What is the",
+    "path": "site-modelcontextprotocol-io.txt"
+  },
+  {
+    "requested": "https://registry.modelcontextprotocol.io/",
+    "status": 200,
+    "final": "https://registry.modelcontextprotocol.io/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 28541,
+    "sha256": "71d04e7ad6d9b886e4421f585014e0f70d02b6850782551da2ad0aee648bccfd",
+    "title": "Official MCP Registry",
+    "text_excerpt": "Official MCP Registry Official MCP Registry Discover Model Context Protocol servers GitHub Docs API Reference Searching... Show only latest versions Recently Updated Loading servers... Retry Previous Next Built in the open by MCP contributors Server: Production ( ... ) API Base URL Production (registry.modelcontextprotocol.io) Staging (staging.registry.modelcontextprotocol.io) Local (localhost:8080) Custom Cancel Apply",
+    "path": "site-registry-modelcontextprotocol-io.txt"
+  },
+  {
+    "requested": "https://github.com/piotrkulpinski/openalternative",
+    "status": 200,
+    "final": "https://github.com/piotrkulpinski/open-source-alternatives",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 400000,
+    "sha256": "239a323e1332d2e1a16ac44a3682f6d87c7c4200469ab0b75deb7f466e44c797",
+    "title": "GitHub - piotrkulpinski/open-source-alternatives: Curated list of open source alternatives to proprietary software. \u00b7 GitHub",
+    "text_excerpt": "GitHub - piotrkulpinski/open-source-alternatives: Curated list of open source alternatives to proprietary software. \u00b7 GitHub Skip to content Navigation Menu Sign in Appearance settings Platform AI CODE CREATION GitHub Copilot Write better code with AI GitHub Copilot app Direct agents from issue to merge MCP Registry Integrate external tools DEVELOPER WORKFLOWS Actions Automate any workflow Codespaces Instant dev environments Issues Plan and track work Code Review Manage code changes Code Quality Enforce quality at merge APPLICATION SECURITY GitHub Advanced Security Find and fix vulnerabilities Code security Secure your code as you build Secret protection Stop leaks before they start EXPLORE Why GitHub Documentation Blog Changelog Marketplace View all features Solutions BY COMPANY SIZE Enterprises Small and medium teams Startups Nonprofits BY USE CASE App Modernization DevSecOps DevOps CI",
+    "path": "site-github-com-piotrkulpinski-openalternative.txt"
+  },
+  {
+    "requested": "https://github.com/anthropics/anthropic-cookbook",
+    "status": 200,
+    "final": "https://github.com/anthropics/claude-cookbooks",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 362569,
+    "sha256": "c7cfc9e480f020f64acf6eb24881c36d3357d100f4e602d542400cddd71e98e3",
+    "title": "GitHub - anthropics/claude-cookbooks: A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. \u00b7 GitHub",
+    "text_excerpt": "GitHub - anthropics/claude-cookbooks: A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. \u00b7 GitHub Skip to content Navigation Menu Sign in Appearance settings Platform AI CODE CREATION GitHub Copilot Write better code with AI GitHub Copilot app Direct agents from issue to merge MCP Registry Integrate external tools DEVELOPER WORKFLOWS Actions Automate any workflow Codespaces Instant dev environments Issues Plan and track work Code Review Manage code changes Code Quality Enforce quality at merge APPLICATION SECURITY GitHub Advanced Security Find and fix vulnerabilities Code security Secure your code as you build Secret protection Stop leaks before they start EXPLORE Why GitHub Documentation Blog Changelog Marketplace View all features Solutions BY COMPANY SIZE Enterprises Small and medium teams Startups Nonprofits BY USE CASE App Modernization DevSecO",
+    "path": "site-github-com-anthropics-anthropic-cookbook.txt"
+  },
+  {
+    "requested": "https://github.com/anthropics/claude-cookbooks",
+    "status": 200,
+    "final": "https://github.com/anthropics/claude-cookbooks",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 362564,
+    "sha256": "23762823e75b488ef36fe0214f50c003620495eb06c0d12a24c1b529b36141df",
+    "title": "GitHub - anthropics/claude-cookbooks: A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. \u00b7 GitHub",
+    "text_excerpt": "GitHub - anthropics/claude-cookbooks: A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. \u00b7 GitHub Skip to content Navigation Menu Sign in Appearance settings Platform AI CODE CREATION GitHub Copilot Write better code with AI GitHub Copilot app Direct agents from issue to merge MCP Registry Integrate external tools DEVELOPER WORKFLOWS Actions Automate any workflow Codespaces Instant dev environments Issues Plan and track work Code Review Manage code changes Code Quality Enforce quality at merge APPLICATION SECURITY GitHub Advanced Security Find and fix vulnerabilities Code security Secure your code as you build Secret protection Stop leaks before they start EXPLORE Why GitHub Documentation Blog Changelog Marketplace View all features Solutions BY COMPANY SIZE Enterprises Small and medium teams Startups Nonprofits BY USE CASE App Modernization DevSecO",
+    "path": "site-github-com-anthropics-claude-cookbooks.txt"
+  }
+]

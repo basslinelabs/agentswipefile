@@ -1,0 +1,348 @@
+{
+  "runId": "2026-10-23-approved-github-15",
+  "checkedAt": "2026-10-23",
+  "gate": "GitHub REST via gh api. Stars and the latest default-branch commit.",
+  "added": 15,
+  "updated": 0,
+  "duplicate": 0,
+  "rejected": 0,
+  "deferred": 0,
+  "redirectNote": {
+    "from": "https://github.com/piotrkulpinski/open-source-alternatives",
+    "stars": 6839,
+    "latestCommit": "2026-10-23T06:00:03Z",
+    "note": "piotrkulpinski/openalternative redirects to piotrkulpinski/open-source-alternatives. Same star count and commit were recorded for both paths."
+  },
+  "candidates": [
+    {
+      "slug": "awesome-claude-code",
+      "name": "Awesome Claude Code",
+      "catalogUrl": "https://github.com/hesreallyhim/awesome-claude-code",
+      "repo": "https://github.com/hesreallyhim/awesome-claude-code",
+      "stars": 56338,
+      "latestCommit": "2026-10-23T18:11:45Z",
+      "latestCommitSha": "623016469d719e2cecae07355396e51217118f03",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "repos",
+        "agent-skills"
+      ],
+      "subcategories": [
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "connectionTested": false
+    },
+    {
+      "slug": "awesome-agent-skills",
+      "name": "Awesome Agent Skills",
+      "catalogUrl": "https://officialskills.sh/",
+      "repo": "https://github.com/VoltAgent/awesome-agent-skills",
+      "stars": 36223,
+      "latestCommit": "2026-10-23T08:16:35Z",
+      "latestCommitSha": "f737f2891ebc9fdf8f255b3322b0ae7bb360805e",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "repos",
+        "agent-skills"
+      ],
+      "subcategories": [
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "connectionTested": false
+    },
+    {
+      "slug": "anthropic-skills",
+      "name": "Anthropic Skills",
+      "catalogUrl": "https://github.com/anthropics/skills",
+      "repo": "https://github.com/anthropics/skills",
+      "stars": 183257,
+      "latestCommit": "2026-10-09T18:45:49Z",
+      "latestCommitSha": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "repos",
+        "agent-skills"
+      ],
+      "subcategories": [
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "connectionTested": false
+    },
+    {
+      "slug": "awesome-selfhosted",
+      "name": "Awesome-Selfhosted",
+      "catalogUrl": "https://awesome-selfhosted.net/",
+      "repo": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "stars": 329643,
+      "latestCommit": "2026-10-22T14:44:34Z",
+      "latestCommitSha": "f00fefd7aa455c36642d16a87deb7d05c12747f4",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "repos"
+      ],
+      "subcategories": [],
+      "reviewBeforeInstalling": false,
+      "connectionTested": false
+    },
+    {
+      "slug": "free-for-dev",
+      "name": "free-for.dev",
+      "catalogUrl": "https://free-for.dev/",
+      "repo": "https://github.com/ripienaar/free-for-dev",
+      "stars": 139958,
+      "latestCommit": "2026-10-23T17:35:03Z",
+      "latestCommitSha": "cd16d2260b8bc1775ae41674d443b8b93e264d00",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "repos"
+      ],
+      "subcategories": [],
+      "reviewBeforeInstalling": false,
+      "connectionTested": false
+    },
+    {
+      "slug": "public-apis",
+      "name": "Public APIs",
+      "catalogUrl": "https://github.com/public-apis/public-apis",
+      "repo": "https://github.com/public-apis/public-apis",
+      "stars": 491636,
+      "latestCommit": "2026-10-21T07:01:10Z",
+      "latestCommitSha": "339ab55dc8532107fdeb5ef22777b4e34bd4af6f",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "repos"
+      ],
+      "subcategories": [],
+      "reviewBeforeInstalling": true,
+      "connectionTested": false
+    },
+    {
+      "slug": "awesome-llm-apps",
+      "name": "Awesome LLM Apps",
+      "catalogUrl": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "repo": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "stars": 142815,
+      "latestCommit": "2026-10-21T23:23:38Z",
+      "latestCommitSha": "6c16b23f1bacd0fdf240bb5141ef45e59e82c306",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "repos",
+        "agent-skills"
+      ],
+      "subcategories": [
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "connectionTested": false
+    },
+    {
+      "slug": "openalternative",
+      "name": "OpenAlternative",
+      "catalogUrl": "https://openalternative.co/",
+      "repo": "https://github.com/piotrkulpinski/open-source-alternatives",
+      "stars": 6839,
+      "latestCommit": "2026-10-23T06:00:03Z",
+      "latestCommitSha": "f4cc897c14570db30e52e04754beff4626ee5ea3",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "repos"
+      ],
+      "subcategories": [],
+      "reviewBeforeInstalling": false,
+      "connectionTested": false
+    },
+    {
+      "slug": "awesome-copilot",
+      "name": "Awesome GitHub Copilot",
+      "catalogUrl": "https://awesome-copilot.github.com/",
+      "repo": "https://github.com/github/awesome-copilot",
+      "stars": 40353,
+      "latestCommit": "2026-10-22T23:45:47Z",
+      "latestCommitSha": "d85f762d6e521abf5fe16703946e9b38adc42da7",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "repos",
+        "agent-skills"
+      ],
+      "subcategories": [
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "connectionTested": false
+    },
+    {
+      "slug": "mcp-reference-servers",
+      "name": "MCP reference servers",
+      "catalogUrl": "https://github.com/modelcontextprotocol/servers",
+      "repo": "https://github.com/modelcontextprotocol/servers",
+      "stars": 91520,
+      "latestCommit": "2026-10-19T06:37:30Z",
+      "latestCommitSha": "51b6382a3e827aceb6bce430b1208d69b93d95ea",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "repos"
+      ],
+      "subcategories": [
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "connectionTested": false
+    },
+    {
+      "slug": "awesome-claude-code-subagents",
+      "name": "Awesome Claude Code Subagents",
+      "catalogUrl": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "stars": 25974,
+      "latestCommit": "2026-10-11T08:20:37Z",
+      "latestCommitSha": "408d3c9eee2d0c75c12a3abb5de29e53c2ca6b9e",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "repos"
+      ],
+      "subcategories": [
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "connectionTested": false
+    },
+    {
+      "slug": "openai-cookbook",
+      "name": "OpenAI Cookbook",
+      "catalogUrl": "https://developers.openai.com/cookbook",
+      "repo": "https://github.com/openai/openai-cookbook",
+      "stars": 76779,
+      "latestCommit": "2026-10-21T22:29:26Z",
+      "latestCommitSha": "4bb93ceb583c809a5f0f6b374cb66f192dd534a0",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "prompts",
+        "repos"
+      ],
+      "subcategories": [
+        "prompts"
+      ],
+      "reviewBeforeInstalling": false,
+      "connectionTested": false
+    },
+    {
+      "slug": "claude-cookbooks",
+      "name": "Claude Cookbooks",
+      "catalogUrl": "https://github.com/anthropics/claude-cookbooks",
+      "repo": "https://github.com/anthropics/claude-cookbooks",
+      "stars": 53705,
+      "latestCommit": "2026-10-17T00:28:08Z",
+      "latestCommitSha": "a162e0184e71b60290808a43961a6cbc8060123c",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "prompts",
+        "repos"
+      ],
+      "subcategories": [
+        "prompts"
+      ],
+      "reviewBeforeInstalling": false,
+      "connectionTested": false
+    },
+    {
+      "slug": "fabric-patterns",
+      "name": "Fabric patterns",
+      "catalogUrl": "https://github.com/danielmiessler/Fabric/tree/main/data/patterns",
+      "repo": "https://github.com/danielmiessler/Fabric",
+      "stars": 44406,
+      "latestCommit": "2026-10-23T17:45:27Z",
+      "latestCommitSha": "f16de16827ae23e4bb9aa35c2e4b690d40c5907c",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "prompts",
+        "repos"
+      ],
+      "subcategories": [
+        "prompts"
+      ],
+      "reviewBeforeInstalling": true,
+      "connectionTested": false
+    },
+    {
+      "slug": "raycast-prompt-explorer",
+      "name": "Raycast Prompt Explorer",
+      "catalogUrl": "https://ray.so/prompts",
+      "repo": "https://github.com/raycast/ray-so",
+      "stars": 2366,
+      "latestCommit": "2026-10-05T13:16:18Z",
+      "latestCommitSha": "2e6a32808fb13a9246cac153e53e729def5ea7e8",
+      "starsOk": true,
+      "commitOk": true,
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "Passed the 1,000-star and 2026-09-23 commit gates on 2026-10-23. No matching catalog slug or URL.",
+      "collections": [
+        "prompts"
+      ],
+      "subcategories": [
+        "prompts"
+      ],
+      "reviewBeforeInstalling": false,
+      "connectionTested": false
+    }
+  ]
+}

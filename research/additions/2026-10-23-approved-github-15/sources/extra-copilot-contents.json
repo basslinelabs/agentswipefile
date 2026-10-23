@@ -1,0 +1,132 @@
+{
+  "name": "copilot-contents",
+  "path": "repos/github/awesome-copilot/contents/",
+  "retrievedAt": "2026-10-23T19:50:39Z",
+  "entries": [
+    {
+      "type": "file",
+      "name": ".all-contributorsrc"
+    },
+    {
+      "type": "file",
+      "name": ".codespellrc"
+    },
+    {
+      "type": "file",
+      "name": ".editorconfig"
+    },
+    {
+      "type": "file",
+      "name": ".gitattributes"
+    },
+    {
+      "type": "dir",
+      "name": ".github"
+    },
+    {
+      "type": "file",
+      "name": ".gitignore"
+    },
+    {
+      "type": "dir",
+      "name": ".schemas"
+    },
+    {
+      "type": "dir",
+      "name": ".vscode"
+    },
+    {
+      "type": "file",
+      "name": "AGENTS.md"
+    },
+    {
+      "type": "file",
+      "name": "CODEOWNERS"
+    },
+    {
+      "type": "file",
+      "name": "CODE_OF_CONDUCT.md"
+    },
+    {
+      "type": "file",
+      "name": "CONTRIBUTING.md"
+    },
+    {
+      "type": "file",
+      "name": "LICENSE"
+    },
+    {
+      "type": "file",
+      "name": "README.md"
+    },
+    {
+      "type": "file",
+      "name": "SECURITY.md"
+    },
+    {
+      "type": "file",
+      "name": "SUPPORT.md"
+    },
+    {
+      "type": "dir",
+      "name": "agents"
+    },
+    {
+      "type": "file",
+      "name": "context7.json"
+    },
+    {
+      "type": "dir",
+      "name": "cookbook"
+    },
+    {
+      "type": "dir",
+      "name": "docs"
+    },
+    {
+      "type": "dir",
+      "name": "eng"
+    },
+    {
+      "type": "dir",
+      "name": "extensions"
+    },
+    {
+      "type": "dir",
+      "name": "hooks"
+    },
+    {
+      "type": "dir",
+      "name": "instructions"
+    },
+    {
+      "type": "file",
+      "name": "mcp.json"
+    },
+    {
+      "type": "file",
+      "name": "package-lock.json"
+    },
+    {
+      "type": "file",
+      "name": "package.json"
+    },
+    {
+      "type": "dir",
+      "name": "plugins"
+    },
+    {
+      "type": "dir",
+      "name": "skills"
+    },
+    {
+      "type": "dir",
+      "name": "website"
+    },
+    {
+      "type": "dir",
+      "name": "workflows"
+    }
+  ],
+  "count": 31
+}

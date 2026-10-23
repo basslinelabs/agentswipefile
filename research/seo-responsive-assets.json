@@ -1,6 +1,11 @@
 [
   {
     "source": "brand-banner-transparent-v1.webp",
+    "width": 320,
+    "bytes": 25848
+  },
+  {
+    "source": "brand-banner-transparent-v1.webp",
     "width": 480,
     "bytes": 48848
   },
@@ -673,5 +678,615 @@
     "source": "tiny-texts.webp",
     "width": 800,
     "bytes": 30928
+  },
+  {
+    "source": "godly.webp",
+    "width": 400,
+    "bytes": 11786
+  },
+  {
+    "source": "godly.webp",
+    "width": 800,
+    "bytes": 31774
+  },
+  {
+    "source": "curated.webp",
+    "width": 400,
+    "bytes": 6918
+  },
+  {
+    "source": "curated.webp",
+    "width": 800,
+    "bytes": 18780
+  },
+  {
+    "source": "unsection.webp",
+    "width": 400,
+    "bytes": 9286
+  },
+  {
+    "source": "unsection.webp",
+    "width": 800,
+    "bytes": 23726
+  },
+  {
+    "source": "calltoinspiration.webp",
+    "width": 400,
+    "bytes": 4042
+  },
+  {
+    "source": "calltoinspiration.webp",
+    "width": 800,
+    "bytes": 10532
+  },
+  {
+    "source": "a1-gallery.webp",
+    "width": 400,
+    "bytes": 9240
+  },
+  {
+    "source": "a1-gallery.webp",
+    "width": 800,
+    "bytes": 24192
+  },
+  {
+    "source": "prettysites.webp",
+    "width": 400,
+    "bytes": 9806
+  },
+  {
+    "source": "prettysites.webp",
+    "width": 800,
+    "bytes": 24936
+  },
+  {
+    "source": "landing-love.webp",
+    "width": 400,
+    "bytes": 10262
+  },
+  {
+    "source": "landing-love.webp",
+    "width": 800,
+    "bytes": 25474
+  },
+  {
+    "source": "oversight-supply-sections.webp",
+    "width": 400,
+    "bytes": 5826
+  },
+  {
+    "source": "oversight-supply-sections.webp",
+    "width": 800,
+    "bytes": 17404
+  },
+  {
+    "source": "detail.webp",
+    "width": 400,
+    "bytes": 7220
+  },
+  {
+    "source": "detail.webp",
+    "width": 800,
+    "bytes": 23022
+  },
+  {
+    "source": "the-component-gallery.webp",
+    "width": 400,
+    "bytes": 9432
+  },
+  {
+    "source": "the-component-gallery.webp",
+    "width": 800,
+    "bytes": 22856
+  },
+  {
+    "source": "design-systems-surf.webp",
+    "width": 400,
+    "bytes": 4362
+  },
+  {
+    "source": "design-systems-surf.webp",
+    "width": 800,
+    "bytes": 11706
+  },
+  {
+    "source": "details-so.webp",
+    "width": 400,
+    "bytes": 7480
+  },
+  {
+    "source": "details-so.webp",
+    "width": 800,
+    "bytes": 18224
+  },
+  {
+    "source": "before-click.webp",
+    "width": 400,
+    "bytes": 12238
+  },
+  {
+    "source": "before-click.webp",
+    "width": 800,
+    "bytes": 33166
+  },
+  {
+    "source": "launch-videos-gallery.webp",
+    "width": 400,
+    "bytes": 7032
+  },
+  {
+    "source": "launch-videos-gallery.webp",
+    "width": 800,
+    "bytes": 19038
+  },
+  {
+    "source": "savee.webp",
+    "width": 400,
+    "bytes": 8430
+  },
+  {
+    "source": "savee.webp",
+    "width": 800,
+    "bytes": 21086
+  },
+  {
+    "source": "what-ships.webp",
+    "width": 400,
+    "bytes": 7294
+  },
+  {
+    "source": "what-ships.webp",
+    "width": 800,
+    "bytes": 18768
+  },
+  {
+    "source": "appllama.webp",
+    "width": 400,
+    "bytes": 5450
+  },
+  {
+    "source": "appllama.webp",
+    "width": 800,
+    "bytes": 14174
+  },
+  {
+    "source": "maxibestof.webp",
+    "width": 400,
+    "bytes": 3916
+  },
+  {
+    "source": "maxibestof.webp",
+    "width": 800,
+    "bytes": 11000
+  },
+  {
+    "source": "devault-design-md.webp",
+    "width": 400,
+    "bytes": 11836
+  },
+  {
+    "source": "devault-design-md.webp",
+    "width": 800,
+    "bytes": 34890
+  },
+  {
+    "source": "katagami.webp",
+    "width": 400,
+    "bytes": 14184
+  },
+  {
+    "source": "katagami.webp",
+    "width": 800,
+    "bytes": 40170
+  },
+  {
+    "source": "inspo-mcp.webp",
+    "width": 400,
+    "bytes": 11270
+  },
+  {
+    "source": "inspo-mcp.webp",
+    "width": 800,
+    "bytes": 31528
+  },
+  {
+    "source": "ui-skills.webp",
+    "width": 400,
+    "bytes": 5522
+  },
+  {
+    "source": "ui-skills.webp",
+    "width": 800,
+    "bytes": 16090
+  },
+  {
+    "source": "skills-sh.webp",
+    "width": 400,
+    "bytes": 6110
+  },
+  {
+    "source": "skills-sh.webp",
+    "width": 800,
+    "bytes": 16122
+  },
+  {
+    "source": "prompts-chat.webp",
+    "width": 400,
+    "bytes": 12852
+  },
+  {
+    "source": "prompts-chat.webp",
+    "width": 800,
+    "bytes": 34520
+  },
+  {
+    "source": "adpromptlab.webp",
+    "width": 400,
+    "bytes": 7366
+  },
+  {
+    "source": "adpromptlab.webp",
+    "width": 800,
+    "bytes": 20500
+  },
+  {
+    "source": "brand-guidelines-brandguidelines-net.webp",
+    "width": 400,
+    "bytes": 6984
+  },
+  {
+    "source": "brand-guidelines-brandguidelines-net.webp",
+    "width": 800,
+    "bytes": 16704
+  },
+  {
+    "source": "brand-new-underconsideration.webp",
+    "width": 400,
+    "bytes": 8188
+  },
+  {
+    "source": "brand-new-underconsideration.webp",
+    "width": 800,
+    "bytes": 21986
+  },
+  {
+    "source": "rebrand-gallery.webp",
+    "width": 400,
+    "bytes": 8754
+  },
+  {
+    "source": "rebrand-gallery.webp",
+    "width": 800,
+    "bytes": 21718
+  },
+  {
+    "source": "adsee-ai.webp",
+    "width": 400,
+    "bytes": 5944
+  },
+  {
+    "source": "adsee-ai.webp",
+    "width": 800,
+    "bytes": 16198
+  },
+  {
+    "source": "darkugc.webp",
+    "width": 400,
+    "bytes": 12916
+  },
+  {
+    "source": "darkugc.webp",
+    "width": 800,
+    "bytes": 34168
+  },
+  {
+    "source": "the-artoo-swipe-file.webp",
+    "width": 400,
+    "bytes": 4694
+  },
+  {
+    "source": "the-artoo-swipe-file.webp",
+    "width": 800,
+    "bytes": 11136
+  },
+  {
+    "source": "sprites-ads-library.webp",
+    "width": 400,
+    "bytes": 9196
+  },
+  {
+    "source": "sprites-ads-library.webp",
+    "width": 800,
+    "bytes": 23086
+  },
+  {
+    "source": "hookest.webp",
+    "width": 400,
+    "bytes": 7660
+  },
+  {
+    "source": "hookest.webp",
+    "width": 800,
+    "bytes": 20244
+  },
+  {
+    "source": "trendtrack.webp",
+    "width": 400,
+    "bytes": 6824
+  },
+  {
+    "source": "trendtrack.webp",
+    "width": 800,
+    "bytes": 16106
+  },
+  {
+    "source": "gethookd.webp",
+    "width": 400,
+    "bytes": 7060
+  },
+  {
+    "source": "gethookd.webp",
+    "width": 800,
+    "bytes": 20230
+  },
+  {
+    "source": "best-pitch-deck.webp",
+    "width": 400,
+    "bytes": 9026
+  },
+  {
+    "source": "best-pitch-deck.webp",
+    "width": 800,
+    "bytes": 27440
+  },
+  {
+    "source": "pttrns.webp",
+    "width": 400,
+    "bytes": 6156
+  },
+  {
+    "source": "pttrns.webp",
+    "width": 800,
+    "bytes": 16912
+  },
+  {
+    "source": "pricingsaas.webp",
+    "width": 400,
+    "bytes": 8200
+  },
+  {
+    "source": "pricingsaas.webp",
+    "width": 800,
+    "bytes": 22388
+  },
+  {
+    "source": "saas-landing-page.webp",
+    "width": 400,
+    "bytes": 7894
+  },
+  {
+    "source": "saas-landing-page.webp",
+    "width": 800,
+    "bytes": 20994
+  },
+  {
+    "source": "paywall-screens-superwall.webp",
+    "width": 400,
+    "bytes": 14328
+  },
+  {
+    "source": "paywall-screens-superwall.webp",
+    "width": 800,
+    "bytes": 42474
+  },
+  {
+    "source": "adapty-paywall-library.webp",
+    "width": 400,
+    "bytes": 10164
+  },
+  {
+    "source": "adapty-paywall-library.webp",
+    "width": 800,
+    "bytes": 29810
+  },
+  {
+    "source": "paywallpro.webp",
+    "width": 400,
+    "bytes": 9538
+  },
+  {
+    "source": "paywallpro.webp",
+    "width": 800,
+    "bytes": 25828
+  },
+  {
+    "source": "sendfolio.webp",
+    "width": 400,
+    "bytes": 5514
+  },
+  {
+    "source": "sendfolio.webp",
+    "width": 800,
+    "bytes": 17290
+  },
+  {
+    "source": "awesome-mcp-servers.webp",
+    "width": 400,
+    "bytes": 11764
+  },
+  {
+    "source": "awesome-mcp-servers.webp",
+    "width": 800,
+    "bytes": 34026
+  },
+  {
+    "source": "impeccable.webp",
+    "width": 400,
+    "bytes": 9040
+  },
+  {
+    "source": "impeccable.webp",
+    "width": 800,
+    "bytes": 24804
+  },
+  {
+    "source": "taste-skill.webp",
+    "width": 400,
+    "bytes": 13350
+  },
+  {
+    "source": "taste-skill.webp",
+    "width": 800,
+    "bytes": 39060
+  },
+  {
+    "source": "awesome-claude-code.webp",
+    "width": 400,
+    "bytes": 14418
+  },
+  {
+    "source": "awesome-claude-code.webp",
+    "width": 800,
+    "bytes": 42946
+  },
+  {
+    "source": "awesome-agent-skills.webp",
+    "width": 400,
+    "bytes": 9184
+  },
+  {
+    "source": "awesome-agent-skills.webp",
+    "width": 800,
+    "bytes": 26410
+  },
+  {
+    "source": "anthropic-skills.webp",
+    "width": 400,
+    "bytes": 11816
+  },
+  {
+    "source": "anthropic-skills.webp",
+    "width": 800,
+    "bytes": 34976
+  },
+  {
+    "source": "awesome-selfhosted.webp",
+    "width": 400,
+    "bytes": 14046
+  },
+  {
+    "source": "awesome-selfhosted.webp",
+    "width": 800,
+    "bytes": 43716
+  },
+  {
+    "source": "free-for-dev.webp",
+    "width": 400,
+    "bytes": 10716
+  },
+  {
+    "source": "free-for-dev.webp",
+    "width": 800,
+    "bytes": 37030
+  },
+  {
+    "source": "public-apis.webp",
+    "width": 400,
+    "bytes": 7618
+  },
+  {
+    "source": "public-apis.webp",
+    "width": 800,
+    "bytes": 21548
+  },
+  {
+    "source": "awesome-llm-apps.webp",
+    "width": 400,
+    "bytes": 8440
+  },
+  {
+    "source": "awesome-llm-apps.webp",
+    "width": 800,
+    "bytes": 23852
+  },
+  {
+    "source": "openalternative.webp",
+    "width": 400,
+    "bytes": 8526
+  },
+  {
+    "source": "openalternative.webp",
+    "width": 800,
+    "bytes": 23944
+  },
+  {
+    "source": "awesome-copilot.webp",
+    "width": 400,
+    "bytes": 5670
+  },
+  {
+    "source": "awesome-copilot.webp",
+    "width": 800,
+    "bytes": 17764
+  },
+  {
+    "source": "mcp-reference-servers.webp",
+    "width": 400,
+    "bytes": 7508
+  },
+  {
+    "source": "mcp-reference-servers.webp",
+    "width": 800,
+    "bytes": 20614
+  },
+  {
+    "source": "awesome-claude-code-subagents.webp",
+    "width": 400,
+    "bytes": 9730
+  },
+  {
+    "source": "awesome-claude-code-subagents.webp",
+    "width": 800,
+    "bytes": 28350
+  },
+  {
+    "source": "openai-cookbook.webp",
+    "width": 400,
+    "bytes": 8534
+  },
+  {
+    "source": "openai-cookbook.webp",
+    "width": 800,
+    "bytes": 24686
+  },
+  {
+    "source": "claude-cookbooks.webp",
+    "width": 400,
+    "bytes": 7992
+  },
+  {
+    "source": "claude-cookbooks.webp",
+    "width": 800,
+    "bytes": 22684
+  },
+  {
+    "source": "fabric-patterns.webp",
+    "width": 400,
+    "bytes": 5778
+  },
+  {
+    "source": "fabric-patterns.webp",
+    "width": 800,
+    "bytes": 16224
+  },
+  {
+    "source": "raycast-prompt-explorer.webp",
+    "width": 400,
+    "bytes": 6692
+  },
+  {
+    "source": "raycast-prompt-explorer.webp",
+    "width": 800,
+    "bytes": 21186
   }
 ]

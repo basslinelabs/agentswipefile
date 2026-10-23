@@ -632,5 +632,155 @@
     "height": 80,
     "sha256": "8291a89aca3610a21046f693bfd1bae19d5a4c246868ad4a39a4bbdaae764474",
     "note": "Official apple-touch icon from prompts.chat."
+  },
+  "awesome-claude-code": {
+    "icon": "/icons/awesome-claude-code-2546f46052.webp",
+    "sourceUrl": "https://avatars.githubusercontent.com/u/172150522?v=4",
+    "sourcePage": "https://github.com/hesreallyhim/awesome-claude-code",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "2546f46052df1cfa59d0631239578c5436cd51e5342fc9675e941eb9c27e928e",
+    "note": "GitHub owner avatar shown on the repository. No separate product mark was used."
+  },
+  "anthropic-skills": {
+    "icon": "/icons/anthropic-skills-8d3e0f7150.webp",
+    "sourceUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
+    "sourcePage": "https://github.com/anthropics/skills",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "8d3e0f7150e1ebed0e22c9874c3782465e4a9f16be8840d12038daff3b9db1db",
+    "note": "GitHub owner avatar shown on the repository. No separate product mark was used."
+  },
+  "awesome-selfhosted": {
+    "icon": "/icons/awesome-selfhosted-05907fba7b.webp",
+    "sourceUrl": "https://awesome-selfhosted.net/_static/favicon.ico",
+    "sourcePage": "https://awesome-selfhosted.net/",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "05907fba7b76915d1ca02f2010a86bdb53f17a4f918b7fc762d86cee63aa2349",
+    "note": "Official icon from the public page."
+  },
+  "free-for-dev": {
+    "icon": "/icons/free-for-dev-545004c0fd.webp",
+    "sourceUrl": "https://free-for.dev/logo.webp",
+    "sourcePage": "https://free-for.dev/",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "545004c0fd5a654aef15a33d1574d008fc2a4cf2585a3a90d42231ff7e9abc71",
+    "note": "Official icon from the public page."
+  },
+  "public-apis": {
+    "icon": "/icons/public-apis-91e64e650e.webp",
+    "sourceUrl": "https://avatars.githubusercontent.com/u/51121562?v=4",
+    "sourcePage": "https://github.com/public-apis/public-apis",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "91e64e650e4a5fba23b12a9c6e3d975183d3fb0ee43ea6525fdf53f60ec1386f",
+    "note": "GitHub owner avatar shown on the repository. No separate product mark was used."
+  },
+  "awesome-llm-apps": {
+    "icon": "/icons/awesome-llm-apps-627909a40c.webp",
+    "sourceUrl": "https://avatars.githubusercontent.com/u/31396011?v=4",
+    "sourcePage": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "627909a40cba9ac3e6f0b351e67693e12895991d70629e19a9a3edf9965f1e49",
+    "note": "GitHub owner avatar shown on the repository. No separate product mark was used."
+  },
+  "openalternative": {
+    "icon": "/icons/openalternative-a4b18d9747.webp",
+    "sourceUrl": "https://openalternative.co/apple-touch-icon.png",
+    "sourcePage": "https://openalternative.co/",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "a4b18d974724a94e65181e7f3f0d9669324c13cb4705d1c53ab792db3269423c",
+    "note": "Official icon from the public page."
+  },
+  "awesome-claude-code-subagents": {
+    "icon": "/icons/awesome-claude-code-subagents-89a33e1cc3.webp",
+    "sourceUrl": "https://avatars.githubusercontent.com/u/201282378?v=4",
+    "sourcePage": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "89a33e1cc3152c5969f2d9cd982d4535ed3b57b68dec27be9cefb46a1dcb7a8b",
+    "note": "GitHub owner avatar shown on the repository. No separate product mark was used."
+  },
+  "openai-cookbook": {
+    "icon": "/icons/openai-cookbook-9b14e52d93.webp",
+    "sourceUrl": "https://developers.openai.com/favicon.png",
+    "sourcePage": "https://developers.openai.com/cookbook",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "9b14e52d936b513e2b6d08b05ae97dc2286e3becd890f2e52bf7977b5dfd8426",
+    "note": "Official icon from the public page."
+  },
+  "claude-cookbooks": {
+    "icon": "/icons/claude-cookbooks-8d3e0f7150.webp",
+    "sourceUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
+    "sourcePage": "https://github.com/anthropics/claude-cookbooks",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "8d3e0f7150e1ebed0e22c9874c3782465e4a9f16be8840d12038daff3b9db1db",
+    "note": "GitHub owner avatar shown on the repository. No separate product mark was used."
+  },
+  "fabric-patterns": {
+    "icon": "/icons/fabric-patterns-38fb79439d.webp",
+    "sourceUrl": "https://avatars.githubusercontent.com/u/50654?v=4",
+    "sourcePage": "https://github.com/danielmiessler/Fabric/tree/main/data/patterns",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "38fb79439d396298a3910b72030a911816f4e474aa156cf27038fb68650cd6e1",
+    "note": "GitHub owner avatar shown on the repository. No separate product mark was used."
+  },
+  "raycast-prompt-explorer": {
+    "icon": "/icons/raycast-prompt-explorer-4c917d1a18.webp",
+    "sourceUrl": "https://ray.so/favicon.ico?favicon.1hiy_i08_ftw4.ico",
+    "sourcePage": "https://ray.so/prompts",
+    "checkedAt": "2026-10-23T20:05:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "4c917d1a183f21843eb69b7821b35072d57a4ef6efd656de58c3cc3003bdaf02",
+    "note": "Official icon from the public page."
+  },
+  "awesome-agent-skills": {
+    "icon": "/icons/awesome-agent-skills-eb1fb3ef67.webp",
+    "sourceUrl": "https://officialskills.sh/favicon.svg",
+    "sourcePage": "https://officialskills.sh/",
+    "checkedAt": "2026-10-23T20:10:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "eb1fb3ef67eb4c5534a954299e038399504dcc520616c50094a7cf459fe0ac9c",
+    "note": "Official SVG favicon from officialskills.sh, rasterized locally with external references unused."
+  },
+  "awesome-copilot": {
+    "icon": "/icons/awesome-copilot-7fd5b53ee0.webp",
+    "sourceUrl": "https://awesome-copilot.github.com/images/favicon.svg",
+    "sourcePage": "https://awesome-copilot.github.com/",
+    "checkedAt": "2026-10-23T20:10:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "7fd5b53ee05586d045a1fd2c0c1e1299736d90963a346877bbf112ac70fadc2b",
+    "note": "Official SVG favicon from awesome-copilot.github.com, rasterized locally."
+  },
+  "mcp-reference-servers": {
+    "icon": "/icons/mcp-reference-servers-306cff6d70.webp",
+    "sourceUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
+    "sourcePage": "https://github.com/modelcontextprotocol/servers",
+    "checkedAt": "2026-10-23T20:12:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "306cff6d703b161382d411f0b7b8736cb1b29652f51a383c66d50fd55cab8cb6",
+    "note": "GitHub organization avatar shown on the repository. No separate product mark was used."
   }
 }

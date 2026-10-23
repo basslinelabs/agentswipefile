@@ -1,0 +1,23 @@
+Prepared locally on 2026-10-23. Not deployed. Netlify was not contacted.
+
+npm run build
+Built 161 indexable HTML pages, 127 Markdown resources, JSON catalog, and contact forms.
+
+npm run check
+check_site.py: 163 html pages, 127 resources, 127 markdown pages, internal links, schema, outbound attribution, private data boundary passed.
+check_schema.py: 163 pages, 21 collections, 127 resources, catalog fidelity 127 complete records, sitemap matches indexable pages.
+test_skill_matching.py: 10 tests OK
+test_pricing.py: 4 tests OK
+test_discovery.py: 7 tests OK
+test_search.mjs, test_analytics.mjs, test_ui_actions.mjs: passed
+
+python3 scripts/test_expansion.py
+9 tests OK
+
+Local preview: python3 -m http.server 4173 serving dist.
+Desktop about 1440px and mobile about 390px screenshots were captured with headless Chrome and checked with OCR.
+Repos shows Awesome MCP Servers, Impeccable, and Taste Skill first, then the new repository listings.
+Prompts shows the previous prompt libraries plus OpenAI Cookbook, Claude Cookbooks, Fabric patterns, and Raycast Prompt Explorer.
+Taste Skill's built page contains github.com/leonxlnx/taste-skill and does not contain tasteskill.dev.
+Impeccable's built page contains impeccable.style.
+Access-filter clicks were not exercised in the browser. test_discovery.py asserts the filter options the build emits.

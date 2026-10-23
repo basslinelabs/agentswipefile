@@ -1,0 +1,84 @@
+{
+  "name": "skills-contents",
+  "path": "repos/anthropics/skills/contents/skills",
+  "retrievedAt": "2026-10-23T19:50:39Z",
+  "entries": [
+    {
+      "type": "dir",
+      "name": "academy-guide"
+    },
+    {
+      "type": "dir",
+      "name": "algorithmic-art"
+    },
+    {
+      "type": "dir",
+      "name": "brand-guidelines"
+    },
+    {
+      "type": "dir",
+      "name": "canvas-design"
+    },
+    {
+      "type": "dir",
+      "name": "claude-api"
+    },
+    {
+      "type": "dir",
+      "name": "discernment-nudge"
+    },
+    {
+      "type": "dir",
+      "name": "doc-coauthoring"
+    },
+    {
+      "type": "dir",
+      "name": "docx"
+    },
+    {
+      "type": "dir",
+      "name": "frontend-design"
+    },
+    {
+      "type": "dir",
+      "name": "internal-comms"
+    },
+    {
+      "type": "dir",
+      "name": "mcp-builder"
+    },
+    {
+      "type": "dir",
+      "name": "pdf"
+    },
+    {
+      "type": "dir",
+      "name": "pptx"
+    },
+    {
+      "type": "dir",
+      "name": "skill-creator"
+    },
+    {
+      "type": "dir",
+      "name": "slack-gif-creator"
+    },
+    {
+      "type": "dir",
+      "name": "theme-factory"
+    },
+    {
+      "type": "dir",
+      "name": "web-artifacts-builder"
+    },
+    {
+      "type": "dir",
+      "name": "webapp-testing"
+    },
+    {
+      "type": "dir",
+      "name": "xlsx"
+    }
+  ],
+  "count": 19
+}
