@@ -70,14 +70,15 @@
     },
     "taste-skill": {
       "image": "/images/taste-skill.webp",
-      "sha256": "7fbc92025f609602dcd7a36e90bc69b6927c60e6b8e263c32fa3933bb680b40a",
-      "bytes": 25122,
+      "sha256": "4b13271567c4b6edc5b32709ff5d2959795575aca3c651d81a9df80b153cb617",
+      "bytes": 88226,
       "width": 1200,
       "height": 850,
       "kind": "source-page preview",
       "viewport": "1200x850",
-      "method": "Chrome headless via Playwright for GitHub; Chrome headless screenshot for the other public pages",
-      "checkedAt": "2026-10-23"
+      "method": "Playwright with system Chrome, GitHub repository page, resized to 1200x850. Replaced the earlier product-website capture after the catalog URL changed.",
+      "checkedAt": "2026-10-23",
+      "sourceUrl": "https://github.com/leonxlnx/taste-skill"
     },
     "prompts-chat": {
       "image": "/images/prompts-chat.webp",

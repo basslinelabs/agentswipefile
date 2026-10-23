@@ -2,6 +2,12 @@
 
 Prepared locally. Production was not changed. Netlify is not linked to this repo, so there is no deploy preview. `netlify.toml` was not edited. `publish_skill.py` was not run.
 
+## Owner decisions applied on this branch
+
+1. **Prompts rename — kept.** The collection label stays Prompts. It is not reverted to Prompt libraries.
+2. **Impeccable — site only.** Catalog URL remains `https://impeccable.style/`. The secondary GitHub access row was removed. The copied agent brief no longer includes the repository URL. The Roll API's visitor link now opens the site docs. README and license URLs remain as evidence citations for the tool list and Apache-2.0 license, so the "works with" chips and "Check official plans" still open those files.
+3. **taste-skill — repository only.** Catalog URL is `https://github.com/leonxlnx/taste-skill`. Every `tasteskill.dev` link was removed from the record. The public preview is a capture of that GitHub page. Cursor was removed from documented clients because the README reviewed on 2026-10-23 names Claude Code and Codex, and the only Cursor citation was the product website.
+
 Baseline catalog: 109 records. Result: 112. Incumbent slug order preserved. Featured order unchanged (Mobbin, Bassline, Refero). `prompts-chat` stays in its existing position. The three new records are appended.
 
 Run folder: `research/additions/2026-10-23-repos-prompts/`.
@@ -9,8 +15,8 @@ Run folder: `research/additions/2026-10-23-repos-prompts/`.
 ## Per-input outcome
 
 1. **awesome-mcp-servers — added.** `https://github.com/punkpeye/awesome-mcp-servers` was not in the catalog. Slug `awesome-mcp-servers`. Collection `repos` only. Subcategory `agent-skills` (tool directory). Not added to the agent-skills collection, which is for installable skills or a skill directory. Tagged review before installing.
-2. **Impeccable — added.** `https://impeccable.style/` and `https://github.com/pbakaus/impeccable` are the same project. The site links that repository, the repository homepage is `https://impeccable.style`, and the docs/README name Paul Bakaus. Slug `impeccable`. Collections `repos` and `agent-skills`. Tagged review before installing. Catalog URL is the site.
-3. **taste-skill — added.** `https://github.com/leonxlnx/taste-skill` and `https://www.tasteskill.dev/` are the same project. The repository homepage is `https://tasteskill.dev`, which redirects to `https://www.tasteskill.dev/`, and the site links `github.com/Leonxlnx/taste-skill`. Slug `taste-skill`. Collections `repos` and `agent-skills`. Tagged review before installing. Catalog URL is the site. The supplied GitHub URL is `discoveryUrl`.
+2. **Impeccable — added.** `https://impeccable.style/` and `https://github.com/pbakaus/impeccable` are the same project. Slug `impeccable`. Collections `repos` and `agent-skills`. Tagged review before installing. The only catalog link is `https://impeccable.style/`. The GitHub access row was removed.
+3. **taste-skill — added.** Slug `taste-skill`. Collections `repos` and `agent-skills`. Tagged review before installing. Catalog URL is `https://github.com/leonxlnx/taste-skill`. The record does not link the product website.
 4. **prompts.chat — updated, not duplicated.** Slug `prompts-chat` and URL `https://prompts.chat/` were already in collection `prompts` (formerly labeled Prompt libraries). Former name Awesome ChatGPT Prompts is on the GitHub description and the homepage. The record was updated in place. The collection label is now Prompts. Not tagged review before installing.
 
 Rejected: none. Deferred: none. Scout files (`approved-github-15.csv`, `video-baseline.md`, `candidates.csv`) were leads only. No other repository from those notes was added.
@@ -42,9 +48,9 @@ Rejected: none. Deferred: none. Scout files (`approved-github-15.csv`, `video-ba
 
 ## Checks
 
-`npm run build` and `npm run check` passed. `python3 scripts/test_expansion.py` passed (9 tests). Discovery tests keep baseline slug order, allow a full update only for `prompts-chat` while requiring its URL, slug, and prompts membership, and require `reviewBeforeInstalling` on the three additions. Expansion still requires the historical 43-record manifest and incumbent equality except the fields that test already excluded. Count is `len(baseline) + 43 + 3`.
+`npm run build` and `npm run check` passed again after the owner-decision edits. `python3 scripts/test_expansion.py` passed (9 tests). Discovery: 6. Pricing: 4. Skill matching: 10. Search, analytics, and clipboard checks passed.
 
-Local server: `http://127.0.0.1:4173`. Desktop about 1440px wide and mobile about 390px wide. Section pages returned 200, no console errors, no broken images. Detail pages show "Review before installing" for the three repos (5 occurrences each in HTML) and zero occurrences for prompts.chat. prompts.chat HTML contains `$9.99/month` and "not content vetting".
+Local server: `http://127.0.0.1:4173`. Desktop about 1440px wide and mobile about 390px wide. Impeccable and Taste Skill card and detail screenshots were refreshed, as was the Repos section. Impeccable's detail host is impeccable.style. Taste Skill's detail host is github.com, and the built page contains no tasteskill.dev.
 
 ## Rollback
 
@@ -52,9 +58,12 @@ Do not merge this pull request. To drop the change, close the PR or revert the b
 
 ## Owner decisions
 
-- Confirm the label change from "Prompt libraries" to "Prompts" on the existing collection.
-- Confirm Awesome MCP Servers stays out of the agent-skills collection.
-- Confirm catalog URLs: Impeccable and Taste Skill use their sites; GitHub remains an access link. Taste Skill's supplied GitHub URL is `discoveryUrl`.
-- Decide whether the paid Verified Supporter badge and the terms' unpaid admin verified status should be treated as one feature after a later source check.
-- Decide whether `reviewBeforeInstalling` should be added to the public catalog allowlist. It currently drives the HTML badge. The warning is also in the editorial note and workflow limitations, which the public catalog includes.
-- No deploy preview is available until Netlify is linked. Merging to `main` remains Ramon's release approval.
+Applied: Prompts label kept. Impeccable catalog link is only the site. taste-skill catalog link is only the GitHub repository.
+
+Still open:
+
+- Awesome MCP Servers stays out of the agent-skills collection.
+- prompts.chat paid Verified Supporter badge versus the terms' unpaid admin verified status.
+- Whether `reviewBeforeInstalling` should be added to the public catalog allowlist.
+- Impeccable "works with" chips and "Check official plans" still cite the README and LICENSE. Say if those evidence links should also be removed.
+- Merging to `main` remains Ramon's release approval. Netlify was not changed.

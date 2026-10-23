@@ -15,7 +15,7 @@
       "github": "https://github.com/pbakaus/impeccable",
       "slug": "impeccable",
       "outcome": "added",
-      "reason": "Not in the current catalog. Site and repository are the same project. Public Apache-2.0 design skill. Repos and agent-skills. Tagged review before installing.",
+      "reason": "Not in the current catalog. Site and repository are the same project. Public Apache-2.0 design skill. Repos and agent-skills. Tagged review before installing. Owner decision: the only catalog link is https://impeccable.style/. The GitHub access row was removed.",
       "sameProject": true,
       "sameProjectEvidence": "impeccable.style links https://github.com/pbakaus/impeccable. The repository homepage field is https://impeccable.style. Docs and README name Paul Bakaus."
     },
@@ -23,7 +23,7 @@
       "input": "https://github.com/leonxlnx/taste-skill",
       "slug": "taste-skill",
       "outcome": "added",
-      "reason": "Not in the current catalog. Site www.tasteskill.dev and GitHub Leonxlnx/taste-skill are the same project. Public MIT skill. Repos and agent-skills. Tagged review before installing. Catalog URL is the product site; the supplied GitHub URL is discoveryUrl.",
+      "reason": "Not in the current catalog. Public MIT skill. Repos and agent-skills. Tagged review before installing. Owner decision: catalog URL is https://github.com/leonxlnx/taste-skill and the record does not link the product website.",
       "sameProject": true,
       "sameProjectEvidence": "Repository homepage is https://tasteskill.dev, which redirects to https://www.tasteskill.dev/. The site links github.com/Leonxlnx/taste-skill."
     },

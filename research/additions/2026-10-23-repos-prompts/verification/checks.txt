@@ -7,6 +7,9 @@ test_pricing.py: 4 tests OK.
 test_discovery.py: 6 tests OK, including baseline preservation, repos membership, review-before-installing, and prompts.chat $9.99 / not content vetting.
 test_search.mjs, test_analytics.mjs, test_ui_actions.mjs: passed.
 test_expansion.py: 9 tests OK. Historical manifest stays 43. Catalog count is baseline 66 + 43 + 3.
-Local preview: python3 -m http.server 4173 --directory dist. Desktop 1440x1000 and mobile 390x844 screenshots. No console errors. No broken images on the two section pages.
+Owner-decision rebuild: npm run build, npm run check, and python3 scripts/test_expansion.py passed again on 2026-10-23.
+Local preview: python3 -m http.server 4173 --directory dist. Refreshed desktop 1440x1000 and mobile 390x844 screenshots for Repos, Impeccable, and Taste Skill.
+Impeccable detail host shows impeccable.style. How to explore lists Browser and Agent skill, both on that site.
+Taste Skill detail host shows github.com. Built HTML contains no tasteskill.dev.
 Netlify: not linked. No deploy preview. Netlify config was not changed.
 publish_skill.py: not run.

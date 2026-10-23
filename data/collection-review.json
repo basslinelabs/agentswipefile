@@ -42,7 +42,7 @@
   "sectionCoverage":"Section memberships were checked against actual category/index labels in cached vendor sources. Coverage is intentionally conservative; missing labels mean not established. No label was inferred from the vendor's own page layout or price table.",
   "awesome-mcp-servers":"The GitHub README is a categorized list of MCP server repositories. That is a repo index, not an installable skill and not a security review.",
   "impeccable":"impeccable.style and github.com/pbakaus/impeccable are the same project. The repository publishes an installable design skill, so it belongs in both Repos and Agent skills.",
-  "taste-skill":"www.tasteskill.dev and github.com/Leonxlnx/taste-skill are the same project. The repository publishes an installable design skill, so it belongs in both Repos and Agent skills.",
+  "taste-skill":"Catalog URL is https://github.com/leonxlnx/taste-skill. The product website is not a catalog link. The repository publishes an installable design skill, so it belongs in both Repos and Agent skills.",
   "prompts-chat":"Already listed. Kept the prompts-chat slug and moved no duplicate. The existing Prompts collection was labeled Prompt libraries; the label is now Prompts. The paid verified badge is a supporter perk, not a reason to create a second listing."
  }
 }
