@@ -113,14 +113,164 @@
     {
       "path": "guidelines/brand-guide.md",
       "format": "md",
-      "bytes": 3685,
-      "sha256": "7e617fa20b76bec7079eceaed66e937e9d31fd38b97e2fee3e68f31a31539a35"
+      "bytes": 4226,
+      "sha256": "05423abaaa58d67323ec77f8e985eee13b02e6b706711e7c691f6cf1f0d7d69d"
     },
     {
       "path": "guidelines/launch-copy.md",
       "format": "md",
       "bytes": 2715,
       "sha256": "7536c56ebc7f4735540dfb36eeea2e76b9bcb75ead6162b4e95220ec9dcfea7a"
+    },
+    {
+      "path": "icons/android-chrome-192x192.png",
+      "format": "png",
+      "bytes": 4705,
+      "sha256": "2b209f9d8e12eb8d5891d4f80e6ec3a7d288e64071e67bccac59375641aa73f4",
+      "width": 192,
+      "height": 192,
+      "transparent": false
+    },
+    {
+      "path": "icons/android-chrome-512x512.png",
+      "format": "png",
+      "bytes": 17462,
+      "sha256": "fb1dc96813eace4f89d4d991d070017da24fbedbf27b625283b65d9a77467839",
+      "width": 512,
+      "height": 512,
+      "transparent": false
+    },
+    {
+      "path": "icons/app-icon-cobalt-1024.png",
+      "format": "png",
+      "bytes": 54701,
+      "sha256": "f2a492d0c87748dc1b8a332375ed70f6f9e8696584c5a89604923e0ea8226082",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true
+    },
+    {
+      "path": "icons/app-icon-cobalt.svg",
+      "format": "svg",
+      "bytes": 515,
+      "sha256": "04233f2dbca2cbcd1fdae84fbaeacfaa03bd709d49b7948f42303dd1856b3916"
+    },
+    {
+      "path": "icons/app-icon-light-1024.png",
+      "format": "png",
+      "bytes": 54294,
+      "sha256": "3fec81d2ee9e8d0d7e7c3fa235ed0da516f343896e88f321146e5ebe4739507c",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true
+    },
+    {
+      "path": "icons/app-icon-light.svg",
+      "format": "svg",
+      "bytes": 515,
+      "sha256": "a3e5d4c7a14557a291d6bbd1e338710d7279c4ee5dbf9476ff8626cc766ff003"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "format": "png",
+      "bytes": 4352,
+      "sha256": "f47b5df8594ccdf4cdf36f1a53062b64b5799c91845284a6354e8d92bb243dc2",
+      "width": 180,
+      "height": 180,
+      "transparent": false
+    },
+    {
+      "path": "icons/favicon-1024.png",
+      "format": "png",
+      "bytes": 53000,
+      "sha256": "9734c609345503bded4e865f35dc16608209d0e49306a3a6b1b97d1a59a727c3",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true
+    },
+    {
+      "path": "icons/favicon-16x16.png",
+      "format": "png",
+      "bytes": 404,
+      "sha256": "c8f48628a4bf291768f0fe2fb0709ded24fe5cdfca680e6db6b3ea4a0e24b3d0",
+      "width": 16,
+      "height": 16,
+      "transparent": true
+    },
+    {
+      "path": "icons/favicon-32x32.png",
+      "format": "png",
+      "bytes": 803,
+      "sha256": "d0293805ca1d376e05d3ba3a3c8b5d47ba38befe471de6f51cf7b55db9c60e1d",
+      "width": 32,
+      "height": 32,
+      "transparent": true
+    },
+    {
+      "path": "icons/favicon-48x48.png",
+      "format": "png",
+      "bytes": 1237,
+      "sha256": "3f46397c5fd0c4982790903329c9d6da70e9979b6938254b146eca5af544f2f2",
+      "width": 48,
+      "height": 48,
+      "transparent": true
+    },
+    {
+      "path": "icons/favicon.ico",
+      "format": "ico",
+      "bytes": 4476,
+      "sha256": "97e529d78c158b6019b9fcacc9ae1b68d59d1ca06fb7d290a9d678b383ef7cf2"
+    },
+    {
+      "path": "icons/favicon.svg",
+      "format": "svg",
+      "bytes": 514,
+      "sha256": "d44c4d5a9ab04bfebc1552a3bea1b07e429d7696ac21a825cacba4f9b0c768fb"
+    },
+    {
+      "path": "icons/icon-preview.png",
+      "format": "png",
+      "bytes": 305535,
+      "sha256": "c3579770a75c8a0b426e9c47614fe237e6824f1c8911ebd52ff2d36bd74b5bc9",
+      "width": 1600,
+      "height": 1150,
+      "transparent": false
+    },
+    {
+      "path": "icons/logo-icon-1024.png",
+      "format": "png",
+      "bytes": 33775,
+      "sha256": "7ecaea979333e3478048abcd026a7d8edeb0c4c2840cac11d12a8df18b54873f",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true
+    },
+    {
+      "path": "icons/logo-icon-white-1024.png",
+      "format": "png",
+      "bytes": 32971,
+      "sha256": "59495bdb2d78ed66fc59b69cd03091e2bef2598e8e1b346c493b42e18f209f2b",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true
+    },
+    {
+      "path": "icons/logo-icon-white.svg",
+      "format": "svg",
+      "bytes": 462,
+      "sha256": "b880dfdf5e95746da068ea4ce553db552f91537f2d1b80be64d4fa6c7331dc21"
+    },
+    {
+      "path": "icons/logo-icon.svg",
+      "format": "svg",
+      "bytes": 462,
+      "sha256": "d94ba06824421c523541dd09540976c48152cdd23f1ea5bcc39b9356a632a57e"
+    },
+    {
+      "path": "icons/site.webmanifest",
+      "format": "webmanifest",
+      "bytes": 391,
+      "sha256": "c98160485ab65c5a0082602d7e0d043533dfc2e2cc930dd0852a0f0d6a7abb6b"
     },
     {
       "path": "index.html",

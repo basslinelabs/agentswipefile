@@ -21,6 +21,10 @@ for page in pages:
     canonical=soup.select_one('link[rel="canonical"]')
     check(bool(canonical),'missing canonical')
     if canonical:canonicals.append(canonical['href'])
+    check(bool(soup.select_one('link[rel=icon][href="/favicon.svg"]')),'missing SVG favicon')
+    check(bool(soup.select_one('link[rel=icon][href="/favicon.ico"]')),'missing ICO fallback')
+    check(bool(soup.select_one('link[rel=apple-touch-icon][href="/apple-touch-icon.png"]')),'missing Apple touch icon')
+    check(bool(soup.select_one('link[rel=manifest][href="/site.webmanifest"]')),'missing web manifest')
     for script in soup.select('script[type="application/ld+json"]'):
         try:json.loads(script.string)
         except Exception:check(False,'invalid JSON-LD')
@@ -71,3 +75,17 @@ if failures:
     print('\n'.join(failures))
     raise SystemExit(f'{len(failures)} release checks failed')
 print(json.dumps({'htmlPages':len(pages),'resources':len(resources),'markdownPages':len(list((DIST/'resources').glob('*.md'))),'forms':sum('data-netlify="true"' in p.read_text() for p in pages),'internalLinks':'passed','schema':'valid JSON-LD','outboundAttribution':'passed','privateDataBoundary':'passed'},indent=2))
+
+# Keep the built browser identity aligned with the reviewed package masters.
+from PIL import Image
+for name in ['favicon.svg','favicon.ico','apple-touch-icon.png','site.webmanifest']:
+    assert (DIST/name).read_bytes()==(ROOT/'branding/brand-kit/icons'/name).read_bytes(),name
+with Image.open(DIST/'favicon.ico') as image:
+    assert image.ico.sizes()=={(16,16),(32,32),(48,48)}
+with Image.open(DIST/'apple-touch-icon.png') as image:
+    assert image.size==(180,180)
+manifest=json.loads((DIST/'site.webmanifest').read_text())
+for entry in manifest['icons']:
+    with Image.open(DIST/entry['src'].lstrip('/')) as image:
+        assert 'x'.join(map(str,image.size))==entry['sizes']
+print('Favicon declarations, packaged identity bytes, ICO sizes and app manifest passed.')

@@ -45,7 +45,7 @@ with ThreadPoolExecutor(max_workers=6) as pool:routes=list(pool.map(verify_html,
 endpoints=['/catalog.json','/resources/mobbin.md','/llms.txt','/robots.txt','/sitemap.xml','/downloads/agentswipefile-skill.zip','/skills/agentswipefile/SKILL.md','/favicon.svg','/images/publisher-mark-512.png','/downloads/agentswipefile-brand-kit.zip','/brand-assets/brand.json','/images/brand-banner-transparent-v1.webp','/images/beige-fine-grain-v2.webp','/images/social-masthead-v1.png','/assets/site.css','/assets/site.js']
 endpoints+=['/'+file.relative_to(artifact).as_posix() for file in sorted((artifact/'images/responsive').glob('*.webp'))]
 endpoints+=['/'+file.relative_to(artifact).as_posix() for file in sorted((artifact/'fonts').glob('*.woff2'))]
-endpoints+=['/sitemap.xml.gz']
+endpoints+=['/sitemap.xml.gz','/favicon.ico','/favicon-16x16.png','/favicon-32x32.png','/favicon-48x48.png','/apple-touch-icon.png','/android-chrome-192x192.png','/android-chrome-512x512.png','/site.webmanifest','/brand-assets/icons/logo-icon.svg','/brand-assets/icons/app-icon-cobalt.svg']
 endpoints+=['/assets/search.js','/site-analytics.js']
 def verify_asset(path):
  raw,mime=fetch(path)
