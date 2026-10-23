@@ -22,7 +22,7 @@ Examples:
 
 ## Public entry points
 
-Browse ten asset types and nine focused collections, including landing pages, website sections, product UI, design systems, brand identity, motion, design context, agent skills and prompts. Resources can belong to several evidenced collections. The Python helper combines these with documented integrations, section coverage and pricing requirements. Legacy subcategory filters remain supported:
+Browse ten asset types and the focused collections, including landing pages, website sections, product UI, design systems, brand identity, motion, design context, agent skills, repos and prompts. Resources can belong to several evidenced collections. The Python helper combines these with documented integrations, section coverage and pricing requirements. Legacy subcategory filters remain supported:
 
 ```bash
 python3 skills/agentswipefile/scripts/find_resources.py --asset apps --subcategory product-flows --requires mcp

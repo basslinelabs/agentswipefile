@@ -12,7 +12,7 @@ class ExpansionTests(unittest.TestCase):
   for old in BASE:self.assertEqual(old,{k:v for k,v in BY[old['slug']].items() if k not in ['subcategories','collections','sectionTypes']})
  def test_all_candidates_have_evidence_and_local_media(self):
   manifest=json.loads((ROOT/'research/catalog-expansion-43/manifest.json').read_text())
-  self.assertEqual(len(manifest),43);self.assertEqual(len(RES),109)
+  self.assertEqual(len(manifest),43);self.assertEqual(len(RES),len(BASE)+43+3)
   for e in manifest:
    r=BY[e['slug']]
    self.assertEqual(e['home']['status'],200)

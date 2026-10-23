@@ -1,0 +1,113 @@
+{
+  "retrievedAt": "2026-10-23",
+  "method": "GitHub REST API unauthenticated, direct HTTP of public pages, and browser screenshots. No paid APIs, sign-ups, or logins. Candidate repositories and skills were not installed or executed.",
+  "claims": [
+    {
+      "id": "awesome-identity",
+      "slug": "awesome-mcp-servers",
+      "claim": "Public repository punkpeye/awesome-mcp-servers, description A collection of MCP servers, homepage https://glama.ai/mcp/servers, 96792 stars, license MIT, owner punkpeye, pushed 2026-10-23T18:40:32Z.",
+      "source": "sources/source-001.json"
+    },
+    {
+      "id": "awesome-commit",
+      "slug": "awesome-mcp-servers",
+      "claim": "Latest commit 18af7132fc1b at 2026-10-23T18:40:31Z. GitHub author login punkpeye. Git author Frank Fiegel <frank@glama.ai>. Message merges PR 14253.",
+      "source": "sources/awesome-mcp-commits.json"
+    },
+    {
+      "id": "awesome-license",
+      "slug": "awesome-mcp-servers",
+      "claim": "MIT license. Copyright 2024 Frank Fiegel (frank@glama.ai).",
+      "source": "sources/awesome-license.txt"
+    },
+    {
+      "id": "awesome-readme",
+      "slug": "awesome-mcp-servers",
+      "claim": "README introduces a curated list of MCP servers. Saved excerpt is the first 80KB and is not a full inventory. It includes a category index and the start of Aggregators, plus a Glama directory note and an advertisement.",
+      "source": "sources/awesome-mcp-readme-head.md",
+      "status": "partial"
+    },
+    {
+      "id": "impeccable-same",
+      "slug": "impeccable",
+      "claim": "Site title Impeccable: The missing design vocabulary for agents. Repository homepage is https://impeccable.style. Stars 85415. License Apache-2.0. Owner pbakaus. Pushed 2026-10-23T18:42:23Z.",
+      "source": "sources/impeccable-repo.json"
+    },
+    {
+      "id": "impeccable-commit",
+      "slug": "impeccable",
+      "claim": "Latest commit 6ba3f6a30830 at 2026-10-23T18:42:22Z by github-actions[bot]: Sync generated provider output.",
+      "source": "sources/impeccable-commits.json"
+    },
+    {
+      "id": "impeccable-install",
+      "slug": "impeccable",
+      "claim": "README and FAQ document npx impeccable install and name supported coding tools. FAQ requires Node.js 18.19 or later. No subscription price was found on the homepage, docs, or FAQ. Installer was not run.",
+      "source": "sources/impeccable-readme.md"
+    },
+    {
+      "id": "taste-same",
+      "slug": "taste-skill",
+      "claim": "Repository Leonxlnx/taste-skill, homepage https://tasteskill.dev, 101548 stars, MIT, owner Leonxlnx, pushed 2026-10-20T22:04:30Z. Site is Taste Skill.",
+      "source": "sources/taste-repo.json"
+    },
+    {
+      "id": "taste-commit",
+      "slug": "taste-skill",
+      "claim": "Latest commit 6010f91a9935 at 2026-10-20T18:38:06Z. GitHub author Leonxlnx. Git author Leon Lin. License copyright 2026 Leonxlnx.",
+      "source": "sources/taste-commits.json"
+    },
+    {
+      "id": "taste-skills-dir",
+      "slug": "taste-skill",
+      "claim": "GitHub contents API for /skills returned only taste-skill. README says one skill remains, design-taste-frontend, and others moved. The website still links additional skill paths. Those extra paths were not confirmed.",
+      "source": "sources/taste-skills-api.json",
+      "status": "needs_review"
+    },
+    {
+      "id": "prompts-existing",
+      "slug": "prompts-chat",
+      "claim": "Current catalog already had slug prompts-chat, url https://prompts.chat/, collection prompts. Live catalog.json resourceCount was 109 before this change.",
+      "source": "baseline/resources.json"
+    },
+    {
+      "id": "prompts-repo",
+      "slug": "prompts-chat",
+      "claim": "GitHub f/prompts.chat description begins f.k.a. Awesome ChatGPT Prompts. Homepage https://prompts.chat. Stars 174209. License API NOASSERTION. Owner f. Pushed 2026-10-23T03:17:31Z.",
+      "source": "sources/prompts-repo.json"
+    },
+    {
+      "id": "prompts-license",
+      "slug": "prompts-chat",
+      "claim": "LICENSE-MIT copyright 2022-present Fatih Kadir Akin and contributors. LICENSE-CC0 is CC0 1.0. README assigns code and site-authored content to MIT and prompt data to CC0. GitHub NOASSERTION matches the dual license.",
+      "source": "sources/prompts-license-mit.txt"
+    },
+    {
+      "id": "prompts-commit",
+      "slug": "prompts-chat",
+      "claim": "Latest commit dbb20df3b58a at 2026-10-23T03:17:24Z by thanos0000-star: Add prompt: Universal LLM Operating Guidelines.",
+      "source": "sources/prompts-commits.json"
+    },
+    {
+      "id": "prompts-api",
+      "slug": "prompts-chat",
+      "claim": "Docs at https://prompts.chat/docs/api describe an MCP-first API, POST https://prompts.chat/api/mcp, and say the API is public and free to use. An API key is required to save prompts or include private prompts. Endpoint was not called.",
+      "source": "sources/prompts-docs-api-text.txt",
+      "connectionTested": false
+    },
+    {
+      "id": "prompts-badge",
+      "slug": "prompts-chat",
+      "claim": "Embedded interface copy on the terms and support pages: verifiedTitle Verified Supporter, verifiedBadgePrice $$9.99/month, and Subscribe for $9.99/month to keep the community running, get a verified badge, and see your name on the wall. Cancel anytime. Adjacent copy says premium features are coming soon. Visible terms prose separately says verification is administrator discretion for quality contributors, with no strict criteria and no price. The two were not reconciled. Checkout was not completed. Currency code is not stated.",
+      "source": "sources/prompts-terms.html",
+      "status": "needs_review"
+    },
+    {
+      "id": "prompts-sponsors",
+      "slug": "prompts-chat",
+      "claim": "Public GitHub Sponsors profile for f shows sponsorship amounts, including an $800/month tier, that are not the $9.99 badge. A sponsors checkout URL redirected to login and was not completed.",
+      "source": "sources/github-sponsors-f.html",
+      "status": "not_established"
+    }
+  ]
+}

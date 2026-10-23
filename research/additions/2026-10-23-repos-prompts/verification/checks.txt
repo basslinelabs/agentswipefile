@@ -1,0 +1,12 @@
+npm run build: Built 146 indexable HTML pages, 112 Markdown resources.
+npm run check: passed.
+check_site.py: 148 html pages, 112 resources, 112 markdown, internal links, schema, outbound attribution, private data boundary passed.
+check_schema.py: 10 collections in nav, 112 catalog records, sitemap matches.
+test_skill_matching.py: 10 tests OK.
+test_pricing.py: 4 tests OK.
+test_discovery.py: 6 tests OK, including baseline preservation, repos membership, review-before-installing, and prompts.chat $9.99 / not content vetting.
+test_search.mjs, test_analytics.mjs, test_ui_actions.mjs: passed.
+test_expansion.py: 9 tests OK. Historical manifest stays 43. Catalog count is baseline 66 + 43 + 3.
+Local preview: python3 -m http.server 4173 --directory dist. Desktop 1440x1000 and mobile 390x844 screenshots. No console errors. No broken images on the two section pages.
+Netlify: not linked. No deploy preview. Netlify config was not changed.
+publish_skill.py: not run.

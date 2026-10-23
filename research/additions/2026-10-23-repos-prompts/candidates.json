@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-10-23",
+  "baselineCount": 109,
+  "resultingCount": 112,
+  "items": [
+    {
+      "input": "https://github.com/punkpeye/awesome-mcp-servers",
+      "slug": "awesome-mcp-servers",
+      "outcome": "added",
+      "reason": "Not in the current catalog. Public MIT-licensed README that is primarily a categorized list of MCP server repositories. Placed in the new Repos collection and tagged review before installing. Not added to the agent-skills collection: that collection is for installable skills or a skill directory, and this is a generic server list. Subcategory agent-skills is the existing topic for tool directories.",
+      "sameProject": null
+    },
+    {
+      "input": "https://impeccable.style/",
+      "github": "https://github.com/pbakaus/impeccable",
+      "slug": "impeccable",
+      "outcome": "added",
+      "reason": "Not in the current catalog. Site and repository are the same project. Public Apache-2.0 design skill. Repos and agent-skills. Tagged review before installing.",
+      "sameProject": true,
+      "sameProjectEvidence": "impeccable.style links https://github.com/pbakaus/impeccable. The repository homepage field is https://impeccable.style. Docs and README name Paul Bakaus."
+    },
+    {
+      "input": "https://github.com/leonxlnx/taste-skill",
+      "slug": "taste-skill",
+      "outcome": "added",
+      "reason": "Not in the current catalog. Site www.tasteskill.dev and GitHub Leonxlnx/taste-skill are the same project. Public MIT skill. Repos and agent-skills. Tagged review before installing. Catalog URL is the product site; the supplied GitHub URL is discoveryUrl.",
+      "sameProject": true,
+      "sameProjectEvidence": "Repository homepage is https://tasteskill.dev, which redirects to https://www.tasteskill.dev/. The site links github.com/Leonxlnx/taste-skill."
+    },
+    {
+      "input": "https://prompts.chat/",
+      "github": "https://github.com/f/prompts.chat",
+      "slug": "prompts-chat",
+      "outcome": "updated",
+      "reason": "Already present as slug prompts-chat at https://prompts.chat/, in collection prompts, immediately after skills-sh. Former name Awesome ChatGPT Prompts is in the GitHub description and on the homepage. Record updated in place. Collection label changed from Prompt libraries to Prompts so the section name matches the request. No second record. Not tagged review before installing.",
+      "sameProject": true
+    }
+  ],
+  "rejected": [],
+  "deferred": [],
+  "duplicatesCreated": 0,
+  "notAddedFromLeads": "Scout CSVs and video notes named other repositories. They were not added. This run is limited to the four approved inputs."
+}

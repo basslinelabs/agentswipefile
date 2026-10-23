@@ -1,0 +1,47 @@
+{
+  "catalog": "data/resources.json",
+  "before": 109,
+  "after": 112,
+  "order": "Incumbent slug order preserved. prompts-chat stays in its existing position. awesome-mcp-servers, impeccable, and taste-skill are appended. Featured records were not reordered.",
+  "intentionalUpdates": [
+    {
+      "slug": "prompts-chat",
+      "fields": [
+        "description",
+        "editorialNote",
+        "checkedAt",
+        "sourceStatus",
+        "image",
+        "icon",
+        "workflow",
+        "access",
+        "agentPrompt",
+        "bestFor"
+      ],
+      "preserved": [
+        "slug",
+        "url",
+        "featured",
+        "collections",
+        "discoveryUrl"
+      ],
+      "reason": "Fresh official evidence for the dual license, free public MCP/API, and the $9.99/month Verified Supporter badge."
+    }
+  ],
+  "taxonomy": [
+    {
+      "file": "data/collections.json",
+      "change": "Added collection repos in the agents group, before prompts. Relabeled prompts from Prompt libraries to Prompts. Prompt definition and guidance otherwise unchanged."
+    },
+    {
+      "file": "data/collection-review.json",
+      "change": "Added repos membership and decision notes for the four slugs. Existing prompts membership unchanged."
+    }
+  ],
+  "notUpdated": [
+    "data/editorial.json is a historical compiler input and does not round-trip through json.dumps.",
+    "data/workflow-review.json feeds the old fixed-batch compilers and was left unchanged.",
+    "data/subcategories.json and data/section-types.json were unchanged.",
+    "Netlify config was not changed."
+  ]
+}

@@ -592,5 +592,45 @@
     "width": 80,
     "height": 80,
     "sha256": "fdf090c0efa14bd5ce59789e8cf09be34b0e5cff83ae28cbd61dcbd9be54f617"
+  },
+  "awesome-mcp-servers": {
+    "icon": "/icons/awesome-mcp-servers-a48075e240.webp",
+    "sourceUrl": "https://avatars.githubusercontent.com/u/108313943?v=4",
+    "sourcePage": "https://github.com/punkpeye/awesome-mcp-servers",
+    "checkedAt": "2026-10-23T19:04:22Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "a48075e240d059c7339d5a6957f8bbfef80f860c6da244018e61c1cb475d21e8",
+    "note": "Repository root has no logo file. Icon is the GitHub owner avatar shown beside the repository, not a separate product mark."
+  },
+  "impeccable": {
+    "icon": "/icons/impeccable-03d6a52529.webp",
+    "sourceUrl": "https://impeccable.style/apple-touch-icon.png",
+    "sourcePage": "https://impeccable.style/",
+    "checkedAt": "2026-10-23T19:04:22Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "03d6a52529d8eea1f196ad1d877efc6e9be726ee756f1115aa9d88012dfb93b3",
+    "note": "Official apple-touch icon from impeccable.style."
+  },
+  "taste-skill": {
+    "icon": "/icons/taste-skill-a8d70d9988.webp",
+    "sourceUrl": "https://www.tasteskill.dev/apple-touch-icon.webp",
+    "sourcePage": "https://www.tasteskill.dev/",
+    "checkedAt": "2026-10-23T19:04:22Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "a8d70d9988a8cd5e08c1ba7baef01cc3ac5b405ef0b68c7a605f18cdc1d79485",
+    "note": "Official apple-touch icon from www.tasteskill.dev."
+  },
+  "prompts-chat": {
+    "icon": "/icons/prompts-chat-8291a89aca.webp",
+    "sourceUrl": "https://prompts.chat/favicon/apple-touch-icon.png",
+    "sourcePage": "https://prompts.chat/",
+    "checkedAt": "2026-10-23T19:04:22Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "8291a89aca3610a21046f693bfd1bae19d5a4c246868ad4a39a4bbdaae764474",
+    "note": "Official apple-touch icon from prompts.chat."
   }
 }
