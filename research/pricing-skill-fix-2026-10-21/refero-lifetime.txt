@@ -1,0 +1,728 @@
+- link "Refero":
+  - /url: /
+- link "New research":
+  - /url: /
+  - button "New research":
+    - generic: New research
+- list:
+  - link "Web apps":
+    - /url: /search
+    - generic: Web apps
+  - link "iOS apps":
+    - /url: /apps/search
+    - generic: iOS apps
+  - link "Styles Beta":
+    - /url: https://styles.refero.design/
+    - generic: Styles
+    - generic: Beta
+- list:
+  - link "Pricing":
+    - /url: /pricing
+    - text: Pricing
+  - link "Connect MCP":
+    - /url: /mcp
+    - text: Connect MCP
+  - link "Figma Plugin":
+    - /url: https://www.figma.com/community/plugin/1583968086662940972
+    - text: Figma Plugin
+  - link "Log In/Sign Up":
+    - /url: /auth
+    - text: Log In/Sign Up
+- generic: AI chat interface
+- textbox
+- generic: Research mode
+- generic: Web apps
+- generic: iOS apps
+- heading "Pricing" [level=1]
+- generic: Monthly
+- generic: Annual
+- generic: Lifetime
+- generic: Explore a preview of the Refero library before upgrading.
+- generic: 0/month
+- generic: Free to use
+- button "Start with Free":
+  - generic: Start with Free
+- strong: "Limited library:"
+- text: Access to only ~3% of the full collection.
+- strong: "Basic search:"
+- text: Search by tag or company.
+- generic: Enjoy all the features and our library for Web & iOS.
+- generic: $250
+- generic: One-time payment, no recurring renewal
+- button "Choose Pro":
+  - generic: Choose Pro
+- strong: "Web & iOS designs:"
+- text: 145,000+ screens from the best products
+- strong: "User Flows:"
+- text: From signup to cancellation, step by step
+- strong: "New screens weekly:"
+- text: Updated 6 days ago
+- strong: "Figma plugin:"
+- text: All references directly inside Figma
+- strong: "Refero MCP:"
+- text: Live access to Refero styles, screens, and flows
+- strong: "Refero Skill:"
+- text: The design process that guides your agent
+- region "More Refero plans and access options":
+  - article:
+    - heading "Student discount" [level=2]
+    - paragraph: Students get 40% off monthly and annual Refero Pro.
+    - link "Apply":
+      - /url: https://forms.gle/7b3aACXDeD9uEpFw6
+      - generic: Apply
+  - article:
+    - heading "Enterprise" [level=2]
+    - paragraph: Custom terms, volume seats, SSO, and procurement support.
+    - link "Contact sales":
+      - /url: mailto:mike@refero.design?subject=Refero%20Enterprise
+      - generic: Contact sales
+  - article:
+    - heading "Integrate Refero" [level=2]
+    - paragraph: Use Refero as your product’s design knowledge layer via MCP or API.
+    - link "Learn more":
+      - /url: https://doc.refero.design/mcp/business
+      - generic: Learn more
+- generic: Trusted by amazing people at companies like
+- list:
+  - img "Atlassian"
+  - img "Big Cartel"
+  - img "Disney"
+  - img "Monday.com"
+  - img "Plaid"
+  - img "Twilio"
+- link "Refero - Explore real-world designs from the best products | Product Hunt":
+  - /url: https://www.producthunt.com/products/refero/reviews?utm_source=badge-product_rating&utm_medium=badge&utm_souce=badge-refero
+  - img "Refero - Explore real-world designs from the best products | Product Hunt"
+- heading "Discover proven designs from industry leaders" [level=2]
+- generic: Get inspired by designs that have been tested and proven effective in real-life products.
+- img "Refero sites"
+- generic: 400+ best-in-class web and iOS products
+- generic: High quality Web & iOS references
+- generic: Quit the endless search and focus on what you love — designing!
+- img "iOS references"
+- generic: Powerful search functionality
+- generic: Pinpoint the perfect design references in seconds.
+- img "Powerful search"
+- text: Expertly curated,
+- text: AI-enhanced
+- generic: Expert curators and cutting-edge AI algorithms work together to deliver a consistently detailed and reliable design library.
+- img "AI-enhanced"
+- heading "145,000+ screens library to overcome any design hurdle" [level=2]
+- link "Notifications & Toast":
+  - /url: /search?page_elements[id][]=83
+  - text: Notifications & Toast
+- link "Achievements & Awards":
+  - /url: /search?design_patterns[id][]=146
+  - text: Achievements & Awards
+- link "Switch & Toggle":
+  - /url: /search?page_elements[id][]=63
+  - text: Switch & Toggle
+- link "Members":
+  - /url: /search?design_patterns[id][]=244
+  - text: Members
+- link "Terms & Conditions":
+  - /url: /search?page_types[id][]=42
+  - text: Terms & Conditions
+- link "Photo":
+  - /url: /search?page_elements[id][]=93
+  - text: Photo
+- link "Widget":
+  - /url: /search?page_types[id][]=17
+  - text: Widget
+- link "Discover":
+  - /url: /search?page_types[id][]=25
+  - text: Discover
+- link "Dark Mode":
+  - /url: /search?design_patterns[id][]=120
+  - text: Dark Mode
+- link "Playlist":
+  - /url: /search?design_patterns[id][]=242
+  - text: Playlist
+- link "Popover":
+  - /url: /search?page_elements[id][]=119
+  - text: Popover
+- link "Booking":
+  - /url: /search?design_patterns[id][]=139
+  - text: Booking
+- link "Footer":
+  - /url: /search?page_elements[id][]=92
+  - text: Footer
+- link "Page Control & Pagination":
+  - /url: /search?page_elements[id][]=65
+  - text: Page Control & Pagination
+- link "Badge":
+  - /url: /search?page_elements[id][]=74
+  - text: Badge
+- link "Content Management Page":
+  - /url: /search?page_types[id][]=8
+  - text: Content Management Page
+- link "Carts & Bags":
+  - /url: /search?page_types[id][]=10
+  - text: Carts & Bags
+- link "Chat Bot":
+  - /url: /search?design_patterns[id][]=208
+  - text: Chat Bot
+- link "Wallet & Balance":
+  - /url: /search?page_types[id][]=11
+  - text: Wallet & Balance
+- link "Groups & Community":
+  - /url: /search?design_patterns[id][]=189
+  - text: Groups & Community
+- link "Permission":
+  - /url: /search?design_patterns[id][]=114
+  - text: Permission
+- link "Stats":
+  - /url: /search?design_patterns[id][]=163
+  - text: Stats
+- link "Search Field":
+  - /url: /search?page_elements[id][]=88
+  - text: Search Field
+- link "Files":
+  - /url: /search?design_patterns[id][]=152
+  - text: Files
+- link "3d Illustration":
+  - /url: /search?page_elements[id][]=96
+  - text: 3d Illustration
+- link "Billing & Plans":
+  - /url: /search?design_patterns[id][]=213
+  - text: Billing & Plans
+- link "Code Snippet":
+  - /url: /search?page_elements[id][]=111
+  - text: Code Snippet
+- link "Kanban Board":
+  - /url: /search?design_patterns[id][]=237
+  - text: Kanban Board
+- link "Mini Game":
+  - /url: /search?design_patterns[id][]=204
+  - text: Mini Game
+- link "Step Indicator":
+  - /url: /search?page_elements[id][]=75
+  - text: Step Indicator
+- link "Share":
+  - /url: /search?design_patterns[id][]=190
+  - text: Share
+- link "Accordion & Collapse":
+  - /url: /search?page_elements[id][]=53
+  - text: Accordion & Collapse
+- link "Bottom Sheet (Expanded)":
+  - /url: /search?page_elements[id][]=121
+  - text: Bottom Sheet (Expanded)
+- link "AI Assistant":
+  - /url: /search?design_patterns[id][]=240
+  - text: AI Assistant
+- link "Money Transfer":
+  - /url: /search?design_patterns[id][]=201
+  - text: Money Transfer
+- link "Breadcrumb":
+  - /url: /search?page_elements[id][]=78
+  - text: Breadcrumb
+- link "FAQ":
+  - /url: /search?design_patterns[id][]=125
+  - text: FAQ
+- link "Nodes":
+  - /url: /search?page_elements[id][]=110
+  - text: Nodes
+- link "Whiteboard":
+  - /url: /search?page_types[id][]=30
+  - text: Whiteboard
+- link "Dropdown Menu":
+  - /url: /search?page_elements[id][]=109
+  - text: Dropdown Menu
+- link "Dialog & Modal Window":
+  - /url: /search?page_elements[id][]=81
+  - text: Dialog & Modal Window
+- link "Loading & Connecting":
+  - /url: /search?design_patterns[id][]=113
+  - text: Loading & Connecting
+- link "Checklist & To Do":
+  - /url: /search?design_patterns[id][]=193
+  - text: Checklist & To Do
+- link "Mega Menu":
+  - /url: /search?page_elements[id][]=118
+  - text: Mega Menu
+- link "Pull to Action":
+  - /url: /search?design_patterns[id][]=235
+  - text: Pull to Action
+- link "Bounding Box":
+  - /url: /search?page_elements[id][]=128
+  - text: Bounding Box
+- link "Tutorial & Education":
+  - /url: /search?design_patterns[id][]=218
+  - text: Tutorial & Education
+- link "Chat & Messages":
+  - /url: /search?design_patterns[id][]=144
+  - text: Chat & Messages
+- link "Ads & Promo Offer":
+  - /url: /search?design_patterns[id][]=174
+  - text: Ads & Promo Offer
+- link "Testimonials":
+  - /url: /search?design_patterns[id][]=153
+  - text: Testimonials
+- link "Gradient":
+  - /url: /search?page_elements[id][]=102
+  - text: Gradient
+- link "Button":
+  - /url: /search?page_elements[id][]=58
+  - text: Button
+- link "Thumbnail":
+  - /url: /search?page_elements[id][]=99
+  - text: Thumbnail
+- link "Launch Screen":
+  - /url: /search?page_types[id][]=3
+  - text: Launch Screen
+- link "Tags & Chips":
+  - /url: /search?page_elements[id][]=73
+  - text: Tags & Chips
+- link "Size Guide":
+  - /url: /search?design_patterns[id][]=219
+  - text: Size Guide
+- link "Select":
+  - /url: /search?design_patterns[id][]=199
+  - text: Select
+- link "Color Picker":
+  - /url: /search?page_elements[id][]=71
+  - text: Color Picker
+- link "Trash & Archive":
+  - /url: /search?design_patterns[id][]=207
+  - text: Trash & Archive
+- link "Timer & Clock":
+  - /url: /search?design_patterns[id][]=172
+  - text: Timer & Clock
+- link "Skeleton":
+  - /url: /search?page_elements[id][]=72
+  - text: Skeleton
+- link "Product Features":
+  - /url: /search?design_patterns[id][]=209
+  - text: Product Features
+- link "Action Sheet":
+  - /url: /search?page_elements[id][]=84
+  - text: Action Sheet
+- link "Product Page & Landing":
+  - /url: /search?page_types[id][]=44
+  - text: Product Page & Landing
+- link "Filter & Sorting":
+  - /url: /search?design_patterns[id][]=111
+  - text: Filter & Sorting
+- link "Floating Button":
+  - /url: /search?page_elements[id][]=59
+  - text: Floating Button
+- link "Avatar":
+  - /url: /search?page_elements[id][]=100
+  - text: Avatar
+- link "Edit":
+  - /url: /search?design_patterns[id][]=110
+  - text: Edit
+- link "iOS Alert":
+  - /url: /search?page_elements[id][]=123
+  - text: iOS Alert
+- link "Text Editing":
+  - /url: /search?design_patterns[id][]=171
+  - text: Text Editing
+- link "Payment Method":
+  - /url: /search?design_patterns[id][]=137
+  - text: Payment Method
+- link "Account Setup":
+  - /url: /search?page_types[id][]=24
+  - text: Account Setup
+- link "QR Code":
+  - /url: /search?page_elements[id][]=112
+  - text: QR Code
+- link "Edit Menu":
+  - /url: /search?page_elements[id][]=130
+  - text: Edit Menu
+- link "Checkbox & Radio":
+  - /url: /search?page_elements[id][]=62
+  - text: Checkbox & Radio
+- link "Integration Page":
+  - /url: /search?page_types[id][]=40
+  - text: Integration Page
+- link "Augmented Reality":
+  - /url: /search?design_patterns[id][]=226
+  - text: Augmented Reality
+- link "Onscreen Keyboard":
+  - /url: /search?page_elements[id][]=117
+  - text: Onscreen Keyboard
+- link "News Feed":
+  - /url: /search?design_patterns[id][]=224
+  - text: News Feed
+- link "Delete Account":
+  - /url: /search?page_types[id][]=49
+  - text: Delete Account
+- link "Overlay Window":
+  - /url: /search?page_elements[id][]=80
+  - text: Overlay Window
+- link "Task Management":
+  - /url: /search?page_types[id][]=29
+  - text: Task Management
+- link "Camera & Scanner":
+  - /url: /search?design_patterns[id][]=167
+  - text: Camera & Scanner
+- link "List":
+  - /url: /search?page_elements[id][]=57
+  - text: List
+- link "Templates":
+  - /url: /search?design_patterns[id][]=211
+  - text: Templates
+- link "Quiz & Poll":
+  - /url: /search?page_types[id][]=31
+  - text: Quiz & Poll
+- link "Map":
+  - /url: /search?page_elements[id][]=50
+  - text: Map
+- link "Tabbar":
+  - /url: /search?page_elements[id][]=126
+  - text: Tabbar
+- link "Currency":
+  - /url: /search?page_elements[id][]=125
+  - text: Currency
+- link "Comments":
+  - /url: /search?design_patterns[id][]=147
+  - text: Comments
+- link "Line & Bar Chart":
+  - /url: /search?page_elements[id][]=52
+  - text: Line & Bar Chart
+- link "Profile & Account":
+  - /url: /search?page_types[id][]=15
+  - text: Profile & Account
+- link "Tree View":
+  - /url: /search?page_elements[id][]=113
+  - text: Tree View
+- link "Confirmation":
+  - /url: /search?design_patterns[id][]=115
+  - text: Confirmation
+- link "Tooltip":
+  - /url: /search?page_elements[id][]=82
+  - text: Tooltip
+- link "Newsroom & Updates":
+  - /url: /search?page_types[id][]=37
+  - text: Newsroom & Updates
+- link "Home Page":
+  - /url: /search?page_types[id][]=45
+  - text: Home Page
+- link "Carousel":
+  - /url: /search?page_elements[id][]=56
+  - text: Carousel
+- link "Swipe Actions":
+  - /url: /search?design_patterns[id][]=238
+  - text: Swipe Actions
+- link "Calendar":
+  - /url: /search?design_patterns[id][]=170
+  - text: Calendar
+- link "Shopping":
+  - /url: /search?design_patterns[id][]=141
+  - text: Shopping
+- link "Side Sheet":
+  - /url: /search?page_elements[id][]=120
+  - text: Side Sheet
+- link "Design Editing":
+  - /url: /search?design_patterns[id][]=184
+  - text: Design Editing
+- link "Responsibility Page":
+  - /url: /search?page_types[id][]=38
+  - text: Responsibility Page
+- link "Save":
+  - /url: /search?design_patterns[id][]=234
+  - text: Save
+- link "Ban & Block":
+  - /url: /search?design_patterns[id][]=187
+  - text: Ban & Block
+- link "Media Kit":
+  - /url: /search?page_types[id][]=36
+  - text: Media Kit
+- link "About":
+  - /url: /search?page_types[id][]=33
+  - text: About
+- link "Drag & Drop":
+  - /url: /search?design_patterns[id][]=232
+  - text: Drag & Drop
+- link "Slider":
+  - /url: /search?page_elements[id][]=64
+  - text: Slider
+- link "Browser":
+  - /url: /search?design_patterns[id][]=230
+  - text: Browser
+- link "Cancel Subscription":
+  - /url: /search?page_types[id][]=48
+  - text: Cancel Subscription
+- link "Catalog Page":
+  - /url: /search?page_types[id][]=5
+  - text: Catalog Page
+- link "Trial & Freemium":
+  - /url: /search?design_patterns[id][]=212
+  - text: Trial & Freemium
+- link "Food & Recipe":
+  - /url: /search?design_patterns[id][]=196
+  - text: Food & Recipe
+- link "User Menu":
+  - /url: /search?design_patterns[id][]=247
+  - text: User Menu
+- link "Sidebar & Drawer":
+  - /url: /search?page_elements[id][]=90
+  - text: Sidebar & Drawer
+- link "Wish List & Bookmark":
+  - /url: /search?design_patterns[id][]=183
+  - text: Wish List & Bookmark
+- heading "What people say" [level=2]
+- link "Been using refero.design for my last web Project and LOVE its ability to filter components and website categories! Dann Leal Dann Leal Designing stuff for the web":
+  - /url: https://twitter.com/dannlealweb/status/1723311865110188374
+  - generic: Been using refero.design for my last web Project and LOVE its ability to filter components and website categories!
+  - img "Dann Leal"
+  - generic: Dann Leal
+  - generic: Designing stuff for the web
+- 'link "💙 Reco du mardi: Pour tous les passionnés de design UX/UI, je vous partage un site pour vous inspirer! 🚀 S’inspirer sur Dribble c’est bien pour la créativité, mais s’inspirer sur “Refero” c’est encore mieux pour la réalité d’une application. 😉 Léo Guillon Léo Guillon UX/UI Designer"':
+  - /url: https://twitter.com/leogln/status/1640606149308186625
+  - generic: "💙 Reco du mardi: Pour tous les passionnés de design UX/UI, je vous partage un site pour vous inspirer!"
+  - generic: 🚀 S’inspirer sur Dribble c’est bien pour la créativité, mais s’inspirer sur “Refero” c’est encore mieux pour la réalité d’une application. 😉
+  - img "Léo Guillon"
+  - generic: Léo Guillon
+  - generic: UX/UI Designer
+- link "This looks amazing! Congrats with a launch! I clearly remember how many times I was thinking \"hm, what UI-pattern for this feature does Google/Figma/Miro use\". This could save a lot of time for that kind of research 🔥 Anton Sutarmin Anton Sutarmin Co-founder & CTO at Manymap":
+  - /url: https://www.producthunt.com/products/refero/reviews?review=660660
+  - generic: This looks amazing! Congrats with a launch! I clearly remember how many times I was thinking "hm, what UI-pattern for this feature does Google/Figma/Miro use". This could save a lot of time for that kind of research 🔥
+  - img "Anton Sutarmin"
+  - generic: Anton Sutarmin
+  - generic: Co-founder & CTO at Manymap
+- link "What a fantastic idea and easy to use reference. I love anything to do with design and it's all captured so well on this site. Warren Cheetham Warren Cheetham Founder at Headlesshost":
+  - /url: https://www.producthunt.com/products/refero/reviews?review=589468
+  - generic: What a fantastic idea and easy to use reference.
+  - generic: I love anything to do with design and it's all captured so well on this site.
+  - img "Warren Cheetham"
+  - generic: Warren Cheetham
+  - generic: Founder at Headlesshost
+- link "Exploring its curated recommendations is like being a kid in a candy store, but for design ideas. Smart, intuitive, and playful – it feels like the platform 'gets' my creative whims. Josie Perez Josie Perez Mobile UI Designer":
+  - /url: https://www.producthunt.com/products/refero/reviews?review=708183
+  - generic: Exploring its curated recommendations is like being a kid in a candy store, but for design ideas. Smart, intuitive, and playful – it feels like the platform 'gets' my creative whims.
+  - img "Josie Perez"
+  - generic: Josie Perez
+  - generic: Mobile UI Designer
+- link "Really cool idea! As a designer, I constantly want to run benchmarks and it takes ages to create accounts, get some data in etc. This is going to be super useful. Julien Zmiro Julien Zmiro Design at AskMore.ai":
+  - /url: https://www.producthunt.com/products/refero/reviews?review=660547
+  - generic: Really cool idea! As a designer, I constantly want to run benchmarks and it takes ages to create accounts, get some data in etc. This is going to be super useful.
+  - img "Julien Zmiro"
+  - generic: Julien Zmiro
+  - generic: Design at AskMore.ai
+- link "Just spent 1h on @referodesign and I love everything about it. Whoever you are 🤜🤛 Olivier.txt Olivier.txt":
+  - /url: https://twitter.com/olimermet/status/1638865858746363905
+  - generic: Just spent 1h on @referodesign and I love everything about it. Whoever you are 🤜🤛
+  - img "Olivier.txt"
+  - generic: Olivier.txt
+- link "Love the filter functionality the most — very helpful and easy to navigate and be inspired! Appreciate the tool; some great UI references from crazy websites! Abhishek Gharat Abhishek Gharat Founder & Leadership at KraftPixel":
+  - /url: https://www.producthunt.com/products/refero/reviews?review=660820
+  - generic: Love the filter functionality the most — very helpful and easy to navigate and be inspired! Appreciate the tool; some great UI references from crazy websites!
+  - img "Abhishek Gharat"
+  - generic: Abhishek Gharat
+  - generic: Founder & Leadership at KraftPixel
+- generic: It was kind of a treasure when I found the refero.design!
+- generic: There are a lot of useful cases and interfaces which I use as reference on my design challenges :)
+- img "Pavel Asman"
+- generic: Pavel Asman
+- generic: UX/UI designer at Humbleteam
+- link "My inspiration is mainly from different examples from refero design, it's an excellent platform to find cool UI designs Aaron-Pascal Sayar Aaron-Pascal Sayar Designing cool Webflow websites":
+  - /url: https://twitter.com/apsayar/status/1647627431359004673
+  - generic: My inspiration is mainly from different examples from refero design, it's an excellent platform to find cool UI designs
+  - img "Aaron-Pascal Sayar"
+  - generic: Aaron-Pascal Sayar
+  - generic: Designing cool Webflow websites
+- link "Been using refero.design for my last web Project and LOVE its ability to filter components and website categories! Dann Leal Dann Leal Designing stuff for the web":
+  - /url: https://twitter.com/dannlealweb/status/1723311865110188374
+  - generic: Been using refero.design for my last web Project and LOVE its ability to filter components and website categories!
+  - img "Dann Leal"
+  - generic: Dann Leal
+  - generic: Designing stuff for the web
+- 'link "💙 Reco du mardi: Pour tous les passionnés de design UX/UI, je vous partage un site pour vous inspirer! 🚀 S’inspirer sur Dribble c’est bien pour la créativité, mais s’inspirer sur “Refero” c’est encore mieux pour la réalité d’une application. 😉 Léo Guillon Léo Guillon UX/UI Designer"':
+  - /url: https://twitter.com/leogln/status/1640606149308186625
+  - generic: "💙 Reco du mardi: Pour tous les passionnés de design UX/UI, je vous partage un site pour vous inspirer!"
+  - generic: 🚀 S’inspirer sur Dribble c’est bien pour la créativité, mais s’inspirer sur “Refero” c’est encore mieux pour la réalité d’une application. 😉
+  - img "Léo Guillon"
+  - generic: Léo Guillon
+  - generic: UX/UI Designer
+- link "This looks amazing! Congrats with a launch! I clearly remember how many times I was thinking \"hm, what UI-pattern for this feature does Google/Figma/Miro use\". This could save a lot of time for that kind of research 🔥 Anton Sutarmin Anton Sutarmin Co-founder & CTO at Manymap":
+  - /url: https://www.producthunt.com/products/refero/reviews?review=660660
+  - generic: This looks amazing! Congrats with a launch! I clearly remember how many times I was thinking "hm, what UI-pattern for this feature does Google/Figma/Miro use". This could save a lot of time for that kind of research 🔥
+  - img "Anton Sutarmin"
+  - generic: Anton Sutarmin
+  - generic: Co-founder & CTO at Manymap
+- link "What a fantastic idea and easy to use reference. I love anything to do with design and it's all captured so well on this site. Warren Cheetham Warren Cheetham Founder at Headlesshost":
+  - /url: https://www.producthunt.com/products/refero/reviews?review=589468
+  - generic: What a fantastic idea and easy to use reference.
+  - generic: I love anything to do with design and it's all captured so well on this site.
+  - img "Warren Cheetham"
+  - generic: Warren Cheetham
+  - generic: Founder at Headlesshost
+- link "Exploring its curated recommendations is like being a kid in a candy store, but for design ideas. Smart, intuitive, and playful – it feels like the platform 'gets' my creative whims. Josie Perez Josie Perez Mobile UI Designer":
+  - /url: https://www.producthunt.com/products/refero/reviews?review=708183
+  - generic: Exploring its curated recommendations is like being a kid in a candy store, but for design ideas. Smart, intuitive, and playful – it feels like the platform 'gets' my creative whims.
+  - img "Josie Perez"
+  - generic: Josie Perez
+  - generic: Mobile UI Designer
+- link "Really cool idea! As a designer, I constantly want to run benchmarks and it takes ages to create accounts, get some data in etc. This is going to be super useful. Julien Zmiro Julien Zmiro Design at AskMore.ai":
+  - /url: https://www.producthunt.com/products/refero/reviews?review=660547
+  - generic: Really cool idea! As a designer, I constantly want to run benchmarks and it takes ages to create accounts, get some data in etc. This is going to be super useful.
+  - img "Julien Zmiro"
+  - generic: Julien Zmiro
+  - generic: Design at AskMore.ai
+- link "Just spent 1h on @referodesign and I love everything about it. Whoever you are 🤜🤛 Olivier.txt Olivier.txt":
+  - /url: https://twitter.com/olimermet/status/1638865858746363905
+  - generic: Just spent 1h on @referodesign and I love everything about it. Whoever you are 🤜🤛
+  - img "Olivier.txt"
+  - generic: Olivier.txt
+- link "Love the filter functionality the most — very helpful and easy to navigate and be inspired! Appreciate the tool; some great UI references from crazy websites! Abhishek Gharat Abhishek Gharat Founder & Leadership at KraftPixel":
+  - /url: https://www.producthunt.com/products/refero/reviews?review=660820
+  - generic: Love the filter functionality the most — very helpful and easy to navigate and be inspired! Appreciate the tool; some great UI references from crazy websites!
+  - img "Abhishek Gharat"
+  - generic: Abhishek Gharat
+  - generic: Founder & Leadership at KraftPixel
+- generic: It was kind of a treasure when I found the refero.design!
+- generic: There are a lot of useful cases and interfaces which I use as reference on my design challenges :)
+- img "Pavel Asman"
+- generic: Pavel Asman
+- generic: UX/UI designer at Humbleteam
+- link "My inspiration is mainly from different examples from refero design, it's an excellent platform to find cool UI designs Aaron-Pascal Sayar Aaron-Pascal Sayar Designing cool Webflow websites":
+  - /url: https://twitter.com/apsayar/status/1647627431359004673
+  - generic: My inspiration is mainly from different examples from refero design, it's an excellent platform to find cool UI designs
+  - img "Aaron-Pascal Sayar"
+  - generic: Aaron-Pascal Sayar
+  - generic: Designing cool Webflow websites
+- heading "Compare Plans" [level=3]
+- generic: Design library
+- generic: Limited preview
+- generic: Full access
+- generic: Full access
+- generic: Search and filters
+- generic: Limited
+- generic: Unlimited
+- generic: Unlimited
+- generic: Research mode
+- generic: 3 searches per day
+- generic: Full access
+- generic: Full access
+- generic: Screen downloads
+- generic: Limited
+- generic: Unlimited
+- generic: Unlimited
+- generic: Built-in batch downloads
+- generic: Not included
+- generic: Unlimited
+- generic: Unlimited
+- generic: Figma plugin
+- generic: Not included
+- generic: Refero MCP
+- generic: Not included
+- generic: Collaborative bookmarks
+- generic: Not included
+- generic: Not included
+- generic: Team member management
+- generic: Not included
+- generic: Not included
+- generic: Per-seat volume pricing
+- generic: Not included
+- generic: Not included
+- generic: Monthly
+- generic: Annual
+- generic: Lifetime
+- generic: Explore a preview of the Refero library before upgrading.
+- generic: 0/month
+- generic: Free to use
+- button "Start with Free":
+  - generic: Start with Free
+- strong: "Limited library:"
+- text: Access to only ~3% of the full collection.
+- strong: "Basic search:"
+- text: Search by tag or company.
+- generic: Enjoy all the features and our library for Web & iOS.
+- generic: $250
+- generic: One-time payment, no recurring renewal
+- button "Choose Pro":
+  - generic: Choose Pro
+- strong: "Web & iOS designs:"
+- text: 145,000+ screens from the best products
+- strong: "User Flows:"
+- text: From signup to cancellation, step by step
+- strong: "New screens weekly:"
+- text: Updated 6 days ago
+- strong: "Figma plugin:"
+- text: All references directly inside Figma
+- strong: "Refero MCP:"
+- text: Live access to Refero styles, screens, and flows
+- strong: "Refero Skill:"
+- text: The design process that guides your agent
+- heading "FAQ" [level=2]
+- generic: Can I try Refero before paying?
+- generic: We do not offer a time-limited trial. The Free plan lets you explore Refero before upgrading.
+- generic: Can I cancel my subscription or request a refund?
+- text: You can cancel anytime from the
+- link "Billing page":
+  - /url: https://refero.design/billing
+- text: . Your plan stays active until the end of the current billing period, and you will not be charged again. If you need a refund, contact
+- link "support":
+  - /url: mailto:support@refero.design
+- text: and we will review your request individually.
+- generic: What does Lifetime include?
+- generic: Lifetime is a one-time purchase for one licensed user, with no recurring renewal. It includes Refero Pro access and Refero MCP.
+- generic: Which plans include Refero MCP?
+- text: Pro, Team, and Lifetime include Refero MCP for each licensed user. You can use it with an AI agent to research and design your own commercial products. A separate business plan is required when Refero powers a customer-facing feature or you provide Refero data as a service.
+- link "Learn about product integrations":
+  - /url: https://doc.refero.design/mcp/business
+- text: .
+- generic: How do Research mode, Refero Skill, and MCP differ?
+- text: "Research mode is an agentic search inside Refero. It explores the library for you and returns relevant references, findings, and practical recommendations. Refero MCP connects Claude Code, Codex, ChatGPT, Figma agents, or any other MCP-compatible agent to the full Refero library, so it can research real products before designing or writing code and make better design decisions. Refero Skill is the research methodology: it teaches your agent how a designer searches, evaluates references, and turns them into direction instead of simply copying screens. Read about"
+- link "Refero MCP":
+  - /url: https://doc.refero.design/mcp/getting-started
+- text: and
+- link "Refero Skill":
+  - /url: https://doc.refero.design/skill/overview
+- text: .
+- generic: Which plan should I choose for my team?
+- text: Choose Team for self-service access, collaborative bookmarks, and seat management. Each member needs a seat. Per-seat pricing is $20 monthly or $140 annually for 1–5 seats, $18 or $130 for 6–10, and $16 or $120 for 11+. Choose Enterprise if you need SSO, custom contracts or procurement, security or DPA review, priority support, or custom volume pricing.
+- link "Contact sales":
+  - /url: mailto:mike@refero.design?subject=Refero%20Enterprise
+- text: .
+- generic: Do you offer a student discount?
+- text: Yes. Students get 40% off monthly and annual Refero Pro. Team and Lifetime are not eligible. Apply through the
+- link "student form":
+  - /url: https://forms.gle/7b3aACXDeD9uEpFw6
+- text: using a student email or proof of enrollment.
+- generic: How do payments, taxes, and invoices work?
+- text: Stripe Checkout shows the payment methods available in your location. Any applicable tax or VAT is calculated at checkout, where eligible businesses can also provide tax information. Receipts and invoices are available from the
+- link "Billing page":
+  - /url: https://refero.design/billing
+- text: .
+- generic: Can I use Refero for client work?
+- text: Yes. You can use Refero references in client and internal work, including presentations, moodboards, FigJam or Figma files, and design research. Scraping, automated extraction, reselling, or republishing Refero as a library, dataset, or product is not allowed. See the
+- link "Terms of Use":
+  - /url: https://doc.refero.design/legal/terms-of-use
+- text: .
+- generic: Can I integrate Refero into my product?
+- text: Yes. Refero can power customer-facing, design-aware features through MCP or API, with access to curated visual styles, real product screens, and user flows. Product integrations use a separate business plan.
+- link "Read the integration docs":
+  - /url: https://doc.refero.design/mcp/business
+- text: or
+- link "contact sales":
+  - /url: mailto:mike@refero.design?subject=Refero%20Product%20Integration
+- text: .
+- contentinfo:
+  - link "Refero":
+    - /url: /
+  - paragraph: Design Research for the AI era
+  - list:
+    - link "Pricing":
+      - /url: /pricing
+    - link "Refero MCP":
+      - /url: /mcp
+    - link "Figma Plugin":
+      - /url: https://www.figma.com/community/plugin/1583968086662940972
+    - link "X / Twitter":
+      - /url: https://x.com/intent/follow?screen_name=referodesign
+    - link "Terms":
+      - /url: https://doc.refero.design/legal/terms-of-use
+    - link "Privacy":
+      - /url: https://doc.refero.design/legal/privacy-policy
+  - paragraph:
+    - text: "Have a question? Contact us:"
+    - link "support@refero.design":
+      - /url: mailto:support@refero.design
+- generic: Refero MCP connects your agent to a curated library of real product interfaces and user flows. It studies before it builds — and the output looks designed, not generated.
+- generic: Close
+- link "Explore MCP":
+  - /url: /mcp
+  - generic: Explore MCP

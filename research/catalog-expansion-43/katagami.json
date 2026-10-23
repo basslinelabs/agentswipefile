@@ -1,0 +1,296 @@
+{
+  "slug": "katagami",
+  "discovery": {
+    "name": "Katagami",
+    "url": "https://katagami.ai/",
+    "categories": "context,design",
+    "description": "Library of design languages, palettes, art styles, code art and writing styles for creative work.",
+    "pricing": "not visible",
+    "mcp_api_plugin": "documented: https://katagami.ai/ (MCP endpoint katagami.ai/mcp)",
+    "x_source_url": "https://x.com/grok/status/2104772060148887771",
+    "fit_score": "4",
+    "url_status": "200 (https://katagami.ai/)"
+  },
+  "home": {
+    "url": "https://katagami.ai/",
+    "finalUrl": "https://katagami.ai/",
+    "status": 200,
+    "title": "Katagami: ingredients for creativity",
+    "text": "Katagami: ingredients for creativity\nkatagami\nExplore\nIngredients\nRecipes\nMy Library\nMCP\nSearch the library\n\u2318K\n\u663c\nSearch the library\n\u2318K\n\u663c\nKatagami\nIngredients for creativity.\nGive to an agent\nBrowse yourself\nAsk, and watch what your agent finds\nRecorded answers from the real connector, not a live model.\nA travel journal\nA night market poster\nA ceramics studio page\nI want a travel journal that Claude keeps, drawn by hand, warm and quiet.\nask_library\n(\n\"a travel journal kept by an AI, hand-drawn pages, warm and quiet\"\n)\n4 entries\nNijimi\n0.96\nDesign language\nLoam\n0.95\nArt style\nSumi\n0.93\nArt style\nDiary Pen\n0.91\nCode art\nsearch_recipes\n(\n\"journal\"\n)\n1 recipe\nClaude\u2019s Hobonichi\nRecipe\nFour fit. Nijimi is the best match for the pages, and Loam suits hand-drawn pictures. Diary Pen can draw the pages on screen, and Claude\u2019s Hobonichi is a finished journal made that way.\nUse Nijimi, and Loam for the pictures.\nget_design_md\n(\n\"Nijimi\"\n)\n/language/en-019f9a34-c1bf-7242-972d-431822bc3b5c/DESIGN.md\nDone: I have Nijimi\u2019s DESIGN.md. I will build the pages from it and use Loam for the pictures.\nNijimi, DESIGN.md\nDesign language\nPlay again\nGive it to an agent\nhttps://\nkatagami.ai/mcp\nAdd this address to any agent that takes an MCP connector. It signs in once, reads the whole library and saves styles to yours.\nCopy the address\nConnect your agent\nFive\nkinds of ingredient\n966\nin the library,\n230\nopen to everyone and the rest for members.\nDesign languages\n74\nA whole look for a site or app, with a DESIGN.md to follow.\nBluet, Ardoise, Herbier and Glassine\nAll\ndesign languages\nArt styles\n75\nA tested prompt and reference pictures for your image tool.\nMisprint, Loam and Painted Paper Parade\nAll\nart styles\nPalettes\n39\nColour systems with roles, ramps and contrast guidance.\nAll\npalettes\nCode art\n34\nJavaScript that draws a subject, ready to embed in a page.\nDiary Pen, Blueprint and Stencil Spray\nAll\ncode art\nWriting styles\n8\nA voice shown by examples, with a VOICE.md to write in it.\nI have an almost feminine partiality for old china. When I go to see\nany great house, I inquire for the china-closet, and next for the\npicture gallery. I cannot defend the order of preference, but by\nsaying, that we have all some taste or other, of too ancient a date\nto admit of our remembering distinctly that it was an acquired one. I\ncan call to mind the first play, and the first exhibition, that I was\ntaken to; but I am not conscious of a time when china jars and saucers\nwere introduced into my imagination.\nCharles Lamb\nTo return now to the action of heat on water. See what a stream of vapour is issuing from this tin vessel! You observe, we must have made it quite full of steam to have it sent out in that great quantity. And now, as we can convert the water into steam by heat, we convert it back into liquid water by the application of cold.\nMichael Faraday\nAll\nwriting styles\nMade with these\nAll recipes\nClanker, I'm Fine\nA music video in 11 languages where every frame is JavaScript, drawn in a black-and-white manga look.\n30\ningredients\nClaude's Hobonichi\nA six-day travel journal kept by Claude and drawn entirely in code.\n5\ningredients\n\u578b\u7d19\nkatagami\nDesign languages, palettes, art styles, code art and writing styles, each with the files an agent needs to follow it.\nGive feedback\nBuilt by\n@arni0x9053\n, 2026\nPrivacy\nTerms\nSupport\n\u578b\u7d19 \u00b7 v0.2.0",
+    "links": [
+      {
+        "label": "katagami",
+        "url": "https://katagami.ai/"
+      },
+      {
+        "label": "Explore",
+        "url": "https://katagami.ai/browse"
+      },
+      {
+        "label": "Recipes",
+        "url": "https://katagami.ai/recipes"
+      },
+      {
+        "label": "My Library",
+        "url": "https://katagami.ai/library"
+      },
+      {
+        "label": "MCP",
+        "url": "https://katagami.ai/connect"
+      },
+      {
+        "label": "Give to an agent",
+        "url": "https://katagami.ai/#agent"
+      },
+      {
+        "label": "Browse yourself",
+        "url": "https://katagami.ai/browse"
+      },
+      {
+        "label": "Nijimi 0.96 Design language",
+        "url": "https://katagami.ai/language/en-019f9a34-c1bf-7242-972d-431822bc3b5c"
+      },
+      {
+        "label": "Loam 0.95 Art style",
+        "url": "https://katagami.ai/art-styles/en-019ef907-2d79-7ef0-8033-d1e4eda20042"
+      },
+      {
+        "label": "Sumi 0.93 Art style",
+        "url": "https://katagami.ai/art-styles/en-019ef308-e6b3-75e2-bdee-89bfca337bbc"
+      },
+      {
+        "label": "Diary Pen 0.91 Code art",
+        "url": "https://katagami.ai/code-art/diary-pen"
+      },
+      {
+        "label": "Claude\u2019s Hobonichi Recipe",
+        "url": "https://katagami.ai/recipes/claude-hobonichi"
+      },
+      {
+        "label": "Nijimi, DESIGN.md Design language",
+        "url": "https://katagami.ai/language/en-019f9a34-c1bf-7242-972d-431822bc3b5c/DESIGN.md"
+      },
+      {
+        "label": "Misprint 0.98 Art style",
+        "url": "https://katagami.ai/art-styles/en-019efd20-27ed-7ec3-9d1a-ba1553784762"
+      },
+      {
+        "label": "Hardpress 0.94 Design language",
+        "url": "https://katagami.ai/language/en-019efa1a-bbee-75c0-8aae-6e63544ab52d"
+      },
+      {
+        "label": "Affiche 0.91 Design language",
+        "url": "https://katagami.ai/language/en-019ffc43-1a16-7f20-aeac-15b6de748608"
+      },
+      {
+        "label": "Surimono Signal 0.87 Art style",
+        "url": "https://katagami.ai/art-styles/en-019ef8ab-ea3d-7a51-9ad7-2b9c1454fa7a"
+      },
+      {
+        "label": "Hardpress Design language",
+        "url": "https://katagami.ai/language/en-019efa1a-bbee-75c0-8aae-6e63544ab52d"
+      },
+      {
+        "label": "Loam 0.98 Art style",
+        "url": "https://katagami.ai/art-styles/en-019ef907-2d79-7ef0-8033-d1e4eda20042"
+      },
+      {
+        "label": "Sumi 0.97 Art style",
+        "url": "https://katagami.ai/art-styles/en-019efd5c-2d50-7162-b204-31b79a15524a"
+      },
+      {
+        "label": "Cinnabar Seal 0.94 Art style",
+        "url": "https://katagami.ai/art-styles/en-019ef906-ca48-7cf1-a7d5-53dc1e26bd79"
+      },
+      {
+        "label": "Loess 0.94 Design language",
+        "url": "https://katagami.ai/language/en-019efd5c-3c7b-7442-b32e-0bc9ed7ad995"
+      },
+      {
+        "label": "Loess Design language",
+        "url": "https://katagami.ai/language/en-019efd5c-3c7b-7442-b32e-0bc9ed7ad995"
+      },
+      {
+        "label": "Connect your agent",
+        "url": "https://katagami.ai/connect"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/language/en-019f9a3e-1cbf-78d1-95e0-d4973005f6c8"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/language/en-01a068ca-dab5-7080-a495-a616e07eba77"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/language/en-01a0ecaf-149b-7383-be3c-eead7b7645c4"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/language/en-01a0ecb8-ec13-7393-b491-0b350ba4905f"
+      },
+      {
+        "label": "All design languages",
+        "url": "https://katagami.ai/gallery"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/art-styles/en-019efa08-706a-7692-a5c6-741aebefaded"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/art-styles/en-019ef907-2d79-7ef0-8033-d1e4eda20042"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/art-styles/en-019ef346-7eee-7381-b0e3-8326f47a3096"
+      },
+      {
+        "label": "All art styles",
+        "url": "https://katagami.ai/art-styles"
+      },
+      {
+        "label": "All palettes",
+        "url": "https://katagami.ai/palettes"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/code-art/diary-pen"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/code-art/blueprint"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/code-art/stencil-spray"
+      },
+      {
+        "label": "All code art",
+        "url": "https://katagami.ai/code-art"
+      },
+      {
+        "label": "I have an almost feminine partiality for old china. When I go to see\nany great house, I inquire for the china-closet, and next for the\npicture gallery. I cannot defend the order of preference, but by\nsaying, that we have all some taste or other, of too ancient a date\nto admit of our remembering distinctly that it was an acquired one. I\ncan call to mind the first play, and the first exhibition, that I was\ntaken to; but I am not conscious of a time when china jars and saucers\nwere introduced into my imagination. Charles Lamb",
+        "url": "https://katagami.ai/writing-styles/en-01a08456-a0f2-7f73-a312-f6413c2c5f4c"
+      },
+      {
+        "label": "To return now to the action of heat on water. See what a stream of vapour is issuing from this tin vessel! You observe, we must have made it quite full of steam to have it sent out in that great quantity. And now, as we can convert the water into steam by heat, we convert it back into liquid water by the application of cold. Michael Faraday",
+        "url": "https://katagami.ai/writing-styles/en-019f2ed1-06ca-7702-a044-c84561480e36"
+      },
+      {
+        "label": "All writing styles",
+        "url": "https://katagami.ai/writing-styles"
+      },
+      {
+        "label": "All recipes",
+        "url": "https://katagami.ai/recipes"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/recipes/clanker-im-fine"
+      },
+      {
+        "label": "Clanker, I'm Fine",
+        "url": "https://katagami.ai/recipes/clanker-im-fine"
+      },
+      {
+        "label": "",
+        "url": "https://katagami.ai/recipes/claude-hobonichi"
+      },
+      {
+        "label": "Claude's Hobonichi",
+        "url": "https://katagami.ai/recipes/claude-hobonichi"
+      },
+      {
+        "label": "",
+        "url": "https://x.com/arni0x9053"
+      },
+      {
+        "label": "Give feedback",
+        "url": "https://katagami.ai/feedback?from=footer"
+      },
+      {
+        "label": "@arni0x9053",
+        "url": "https://x.com/arni0x9053"
+      },
+      {
+        "label": "Privacy",
+        "url": "https://katagami.ai/privacy"
+      },
+      {
+        "label": "Terms",
+        "url": "https://katagami.ai/terms"
+      },
+      {
+        "label": "Support",
+        "url": "https://katagami.ai/support"
+      }
+    ],
+    "icons": [
+      "https://katagami.ai/icon.svg?e8454a7918b5be5e"
+    ],
+    "ogImage": "https://katagami.ai/og-hero.png",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": [
+    {
+      "url": "https://katagami.ai/connect",
+      "finalUrl": "https://katagami.ai/connect",
+      "status": 200,
+      "title": "MCP \u00b7 Katagami",
+      "text": "MCP \u00b7 Katagami\nkatagami\nExplore\nIngredients\nRecipes\nMy Library\nMCP\nSearch the library\n\u2318K\n\u663c\nSearch the library\n\u2318K\n\u663c\nGive your agent the\nlibrary\n.\nAdd Katagami once and sign in with Google. That one connection reads the library and saves to your private library.\nGeneral\nClaude\nChatGPT\ndots\nCodex\nClaude Code\nCursor\nGrok\nGrok Bot\nMuse\nPerplexity\nGeneral\nAdd this URL as a remote MCP server.\nhttps://katagami.ai/mcp\nCopy\nThen send this to your agent:\nUse Katagami and tell me briefly what it can do for me, with one recipe that fits what I do.\nCopy prompt\n\u578b\u7d19\nkatagami\nDesign languages, palettes, art styles, code art and writing styles, each with the files an agent needs to follow it.\nGive feedback\nBuilt by\n@arni0x9053\n, 2026\nPrivacy\nTerms\nSupport\n\u578b\u7d19 \u00b7 v0.2.0",
+      "links": [
+        {
+          "label": "katagami",
+          "url": "https://katagami.ai/"
+        },
+        {
+          "label": "Explore",
+          "url": "https://katagami.ai/browse"
+        },
+        {
+          "label": "Recipes",
+          "url": "https://katagami.ai/recipes"
+        },
+        {
+          "label": "My Library",
+          "url": "https://katagami.ai/library"
+        },
+        {
+          "label": "MCP",
+          "url": "https://katagami.ai/connect"
+        },
+        {
+          "label": "",
+          "url": "https://x.com/arni0x9053"
+        },
+        {
+          "label": "Give feedback",
+          "url": "https://katagami.ai/feedback?from=footer"
+        },
+        {
+          "label": "@arni0x9053",
+          "url": "https://x.com/arni0x9053"
+        },
+        {
+          "label": "Privacy",
+          "url": "https://katagami.ai/privacy"
+        },
+        {
+          "label": "Terms",
+          "url": "https://katagami.ai/terms"
+        },
+        {
+          "label": "Support",
+          "url": "https://katagami.ai/support"
+        }
+      ],
+      "icons": [
+        "https://katagami.ai/icon.svg?e8454a7918b5be5e"
+      ],
+      "ogImage": "https://katagami.ai/og-hero.png",
+      "checkedAt": "2026-10-21"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "adpromptlab",
+  "discovery": {
+    "name": "AdPromptLab",
+    "url": "https://www.adpromptlab.com/",
+    "categories": "ads,context",
+    "description": "Open gallery of AI-generated ad creatives with the prompts and models behind each one.",
+    "pricing": "Free to browse and copy",
+    "mcp_api_plugin": "none established",
+    "x_source_url": "https://x.com/CallMeKada/status/2104943899328319695",
+    "fit_score": "4",
+    "url_status": "200 (https://www.adpromptlab.com/)"
+  },
+  "home": {
+    "url": "https://www.adpromptlab.com/",
+    "finalUrl": "https://www.adpromptlab.com/",
+    "status": 200,
+    "title": "AdPromptLab - AI Ad Creative Gallery",
+    "text": "AdPromptLab - AI Ad Creative Gallery\nBrowse\nCategories\nSubmit\nBrowse\nCategories\nSubmit a Creative\nOpen-source ad creative gallery\nThe open gallery for\nAI-generated\nad creatives\nBrowse the prompts & models behind every creative. Learn what works, copy what converts.\nBrowse Creatives\nSubmit a Creative\n0\ncreatives\nFree to browse & copy\nPopular Creatives\nBrowse All Creatives\nGot an AI-generated ad creative?\nShare it with the community and get discovered.\nSubmit a Creative\nBrowse\nCategories\nSubmit\n@\n@martinvarto\n\u00a9\n2026\nAdPromptLab",
+    "links": [
+      {
+        "label": "",
+        "url": "https://www.adpromptlab.com/"
+      },
+      {
+        "label": "Browse",
+        "url": "https://www.adpromptlab.com/browse"
+      },
+      {
+        "label": "Categories",
+        "url": "https://www.adpromptlab.com/categories"
+      },
+      {
+        "label": "Submit",
+        "url": "https://www.adpromptlab.com/submit"
+      },
+      {
+        "label": "Browse",
+        "url": "https://www.adpromptlab.com/browse"
+      },
+      {
+        "label": "Categories",
+        "url": "https://www.adpromptlab.com/categories"
+      },
+      {
+        "label": "Submit a Creative",
+        "url": "https://www.adpromptlab.com/submit"
+      },
+      {
+        "label": "Browse Creatives",
+        "url": "https://www.adpromptlab.com/browse"
+      },
+      {
+        "label": "Submit a Creative",
+        "url": "https://www.adpromptlab.com/submit"
+      },
+      {
+        "label": "Browse All Creatives",
+        "url": "https://www.adpromptlab.com/browse"
+      },
+      {
+        "label": "Submit a Creative",
+        "url": "https://www.adpromptlab.com/submit"
+      },
+      {
+        "label": "Browse",
+        "url": "https://www.adpromptlab.com/browse"
+      },
+      {
+        "label": "Categories",
+        "url": "https://www.adpromptlab.com/categories"
+      },
+      {
+        "label": "Submit",
+        "url": "https://www.adpromptlab.com/submit"
+      },
+      {
+        "label": "@ @martinvarto",
+        "url": "https://twitter.com/@martinvarto"
+      }
+    ],
+    "icons": [
+      "https://www.adpromptlab.com/favicon.png"
+    ],
+    "ogImage": "",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": []
+}

@@ -1,0 +1,16 @@
+{
+  "status": "approved",
+  "scope": "direction",
+  "mode": "operate",
+  "seedKey": "2a00173b",
+  "questionKey": "483ae444",
+  "url": "http://127.0.0.1:50404/",
+  "payload": "research/design-direction-options.json",
+  "mockDirectory": ".impeccable/mocks/decision",
+  "liveSiteChanged": true,
+  "buildPath": "code",
+  "note": "Studio Index selected by explicit user chat. Implemented against the real catalog and public skill, using the decision image as art direction. An initial literal-reproduction experiment is retained without a passing claim in .impeccable/build/state.json; the code-led release is reviewed in .impeccable/review/finish-review.md.",
+  "selected": "studio-index",
+  "approvalSource": "user chat",
+  "approvedComp": ".impeccable/mocks/decision/studio-index.png"
+}

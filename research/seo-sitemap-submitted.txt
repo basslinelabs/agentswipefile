@@ -1,0 +1,11 @@
+Browser tab: 14, Title: "Sitemaps", URL: "https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fagentswipefile.com%2F".
+1 AXWebArea Sitemaps, URL: search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+	2 container Sitemap submitted successfully
+		3 container
+			4 heading Sitemap submitted successfully, Value: 2
+				5 text Sitemap submitted successfully
+			6 text Google will periodically process it and look for changes. You will be notified if anything goes wrong with it in the future.
+		7 button Dismiss
+			8 text Dismiss
+
+The focused UI element is 7 button Dismiss

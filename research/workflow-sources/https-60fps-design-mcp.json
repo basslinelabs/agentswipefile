@@ -1,0 +1,1010 @@
+{
+  "url": "https://60fps.design/mcp",
+  "kind": "integration",
+  "text": "60fps MCP: iOS interaction library for AI agents\nShots\n2110\nApps\n494\nApp Sites\n93\nMotion\n83\nSnippets\n32\nMCP\nJobs\nMockup\nGlossary\nStoryboards\n67\nShots\n2110\nApps\n494\nMCP\nShots\n2110\nApps\n494\nMotion\n83\nSnippets\n32\nMCP\nJobs\nStoryboards\n67\nShots\n2110\nApps\n494\nApp Sites\n93\nMotion\n83\nSnippets\n32\nMCP\nJobs\nMockup\nGlossary\nStoryboards\n67\nMCP\nYour AI can build UI. It can't do motion.\nOne URL. No key in your config file. Works with Claude, Cursor, Codex, ChatGPT and any MCP tool.\nInstall MCP\nGet Plan\nNot included in PRO plan.\nWhat it does\nFind the shot in plain words\nUnderstand how it moves, and why\nBuild from the real timing, not a guess\nSee it think\nTrigger what sets it off\nStarts the opening state\nMoves the motion, beat by beat\nSettles where it lands\nWhy it feels right\nYou watch it. Your AI reads the recipe.\nPlan\n$29/mo\nor\n$69/qtr\nSubscription per seat\nGet MCP\nBy subscribing you agree to the\nTerms of Use\nand\nPrivacy Policy\n.\nPayments are handled via\nGumroad\n.\nSetup\nEditors\nPrompt\n60fps is in the ChatGPT plugin directory.\nOpen the 60fps listing\nAdd it\n, and sign in with your license key\nMention\n@60fps\nin any chat\nTools we offer\nsearch_shots\nDescribe what you want. Get the closest shots.\nlist_filters\nEvery filter in the library, so your AI can narrow a search exactly.\nget_shot\nFull detail on one shot: keyframes, filters, mood.\nget_motion_breakdown\nTrigger, start, move, settle, and why.\nget_motion_code\nReal SwiftUI for the motion, compile-checked.\nget_related_shots\nMore like this, for exploring variations.\nSkills\nSkills teach your AI the bigger jobs: where to animate, how to keep it consistent, how to hand it off.\nFind where to animate\nReads your app, finds the few places motion helps, flags motion that is broken or too much, and picks real shots for each.\nMotion system\nOne set of timings, springs and haptics for your whole app, based on your code and real apps with the same feel.\nLoading, success and error\nEvery state of one feature, designed: what it shows, how it moves, what it says.\nMotion spec\nTurns any shot into a spec your developer can build from, with the real timing.\nMotion reference\nTells your AI when to reach for 60fps, and when not to.\nGet the skills with one command\nCopy\nCopy\nCopied!\nAdds the skills to Claude Code, Cursor, Codex and more. Connect the 60fps server from\nSetup\nabove so they can use it.\nTry asking\n\"A Duolingo streak celebration, motion first.\"\n\"Calm transitions for a finance app.\"\n\"A springy pull-to-refresh, explain the spring.\"\n\"Compare three bottom sheets for premium feel.\"\n\"Bold, playful onboarding, and why it pops.\"\n\"Where should my app animate?\"\nHave questions?\nTalk to us\n.\nExplore\nPRO\nMCP\nMockup\nShots\nApps\nApp Sites\nMotion\nSnippets\nJobs\nGlossary\nStoryboards\nWhy\nPrivacy\nTerms\nGestures\nDrag\nFlick\nFlip\nGyroscope\nHold\nLong Press\nPan\nPinch\nPull\nScroll\nScrub\nSlide\nSwipe\nTap\nTyping\nPatterns\n3D\nAI\nAssistant\nCard Stack\nCarousel\nChat\nDelete\nEmpty State\nFeatured\nGallery\nGamification\nGet Started\nGoal\nIdle Animation\nIntro\nInvite\nLoading\nLogo\nMascot\nNew\nOnboarding\nPricing\nQuick Actions\nReaction\nRecap\nReward\nSetup\nShared Element\nShowcase\nSplash\nStats\nStreak\nSuccess State\nTheme\nTimer\nVoice\nWeather\nWorkout\nEffects\nBlur\nBounce\nColor\nConfetti\nDraw\nFade\nGlow\nGrow\nMorph\nOrbit\nParallax\nParticles\nPulse\nReveal\nSequence\nShimmer\nShow/Hide\nShrink\nSkeuomorphic\nSound\nSpin\nSpring Physics\nStagger\nTicker\nWiggle\nZoom\nElements\nBadge\nBottom Sheet\nButton\nCalendar\nCard\nCounter\nEaster Egg\nGraph\nIcon\nIllustration\nInput\nLiquid Glass\nMap\nMenu\nPermissions\nPicker\nPlayer\nProgress\nSearch\nSlider\nStory\nTabs\nText\nToast\nTooltip\nVideo\nWidget\nCategories\nBooks\nBusiness\nDeveloper Tools\nEducation\nEntertainment\nFinance\nFood & Drink\nGames\nGraphics & Design\nHealth & Fitness\nLifestyle\nMagazines & Newspapers\nMusic\nNavigation\nNews\nPhoto & Video\nProductivity\nReference\nShopping\nSocial Networking\nSports\nTravel\nUtilities\nWeather\nExplore\nPRO\nMCP\nMockup\nShots\nApps\nApp Sites\nMotion\nSnippets\nJobs\nGlossary\nStoryboards\nWhy\nPrivacy\nTerms\nPatterns\n3D\nAI\nAssistant\nCard Stack\nCarousel\nChat\nDelete\nEmpty State\nFeatured\nGallery\nGamification\nGet Started\nGoal\nIdle Animation\nIntro\nInvite\nLoading\nLogo\nMascot\nNew\nOnboarding\nPricing\nQuick Actions\nReaction\nRecap\nReward\nSetup\nShared Element\nShowcase\nSplash\nStats\nStreak\nSuccess State\nTheme\nTimer\nVoice\nWeather\nWorkout\nElements\nBadge\nBottom Sheet\nButton\nCalendar\nCard\nCounter\nEaster Egg\nGraph\nIcon\nIllustration\nInput\nLiquid Glass\nMap\nMenu\nPermissions\nPicker\nPlayer\nProgress\nSearch\nSlider\nStory\nTabs\nText\nToast\nTooltip\nVideo\nWidget\nGestures\nDrag\nFlick\nFlip\nGyroscope\nHold\nLong Press\nPan\nPinch\nPull\nScroll\nScrub\nSlide\nSwipe\nTap\nTyping\nEffects\nBlur\nBounce\nColor\nConfetti\nDraw\nFade\nGlow\nGrow\nMorph\nOrbit\nParallax\nParticles\nPulse\nReveal\nSequence\nShimmer\nShow/Hide\nShrink\nSkeuomorphic\nSound\nSpin\nSpring Physics\nStagger\nTicker\nWiggle\nZoom\nCategories\nBooks\nBusiness\nDeveloper Tools\nEducation\nEntertainment\nFinance\nFood & Drink\nGames\nGraphics & Design\nHealth & Fitness\nLifestyle\nMagazines & Newspapers\nMusic\nNavigation\nNews\nPhoto & Video\nProductivity\nReference\nShopping\nSocial Networking\nSports\nTravel\nUtilities\nWeather\nExplore\nPRO\nMCP\nMockup\nShots\nApps\nApp Sites\nMotion\nSnippets\nJobs\nGlossary\nStoryboards\nWhy\nPrivacy\nTerms\nEffects\nBlur\nBounce\nColor\nConfetti\nDraw\nFade\nGlow\nGrow\nMorph\nOrbit\nParallax\nParticles\nPulse\nReveal\nSequence\nShimmer\nShow/Hide\nShrink\nSkeuomorphic\nSound\nSpin\nSpring Physics\nStagger\nTicker\nWiggle\nZoom\nGestures\nDrag\nFlick\nFlip\nGyroscope\nHold\nLong Press\nPan\nPinch\nPull\nScroll\nScrub\nSlide\nSwipe\nTap\nTyping\nElements\nBadge\nBottom Sheet\nButton\nCalendar\nCard\nCounter\nEaster Egg\nGraph\nIcon\nIllustration\nInput\nLiquid Glass\nMap\nMenu\nPermissions\nPicker\nPlayer\nProgress\nSearch\nSlider\nStory\nTabs\nText\nToast\nTooltip\nVideo\nWidget\nPatterns\n3D\nAI\nAssistant\nCard Stack\nCarousel\nChat\nDelete\nEmpty State\nFeatured\nGallery\nGamification\nGet Started\nGoal\nIdle Animation\nIntro\nInvite\nLoading\nLogo\nMascot\nNew\nOnboarding\nPricing\nQuick Actions\nReaction\nRecap\nReward\nSetup\nShared Element\nShowcase\nSplash\nStats\nStreak\nSuccess State\nTheme\nTimer\nVoice\nWeather\nWorkout\nCategories\nBooks\nBusiness\nDeveloper Tools\nEducation\nEntertainment\nFinance\nFood & Drink\nGames\nGraphics & Design\nHealth & Fitness\nLifestyle\nMagazines & Newspapers\nMusic\nNavigation\nNews\nPhoto & Video\nProductivity\nReference\nShopping\nSocial Networking\nSports\nTravel\nUtilities\nWeather\nExplore\nPRO\nMCP\nMockup\nShots\nApps\nApp Sites\nMotion\nSnippets\nJobs\nGlossary\nStoryboards\nWhy\nPrivacy\nTerms\nGestures\nDrag\nFlick\nFlip\nGyroscope\nHold\nLong Press\nPan\nPinch\nPull\nScroll\nScrub\nSlide\nSwipe\nTap\nTyping\nPatterns\n3D\nAI\nAssistant\nCard Stack\nCarousel\nChat\nDelete\nEmpty State\nFeatured\nGallery\nGamification\nGet Started\nGoal\nIdle Animation\nIntro\nInvite\nLoading\nLogo\nMascot\nNew\nOnboarding\nPricing\nQuick Actions\nReaction\nRecap\nReward\nSetup\nShared Element\nShowcase\nSplash\nStats\nStreak\nSuccess State\nTheme\nTimer\nVoice\nWeather\nWorkout\nEffects\nBlur\nBounce\nColor\nConfetti\nDraw\nFade\nGlow\nGrow\nMorph\nOrbit\nParallax\nParticles\nPulse\nReveal\nSequence\nShimmer\nShow/Hide\nShrink\nSkeuomorphic\nSound\nSpin\nSpring Physics\nStagger\nTicker\nWiggle\nZoom\nElements\nBadge\nBottom Sheet\nButton\nCalendar\nCard\nCounter\nEaster Egg\nGraph\nIcon\nIllustration\nInput\nLiquid Glass\nMap\nMenu\nPermissions\nPicker\nPlayer\nProgress\nSearch\nSlider\nStory\nTabs\nText\nToast\nTooltip\nVideo\nWidget\nCategories\nBooks\nBusiness\nDeveloper Tools\nEducation\nEntertainment\nFinance\nFood & Drink\nGames\nGraphics & Design\nHealth & Fitness\nLifestyle\nMagazines & Newspapers\nMusic\nNavigation\nNews\nPhoto & Video\nProductivity\nReference\nShopping\nSocial Networking\nSports\nTravel\nUtilities\nWeather",
+  "links": [
+    {
+      "label": "Shots",
+      "url": "https://60fps.design/"
+    },
+    {
+      "label": "Apps",
+      "url": "https://60fps.design/apps"
+    },
+    {
+      "label": "App Sites",
+      "url": "https://60fps.design/appsites"
+    },
+    {
+      "label": "Motion",
+      "url": "https://60fps.design/motion"
+    },
+    {
+      "label": "Snippets",
+      "url": "https://60fps.design/snippets"
+    },
+    {
+      "label": "",
+      "url": "https://60fps.design/"
+    },
+    {
+      "label": "MCP",
+      "url": "https://60fps.design/mcp"
+    },
+    {
+      "label": "Jobs",
+      "url": "https://60fps.design/jobs"
+    },
+    {
+      "label": "Mockup",
+      "url": "https://mockup.60fps.design"
+    },
+    {
+      "label": "Glossary",
+      "url": "https://60fps.design/glossary"
+    },
+    {
+      "label": "Storyboards",
+      "url": "https://60fps.design/storyboards"
+    },
+    {
+      "label": "",
+      "url": "https://60fps.design/search"
+    },
+    {
+      "label": "Shots",
+      "url": "https://60fps.design/"
+    },
+    {
+      "label": "Apps",
+      "url": "https://60fps.design/apps"
+    },
+    {
+      "label": "",
+      "url": "https://60fps.design/"
+    },
+    {
+      "label": "MCP",
+      "url": "https://60fps.design/mcp"
+    },
+    {
+      "label": "",
+      "url": "https://60fps.design/search"
+    },
+    {
+      "label": "Shots",
+      "url": "https://60fps.design/"
+    },
+    {
+      "label": "Apps",
+      "url": "https://60fps.design/apps"
+    },
+    {
+      "label": "Motion",
+      "url": "https://60fps.design/motion"
+    },
+    {
+      "label": "Snippets",
+      "url": "https://60fps.design/snippets"
+    },
+    {
+      "label": "",
+      "url": "https://60fps.design/"
+    },
+    {
+      "label": "MCP",
+      "url": "https://60fps.design/mcp"
+    },
+    {
+      "label": "Jobs",
+      "url": "https://60fps.design/jobs"
+    },
+    {
+      "label": "Storyboards",
+      "url": "https://60fps.design/storyboards"
+    },
+    {
+      "label": "",
+      "url": "https://60fps.design/search"
+    },
+    {
+      "label": "Shots",
+      "url": "https://60fps.design/"
+    },
+    {
+      "label": "Apps",
+      "url": "https://60fps.design/apps"
+    },
+    {
+      "label": "App Sites",
+      "url": "https://60fps.design/appsites"
+    },
+    {
+      "label": "Motion",
+      "url": "https://60fps.design/motion"
+    },
+    {
+      "label": "Snippets",
+      "url": "https://60fps.design/snippets"
+    },
+    {
+      "label": "",
+      "url": "https://60fps.design/"
+    },
+    {
+      "label": "MCP",
+      "url": "https://60fps.design/mcp"
+    },
+    {
+      "label": "Jobs",
+      "url": "https://60fps.design/jobs"
+    },
+    {
+      "label": "Mockup",
+      "url": "https://mockup.60fps.design"
+    },
+    {
+      "label": "Glossary",
+      "url": "https://60fps.design/glossary"
+    },
+    {
+      "label": "Storyboards",
+      "url": "https://60fps.design/storyboards"
+    },
+    {
+      "label": "",
+      "url": "https://60fps.design/search"
+    },
+    {
+      "label": "Install MCP",
+      "url": "https://60fps.design/mcp#setup"
+    },
+    {
+      "label": "Get Plan",
+      "url": "https://60fps.design/mcp#plan"
+    },
+    {
+      "label": "Get MCP",
+      "url": "https://60fps.gumroad.com/l/mcp-subscription"
+    },
+    {
+      "label": "Terms of Use",
+      "url": "https://60fps.design/terms"
+    },
+    {
+      "label": "Privacy Policy",
+      "url": "https://60fps.design/privacy"
+    },
+    {
+      "label": "Add it",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6f3e5f82a08191bc0493c63a07eb5f"
+    },
+    {
+      "label": "",
+      "url": "https://raw.githubusercontent.com/60fps-Design/plugin/refs/heads/main/skills/find-animation-opportunities/SKILL.md"
+    },
+    {
+      "label": "",
+      "url": "https://raw.githubusercontent.com/60fps-Design/plugin/refs/heads/main/skills/motion-system/SKILL.md"
+    },
+    {
+      "label": "",
+      "url": "https://raw.githubusercontent.com/60fps-Design/plugin/refs/heads/main/skills/feedback-states/SKILL.md"
+    },
+    {
+      "label": "",
+      "url": "https://raw.githubusercontent.com/60fps-Design/plugin/refs/heads/main/skills/motion-spec/SKILL.md"
+    },
+    {
+      "label": "",
+      "url": "https://raw.githubusercontent.com/60fps-Design/plugin/refs/heads/main/skills/motion-reference/SKILL.md"
+    },
+    {
+      "label": "Setup",
+      "url": "https://60fps.design/mcp#setup"
+    },
+    {
+      "label": "Talk to us",
+      "url": "mailto:admin@60fps.design"
+    },
+    {
+      "label": "PRO",
+      "url": "https://60fps.design/pro"
+    },
+    {
+      "label": "MCP",
+      "url": "https://60fps.design/mcp"
+    },
+    {
+      "label": "Mockup",
+      "url": "https://mockup.60fps.design/"
+    },
+    {
+      "label": "Shots",
+      "url": "https://60fps.design/"
+    },
+    {
+      "label": "Apps",
+      "url": "https://60fps.design/apps"
+    },
+    {
+      "label": "App Sites",
+      "url": "https://60fps.design/appsites"
+    },
+    {
+      "label": "Motion",
+      "url": "https://60fps.design/motion"
+    },
+    {
+      "label": "Snippets",
+      "url": "https://60fps.design/snippets"
+    },
+    {
+      "label": "Jobs",
+      "url": "https://60fps.design/jobs"
+    },
+    {
+      "label": "Glossary",
+      "url": "https://60fps.design/glossary"
+    },
+    {
+      "label": "Storyboards",
+      "url": "https://60fps.design/storyboards"
+    },
+    {
+      "label": "Why",
+      "url": "https://60fps.design/why"
+    },
+    {
+      "label": "Privacy",
+      "url": "https://60fps.design/privacy"
+    },
+    {
+      "label": "Terms",
+      "url": "https://60fps.design/terms"
+    },
+    {
+      "label": "",
+      "url": "https://x.com/60fpsdesign"
+    },
+    {
+      "label": "",
+      "url": "https://www.reddit.com/user/60fpsdesign/"
+    },
+    {
+      "label": "",
+      "url": "https://www.threads.net/@60fps.design"
+    },
+    {
+      "label": "",
+      "url": "https://www.linkedin.com/company/60fpsdesign/"
+    },
+    {
+      "label": "",
+      "url": "https://www.instagram.com/60fps.design"
+    },
+    {
+      "label": "",
+      "url": "https://in.pinterest.com/60fpsdesign"
+    },
+    {
+      "label": "",
+      "url": "mailto:admin@60fps.design"
+    },
+    {
+      "label": "Drag",
+      "url": "https://60fps.design/shots/filter/drag"
+    },
+    {
+      "label": "Flick",
+      "url": "https://60fps.design/shots/filter/flick"
+    },
+    {
+      "label": "Flip",
+      "url": "https://60fps.design/shots/filter/flip"
+    },
+    {
+      "label": "Gyroscope",
+      "url": "https://60fps.design/shots/filter/gyroscope"
+    },
+    {
+      "label": "Hold",
+      "url": "https://60fps.design/shots/filter/hold"
+    },
+    {
+      "label": "Long Press",
+      "url": "https://60fps.design/shots/filter/long-press"
+    },
+    {
+      "label": "Pan",
+      "url": "https://60fps.design/shots/filter/pan"
+    },
+    {
+      "label": "Pinch",
+      "url": "https://60fps.design/shots/filter/pinch"
+    },
+    {
+      "label": "Pull",
+      "url": "https://60fps.design/shots/filter/pull"
+    },
+    {
+      "label": "Scroll",
+      "url": "https://60fps.design/shots/filter/scroll"
+    },
+    {
+      "label": "Scrub",
+      "url": "https://60fps.design/shots/filter/scrub"
+    },
+    {
+      "label": "Slide",
+      "url": "https://60fps.design/shots/filter/slide"
+    },
+    {
+      "label": "Swipe",
+      "url": "https://60fps.design/shots/filter/swipe"
+    },
+    {
+      "label": "Tap",
+      "url": "https://60fps.design/shots/filter/tap"
+    },
+    {
+      "label": "Typing",
+      "url": "https://60fps.design/shots/filter/typing"
+    },
+    {
+      "label": "3D",
+      "url": "https://60fps.design/shots/filter/3d"
+    },
+    {
+      "label": "AI",
+      "url": "https://60fps.design/shots/filter/ai"
+    },
+    {
+      "label": "Assistant",
+      "url": "https://60fps.design/shots/filter/assistant"
+    },
+    {
+      "label": "Card Stack",
+      "url": "https://60fps.design/shots/filter/card-stack"
+    },
+    {
+      "label": "Carousel",
+      "url": "https://60fps.design/shots/filter/carousel"
+    },
+    {
+      "label": "Chat",
+      "url": "https://60fps.design/shots/filter/chat"
+    },
+    {
+      "label": "Delete",
+      "url": "https://60fps.design/shots/filter/delete"
+    },
+    {
+      "label": "Empty State",
+      "url": "https://60fps.design/shots/filter/empty"
+    },
+    {
+      "label": "Featured",
+      "url": "https://60fps.design/shots/filter/featured"
+    },
+    {
+      "label": "Gallery",
+      "url": "https://60fps.design/shots/filter/gallery"
+    },
+    {
+      "label": "Gamification",
+      "url": "https://60fps.design/shots/filter/gamification"
+    },
+    {
+      "label": "Get Started",
+      "url": "https://60fps.design/shots/filter/get-started"
+    },
+    {
+      "label": "Goal",
+      "url": "https://60fps.design/shots/filter/goal"
+    },
+    {
+      "label": "Idle Animation",
+      "url": "https://60fps.design/shots/filter/idle-animation"
+    },
+    {
+      "label": "Intro",
+      "url": "https://60fps.design/shots/filter/intro"
+    },
+    {
+      "label": "Invite",
+      "url": "https://60fps.design/shots/filter/invite"
+    },
+    {
+      "label": "Loading",
+      "url": "https://60fps.design/shots/filter/loading"
+    },
+    {
+      "label": "Logo",
+      "url": "https://60fps.design/shots/filter/logo"
+    },
+    {
+      "label": "Mascot",
+      "url": "https://60fps.design/shots/filter/mascot"
+    },
+    {
+      "label": "New",
+      "url": "https://60fps.design/shots/filter/new"
+    },
+    {
+      "label": "Onboarding",
+      "url": "https://60fps.design/shots/filter/onboarding"
+    },
+    {
+      "label": "Pricing",
+      "url": "https://60fps.design/shots/filter/pricing"
+    },
+    {
+      "label": "Quick Actions",
+      "url": "https://60fps.design/shots/filter/quick-actions"
+    },
+    {
+      "label": "Reaction",
+      "url": "https://60fps.design/shots/filter/reaction"
+    },
+    {
+      "label": "Recap",
+      "url": "https://60fps.design/shots/filter/recap"
+    },
+    {
+      "label": "Reward",
+      "url": "https://60fps.design/shots/filter/reward"
+    },
+    {
+      "label": "Setup",
+      "url": "https://60fps.design/shots/filter/setup"
+    },
+    {
+      "label": "Shared Element",
+      "url": "https://60fps.design/shots/filter/shared-element"
+    },
+    {
+      "label": "Showcase",
+      "url": "https://60fps.design/shots/filter/showcase"
+    },
+    {
+      "label": "Splash",
+      "url": "https://60fps.design/shots/filter/splash"
+    },
+    {
+      "label": "Stats",
+      "url": "https://60fps.design/shots/filter/stats"
+    },
+    {
+      "label": "Streak",
+      "url": "https://60fps.design/shots/filter/streak"
+    },
+    {
+      "label": "Success State",
+      "url": "https://60fps.design/shots/filter/success-state"
+    },
+    {
+      "label": "Theme",
+      "url": "https://60fps.design/shots/filter/theme"
+    },
+    {
+      "label": "Timer",
+      "url": "https://60fps.design/shots/filter/timer"
+    },
+    {
+      "label": "Voice",
+      "url": "https://60fps.design/shots/filter/voice"
+    },
+    {
+      "label": "Weather",
+      "url": "https://60fps.design/shots/filter/weather"
+    },
+    {
+      "label": "Workout",
+      "url": "https://60fps.design/shots/filter/workout"
+    },
+    {
+      "label": "Blur",
+      "url": "https://60fps.design/shots/filter/blur"
+    },
+    {
+      "label": "Bounce",
+      "url": "https://60fps.design/shots/filter/bounce"
+    },
+    {
+      "label": "Color",
+      "url": "https://60fps.design/shots/filter/color"
+    },
+    {
+      "label": "Confetti",
+      "url": "https://60fps.design/shots/filter/confetti"
+    },
+    {
+      "label": "Draw",
+      "url": "https://60fps.design/shots/filter/draw"
+    },
+    {
+      "label": "Fade",
+      "url": "https://60fps.design/shots/filter/fade"
+    },
+    {
+      "label": "Glow",
+      "url": "https://60fps.design/shots/filter/glow"
+    },
+    {
+      "label": "Grow",
+      "url": "https://60fps.design/shots/filter/grow"
+    },
+    {
+      "label": "Morph",
+      "url": "https://60fps.design/shots/filter/morph"
+    },
+    {
+      "label": "Orbit",
+      "url": "https://60fps.design/shots/filter/orbit"
+    },
+    {
+      "label": "Parallax",
+      "url": "https://60fps.design/shots/filter/parallax"
+    },
+    {
+      "label": "Particles",
+      "url": "https://60fps.design/shots/filter/particles"
+    },
+    {
+      "label": "Pulse",
+      "url": "https://60fps.design/shots/filter/pulse"
+    },
+    {
+      "label": "Reveal",
+      "url": "https://60fps.design/shots/filter/reveal"
+    },
+    {
+      "label": "Sequence",
+      "url": "https://60fps.design/shots/filter/sequence"
+    },
+    {
+      "label": "Shimmer",
+      "url": "https://60fps.design/shots/filter/shimmer"
+    },
+    {
+      "label": "Show/Hide",
+      "url": "https://60fps.design/shots/filter/show-hide"
+    },
+    {
+      "label": "Shrink",
+      "url": "https://60fps.design/shots/filter/shrink"
+    },
+    {
+      "label": "Skeuomorphic",
+      "url": "https://60fps.design/shots/filter/skeuomorphic"
+    },
+    {
+      "label": "Sound",
+      "url": "https://60fps.design/shots/filter/sound"
+    },
+    {
+      "label": "Spin",
+      "url": "https://60fps.design/shots/filter/spin"
+    },
+    {
+      "label": "Spring Physics",
+      "url": "https://60fps.design/shots/filter/spring-physics"
+    },
+    {
+      "label": "Stagger",
+      "url": "https://60fps.design/shots/filter/stagger"
+    },
+    {
+      "label": "Ticker",
+      "url": "https://60fps.design/shots/filter/ticker"
+    },
+    {
+      "label": "Wiggle",
+      "url": "https://60fps.design/shots/filter/wiggle"
+    },
+    {
+      "label": "Zoom",
+      "url": "https://60fps.design/shots/filter/zoom"
+    },
+    {
+      "label": "Badge",
+      "url": "https://60fps.design/shots/filter/badge"
+    },
+    {
+      "label": "Bottom Sheet",
+      "url": "https://60fps.design/shots/filter/bottom-sheet"
+    },
+    {
+      "label": "Button",
+      "url": "https://60fps.design/shots/filter/button"
+    },
+    {
+      "label": "Calendar",
+      "url": "https://60fps.design/shots/filter/calendar"
+    },
+    {
+      "label": "Card",
+      "url": "https://60fps.design/shots/filter/card"
+    },
+    {
+      "label": "Counter",
+      "url": "https://60fps.design/shots/filter/counter"
+    },
+    {
+      "label": "Easter Egg",
+      "url": "https://60fps.design/shots/filter/easter-egg"
+    },
+    {
+      "label": "Graph",
+      "url": "https://60fps.design/shots/filter/graph"
+    },
+    {
+      "label": "Icon",
+      "url": "https://60fps.design/shots/filter/icon"
+    },
+    {
+      "label": "Illustration",
+      "url": "https://60fps.design/shots/filter/illustration"
+    },
+    {
+      "label": "Input",
+      "url": "https://60fps.design/shots/filter/input"
+    },
+    {
+      "label": "Liquid Glass",
+      "url": "https://60fps.design/shots/filter/liquid-glass"
+    },
+    {
+      "label": "Map",
+      "url": "https://60fps.design/shots/filter/map"
+    },
+    {
+      "label": "Menu",
+      "url": "https://60fps.design/shots/filter/menu"
+    },
+    {
+      "label": "Permissions",
+      "url": "https://60fps.design/shots/filter/permissions"
+    },
+    {
+      "label": "Picker",
+      "url": "https://60fps.design/shots/filter/picker"
+    },
+    {
+      "label": "Player",
+      "url": "https://60fps.design/shots/filter/player"
+    },
+    {
+      "label": "Progress",
+      "url": "https://60fps.design/shots/filter/progress"
+    },
+    {
+      "label": "Search",
+      "url": "https://60fps.design/shots/filter/search"
+    },
+    {
+      "label": "Slider",
+      "url": "https://60fps.design/shots/filter/slider"
+    },
+    {
+      "label": "Story",
+      "url": "https://60fps.design/shots/filter/story"
+    },
+    {
+      "label": "Tabs",
+      "url": "https://60fps.design/shots/filter/tabs"
+    },
+    {
+      "label": "Text",
+      "url": "https://60fps.design/shots/filter/text"
+    },
+    {
+      "label": "Toast",
+      "url": "https://60fps.design/shots/filter/toast"
+    },
+    {
+      "label": "Tooltip",
+      "url": "https://60fps.design/shots/filter/tooltip"
+    },
+    {
+      "label": "Video",
+      "url": "https://60fps.design/shots/filter/video"
+    },
+    {
+      "label": "Widget",
+      "url": "https://60fps.design/shots/filter/widget"
+    },
+    {
+      "label": "Books",
+      "url": "https://60fps.design/apps/category/books"
+    },
+    {
+      "label": "Business",
+      "url": "https://60fps.design/apps/category/business"
+    },
+    {
+      "label": "Developer Tools",
+      "url": "https://60fps.design/apps/category/developer-tools"
+    },
+    {
+      "label": "Education",
+      "url": "https://60fps.design/apps/category/education"
+    },
+    {
+      "label": "Entertainment",
+      "url": "https://60fps.design/apps/category/entertainment"
+    },
+    {
+      "label": "Finance",
+      "url": "https://60fps.design/apps/category/finance"
+    },
+    {
+      "label": "Food & Drink",
+      "url": "https://60fps.design/apps/category/food-drink"
+    },
+    {
+      "label": "Games",
+      "url": "https://60fps.design/apps/category/games"
+    },
+    {
+      "label": "Graphics & Design",
+      "url": "https://60fps.design/apps/category/graphics-design"
+    },
+    {
+      "label": "Health & Fitness",
+      "url": "https://60fps.design/apps/category/health-fitness"
+    },
+    {
+      "label": "Lifestyle",
+      "url": "https://60fps.design/apps/category/lifestyle"
+    },
+    {
+      "label": "Magazines & Newspapers",
+      "url": "https://60fps.design/apps/category/magazines-newspapers"
+    },
+    {
+      "label": "Music",
+      "url": "https://60fps.design/apps/category/music"
+    },
+    {
+      "label": "Navigation",
+      "url": "https://60fps.design/apps/category/navigation"
+    },
+    {
+      "label": "News",
+      "url": "https://60fps.design/apps/category/news"
+    },
+    {
+      "label": "Photo & Video",
+      "url": "https://60fps.design/apps/category/photo-video"
+    },
+    {
+      "label": "Productivity",
+      "url": "https://60fps.design/apps/category/productivity"
+    },
+    {
+      "label": "Reference",
+      "url": "https://60fps.design/apps/category/reference"
+    },
+    {
+      "label": "Shopping",
+      "url": "https://60fps.design/apps/category/shopping"
+    },
+    {
+      "label": "Social Networking",
+      "url": "https://60fps.design/apps/category/social-networking"
+    },
+    {
+      "label": "Sports",
+      "url": "https://60fps.design/apps/category/sports"
+    },
+    {
+      "label": "Travel",
+      "url": "https://60fps.design/apps/category/travel"
+    },
+    {
+      "label": "Utilities",
+      "url": "https://60fps.design/apps/category/utilities"
+    },
+    {
+      "label": "Weather",
+      "url": "https://60fps.design/apps/category/weather"
+    },
+    {
+      "label": "PRO",
+      "url": "https://60fps.design/pro"
+    },
+    {
+      "label": "MCP",
+      "url": "https://60fps.design/mcp"
+    },
+    {
+      "label": "Mockup",
+      "url": "https://mockup.60fps.design/"
+    },
+    {
+      "label": "Shots",
+      "url": "https://60fps.design/"
+    },
+    {
+      "label": "Apps",
+      "url": "https://60fps.design/apps"
+    },
+    {
+      "label": "App Sites",
+      "url": "https://60fps.design/appsites"
+    },
+    {
+      "label": "Motion",
+      "url": "https://60fps.design/motion"
+    },
+    {
+      "label": "Snippets",
+      "url": "https://60fps.design/snippets"
+    },
+    {
+      "label": "Jobs",
+      "url": "https://60fps.design/jobs"
+    },
+    {
+      "label": "Glossary",
+      "url": "https://60fps.design/glossary"
+    },
+    {
+      "label": "Storyboards",
+      "url": "https://60fps.design/storyboards"
+    },
+    {
+      "label": "Why",
+      "url": "https://60fps.design/why"
+    },
+    {
+      "label": "Privacy",
+      "url": "https://60fps.design/privacy"
+    },
+    {
+      "label": "Terms",
+      "url": "https://60fps.design/terms"
+    },
+    {
+      "label": "",
+      "url": "https://x.com/60fpsdesign"
+    },
+    {
+      "label": "",
+      "url": "https://www.reddit.com/user/60fpsdesign/"
+    },
+    {
+      "label": "",
+      "url": "https://www.threads.net/@60fps.design"
+    },
+    {
+      "label": "",
+      "url": "https://www.linkedin.com/company/60fpsdesign/"
+    },
+    {
+      "label": "",
+      "url": "https://www.instagram.com/60fps.design"
+    },
+    {
+      "label": "",
+      "url": "https://in.pinterest.com/60fpsdesign"
+    },
+    {
+      "label": "",
+      "url": "mailto:admin@60fps.design"
+    },
+    {
+      "label": "3D",
+      "url": "https://60fps.design/shots/filter/3d"
+    },
+    {
+      "label": "AI",
+      "url": "https://60fps.design/shots/filter/ai"
+    },
+    {
+      "label": "Assistant",
+      "url": "https://60fps.design/shots/filter/assistant"
+    },
+    {
+      "label": "Card Stack",
+      "url": "https://60fps.design/shots/filter/card-stack"
+    },
+    {
+      "label": "Carousel",
+      "url": "https://60fps.design/shots/filter/carousel"
+    },
+    {
+      "label": "Chat",
+      "url": "https://60fps.design/shots/filter/chat"
+    },
+    {
+      "label": "Delete",
+      "url": "https://60fps.design/shots/filter/delete"
+    },
+    {
+      "label": "Empty State",
+      "url": "https://60fps.design/shots/filter/empty"
+    },
+    {
+      "label": "Featured",
+      "url": "https://60fps.design/shots/filter/featured"
+    },
+    {
+      "label": "Gallery",
+      "url": "https://60fps.design/shots/filter/gallery"
+    },
+    {
+      "label": "Gamification",
+      "url": "https://60fps.design/shots/filter/gamification"
+    },
+    {
+      "label": "Get Started",
+      "url": "https://60fps.design/shots/filter/get-started"
+    },
+    {
+      "label": "Goal",
+      "url": "https://60fps.design/shots/filter/goal"
+    },
+    {
+      "label": "Idle Animation",
+      "url": "https://60fps.design/shots/filter/idle-animation"
+    },
+    {
+      "label": "Intro",
+      "url": "https://60fps.design/shots/filter/intro"
+    },
+    {
+      "label": "Invite",
+      "url": "https://60fps.design/shots/filter/invite"
+    },
+    {
+      "label": "Loading",
+      "url": "https://60fps.design/shots/filter/loading"
+    },
+    {
+      "label": "Logo",
+      "url": "https://60fps.design/shots/filter/logo"
+    },
+    {
+      "label": "Mascot",
+      "url": "https://60fps.design/shots/filter/mascot"
+    },
+    {
+      "label": "New",
+      "url": "https://60fps.design/shots/filter/new"
+    },
+    {
+      "label": "Onboarding",
+      "url": "https://60fps.design/shots/filter/onboarding"
+    },
+    {
+      "label": "Pricing",
+      "url": "https://60fps.design/shots/filter/pricing"
+    },
+    {
+      "label": "Quick Actions",
+      "url": "https://60fps.design/shots/filter/quick-actions"
+    },
+    {
+      "label": "Reaction",
+      "url": "https://60fps.design/shots/filter/reaction"
+    },
+    {
+      "label": "Recap",
+      "url": "https://60fps.design/shots/filter/recap"
+    },
+    {
+      "label": "Reward",
+      "url": "https://60fps.design/shots/filter/reward"
+    },
+    {
+      "label": "Setup",
+      "url": "https://60fps.design/shots/filter/setup"
+    }
+  ],
+  "finalUrl": "https://60fps.design/mcp",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

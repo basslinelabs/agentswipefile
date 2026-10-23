@@ -1,0 +1,24 @@
+{
+  "site": "https://agentswipefile.com/",
+  "indexablePages": 90,
+  "categoryPagesRendered": 10,
+  "resourcePagesRendered": 66,
+  "schemaSemanticChecks": "passed",
+  "independentSchemaOrgSamples": "category and resource: zero errors, zero warnings",
+  "googleRichResultsSamples": 7,
+  "allIndexableHTTP200": true,
+  "duplicateMetadata": {
+    "title": [],
+    "description": []
+  },
+  "orphanPages": [],
+  "maximumClickDepth": 2,
+  "searchConsoleOwnership": "verified",
+  "homepageIndexing": "priority crawl request accepted; not yet confirmed indexed",
+  "sitemap": "XML and gzip submitted; report initially Could not fetch; Google live XML fetch successful",
+  "manualActions": "No issues detected",
+  "securityIssues": "No issues detected",
+  "coreWebVitals": "field data not available; homepage lab LCP 3.3 seconds remains above 2.5-second good target",
+  "sourcesAndSkill": "original catalog and skill ZIP hashes preserved",
+  "deploy": "6ad92d1b818526a29b483619"
+}

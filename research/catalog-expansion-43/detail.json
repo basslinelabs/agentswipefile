@@ -1,0 +1,121 @@
+{
+  "slug": "detail",
+  "discovery": {
+    "name": "Detail",
+    "url": "https://detail.design/",
+    "categories": "apps,websites,design",
+    "description": "Curated reference of small interface design decisions for designers and engineers.",
+    "pricing": "not visible",
+    "mcp_api_plugin": "none established",
+    "x_source_url": "https://x.com/dhruvilrana57/status/2102029046565728657",
+    "fit_score": "4",
+    "url_status": "200 (https://detail.design/)"
+  },
+  "home": {
+    "url": "https://detail.design/",
+    "finalUrl": "https://detail.design/",
+    "status": 200,
+    "title": "Detail \u00b7 Where craft lives",
+    "text": "Detail \u00b7 Where craft lives\nDetail\nDetail\nDetails\nResources\nAbout\nDetail collects the small decisions that make products feel considered. Curated by\nRene Wang\n.\nSign in\nDetail collects the small decisions that make products feel considered. Curated by\nRene Wang\n.\nSign in\nDesign\nInteractivity\nMotion\nCopywriting\nAccessibility\nEaster Egg\nLatest first\nSmarter Word Break\nDesign\nCopywriting\nSmarter Word Break\nBuild interfaces that survive translation\nEaster Egg\nHuman-generated em dash\nSmart Corner Morph Animation\nMotion\nSmart Corner Morph Animation\nHold Option for Underlying Details\nInteractivity\nHold Option for Underlying Details\nName-Derived Placeholder\nInteractivity\nName-Derived Placeholder\nTell people what is expected by what they already wrote.\nHold to Reveal Shortcut Hint\nDesign\nHold to Reveal Shortcut Hint\nA shortcuts list teaches people once. Holding \u2318 teaches them every time.\nInline Regex Tester\nDesign\nInline Regex Tester\nAnchored Scrolling - Media 1\nDesign\nAdaptive Text Color\nCopywriting\nRepect Platform Language\nUnified Login Field\nDesign\nUnified Login Field\nA trick to merge magic link login and password login together.\nAvoid Browser Default Back Behavior\nInteractivity\nAvoid Browser Default Back Behavior\nClicking the Input Label Focuses the Input Field\nAccessibility\nClicking the Input Label Focuses the Input Field\nFollow\nDetail\n@detaildotdesign\nGet highlight from your timeline and exclusive content.\n20+\nExclusive content\n2000+\nFollowers\nSponsored by\nBecome a sponsor",
+    "links": [
+      {
+        "label": "Detail",
+        "url": "https://detail.design/"
+      },
+      {
+        "label": "Detail",
+        "url": "https://detail.design/"
+      },
+      {
+        "label": "Details",
+        "url": "https://detail.design/"
+      },
+      {
+        "label": "Resources",
+        "url": "https://detail.design/resource"
+      },
+      {
+        "label": "About",
+        "url": "https://detail.design/about"
+      },
+      {
+        "label": "Rene Wang",
+        "url": "https://rene.wang"
+      },
+      {
+        "label": "Rene Wang",
+        "url": "https://rene.wang"
+      },
+      {
+        "label": "Smarter Word Break",
+        "url": "https://detail.design/detail/smarter-word-break"
+      },
+      {
+        "label": "Human-generated em dash",
+        "url": "https://detail.design/detail/human-generated-em-dash"
+      },
+      {
+        "label": "Smart Corner Morph Animation",
+        "url": "https://detail.design/detail/smart-corner-morph-animation"
+      },
+      {
+        "label": "Hold Option for Underlying Details",
+        "url": "https://detail.design/detail/hold-option-for-underlying-details"
+      },
+      {
+        "label": "Name-Derived Placeholder",
+        "url": "https://detail.design/detail/name-derived-placeholder"
+      },
+      {
+        "label": "Hold to Reveal Shortcut Hint",
+        "url": "https://detail.design/detail/hold-to-reveal-shortcut-hint"
+      },
+      {
+        "label": "Inline Regex Tester",
+        "url": "https://detail.design/detail/inline-regex-tester"
+      },
+      {
+        "label": "Adaptive Text Color",
+        "url": "https://detail.design/detail/adaptive-text-color"
+      },
+      {
+        "label": "Repect Platform Language",
+        "url": "https://detail.design/detail/respect-platform-language"
+      },
+      {
+        "label": "Unified Login Field",
+        "url": "https://detail.design/detail/2-in-1-log-in-field"
+      },
+      {
+        "label": "Avoid Browser Default Back Behavior",
+        "url": "https://detail.design/detail/avoid-browser-default-back-behavior"
+      },
+      {
+        "label": "Clicking the Input Label Focuses the Input Field",
+        "url": "https://detail.design/detail/clicking-the-input-label-focus-the-input-field"
+      },
+      {
+        "label": "",
+        "url": "https://x.com/detaildotdesign"
+      },
+      {
+        "label": "Follow",
+        "url": "https://twitter.com/intent/follow?screen_name=detaildotdesign"
+      },
+      {
+        "label": "",
+        "url": "https://detail.design/sponsor"
+      }
+    ],
+    "icons": [
+      "https://detail.design/favicon.ico?favicon.3fgmecbgqgesf.ico",
+      "https://detail.design/favicon.ico",
+      "https://detail.design/icon-128-circular.png",
+      "https://detail.design/icon-256-circular.png",
+      "https://detail.design/icon-512-circular.png"
+    ],
+    "ogImage": "https://detail.design/og.png",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": []
+}

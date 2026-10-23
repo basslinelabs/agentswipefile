@@ -1,0 +1,13 @@
+[
+  {"name":"AppKittie","url":"https://appkittie.com/","category":"Apps","discovery":"https://x.com/jacobrodri_/status/2112173498827522137","note":"App research and onboarding references; verify agent access on official site."},
+  {"name":"Jiro","url":"https://jiro.build/","category":"Websites; Agent context","discovery":"https://x.com/iamtanzil_/status/2110941301344481761","note":"Design prompts and references for AI-assisted site building."},
+  {"name":"Kage","url":"https://kage.design/","category":"Websites; Agent context","discovery":"https://x.com/codestirring/status/2102713839720808675","note":"Landing-page and component references with agent prompts."},
+  {"name":"Godly","url":"https://godly.website/","category":"Websites","discovery":"https://x.com/iamtanzil_/status/2110941301344481761","note":"Curated websites and interaction inspiration."},
+  {"name":"Awwwards","url":"https://www.awwwards.com/","category":"Websites","discovery":"https://x.com/iamtanzil_/status/2110941301344481761","note":"Awarded websites, design collections, and creative references."},
+  {"name":"Appshots","url":"https://appshots.design/","category":"Apps","discovery":"https://appshots.design/","note":"Mobile app screenshots and flow research."},
+  {"name":"Nicelydone","url":"https://nicelydone.club/","category":"Apps; Websites","discovery":"https://nicelydone.club/","note":"Real web-app screens and user-flow examples."},
+  {"name":"UI Sources","url":"https://www.uisources.com/","category":"Apps","discovery":"https://www.uisources.com/","note":"Mobile product interactions and flow references."},
+  {"name":"Email Inspire","url":"https://www.emailinspire.com/","category":"Emails","discovery":"https://www.emailinspire.com/","note":"Email campaign inspiration and searchable examples."},
+  {"name":"Pitch Deck Hunt","url":"https://www.pitchdeckhunt.com/","category":"Presentations","discovery":"https://www.pitchdeckhunt.com/","note":"Startup pitch deck examples and investor presentation references."},
+  {"name":"Fantastic Texts","url":"https://fantastictexts.com/","category":"SMS","discovery":"https://x.com/george__mack/status/1449790360566304769","note":"Historical X discovery; do not publish unless current source still works."}
+]

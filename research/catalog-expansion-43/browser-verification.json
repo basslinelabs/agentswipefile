@@ -1,0 +1,26 @@
+{
+  "topicFilters": "All eight topics return matching counts; all returns109",
+  "intersection": "Hooks +MCP +search Hookest returnsone withcorrectsixplans",
+  "emptyState": "Zeroresults +clear resetssearch/access/topic/sort/savedandURL",
+  "mobile": {
+    "width": 390,
+    "height": 844,
+    "horizontalOverflow": false,
+    "initialInspector": "closed",
+    "quickLook": "opensinlineandfocusesheading",
+    "copy": "successand755charbriefverified",
+    "close": "returnsfocustoinvokingbutton"
+  },
+  "featuredOrder": [
+    "mobbin",
+    "bassline",
+    "refero"
+  ],
+  "scope": "Browserbehaviorandvisiblefactsverified; noauthenticatedvendorconnectorsornewformsubmissions",
+  "desktop": {
+    "width": 1440,
+    "height": 1000,
+    "horizontalOverflow": false,
+    "persistentInspector": true
+  }
+}

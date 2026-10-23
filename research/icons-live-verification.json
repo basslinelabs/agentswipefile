@@ -1,0 +1,9 @@
+{
+  "site": "https://agentswipefile.com",
+  "deploy": "6ad90b05b13aae206737236d",
+  "liveIcons": 66,
+  "allIcons": "HTTP 200, correct MIME and matching asset hash",
+  "catalog": "66 icon URLs present",
+  "cards": "66 identity logos rendered",
+  "sourceFacts": "preserved"
+}

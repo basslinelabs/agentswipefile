@@ -1,0 +1,1586 @@
+{
+  "bassline": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.07
+    }
+  },
+  "posts-design": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.58
+    },
+    "markdown": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.01,
+        "placement": 0,
+        "resource": 0.98,
+        "unclear": 0.01
+      },
+      "confidence": 0.97
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.02,
+        "placement": 0,
+        "resource": 0.95,
+        "unclear": 0.03
+      },
+      "confidence": 0.93
+    }
+  },
+  "foreplay": {
+    "api": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.1,
+        "placement": 0,
+        "resource": 0.88,
+        "unclear": 0.02
+      },
+      "confidence": 0.84
+    },
+    "browserExtension": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.17,
+        "placement": 0,
+        "resource": 0.81,
+        "unclear": 0.01
+      },
+      "confidence": 0.75
+    },
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.11
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.11,
+        "placement": 0,
+        "resource": 0.87,
+        "unclear": 0.02
+      },
+      "confidence": 0.83
+    },
+    "platform_ChatGPT": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.13,
+        "placement": 0.01,
+        "resource": 0.83,
+        "unclear": 0.03
+      },
+      "confidence": 0.77
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.1,
+        "placement": 0,
+        "resource": 0.87,
+        "unclear": 0.03
+      },
+      "confidence": 0.83
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.15,
+        "placement": 0,
+        "resource": 0.79,
+        "unclear": 0.06
+      },
+      "confidence": 0.72
+    }
+  },
+  "monroe": {
+    "api": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.04,
+        "placement": 0,
+        "resource": 0.95,
+        "unclear": 0.01
+      },
+      "confidence": 0.93
+    },
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.18
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.05,
+        "placement": 0,
+        "resource": 0.94,
+        "unclear": 0.01
+      },
+      "confidence": 0.92
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.03,
+        "placement": 0,
+        "resource": 0.96,
+        "unclear": 0.01
+      },
+      "confidence": 0.95
+    }
+  },
+  "really-good-emails": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.52
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.93,
+        "placement": 0.01,
+        "resource": 0.05,
+        "unclear": 0.01
+      },
+      "confidence": 0.91
+    },
+    "platform_HubSpot": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.93,
+        "placement": 0,
+        "resource": 0.06,
+        "unclear": 0.01
+      },
+      "confidence": 0.91
+    },
+    "platform_Klaviyo": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.94,
+        "placement": 0,
+        "resource": 0.04,
+        "unclear": 0.02
+      },
+      "confidence": 0.92
+    },
+    "platform_Mailchimp": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.93,
+        "placement": 0,
+        "resource": 0.06,
+        "unclear": 0.01
+      },
+      "confidence": 0.91
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.96,
+        "placement": 0,
+        "resource": 0.02,
+        "unclear": 0.02
+      },
+      "confidence": 0.95
+    }
+  },
+  "mobbin": {
+    "api": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.08,
+        "placement": 0,
+        "resource": 0.85,
+        "unclear": 0.07
+      },
+      "confidence": 0.8
+    },
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.43
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.1,
+        "placement": 0,
+        "resource": 0.89,
+        "unclear": 0.01
+      },
+      "confidence": 0.85
+    },
+    "platform_ChatGPT": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.07,
+        "placement": 0.01,
+        "resource": 0.88,
+        "unclear": 0.04
+      },
+      "confidence": 0.84
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.17,
+        "placement": 0.01,
+        "resource": 0.78,
+        "unclear": 0.04
+      },
+      "confidence": 0.71
+    },
+    "platform_Cursor": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.12,
+        "placement": 0.01,
+        "resource": 0.84,
+        "unclear": 0.03
+      },
+      "confidence": 0.79
+    },
+    "platform_Figma": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.06,
+        "placement": 0,
+        "resource": 0.9,
+        "unclear": 0.04
+      },
+      "confidence": 0.87
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.05,
+        "placement": 0,
+        "resource": 0.87,
+        "unclear": 0.08
+      },
+      "confidence": 0.83
+    }
+  },
+  "getdesign-ai": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.86
+    },
+    "markdown": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0,
+        "placement": 0,
+        "resource": 1,
+        "unclear": 0
+      },
+      "confidence": 1
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.01,
+        "placement": 0,
+        "resource": 0.99,
+        "unclear": 0
+      },
+      "confidence": 0.99
+    }
+  },
+  "recart-campaign-library": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.82
+    },
+    "platform_Klaviyo": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.94,
+        "placement": 0.01,
+        "resource": 0.02,
+        "unclear": 0.03
+      },
+      "confidence": 0.92
+    }
+  },
+  "deck-gallery": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.49
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.07,
+        "placement": 0,
+        "resource": 0.86,
+        "unclear": 0.07
+      },
+      "confidence": 0.81
+    }
+  },
+  "refero": {
+    "figmaPlugin": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.02,
+        "placement": 0.01,
+        "resource": 0.95,
+        "unclear": 0.02
+      },
+      "confidence": 0.93
+    },
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.12
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.21,
+        "placement": 0.03,
+        "resource": 0.74,
+        "unclear": 0.02
+      },
+      "confidence": 0.65
+    },
+    "platform_Figma": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.04,
+        "placement": 0.02,
+        "resource": 0.93,
+        "unclear": 0.01
+      },
+      "confidence": 0.91
+    }
+  },
+  "motion-creative-strategy-library": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.13
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.9,
+        "placement": 0,
+        "resource": 0.01,
+        "unclear": 0.09
+      },
+      "confidence": 0.87
+    }
+  },
+  "email-love": {
+    "api": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.73,
+        "placement": 0,
+        "resource": 0.26,
+        "unclear": 0.01
+      },
+      "confidence": 0.64
+    },
+    "figmaPlugin": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.87,
+        "placement": 0.01,
+        "resource": 0.11,
+        "unclear": 0.01
+      },
+      "confidence": 0.83
+    },
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.73
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.4,
+        "placement": 0,
+        "resource": 0.58,
+        "unclear": 0.02
+      },
+      "confidence": 0.44
+    },
+    "platform_ChatGPT": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.48,
+        "placement": 0.01,
+        "resource": 0.48,
+        "unclear": 0.03
+      },
+      "confidence": 0.31
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.51,
+        "placement": 0.01,
+        "resource": 0.45,
+        "unclear": 0.03
+      },
+      "confidence": 0.35
+    },
+    "platform_Figma": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.89,
+        "placement": 0.01,
+        "resource": 0.09,
+        "unclear": 0.01
+      },
+      "confidence": 0.85
+    },
+    "platform_HubSpot": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.67,
+        "placement": 0.02,
+        "resource": 0.24,
+        "unclear": 0.07
+      },
+      "confidence": 0.56
+    },
+    "platform_Klaviyo": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.76,
+        "placement": 0.02,
+        "resource": 0.17,
+        "unclear": 0.05
+      },
+      "confidence": 0.68
+    }
+  },
+  "60fps-design": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.2
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.11,
+        "placement": 0.03,
+        "resource": 0.85,
+        "unclear": 0.01
+      },
+      "confidence": 0.8
+    },
+    "platform_ChatGPT": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.1,
+        "placement": 0.05,
+        "resource": 0.79,
+        "unclear": 0.06
+      },
+      "confidence": 0.72
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.2,
+        "placement": 0.04,
+        "resource": 0.74,
+        "unclear": 0.02
+      },
+      "confidence": 0.65
+    },
+    "platform_Cursor": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.19,
+        "placement": 0.03,
+        "resource": 0.75,
+        "unclear": 0.03
+      },
+      "confidence": 0.67
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.6,
+        "placement": 0.05,
+        "resource": 0.28,
+        "unclear": 0.07
+      },
+      "confidence": 0.47
+    }
+  },
+  "adcreative-ai-ad-library": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.07
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.89,
+        "placement": 0,
+        "resource": 0.01,
+        "unclear": 0.1
+      },
+      "confidence": 0.85
+    }
+  },
+  "appkittie": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.04
+    },
+    "platform_ChatGPT": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.15,
+        "placement": 0.02,
+        "resource": 0.79,
+        "unclear": 0.04
+      },
+      "confidence": 0.72
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.16,
+        "placement": 0.02,
+        "resource": 0.78,
+        "unclear": 0.04
+      },
+      "confidence": 0.71
+    }
+  },
+  "appshots": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.3
+    }
+  },
+  "aspire-content-hub": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.09
+    }
+  },
+  "attentive-texts-we-love": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.28
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.91,
+        "placement": 0.01,
+        "resource": 0.03,
+        "unclear": 0.05
+      },
+      "confidence": 0.88
+    },
+    "platform_Shopify": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.11,
+        "placement": 0.01,
+        "resource": 0.87,
+        "unclear": 0.01
+      },
+      "confidence": 0.83
+    }
+  },
+  "awwwards": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.32
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "placement",
+      "probabilities": {
+        "parent_product": 0.28,
+        "placement": 0.61,
+        "resource": 0.1,
+        "unclear": 0.01
+      },
+      "confidence": 0.48
+    }
+  },
+  "backgrounds-supply-freebies": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.88
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.95,
+        "placement": 0,
+        "resource": 0.04,
+        "unclear": 0.01
+      },
+      "confidence": 0.93
+    }
+  },
+  "bigspy": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.11
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.19,
+        "placement": 0,
+        "resource": 0.71,
+        "unclear": 0.1
+      },
+      "confidence": 0.61
+    }
+  },
+  "billo-creative-insider": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.49
+    }
+  },
+  "cohley": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.14
+    }
+  },
+  "collect-ui": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.31
+    }
+  },
+  "cta-gallery": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.62
+    }
+  },
+  "email-inspire": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.58
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.13,
+        "placement": 0,
+        "resource": 0.59,
+        "unclear": 0.28
+      },
+      "confidence": 0.45
+    }
+  },
+  "getdesign-md": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.32
+    },
+    "markdown": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.01,
+        "placement": 0,
+        "resource": 0.99,
+        "unclear": 0
+      },
+      "confidence": 0.99
+    }
+  },
+  "inboox-ai": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.06
+    }
+  },
+  "insense": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.05
+    },
+    "platform_Shopify": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.07,
+        "placement": 0,
+        "resource": 0.89,
+        "unclear": 0.04
+      },
+      "confidence": 0.85
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.07,
+        "placement": 0,
+        "resource": 0.87,
+        "unclear": 0.06
+      },
+      "confidence": 0.83
+    }
+  },
+  "inspora-design": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.29
+    }
+  },
+  "jiro": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.21
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.07,
+        "placement": 0,
+        "resource": 0.92,
+        "unclear": 0.01
+      },
+      "confidence": 0.89
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.11,
+        "placement": 0,
+        "resource": 0.87,
+        "unclear": 0.02
+      },
+      "confidence": 0.83
+    },
+    "platform_Cursor": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.11,
+        "placement": 0,
+        "resource": 0.85,
+        "unclear": 0.04
+      },
+      "confidence": 0.8
+    }
+  },
+  "kage": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.34
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.01,
+        "placement": 0.24,
+        "resource": 0.74,
+        "unclear": 0.01
+      },
+      "confidence": 0.65
+    }
+  },
+  "klaviyo-flow-library": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.24
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.97,
+        "placement": 0,
+        "resource": 0.01,
+        "unclear": 0.02
+      },
+      "confidence": 0.96
+    }
+  },
+  "land-book": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.53
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.07,
+        "placement": 0,
+        "resource": 0.9,
+        "unclear": 0.03
+      },
+      "confidence": 0.87
+    }
+  },
+  "landingfolio": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.23
+    },
+    "markdown": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.26,
+        "placement": 0.02,
+        "resource": 0.7,
+        "unclear": 0.02
+      },
+      "confidence": 0.6
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.15,
+        "placement": 0.01,
+        "resource": 0.82,
+        "unclear": 0.02
+      },
+      "confidence": 0.76
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.21,
+        "placement": 0.01,
+        "resource": 0.76,
+        "unclear": 0.02
+      },
+      "confidence": 0.68
+    },
+    "platform_Cursor": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.26,
+        "placement": 0.01,
+        "resource": 0.68,
+        "unclear": 0.05
+      },
+      "confidence": 0.57
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.41,
+        "placement": 0.01,
+        "resource": 0.23,
+        "unclear": 0.35
+      },
+      "confidence": 0.21
+    }
+  },
+  "lapa-ninja": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.34
+    }
+  },
+  "loadmo-re": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.84
+    }
+  },
+  "mailcharts": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.12
+    }
+  },
+  "marketing-mcp": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.7
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.06,
+        "placement": 0,
+        "resource": 0.93,
+        "unclear": 0.01
+      },
+      "confidence": 0.91
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.03,
+        "placement": 0,
+        "resource": 0.95,
+        "unclear": 0.02
+      },
+      "confidence": 0.93
+    }
+  },
+  "marketing-skills": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.78
+    }
+  },
+  "messageduck": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.41
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.2,
+        "placement": 0,
+        "resource": 0.67,
+        "unclear": 0.13
+      },
+      "confidence": 0.56
+    }
+  },
+  "meta-ad-library": {
+    "api": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.07,
+        "placement": 0.01,
+        "resource": 0.92,
+        "unclear": 0
+      },
+      "confidence": 0.89
+    },
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.66
+    }
+  },
+  "milled": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.2
+    }
+  },
+  "minea": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.17
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.65,
+        "placement": 0.01,
+        "resource": 0.2,
+        "unclear": 0.14
+      },
+      "confidence": 0.53
+    }
+  },
+  "navbar-gallery": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.72
+    }
+  },
+  "nicelydone": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.79
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.06,
+        "placement": 0,
+        "resource": 0.93,
+        "unclear": 0.01
+      },
+      "confidence": 0.91
+    },
+    "platform_ChatGPT": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.11,
+        "placement": 0.01,
+        "resource": 0.85,
+        "unclear": 0.03
+      },
+      "confidence": 0.8
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.1,
+        "placement": 0,
+        "resource": 0.86,
+        "unclear": 0.04
+      },
+      "confidence": 0.81
+    },
+    "platform_Cursor": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.12,
+        "placement": 0,
+        "resource": 0.84,
+        "unclear": 0.04
+      },
+      "confidence": 0.79
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.03,
+        "placement": 0,
+        "resource": 0.9,
+        "unclear": 0.07
+      },
+      "confidence": 0.87
+    }
+  },
+  "og-folio": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.25
+    }
+  },
+  "one-page-love": {
+    "api": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.08,
+        "placement": 0.01,
+        "resource": 0.9,
+        "unclear": 0.01
+      },
+      "confidence": 0.87
+    },
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.74
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.02,
+        "placement": 0,
+        "resource": 0.98,
+        "unclear": 0
+      },
+      "confidence": 0.97
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.04,
+        "placement": 0,
+        "resource": 0.95,
+        "unclear": 0.01
+      },
+      "confidence": 0.93
+    },
+    "platform_Cursor": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.05,
+        "placement": 0,
+        "resource": 0.93,
+        "unclear": 0.01
+      },
+      "confidence": 0.91
+    }
+  },
+  "page-flows": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.08
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.09,
+        "placement": 0,
+        "resource": 0.77,
+        "unclear": 0.14
+      },
+      "confidence": 0.69
+    }
+  },
+  "panoramata": {
+    "api": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.21,
+        "placement": 0,
+        "resource": 0.74,
+        "unclear": 0.05
+      },
+      "confidence": 0.65
+    },
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.1
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.3,
+        "placement": 0.01,
+        "resource": 0.67,
+        "unclear": 0.02
+      },
+      "confidence": 0.56
+    },
+    "platform_ChatGPT": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.29,
+        "placement": 0.01,
+        "resource": 0.66,
+        "unclear": 0.04
+      },
+      "confidence": 0.55
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.24,
+        "placement": 0.02,
+        "resource": 0.71,
+        "unclear": 0.03
+      },
+      "confidence": 0.61
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.19,
+        "placement": 0,
+        "resource": 0.78,
+        "unclear": 0.03
+      },
+      "confidence": 0.71
+    }
+  },
+  "panoramata-sms": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.17
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.81,
+        "placement": 0,
+        "resource": 0.16,
+        "unclear": 0.03
+      },
+      "confidence": 0.75
+    },
+    "platform_ChatGPT": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.8,
+        "placement": 0,
+        "resource": 0.15,
+        "unclear": 0.05
+      },
+      "confidence": 0.73
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.81,
+        "placement": 0.01,
+        "resource": 0.14,
+        "unclear": 0.04
+      },
+      "confidence": 0.75
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.77,
+        "placement": 0,
+        "resource": 0.12,
+        "unclear": 0.11
+      },
+      "confidence": 0.69
+    }
+  },
+  "pipiads": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.09
+    }
+  },
+  "pitch-deck-hunt": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.47
+    }
+  },
+  "postscript-flow-templates": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.23
+    }
+  },
+  "recent-design": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.47
+    }
+  },
+  "saasframe": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.17
+    },
+    "platform_Figma": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.03,
+        "placement": 0,
+        "resource": 0.96,
+        "unclear": 0.01
+      },
+      "confidence": 0.95
+    },
+    "platform_Webflow": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.11,
+        "placement": 0.02,
+        "resource": 0.81,
+        "unclear": 0.06
+      },
+      "confidence": 0.75
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.09,
+        "placement": 0.01,
+        "resource": 0.77,
+        "unclear": 0.13
+      },
+      "confidence": 0.69
+    }
+  },
+  "saasframe-email-flows": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.04
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "parent_product",
+      "probabilities": {
+        "parent_product": 0.44,
+        "placement": 0.01,
+        "resource": 0.41,
+        "unclear": 0.14
+      },
+      "confidence": 0.25
+    }
+  },
+  "ui-sources": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.09
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.15,
+        "placement": 0,
+        "resource": 0.84,
+        "unclear": 0.01
+      },
+      "confidence": 0.79
+    },
+    "platform_ChatGPT": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.2,
+        "placement": 0.01,
+        "resource": 0.77,
+        "unclear": 0.02
+      },
+      "confidence": 0.69
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.29,
+        "placement": 0.01,
+        "resource": 0.66,
+        "unclear": 0.04
+      },
+      "confidence": 0.55
+    },
+    "platform_Cursor": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.17,
+        "placement": 0.01,
+        "resource": 0.79,
+        "unclear": 0.03
+      },
+      "confidence": 0.72
+    }
+  },
+  "seesaw": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.75
+    }
+  },
+  "supahero-io": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.18
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "placement",
+      "probabilities": {
+        "parent_product": 0.02,
+        "placement": 0.91,
+        "resource": 0.06,
+        "unclear": 0.01
+      },
+      "confidence": 0.88
+    }
+  },
+  "swipe-worthy": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.21
+    }
+  },
+  "swipekit": {
+    "api": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.05,
+        "placement": 0,
+        "resource": 0.93,
+        "unclear": 0.02
+      },
+      "confidence": 0.91
+    },
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.08
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.05,
+        "placement": 0,
+        "resource": 0.91,
+        "unclear": 0.04
+      },
+      "confidence": 0.88
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.05,
+        "placement": 0,
+        "resource": 0.86,
+        "unclear": 0.09
+      },
+      "confidence": 0.81
+    }
+  },
+  "tiktok-commercial-content-library": {
+    "api": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.1,
+        "placement": 0.01,
+        "resource": 0.88,
+        "unclear": 0.01
+      },
+      "confidence": 0.84
+    },
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.51
+    }
+  },
+  "tiktok-creative-center-top-ads": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.37
+    }
+  },
+  "tiktok-one-content-suite": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.09
+    }
+  },
+  "tiny-texts": {
+    "freeAccess": {
+      "type": "noul",
+      "noul": 0.62
+    },
+    "mcp": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.21,
+        "placement": 0.02,
+        "resource": 0.76,
+        "unclear": 0.01
+      },
+      "confidence": 0.68
+    },
+    "platform_ChatGPT": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.29,
+        "placement": 0.03,
+        "resource": 0.67,
+        "unclear": 0.01
+      },
+      "confidence": 0.56
+    },
+    "platform_Claude": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.31,
+        "placement": 0.03,
+        "resource": 0.64,
+        "unclear": 0.02
+      },
+      "confidence": 0.52
+    },
+    "priceEvidence": {
+      "type": "choice",
+      "choice": "resource",
+      "probabilities": {
+        "parent_product": 0.28,
+        "placement": 0.01,
+        "resource": 0.69,
+        "unclear": 0.02
+      },
+      "confidence": 0.59
+    }
+  }
+}

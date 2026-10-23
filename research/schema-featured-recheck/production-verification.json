@@ -1,0 +1,15 @@
+{
+  "base": "https://agentswipefile.com",
+  "htmlRoutes": 91,
+  "indexableRoutes": 90,
+  "catalogRecords": 66,
+  "resourceMediaAndMarkdown": 198,
+  "coreAssetsHashMatched": 216,
+  "sourceIcons": 66,
+  "sourcePreviews": 66,
+  "schemaGraphs": "present on every HTML route; semantic checks passed locally",
+  "catalogAndSkill": "exact artifact hashes",
+  "wwwRedirect": "verified",
+  "indexingHeaders": "no production noindex",
+  "forms": "markup retained; no new test submission or notification sent"
+}

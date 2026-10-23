@@ -1,0 +1,10 @@
+{
+  "budget_usd": 5,
+  "groups": {
+    "success": {
+      "calls": 251,
+      "accounted_usd": 0.050335529999999996
+    }
+  },
+  "accounted_usd": 0.050335529999999996
+}

@@ -1,0 +1,568 @@
+{
+  "id": "resp_0d33cd4854e59fe3006ad860674a4487d0a49f3d2637ecd9bb",
+  "object": "response",
+  "created_at": 1792565351,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "openai"
+  },
+  "completed_at": 1792565399,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5.5-2026-04-23",
+  "moderation": null,
+  "output": [
+    {
+      "id": "rs_0d33cd4854e59fe3006ad86068580887d0955af8cde5a097a1",
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq2GCXUE_xXaVyLlIw4YC11p45Ni3slozXkKwdzBCDiQz95tyhznZNbyyG2TsUrzPRMcm8mFE1HZeHHCVEdiN89jMNFnAXhaPmLRsJyI7sOqFKsmyRgNBJzYjvucjTkAYRh03OFTZFF2YzD0KRGaXo7AxtT2b9Hy9QjpeFipSAif5-ypo4KN9cfSz_67N-9sekuON0OG17zskAeXcZSd28WQd6pQuCLBFAlJ8NdaUTagwzBlmBMDNfApFz3dNyO4S7Du6UFcfdkqzjnFwVasvWjyBz0J20nwFTm-C3y3AEPRHGilLg41gvjf5VctqerbcyBXclz_vgCuFIQiHpTxIzg49BtcRDoWt8RKQKKv1tvv2M4ow7Uh99Yd1oiIGureFYvj327uQ3cieQ7Hzfi3oD9R--45W57WKdjSePLWlosAoOQ49FOs3PZSb0Ko4NIBG8hK6yRi99fuzOsDnES0sQnnsecGl71Dqxg8ZZikgZzpcORzs0BJN2ikDvRRtYLOVhYtLtp4H5y0FhRGj7s08jMzT0lWbHi45idvgLxLs_p3ZG4y6S0wuyaP5hmwUB-_bXmC3vr2He1zD0ovzeZlx4qiftDqd1Q_OMRQe3oztmK49lJ9h47Dm_Om2tU2GszM6_gwkji_dvw9SNF9K1TlmG0QPVW9k9a0-0wI-8Ktu4UwTGljfo6dYVLq4FFv2abwHbfJz1vUz2_fad6YDL4j0JT9etCpNjgFKeExAY7jGmu0HVUTbOnEFrcmDD8ubwpo_wctwqe2mmQIDwyDsMxCUqIOauXFqY8-wd_3bolZiVMCJ8-a1QPeQuW9S0bZf55gs6r9YXYYNVjyziMFTcLOscztEVt0KcT2ie__5ESr-3jhKIyHoWaRLdSBegUkL6bwS9DTyYByRrqhRwDOhMi9EpmdkwjcoIKVwEekmnrh_qjA2h3MFFCOp5Zu4pL8ginIuOEVVb7H0_2nb-j4m3oqF6xOkJwlaiIlclEaD1Y664rYlv2IhBLroOieCbSiK3IBlXxLvREi3QG47zTVbjfPZgHmT-DCFhfIdMww8aDXYPEGsd5xiob_YC8Ymmxk54Nd7xoFdxHYEdB5Ti2uQP3eDNk9QatwslKtEcTH3u0n87aCD5neOUwEUmnpuZWCkptMzx-901omnYiZNdFcVCFH8uQWYlADVOszKfgy3BO-uJ4oAx_TVMbPvQ1n2lxEkYXWZsI1XDLbQOFlKs8KcX3xIs6l01zK_f0ElkuzCF-flvRJqzpyn-BfjYEpttGNS2Y6sp1VqRSXbmKE_fE2vhHrZYlJP37ju61dSKSB9octgVq2xaJGRHwzfEXmNQ5KuJ7E0gJaqhhF4ZmkhwcyFsT-hBScoTbihod5aLqH_wS7Fw522HKGu5gAPLZVXKB8E4n7a_3IeVxn4xuHG3Cq9HsCOF-oa_UZ3n2iGcZMkCAhiPTnJfQ_hJ-SJQFDTIKZuQHVV-VSBJn152-LzXtDTDMjA9gVcKyFAL-fek9uujHCz66qWpZBitLE5CHadt_j7nVSb4LpnK9UtIpw3BdFvmTTfZC5R4OG0AtL5RtZFlCCsIp6WQcdY8HRmBbYb-EPCDPyVfbsuj43koER7I5_bK88J_c2AwtaJvDB5J8OCKfGcJS_LBpUaP3vb0eniL91uFtEl-iHj3_32ao5fOj9NQJ7qLBROGjZh9GQDaHqM9bxzOF29EZCM-SCPuO_rBrTrz8UWMJQQX6-jRQny082YCkJIF9Miu9GzqFJMSQe7wJRYY5A_7ZpVCIWLKF80Ju3DebrJoEPvtuipErGfaPBlkwyp4zat7BmcuTBJ69xD2GLbC-5kxkZCa09lryriE5N6xmZF-YIBPEIC9s0UbWJnhf7hdyTrhOT3--0XL7WmRJndt7VY_lEx3RASlrihlMkbbtGWAtCZNLeBfajPyfje1QDaxh-8omwmfFrWQMaSrcDNxrfrKG_mvZrkKkn7r9zuEkz7MOecSx7i7G2-9Ul5zS7wdCPCjpJSm-Bblh6aO79mMsrpjUVyCershQyfSVbgqqQ9qpXYkVw7VgV41g8F8XfvUTE27mpAffuglRRbO8fAcD7rtA3CN_xr9LXgMQvInJfnb1EiLIrC08CQnpiyg0Vbk7Rqqh2MNrt6GZhDUV1xXwDbCAzSUPWpvTFapWpAZ-kWm9posqNcftUIKoSKq-aU3z9BcUHKgKU1yU1hObLEISX5FQU9dy6w5WYbM_A6WyTDfHLYdUTzf1Y9Iaobgkotw3gchacwKk6VimMhExv-P2X-983EV6z2OI9Evj-tEzlx3IYo0YfcyF19mDZ-C42OU0ScUk75yg_rAf4gQyPLpVKx5Thw_aLdj1dP1XX-UHkIFcELm_qsyX6St28Imr22cNTPidCC8K1-pTGUiy4FW4o7xsxcbZS1IhHvcT1v4pzfHuWXgO0Q9KTdTvGz4X36jie5CjuQx__HcaTcLvp9N5qq_VO96YiEWgjIFniBOU9SM6SSblGaacpsAhLkNlk8JLZO6MkpmsVHZcpbIRAhZ_pHlFkvyVmP4_G0ZQMWM7zUgX4WJAb-qVdQE3QsrQjE6atRCy_yr-iaypolnbs8jziDHaUvfFV207VU09zd4eX3lHo5dxMaP-K1_3-1T8_j11XHBJGo736c68LKt9Em2Xg79zOHUlTUGoAfxjrZUo7_P7IugfEWAMATR0m3JjvcWBazlx-wlXCtjubiVFPAORhdF1vChx1_3LFDiqoyNBN3j_kYW88Y36R7dVtIIRNopGuRbFQolLp8RnvazePj4sBvsRBak_9e6c-ZPzFJYxfLzueEqCN0TQGS_q7r0gIWl8E9J1g6cx8qpBTFcPhT76hwSKjUNaCkE59wrf_x9J4N6hmtfK3NPdBoqYEW-JmSW8Pqmogf-162OuFqTr17WWUWhDab1dbyOgGdh_XU87GmG74GcW4NZRs0BzzuDN0ixMQ_Ml3vHczsUeFtrN31VXlv5M18Utz9zgDFzrXz5ciPHqYa7xdlJiJOcTTXFoTXd0c_9oTv9TdkWjK43pwLYuS02E7BN-7dMnHIgOkp0g9ybF_JnhQwthdE4v-Gg3a7Aw_AKlQ7iWtrNLqrHvSINPWcTeH6zxLO4BEktzYvxtdsxoQHpVKGKLURhLMfiof7abLnAKSvAHmdKsAKy2ZhOBoNrDXw5jBkL0SS7xwzNV9IgL2kHJNNAejqzI83Rm6y-zFRH_jxOwBKKQoJ2bTVYjH4d2TV5z1A2kVtagZLIfRuI4GXixhi32iOxQxDvO9F7P-hQqSQ1RMnmwvUL2DqdvjpTcPMbxqe0Xmyrk98ciOTnGHmWfNEz9pHxWCbheJTkSM929uWNnwOKcJJ3SgI9s5xxVLZ_npzGuVgUGAeeurZAp7GDZwVOcJYb-I2Aj0YYDwiF8vuw7hjIrh_CPNgdTs5u09M8wWtllxzKfLWGJRPaQtU_ola425HFMafEt5gwLA9UnX_DPvcHluMivqo2TSuUfFE=",
+      "summary": []
+    },
+    {
+      "id": "ws_0d33cd4854e59fe3006ad8606a37bc87d0a12b3dca1d3fd147",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "\"swipe file\" site:reddit.com/r/ /comments/ design inspiration email SMS UGC app website library",
+          "\"content reference library\" site:reddit.com/r/ /comments/",
+          "\"design inspiration\" \"library\" site:reddit.com/r/ /comments/ reddit",
+          "\"AI agents\" \"swipe file\" reddit"
+        ],
+        "query": "\"swipe file\" site:reddit.com/r/ /comments/ design inspiration email SMS UGC app website library",
+        "sources": [
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/graphic_design/comments/1u5yu8o/where_do_you_get_your_inspiration/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/graphic_design/comments/1m6ar19/design_inspiration_websites/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/interiordesigner/comments/1xa3lo8/where_to_find_design_inspiration/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/graphic_design/comments/1sa8hmg/removed/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/web_design/comments/1pqdd4b/whats_the_one_design_inspiration_tool_you/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/ProductManagement/comments/spgdnb"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/aiagents/comments/1ox8cu2/how_to_make_your_first_10k_with_ai_agents_without/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/designfreebie/comments/1tkptoo/free_uiux_resource_library_with_tools_inspiration/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/astrojs/comments/1vju2o2/need_design_inspiration_suggestions_for_an/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/interiordesignideas/comments/1jcfu7j"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/Design/comments/1h7vb18/how_do_you_make_sense_of_your_design_inspiration/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UXDesign/comments/1j9kz1s"
+          },
+          {
+            "type": "url",
+            "url": "https://id.reddit.com/r/micro_saas/comments/1sqlt25/what_micro_saas_are_you_building_and_marketing/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs_0d33cd4854e59fe3006ad8606ca82887d0aa33228e13f6235b",
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq2GCXZ6kqZEBpOc8s4aYISnagWJzDfsah47GrVqsm0_KQoijcaoCGOI1OJE1GaFiEEjsF1h0i_wGSKe8wF6Db48lB7ho3vILg_IEfvL7TSgIX6MG4sU34L4czs-yMvZPPVVcd8vEFTz0xd6H5nSb5FY3vtvUO5Zry4vrQRNCQ7oYjqgDx8Mz7ZEMQonOa9ICEwIYimfLu1xEUWJAOLudRAu6RgYIbQLEMNgRCTZJL3DVxOMDG53IoLLFHEotwS7CQFLXsShwekAnqQOgOoUFLJ8fqiIrxVH1XGP7PPW30CgXvpPLXh1S3dZD0UBoEVEHZQY885sb40EpgDspIDRHv_jGsN17gBAqQ8usxgKApnQVKY3HcqDaduxueJXN0roUGCRC2_lnekqvlW16BU5EBzD-NSQ8dlZm8-NZgKbzaF4PGi1t03ptalxWzDJrbBYlxrE2eFOgtoBwrsAF3RFfZN2bEwfl3o31ZHzeWQDW6SHgnp8bEFxAOr12EqvIjFdDZc0iHDI5BidlcYvo3ZN2knZKOKGu4VVeDXa_WqyheudncBa7MAxyNmEjkIkGY_CdosEKRUOBZptbu6lUNpT6lMTxNm-I12A82FEth0BFyZeBlhnsV9-QZ0Caqk2WU08FDTQaPrTO-x2OpEO0Qpq3kBOWss6RiFFE1qmlkrFstaAZZVH55IMZu-IRWyuFLdz0tG7iYQp5rnWlnKp3kf5hn02bPGIed3FqV7pvo5h-gRPHvk-aSw5CfkqZJN5U5zKjZJ6KTMNu9lemKxtST046GV6nimr_YJLYd8KoMXh4Yxv_vtKTECs_2a5h-CqjqLUA7gKiewAhxvQW-xBdKAqcphdS5pn6gLlWfMy-gdKPmK-QFY8zGp48dDAPxm6cRG4bJvgnr61dOi2p4gjt7Ooek35RUicjtQ7lrAzTcXmaEG3ywM_N3hBBOPqw-29H0vQUqc2mzxQthjbsLPHQd3Gk_j0vcLZlPuKXf6FLia4HrRxMWvcTmkBEZXfrKnJUfTd7mtPHH6KEC9x9gp3BF8pSrFR-DKkYHdwhWIr-bhK7WCPJ0kmxk5ZKiCT-vRBL7KzyaOQT1h4K98umf7wqyhxYSKq73Iy9KD4anuI-_oqRP2yb_eqLp9_L7vB7bOczynK6tTES221_Eakarz0blaA2Rm9Ty44PCwpYnFNDa09cBXdYfFPU2xC9WZwbVnrEs0ySAD81oI0CIR-o56Uyst5tqiiUhrS4FWtBd40CFTOC6Ob3wwAKBHpAXqNrBaDlJjZehP8Jg4XYX1LyRqLr_6Uw-ufBrwIouNrhQH_NTF4YRDcQB6qJ74HOLkxzqUwVAKRjRsJoy2XcWmrEJsWEXgHDOCJbqOf4LW1bVKV08QrtM1IweRQJsYRJRZ1dhlpEYNRfMIedz00l7LJbCc7q-Vg9SaXT5vasuI0tuH0HFusio12cPr4nHNsP2Tx0xHrO3e00dt7G6_0qnIyQhdBuh223H6HRt_Zn-E84Nr-GHSNDzt1vXIXvKFJ1fKU8Q53YAX5bz6atXk14Bi5q1PWxGJ9yIvsJv_pPBZRp_1lUZYVB3XYAhI7lYpljJQQHTHcA9ZjGy60vHdTbS1srRZE0zRFnWl7dcYPyFUbPWEb2eLdX-wDwxOHY2nlhba0FPUoOCTKMjjHwSzzzPSsvfHom-V-JBEtGJ1IoBUrEeOfzbIRIjloRNJmUMlCqdTmcjvhbbAho38jicA_COkPfbQ9_9U9inMExeG6cOGWMMMCnfsk3-tWee0J4=",
+      "summary": []
+    },
+    {
+      "id": "ws_0d33cd4854e59fe3006ad8606d054887d087632982842149a0",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "\"content reference libraries\" site:reddit.com",
+          "reddit \"content reference libraries\"",
+          "\"content library\" \"swipe file\" site:reddit.com/r/ /comments/",
+          "\"swipe files\" \"email\" site:reddit.com/r/ /comments/"
+        ],
+        "query": "\"content reference libraries\" site:reddit.com",
+        "sources": [
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/copywriting/comments/12dltd5"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/SaaS/comments/19505td"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/copywriting/comments/icy0c7"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/copywriting/comments/qgtjpp"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/Zettelkasten/comments/sx0kkx"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ws_0d33cd4854e59fe3006ad8606e577c87d08e1def28c3690dd0",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "\"swipe file\" \"UGC\" site:reddit.com/r/ /comments/",
+          "\"UGC\" \"library\" \"inspiration\" site:reddit.com/r/ /comments/",
+          "\"ad library\" \"UGC\" site:reddit.com/r/ /comments/",
+          "\"content library\" \"UGC\" reddit"
+        ],
+        "query": "\"swipe file\" \"UGC\" site:reddit.com/r/ /comments/",
+        "sources": [
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UGCcreators/comments/1s5tmkf/these_ugc_formats_keep_showing_up_in_winning_ads/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/AskMarketing/comments/1tisgs4/meta_ad_library_showing_different_image_than_my/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UGCcreators/comments/1v0mci1/anyone_else_have_issues_with_clients_using_your/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UGCcreators/comments/1usmthz/struggling_with_ugc/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/FulfillmentByAmazon/comments/w5e004/a_better_way_to_get_ugc_creatives_for_your_amazon/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/PPC/comments/wdn4f5/a_better_way_to_get_ugc_creatives_for_your_video/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UGCcreators/comments/1v9uvn2/a_brand_i_worked_with_was_running_a_creators/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UGCcreators/comments/1una5va/has_a_brand_ever_kept_running_your_content_after/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UGCcreators/comments/1vfmcge/landed_3_ugc_retainers/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UGCcreators/comments/1sbm31h/established_lists/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/PaidOnlineJobs/comments/1uhnhyk/hiring_ugcshort_form_video_content_creator/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/techugc/comments/1wgdm0m/hiring_ugc_creators_for_music_marketing_agency/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/learning-hub/articles/what-is-a-subreddit"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/learning-hub/search-results?95aa0e00_page=6"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/learning-hub/articles/how-to-build-a-community"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/learning-hub/articles/ab-test-example"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/learning-hub/search-results?95aa0e00_page=19"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/learning-hub/search-results?95aa0e00_page=2"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/learning-hub/articles/video-marketing"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/learning-hub/articles/carousel-ads-strategies-tips-and-examples"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/smb/ecommerce-advertising-trends"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/learning-hub/search-results?95aa0e00_page=9"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/learning-hub/articles/how-to-build-a-community?trk=article-ssr-frontend-pulse_little-text-block"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs_0d33cd4854e59fe3006ad86071e97487d0af3471a8e61e036e",
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq2GCXx23h1-xcmbN8qfCAHLToLiPpc4OUfGQWUrrwpZfFn9JVr7YXwurAruEfEdUUeg9yCFXsGW5625sSJBEdq3nEl0gnLhlAA0o6Do40TJ1rfxHjkSbvIRn9QNvPbGucU_OI7kfBOsjUFFXEHB_HuSSbdk4DaDevBg5HdVxMeKQnhywascFEXHd1LB-MN7HpRA7WgLpWJ-2v3gFonK4zfbp4U3vc-r7oarRIYDyuIVx_yeM2cphGJzMZaVFiIpEMDfK9j0EK_GIfSb3xdMhwFC69F6hwAb6g6JW-tVofhIB6EwgEQVVE1cbVG-j1olBMPFk8rUo-vSWtqwUlG_ekr70Ds39Ka6X5igEiLqo-lX2GkxxdcKL1ulSd7nANe2WrbJkzjnDoROGjAr0XDyT14qxLWsCIHUKrTkl4YGwPgtsRwT0f8xgLjeaoPuYL2v1BxFb4WUoBkFS9w1B2virWRCe1oLm4peJ3UJeKngOpygM01CeM5IO35p_YoV2YnzlzYXiYg84aB2Z8XujkKu6c45bsSDQwXJOb1oGnf_RJ3rXELRRsbXWTd3yqmFWc0UCAT7HFOehGskjD6-Pa5zNi-XV0BJ-74OQ5BlIy8aBe9tMj7hwNyBN6Ao4-efh6RC2pxHCrBzcRHmBhy_98ai1K6EpESiE5_StYPmVcFebwZzCD2rN_HDgvCqu15jzx9BnUJoTtn0G0GXzJEf50oaF6hN_o0XOxLEEzCeSyCRAAzPdAOz0WZfS0ivx3lJuKmN6muiZWEt5hDZ7ShjQOUhvSZis51OabUWRCg0Yjdrl6vL984Refsmf2zyQlckPvC33cuc9UGT1CHeOetcbfg2EBZZxgt1RTCO8ti9zhxVdqnBKR0TGrkOTxZkHH0yHsE0HRjyi-AxXEREr6hQkLUkAnswKyDON_xyJDpInN6qQNyQ_t8vheeCFOIw_PsWxN35-n-njf0pf5NOhxLq4JosNXkKiLP0C1mEeA3CPC2YJXUMVWRNfo23awprM7Q_WGDyNfxJCob4ZjUVeO2Cv0WLj9GwJntGN9WFljMB_2ztHrW-TiEp9CHZ_NBAYhMP9KKPOqTHTzuxauUmlmfBJjTG41RfOj0QsY8KHkxSg049P1Ndkv1oNump6TAzk1RlL3WGBwrWazcEmmxGp8ZtcmfprXJ1LeIGyX8kCnc99CIYg1zFThPFxrEwey5qxoZxDJAND8TvtTsm0pV9fvlURtLRyhjV19JgHsBG5YH-2qFQxzPa8xUNCeP8ZO-0pCudT_ANZRGraFmfrji9Ahvy7849eXDmmqOySws8MIY8FBjcGQWvp-qMWT0Rp7mQbtR0cvMgYFVScfa3qEgAt8jh-gOXi2BvaXszV2J0q5x5y4hUVTUcilRJEZi1cHu6QiQSl594DSxtOlXQjLKPVAGWpxcvun7Z4hwtX8LOMSgZYReuiG7Wf1lgVbDTOCuY8hRp9n7RA5MgGLF2GtSXlaSc_rwHOHXvyx9xcin0-l4G4cDYTyNBKTZOPBqzY9_phaPla_RpD_lp8-zmh2ZLmALHWP45uJY7QPP_vC02QxeR1tG4O_tyaz4l6YGrz1pbhgut2jB4G4Hrude_m9nqAI-6AjfkZnMTCKF7tfOubbkVV6MhSeKQo2ILY=",
+      "summary": []
+    },
+    {
+      "id": "ws_0d33cd4854e59fe3006ad86071fc4487d0ae0383315f66de60",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "\"email inspiration\" \"library\" site:reddit.com/r/ /comments/",
+          "\"email swipe file\" site:reddit.com/r/ /comments/",
+          "\"SMS\" \"swipe file\" site:reddit.com/r/ /comments/",
+          "\"SMS\" \"inspiration\" \"library\" site:reddit.com/r/ /comments/"
+        ],
+        "query": "\"email inspiration\" \"library\" site:reddit.com/r/ /comments/",
+        "sources": [
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/emailmarketingnow/comments/1u46oo4/i_work_with_an_archive_of_15m_ecommerce_emails/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/SideProject/comments/1dbq3yl"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/FindingPMF/comments/1scq38c/12_cold_email_frameworks_that_are_currently/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/SideProject/comments/1l9izlg"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/Entrepreneur/comments/v898jw"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/SaaSMarketing/comments/1l9ivma"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/Emailmarketing/comments/1xaohoj/how_do_i_create_professional_marketing_emails/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/u_SquareAd5886/comments/1e9l84k"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/copywriting/comments/hu5z27/essential_tools_for_copywriters/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/jobsearch/comments/1wtqumo/removed/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/GMail/comments/1vtx8no/this_is_getting_out_of_control/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/SaaS/comments/1l8ppgx/weekly_feedback_post_saas_products_ideas_companies/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.business.reddit.com/learning-hub/search-results?95aa0e00_page=10"
+          },
+          {
+            "type": "url",
+            "url": "https://af.reddit.com/r/Accounting/comments/1kglyf4/how_often_do_you_use_chatgpt_on_the_job/?limit=500"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs_0d33cd4854e59fe3006ad86074876c87d08dabdf8dafcfe359",
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq2GCXWQ9SqC6Rc8t_4BX_EDaIHMiY1uG9PzP9lxzzzscoiUVLa3-Ai90KI0lDd0Gffi5MyR-PivGOYO_1LUQnUNmJsNLpMa2awMYMEaxIxWXKDMP1midxSmOO5wl-stW4ANx7A57HoLx_QrktXrl950JDHD8UycYIVliZFaBIKUmQGA3x6XmAuOc26l1Y7g5IylTjpKCofmxABFztTBSP0P__D2AbdaobOtkpuPNsweBu66rxfJU9U2uHstLmLFebI09m0YWSj0Q8d4rcUEEDVzWYjzecCEOAOAc8kZhoMGRF4R7xEOwNu6Zb15N7L1mFM8uOJvr_S9gFxpkuKXAx5yOdYy8ZmLtyRzK2k2jx7ZVCa4Z8yt3rM9lPZzJyyKQjjT7U3IKorXF1omhSlQVnZhbctgakrZQJeOtBe5fUuOc95l2s28rHRWc_MFUIPBIsebZM_lxQWdN8BOg8gUVyYJehmwxDVfVqdC9ofRb-M3H_T2ZSVb5ig5KSmZxForctvls4Q0NlsIfBZfDESAEjmI_DUR20xTLwD3ZAleIsIZBXxknSDMnda6veY9V2fKmJVo0jzdesikOFm4-ErOJTk4cCcxQBkKiRlYv3lp7NL8ncMcj7C1XM8Sf7a_aQMDyLohltY31jCNB7LOixYVW5pLGzD5hSIo23EaI_xHgCwMJXi-4F7bZyHWDF2reST28tlxZ-quKesDMYgDryT3C70CtFnUaLfi72t8ftk2Ke-zobYSjovVwxlv-1xUXjhTWg6CJhQ4U_7NEHvpH-MfTU4YHo4umOByE6Nu0lv5V4ycE47_Rl5yvfUrAED8QtmFdKw4ZCefUzhMokOdISp1C2V8Vs-GYAiM_sFkODvHgO9t8PvkQ54geO5a3BkAfCV5sD4xyc1I34RkNFXRPnxNrxgmtDaEbXPRb6VcYtDWLS6_tAkQEvnq1VhcpCNjuY4mvLeMziehcttVr0PFBJHVCMDY8Ruxa3qbUnwK_lMSPwOHl8O-u_-W8vK9YNgZLlQpNdrJ0hjCzHkpOrq7JqAbhjZ4grGzl_yTJQExMGbdADkGR7RuxT1Lm2e2ooQnpw23-JRO5LGPCPdRTr4moVZWH2G4TbyicTHW_CJFJKE7ansKMERd7iOfMzH4d6NYcytge2dbFIxNO2bRmjGURKehsSskv6dT90_DP-XKaBqNrLZDNiZK4KSwc-xmKaW9X8rBAQyo88hXTr6jM_vUPjdjcu7cgnkYfmXSeuVPpIR0MIycdJJoGYM8TjhvllwUJ002hO7kKBJ3abpCiOdd_kE4-KcoLyIb5SRwFKD-hCXJB02uS-PBV7b65GwMjvEHEqDV7sY3abDyCQg4RP4OS4SAR4BfzFicaIDtknFgmd4Upta1nFSbC7gZ0myLkHBh2EML09pjkmWLhbJBylocx88ewl1uCn3O4LeGgHYnYo2-MLfHCm34mLijyxkTPgGNcq7H0XqGqcatA3fWQDviO2m8CjOya2N1lR-FA3OHfSJ8XNkf8eAebh55cUbtoU5ejBP8aVGtQ8lrAiL3YxIZl3DYliwHnwPONvTxrk84RpTrzuuqlMjLtec0xYLG5FwlTVee7axrT-Pr5g6O33uwmUYAamMvvFKEAYJzIpAykDIlhPwuhSOXnh3k4Tu3IWjomeSHvCIVZwQoUFQr-qTsf-GPAf01OqHeJM4VWeOqjAoR8OHRPAPgB7HWhtGuYRIiulH0K3FiPp-YXqtdyvR35yHVyAvoSzwichwe9DSEQkYFcwc_Mj_nIAqOYy9jMG2lk4HTTFTRAv",
+      "summary": []
+    },
+    {
+      "id": "ws_0d33cd4854e59fe3006ad86074ec2c87d0a81ea4c1d154a667",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "\"app inspiration\" \"library\" site:reddit.com/r/ /comments/",
+          "\"website inspiration\" \"library\" site:reddit.com/r/ /comments/",
+          "\"screenshot library\" \"design\" site:reddit.com/r/ /comments/",
+          "\"UI inspiration\" \"library\" site:reddit.com/r/ /comments/"
+        ],
+        "query": "\"app inspiration\" \"library\" site:reddit.com/r/ /comments/",
+        "sources": [
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UI_Design/comments/1x7kqrz/is_the_visual_hierarchy_clear_enough_for_a_ui/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/microsaas/comments/1nq8ogz"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UI_Design/comments/1vaq3uq/where_do_you_get_ui_inspiration_for_new_app/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/web_design/comments/14wv5sp"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/FigmaDesign/comments/1im89gz"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/webtools/comments/fro7s2"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UI_Design/comments/1bfaxu9"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/react/comments/1f0q6in"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/webdev/comments/1ofiszz"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UI_Design/comments/xieh8q"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs_0d33cd4854e59fe3006ad86077206887d0a0fb8888f3ec07ea",
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq2GCXzkVY6hLqhK869Fm0eivf_al70gwXp5a00DAQr9bindjBEEs1iTmY8n-k9C0V_p8zqdFPlfzK0Wh5G4G2ukDXZI7RO-lWsmaJHduu4pvXMn6itUrtGXDdhECZ1TKK5YsE_9FoGafB0y0V7WhRiODvbbVpNdFmhF0b2g8Bjr1wTC9DmClLCtwvo1ZRW8OXy8eEubNe6eGka4pAgYb5IQqH7jlQHXw9vQqhpUFVeDLrBby-B_6tg2jP3_S6upL8wayb6YXMi9L8ImhZreJMU4cMe5YHD5NLAgBocecsF-totBKV2pmho6plGR47MS66GJgu-BnitM7BXelKCx06exGXepIRbYNKvhCGOeF0zzDSJ0UzVsbeW0_LysnKEtk_RI4wzUDGFACWZ0aSClcjl205WbNc4TV-uvifGW64ZeM5pIS0CCEcU96AScEEPnc0zDm7oMRYKtU-LCp3r8LmGXY_01mvc1O4P87RglCiUp740ZP94si-grKzRmEuLn3QxdBTOeet8xM68cNIvwizrzvhCPUf2wb8Jx60-sGtfurZsUVz-50Udm1jWNm3NjXTgnmirdHKbIxAwDFaDpX2fyGWgjHASlzubav8InTU7zAHSdZCUDAorY7twE1fP6xhj-8LZKjO4I5mCgGQqov-q1I4jsLnCV6u_GqCUgeRe4d9w4BQX5QTdzGCyRtCEM3kg95R7RDKcBi0AT-XILhKBkEQB0iNxiw_WZWT-at_B80k8ktyZVwgAdmaUZ4j0pyFn35huAkX2zkvrL6kxgjS-mV735vNzXsz8mdmfRf-hUBEfC2KsBaW7aOGmo5Y7EMY8BW4i1KrMpeNXzf9hVS9JOPxpZfpwJrvyLGVi3kdQTpSk9HZZZRVfwNLRB4fYAkBRpddsMdzwnUGuUeW0nRaWQUNe9CUYTNtOZG6eHXYDbVLnMmFvsdL7CKy6icjBYPJBy-gg0YdBAGzNrmEfza27ZRtFzoMdlEw3bnfytW7AGU5kN5bC25-ngkQ6OG6b5_-e3rA5ffBFsNO5LF3whaZC4itt5u7ss1lEDOQfV0888vs4BzuzrUbx6XUeSp1OoiN2irlFst6yK70DN8csJ9o40fSk9M0upFJJQx7dSqtsUDwf8ztgtiulPi-8G-IaOQXd5zY2sK1-uUceg5gpdbXAFVAgChFFLIq2mFLfBi3vgkgsPxtrJ3weTszYQFSkSEUrNiHh5rAwMjjnFB05LMS33D94PV-u-7uwhGCIlfNtUZdlQPtd3felekmbkby8S3Ltqb8-m3Qbe2Vfhl54UibAsQbte761uBoA8mh6VK4yz6HfnPuIF_3JM8q_fjxGjL0slswp9eoi09wyOsYfTnluaJR1DFRlkskM7TprHarP60ga39m7V3wl4yq7nywLU9d3gNVK5X__cIbmiHUY1pi84BVs1qw5dUU32Fh2EV7fYTAbtDzu3juEROOE3qZqRodW93wuNQfCk7hPe9HdNHdztSDBEXOT69EHYuEDkteSngLkX7bb0eENC7oAiXVM_uYWuvkt4zu4Y09P6WjEYmtDMlZJA==",
+      "summary": []
+    },
+    {
+      "id": "ws_0d33cd4854e59fe3006ad860773b9c87d09101073e31c746ab",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "\"AI agent\" \"content library\" site:reddit.com/r/ /comments/",
+          "\"AI agents\" \"reference\" \"library\" site:reddit.com/r/ /comments/",
+          "\"AI agents\" \"design inspiration\" site:reddit.com/r/ /comments/",
+          "\"AI agent\" \"swipe file\" site:reddit.com/r/ /comments/"
+        ],
+        "query": "\"AI agent\" \"content library\" site:reddit.com/r/ /comments/",
+        "sources": [
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/MachineLearning/comments/1cy1kn9/d_ai_agents_too_early_too_expensive_too_unreliable/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/UXDesign/comments/1uke7pb/does_anyone_here_really_use_ai_and_agents_for/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/AISEOInsider/comments/1wakfc4/gemini_spark_ai_agent_builds_content_from_your/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1sma9w5/weekly_thread_project_display/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1vgbhal/weekly_thread_project_display/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1s9opnp/weekly_thread_project_display/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/LovingAIAgents/comments/1s6zt05/ai_agents_resource_list_curated_ongoing/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1uxa28y/weekly_thread_project_display/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1v3kc6x/weekly_thread_project_display/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1w5ehca/weekly_thread_project_display/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/arist/comments/1wcs1mf/we_built_an_ai_agent_that_handles_the_entire_ld/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.reddit.com/r/AI_Agents/comments/1p4z1hj/has_anyone_actually_built_real_ai_agents_looking/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs_0d33cd4854e59fe3006ad8607a4cfc87d0862c9485c356c79d",
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq2GCXyvrEORjvYVHmnqF8oCMduG8A_L6PlYtMUOdfZGdX2_AAsvYgC0Sg_YmvoWmsE_BJmgmXFbES5PwS36LlDu3ZoHGZCGxIUjGly2gu5f_g0qcl0UdtHbEYRB7xjYxv3sMeKQ0rw4IlMllzFE-9eNHyegikIV0Wt-YbBhdUfHBvlf38cqBuQAE2c61D2w1pu24QeoDKITqans6p1zx3fLq73sCx0cGZDQ928IOydesZgxwDmbK5Ju4DXgwFJkTXa2rqXOon_tpciUTU-23rUWleufvSqS9Bmje9l_GGyNVZPy6lZHKX3AX8DHHGJcwYxuZeLd6WX0KE_hCEYIbu170cOtMbHJsfvAGy_z34slRuOQG5efiEN0p3sBr23WkqxTrmKUnTGRb0jhGfipGFZoJqv8FG4ubcaCTmbAEz0b3ob3dbuou8jupVIquj2HI9lOD0OK9Yu803gUve7eSCEcH_ejinj-59CnYXHCU6cSXWRTDkg8XHrGVzhvqft7kJhyvn2L8cj6FUiCwCbvLXeRNIKwwzQWFFfslUypD2iOJRr7fcPU59tln0ER0_T-5A0HYJdPp0xQIAcf5zvACjRo5JryCebgYwiZxaGrik9Ixup9UnnOCkLX51Po7_SnRSrHXayG3rFF6UUijLGOkIaq5g8hT96xJytmRov07KquAjOA7FgksUOdIJRS64nOA7fT6k6EaG_3IDFCu4potsFt8Q7Q-w7cWUh-TG1OHkIdHTleV3_M2MEn9jO8yYInOhqzUmb8lZlLaNiF7mbULx_wdJcwNmN0KVrP4JE3ALbPrjnFsuc21iESoJ-cfjhZxW9wWF7mlko0Y9FysOurg0Zh8f7Sc6gvoHm1IfKm64UDcYMHLGaBxsiA2cJvY5ANE4Ji8XJ9dERfLGc_JP9qx-sQTiZnHdVbx6OH_AtCivnpzM3vQmyidpUP94n_Cge57YiGfb2oMiwboH7fyJ60Wry5tbWC2qx0I5891EOYY09VcWa0gfg5VhrI3zOXgk_CULjv3gPQC1nxtPmr7DTQ1CGoSkd1X6Kvp5S3LpoZzi3qBbXPhBurtc__V7W2N7CKJjsHzaLLCJUQAsQNqOVgVJn40Quy6DuuZWqYkVZ1kdLNm-7xuhMIwdDE-0btDZAimsQiSCHIfQIb2zaozes_cmu3WD96xwaIHmxQpNUaJUxF6KdDkzZgk8F8-q1QkmaDJyrKJkHdJNVnnIW8Cm8XMHG1Qsa75_NI-Ox4rG96lZHXmuuLpMBArvKoboLMiM0pifHZkwCHUywZpgWnWG-jfkPsJxB6kNZLkBsbvAgTka2HzJu1b2kCXs8a3YYyg8S9Tam1qM6rOztD7MAl28EtJhew_f7DdCaTwZPGRrPT_6aLcaekYuQjIsq6bF4AHzblpXqUlV8kTbL4z_AlvP8qLYRIK6E99YdXNtqedc6hY5Lyk-78uhJ-0EqXByGUo51hKdpI73hIL2HykyDCuNSN4k5DDFmbMWZwW_OmTCDcPh0RE_Es72WpAzTPfEkEKMth54iAUzWFmMOALqv77MAE7BbuaoOQxH5d2LrpsiiLSAe9NAzLi_JF3i6apsyKBy3vwtG5YWS-LMUf90CYHft5PPacj176nQXxIUD9ZW-2hKCYX4qLdEzJOAhLtlKGPbor4b_NC9ski0oZ2aXO7AK7rTVpnFuzicsA0rBCg5p_oGYXgqIguInPPgr0tUZrBnaGz__xNY1N8XEPRmbZkm7gyRfqVpHbkXuiB6OsbDIueJe_7929bfTeUDoO6JE1ZPmTPWKDVEiY5Qq-8XonkV8OZ5XABa4DFuKNnVWRQwrVBIXpWHwtN9wNdXGNuBgxWuqKJ2VVqQ7t9u4KVtBVGhC2eHTb5OXFUAjdsshmQUWxpnh-40Ti0sUeVJQrtV9FKzcgz8XZE03fW29KXh1t4GlYKWsnbwWa4_bBLQg1vrNll_2XtZf1_NE7LF7LqaiZnY0A6evEOlEfsuTP_GPJuCfl76IsTM4kpD6ys3JU-wIUPWRkDQ1ZMyFKWm3rmgk9DalSirkQPWYZTQKoq_a5nQwhjPRjCzs3yJkoY5DFpyBtjHEcOh0ozvCAJQI6k7UImkgV4JjWqU8iQ0S4k4rfYt9u80SOvLfvh7BhUCAN73zxKt8Q2Xtb8Qx0RXOeneh7I2xMHyjAlagBIMN4OaBalmeIC8Pn7_XdlNw7Lr_oWU_TqMyxg4u93BgkYjR3vyKrCVYYcNfNRHk0ImfwEGJ8av-q-gZBLzDJEBf8hYTGbiX2OCPvh_yCD5guEDQCZSEAWpx-dR9mills_pZpxZFZAT-dcF4Ot6ar-ok4T5F7S_CyI-r3un8e45KFjual5yaA5pvKUaDPY7OnONjbv39cwSMVYfRSGRPPbk_GgEjTMKApAkkcMndlEgMOeXtmCaF60xDv1OdYxWen5RxvwOcHtBKtAiBvfaaJ_k_ovre-53djBIiP3KOENYlCmOsx8K8UdOy3KQbOPa4WC2OTxhkQD71GqTC-xCz3dmdzkFN2Skceq6O9HoesXJwHuPIdJn1ptUkF7lKIcabjvSQnI2Lle-lJYmqSlEce0hcV4GcuomkWdttotFsCIiIStoXGdMmmOOZmNJ7W6ES9ZNwnDEkddsmo6XMDxKJKPOhCk5Uqb_5aRK2hc-l4Zt8VxNZJzC-KoDtHoJOJ44Np-EtUCZaXor9fXtW0UIVQJ_9YfRxMBolgrkvHMlHCnzhaxlAMEGTAMiZn9V92JQfy7p-dIQJ8slHCu7sGKOsLXj3LzoZEsOESibhDe75Janrc8gOfPRfN4oCax-OCG8ov_j7PdrQPkQDkpBt-2-0Zb2UuqzQaq7rasfY3S3HUzVidJh_DXtP3MPamXPovhqF593ik4Jj8uIeY20Y8XfbVAXmEsBIPfjTS_A7bJfYTaOIL-bhvHqQZOlVjD-3MlmhuiOWxNMjlWAGDTwquoNj2glKHIPg4VLHPDzztdlddPOoUlkjEbNDoU3few1136wAxrlJAsmO2TkgpnZ0ZqYuX6GI0UFHZA6krb5HO7M6YeHZxHUsr8a7tEFewCqugk5B4ee2fGYrVOBExgGhNLx4e2OwKlDcntTqSXzoM7W-40_M47yMF3jxuPKF51DNKXRbTSQTPpkUXhLoq4anMAmkYMRCDITnLChqJh7ad5PXLSZARwbjr9qrrLpliTJ99OGoTL5EBN_A9bSEJGby9ZUMUv03h3IlnwnJLU1ZTdtqyxp_5OEvhitu2NhPvcT2oYGBOfZt9w59Yx9BUv_wKNXvrSdlDOf8I6p33Yedsh9RkXnWuzeSD-AAxTvK1LvFXkmctRJy4gBJeymWQBitd8S6n4dFqyQn9Lgq9gv5kinOaHWneenPofcLpHx2ozAz8UWmPmxrCQmcQaoqqWSRKEP3MuwzOQeeCKTEwtdZXVzByzH6IiYkKD-OjxdMj7WFWlRVfxaWri8VuN2sw3x15oF8sFoxZ1XPWxW_umZkzRg1oR6qRzgVWZUCheaW8bEccCh4BgM__wJXEPl2qrf8CKSOI328xaufCGQ7GTWUIQevb1Y5vu137Uk5qzaQ1q_XDqZIxS30OWLGEp2FgD0XHO9qJRiKVgDGfDPJ95y0XDJvVV-DIe6AG6q1QQaxtNnU8Nn1ZA16Z07lH1Bm-9FLbt2Fh5TYu44T1Ep6vnqVpEhTyeZ5jimR6jD76giucYDSq7PxOM-BvdQIpDfQgqEGt-KFgBzzVqaW_XXDJfar4qAxLyLHGMh9OPjH3s-PTEitqa0X24IQJ61kqu9DeN2NXXkHcw0pk_V84q6ZI6JsVEvcxsylCgt6vBRLH_7WkwhFqnle_qUvjSmh_HBLLgfQNzuArgRwabmV-I-UJ9xxwUxoNZqvyL7prCL0M0oDYIS6pE-PA2NDut6D-ZlS6bDW-XX9-dX2FiXCWy24Y-ddheSaERSHeI0iGrTJd-qX06gnSrmDiFki7csr6dE9qbgY4i8Khqr3V6e41eQujSs_TSAm4qU_7meR7HxtXg5uVEObYfNjbEWCa2iDaP8HeLmH_hX4QElJFCJWTs1nKn7rO3YFdZSxpWDSirWN4MjTO20Del-BdMKsQisMwbIzt85oy5tHENOOsjkJcy5hTBytK2z4fiUnhEXuG3-uR9pTbMWCAGO2bUbB3RoZvqFF_urQy6fPqW-L_x_Us4RnnIE54DAaV260OYnQAqEQHl3mHKwIOnvYRchjB8U6N6NLx4Ke5aYbbjXmp4tQs5pj_2NidzOAZzNuZaHIEPUCIv-eaQKPe-mI_hH2YuApqnrRINoEDv6TA5N3TY5skw0ldwhZ6dFEn05RNJn_9bDT5f9T1saV3HavLWPWJwoEzFfOdkOrZ0BQoAzoJ_NT49tXqiW1wclaCi1-ZFcNZp3GpcPugQPewi1QkpOIl0oWub6P8micjNblEeTxAD0qtoFfEeUg-0pk_hX0l57-jXvVqFpP3nIq98pmKfLuK_EpdKk6NZA79pNIr1GxtCp7Sb01Jih0hnqkaSUQqwQCoBeuFWjRRNzisOV0O2mkEAzBaZonO8NX_yWyWTgpcZQB2HWs48HjeSpkX_XyZXKr8Yj_td_USrac_MUw2bsTCKGVb8W-wOMhPvSWnadc4o0UnX3CddjB0UzZnppPUQpvNxtR28m_gXiXf0yraOTac1L1fAkLPYrXFJdpXpZeTzGKxOWl7rKNgFc5ZcLIsMtCoboPXfmHpC_GksxoMpI7OaD1vvjkPQkyeyAbl1kVw-n5uTU-sGwDyjOBBOkRTba6Kkd8gFailtXxM-esqM7wfyCdogeyseKbUGv9s4YMlZiXJ-txniKb1bEX8MEloRX5y3P1ycScdtYZMkvQgQEW2dh7VRawWmEmzumTAMPuiPRIBVvTKk8UMVsvKqnw6Dlylul9aXLYcK98bUamEL-FdnZDhC_WhLwpuUbBLnWnQ8NJyvYmOFgmSWQQsRbs9F-3e1NKry1dIUT5AmT61jGgdzK7BROMttTp1GS2OlHbZexv5-5KJI0AgRGiA2s0fmMux4Wv-0eugewVG98rDZMdEKsTg9e2tjLU8NpzkPLhAdb5NogscbJrclEyflUBCs4zwfoVrRk-PHiljYeE_JY8P0Hhj8awqN2lbZS7ZhLmEe7BOVbTipmdx7o4deDlbUPit_EPhwuLy3h0LcKzcJpLZ6JJ4cOE4NgF791QpqEnA2vDz_85TcAgl4NPyVHxF2WDcWKpktHk_30NIdUVQh27ovqQjk5r6PvH1uLFuRnb-sCkS29HqbwK2d0b4aEdp1C5NTPPvaWqIQ2e_AKTtAxf8DQuZ8oSvUopI4i-VkxDbG3wXXR6LzyTLefBO1pbbgkY_h5xoPBhvrf2Kr7stYcnCBup3AKlQmIi646XYYE2cLQRtUbrWqKhkw0UJTHoYz8O-mV4uf3RDAc6E4rWI-IUgBES0dWmb4v3h5PdqCW_i6JYPUmv5ZOr3ldAmJiJhVagMWHYRXsC7cWjho6_iqn8r9Msn_xPr8UVMmH_0bM4xIBXpDimdaRaBsu37CXl1alrws7bdu3C_Z6wHyfRFnDKg9qgBne-hUX_OzQ98-vvY5pLG5bu6zu44eJ06ZAtqj0irok8d6zAP--urkF71LK9DsmQ3rXQsYod_jBouHY549mA2yZevmlGTECMIDsTvyLdoIuKw0o7Td6jmj5Zwg66bOOoOybFU2yM3GbXP0xu4rZZmBWBtX9cipOUobl-lL0jMpWUUN-QAWoLafUMxJMoRTb-iPRJ9G-IiDJVbYaNUxITBINULtByIdHfI1VKqStQB00HbOLkCEOe_hOTTWWQBXWIFTOZ24BI6caLpOf8PZdDn9Na-I871EDB3O1yUWShnznFWfblQNIfwVNN7X6RIktQDjEHfvteHpFvGQDHLxOMQN68RbVSXV3DV817aOkmsEHxhqGYu22lcB8TQA87IBZVedsyu_miR3E6opELtUn1vjymfkxmg7shoNgN18igulc-AzhtS1tjA5LoPnqUGsobcPm7cGadfUP5761WyPR7p_1AKDu5RfS0JinQOEHH26iS29oruY2qRfOEcKzkAR05jHYgydAbVv5QcMaD4DBtqSS5zmrKp4TRbuXldH86RqpZVxPbY74qUpT0up7qrSmbGMy_X918QAPJC2TAxuWsm9kgzqTftks2R7uCu6jUq79YM8_sQou8GeeReB_Kog5wRaOscDvjiB8QyHMzDMhQpb91eLNMTY5D4WKSF-8CArdvAODDsgTrN9iAicW3la4jKfRR00VKvEHOekCvod3NetsoyR7Y_5PHJabVAzwRBCHb3gWw34bZ-qoQMfsewMOmGyW_Jh-98zC6re2hM59w89yBnk0cbjVwzesS0S49L5Mk7HNKOMQoAKZqx1gGXBmA7LGMmDHNYL0nkdOryv0D_IcciUOkzHEa3jalkywq6Ez8s9JjNU6DsmTg0TtCyxLMU9aQAaiQjm1XUqCy_df6apwk_13QrzVk2ce9q8YcJ1NjGk8sDtlmUM84vK8iSoA6rSZAGw4YFBc8juNwD4P8dDxIs5L0ZClFG9_FpAkGstHEGl04nRV1f9nx26CctxxC-5LVo867tB-txHZ1BfWUoWsRgcumRoU9w61AEk2NQvJmBR58ZTHWCdGjVy_O23hkw1Q0_7TLZxWHKph3P2ifRXkTy5mYN_yVV60vf-9gTzCCyUTA3r884yY0UbnxfozVyqcdUSMBsSje08KWIo3SH3-Oc1j6bPF0BIfoObu6lSPUT430dWsv7ug0AJ8PwPa37o2Rw0-s9mKevBcYvIjxY3jXjYqyC3QU8niYjBhMkGf3IFaLtLE0YnOKfKAfxjrvolOrVq4SRkc_MEwGyQHnC1u2-ABbfIbMa-XOGJkx7bwgbvFyJKSNLoY2UY5vBBFHAe9ZXY3EtfUlZ8UwCaYDl-s5a6yjPpKZjWVYmrR2v9l-NIZdEHgGaynk6Co4cIsrvISE1Kgd9Z8YaPQhr7CYENw6nUCnWwpq-iOt7DA6LNIt_xaTwNr6sCep4LleGC6woyaLGq4f-Xiin9gtvOC52uVzOR1Zp7PTNhbmo0_EBOVKqnET2hKy_0AZ5lO2CTT6JJN9cLF4D9CPI7eJ6TFJIXmbOqfZCUqIoEGApQdRIZAMBkpOtqYtoWgx-P3XF_GAHiWijptGdFhVxDNRNWqhqHyJ_vSFZR8qfNl6z7AjExbLruIr3Ml-zxkJAXrCs6onoK-rMkAMCBXtw5WBCkt4L7Abex8GUpLAlT-3vYKfXhOwWvsr44LCHlLtX7MBZmX1WC4_CmvZCxMywNNUHGvzHeITCR8RNEXWjrtz_qzdrpzidzVbK_VmCUKlvDMAL5wuCl5EybL6YYXuIbJEfzts0bs00kOeXh6pPT5L99XvZcSXWQWsbnaIlJxPHkNKwnVtY1nDkqNGIB52U4UASQ3JByCe-kaPeO2wzbknkWli4MMmt5i5tbnYVIH7dfj7wL4Cw3OxR_NygraGSkdQ9VYx_Wtyzq1dl2pqViCM59VtRJE11yyNDDgRkdcZyhfEIKXXEtVM6Em6wMs8JJ5_PTMlC2B5kijofN9kuyPzA2dEZPCnJ9_T08dtP6zd6AjgoJj5Jctlcb7v4jdjKFzCcq7Rwff8eM9GU0N2PoRMKYD8IxGancqHgAX8l0f_DCJYqTm3_2iydOCjGP6MiN2wYHXJDk1Cbh13RObS1pPOOxnCfZSQCXd5R4TgLSpbozm0AkT35_lQLmjYkLvqf3rty8u_STo4jUSRgSPB4bcFKWg3AwJlpH2MMO5HWQ_VLaVUXiYrSUtWNDNzOKLOA==",
+      "summary": []
+    },
+    {
+      "id": "msg_0d33cd4854e59fe3006ad86080116487d09e5ecd2d0a028b39",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\n  \"items\": [\n    {\n      \"title\": \"Swipe file for UI/UX practices idea\",\n      \"url\": \"https://www.reddit.com/r/ProductManagement/comments/spgdnb/swipe_file_for_uiux_practices_idea/\",\n      \"subreddit\": \"ProductManagement\",\n      \"date\": \"2022-02-10\",\n      \"why_relevant\": \"Directly about building a visual swipe-file/reference database for UI/UX, landing pages, signup flows, payment pages, welcome emails, navbars, footers, and other SaaS/product examples.\",\n      \"relevance\": 0.98\n    },\n    {\n      \"title\": \"SAAS Marketers: Do you Use swipefiles? Which ones do you like?\",\n      \"url\": \"https://www.reddit.com/r/SaaS/comments/19505td/saas_marketers_do_you_use_swipefiles_which_ones/\",\n      \"subreddit\": \"SaaS\",\n      \"date\": \"2024-01-12\",\n      \"why_relevant\": \"Discusses swipe-file workflows for marketers, designers, and copywriters, including organizing ads, homepages, landing pages, emails, screenshots, and competitive touchpoints.\",\n      \"relevance\": 0.96\n    },\n    {\n      \"title\": \"How Do You Guys Create Your Swipe File?\",\n      \"url\": \"https://www.reddit.com/r/copywriting/comments/qgtjpp/how_do_you_guys_create_your_swipe_file/\",\n      \"subreddit\": \"copywriting\",\n      \"date\": \"2021-10-27\",\n      \"why_relevant\": \"Thread about how copywriters store swipe files across Google Drive, Google Docs, Trello, Notion, Gmail folders, screenshots, landing pages, and email examples.\",\n      \"relevance\": 0.94\n    },\n    {\n      \"title\": \"Zettelkasten + Swipe File?\",\n      \"url\": \"https://www.reddit.com/r/Zettelkasten/comments/sx0kkx/zettelkasten_swipe_file/\",\n      \"subreddit\": \"Zettelkasten\",\n      \"date\": \"2022-02-20\",\n      \"why_relevant\": \"Discusses combining structured notes with swipe files for copy examples, website screenshots, design galleries, print, web, email, and text reference libraries.\",\n      \"relevance\": 0.93\n    },\n    {\n      \"title\": \"Swipe files\",\n      \"url\": \"https://www.reddit.com/r/copywriting/comments/12dltd5/swipe_files/\",\n      \"subreddit\": \"copywriting\",\n      \"date\": \"2023-04-06\",\n      \"why_relevant\": \"Copywriting thread asking where to find swipe files for emails and sales pages, especially in specific niches; includes advice on building email swipe folders.\",\n      \"relevance\": 0.9\n    },\n    {\n      \"title\": \"Modern swipe files\",\n      \"url\": \"https://www.reddit.com/r/copywriting/comments/icy0c7/modern_swipe_files/\",\n      \"subreddit\": \"copywriting\",\n      \"date\": \"2020-08-19\",\n      \"why_relevant\": \"Discussion about modern swipe files, sales-letter collections, email lists, modern campaigns, and inspiration folders.\",\n      \"relevance\": 0.88\n    },\n    {\n      \"title\": \"Essential tools for copywriters?\",\n      \"url\": \"https://www.reddit.com/r/copywriting/comments/hu5z27/essential_tools_for_copywriters/\",\n      \"subreddit\": \"copywriting\",\n      \"date\": \"2020-07-19\",\n      \"why_relevant\": \"Includes discussion of using Notion as a swipe-file system and organizing examples such as email, ads, power words, and frameworks.\",\n      \"relevance\": 0.82\n    },\n    {\n      \"title\": \"I work with an archive of 1.5M+ ecommerce emails. Here are the patterns in the best abandoned cart emails.\",\n      \"url\": \"https://www.reddit.com/r/emailmarketingnow/comments/1u46oo4/i_work_with_an_archive_of_15m_ecommerce_emails/\",\n      \"subreddit\": \"emailmarketingnow\",\n      \"date\": \"2026-06-12\",\n      \"why_relevant\": \"Directly about an ecommerce email archive/swipe-file tool and extracting reusable patterns from large email reference libraries.\",\n      \"relevance\": 0.92\n    },\n    {\n      \"title\": \"We build a tool to find, bookmark and explore the finest emails \ud83d\udc8c\",\n      \"url\": \"https://www.reddit.com/r/SideProject/comments/1dbq3yl/we_build_a_tool_to_find_bookmark_and_explore_the/\",\n      \"subreddit\": \"SideProject\",\n      \"date\": \"2024-06-09\",\n      \"why_relevant\": \"Launch discussion for an email swipe-file/reference library that helps users discover, bookmark, monitor competitors, and analyze email campaign inspiration.\",\n      \"relevance\": 0.9\n    },\n    {\n      \"title\": \"12 cold email frameworks that are currently working for B2B SaaS (free swipe file)\",\n      \"url\": \"https://www.reddit.com/r/FindingPMF/comments/1scq38c/12_cold_email_frameworks_that_are_currently/\",\n      \"subreddit\": \"FindingPMF\",\n      \"date\": \"2026-04-05\",\n      \"why_relevant\": \"Cold-email swipe-file thread focused on reusable email frameworks for B2B SaaS, including structure, examples, and use cases.\",\n      \"relevance\": 0.86\n    },\n    {\n      \"title\": \"How do I create professional marketing emails without knowing how to code?\",\n      \"url\": \"https://www.reddit.com/r/Emailmarketing/comments/1xaohoj/how_do_i_create_professional_marketing_emails/\",\n      \"subreddit\": \"Emailmarketing\",\n      \"date\": \"2026-10-20\",\n      \"why_relevant\": \"Discusses email design workflows, templates, AI tools, and using Really Good Emails as a swipe file for marketing email inspiration.\",\n      \"relevance\": 0.84\n    },\n    {\n      \"title\": \"These UGC formats keep showing up in winning ads (1200+ ads analyzed)\",\n      \"url\": \"https://www.reddit.com/r/UGCcreators/comments/1s5tmkf/these_ugc_formats_keep_showing_up_in_winning_ads/\",\n      \"subreddit\": \"UGCcreators\",\n      \"date\": \"2026-03-28\",\n      \"why_relevant\": \"Analyzes Meta Ad Library examples and UGC ad formats, with a mentioned UGC swipe file; highly relevant to UGC content libraries and ad inspiration.\",\n      \"relevance\": 0.93\n    },\n    {\n      \"title\": \"A better way to get UGC creatives for your Amazon video ads.\",\n      \"url\": \"https://www.reddit.com/r/FulfillmentByAmazon/comments/w5e004/a_better_way_to_get_ugc_creatives_for_your_amazon/\",\n      \"subreddit\": \"FulfillmentByAmazon\",\n      \"date\": \"2022-07-22\",\n      \"why_relevant\": \"Discusses building a UGC content library for ecommerce/Amazon video ads and sourcing UGC creatives at scale.\",\n      \"relevance\": 0.88\n    },\n    {\n      \"title\": \"A better way to get UGC creatives for your video ads.\",\n      \"url\": \"https://www.reddit.com/r/PPC/comments/wdn4f5/a_better_way_to_get_ugc_creatives_for_your_video/\",\n      \"subreddit\": \"PPC\",\n      \"date\": \"2022-08-01\",\n      \"why_relevant\": \"PPC-focused version of the UGC content-library discussion, covering UGC creatives, video ads, and scalable creator sourcing.\",\n      \"relevance\": 0.86\n    },\n    {\n      \"title\": \"A brand I worked with was running a creator's video 5 years later. The creator had no idea.\",\n      \"url\": \"https://www.reddit.com/r/UGCcreators/comments/1v9uvn2/a_brand_i_worked_with_was_running_a_creators/\",\n      \"subreddit\": \"UGCcreators\",\n      \"date\": \"2026-07-29\",\n      \"why_relevant\": \"Discusses brand creative libraries, UGC usage tracking, Meta Ad Library monitoring, and potential app/tool needs for creators.\",\n      \"relevance\": 0.82\n    },\n    {\n      \"title\": \"Has a brand ever kept running your content after the usage window ended?\",\n      \"url\": \"https://www.reddit.com/r/UGCcreators/comments/1una5va/has_a_brand_ever_kept_running_your_content_after/\",\n      \"subreddit\": \"UGCcreators\",\n      \"date\": \"2026-07-04\",\n      \"why_relevant\": \"Relevant to UGC content tracking and ad-library workflows; discusses creator-side spreadsheets/tools and checking Meta Ad Library for active creative.\",\n      \"relevance\": 0.78\n    },\n    {\n      \"title\": \"Established lists?\",\n      \"url\": \"https://www.reddit.com/r/UGCcreators/comments/1sbm31h/established_lists/\",\n      \"subreddit\": \"UGCcreators\",\n      \"date\": \"2026-04-03\",\n      \"why_relevant\": \"Discusses finding UGC opportunities and using Meta Ad Library to identify brands running UGC-style video ads.\",\n      \"relevance\": 0.76\n    },\n    {\n      \"title\": \"Is the visual hierarchy clear enough for a UI inspiration library?\",\n      \"url\": \"https://www.reddit.com/r/UI_Design/comments/1x7kqrz/is_the_visual_hierarchy_clear_enough_for_a_ui/\",\n      \"subreddit\": \"UI_Design\",\n      \"date\": \"2026-10-16\",\n      \"why_relevant\": \"Very direct match for UI/design inspiration libraries; asks for feedback on a library of website interactions and animations.\",\n      \"relevance\": 0.92\n    },\n    {\n      \"title\": \"Feedback needed: is this screenshot library useful or just noise?\",\n      \"url\": \"https://www.reddit.com/r/microsaas/comments/1nq8ogz/feedback_needed_is_this_screenshot_library_useful/\",\n      \"subreddit\": \"microsaas\",\n      \"date\": \"2025-09-25\",\n      \"why_relevant\": \"Product-validation thread for a UI/UX screenshot library with thousands of images from SaaS websites across devices, intended for design inspiration and references.\",\n      \"relevance\": 0.91\n    },\n    {\n      \"title\": \"Where do you get UI inspiration for new app screens?\",\n      \"url\": \"https://www.reddit.com/r/UI_Design/comments/1vaq3uq/where_do_you_get_ui_inspiration_for_new_app/\",\n      \"subreddit\": \"UI_Design\",\n      \"date\": \"2026-07-30\",\n      \"why_relevant\": \"Discusses app-screen inspiration sources like Mobbin, Refero, Dribbble, competitor apps, screenshots, Eagle libraries, AI tools, and bookmark/reference workflows.\",\n      \"relevance\": 0.9\n    },\n    {\n      \"title\": \"As an app product designer, do you often take screenshots of apps on your phone for inspiration? My phone is currently filled with a lot of messy screenshots.\",\n      \"url\": \"https://www.reddit.com/r/FigmaDesign/comments/1im89gz/as_an_app_product_designer_do_you_often_take/\",\n      \"subreddit\": \"FigmaDesign\",\n      \"date\": \"2025-02-10\",\n      \"why_relevant\": \"Long discussion about collecting app screenshots for inspiration, organizing UI reference libraries, Mobbin, Notion, Figma, Google Drive, Pinterest, and screenshot retrieval.\",\n      \"relevance\": 0.89\n    },\n    {\n      \"title\": \"What\u2019s the one design inspiration tool you actually use over and over and why???\",\n      \"url\": \"https://www.reddit.com/r/web_design/comments/1pqdd4b/whats_the_one_design_inspiration_tool_you/\",\n      \"subreddit\": \"web_design\",\n      \"date\": \"2025-12-19\",\n      \"why_relevant\": \"Discusses design/UX inspiration tools, screenshot libraries, pattern sites, flows, Awwwards, Maxibestof, UI libraries, and real-world website/product examples.\",\n      \"relevance\": 0.88\n    },\n    {\n      \"title\": \"How do you make sense of your design inspiration collections?\",\n      \"url\": \"https://www.reddit.com/r/Design/comments/1h7vb18/how_do_you_make_sense_of_your_design_inspiration/\",\n      \"subreddit\": \"Design\",\n      \"date\": \"2024-12-06\",\n      \"why_relevant\": \"Directly about saving, tagging, organizing, and analyzing design inspiration collections, screenshots, bookmarks, boards, and long-term inspiration libraries.\",\n      \"relevance\": 0.87\n    },\n    {\n      \"title\": \"Design Inspiration Websites\",\n      \"url\": \"https://www.reddit.com/r/graphic_design/comments/1m6ar19/design_inspiration_websites/\",\n      \"subreddit\": \"graphic_design\",\n      \"date\": \"2025-07-22\",\n      \"why_relevant\": \"Thread sharing design inspiration sites and visual references; includes recommendations for resources like Pinterest, Behance, Fonts in Use, and conversion libraries.\",\n      \"relevance\": 0.82\n    },\n    {\n      \"title\": \"Does anyone here REALLY use AI and agents for actual design?\",\n      \"url\": \"https://www.reddit.com/r/UXDesign/comments/1uke7pb/does_anyone_here_really_use_ai_and_agents_for/\",\n      \"subreddit\": \"UXDesign\",\n      \"date\": \"2026-07-01\",\n      \"why_relevant\": \"Discussion of AI agents in design workflows, including using agents for UI sketching, prototyping, critique, design systems, prompts, and design inspiration resources.\",\n      \"relevance\": 0.84\n    }\n  ]\n}"
+        }
+      ],
+      "phase": "final_answer",
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 6
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "filters": {
+        "allowed_domains": [
+          "reddit.com"
+        ]
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 47359,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "output_tokens": 4378,
+    "output_tokens_details": {
+      "reasoning_tokens": 1332
+    },
+    "total_tokens": 51737
+  },
+  "user": null,
+  "metadata": {}
+}

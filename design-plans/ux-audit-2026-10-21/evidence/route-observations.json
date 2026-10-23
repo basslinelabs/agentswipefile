@@ -1,0 +1,857 @@
+[
+  {
+    "actions": [
+      {
+        "href": null,
+        "text": "Clear filters"
+      },
+      {
+        "href": null,
+        "text": "Copy agent brief"
+      },
+      {
+        "href": "https://reallygoodemails.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=really-good-emails",
+        "text": "Visit resource"
+      }
+    ],
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "INPUT",
+        "type": "search"
+      },
+      {
+        "label": "Filter access",
+        "tag": "SELECT",
+        "type": "select-one"
+      },
+      {
+        "label": "Sort resources",
+        "tag": "SELECT",
+        "type": "select-one"
+      },
+      {
+        "label": "Saved",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Really Good Emails details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Email Love",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Email Love details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Email Inspire",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Email Inspire details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Inboox.ai",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Inboox.ai details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Klaviyo Flow Library",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Klaviyo Flow Library details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save MailCharts",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview MailCharts details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Marketing Skills",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Marketing Skills details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Milled",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Milled details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Page Flows",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Page Flows details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Panoramata",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Panoramata details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save SaaSFrame",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview SaaSFrame details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save SaaSFrame Email Flows",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview SaaSFrame Email Flows details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Swipe-Worthy",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Swipe-Worthy details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Clear filters",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Close resource preview",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Copy agent brief",
+        "tag": "BUTTON",
+        "type": "button"
+      }
+    ],
+    "h1": "Email inspiration libraries",
+    "headings": [
+      "Really Good Emails",
+      "Email Love",
+      "Email Inspire",
+      "Inboox.ai",
+      "Klaviyo Flow Library",
+      "MailCharts",
+      "Marketing Skills",
+      "Milled",
+      "Page Flows",
+      "Panoramata",
+      "SaaSFrame",
+      "SaaSFrame Email Flows",
+      "Swipe-Worthy",
+      "No matching resources.",
+      "Choosing an email inspiration library",
+      "Really Good Emails"
+    ],
+    "mainExcerpt": "The collection\n66\nAds\n16\nUGC\n14\nEmails\n13\nSMS\n9\nWebsites\n27\nApps\n12\nSocial\n6\nPresentations\n2\nAgent context\n10\nDesign assets\n4\nSaved\n0\nGet the free skill\nFor agents\nField notes\nSuggest a resource\nSponsorship\nBrand assets\nHow we curate\nSearch resources\n/\nFilter access\nAll access\nAgent access\nFree access\nMCP\nAPI\nFigma plugin\nBrowser extension\nMarkdown context\nWorks with Claude\nWorks with Cursor\nWorks with ChatGPT\nWorks with Codex\nSort resources\nCurated\nName A–Z\nHome\nEmails\nEmail inspiration libraries\n\n13 resources to explore\n\nSaved\n\nExplore campaign archives, lifecycle examples, and email-design collections. Start with the job your message needs to do, from a welcome to a product launch.\n\nReally Good Emails\n\nEmail inspiration library\n\nEmails\nBrowser\nEmail Love\n\nEmail research library\n\nEmails\nMCP\nAPI\nFigma\nEmail Inspire\n\nEmail inspiration library\n\nEmails\nBrowser\nInboox.ai\n\nEmail reference library\n\nEmails\nBrowser\nKlaviyo Flow Library\n\nLifecycle template collection\n\nEmails\nSMS\nBrowser\nMailCharts\n\nMessaging intelligence library\n\nEmails\nSMS\nBrowser\nMarketing Skills\n\nAgent-skill collection\n\nAgent context\nEmails\nWebsites\nSkills\nMilled\n\nEmail campaign archive\n\nEmails\nBrowser\nPage Flows\n\nUser-flow library\n\nApps\nWebsites\nEmails\nBrowser\nPanoramata\n\nMarketing research platform\n\nEmails\nSMS\nAds\nMCP\nAPI\nSaaSFrame\n\nSaaS design library\n\nWebsites\nApps\nEmails\nBrowser\nSaaSFrame Email Flows\n\nSaaS email-flow library\n\nEmails\nBrowser\nSwipe-Worthy\n\nAnnotated swipe archive\n\nAds\nEmails\nBrowser\nChoosing an email inspiration library\n\nStart with the campaign you are building: welcome, product launch, promotion or re-engagement. A full email and its surrounding sequence tell you more than a subject line alone.\n\nCompare campaign archives with lifecycle and design libraries. Check whether the source inclu",
+    "overflow": false,
+    "url": "https://agentswipefile.com/libraries/emails/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [
+      {
+        "href": null,
+        "text": "Clear filters"
+      },
+      {
+        "href": null,
+        "text": "Copy agent brief"
+      },
+      {
+        "href": "https://usebassline.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=bassline",
+        "text": "Join the waitlist"
+      }
+    ],
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "INPUT",
+        "type": "search"
+      },
+      {
+        "label": "Filter access",
+        "tag": "SELECT",
+        "type": "select-one"
+      },
+      {
+        "label": "Sort resources",
+        "tag": "SELECT",
+        "type": "select-one"
+      },
+      {
+        "label": "Saved",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Bassline details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save posts.design",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview posts.design details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview getdesign.ai details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save getdesign.md",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview getdesign.md details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Jiro",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Jiro details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Kage",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Kage details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Landingfolio",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Landingfolio details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Marketing MCP",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Marketing MCP details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Marketing Skills",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview Marketing Skills details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save ScreensDesign",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Preview ScreensDesign details",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Clear filters",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Close resource preview",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Copy agent brief",
+        "tag": "BUTTON",
+        "type": "button"
+      }
+    ],
+    "h1": "Creative context for AI agents",
+    "headings": [
+      "Bassline",
+      "posts.design",
+      "getdesign.ai",
+      "getdesign.md",
+      "Jiro",
+      "Kage",
+      "Landingfolio",
+      "Marketing MCP",
+      "Marketing Skills",
+      "ScreensDesign",
+      "No matching resources.",
+      "Choosing creative context for an agent",
+      "Bassline"
+    ],
+    "mainExcerpt": "The collection\n66\nAds\n16\nUGC\n14\nEmails\n13\nSMS\n9\nWebsites\n27\nApps\n12\nSocial\n6\nPresentations\n2\nAgent context\n10\nDesign assets\n4\nSaved\n0\nGet the free skill\nFor agents\nField notes\nSuggest a resource\nSponsorship\nBrand assets\nHow we curate\nSearch resources\n/\nFilter access\nAll access\nAgent access\nFree access\nMCP\nAPI\nFigma plugin\nBrowser extension\nMarkdown context\nWorks with Claude\nWorks with Cursor\nWorks with ChatGPT\nWorks with Codex\nSort resources\nCurated\nName A–Z\nHome\nAgent context\nCreative context for AI agents\n\n10 resources to explore\n\nSaved\n\nFind design references, prompts, skills, and context tools that make a creative direction easier to communicate to your agent.\n\nFeatured\nBassline\n\nCreative context tool\n\nAds\nAgent context\nWaitlist\nposts.design\n\nSocial design library\n\nSocial\nAgent context\nMCP\nMarkdown\ngetdesign.ai\n\nDesign-context library\n\nAgent context\nWebsites\nMarkdown\ngetdesign.md\n\nMarkdown reference library\n\nAgent context\nWebsites\nMarkdown\nJiro\n\nDesign-prompt library\n\nWebsites\nAgent context\nMCP\nExtension\nKage\n\nAgent-ready design library\n\nWebsites\nAgent context\nMCP\nLandingfolio\n\nWebsite and component library\n\nWebsites\nAgent context\nMCP\nMarkdown\nMarketing MCP\n\nMarketing knowledge connector\n\nAgent context\nSocial\nWebsites\nMCP\nMarketing Skills\n\nAgent-skill collection\n\nAgent context\nEmails\nWebsites\nSkills\nScreensDesign\n\nApp-design library\n\nApps\nAgent context\nMCP\nChoosing creative context for an agent\n\nA good creative brief needs references plus an explanation of what to study. Choose a source that makes its access route, use case and practical limits clear.\n\nDistinguish a native MCP, an API, a downloadable skill, Markdown context and browser-only research. Documented access does not mean a connection has been tested.\nCompare supported clients, account requirements and pla",
+    "overflow": false,
+    "url": "https://agentswipefile.com/libraries/context/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [
+      {
+        "href": "https://usebassline.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=bassline",
+        "text": "Join the waitlist"
+      },
+      {
+        "href": null,
+        "text": "Save resource"
+      },
+      {
+        "href": null,
+        "text": "Copy research brief"
+      }
+    ],
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "BUTTON",
+        "type": "submit"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "BUTTON",
+        "type": "submit"
+      },
+      {
+        "label": "Save posts.design",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "BUTTON",
+        "type": "button"
+      }
+    ],
+    "h1": "Bassline",
+    "headings": [
+      "Where it comes in handy.",
+      "How it fits your workflow.",
+      "Pricing & what you get.",
+      "Start with a better brief.",
+      "Use the reference. Keep the work yours.",
+      "How to explore.",
+      "A few more worth a look."
+    ],
+    "mainExcerpt": "Home\nAds\nBassline\nCreative context tool\nFeatured\nBassline\n\nTurn saved ad references and brand context into reusable creative briefs for your AI workflow.\n\nEdited by Agent Swipe File · Updated October 21, 2026\n\nAds\nAgent context\nJoin the waitlist\nSave resource\nPublic page reviewed · 2026-10-21\nusebassline.com\nWhere it comes in handy.\nBrand-aware creative briefs\nReusable ad directions\nTurning saved inspiration into a starting point\n\nUseful when you have a reference you like and need a direction shaped around your own product. The public site currently invites visitors to join its waitlist.\n\nHow it fits your workflow.\n\nGive an agent reusable context. Turn saved ad references and brand context into reusable creative briefs for your AI workflow.\n\nConnections & plugins\n\nNative connectors and plugins were not established in the reviewed sources. Start with browser access and check the vendor for updates.\n\nDocumented connections have not been authenticated or tested by this directory. “Not established” means we do not have enough evidence, rather than that a feature is unavailable.\n\nPricing & what you get.\n\nThe reviewed public site invites users to join the waitlist. Public prices, native MCP/API access and plugin compatibility were not established.\n\nCheck official plans\nReviewed 2026-10-21 · Confirm billing, regional pricing, taxes and current allowances.\nA few things to check.\nPublic vendor documentation reviewed; no authenticated integration test.\nA screenshot is a preview of the source page, not proof of access to its private library.\nNative agent connectors and plugins were not established by the reviewed evidence. Browser research may still be useful.\nWaitlist access; do not assume immediate access or a public connector.\nStart with a better brief.\n\nAdd your brand and goal",
+    "overflow": false,
+    "url": "https://agentswipefile.com/resources/bassline/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [
+      {
+        "href": "https://refero.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=refero",
+        "text": "Visit resource"
+      },
+      {
+        "href": null,
+        "text": "Save resource"
+      },
+      {
+        "href": null,
+        "text": "Copy research brief"
+      }
+    ],
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "BUTTON",
+        "type": "submit"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "BUTTON",
+        "type": "submit"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save 60fps.design",
+        "tag": "BUTTON",
+        "type": "button"
+      }
+    ],
+    "h1": "Refero",
+    "headings": [
+      "Where it comes in handy.",
+      "How it fits your workflow.",
+      "Pricing & what you get.",
+      "Start with a better brief.",
+      "Use the reference. Keep the work yours.",
+      "How to explore.",
+      "A few more worth a look."
+    ],
+    "mainExcerpt": "Home\nWebsites\nRefero\nProduct-reference library\nFeatured\nRefero\n\nResearch real product interfaces and user flows across web and iOS.\n\nEdited by Agent Swipe File · Updated October 21, 2026\n\nWebsites\nApps\nVisit resource\nSave resource\nPublic page reviewed · 2026-10-21\nrefero.design\nWhere it comes in handy.\nInterface pattern research\nWeb and mobile flows\nGiving an agent visual product context\n\nStart with the interaction you need to solve, such as onboarding or search. Compare how several real products handle the same decision.\n\nHow it fits your workflow.\n\nBrowse creative references. Research real product interfaces and user flows across web and iOS.\n\nConnections & plugins\nMCP\ndocumented\n\nCheck the vendor for account, plan, permissions and usage limits.\n\nOfficial documentation\nAPI\ndocumented\n\nCheck the vendor for account, plan, permissions and usage limits.\n\nOfficial documentation\nFigma plugin\ndocumented\n\nCheck the vendor for account, plan, permissions and usage limits.\n\nOfficial documentation\nSupported clients & platforms\nChatGPT\nClaude\nCodex\nFigma\n\nDocumented connections have not been authenticated or tested by this directory. “Not established” means we do not have enough evidence, rather than that a feature is unavailable.\n\nPricing & what you get.\n\nA free preview covers approximately 3% of the library with basic search. Pro includes the broader Web/iOS library, flows, Figma plugin, MCP and skill. Paid amounts were not exposed in the reviewed page; product integrations use a separate business plan.\n\nFree preview\n$0\nFree tier\nApproximately 3% of the library\nTag and company search\n\nFull library, richer workflows and agent connections are described under Pro.\n\nCheck official plans\nReviewed 2026-10-21 · Confirm billing, regional pricing, taxes and current allowances.\nA few thin",
+    "overflow": false,
+    "url": "https://agentswipefile.com/resources/refero/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [],
+    "controls": [],
+    "h1": "A few notes for the creative process.",
+    "headings": [
+      "Where to find your next ad reference.",
+      "Better email references start with the campaign.",
+      "From a UGC reference to an original brief."
+    ],
+    "mainExcerpt": "Home\nA few notes for the creative process.\nA few notes for the creative process.\n\nShort, practical guides to finding useful references and turning them into original work.\n\nAds\nWhere to find your next ad reference.\n\nA practical way to choose ad libraries, swipe-file tools, and creative-strategy resources.\n\nRead the field note\nEmails\nBetter email references start with the campaign.\n\nChoose email inspiration by the job the message needs to do, not just the visual style.\n\nRead the field note\nUGC\nFrom a UGC reference to an original brief.\n\nUse creator examples to explain execution without copying a creator’s identity or footage.\n\nRead the field note",
+    "overflow": false,
+    "url": "https://agentswipefile.com/guides/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [],
+    "controls": [
+      {
+        "label": "Save Bassline",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "BUTTON",
+        "type": "button"
+      }
+    ],
+    "h1": "Where to find your next ad reference.",
+    "headings": [
+      "Start with the research question.",
+      "Use official sources for the original ad.",
+      "Use a workflow tool when retrieval is the problem.",
+      "Give your agent something to compare.",
+      "Sources worth exploring."
+    ],
+    "mainExcerpt": "Home\nField notes\nWhere to find your next ad reference.\nWhere to find your next ad reference.\n\nA practical way to choose ad libraries, swipe-file tools, and creative-strategy resources.\n\nEdited by Agent Swipe File · Updated October 21, 2026\n\nStart with the research question.\n\nAre you looking for a competitor’s current message, a new visual format, or a way to organize your own saved examples? Official ad libraries, creative-strategy collections, and swipe-file tools solve different parts of the job.\n\nUse official sources for the original ad.\n\nMeta Ad Library and TikTok’s commercial-content and creative resources help you inspect what the platform publishes. Their market coverage, date windows, and available metrics differ. An active ad does not establish that it is profitable.\n\nUse a workflow tool when retrieval is the problem.\n\nForeplay and Swipekit help organize references around boards and projects. A useful board needs a reason for saving each example: the hook, format, promise, demonstration, or call to action.\n\nGive your agent something to compare.\n\nChoose three references serving a similar job. Ask for the original links and an explanation of their structure. Then develop new directions around your actual product facts. Keep research and original production as distinct steps.\n\nSources worth exploring.\nFeatured\nBassline\n\nTurn saved ad references and brand context into reusable creative briefs for your AI workflow.\n\nAds\nAgent context\nAds\nExplore ↗\nForeplay\n\nKeep ad inspiration, competitor research, and creative briefs in one organized workflow.\n\nAds\nUGC\nMCP\nExplore ↗\nMotion Creative Strategy Library\n\nStudy ad formats, brand creative strategies, and audience perspectives before writing your next brief.\n\nAds\nUGC\nAds\nExplore ↗",
+    "overflow": false,
+    "url": "https://agentswipefile.com/guides/choose-ad-inspiration/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [
+      {
+        "href": "https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&utm_medium=referral&utm_campaign=skill",
+        "text": "Get it on GitHub"
+      },
+      {
+        "href": "/downloads/agentswipefile-skill.zip",
+        "text": "Download the skill"
+      },
+      {
+        "href": null,
+        "text": "Copy example"
+      },
+      {
+        "href": "/catalog.json",
+        "text": "Read the catalog"
+      },
+      {
+        "href": "/for-agents/",
+        "text": "Explore the toolkit"
+      }
+    ],
+    "controls": [
+      {
+        "label": "Copy example",
+        "tag": "BUTTON",
+        "type": "submit"
+      }
+    ],
+    "h1": "Good references.\nOne simple ask.",
+    "headings": [
+      "A shortlist with the useful details.",
+      "Add it to your agent.",
+      "Free to find. Clear about access."
+    ],
+    "mainExcerpt": "Home\nThe agent skill\nGood references.\nOne simple ask.\n\nMeet /agentswipefile. A free skill that finds creative libraries for your task, your budget, and the way your agent works.\n\nGet it on GitHub\nDownload the skill\nNo account. No API key. No MCP server required.\n/agentswipefile Find an email reference library with a Figma plugin and a free tier.\nCopy example\nA shortlist with the useful details.\n\nThe skill compares the job you are doing with each resource’s purpose, documented connections, supported platforms, pricing evidence and practical limits. You get a few relevant options, the reason each fits, and an honest note about what still needs checking.\n\nFeatured placements do not influence the skill’s matching. A native MCP is different from browser access. A free gallery is different from the paid platform around it. Those distinctions stay visible.\n\nAdd it to your agent.\nDownload the package or open the GitHub repository.\nCopy skills/agentswipefile into your agent’s skills folder.\nFor Codex, use ~/.codex/skills/agentswipefile. For Claude Code, use ~/.claude/skills/agentswipefile.\nInvoke /agentswipefile or $agentswipefile, depending on your host.\n\nOther agents can read the same SKILL.md instructions and public catalog. The optional helper uses standard Python and filters locally.\n\nFree to find. Clear about access.\n\nThe skill and directory need no authentication. Individual products may require an account, a paid plan or permission to connect. The skill helps you choose; it does not install plugins, connect accounts, subscribe or spend money for you.\n\nRead the catalog\nExplore the toolkit",
+    "overflow": false,
+    "url": "https://agentswipefile.com/skill/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [
+      {
+        "href": null,
+        "text": "Send your request"
+      }
+    ],
+    "controls": [
+      {
+        "label": "form-name",
+        "tag": "INPUT",
+        "type": "hidden"
+      },
+      {
+        "label": "website-company",
+        "tag": "INPUT",
+        "type": "text"
+      },
+      {
+        "label": "name",
+        "tag": "INPUT",
+        "type": "text"
+      },
+      {
+        "label": "email",
+        "tag": "INPUT",
+        "type": "email"
+      },
+      {
+        "label": "resource-url",
+        "tag": "INPUT",
+        "type": "url"
+      },
+      {
+        "label": "message",
+        "tag": "TEXTAREA",
+        "type": "textarea"
+      },
+      {
+        "label": "contact-consent",
+        "tag": "INPUT",
+        "type": "checkbox"
+      },
+      {
+        "label": "Send your request",
+        "tag": "BUTTON",
+        "type": "submit"
+      }
+    ],
+    "h1": "Found something worth keeping?",
+    "headings": [],
+    "mainExcerpt": "Home\nFound something worth keeping?\nFound something worth keeping?\n\nShare a library, gallery, or creative tool that deserves a place on the shelf.\n\nGood conversations start here.\n\nSend a few details. We’ll review your request and reply if we need more information.\n\nLeave this field empty\n\nYour name\nContact email\nResource URL\nWhat makes this resource useful?\nI agree that my details can be used to review and respond to this request. Privacy policy\nSend your request\nYour details stay private. They won’t appear in the directory.",
+    "overflow": false,
+    "url": "https://agentswipefile.com/suggest/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [
+      {
+        "href": null,
+        "text": "Send your request"
+      }
+    ],
+    "controls": [
+      {
+        "label": "form-name",
+        "tag": "INPUT",
+        "type": "hidden"
+      },
+      {
+        "label": "website-company",
+        "tag": "INPUT",
+        "type": "text"
+      },
+      {
+        "label": "name",
+        "tag": "INPUT",
+        "type": "text"
+      },
+      {
+        "label": "email",
+        "tag": "INPUT",
+        "type": "email"
+      },
+      {
+        "label": "resource-url",
+        "tag": "INPUT",
+        "type": "url"
+      },
+      {
+        "label": "message",
+        "tag": "TEXTAREA",
+        "type": "textarea"
+      },
+      {
+        "label": "contact-consent",
+        "tag": "INPUT",
+        "type": "checkbox"
+      },
+      {
+        "label": "Send your request",
+        "tag": "BUTTON",
+        "type": "submit"
+      }
+    ],
+    "h1": "A good place to be discovered.",
+    "headings": [],
+    "mainExcerpt": "Home\nA good place to be discovered.\nA good place to be discovered.\n\nPut your resource in front of people looking for their next creative starting point. Tell us what you are building.\n\nGood conversations start here.\n\nSend a few details. We’ll review your request and reply if we need more information.\n\nLeave this field empty\n\nYour name\nContact email\nYour website\nWhat would you like to feature?\nI agree that my details can be used to review and respond to this request. Privacy policy\nSend your request\nYour details stay private. They won’t appear in the directory.",
+    "overflow": false,
+    "url": "https://agentswipefile.com/sponsor/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [
+      {
+        "href": null,
+        "text": "Send your request"
+      }
+    ],
+    "controls": [
+      {
+        "label": "form-name",
+        "tag": "INPUT",
+        "type": "hidden"
+      },
+      {
+        "label": "website-company",
+        "tag": "INPUT",
+        "type": "text"
+      },
+      {
+        "label": "name",
+        "tag": "INPUT",
+        "type": "text"
+      },
+      {
+        "label": "email",
+        "tag": "INPUT",
+        "type": "email"
+      },
+      {
+        "label": "resource-url",
+        "tag": "INPUT",
+        "type": "url"
+      },
+      {
+        "label": "message",
+        "tag": "TEXTAREA",
+        "type": "textarea"
+      },
+      {
+        "label": "contact-consent",
+        "tag": "INPUT",
+        "type": "checkbox"
+      },
+      {
+        "label": "Send your request",
+        "tag": "BUTTON",
+        "type": "submit"
+      }
+    ],
+    "h1": "Keep the collection useful.",
+    "headings": [],
+    "mainExcerpt": "Home\nKeep the collection useful.\nKeep the collection useful.\n\nNeed a correction, a preview removed, or a listing updated? Tell us which resource and what needs attention.\n\nGood conversations start here.\n\nSend a few details. We’ll review your request and reply if we need more information.\n\nLeave this field empty\n\nYour name\nContact email\nResource URL\nWhat should we correct or remove?\nI agree that my details can be used to review and respond to this request. Privacy policy\nSend your request\nYour details stay private. They won’t appear in the directory.",
+    "overflow": false,
+    "url": "https://agentswipefile.com/removal/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [],
+    "controls": [],
+    "h1": "A thoughtfully edited shelf.",
+    "headings": [
+      "Organized around what you are making.",
+      "What a source check means.",
+      "Featured resources and sponsorship.",
+      "Keep the source close."
+    ],
+    "mainExcerpt": "Home\nA thoughtfully edited shelf.\nA thoughtfully edited shelf.\n\nAgent Swipe File helps people and their AI agents find better references for creative work.\n\nOrganized around what you are making.\n\nWe collect libraries, galleries, tools, and context resources for ads, creator content, emails, SMS, websites, apps, presentations, and design. Every listing explains its purpose, a few useful tasks, and how to start researching with it.\n\nWhat a source check means.\n\nWe review public pages and vendor documentation to write original summaries and practical access notes. A source check is not a hands-on product test, a security audit, a performance endorsement, or a guarantee that a plan or feature will stay the same.\n\nAPI, MCP, Markdown, and prompt access are labeled when the source documents them. Follow the vendor for current setup requirements. We keep login-only or unavailable details explicit rather than filling in the gaps.\n\nFeatured resources and sponsorship.\n\nFeatured placements are editorial or promotional selections. They are labeled and are separate from alphabetical sorting. Inclusion does not certify a resource or imply that a vendor endorses this directory.\n\nInterested in a placement? Tell us about your resource.\n\nKeep the source close.\n\nLibrary previews and brand names identify the resources being discussed. Resource content and marks belong to their respective owners. Outbound resource links include referral parameters identifying Agent Swipe File as the traffic source.\n\nSee something outdated or need a preview removed? Request a correction or removal. Have something useful to add? Suggest a resource.",
+    "overflow": false,
+    "url": "https://agentswipefile.com/about/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [
+      {
+        "href": "/downloads/agentswipefile-brand-kit.zip",
+        "text": "Download the brand kit"
+      }
+    ],
+    "controls": [],
+    "h1": "The brand, all in one place.",
+    "headings": [
+      "A little personality. Room to work.",
+      "Small marks. Same identity.",
+      "Color with a purpose.",
+      "Ready for your next post."
+    ],
+    "mainExcerpt": "Home\nThe brand, all in one place.\nThe brand, all in one place.\n\nOur identity and launch kit. A useful creative shelf with a little personality.\n\nDownload the brand kit\nRead the usage guide\n\nLogos, avatars, launch graphics, licensed fonts, editable layouts and copy. Everything in one package.\n\nA little personality. Room to work.\n\nCobalt lettering, orbital stars and warm ivory. The expressive display logo anchors broad spaces. A simpler vector wordmark and orbital mark keep small applications clear.\n\nStacked display\n\nTransparent PNG for square spaces.\n\nDownload PNG \nCobalt display\n\nA tonal display reduction for light backgrounds.\n\nDownload PNG \nWhite display\n\nTextured lettering for dark campaign backgrounds.\n\nDownload PNG \nUtility wordmark\n\nNative outlined SVG, with cobalt, navy and white variants.\n\nDownload SVG \n\nDisplay logos are transparent raster artwork. Utility wordmarks and orbital icons are native vectors. The kit includes PNG exports of both.\n\nSmall marks. Same identity.\nColor with a purpose.\n\nQuiet surfaces leave room for the references. Written, color-coded tags explain what each library is for.\n\nAds\nUGC\nEmails\nSMS\nWebsites\nApps\nSocial\nPresentations\nAgent context\nDesign assets\nReady for your next post.\n\nThe kit also includes a story layout, a transparent profile header, an Open Graph image, editable HTML and SVG compositions, an email template and launch copy.\n\nUse these assets to refer to Agent Swipe File. Keep the proportions and clear space, and choose a version that stays legible. View the asset manifest.",
+    "overflow": false,
+    "url": "https://agentswipefile.com/brand/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [],
+    "controls": [],
+    "h1": "Privacy, plainly.",
+    "headings": [
+      "Browsing the directory.",
+      "When you send a form.",
+      "When you visit a resource.",
+      "Updates."
+    ],
+    "mainExcerpt": "Home\nPrivacy, plainly.\nPrivacy, plainly.\n\nHere is what this directory stores and how contact requests are handled.\n\nBrowsing the directory.\n\nYou do not need an account. Saved resources are stored in your browser’s local storage and stay on that device. You can remove them using the bookmark buttons or clear local storage in your browser. Your saved list is not sent to a directory account.\n\nThe site does not install advertising trackers or collect the text of the briefs you copy. The hosting provider processes ordinary request information to serve and protect the site.\n\nWhen you send a form.\n\nWe collect the name, contact email, website or resource URL, message, and consent you submit. The hosting provider, Netlify, processes form submissions and spam checks. Requests are delivered privately to the team so they can be reviewed and answered. Do not include passwords, payment details, or confidential customer material.\n\nWe use request details to respond, investigate a correction or removal, or discuss a resource or sponsorship. We do not publish your contact details in the directory or sell them to advertisers. Request deletion or ask a privacy question through the contact form.\n\nWhen you visit a resource.\n\nOutbound links include UTM parameters identifying Agent Swipe File as the referral source. These parameters identify the directory and placement, not your identity. The destination site has its own privacy practices.\n\nUpdates.\n\nThis notice may change as the directory develops. Last updated: 2026-10-21.",
+    "overflow": false,
+    "url": "https://agentswipefile.com/privacy/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  },
+  {
+    "actions": [],
+    "controls": [],
+    "h1": "A few sensible terms.",
+    "headings": [
+      "About the information.",
+      "Original sources and rights.",
+      "Suggestions and requests.",
+      "Responsibility."
+    ],
+    "mainExcerpt": "Home\nA few sensible terms.\nA few sensible terms.\n\nUse the directory as a starting point, then check the original source.\n\nAbout the information.\n\nAgent Swipe File publishes editorial resource summaries, links, and original research briefs. Information can change. We do not guarantee availability, pricing, capabilities, performance, or suitability for a particular task.\n\nOriginal sources and rights.\n\nResources, brand names, previews, and third-party content belong to their respective owners. A listing does not grant a license to reuse the vendor’s content or assets. Follow the original source’s terms, access requirements, and licenses.\n\nYou may use the original downloadable brief templates for your own work. Do not represent the directory’s summaries as authenticated vendor integrations or product tests.\n\nSuggestions and requests.\n\nSending a resource or sponsorship inquiry does not guarantee inclusion, placement, or a commercial agreement. Do not send unlawful, abusive, or confidential material. You may request corrections and removal through the request form.\n\nResponsibility.\n\nReview any work made from a brief before using it. You are responsible for the accuracy of your claims and the permissions needed for your final creative. Last updated: 2026-10-21.",
+    "overflow": false,
+    "url": "https://agentswipefile.com/terms/",
+    "viewport": {
+      "h": 720,
+      "w": 1280
+    }
+  }
+]

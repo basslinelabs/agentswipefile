@@ -1,0 +1,11 @@
+{
+  "name": "agent-swipe-file",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A curated directory of creative reference libraries for people and agents.",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "dev": "python3 -m http.server 4173 --directory dist",
+    "check": "python3 scripts/check_site.py && python3 scripts/check_schema.py && python3 scripts/test_skill_matching.py && python3 scripts/test_pricing.py && python3 scripts/test_discovery.py && node scripts/test_search.mjs && node scripts/test_analytics.mjs && node scripts/test_ui_actions.mjs"
+  }
+}

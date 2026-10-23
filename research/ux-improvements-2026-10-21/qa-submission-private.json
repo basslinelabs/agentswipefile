@@ -1,0 +1,84 @@
+[
+  {
+    "number": 1,
+    "title": null,
+    "email": "ramon@usebassline.com",
+    "name": "Agent Swipe File QA",
+    "first_name": "Agent",
+    "last_name": "QA",
+    "company": null,
+    "summary": "Technical verification ASF-UX-20261021 only. Do not create a listing. Checking that product name, category and...",
+    "body": "Technical verification ASF-UX-20261021 only. Do not create a listing. Checking that product name, category and integration details reach the private review queue. No follow-up needed.",
+    "data": {
+      "product-name": "QA verification ASF-UX-20261021",
+      "asset-type": "context",
+      "resource-url": "https://agentswipefile.com/",
+      "message": "Technical verification ASF-UX-20261021 only. Do not create a listing. Checking that product name, category and integration details reach the private review queue. No follow-up needed.",
+      "integrations": "QA test only; no integration claim.",
+      "name": "Agent Swipe File QA",
+      "email": "ramon@usebassline.com",
+      "contact-consent": "yes",
+      "ip": "104.241.0.249",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "referrer": "https://agentswipefile.com/suggest/"
+    },
+    "created_at": "2026-10-21T23:16:10.736Z",
+    "human_fields": {
+      "Product Name": "QA verification ASF-UX-20261021",
+      "Asset Type": "context",
+      "Resource Url": "https://agentswipefile.com/",
+      "Message": "Technical verification ASF-UX-20261021 only. Do not create a listing. Checking that product name, category and integration details reach the private review queue. No follow-up needed.",
+      "Integrations": "QA test only; no integration claim.",
+      "Name": "Agent Swipe File QA",
+      "Email": "ramon@usebassline.com",
+      "Contact Consent": "yes"
+    },
+    "ordered_human_fields": [
+      {
+        "title": "Product Name",
+        "name": "product-name",
+        "value": "QA verification ASF-UX-20261021"
+      },
+      {
+        "title": "Asset Type",
+        "name": "asset-type",
+        "value": "context"
+      },
+      {
+        "title": "Resource Url",
+        "name": "resource-url",
+        "value": "https://agentswipefile.com/"
+      },
+      {
+        "title": "Message",
+        "name": "message",
+        "value": "Technical verification ASF-UX-20261021 only. Do not create a listing. Checking that product name, category and integration details reach the private review queue. No follow-up needed."
+      },
+      {
+        "title": "Integrations",
+        "name": "integrations",
+        "value": "QA test only; no integration claim."
+      },
+      {
+        "title": "Name",
+        "name": "name",
+        "value": "Agent Swipe File QA"
+      },
+      {
+        "title": "Email",
+        "name": "email",
+        "value": "ramon@usebassline.com"
+      },
+      {
+        "title": "Contact Consent",
+        "name": "contact-consent",
+        "value": "yes"
+      }
+    ],
+    "id": "6ad947bacb2871838e8d51eb",
+    "form_id": "6ad86824f8356f07d0c38c62",
+    "site_url": "https://agentswipefile.com",
+    "site_name": "agentswipefile",
+    "form_name": "suggest-resource"
+  }
+]

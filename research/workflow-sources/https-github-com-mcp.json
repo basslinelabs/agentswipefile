@@ -1,0 +1,146 @@
+{
+  "url": "https://github.com/mcp",
+  "kind": "integration",
+  "text": "MCP Registry \u00b7 Connect Agents to tools \u00b7 GitHub\nSkip to content\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nAll MCP servers\n560\nMarkitdown\nInstall\nConvert various file formats (PDF, Word, Excel, images, audio) to Markdown.\nNetdata\nInstall\nReal-time infrastructure monitoring with metrics, logs, alerts, and ML-based anomaly detection.\nContext7\nInstall\nUp-to-date docs for AI agents\nChrome DevTools MCP\nInstall\nMCP server for Chrome DevTools\nPlaywright\nInstall\nAutomate web browsers using accessibility trees for testing and data extraction.\nGitHub\nInstall\nConnect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.\nSerena\nInstall\nSemantic code retrieval & editing tools for coding agents.\nSkyvern\nInstall\nAI-powered browser automation \u2014 navigate, click, fill forms, and extract data from any website.\nUnity\nInstall\nControl the Unity Editor from MCP clients via a Unity bridge + local Python server.\nApify\nInstall\nExtract data from any website with thousands of scrapers, crawlers, and automations on Apify Store \u26a1\nDesktop Commander\nInstall\nMCP server for terminal commands, file operations, and process management\nFirecrawl\nInstall\nExtract web data with Firecrawl\ndraw.io\nInstall\nCreate draw.io diagrams in chat from Mermaid or XML, shown live and interactive. 10,000+ shapes.\nNotion\nInstall\nOfficial MCP server for Notion API\nJobSpy\nInstall\nSearch LinkedIn, Indeed, ZipRecruiter, Glassdoor and regional job boards\nBasicmachines Co Basic Memory\nInstall\nLocal-first knowledge management with bi-directional LLM sync via Markdown files.\nAzure MCP Server\nInstall\nAll Azure MCP tools to create a seamless connection between AI agents and Azure services.\nMicrosoft Fabric MCP Server\nInstall\nMCP tools for interacting with Microsoft Fabric\nDBHub\nInstall\nToken-efficient database MCP server for PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, SQLite\nSupabase\nInstall\nMCP server for interacting with the Supabase platform\nOmnara\nInstall\nDeploy durable AI agents with Omnara, an open-source managed-agent platform.\nAppllama\nInstall\nStudy screens, flows and paywalls from top-earning iOS apps, then build from what wins.\nKorean Law MCP\nInstall\nKorean law: statutes, precedents, ordinances, treaties and citation verification (\ubc95\uc81c\ucc98 API).\nBrightdata\nInstall\nBright Data's Web MCP server enabling AI agents to search, extract & navigate the web\nkordoc\nInstall\nParse Korean documents (HWP, HWPX, PDF, XLSX, DOCX, PPTX) to Markdown; fill forms, diff, render.\nTavily\nInstall\nMCP server for advanced web search using Tavily\nMemanto\nInstall\nMCP server for Memanto - persistent semantic memory for any MCP-compatible agent\nFigma MCP Server\nInstall\nThe Figma MCP server brings Figma design context directly into your AI workflow.\nSolana MCP by Vybe\nInstall\nSolana MCP for wallets, trades, markets, PnL, transfers, onchain data, signable swaps and API tools.\nAzure DevOps\nInstall\nInteract with Azure DevOps services like repositories, work items, builds, releases, test plans, and code search.\nYou can\u2019t perform that action at this time.",
+  "links": [
+    {
+      "label": "Skip to content",
+      "url": "https://github.com/mcp#start-of-content"
+    },
+    {
+      "label": "Reload",
+      "url": "https://github.com/mcp"
+    },
+    {
+      "label": "Reload",
+      "url": "https://github.com/mcp"
+    },
+    {
+      "label": "Reload",
+      "url": "https://github.com/mcp"
+    },
+    {
+      "label": "Markitdown",
+      "url": "https://github.com/mcp/microsoft/markitdown"
+    },
+    {
+      "label": "Netdata",
+      "url": "https://github.com/mcp/netdata/mcp-server"
+    },
+    {
+      "label": "Context7",
+      "url": "https://github.com/mcp/upstash/context7"
+    },
+    {
+      "label": "Chrome DevTools MCP",
+      "url": "https://github.com/mcp/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "label": "Playwright",
+      "url": "https://github.com/mcp/microsoft/playwright-mcp"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/mcp/github/github-mcp-server"
+    },
+    {
+      "label": "Serena",
+      "url": "https://github.com/mcp/oraios/serena"
+    },
+    {
+      "label": "Skyvern",
+      "url": "https://github.com/mcp/Skyvern-AI/skyvern"
+    },
+    {
+      "label": "Unity",
+      "url": "https://github.com/mcp/coplaydev/unity-mcp"
+    },
+    {
+      "label": "Apify",
+      "url": "https://github.com/mcp/com.apify/apify-mcp-server"
+    },
+    {
+      "label": "Desktop Commander",
+      "url": "https://github.com/mcp/wonderwhy-er/desktop-commander"
+    },
+    {
+      "label": "Firecrawl",
+      "url": "https://github.com/mcp/firecrawl/firecrawl-mcp-server"
+    },
+    {
+      "label": "draw.io",
+      "url": "https://github.com/mcp/io.draw/mcp"
+    },
+    {
+      "label": "Notion",
+      "url": "https://github.com/mcp/makenotion/notion-mcp-server"
+    },
+    {
+      "label": "JobSpy",
+      "url": "https://github.com/mcp/speedyapply/jobspy"
+    },
+    {
+      "label": "Basicmachines Co Basic Memory",
+      "url": "https://github.com/mcp/basicmachines-co/basic-memory"
+    },
+    {
+      "label": "Azure MCP Server",
+      "url": "https://github.com/mcp/com.microsoft/azure"
+    },
+    {
+      "label": "Microsoft Fabric MCP Server",
+      "url": "https://github.com/mcp/com.microsoft/microsoft-fabric"
+    },
+    {
+      "label": "DBHub",
+      "url": "https://github.com/mcp/bytebase/dbhub"
+    },
+    {
+      "label": "Supabase",
+      "url": "https://github.com/mcp/com.supabase/mcp"
+    },
+    {
+      "label": "Omnara",
+      "url": "https://github.com/mcp/com.omnara/omnara"
+    },
+    {
+      "label": "Appllama",
+      "url": "https://github.com/mcp/io.appllama/appllama"
+    },
+    {
+      "label": "Korean Law MCP",
+      "url": "https://github.com/mcp/chrisryugj/korean-law-mcp"
+    },
+    {
+      "label": "Brightdata",
+      "url": "https://github.com/mcp/brightdata/brightdata-mcp"
+    },
+    {
+      "label": "kordoc",
+      "url": "https://github.com/mcp/chrisryugj/kordoc"
+    },
+    {
+      "label": "Tavily",
+      "url": "https://github.com/mcp/tavily-ai/tavily-mcp"
+    },
+    {
+      "label": "Memanto",
+      "url": "https://github.com/mcp/moorcheh-ai/memanto"
+    },
+    {
+      "label": "Figma MCP Server",
+      "url": "https://github.com/mcp/com.figma.mcp/mcp"
+    },
+    {
+      "label": "Solana MCP by Vybe",
+      "url": "https://github.com/mcp/vybenetwork/vybe-solana-api"
+    },
+    {
+      "label": "Azure DevOps",
+      "url": "https://github.com/mcp/microsoft/azure-devops-mcp"
+    }
+  ],
+  "finalUrl": "https://github.com/mcp",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

@@ -1,0 +1,2256 @@
+[
+  {
+    "url": "https://godly.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=godly",
+    "uses": [
+      {
+        "slug": "godly",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://godly.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=godly",
+    "title": "Godly \u2014 Design Inspiration",
+    "bodyLength": 1065950,
+    "errorPage": false
+  },
+  {
+    "url": "https://godly.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=godly",
+    "uses": [
+      {
+        "slug": "godly",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://godly.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=godly",
+    "title": "Godly \u2014 Design Inspiration",
+    "bodyLength": 1065950,
+    "errorPage": false
+  },
+  {
+    "url": "https://godly.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=godly",
+    "uses": [
+      {
+        "slug": "godly",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://godly.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=godly",
+    "title": "Godly \u2014 Design Inspiration",
+    "bodyLength": 1065950,
+    "errorPage": false
+  },
+  {
+    "url": "https://godly.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=godly",
+    "uses": [
+      {
+        "slug": "godly",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://godly.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=godly",
+    "title": "Godly \u2014 Design Inspiration",
+    "bodyLength": 1065950,
+    "errorPage": false
+  },
+  {
+    "url": "https://curated.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=curated",
+    "uses": [
+      {
+        "slug": "curated",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://curated.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=curated",
+    "title": "Web design inspiration from real, live websites \u2014 Curated",
+    "bodyLength": 281479,
+    "errorPage": false
+  },
+  {
+    "url": "https://curated.design/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=curated",
+    "uses": [
+      {
+        "slug": "curated",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://curated.design/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=curated",
+    "title": "Curated MCP: design references for coding agents",
+    "bodyLength": 123564,
+    "errorPage": false
+  },
+  {
+    "url": "https://curated.design/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=curated",
+    "uses": [
+      {
+        "slug": "curated",
+        "role": "integration"
+      },
+      {
+        "slug": "curated",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://curated.design/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=curated",
+    "title": "Curated MCP: design references for coding agents",
+    "bodyLength": 123564,
+    "errorPage": false
+  },
+  {
+    "url": "https://curated.design/pricing/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=curated",
+    "uses": [
+      {
+        "slug": "curated",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://curated.design/pricing/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=curated",
+    "title": "Pricing \u2014 Curated Pro",
+    "bodyLength": 95484,
+    "errorPage": false
+  },
+  {
+    "url": "https://curated.design/SKILL.md?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=curated",
+    "uses": [
+      {
+        "slug": "curated",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://curated.design/SKILL.md?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=curated",
+    "title": null,
+    "bodyLength": 4001,
+    "errorPage": false
+  },
+  {
+    "url": "https://curated.design/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=curated",
+    "uses": [
+      {
+        "slug": "curated",
+        "role": "integration-evidence"
+      },
+      {
+        "slug": "curated",
+        "role": "integration-evidence"
+      },
+      {
+        "slug": "curated",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://curated.design/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=curated",
+    "title": "Curated MCP: design references for coding agents",
+    "bodyLength": 123564,
+    "errorPage": false
+  },
+  {
+    "url": "https://curated.design/pricing/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=curated",
+    "uses": [
+      {
+        "slug": "curated",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://curated.design/pricing/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=curated",
+    "title": "Pricing \u2014 Curated Pro",
+    "bodyLength": 95484,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.unsection.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=unsection",
+    "uses": [
+      {
+        "slug": "unsection",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.unsection.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=unsection",
+    "title": "Section-First Website Design Inspiration | Unsection",
+    "bodyLength": 242561,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.unsection.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=unsection",
+    "uses": [
+      {
+        "slug": "unsection",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.unsection.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=unsection",
+    "title": "Pricing | Unsection",
+    "bodyLength": 82169,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.unsection.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=unsection",
+    "uses": [
+      {
+        "slug": "unsection",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.unsection.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=unsection",
+    "title": "Pricing | Unsection",
+    "bodyLength": 82173,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.unsection.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=unsection",
+    "uses": [
+      {
+        "slug": "unsection",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.unsection.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=unsection",
+    "title": "Pricing | Unsection",
+    "bodyLength": 82177,
+    "errorPage": false
+  },
+  {
+    "url": "https://calltoinspiration.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=calltoinspiration",
+    "uses": [
+      {
+        "slug": "calltoinspiration",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://calltoinspiration.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=calltoinspiration",
+    "title": "UI Design Inspiration & Web Design Patterns | CallToInspiration",
+    "bodyLength": 80934,
+    "errorPage": false
+  },
+  {
+    "url": "https://calltoinspiration.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=calltoinspiration",
+    "uses": [
+      {
+        "slug": "calltoinspiration",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://calltoinspiration.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=calltoinspiration",
+    "title": "UI Design Inspiration & Web Design Patterns | CallToInspiration",
+    "bodyLength": 80934,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.a1.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=a1-gallery",
+    "uses": [
+      {
+        "slug": "a1-gallery",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.a1.gallery/",
+    "title": "Website design inspiration gallery \u00b7 A1",
+    "bodyLength": 237458,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.a1.gallery/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=a1-gallery",
+    "uses": [
+      {
+        "slug": "a1-gallery",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.a1.gallery/mcp",
+    "title": "A1 MCP server: curated design references for AI agents",
+    "bodyLength": 131043,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.a1.gallery/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=a1-gallery",
+    "uses": [
+      {
+        "slug": "a1-gallery",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.a1.gallery/mcp",
+    "title": "A1 MCP server: curated design references for AI agents",
+    "bodyLength": 131043,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.a1.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=a1-gallery",
+    "uses": [
+      {
+        "slug": "a1-gallery",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.a1.gallery/",
+    "title": "Website design inspiration gallery \u00b7 A1",
+    "bodyLength": 237458,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.a1.gallery/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=a1-gallery",
+    "uses": [
+      {
+        "slug": "a1-gallery",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.a1.gallery/mcp",
+    "title": "A1 MCP server: curated design references for AI agents",
+    "bodyLength": 131043,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.a1.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=a1-gallery",
+    "uses": [
+      {
+        "slug": "a1-gallery",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.a1.gallery/",
+    "title": "Website design inspiration gallery \u00b7 A1",
+    "bodyLength": 237458,
+    "errorPage": false
+  },
+  {
+    "url": "https://prettysites.io/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=prettysites",
+    "uses": [
+      {
+        "slug": "prettysites",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://prettysites.io/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=prettysites",
+    "title": "Website prompts for AI coding tools | PrettySites",
+    "bodyLength": 2904,
+    "errorPage": false
+  },
+  {
+    "url": "https://prettysites.io/unlimited?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=prettysites",
+    "uses": [
+      {
+        "slug": "prettysites",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://prettysites.io/unlimited?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=prettysites",
+    "title": "Pricing and lifetime access | PrettySites",
+    "bodyLength": 2922,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.landing.love/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=landing-love",
+    "uses": [
+      {
+        "slug": "landing-love",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.landing.love/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=landing-love",
+    "title": "landing.love \u2014 Best Landing Page Design Inspiration",
+    "bodyLength": 342790,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.landing.love/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=landing-love",
+    "uses": [
+      {
+        "slug": "landing-love",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.landing.love/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=landing-love",
+    "title": "landing.love \u2014 Best Landing Page Design Inspiration",
+    "bodyLength": 342784,
+    "errorPage": false
+  },
+  {
+    "url": "https://supply.madebyoversight.com/sections?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=oversight-supply-sections",
+    "uses": [
+      {
+        "slug": "oversight-supply-sections",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://supply.madebyoversight.com/sections?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=oversight-supply-sections",
+    "title": "Website Sections \u2014 Oversight Supply",
+    "bodyLength": 149207,
+    "errorPage": false
+  },
+  {
+    "url": "https://supply.madebyoversight.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=oversight-supply-sections",
+    "uses": [
+      {
+        "slug": "oversight-supply-sections",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://supply.madebyoversight.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=oversight-supply-sections",
+    "title": "Membership \u2014 Oversight Supply",
+    "bodyLength": 153924,
+    "errorPage": false
+  },
+  {
+    "url": "https://detail.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=detail",
+    "uses": [
+      {
+        "slug": "detail",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://detail.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=detail",
+    "title": "Detail \u00b7 Where craft lives",
+    "bodyLength": 127305,
+    "errorPage": false
+  },
+  {
+    "url": "https://detail.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=detail",
+    "uses": [
+      {
+        "slug": "detail",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://detail.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=detail",
+    "title": "Detail \u00b7 Where craft lives",
+    "bodyLength": 127305,
+    "errorPage": false
+  },
+  {
+    "url": "https://component.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=the-component-gallery",
+    "uses": [
+      {
+        "slug": "the-component-gallery",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://component.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=the-component-gallery",
+    "title": "The Component Gallery",
+    "bodyLength": 100837,
+    "errorPage": false
+  },
+  {
+    "url": "https://component.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=the-component-gallery",
+    "uses": [
+      {
+        "slug": "the-component-gallery",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://component.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=the-component-gallery",
+    "title": "The Component Gallery",
+    "bodyLength": 100837,
+    "errorPage": false
+  },
+  {
+    "url": "https://designsystems.surf/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=design-systems-surf",
+    "uses": [
+      {
+        "slug": "design-systems-surf",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://designsystems.surf/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=design-systems-surf",
+    "title": "Design System Resources and Tools",
+    "bodyLength": 1167651,
+    "errorPage": false
+  },
+  {
+    "url": "https://designsystems.surf/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=design-systems-surf",
+    "uses": [
+      {
+        "slug": "design-systems-surf",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://designsystems.surf/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=design-systems-surf",
+    "title": "Pricing",
+    "bodyLength": 829821,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.details.so/inspo?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=details-so",
+    "uses": [
+      {
+        "slug": "details-so",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.details.so/inspo?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=details-so",
+    "title": "Best Web Design Inspiration | Details.so",
+    "bodyLength": 588289,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.details.so/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=details-so",
+    "uses": [
+      {
+        "slug": "details-so",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.details.so/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=details-so",
+    "title": "Pricing \u2014 Pro, Max & Lifetime plans | Details.so",
+    "bodyLength": 290507,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.details.so/inspo?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=details-so",
+    "uses": [
+      {
+        "slug": "details-so",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.details.so/inspo?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=details-so",
+    "title": "Best Web Design Inspiration | Details.so",
+    "bodyLength": 588289,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.details.so/inspo?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=details-so",
+    "uses": [
+      {
+        "slug": "details-so",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.details.so/inspo?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=details-so",
+    "title": "Best Web Design Inspiration | Details.so",
+    "bodyLength": 588289,
+    "errorPage": false
+  },
+  {
+    "url": "https://before.click/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=before-click",
+    "uses": [
+      {
+        "slug": "before-click",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://before.click/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=before-click",
+    "title": "App Store Screenshot Design Inspiration | before.click",
+    "bodyLength": 61580,
+    "errorPage": false
+  },
+  {
+    "url": "https://before.click/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=before-click",
+    "uses": [
+      {
+        "slug": "before-click",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://before.click/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=before-click",
+    "title": "App Store Screenshot Design Inspiration | before.click",
+    "bodyLength": 61580,
+    "errorPage": false
+  },
+  {
+    "url": "https://github.com/alexszczurek/before-skills?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=before-click",
+    "uses": [
+      {
+        "slug": "before-click",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://github.com/alexszczurek/before-skills?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=before-click",
+    "title": "GitHub - alexszczurek/before-skills: Agent skills from before.click. App Store optimization and more \u00b7 GitHub",
+    "bodyLength": 262629,
+    "errorPage": false
+  },
+  {
+    "url": "https://before.click/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=before-click",
+    "uses": [
+      {
+        "slug": "before-click",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://before.click/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=before-click",
+    "title": "App Store Screenshot Design Inspiration | before.click",
+    "bodyLength": 61580,
+    "errorPage": false
+  },
+  {
+    "url": "https://launchvideos.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=launch-videos-gallery",
+    "uses": [
+      {
+        "slug": "launch-videos-gallery",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://launchvideos.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=launch-videos-gallery",
+    "title": "Launch Video Examples & Inspiration - Launch Videos Gallery",
+    "bodyLength": 254248,
+    "errorPage": false
+  },
+  {
+    "url": "https://launchvideos.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=launch-videos-gallery",
+    "uses": [
+      {
+        "slug": "launch-videos-gallery",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://launchvideos.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=launch-videos-gallery",
+    "title": "Launch Video Examples & Inspiration - Launch Videos Gallery",
+    "bodyLength": 254248,
+    "errorPage": false
+  },
+  {
+    "url": "https://savee.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=savee",
+    "uses": [
+      {
+        "slug": "savee",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://savee.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=savee",
+    "title": "Savee",
+    "bodyLength": 173832,
+    "errorPage": false
+  },
+  {
+    "url": "https://savee.com/upgrade/?source=home_pricing&utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=savee",
+    "uses": [
+      {
+        "slug": "savee",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://savee.com/upgrade/?source=home_pricing&utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=savee",
+    "title": "Plans and pricing \u2013 Savee",
+    "bodyLength": 118865,
+    "errorPage": false
+  },
+  {
+    "url": "https://savee.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=savee",
+    "uses": [
+      {
+        "slug": "savee",
+        "role": "integration"
+      },
+      {
+        "slug": "savee",
+        "role": "integration"
+      },
+      {
+        "slug": "savee",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://savee.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=savee",
+    "title": "Savee",
+    "bodyLength": 173834,
+    "errorPage": false
+  },
+  {
+    "url": "https://savee.com/upgrade/?source=home_pricing&utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=savee",
+    "uses": [
+      {
+        "slug": "savee",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://savee.com/upgrade/?source=home_pricing&utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=savee",
+    "title": "Plans and pricing \u2013 Savee",
+    "bodyLength": 118869,
+    "errorPage": false
+  },
+  {
+    "url": "https://savee.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=savee",
+    "uses": [
+      {
+        "slug": "savee",
+        "role": "integration-evidence"
+      },
+      {
+        "slug": "savee",
+        "role": "integration-evidence"
+      },
+      {
+        "slug": "savee",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://savee.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=savee",
+    "title": "Savee",
+    "bodyLength": 173838,
+    "errorPage": false
+  },
+  {
+    "url": "https://savee.com/upgrade/?source=home_pricing&utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=savee",
+    "uses": [
+      {
+        "slug": "savee",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://savee.com/upgrade/?source=home_pricing&utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=savee",
+    "title": "Plans and pricing \u2013 Savee",
+    "bodyLength": 118873,
+    "errorPage": false
+  },
+  {
+    "url": "https://whatships.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=what-ships",
+    "uses": [
+      {
+        "slug": "what-ships",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://whatships.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=what-ships",
+    "title": "Startup & Product Launch Videos from X \u2014 What Ships",
+    "bodyLength": 512068,
+    "errorPage": false
+  },
+  {
+    "url": "https://whatships.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=what-ships",
+    "uses": [
+      {
+        "slug": "what-ships",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://whatships.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=what-ships",
+    "title": "Startup & Product Launch Videos from X \u2014 What Ships",
+    "bodyLength": 512068,
+    "errorPage": false
+  },
+  {
+    "url": "https://appllama.io/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=appllama",
+    "uses": [
+      {
+        "slug": "appllama",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://appllama.io/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=appllama",
+    "title": "Appllama - Discover winning app designs, then build your own",
+    "bodyLength": 618895,
+    "errorPage": false
+  },
+  {
+    "url": "https://appllama.io/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=appllama",
+    "uses": [
+      {
+        "slug": "appllama",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://appllama.io/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=appllama",
+    "title": "Pricing | Appllama",
+    "bodyLength": 218371,
+    "errorPage": false
+  },
+  {
+    "url": "https://appllama.io/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=appllama",
+    "uses": [
+      {
+        "slug": "appllama",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://appllama.io/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=appllama",
+    "title": "Pricing | Appllama",
+    "bodyLength": 218371,
+    "errorPage": false
+  },
+  {
+    "url": "https://appllama.io/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=appllama",
+    "uses": [
+      {
+        "slug": "appllama",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://appllama.io/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=appllama",
+    "title": "Try the MCP | Appllama",
+    "bodyLength": 374300,
+    "errorPage": false
+  },
+  {
+    "url": "https://appllama.io/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=appllama",
+    "uses": [
+      {
+        "slug": "appllama",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://appllama.io/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=appllama",
+    "title": "Pricing | Appllama",
+    "bodyLength": 218577,
+    "errorPage": false
+  },
+  {
+    "url": "https://appllama.io/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=appllama",
+    "uses": [
+      {
+        "slug": "appllama",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://appllama.io/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=appllama",
+    "title": "Try the MCP | Appllama",
+    "bodyLength": 374514,
+    "errorPage": false
+  },
+  {
+    "url": "https://maxibestof.one/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=maxibestof",
+    "uses": [
+      {
+        "slug": "maxibestof",
+        "role": "vendor"
+      }
+    ],
+    "status": 403,
+    "finalUrl": "https://maxibestof.one/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=maxibestof",
+    "title": "Just a moment...",
+    "bodyLength": 5858,
+    "errorPage": false
+  },
+  {
+    "url": "https://maxibestof.one/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=maxibestof",
+    "uses": [
+      {
+        "slug": "maxibestof",
+        "role": "pricing"
+      }
+    ],
+    "status": 403,
+    "finalUrl": "https://maxibestof.one/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=maxibestof",
+    "title": "Just a moment...",
+    "bodyLength": 5861,
+    "errorPage": false
+  },
+  {
+    "url": "https://maxibestof.one/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=maxibestof",
+    "uses": [
+      {
+        "slug": "maxibestof",
+        "role": "integration"
+      }
+    ],
+    "status": 403,
+    "finalUrl": "https://maxibestof.one/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=maxibestof",
+    "title": "Just a moment...",
+    "bodyLength": 5873,
+    "errorPage": false
+  },
+  {
+    "url": "https://maxibestof.one/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=maxibestof",
+    "uses": [
+      {
+        "slug": "maxibestof",
+        "role": "integration"
+      }
+    ],
+    "status": 403,
+    "finalUrl": "https://maxibestof.one/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=maxibestof",
+    "title": "Just a moment...",
+    "bodyLength": 5864,
+    "errorPage": false
+  },
+  {
+    "url": "https://maxibestof.one/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=maxibestof",
+    "uses": [
+      {
+        "slug": "maxibestof",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 403,
+    "finalUrl": "https://maxibestof.one/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=maxibestof",
+    "title": "Just a moment...",
+    "bodyLength": 5885,
+    "errorPage": false
+  },
+  {
+    "url": "https://maxibestof.one/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=maxibestof",
+    "uses": [
+      {
+        "slug": "maxibestof",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 403,
+    "finalUrl": "https://maxibestof.one/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=maxibestof",
+    "title": "Just a moment...",
+    "bodyLength": 5876,
+    "errorPage": false
+  },
+  {
+    "url": "https://devault.design/design-md?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=devault-design-md",
+    "uses": [
+      {
+        "slug": "devault-design-md",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://devault.design/design-md?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=devault-design-md",
+    "title": "DESIGN.md examples for AI agents \u2014 Devault",
+    "bodyLength": 117282,
+    "errorPage": false
+  },
+  {
+    "url": "https://devault.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=devault-design-md",
+    "uses": [
+      {
+        "slug": "devault-design-md",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://devault.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=devault-design-md",
+    "title": "Pricing \u2014 Devault",
+    "bodyLength": 79064,
+    "errorPage": false
+  },
+  {
+    "url": "https://devault.design/design-md?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=devault-design-md",
+    "uses": [
+      {
+        "slug": "devault-design-md",
+        "role": "integration"
+      },
+      {
+        "slug": "devault-design-md",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://devault.design/design-md?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=devault-design-md",
+    "title": "DESIGN.md examples for AI agents \u2014 Devault",
+    "bodyLength": 117288,
+    "errorPage": false
+  },
+  {
+    "url": "https://devault.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=devault-design-md#figma-plugin",
+    "uses": [
+      {
+        "slug": "devault-design-md",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://devault.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=devault-design-md#figma-plugin",
+    "title": "Devault \u2014 Premium UI inspirations, flows and visual systems",
+    "bodyLength": 401135,
+    "errorPage": false
+  },
+  {
+    "url": "https://devault.design/design-md?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=devault-design-md",
+    "uses": [
+      {
+        "slug": "devault-design-md",
+        "role": "integration-evidence"
+      },
+      {
+        "slug": "devault-design-md",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://devault.design/design-md?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=devault-design-md",
+    "title": "DESIGN.md examples for AI agents \u2014 Devault",
+    "bodyLength": 117300,
+    "errorPage": false
+  },
+  {
+    "url": "https://devault.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=devault-design-md",
+    "uses": [
+      {
+        "slug": "devault-design-md",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://devault.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=devault-design-md",
+    "title": "Pricing \u2014 Devault",
+    "bodyLength": 79088,
+    "errorPage": false
+  },
+  {
+    "url": "https://katagami.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=katagami",
+    "uses": [
+      {
+        "slug": "katagami",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://katagami.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=katagami",
+    "title": "Katagami: ingredients for creativity",
+    "bodyLength": 212116,
+    "errorPage": false
+  },
+  {
+    "url": "https://katagami.ai/connect?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=katagami",
+    "uses": [
+      {
+        "slug": "katagami",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://katagami.ai/connect?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=katagami",
+    "title": "MCP \u00b7 Katagami",
+    "bodyLength": 51432,
+    "errorPage": false
+  },
+  {
+    "url": "https://katagami.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=katagami",
+    "uses": [
+      {
+        "slug": "katagami",
+        "role": "integration"
+      },
+      {
+        "slug": "katagami",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://katagami.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=katagami",
+    "title": "Katagami: ingredients for creativity",
+    "bodyLength": 212116,
+    "errorPage": false
+  },
+  {
+    "url": "https://katagami.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=katagami",
+    "uses": [
+      {
+        "slug": "katagami",
+        "role": "integration-evidence"
+      },
+      {
+        "slug": "katagami",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://katagami.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=katagami",
+    "title": "Katagami: ingredients for creativity",
+    "bodyLength": 212116,
+    "errorPage": false
+  },
+  {
+    "url": "https://inspomcp.dev/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=inspo-mcp",
+    "uses": [
+      {
+        "slug": "inspo-mcp",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://inspomcp.dev/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=inspo-mcp",
+    "title": "Inspo - Real websites worth studying.",
+    "bodyLength": 239319,
+    "errorPage": false
+  },
+  {
+    "url": "https://inspomcp.dev/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=inspo-mcp",
+    "uses": [
+      {
+        "slug": "inspo-mcp",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://inspomcp.dev/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=inspo-mcp",
+    "title": "MCP - Inspo",
+    "bodyLength": 62018,
+    "errorPage": false
+  },
+  {
+    "url": "https://inspomcp.dev/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=inspo-mcp",
+    "uses": [
+      {
+        "slug": "inspo-mcp",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://inspomcp.dev/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=inspo-mcp",
+    "title": "Inspo - Real websites worth studying.",
+    "bodyLength": 239325,
+    "errorPage": false
+  },
+  {
+    "url": "https://inspomcp.dev/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=inspo-mcp",
+    "uses": [
+      {
+        "slug": "inspo-mcp",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://inspomcp.dev/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=inspo-mcp",
+    "title": "MCP - Inspo",
+    "bodyLength": 62018,
+    "errorPage": false
+  },
+  {
+    "url": "https://inspomcp.dev/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=inspo-mcp",
+    "uses": [
+      {
+        "slug": "inspo-mcp",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://inspomcp.dev/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=inspo-mcp",
+    "title": "Inspo - Real websites worth studying.",
+    "bodyLength": 239350,
+    "errorPage": false
+  },
+  {
+    "url": "https://inspomcp.dev/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=inspo-mcp",
+    "uses": [
+      {
+        "slug": "inspo-mcp",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://inspomcp.dev/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=inspo-mcp",
+    "title": "MCP - Inspo",
+    "bodyLength": 62018,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.ui-skills.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=ui-skills",
+    "uses": [
+      {
+        "slug": "ui-skills",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.ui-skills.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=ui-skills",
+    "title": "UI Skills for Design Engineers | UI Skills",
+    "bodyLength": 341875,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.ui-skills.com/mcp/docs?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=ui-skills",
+    "uses": [
+      {
+        "slug": "ui-skills",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.ui-skills.com/mcp/docs?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=ui-skills",
+    "title": "MCP | UI Skills",
+    "bodyLength": 294284,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.ui-skills.com/mcp/docs?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=ui-skills",
+    "uses": [
+      {
+        "slug": "ui-skills",
+        "role": "integration"
+      },
+      {
+        "slug": "ui-skills",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.ui-skills.com/mcp/docs?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=ui-skills",
+    "title": "MCP | UI Skills",
+    "bodyLength": 294284,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.ui-skills.com/skills/ibelick/improve-ui?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=ui-skills",
+    "uses": [
+      {
+        "slug": "ui-skills",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.ui-skills.com/skills/ibelick/improve-ui?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=ui-skills",
+    "title": "improve-ui Skill - ibelick | UI Skills",
+    "bodyLength": 326616,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.ui-skills.com/mcp/docs?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=ui-skills",
+    "uses": [
+      {
+        "slug": "ui-skills",
+        "role": "integration-evidence"
+      },
+      {
+        "slug": "ui-skills",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.ui-skills.com/mcp/docs?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=ui-skills",
+    "title": "MCP | UI Skills",
+    "bodyLength": 294284,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.ui-skills.com/skills/ibelick/improve-ui?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=ui-skills",
+    "uses": [
+      {
+        "slug": "ui-skills",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.ui-skills.com/skills/ibelick/improve-ui?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=ui-skills",
+    "title": "improve-ui Skill - ibelick | UI Skills",
+    "bodyLength": 326616,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.skills.sh/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=skills-sh",
+    "uses": [
+      {
+        "slug": "skills-sh",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.skills.sh/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=skills-sh",
+    "title": "The Agent Skills Directory",
+    "bodyLength": 935648,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.skills.sh/docs?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=skills-sh",
+    "uses": [
+      {
+        "slug": "skills-sh",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.skills.sh/docs?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=skills-sh",
+    "title": "Documentation | Skills",
+    "bodyLength": 44245,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.skills.sh/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=skills-sh",
+    "uses": [
+      {
+        "slug": "skills-sh",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.skills.sh/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=skills-sh",
+    "title": "API Reference | Skills Documentation",
+    "bodyLength": 138514,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.skills.sh/docs/cli?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=skills-sh",
+    "uses": [
+      {
+        "slug": "skills-sh",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.skills.sh/docs/cli?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=skills-sh",
+    "title": "CLI | Skills Documentation",
+    "bodyLength": 39985,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.skills.sh/obra/superpowers/writing-plans?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=skills-sh",
+    "uses": [
+      {
+        "slug": "skills-sh",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.skills.sh/obra/superpowers/writing-plans?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=skills-sh",
+    "title": "writing-plans \u2014 obra/superpowers",
+    "bodyLength": 95046,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.skills.sh/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=skills-sh",
+    "uses": [
+      {
+        "slug": "skills-sh",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.skills.sh/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=skills-sh",
+    "title": "API Reference | Skills Documentation",
+    "bodyLength": 138514,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.skills.sh/docs?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=skills-sh",
+    "uses": [
+      {
+        "slug": "skills-sh",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.skills.sh/docs?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=skills-sh",
+    "title": "Documentation | Skills",
+    "bodyLength": 44245,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.skills.sh/obra/superpowers/writing-plans?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=skills-sh",
+    "uses": [
+      {
+        "slug": "skills-sh",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.skills.sh/obra/superpowers/writing-plans?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=skills-sh",
+    "title": "writing-plans \u2014 obra/superpowers",
+    "bodyLength": 95046,
+    "errorPage": false
+  },
+  {
+    "url": "https://prompts.chat/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=prompts-chat",
+    "uses": [
+      {
+        "slug": "prompts-chat",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://prompts.chat/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=prompts-chat",
+    "title": "prompts.chat - AI Prompts Community",
+    "bodyLength": 1512719,
+    "errorPage": false
+  },
+  {
+    "url": "https://prompts.chat/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=prompts-chat",
+    "uses": [
+      {
+        "slug": "prompts-chat",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://prompts.chat/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=prompts-chat",
+    "title": "API Documentation - prompts.chat | prompts.chat",
+    "bodyLength": 270227,
+    "errorPage": false
+  },
+  {
+    "url": "https://prompts.chat/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=prompts-chat",
+    "uses": [
+      {
+        "slug": "prompts-chat",
+        "role": "integration"
+      },
+      {
+        "slug": "prompts-chat",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://prompts.chat/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=prompts-chat",
+    "title": "API Documentation - prompts.chat | prompts.chat",
+    "bodyLength": 270239,
+    "errorPage": false
+  },
+  {
+    "url": "https://prompts.chat/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=prompts-chat",
+    "uses": [
+      {
+        "slug": "prompts-chat",
+        "role": "integration-evidence"
+      },
+      {
+        "slug": "prompts-chat",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://prompts.chat/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=prompts-chat",
+    "title": "API Documentation - prompts.chat | prompts.chat",
+    "bodyLength": 270252,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.adpromptlab.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=adpromptlab",
+    "uses": [
+      {
+        "slug": "adpromptlab",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.adpromptlab.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=adpromptlab",
+    "title": "AdPromptLab - AI Ad Creative Gallery",
+    "bodyLength": 29019,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.adpromptlab.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adpromptlab",
+    "uses": [
+      {
+        "slug": "adpromptlab",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.adpromptlab.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adpromptlab",
+    "title": "AdPromptLab - AI Ad Creative Gallery",
+    "bodyLength": 29019,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.brandguidelines.net/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=brand-guidelines-brandguidelines-net",
+    "uses": [
+      {
+        "slug": "brand-guidelines-brandguidelines-net",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.brandguidelines.net/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=brand-guidelines-brandguidelines-net",
+    "title": "The Brand Styleguide Document Showcase",
+    "bodyLength": 752221,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.brandguidelines.net/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=brand-guidelines-brandguidelines-net",
+    "uses": [
+      {
+        "slug": "brand-guidelines-brandguidelines-net",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.brandguidelines.net/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=brand-guidelines-brandguidelines-net",
+    "title": "The Brand Styleguide Document Showcase",
+    "bodyLength": 752221,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.underconsideration.com/brandnew/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=brand-new-underconsideration",
+    "uses": [
+      {
+        "slug": "brand-new-underconsideration",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.underconsideration.com/brandnew/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=brand-new-underconsideration",
+    "title": "Brand New",
+    "bodyLength": 149690,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.underconsideration.com/brandnew/subscribe?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=brand-new-underconsideration",
+    "uses": [
+      {
+        "slug": "brand-new-underconsideration",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.underconsideration.com/brandnew/subscribe?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=brand-new-underconsideration",
+    "title": "Brand New:  Subscribe",
+    "bodyLength": 98260,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.rebrand.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=rebrand-gallery",
+    "uses": [
+      {
+        "slug": "rebrand-gallery",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rebrand.gallery/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=rebrand-gallery",
+    "title": "Rebrand Gallery \u2014 Best Rebrands & Brand Identity Inspiration",
+    "bodyLength": 520800,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.rebrand.gallery/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=rebrand-gallery",
+    "uses": [
+      {
+        "slug": "rebrand-gallery",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rebrand.gallery/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=rebrand-gallery",
+    "title": "Rebrand Pro \u2014 Pricing and plans",
+    "bodyLength": 333669,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.rebrand.gallery/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=rebrand-gallery",
+    "uses": [
+      {
+        "slug": "rebrand-gallery",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rebrand.gallery/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=rebrand-gallery",
+    "title": "Rebrand Pro \u2014 Pricing and plans",
+    "bodyLength": 333669,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.rebrand.gallery/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=rebrand-gallery",
+    "uses": [
+      {
+        "slug": "rebrand-gallery",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rebrand.gallery/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=rebrand-gallery",
+    "title": "Rebrand Pro \u2014 Pricing and plans",
+    "bodyLength": 333669,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.adsee.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=adsee-ai",
+    "uses": [
+      {
+        "slug": "adsee-ai",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.adsee.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=adsee-ai",
+    "title": "AdSee AI \u2014 YouTube Ad Intelligence Platform & Ad Examples",
+    "bodyLength": 409996,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.adsee.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adsee-ai",
+    "uses": [
+      {
+        "slug": "adsee-ai",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.adsee.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adsee-ai",
+    "title": "AdSee AI \u2014 YouTube Ad Intelligence Platform & Ad Examples",
+    "bodyLength": 409996,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.adsee.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=adsee-ai",
+    "uses": [
+      {
+        "slug": "adsee-ai",
+        "role": "integration"
+      },
+      {
+        "slug": "adsee-ai",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.adsee.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=adsee-ai",
+    "title": "AdSee AI \u2014 YouTube Ad Intelligence Platform & Ad Examples",
+    "bodyLength": 409996,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.adsee.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=adsee-ai",
+    "uses": [
+      {
+        "slug": "adsee-ai",
+        "role": "integration-evidence"
+      },
+      {
+        "slug": "adsee-ai",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.adsee.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=adsee-ai",
+    "title": "AdSee AI \u2014 YouTube Ad Intelligence Platform & Ad Examples",
+    "bodyLength": 409996,
+    "errorPage": false
+  },
+  {
+    "url": "https://darkugc.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=darkugc",
+    "uses": [
+      {
+        "slug": "darkugc",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://darkugc.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=darkugc",
+    "title": "UGC Video Examples for App Marketing | DarkUGC",
+    "bodyLength": 115476,
+    "errorPage": false
+  },
+  {
+    "url": "https://darkugc.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=darkugc",
+    "uses": [
+      {
+        "slug": "darkugc",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://darkugc.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=darkugc",
+    "title": "UGC Video Examples for App Marketing | DarkUGC",
+    "bodyLength": 115476,
+    "errorPage": false
+  },
+  {
+    "url": "https://swipe.artoodesign.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=the-artoo-swipe-file",
+    "uses": [
+      {
+        "slug": "the-artoo-swipe-file",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://swipe.artoodesign.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=the-artoo-swipe-file",
+    "title": "The Artoo Swipe File",
+    "bodyLength": 4932,
+    "errorPage": false
+  },
+  {
+    "url": "https://swipe.artoodesign.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=the-artoo-swipe-file",
+    "uses": [
+      {
+        "slug": "the-artoo-swipe-file",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://swipe.artoodesign.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=the-artoo-swipe-file",
+    "title": "The Artoo Swipe File",
+    "bodyLength": 4932,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.sprites.ai/ads-library?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=sprites-ads-library",
+    "uses": [
+      {
+        "slug": "sprites-ads-library",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sprites.ai/ads-library?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=sprites-ads-library",
+    "title": "Ads Library: Search Real Ads From 200 Companies, Free | Sprites",
+    "bodyLength": 1948162,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.sprites.ai/ads-library?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=sprites-ads-library",
+    "uses": [
+      {
+        "slug": "sprites-ads-library",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sprites.ai/ads-library?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=sprites-ads-library",
+    "title": "Ads Library: Search Real Ads From 200 Companies, Free | Sprites",
+    "bodyLength": 1948162,
+    "errorPage": false
+  },
+  {
+    "url": "https://hookest.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=hookest",
+    "uses": [
+      {
+        "slug": "hookest",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://hookest.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=hookest",
+    "title": "Viral Hooks for Instagram, TikTok & YouTube Shorts | Hookest",
+    "bodyLength": 275387,
+    "errorPage": false
+  },
+  {
+    "url": "https://hookest.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=hookest",
+    "uses": [
+      {
+        "slug": "hookest",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://hookest.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=hookest",
+    "title": "Pricing \u2014 Hookest",
+    "bodyLength": 58634,
+    "errorPage": false
+  },
+  {
+    "url": "https://hookest.com/features/mcp-server?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=hookest",
+    "uses": [
+      {
+        "slug": "hookest",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://hookest.com/features/mcp-server?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=hookest",
+    "title": "Use Hookest in ChatGPT, Claude & Gemini via MCP",
+    "bodyLength": 69768,
+    "errorPage": false
+  },
+  {
+    "url": "https://hookest.com/features/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=hookest",
+    "uses": [
+      {
+        "slug": "hookest",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://hookest.com/features/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=hookest",
+    "title": "Hook and Virality Prediction API | Hookest",
+    "bodyLength": 83959,
+    "errorPage": false
+  },
+  {
+    "url": "https://hookest.com/features/mcp-server?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=hookest",
+    "uses": [
+      {
+        "slug": "hookest",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://hookest.com/features/mcp-server?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=hookest",
+    "title": "Use Hookest in ChatGPT, Claude & Gemini via MCP",
+    "bodyLength": 69772,
+    "errorPage": false
+  },
+  {
+    "url": "https://hookest.com/features/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=hookest",
+    "uses": [
+      {
+        "slug": "hookest",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://hookest.com/features/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=hookest",
+    "title": "Hook and Virality Prediction API | Hookest",
+    "bodyLength": 83963,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.trendtrack.io/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=trendtrack",
+    "uses": [
+      {
+        "slug": "trendtrack",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.trendtrack.io/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=trendtrack",
+    "title": "TrendTrack - Find What's Winning in Ecom with the Most Accurate Data",
+    "bodyLength": 397637,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.trendtrack.io/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=trendtrack",
+    "uses": [
+      {
+        "slug": "trendtrack",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.trendtrack.io/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=trendtrack",
+    "title": "Pricing Plans | TrendTrack Ecommerce Intelligence",
+    "bodyLength": 292500,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.trendtrack.io/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=trendtrack",
+    "uses": [
+      {
+        "slug": "trendtrack",
+        "role": "integration"
+      },
+      {
+        "slug": "trendtrack",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.trendtrack.io/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=trendtrack",
+    "title": "TrendTrack - Find What's Winning in Ecom with the Most Accurate Data",
+    "bodyLength": 397637,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.trendtrack.io/tools/free-trendtrack-chrome-extension?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=trendtrack",
+    "uses": [
+      {
+        "slug": "trendtrack",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.trendtrack.io/tools/free-trendtrack-chrome-extension?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=trendtrack",
+    "title": "Free Trendtrack Chrome Extension | TrendTrack Free Tools",
+    "bodyLength": 161832,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.trendtrack.io/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=trendtrack",
+    "uses": [
+      {
+        "slug": "trendtrack",
+        "role": "integration-evidence"
+      },
+      {
+        "slug": "trendtrack",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.trendtrack.io/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=trendtrack",
+    "title": "TrendTrack - Find What's Winning in Ecom with the Most Accurate Data",
+    "bodyLength": 397637,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.trendtrack.io/tools/free-trendtrack-chrome-extension?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=trendtrack",
+    "uses": [
+      {
+        "slug": "trendtrack",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.trendtrack.io/tools/free-trendtrack-chrome-extension?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=trendtrack",
+    "title": "Free Trendtrack Chrome Extension | TrendTrack Free Tools",
+    "bodyLength": 161832,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.gethookd.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=gethookd",
+    "uses": [
+      {
+        "slug": "gethookd",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.gethookd.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=gethookd",
+    "title": "GetHookd | Facebook Ads Library On Steroids",
+    "bodyLength": 179845,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.gethookd.ai/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=gethookd",
+    "uses": [
+      {
+        "slug": "gethookd",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.gethookd.ai/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=gethookd",
+    "title": "MCP Server | Connect GetHookd to Your AI Workflow",
+    "bodyLength": 220692,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.gethookd.ai/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=gethookd",
+    "uses": [
+      {
+        "slug": "gethookd",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.gethookd.ai/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=gethookd",
+    "title": "MCP Server | Connect GetHookd to Your AI Workflow",
+    "bodyLength": 220692,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.gethookd.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=gethookd",
+    "uses": [
+      {
+        "slug": "gethookd",
+        "role": "integration"
+      },
+      {
+        "slug": "gethookd",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.gethookd.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=gethookd",
+    "title": "GetHookd | Facebook Ads Library On Steroids",
+    "bodyLength": 179845,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.gethookd.ai/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=gethookd",
+    "uses": [
+      {
+        "slug": "gethookd",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.gethookd.ai/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=gethookd",
+    "title": "MCP Server | Connect GetHookd to Your AI Workflow",
+    "bodyLength": 220692,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.gethookd.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=gethookd",
+    "uses": [
+      {
+        "slug": "gethookd",
+        "role": "integration-evidence"
+      },
+      {
+        "slug": "gethookd",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.gethookd.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=gethookd",
+    "title": "GetHookd | Facebook Ads Library On Steroids",
+    "bodyLength": 179845,
+    "errorPage": false
+  },
+  {
+    "url": "https://bestpitchdeck.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=best-pitch-deck",
+    "uses": [
+      {
+        "slug": "best-pitch-deck",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://bestpitchdeck.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=best-pitch-deck",
+    "title": "Best Pitch Deck Examples \u2014 Best Pitch\u2122",
+    "bodyLength": 1709691,
+    "errorPage": false
+  },
+  {
+    "url": "https://bestpitchdeck.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=best-pitch-deck",
+    "uses": [
+      {
+        "slug": "best-pitch-deck",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://bestpitchdeck.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=best-pitch-deck",
+    "title": "Best Pitch Deck Examples \u2014 Best Pitch\u2122",
+    "bodyLength": 1709691,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.pttrns.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=pttrns",
+    "uses": [
+      {
+        "slug": "pttrns",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.pttrns.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=pttrns",
+    "title": "Pttrns Homepage - Pttrns",
+    "bodyLength": 321278,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.pttrns.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=pttrns",
+    "uses": [
+      {
+        "slug": "pttrns",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.pttrns.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=pttrns",
+    "title": "Pttrns Homepage - Pttrns",
+    "bodyLength": 321278,
+    "errorPage": false
+  },
+  {
+    "url": "https://pricingsaas.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=pricingsaas",
+    "uses": [
+      {
+        "slug": "pricingsaas",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://pricingsaas.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=pricingsaas",
+    "title": "204 pricing changes \u00b7 Week 43, 2026 \u2014 PricingSaaS Pulse",
+    "bodyLength": 474895,
+    "errorPage": false
+  },
+  {
+    "url": "https://pricingsaas.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=pricingsaas",
+    "uses": [
+      {
+        "slug": "pricingsaas",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://pricingsaas.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=pricingsaas",
+    "title": "204 pricing changes \u00b7 Week 43, 2026 \u2014 PricingSaaS Pulse",
+    "bodyLength": 474889,
+    "errorPage": false
+  },
+  {
+    "url": "https://saaslandingpage.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=saas-landing-page",
+    "uses": [
+      {
+        "slug": "saas-landing-page",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://saaslandingpage.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=saas-landing-page",
+    "title": "The Best Landing Page Examples For Design Inspiration - SaaS Landing Page",
+    "bodyLength": 54564,
+    "errorPage": false
+  },
+  {
+    "url": "https://saaslandingpage.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=saas-landing-page",
+    "uses": [
+      {
+        "slug": "saas-landing-page",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://saaslandingpage.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=saas-landing-page",
+    "title": "The Best Landing Page Examples For Design Inspiration - SaaS Landing Page",
+    "bodyLength": 54562,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.paywallscreens.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=paywall-screens-superwall",
+    "uses": [
+      {
+        "slug": "paywall-screens-superwall",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.paywallscreens.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=paywall-screens-superwall",
+    "title": "11128+ Paywall examples, designs & UX for mobile apps",
+    "bodyLength": 196057,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.paywallscreens.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=paywall-screens-superwall",
+    "uses": [
+      {
+        "slug": "paywall-screens-superwall",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.paywallscreens.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=paywall-screens-superwall",
+    "title": "11128+ Paywall examples, designs & UX for mobile apps",
+    "bodyLength": 196053,
+    "errorPage": false
+  },
+  {
+    "url": "https://adapty.io/paywall-library/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=adapty-paywall-library",
+    "uses": [
+      {
+        "slug": "adapty-paywall-library",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://adapty.io/paywall-library/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=adapty-paywall-library",
+    "title": "Mobile Paywall Library: Best Screens & Designs | Adapty",
+    "bodyLength": 609061,
+    "errorPage": false
+  },
+  {
+    "url": "https://adapty.io/paywall-library/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adapty-paywall-library",
+    "uses": [
+      {
+        "slug": "adapty-paywall-library",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://adapty.io/paywall-library/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adapty-paywall-library",
+    "title": "Mobile Paywall Library: Best Screens & Designs | Adapty",
+    "bodyLength": 609061,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.paywallpro.app/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=paywallpro",
+    "uses": [
+      {
+        "slug": "paywallpro",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.paywallpro.app/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=paywallpro",
+    "title": "PaywallPro - The Ultimate Paywall Intelligence Platform",
+    "bodyLength": 616524,
+    "errorPage": false
+  },
+  {
+    "url": "https://www.paywallpro.app/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=paywallpro",
+    "uses": [
+      {
+        "slug": "paywallpro",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://www.paywallpro.app/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=paywallpro",
+    "title": "PaywallPro - The Ultimate Paywall Intelligence Platform",
+    "bodyLength": 616522,
+    "errorPage": false
+  },
+  {
+    "url": "https://github.com/paywallpro/paywall-gallery?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=paywallpro",
+    "uses": [
+      {
+        "slug": "paywallpro",
+        "role": "integration"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://github.com/paywallpro/paywall-gallery?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=paywallpro",
+    "title": "GitHub - paywallpro/paywall-gallery: Top iOS app subscription paywall and onboarding gallery with screenshots, videos, pricing models, patterns, and monetization signals. \u00b7 GitHub",
+    "bodyLength": 356075,
+    "errorPage": false
+  },
+  {
+    "url": "https://github.com/paywallpro/paywall-gallery?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=paywallpro",
+    "uses": [
+      {
+        "slug": "paywallpro",
+        "role": "integration-evidence"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://github.com/paywallpro/paywall-gallery?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=paywallpro",
+    "title": "GitHub - paywallpro/paywall-gallery: Top iOS app subscription paywall and onboarding gallery with screenshots, videos, pricing models, patterns, and monetization signals. \u00b7 GitHub",
+    "bodyLength": 356128,
+    "errorPage": false
+  },
+  {
+    "url": "https://sendfolio.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=sendfolio",
+    "uses": [
+      {
+        "slug": "sendfolio",
+        "role": "vendor"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://sendfolio.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=sendfolio",
+    "title": "Sendfolio | Real world SMS marketing examples for ecommerce",
+    "bodyLength": 64982,
+    "errorPage": false
+  },
+  {
+    "url": "https://sendfolio.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=sendfolio",
+    "uses": [
+      {
+        "slug": "sendfolio",
+        "role": "pricing"
+      }
+    ],
+    "status": 200,
+    "finalUrl": "https://sendfolio.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=sendfolio",
+    "title": "Sendfolio | Real world SMS marketing examples for ecommerce",
+    "bodyLength": 64974,
+    "errorPage": false
+  }
+]

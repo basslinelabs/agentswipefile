@@ -1,0 +1,44 @@
+Browser tab: 21, Title: "Schema Markup Validator", URL: "https://validator.schema.org/#url=https%3A%2F%2Fagentswipefile.com%2Fresources%2Fmobbin%2F".
+0 AXWebArea Schema Markup Validator, URL: validator.schema.org/#url=https%3A%2F%2Fagentswipefile.com%2Fresources%2Fmobbin%2F
+	1 container
+		2 container pagehead1
+			3 link Description: Schema.org, Value: schema.org/
+			4 content list
+				5 link Description: Documentation, Value: schema.org/docs/documents.html
+				6 link Description: Schemas, Value: schema.org/docs/schemas.html
+				7 link Description: Validate, Value: validator.schema.org/
+				8 link Description: About, Value: schema.org/docs/about.html
+			9 container gsc-iw-id1
+				10 text field (settable) Description: search, ID: gsc-i-id1
+		11 container fetch-bar
+			12 text public
+			21 text https://agentswipefile.com/resources/mobbin/
+			14 container button-panel
+				15 button Run new test, ID: new-test
+				16 button language_japanese_kana, ID: select-language
+				17 button info, ID: settings-help
+		22 container
+			23 text entry area (settable)
+			24 container
+				25 container (showing 0-500 of 1500 items)
+					26 text <!doctype html> < html lang = "en" >< head >< meta charset = "utf-8" >< meta name = "viewport" content = "width=device-width, initial-scale=1" >< title > Mobbin Guide | Agent Swipe File </ title >< meta name = "description" content = "Explore real app screens, site patterns, and user journeys, with documented MCP access for agents." >< meta name = "robots" content = "index,follow,max-image-preview:large" >< link rel = "canonical" href = "https://agentswipefile.com/resources/mobbin/" >< link rel = "icon" href = "/favicon.svg" type = "image/svg+xml" >< meta name = "theme-color" content = "#FAF8F2" >< meta property = "og:type" content = "article" >< meta property = "og:site_name" content = "Agent Swipe File" >< meta property = "og:title" content = "Mobbin Guide | Agent Swipe File" >< meta property = "og:description" content = "Explore real app screens, site patterns, and user journeys, with documented MCP access for agents." >< meta property = "og:url" content = "https://agentswipefile.com/resources/mobbin/" >< meta property = "og:image" content = "https://agentswipefile.com/images/mobbin.webp" >< meta property = "og:image:width" content = "1200" >< meta property = "og:image:height" content = "675" >< meta property = "og:image:alt" content = "Mobbin Guide" >< meta name = "twitter:card" content = "summary_large_image" >< meta name = "twitter:image" content = "https://agentswipefile.com/images/mobbin.webp" >< link rel = "preload" href = "/fonts/manrope-400.woff2" as = "font" type = "font/woff2" crossorigin >< link rel = "stylesheet" href = "/assets/site.css?v=174eaf3d9c3a" >< script src = "/assets/site.js?v=3cdc7dff50f3" defer ></ script >< script type = "application/ld+json" > { "@context" :  "https://schema.org" ,  "@graph" : [{ "@type" :  "Organization" ,  "@id" :  "https://agentswipefile.com/#publisher" ,  "name" :  "Agent Swipe File" ,  "url" :  "https://agentswipefile.com/" ,  "description" :  "A curated directory of creative reference libraries for people and AI agents." ,  "logo" : { "@type" :  "ImageObject" ,  "url" :  "https://agentswipefile.com/images/publisher-mark-512.png" ,  "contentUrl" :  "https://agentswipefile.com/images/publisher-mark-512.png" ,  "width" :  512 ,  "height" :  512 ,  "caption" :  "Agent Swipe File" },  "publishingPrinciples" :  "https://agentswipefile.com/about/" ,  "contactPoint" : [{ "@type" :  "ContactPoint" ,  "contactType" :  "Editorial corrections and removal" ,  "url" :  "https://agentswipefile.com/removal/" }, { "@type" :  "ContactPoint" ,  "contactType" :  "Sponsorship" ,  "url" :  "https://agentswipefile.com/sponsor/" }]}, { "@type" :  "WebSite" ,  "@id" :  "https://agentswipefile.com/#website" ,  "name" :  "Agent Swipe File" ,  "url" :  "https://agentswipefile.com/" ,  "description" :  "A curated directory of creative reference libraries for people and AI agents." ,  "inLanguage" :  "en" ,  "publisher" : { "@id" :  "https://agentswipefile.com/#publisher" },  "potentialAction" : { "@type" :  "SearchAction" ,  "target" : { "@type" :  "EntryPoint" ,  "urlTemplate" :  "https://agentswipefile.com/?q={search_term_string}" },  "query-input" :  "required name=search_term_string" }}, { "@type" :  "BreadcrumbList" ,  "itemListElement" : [{ "@type" :  "ListItem" ,  "position" :  1 ,  "name" :  "Home" ,  "item" :  "https://agentswipefile.com/" }, { "@type" :  "ListItem" ,  "position" :  2 ,  "name" :  "Apps" ,  "item" :  "https://agentswipefile.com/libraries/apps/" }, { "@type" :  "ListItem" ,  "position" :  3 ,  "name" :  "Mobbin" }],  "@id" :  "https://agentswipefile.com/resources/mobbin/#breadcrumbs" }, { "@type" :  "CreativeWork" ,  "@id" :  "https://mobbin.com/#resource" ,  "name" :  "Mobbin" ,  "url" :  "https://mobbin.com/" ,  "description" :  "Explore real app screens, site patterns, and user journeys, with documented MCP access for agents." ,  "genre" : [ "Apps" ,  "Websites" ],  "image" :  "https://agentswipefile.com/images/mobbin.webp" }, { "@type" :  "Article" ,  "headline" :  "Mobbin: reference guide and agent brief" ,  "description" :  "Explore real app screens, site patterns, and user journeys, with documented MCP access for agents." ,  "dateModified" :  "2026-10-21T21:02:33Z" ,  "author" : { "@id" :  "https://agentswipefile.com/#publisher" },  "articleBody" :  "Use complete flows when context matters. A single screenshot can hide loading, validation, permission, and recovery states that affect the design." ,  "articleSection" : [ "Apps" ,  "Websites" ],  "citation" : [ "https://mobbin.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=mobbin" ,  "https://mobbin.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=mobbin" ,  "https://mobbin.com/" ,  "https://mobbin.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=mobbin"
+		27 container
+			28 text Detected 0 ERRORS
+			29 text 0 WARNINGS
+			30 text 5 ITEMS
+			31 content list
+				32 container
+					33 text Organization 0 ERRORS 0 WARNINGS 1 ITEM
+				34 container
+					35 text BreadcrumbList 0 ERRORS 0 WARNINGS 1 ITEM
+				36 container
+					37 text Article 0 ERRORS 0 WARNINGS 1 ITEM
+				38 container
+					39 text CreativeWork 0 ERRORS 0 WARNINGS 1 ITEM
+				40 container
+					41 text WebSite 0 ERRORS 0 WARNINGS 1 ITEM
+		18 button (disabled) play_arrow, ID: validate-button
+			19 text play_arrow
+		20 text VALIDATE
+
+The focused UI element is 0 AXWebArea Schema Markup Validator, URL: validator.schema.org/#url=https%3A%2F%2Fagentswipefile.com%2Fresources%2Fmobbin%2F

@@ -1,0 +1,928 @@
+{
+  "slug": "devault-design-md",
+  "discovery": {
+    "name": "Devault DESIGN.md",
+    "url": "https://devault.design/design-md",
+    "categories": "context,design",
+    "description": "AI-readable design systems with palette, type scale, spacing and a DESIGN.md to paste into agents.",
+    "pricing": "Free pool (2,383 styles); Pro $9/month",
+    "mcp_api_plugin": "documented: https://devault.design/mcp (Figma plugin also listed)",
+    "x_source_url": "https://x.com/Skirook/status/2111800524261695704",
+    "fit_score": "5",
+    "url_status": "200 (https://devault.design/design-md)"
+  },
+  "home": {
+    "url": "https://devault.design/design-md",
+    "finalUrl": "https://devault.design/design-md",
+    "status": 200,
+    "title": "DESIGN.md examples for AI agents \u2014 Devault",
+    "text": "DESIGN.md examples for AI agents \u2014 Devault\nExplore\nWhy Choose us\nDESIGN.md\nMCP\nPlugins\nPricing\nLogin\nDESIGN.md examples your agent can actually use\nEvery style here is extracted from a real Devault asset: a palette with roles, type scale, spacing and shape. Each one exports nine ways, from DESIGN.md, Tailwind v4 and CSS variables to Figma variables, SwiftUI and a ready-to-paste image prompt. Paste them into Claude Code, Cursor, Codex, v0 or Lovable.\nSearch\nHero section\nWeb design\nMobile design\nFooter & CTA\nFeatures section\nHero backgrounds\nPricing\nSocial proof & FAQ\nBento grids\n2,383\nstyles published \u00b7 free to copy\nNewest styles\nSubcritical Light\nlight\nairtight precision engineering softened by lilac radiants, high-contrast metrics, and surgical tabular comparison.\nSynaptic Clinical Matrix\ndark\ndark-room clinical intelligence where elevated spotlight columns reveal modern precision against legacy friction.\nCobalt Lumina\ndark\ndeep midnight canvas electrified by luminous blue plasma ribbons and ultra-refined glass tier cards.\nBifurcated Fintech Canvas\ndark\nan illuminated vault emerging from clinical white daylight across an explicit threshold\nBimodal Clarity\nlight\na side-by-side architectural crucible converting legacy operational friction into illuminated algorithmic efficiency.\nPrismatic Tier\nlight\ncrisp white saas surfaces anchored by radiant gradient jewel icons and disciplined financial typography.\nQuant Dark Tier\ndark\ndeep institutional obsidian surfaces framed by high-frequency electric cyan glowing precision borders\nElevated Comparative SaaS\nlight\nstructured side-by-side product comparisons anchored by an oversized floating hero card in brilliant cobalt blue.\nLuminous Equilibrium\ndark\nbiometric clarity emerging from absolute deep-space black with subtle cyan luminescence.\nCyan Pulse Bar\ndark\ncrisp electric cyan accents slicing through deep cosmic slate for high-priority product drops\nMidnight Autonomous\ndark\ndeep obsidian canvas illuminated by sharp electric cyan glass layers and disciplined architectural logo matrices.\nOrbital Editorial\nlight\ncrystalline aerospace prestige anchored by literary serifs and whisper-subtle translucent grid tiles.\nOr let your agent fetch them\nEvery system on this page is also served by the\nDevault MCP server\n, so an agent can browse the library, adopt a system and look at the screen it came from without you copy-pasting anything.\n\u201cWhich dark systems do you have for hero sections?\u201d\nlist_styles(category: \"hero-sections\")\nThe whole published library, paged \u2014 name, tagline, theme and category per row, with per-category totals.\n\u201cAdopt a dark fintech look before you build the dashboard.\u201d\nget_style(query: \"dark fintech\", format: \"tailwind\")\nA ready @theme block plus the full WCAG contrast grid, so the agent knows which pairings are legible.\n\u201cShow me the design this system came from.\u201d\nget_screen_image(view_token)\nEvery get_style response carries a single-use view token for its source screenshot \u2014 the agent sees the real screen, not just the tokens.\nMCP access ships with every paid plan.\nConnect it in two minutes\n.\nHow to use one\n1\nPick a style that matches the feel you want\nBrowse by category or by theme. The palette strip on each card is the fastest read \u2014 you are choosing a direction, not a screenshot.\n2\nCopy the format your stack speaks\nDESIGN.md for an agent, Tailwind v4 for a @theme block, CSS variables for anything else, or W3C design tokens for Figma and Style Dictionary.\n3\nPaste it in before you ask for UI\nDrop DESIGN.md at the root of your repo. Claude Code, Cursor, Codex, v0 and Lovable all read it, and the output stops defaulting to grey cards and 16px everything.\nTeach it the method too\nA style file says what this design looks like. The Devault skill says how to research the next one \u2014 analyse the pattern first, look at what you cite, extract principles rather than pixels.\nnpx skills add https://devault.design/skill\nWant your agent searching all\n2,383\nstyles and the whole corpus live?\nConnect the MCP server\n.\nDesigned to help designers, developers, and product teams move faster \u2014 from discovery to execution.\nCreated by\nRaunak\n&\nPrasenjit\nExplore\nReal-world Designs\nExclusive Designs\nFlows\nUI Evolutions\nEmail Templates\nVisual assets\nFree visual assets\nResources\nPricing\nDevault Web to Figma\nDevault for Figma\nWhy choose us?\nMCP for agents\nCompany\nSecurity\nTerms of Use\nPrivacy Policy\nCopyright\nSupport\n\u00a9 2026 Devault, Inc.\nweb\napp",
+    "links": [
+      {
+        "label": "",
+        "url": "https://devault.design/"
+      },
+      {
+        "label": "Why Choose us",
+        "url": "https://devault.design/why-choose-us"
+      },
+      {
+        "label": "DESIGN.md",
+        "url": "https://devault.design/design-md"
+      },
+      {
+        "label": "MCP",
+        "url": "https://devault.design/mcp"
+      },
+      {
+        "label": "Pricing",
+        "url": "https://devault.design/pricing"
+      },
+      {
+        "label": "Login",
+        "url": "https://devault.design/login"
+      },
+      {
+        "label": "Hero section",
+        "url": "https://devault.design/design-md/hero-sections"
+      },
+      {
+        "label": "Web design",
+        "url": "https://devault.design/design-md/exclusive-web"
+      },
+      {
+        "label": "Mobile design",
+        "url": "https://devault.design/design-md/exclusive-mobile"
+      },
+      {
+        "label": "Footer & CTA",
+        "url": "https://devault.design/design-md/footer-cta"
+      },
+      {
+        "label": "Features section",
+        "url": "https://devault.design/design-md/feature-sections"
+      },
+      {
+        "label": "Hero backgrounds",
+        "url": "https://devault.design/design-md/hero-backgrounds"
+      },
+      {
+        "label": "Pricing",
+        "url": "https://devault.design/design-md/pricing-comparison"
+      },
+      {
+        "label": "Social proof & FAQ",
+        "url": "https://devault.design/design-md/social-faq-bars"
+      },
+      {
+        "label": "Bento grids",
+        "url": "https://devault.design/design-md/bento-grids"
+      },
+      {
+        "label": "Subcritical Light light airtight precision engineering softened by lilac radiants, high-contrast metrics, and surgical tabular comparison.",
+        "url": "https://devault.design/design-md/pricing-comparison/subcritical-light--fbb5743b"
+      },
+      {
+        "label": "Synaptic Clinical Matrix dark dark-room clinical intelligence where elevated spotlight columns reveal modern precision against legacy friction.",
+        "url": "https://devault.design/design-md/pricing-comparison/synaptic-clinical-matrix--db2b303a"
+      },
+      {
+        "label": "Cobalt Lumina dark deep midnight canvas electrified by luminous blue plasma ribbons and ultra-refined glass tier cards.",
+        "url": "https://devault.design/design-md/pricing-comparison/cobalt-lumina--e83ce335"
+      },
+      {
+        "label": "Bifurcated Fintech Canvas dark an illuminated vault emerging from clinical white daylight across an explicit threshold",
+        "url": "https://devault.design/design-md/pricing-comparison/bifurcated-fintech-canvas--28833837"
+      },
+      {
+        "label": "Bimodal Clarity light a side-by-side architectural crucible converting legacy operational friction into illuminated algorithmic efficiency.",
+        "url": "https://devault.design/design-md/pricing-comparison/bimodal-clarity--1ce4b0e7"
+      },
+      {
+        "label": "Prismatic Tier light crisp white saas surfaces anchored by radiant gradient jewel icons and disciplined financial typography.",
+        "url": "https://devault.design/design-md/pricing-comparison/prismatic-tier--f18d82e2"
+      },
+      {
+        "label": "Quant Dark Tier dark deep institutional obsidian surfaces framed by high-frequency electric cyan glowing precision borders",
+        "url": "https://devault.design/design-md/pricing-comparison/quant-dark-tier--24e0e4c8"
+      },
+      {
+        "label": "Elevated Comparative SaaS light structured side-by-side product comparisons anchored by an oversized floating hero card in brilliant cobalt blue.",
+        "url": "https://devault.design/design-md/pricing-comparison/elevated-comparative-saas--4ec9f363"
+      },
+      {
+        "label": "Luminous Equilibrium dark biometric clarity emerging from absolute deep-space black with subtle cyan luminescence.",
+        "url": "https://devault.design/design-md/pricing-comparison/luminous-equilibrium--8d4b86ee"
+      },
+      {
+        "label": "Cyan Pulse Bar dark crisp electric cyan accents slicing through deep cosmic slate for high-priority product drops",
+        "url": "https://devault.design/design-md/social-faq-bars/cyan-pulse-bar--403bf7d3"
+      },
+      {
+        "label": "Midnight Autonomous dark deep obsidian canvas illuminated by sharp electric cyan glass layers and disciplined architectural logo matrices.",
+        "url": "https://devault.design/design-md/social-faq-bars/midnight-autonomous--f6e3af22"
+      },
+      {
+        "label": "Orbital Editorial light crystalline aerospace prestige anchored by literary serifs and whisper-subtle translucent grid tiles.",
+        "url": "https://devault.design/design-md/social-faq-bars/orbital-editorial--8d9d65a3"
+      },
+      {
+        "label": "Devault MCP server",
+        "url": "https://devault.design/mcp"
+      },
+      {
+        "label": "Connect it in two minutes",
+        "url": "https://devault.design/mcp"
+      },
+      {
+        "label": "Connect the MCP server",
+        "url": "https://devault.design/mcp"
+      },
+      {
+        "label": "Raunak",
+        "url": "https://x.com/Skirook"
+      },
+      {
+        "label": "Prasenjit",
+        "url": "https://x.com/stretchcloud"
+      },
+      {
+        "label": "",
+        "url": "https://x.com/Devault_design"
+      },
+      {
+        "label": "",
+        "url": "https://www.codehype.ai/product/devault?utm_source=codehype_badge"
+      },
+      {
+        "label": "Real-world Designs",
+        "url": "https://devault.design/#explore"
+      },
+      {
+        "label": "Exclusive Designs",
+        "url": "https://devault.design/#concepts"
+      },
+      {
+        "label": "Flows",
+        "url": "https://devault.design/#flows"
+      },
+      {
+        "label": "UI Evolutions",
+        "url": "https://devault.design/#evolution"
+      },
+      {
+        "label": "Email Templates",
+        "url": "https://devault.design/#emails"
+      },
+      {
+        "label": "Visual assets",
+        "url": "https://devault.design/#gradients"
+      },
+      {
+        "label": "Free visual assets",
+        "url": "https://devault.design/assets"
+      },
+      {
+        "label": "Pricing",
+        "url": "https://devault.design/pricing"
+      },
+      {
+        "label": "Devault Web to Figma",
+        "url": "https://devault.design/#web-to-figma"
+      },
+      {
+        "label": "Devault for Figma",
+        "url": "https://devault.design/#figma-plugin"
+      },
+      {
+        "label": "Why choose us?",
+        "url": "https://devault.design/why-choose-us"
+      },
+      {
+        "label": "MCP for agents",
+        "url": "https://devault.design/mcp"
+      },
+      {
+        "label": "Security",
+        "url": "https://devault.design/security"
+      },
+      {
+        "label": "Terms of Use",
+        "url": "https://devault.design/terms"
+      },
+      {
+        "label": "Privacy Policy",
+        "url": "https://devault.design/privacy"
+      },
+      {
+        "label": "Copyright",
+        "url": "https://devault.design/copyright"
+      },
+      {
+        "label": "Support",
+        "url": "https://devault.design/support"
+      }
+    ],
+    "icons": [
+      "https://devault.design/favicon-light.png",
+      "https://devault.design/favicon-dark.png",
+      "https://devault.design/apple-icon.png"
+    ],
+    "ogImage": "https://devault.design/opengraph-image.jpg?opengraph-image.1qzy5p7v2hsx0.jpg",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": [
+    {
+      "url": "https://devault.design/pricing",
+      "finalUrl": "https://devault.design/pricing",
+      "status": 200,
+      "title": "Pricing \u2014 Devault",
+      "text": "Pricing \u2014 Devault\nExplore\nWhy Choose us\nDESIGN.md\nMCP\nPlugins\nPricing\nLogin\n1000+\nnew designs added weekly\nUnlock the complete frontend inspiration\necosystem.\nExplore curated real-world interfaces, premium design concepts, UI evolution timelines, gradients and hero visuals built for designers, developers, agencies and fast-moving product teams.\nQuarterly\nYearly\n25% OFF\nLifetime\n$ USD\n\u20ac EUR\n\u00a3 GBP\nFREE\nA real taste of the library. Free forever.\n$0\n/month\nFree to use\nCurrent\nNew here? Start the\n7\n-day free trial.\n~1,050 hand-picked designs in the free pool, across every category\nFigma plugin with the free pool\nFree-pool concepts & flows\nDESIGN.md library: 2,383 systems, free to copy\nDownloads from the free pool\nFull search & filters\nPRO\nUnlimited access to the complete library.\n$9\n/month\n$108 billed yearly \u00b7 tax included\nYou're on yearly \u00b7 manage billing\nNew here?\nStart the\n7\n-day free trial\n.\nAccess all 390,876 designs and assets of our library\nFigma plugin with the full collection\nExclusive concepts & flows\nMCP server for Claude Code, Cursor & any AI client\n1000+ weekly design updates\nHD downloads\nBoards & bookmarks\nUI evolution timelines\nEmail template library\nTrusted by designers at\nCompare plans\nChoose your workspace plan according to your organisational plan\nLibrary access\nReal-world designs\nExclusive concepts\nFlows\nUI Evolution\nEmail templates\nVisual assets\nFigma plugin\nMCP server (AI editors)\nDESIGN.md systems\nSearch & filters\nBoards & bookmarks\nHD downloads\nWeekly updates\nFree\n/forever\nCurrent\n~1,050 designs\nFree pool\nFree pool\nFree pool\nFree pool\nFree pool\nFree pool\nFree pool\n2,383 free\nFree pool only\n$9\n/Month\nYou're on yearly \u00b7 manage billing\nAll 390,876\nFull access\nFull access\nFull access\nFull access\nFull access\nFull access\nFull collection\n2,383 free\nUnlimited\nUnlimited\n1000+ items\nFAQ\nCan I use the platform for free?\nYes. A new account starts with the 7-day trial, which needs a card. Cancel it and, when the trial ends, your account moves to the free plan: a hand-picked pool of around 1,000 designs across every category, and the Figma plugin over that same pool. The DESIGN.md library of 2,383 design systems is free for everyone to copy, with no account and no card.\nHow does the 7-day free trial work?\nWhat do I unlock with Pro?\nIs the Figma plugin included?\nDoes my plan include the MCP server?\nHow often is new content added?\nCan I cancel my subscription anytime?\nCan I use the assets for client work?\nDo you provide real-world UI references?\nDesigned to help designers, developers, and product teams move faster \u2014 from discovery to execution.\nCreated by\nRaunak\n&\nPrasenjit\nExplore\nReal-world Designs\nExclusive Designs\nFlows\nUI Evolutions\nEmail Templates\nVisual assets\nFree visual assets\nResources\nPricing\nDevault Web to Figma\nDevault for Figma\nWhy choose us?\nMCP for agents\nCompany\nSecurity\nTerms of Use\nPrivacy Policy\nCopyright\nSupport\n\u00a9 2026 Devault, Inc.\nweb\napp",
+      "links": [
+        {
+          "label": "",
+          "url": "https://devault.design/"
+        },
+        {
+          "label": "Why Choose us",
+          "url": "https://devault.design/why-choose-us"
+        },
+        {
+          "label": "DESIGN.md",
+          "url": "https://devault.design/design-md"
+        },
+        {
+          "label": "MCP",
+          "url": "https://devault.design/mcp"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://devault.design/pricing"
+        },
+        {
+          "label": "Login",
+          "url": "https://devault.design/login"
+        },
+        {
+          "label": "Start the 7 -day free trial",
+          "url": "https://devault.design/signup"
+        },
+        {
+          "label": "Raunak",
+          "url": "https://x.com/Skirook"
+        },
+        {
+          "label": "Prasenjit",
+          "url": "https://x.com/stretchcloud"
+        },
+        {
+          "label": "",
+          "url": "https://x.com/Devault_design"
+        },
+        {
+          "label": "",
+          "url": "https://www.codehype.ai/product/devault?utm_source=codehype_badge"
+        },
+        {
+          "label": "Real-world Designs",
+          "url": "https://devault.design/#explore"
+        },
+        {
+          "label": "Exclusive Designs",
+          "url": "https://devault.design/#concepts"
+        },
+        {
+          "label": "Flows",
+          "url": "https://devault.design/#flows"
+        },
+        {
+          "label": "UI Evolutions",
+          "url": "https://devault.design/#evolution"
+        },
+        {
+          "label": "Email Templates",
+          "url": "https://devault.design/#emails"
+        },
+        {
+          "label": "Visual assets",
+          "url": "https://devault.design/#gradients"
+        },
+        {
+          "label": "Free visual assets",
+          "url": "https://devault.design/assets"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://devault.design/pricing"
+        },
+        {
+          "label": "Devault Web to Figma",
+          "url": "https://devault.design/#web-to-figma"
+        },
+        {
+          "label": "Devault for Figma",
+          "url": "https://devault.design/#figma-plugin"
+        },
+        {
+          "label": "Why choose us?",
+          "url": "https://devault.design/why-choose-us"
+        },
+        {
+          "label": "MCP for agents",
+          "url": "https://devault.design/mcp"
+        },
+        {
+          "label": "Security",
+          "url": "https://devault.design/security"
+        },
+        {
+          "label": "Terms of Use",
+          "url": "https://devault.design/terms"
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "https://devault.design/privacy"
+        },
+        {
+          "label": "Copyright",
+          "url": "https://devault.design/copyright"
+        },
+        {
+          "label": "Support",
+          "url": "https://devault.design/support"
+        }
+      ],
+      "icons": [
+        "https://devault.design/favicon-light.png",
+        "https://devault.design/favicon-dark.png",
+        "https://devault.design/apple-icon.png"
+      ],
+      "ogImage": "https://devault.design/opengraph-image.jpg?opengraph-image.1qzy5p7v2hsx0.jpg",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://devault.design/design-md/pricing-comparison",
+      "finalUrl": "https://devault.design/design-md/pricing-comparison",
+      "status": 200,
+      "title": "Pricing & Comparison \u2014 DESIGN.md examples | Devault",
+      "text": "Pricing & Comparison \u2014 DESIGN.md examples | Devault\nExplore\nWhy Choose us\nDESIGN.md\nMCP\nPlugins\nPricing\nLogin\nStyles\n/\nPricing & Comparison\nPricing & Comparison\nPricing tables and comparison blocks, where hierarchy and emphasis do most of the work.\n100\nstyles\nSubcritical Light\nlight\nairtight precision engineering softened by lilac radiants, high-contrast metrics, and surgical tabular comparison.\nSynaptic Clinical Matrix\ndark\ndark-room clinical intelligence where elevated spotlight columns reveal modern precision against legacy friction.\nCobalt Lumina\ndark\ndeep midnight canvas electrified by luminous blue plasma ribbons and ultra-refined glass tier cards.\nBifurcated Fintech Canvas\ndark\nan illuminated vault emerging from clinical white daylight across an explicit threshold\nBimodal Clarity\nlight\na side-by-side architectural crucible converting legacy operational friction into illuminated algorithmic efficiency.\nPrismatic Tier\nlight\ncrisp white saas surfaces anchored by radiant gradient jewel icons and disciplined financial typography.\nQuant Dark Tier\ndark\ndeep institutional obsidian surfaces framed by high-frequency electric cyan glowing precision borders\nElevated Comparative SaaS\nlight\nstructured side-by-side product comparisons anchored by an oversized floating hero card in brilliant cobalt blue.\nLuminous Equilibrium\ndark\nbiometric clarity emerging from absolute deep-space black with subtle cyan luminescence.\nBento Rail\nlight\nsurgical fintech rails presented through contrasted problem-solution containers with architectural clarity\nCobalt Intent Comparison\nlight\na clinical, high-trust comparison layout elevating the proprietary solution through a prominent blue-framed centerpiece column.\nLinear Lavender Transformation\nlight\nquiet lavender gradients illuminating an orderly shift from chaos to clarity.\nStratum Aerospace\ndark\nmission-critical engineering telemetry framed by deep space navy cards and luminous editorial serif typography.\nDefensive Radar\ndark\ntactical defense dual-panel comparison lit by electric cyan telemetry in a midnight combat theater\nCobalt Assurance\ndark\ndeep midnight cyber-insurance tiering illuminated by surgical cyan gradients and high-contrast telemetry cards\nArchitectural Cyan\ndark\ndeep midnight canvas illuminated by precise engineering cyan and crisp modular pricing tiers.\nSurveillance Lumina\ndark\ndeep obsidian comparison decks illuminated by tactical cobalt glow and structured telemetry nodes.\nEquilibrium Comparison\nlight\nstructured dual-state contrast balancing warm friction against tranquil emerald resolution\nPolarity Matrix\ndark\na stark passage from desaturated analytical drag to electric cyan-lit clarity and speed.\nCobalt Sentinel\nlight\ncrisp tabular contrast where glowing brand blue elevates the superior path over cautionary legacy friction.\nEmerald Contrast\ndark\ndual-state comparison pairing cold charcoal friction with luminous emerald clarity\nInfra Delta\ndark\ndual-state infrastructure telemetry contrasting legacy friction against streamlined pipelines through glowing cobalt strokes and emerald verifications.\nBifurcated Convergence\ndark\ndark-mode architectural comparison funneling operational friction into illuminated velocity through radiant fiber conduits.\nBifurcated Clarity\nlight\nstructured fintech contrast dividing painful legacy friction from purple-hued automated precision.\nPage\n1\nof\n5\nNext\nExclusive Web Design\nExclusive Mobile Design\nHero Sections\nFooter & CTA Sections\nFeature Sections\nHero Backgrounds\nSocial Proof, FAQ & Bars\nBento Grids\nDesigned to help designers, developers, and product teams move faster \u2014 from discovery to execution.\nCreated by\nRaunak\n&\nPrasenjit\nExplore\nReal-world Designs\nExclusive Designs\nFlows\nUI Evolutions\nEmail Templates\nVisual assets\nFree visual assets\nResources\nPricing\nDevault Web to Figma\nDevault for Figma\nWhy choose us?\nMCP for agents\nCompany\nSecurity\nTerms of Use\nPrivacy Policy\nCopyright\nSupport\n\u00a9 2026 Devault, Inc.\nweb\napp",
+      "links": [
+        {
+          "label": "",
+          "url": "https://devault.design/"
+        },
+        {
+          "label": "Why Choose us",
+          "url": "https://devault.design/why-choose-us"
+        },
+        {
+          "label": "DESIGN.md",
+          "url": "https://devault.design/design-md"
+        },
+        {
+          "label": "MCP",
+          "url": "https://devault.design/mcp"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://devault.design/pricing"
+        },
+        {
+          "label": "Login",
+          "url": "https://devault.design/login"
+        },
+        {
+          "label": "Styles",
+          "url": "https://devault.design/design-md"
+        },
+        {
+          "label": "Subcritical Light light airtight precision engineering softened by lilac radiants, high-contrast metrics, and surgical tabular comparison.",
+          "url": "https://devault.design/design-md/pricing-comparison/subcritical-light--fbb5743b"
+        },
+        {
+          "label": "Synaptic Clinical Matrix dark dark-room clinical intelligence where elevated spotlight columns reveal modern precision against legacy friction.",
+          "url": "https://devault.design/design-md/pricing-comparison/synaptic-clinical-matrix--db2b303a"
+        },
+        {
+          "label": "Cobalt Lumina dark deep midnight canvas electrified by luminous blue plasma ribbons and ultra-refined glass tier cards.",
+          "url": "https://devault.design/design-md/pricing-comparison/cobalt-lumina--e83ce335"
+        },
+        {
+          "label": "Bifurcated Fintech Canvas dark an illuminated vault emerging from clinical white daylight across an explicit threshold",
+          "url": "https://devault.design/design-md/pricing-comparison/bifurcated-fintech-canvas--28833837"
+        },
+        {
+          "label": "Bimodal Clarity light a side-by-side architectural crucible converting legacy operational friction into illuminated algorithmic efficiency.",
+          "url": "https://devault.design/design-md/pricing-comparison/bimodal-clarity--1ce4b0e7"
+        },
+        {
+          "label": "Prismatic Tier light crisp white saas surfaces anchored by radiant gradient jewel icons and disciplined financial typography.",
+          "url": "https://devault.design/design-md/pricing-comparison/prismatic-tier--f18d82e2"
+        },
+        {
+          "label": "Quant Dark Tier dark deep institutional obsidian surfaces framed by high-frequency electric cyan glowing precision borders",
+          "url": "https://devault.design/design-md/pricing-comparison/quant-dark-tier--24e0e4c8"
+        },
+        {
+          "label": "Elevated Comparative SaaS light structured side-by-side product comparisons anchored by an oversized floating hero card in brilliant cobalt blue.",
+          "url": "https://devault.design/design-md/pricing-comparison/elevated-comparative-saas--4ec9f363"
+        },
+        {
+          "label": "Luminous Equilibrium dark biometric clarity emerging from absolute deep-space black with subtle cyan luminescence.",
+          "url": "https://devault.design/design-md/pricing-comparison/luminous-equilibrium--8d4b86ee"
+        },
+        {
+          "label": "Bento Rail light surgical fintech rails presented through contrasted problem-solution containers with architectural clarity",
+          "url": "https://devault.design/design-md/pricing-comparison/bento-rail--9eb5e904"
+        },
+        {
+          "label": "Cobalt Intent Comparison light a clinical, high-trust comparison layout elevating the proprietary solution through a prominent blue-framed centerpiece column.",
+          "url": "https://devault.design/design-md/pricing-comparison/cobalt-intent-comparison--dbf556f5"
+        },
+        {
+          "label": "Linear Lavender Transformation light quiet lavender gradients illuminating an orderly shift from chaos to clarity.",
+          "url": "https://devault.design/design-md/pricing-comparison/linear-lavender-transformation--8a7d0d58"
+        },
+        {
+          "label": "Stratum Aerospace dark mission-critical engineering telemetry framed by deep space navy cards and luminous editorial serif typography.",
+          "url": "https://devault.design/design-md/pricing-comparison/stratum-aerospace--d4b97b11"
+        },
+        {
+          "label": "Defensive Radar dark tactical defense dual-panel comparison lit by electric cyan telemetry in a midnight combat theater",
+          "url": "https://devault.design/design-md/pricing-comparison/defensive-radar--38379e51"
+        },
+        {
+          "label": "Cobalt Assurance dark deep midnight cyber-insurance tiering illuminated by surgical cyan gradients and high-contrast telemetry cards",
+          "url": "https://devault.design/design-md/pricing-comparison/cobalt-assurance--975dcb9f"
+        },
+        {
+          "label": "Architectural Cyan dark deep midnight canvas illuminated by precise engineering cyan and crisp modular pricing tiers.",
+          "url": "https://devault.design/design-md/pricing-comparison/architectural-cyan--d76bef00"
+        },
+        {
+          "label": "Surveillance Lumina dark deep obsidian comparison decks illuminated by tactical cobalt glow and structured telemetry nodes.",
+          "url": "https://devault.design/design-md/pricing-comparison/surveillance-lumina--da846f26"
+        },
+        {
+          "label": "Equilibrium Comparison light structured dual-state contrast balancing warm friction against tranquil emerald resolution",
+          "url": "https://devault.design/design-md/pricing-comparison/equilibrium-comparison--4ec95093"
+        },
+        {
+          "label": "Polarity Matrix dark a stark passage from desaturated analytical drag to electric cyan-lit clarity and speed.",
+          "url": "https://devault.design/design-md/pricing-comparison/polarity-matrix--5d019f20"
+        },
+        {
+          "label": "Cobalt Sentinel light crisp tabular contrast where glowing brand blue elevates the superior path over cautionary legacy friction.",
+          "url": "https://devault.design/design-md/pricing-comparison/cobalt-sentinel--3711f9c2"
+        },
+        {
+          "label": "Emerald Contrast dark dual-state comparison pairing cold charcoal friction with luminous emerald clarity",
+          "url": "https://devault.design/design-md/pricing-comparison/emerald-contrast--e687a742"
+        },
+        {
+          "label": "Infra Delta dark dual-state infrastructure telemetry contrasting legacy friction against streamlined pipelines through glowing cobalt strokes and emerald verifications.",
+          "url": "https://devault.design/design-md/pricing-comparison/infra-delta--6b9e2787"
+        },
+        {
+          "label": "Bifurcated Convergence dark dark-mode architectural comparison funneling operational friction into illuminated velocity through radiant fiber conduits.",
+          "url": "https://devault.design/design-md/pricing-comparison/bifurcated-convergence--c08baf81"
+        },
+        {
+          "label": "Bifurcated Clarity light structured fintech contrast dividing painful legacy friction from purple-hued automated precision.",
+          "url": "https://devault.design/design-md/pricing-comparison/bifurcated-clarity--9cbcfef2"
+        },
+        {
+          "label": "Next",
+          "url": "https://devault.design/design-md/pricing-comparison?page=2"
+        },
+        {
+          "label": "Exclusive Web Design",
+          "url": "https://devault.design/design-md/exclusive-web"
+        },
+        {
+          "label": "Exclusive Mobile Design",
+          "url": "https://devault.design/design-md/exclusive-mobile"
+        },
+        {
+          "label": "Hero Sections",
+          "url": "https://devault.design/design-md/hero-sections"
+        },
+        {
+          "label": "Footer & CTA Sections",
+          "url": "https://devault.design/design-md/footer-cta"
+        },
+        {
+          "label": "Feature Sections",
+          "url": "https://devault.design/design-md/feature-sections"
+        },
+        {
+          "label": "Hero Backgrounds",
+          "url": "https://devault.design/design-md/hero-backgrounds"
+        },
+        {
+          "label": "Social Proof, FAQ & Bars",
+          "url": "https://devault.design/design-md/social-faq-bars"
+        },
+        {
+          "label": "Bento Grids",
+          "url": "https://devault.design/design-md/bento-grids"
+        },
+        {
+          "label": "Raunak",
+          "url": "https://x.com/Skirook"
+        },
+        {
+          "label": "Prasenjit",
+          "url": "https://x.com/stretchcloud"
+        },
+        {
+          "label": "",
+          "url": "https://x.com/Devault_design"
+        },
+        {
+          "label": "",
+          "url": "https://www.codehype.ai/product/devault?utm_source=codehype_badge"
+        },
+        {
+          "label": "Real-world Designs",
+          "url": "https://devault.design/#explore"
+        },
+        {
+          "label": "Exclusive Designs",
+          "url": "https://devault.design/#concepts"
+        },
+        {
+          "label": "Flows",
+          "url": "https://devault.design/#flows"
+        },
+        {
+          "label": "UI Evolutions",
+          "url": "https://devault.design/#evolution"
+        },
+        {
+          "label": "Email Templates",
+          "url": "https://devault.design/#emails"
+        },
+        {
+          "label": "Visual assets",
+          "url": "https://devault.design/#gradients"
+        },
+        {
+          "label": "Free visual assets",
+          "url": "https://devault.design/assets"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://devault.design/pricing"
+        },
+        {
+          "label": "Devault Web to Figma",
+          "url": "https://devault.design/#web-to-figma"
+        },
+        {
+          "label": "Devault for Figma",
+          "url": "https://devault.design/#figma-plugin"
+        },
+        {
+          "label": "Why choose us?",
+          "url": "https://devault.design/why-choose-us"
+        },
+        {
+          "label": "MCP for agents",
+          "url": "https://devault.design/mcp"
+        },
+        {
+          "label": "Security",
+          "url": "https://devault.design/security"
+        },
+        {
+          "label": "Terms of Use",
+          "url": "https://devault.design/terms"
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "https://devault.design/privacy"
+        },
+        {
+          "label": "Copyright",
+          "url": "https://devault.design/copyright"
+        },
+        {
+          "label": "Support",
+          "url": "https://devault.design/support"
+        }
+      ],
+      "icons": [
+        "https://devault.design/favicon-light.png",
+        "https://devault.design/favicon-dark.png",
+        "https://devault.design/apple-icon.png"
+      ],
+      "ogImage": "https://devault.design/opengraph-image.jpg?opengraph-image.1qzy5p7v2hsx0.jpg",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://devault.design/design-md/pricing-comparison/subcritical-light--fbb5743b",
+      "finalUrl": "https://devault.design/design-md/pricing-comparison/subcritical-light--fbb5743b",
+      "status": 200,
+      "title": "Subcritical Light \u2014 DESIGN.md & design tokens | Devault",
+      "text": "Subcritical Light \u2014 DESIGN.md & design tokens | Devault\nExplore\nWhy Choose us\nDESIGN.md\nMCP\nPlugins\nPricing\nLogin\nDESIGN.md\n/\nPricing & Comparison\n/\nSubcritical Light\nSubcritical Light\nairtight precision engineering softened by lilac radiants, high-contrast metrics, and surgical tabular comparison.\nTheme\nlight\nColours\n9\nDensity\ncomfortable\nBase\n4px\nThis interface establishes a disciplined engineering SaaS aesthetic on an ultra-pale lavender-tinted canvas (#FBFBFE) accented by crisp white floating surfaces (#FFFFFF). Hierarchy is strictly managed through ink-black primary typography (#111827) paired with muted slate supporting copy (#64748B), saving deep electric iris (#5B43F7) almost exclusively for the focal conversion path and key metrics. The hero section divides laterally between high-trust quantitative proof points (40%+, 2-3x, 99.9%) and an asymmetric three-tier card rack. Structural cards feature generous 20px rounded corners and gossamer 1px borders (#E5E7EB), while the 'Professional' card elevates via an ambient indigo-tinted drop shadow (0 20px 40px -15px rgba(91,67,247,0.12)). Below, a comprehensive 5-row capability matrix anchored inside a unified rounded panel grounds the technical decision-making with strict iconography and balanced column tracking.\nPalette\n9 tokens\nCanvas Background\n#FBFBFE\n--color-canvas-background\nambient full-viewport background tint providing warmth beneath pure white cards\nSurface Pure White\n#FFFFFF\n--color-surface-pure-white\nelevated card surfaces, matrix background, and nested interactive elements\nIris Brand Primary\n#5B43F7\n--color-iris-brand-primary\nprimary CTA button fill, highlighted hero keyword, active checkmarks, and key metrics\nIris Tint Subtle\n#EDE9FE\n--color-iris-tint-subtle\npricing category badge background and secondary pill backdrops\nText Primary\n#111827\n--color-text-primary\ndisplay headings, plan titles, numeric prices, and matrix row names\nText Secondary\n#64748B\n--color-text-secondary\nsubheadings, period labels, feature descriptions, and inactive states\nBorder Subtle\n#EAEBEE\n--color-border-subtle\ndelicate 1px dividing lines, card perimeters, and horizontal matrix rules\nCoral Enterprise Accent\n#D95D4A\n--color-coral-enterprise-accent\nenterprise tier text emphasis and high-touch support label callouts\nCoral Border Subtle\n#FADCD6\n--color-coral-border-subtle\noutline border for the enterprise contact CTA button\nContrast\nWCAG 2.1, every text-on-surface pair\nText on \u2192\nCanvas Background\nSurface Pure White\nIris Brand Primary\nIris Tint Subtle\nBorder Subtle\nText Primary\n17.2\nAAA\n17.7\nAAA\n3\nAA-lg\n14.9\nAAA\n14.9\nAAA\nText Secondary\n4.6\nAA\n4.8\nAA\n1.2\nFail\n4\nAA-lg\n4\nAA-lg\nCoral Enterprise Accent\n3.6\nAA-lg\n3.7\nAA-lg\n1.6\nFail\n3.2\nAA-lg\n3.1\nAA-lg\nCoral Border Subtle\n1.2\nFail\n1.3\nFail\n4.5\nAA\n1.1\nFail\n1.1\nFail\nWCAG 2.1 contrast ratio.\nAAA\nneeds 7:1,\nAA\n4.5:1, and\nAA-lg\n3:1 for text at 24px or bold 18.66px and above. Gradients are graded on their first stop.\nType\nInter\n44\npx\nDesign is how it works\n36\npx\nDesign is how it works\n28\npx\nDesign is how it works\n20\npx\nDesign is how it works\n15\npx\nDesign is how it works\n14\npx\nDesign is how it works\nFamily\nInter\nWeights\n400, 500, 600, 700\nLine height\n1.15-1.5\nTracking\n-0.03em at display, -0.01em at body, 0.05em at overline\nSubstitute\nPlus Jakarta Sans, SF Pro Display, Helvetica Neue\nRole\nused universally across display headers, dense metric figures, and tabular comparisons\nIn use\nReal controls, rendered with these tokens\nRendered with these tokens\nInter at 44px\nBody copy on the page canvas, at the base size this system uses.\nA card on the secondary surface\nInput field placeholder\nPrimary action\nSecondary\nSpacing & shape\ncomfortable density\nBase unit\n4px\nGrid gap\n20px\nSection padding\n64px\nContainer\n1200px\nCard radius\n20px\nPill radius\n999px\nComponents\n7 pieces, described to rebuild from\nCategory Pill\nsection identifier badge placed above main title\nConstructed with 4px vertical by 10px horizontal padding, an infinite border radius (999px), a soft lavender background (#EDE9FE), and bold 11px uppercase iris text (#5B43F7) with 0.06em tracking.\nProof Metric Block\ndisplays high-credibility operational statistics\nArranged horizontally below the hero copy with 32px column gaps. Metric digits are rendered in 28px semi-bold iris (#5B43F7) over two-line 13px slate captions (#64748B).\nStandard Pricing Card\ntier container for entry and enterprise options\nEncased in a 20px radius white box with a 1px solid border (#EAEBEE) and 24px inner padding. Includes 20px bold plan headers, descriptions in 13px slate, large prices, full-width secondary CTA buttons, and feature checklist items.\nHighlighted Popular Card\ncenterpiece conversion card for the professional tier\nFeatures identical 20px radius geometry but overlaps the rack visually via negative margin or subtle height expansion and a prominent soft violet drop shadow (0 20px 40px -15px rgba(91,67,247,0.14)). Topped with a centered 'MOST POPULAR' pill badge spanning the upper border.\nPrimary Action Button\npromoted tier conversion trigger\nSolid vibrant iris fill (#5B43F7) with white 14px medium typography, 10px border radius, and 12px vertical padding. Styled with zero border and high contrast.\nSecondary Action Button\nnon-promoted tier conversion trigger\nWhite or ghost background outlined by a subtle 1px border (#DFE1EB for Explorer, #FADCD6 for Enterprise). Contains 14px medium text matching its contextual palette.\nFeature Comparison Matrix\ndetailed specification table mapping plans across rows\nA single enclosed 20px radius white card (#FFFFFF) with a 1px border (#EAEBEE). Divided into a small-caps tracked header bar followed by 5 horizontal rows, each housing an outlined SVG icon, 14px bold title, 13px description, and plan-aligned outcome markers.\nDo's and don'ts\nDo\nKeep the canvas tinted with pale lavender-gray (#FBFBFE) so white containers remain visually distinct.\nReserve the saturated purple (#5B43F7) almost entirely for key metrics, primary CTAs, and active checks.\nUse generous 20px radii on primary surface cards, stepping down to 10px on buttons.\nPresent feature matrix headers in uppercase 11px slate typography with positive letter spacing.\nHighlight specific tier differentiators (e.g., Unlimited, Dedicated) with warm coral text (#D95D4A).\nEnsure the 'MOST POPULAR' card badge sits centered directly atop the upper perimeter edge.\nDon't\nDo not use harsh pure black borders; keep borders at 1px solid #EAEBEE.\nDo not saturate all three tier buttons; only the center card receives the solid iris fill.\nNever apply high-opacity black shadows; use violet-tinted low-opacity drop shadows instead.\nDo not clutter matrix rows with alternate striped background colors; keep row backgrounds white with hairline dividers.\nAvoid heavy icon strokes; all feature row icons should remain delicate line glyphs in 16-18px bounding boxes.\nDo not align prices to the center; all card content stays strictly left-aligned.\nSurfaces\nElevation is expressed as surface colour, not shadow\n0\nBase Tint\n#FBFBFE\npage-wide tinted canvas separating the viewport from white floating UI blocks\n1\nCard Surface\n#FFFFFF\nflat pricing plan cards and matrix container with crisp 1px borders\n2\nHero Elevation Surface\n#FFFFFF\npromoted Professional card casting an indigo-tinted 40px atmospheric shadow\nHow it behaves\nSignature element\nThe signature element is the floating, violet-shadowed center card crowned by an inset 'MOST POPULAR' pill badge that straddles the top border, paired directly with the warm coral text accents in the enterprise column below. This combination breaks standard monolithic monochromatic grids by using dual-accent chromatic hierarchy.\nLayout\nThe upper section utilizes an asymmetric 2-column layout across a 1200px container: the left column holds the pricing header, descriptive body copy, and a 3-part quantitative proof rail, while the right column hosts three tightly packed pricing tiers. The middle tier is elevated vertically. Below, spanning the full container width, sits the feature comparison matrix which directly mirrors the column alignment of the pricing rack above.\nElevation\nDepth is handled strictly through surface contrast and a single purposeful focal shadow. The base canvas is tinted, allowing standard cards to sit flat with fine 1px outlines (#EAEBEE). Only the featured 'Professional' card lifts off the grid using a wide, highly diffused shadow tinted with iris pigment (rgba(91, 67, 247, 0.12)), signaling prominence without heavy borders.\nImagery\nNo photographic imagery or photorealistic 3D renders are used. Visual iconography is strictly limited to 18px monoline technical icons (layered planes, gears, shielded documents, avatar outlines) enclosed in muted slate outlines. Feature confirmation uses filled circular check discs in brand iris.\nTypography voice\nThe typography relies on a clean, modern neo-grotesque sans-serif (matching Inter or Plus Jakarta Sans) tuned for dense enterprise and deep-tech SaaS. It communicates mathematical rigor and enterprise reliability through tight tracking on display sizes and highly legible numerals for financial and statistical figures.\nAgent prompts\nPaste-ready, with the values already filled in\n01\nHero Section\nCreate an engineering SaaS hero layout on a #FBFBFE canvas featuring a 44px display headline with 'next.' highlighted in #5B43F7, paired with an inline horizontal stats row showing '40%+', '2-3x', and '99.9%' in #5B43F7 bold typography.\n02\nHighlighted Pricing Card\nBuild a 20px rounded white card with a floating centered 'MOST POPULAR' pill at the top, priced at '$2,500/month', a solid #5B43F7 10px rounded CTA button, and a soft 40px violet drop shadow (rgba(91, 67, 247, 0.12)).\n03\nComparison Matrix Row\nConstruct a comparison table row inside a white rounded container with a 1px #EAEBEE border, showing a line icon on the left with 14px bold title and 13px muted description, followed by three plan status columns showing #5B43F7 checkmarks or light slate dashes.\nAdjacent styles\nWhere else this language shows up\nLinear\nprecision layouts, hyper-refined subtle borders, and delicate purple-accented typography\nStripe\nexemplary multi-tier pricing cards and clean tabular feature comparison grids\nVercel\nminimal monochrome foundation energized by deliberate high-contrast conversion accents\nExports\nEight targets, all generated from the same system\nDESIGN.md\nTailwind v4\nCSS Variables\nshadcn/ui\nDesign Tokens\nFigma Variables\nSwiftUI\nAndroid XML\nImage Prompt\ncompact\nextended\nCopy\nmd\nUse via MCP\n# Subcritical Light \u2014 Style Reference\n> airtight precision engineering softened by lilac radiants, high-contrast metrics, and surgical tabular comparison.\n**Theme:** light\n\nThis interface establishes a disciplined engineering SaaS aesthetic on an ultra-pale lavender-tinted canvas (#FBFBFE) accented by crisp white floating surfaces (#FFFFFF). Hierarchy is strictly managed through ink-black primary typography (#111827) paired with muted slate supporting copy (#64748B), saving deep electric iris (#5B43F7) almost exclusively for the focal conversion path and key metrics. The hero section divides laterally between high-trust quantitative proof points (40%+, 2-3x, 99.9%) and an asymmetric three-tier card rack. Structural cards feature generous 20px rounded corners and gossamer 1px borders (#E5E7EB), while the 'Professional' card elevates via an ambient indigo-tinted drop shadow (0 20px 40px -15px rgba(91,67,247,0.12)). Below, a comprehensive 5-row capability matrix anchored inside a unified rounded panel grounds the technical decision-making with strict iconography and balanced column tracking.\n## Tokens \u2014 Colors\n| Name | Value | Token | Role |\n|------|------|------|------|\n| Canvas Background |\n`#FBFBFE`\n|\n`--color-canvas-background`\n| ambient full-viewport background tint providing warmth beneath pure white cards |\n| Surface Pure White |\n`#FFFFFF`\n|\n`--color-surface-pure-white`\n| elevated card surfaces, matrix background, and nested interactive elements |\n| Iris Brand Primary |\n`#5B43F7`\n|\n`--color-iris-brand-primary`\n| primary CTA button fill, highlighted hero keyword, active checkmarks, and key metrics |\n| Iris Tint Subtle |\n`#EDE9FE`\n|\n`--color-iris-tint-subtle`\n| pricing category badge background and secondary pill backdrops |\n| Text Primary |\n`#111827`\n|\n`--color-text-primary`\n| display headings, plan titles, numeric prices, and matrix row names |\n| Text Secondary |\n`#64748B`\n|\n`--color-text-secondary`\n| subheadings, period labels, feature descriptions, and inactive states |\n| Border Subtle |\n`#EAEBEE`\n|\n`--color-border-subtle`\n| delicate 1px dividing lines, card perimeters, and horizontal matrix rules |\n| Coral Enterprise Accent |\n`#D95D4A`\n|\n`--color-coral-enterprise-accent`\n| enterprise tier text emphasis and high-touch support label callouts |\n| Coral Border Subtle |\n`#FADCD6`\n|\n`--color-coral-border-subtle`\n| outline border for the enterprise contact CTA button |\n## Tokens \u2014 Typography\n### Inter \u2014 used universally across display headers, dense metric figures, and tabular comparisons\n-\n**Substitute:**\nPlus Jakarta Sans, SF Pro Display, Helvetica Neue\n-\n**Weights:**\n400, 500, 600, 700\n-\n**Sizes:**\n11px, 13px, 14px, 15px, 20px, 28px, 36px, 44px\n-\n**Line height:**\n1.15-1.5\n-\n**Letter spacing:**\n-0.03em at display, -0.01em at body, 0.05em at overline\n### Type Scale\n| Role | Size | Line Height | Letter Spacing | Token |\n|------|------|------|------|------|\n| caption | 11px | 1.3 | 0.06em |\n`--text-caption`\n|\n| body-sm | 13px | 1.4 | 0 |\n`--text-body-sm`\n|\n| body | 14px | 1.5 | -0.01em |\n`--text-body`\n|\n| body-lg | 15px | 1.45 | -0.01em |\n`--text-body-lg`\n|\n| subheading | 20px | 1.3 | -0.02em |\n`--text-subheading`\n|\n| heading | 28px | 1.2 | -0.025em |\n`--text-heading`\n|\n| heading-lg | 36px | 1.15 | -0.03em |\n`--text-heading-lg`\n|\n| display | 44px | 1.1 | -0.035em |\n`--text-display`\n|\n## Tokens \u2014 Spacing & Shape\n**Base unit:** 4px\n\n**Density:** comfortable\n### Spacing Scale\n| Name | Value | Token |\n|------|------|------|\n| 4 | 4px |\n`--spacing-4`\n|\n| 8 | 8px |\n`--spacing-8`\n|\n| 12 | 12px |\n`--spacing-12`\n|\n| 16 | 16px |\n`--spacing-16`\n|\n| 20 | 20px |\n`--spacing-20`\n|\n| 24 | 24px |\n`--spacing-24`\n|\n| 32 | 32px |\n`--spacing-32`\n|\n| 48 | 48px |\n`--spacing-48`\n|\n| 64 | 64px |\n`--spacing-64`\n|\n### Border Radius\n| Element | Value |\n|------|------|\n| cards | 20px |\n| buttons | 10px |\n| inputs | 8px |\n| links | 4px |\n### Layout\n-\n**Page max-width:**\n1240px\n-\n**Section gap:**\n48px\n-\n**Card padding:**\n24px\n-\n**Element gap:**\n20px\n## Surfaces\n| Level | Name | Value | Purpose |\n|------|------|------|------|\n| 0 | Base Tint |\n`#FBFBFE`\n| page-wide tinted canvas separating the viewport from white floating UI blocks |\n| 1 | Card Surface |\n`#FFFFFF`\n| flat pricing plan cards and matrix container with crisp 1px borders |\n| 2 | Hero Elevation Surface |\n`#FFFFFF`\n| promoted Professional card casting an indigo-tinted 40px atmospheric shadow |\n## Components\n### Category Pill\n**Role:** section identifier badge placed above main title\n\nConstructed with 4px vertical by 10px horizontal padding, an infinite border radius (999px), a soft lavender background (#EDE9FE), and bold 11px uppercase iris text (#5B43F7) with 0.06em tracking.\n### Proof Metric Block\n**Role:** displays high-credibility operational statistics\n\nArranged horizontally below the hero copy with 32px column gaps. Metric digits are rendered in 28px semi-bold iris (#5B43F7) over two-line 13px slate captions (#64748B).\n### Standard Pricing Card\n**Role:** tier container for entry and enterprise options\n\nEncased in a 20px radius white box with a 1px solid border (#EAEBEE) and 24px inner padding. Includes 20px bold plan headers, descriptions in 13px slate, large prices, full-width secondary CTA buttons, and feature checklist items.\n### Highlighted Popular Card\n**Role:** centerpiece conversion card for the professional tier\n\nFeatures identical 20px radius geometry but overlaps the rack visually via negative margin or subtle height expansion and a prominent soft violet drop shadow (0 20px 40px -15px rgba(91,67,247,0.14)). Topped with a centered 'MOST POPULAR' pill badge spanning the upper border.\n### Primary Action Button\n**Role:** promoted tier conversion trigger\n\nSolid vibrant iris fill (#5B43F7) with white 14px medium typography, 10px border radius, and 12px vertical padding. Styled with zero border and high contrast.\n### Secondary Action Button\n**Role:** non-promoted tier conversion trigger\n\nWhite or ghost background outlined by a subtle 1px border (#DFE1EB for Explorer, #FADCD6 for Enterprise). Contains 14px medium text matching its contextual palette.\n### Feature Comparison Matrix\n**Role:** detailed specification table mapping plans across rows\n\nA single enclosed 20px radius white card (#FFFFFF) with a 1px border (#EAEBEE). Divided into a small-caps tracked header bar followed by 5 horizontal rows, each housing an outlined SVG icon, 14px bold title, 13px description, and plan-aligned outcome markers.\n## Do's and Don'ts\n### Do\n- Keep the canvas tinted with pale lavender-gray (#FBFBFE) so white containers remain visually distinct.\n- Reserve the saturated purple (#5B43F7) almost entirely for key metrics, primary CTAs, and active checks.\n- Use generous 20px radii on primary surface cards, stepping down to 10px on buttons.\n- Present feature matrix headers in uppercase 11px slate typography with positive letter spacing.\n- Highlight specific tier differentiators (e.g., Unlimited, Dedicated) with warm coral text (#D95D4A).\n- Ensure the 'MOST POPULAR' card badge sits centered directly atop the upper perimeter edge.\n### Don't\n- Do not use harsh pure black borders; keep borders at 1px solid #EAEBEE.\n- Do not saturate all three tier buttons; only the center card receives the solid iris fill.\n- Never apply high-opacity black shadows; use violet-tinted low-opacity drop shadows instead.\n- Do not clutter matrix rows with alternate striped background colors; keep row backgrounds white with hairline dividers.\n- Avoid heavy icon strokes; all feature row icons should remain delicate line glyphs in 16-18px bounding boxes.\n- Do not align prices to the center; all card content stays strictly left-aligned.\n## Signature Element\nThe signature element is the floating, violet-shadowed center card crowned by an inset 'MOST POPULAR' pill badge that straddles the top border, paired directly with the warm coral text accents in the enterprise column below. This combination breaks standard monolithic monochromatic grids by using dual-accent chromatic hierarchy.\n## Elevation\nDepth is handled strictly through surface contrast and a single purposeful focal shadow. The base canvas is tinted, allowing standard cards to sit flat with fine 1px outlines (#EAEBEE). Only the featured 'Professional' card lifts off the grid using a wide, highly diffused shadow tinted with iris pigment (rgba(91, 67, 247, 0.12)), signaling prominence without heavy borders.\n## Imagery\nNo photographic imagery or photorealistic 3D renders are used. Visual iconography is strictly limited to 18px monoline technical icons (layered planes, gears, shielded documents, avatar outlines) enclosed in muted slate outlines. Feature confirmation uses filled circular check discs in brand iris.\n## Layout\nThe upper section utilizes an asymmetric 2-column layout across a 1200px container: the left column holds the pricing header, descriptive body copy, and a 3-part quantitative proof rail, while the right column hosts three tightly packed pricing tiers. The middle tier is elevated vertically. Below, spanning the full container width, sits the feature comparison matrix which directly mirrors the column alignment of the pricing rack above.\n## Typography Voice\nThe typography relies on a clean, modern neo-grotesque sans-serif (matching Inter or Plus Jakarta Sans) tuned for dense enterprise and deep-tech SaaS. It communicates mathematical rigor and enterprise reliability through tight tracking on display sizes and highly legible numerals for financial and statistical figures.\n## Similar Styles\n-\n**Linear**\n\u2014 precision layouts, hyper-refined subtle borders, and delicate purple-accented typography\n-\n**Stripe**\n\u2014 exemplary multi-tier pricing cards and clean tabular feature comparison grids\n-\n**Vercel**\n\u2014 minimal monochrome foundation energized by deliberate high-contrast conversion accents\n## Agent Prompt Guide\n**Quick Color Reference**\n\n- Text: #111827\n- Background: #FBFBFE\n- Elevated surface: #FFFFFF\n- Border: #EAEBEE\n- Primary action: #5B43F7\n\n**Example Component Prompts**\n\n1. **Hero Section**: Create an engineering SaaS hero layout on a #FBFBFE canvas featuring a 44px display headline with 'next.' highlighted in #5B43F7, paired with an inline horizontal stats row showing '40%+', '2-3x', and '99.9%' in #5B43F7 bold typography.\n\n2. **Highlighted Pricing Card**: Build a 20px rounded white card with a floating centered 'MOST POPULAR' pill at the top, priced at '$2,500/month', a solid #5B43F7 10px rounded CTA button, and a soft 40px violet drop shadow (rgba(91, 67, 247, 0.12)).\n\n3. **Comparison Matrix Row**: Construct a comparison table row inside a white rounded container with a 1px #EAEBEE border, showing a line icon on the left with 14px bold title and 13px muted description, followed by three plan status columns showing #5B43F7 checkmarks or light slate dashes.\n## Quick Start\n### CSS Custom Properties\n```css\n:root {\n  /* Colors */\n  --color-canvas-background: #FBFBFE;\n  --color-surface-pure-white: #FFFFFF;\n  --color-iris-brand-primary: #5B43F7;\n  --color-iris-tint-subtle: #EDE9FE;\n  --color-text-primary: #111827;\n  --color-text-secondary: #64748B;\n  --color-border-subtle: #EAEBEE;\n  --color-coral-enterprise-accent: #D95D4A;\n  --color-coral-border-subtle: #FADCD6;\n\n  /* Typography \u2014 Font Families */\n  --font-inter: 'Inter', \"Plus Jakarta Sans\", \"SF Pro Display\", \"Helvetica Neue\", ui-sans-serif, system-ui, sans-serif;\n\n  /* Typography \u2014 Scale */\n  --text-caption: 11px;\n  --leading-caption: 1.15;\n  --text-body-sm: 13px;\n  --leading-body-sm: 1.15;\n  --text-body: 14px;\n  --leading-body: 1.15;\n  --text-body-lg: 15px;\n  --leading-body-lg: 1.15;\n  --text-subheading: 20px;\n  --leading-subheading: 1.15;\n  --text-heading: 28px;\n  --leading-heading: 1.15;\n  --text-display: 36px;\n  --leading-display: 1.15;\n\n  /* Spacing & Shape */\n  --space-unit: 4px;\n  --container: 1200px;\n  --section-padding: 64px;\n  --grid-gap: 20px;\n  --radius: 20px;\n  --radius-pill: 999px;\n}\n```\n### Tailwind v4\n```css\n@theme {\n  /* Colors */\n  --color-canvas-background: #FBFBFE;\n  --color-surface-pure-white: #FFFFFF;\n  --color-iris-brand-primary: #5B43F7;\n  --color-iris-tint-subtle: #EDE9FE;\n  --color-text-primary: #111827;\n  --color-text-secondary: #64748B;\n  --color-border-subtle: #EAEBEE;\n  --color-coral-enterprise-accent: #D95D4A;\n  --color-coral-border-subtle: #FADCD6;\n\n  /* Typography */\n  --font-inter: 'Inter', \"Plus Jakarta Sans\", \"SF Pro Display\", \"Helvetica Neue\", ui-sans-serif, system-ui, sans-serif;\n\n  /* Typography \u2014 Scale */\n  --text-caption: 11px;\n  --leading-caption: 1.15;\n  --text-body-sm: 13px;\n  --leading-body-sm: 1.15;\n  --text-body: 14px;\n  --leading-body: 1.15;\n  --text-body-lg: 15px;\n  --leading-body-lg: 1.15;\n  --text-subheading: 20px;\n  --leading-subheading: 1.15;\n  --text-heading: 28px;\n  --leading-heading: 1.15;\n  --text-display: 36px;\n  --leading-display: 1.15;\n\n  /* Spacing & Shape */\n  --spacing: 4px;\n  --container-page: 1200px;\n  --radius-card: 20px;\n  --radius-pill: 999px;\n}\n```\nMore like this\nOrbital Matrix\nlight\nclinical aerospace telemetry translated into an exacting multi-tier commercial pricing architecture.\nSystemic Transition\nlight\nclinical scientific clarity transforming chaotic research pipelines into structured compound workflows\nChiaroscuro Protocol\ndark\nstark light-to-dark polarity bridging chaotic manual friction with automated obsidian telemetry\nClinical Pine\nlight\nsterile laboratory precision framed in deep evergreen, engineered for high-compliance enterprise confidence.\nDesigned to help designers, developers, and product teams move faster \u2014 from discovery to execution.\nCreated by\nRaunak\n&\nPrasenjit\nExplore\nReal-world Designs\nExclusive Designs\nFlows\nUI Evolutions\nEmail Templates\nVisual assets\nFree visual assets\nResources\nPricing\nDevault Web to Figma\nDevault for Figma\nWhy choose us?\nMCP for agents\nCompany\nSecurity\nTerms of Use\nPrivacy Policy\nCopyright\nSupport\n\u00a9 2026 Devault, Inc.\nweb\napp",
+      "links": [
+        {
+          "label": "",
+          "url": "https://devault.design/"
+        },
+        {
+          "label": "Why Choose us",
+          "url": "https://devault.design/why-choose-us"
+        },
+        {
+          "label": "DESIGN.md",
+          "url": "https://devault.design/design-md"
+        },
+        {
+          "label": "MCP",
+          "url": "https://devault.design/mcp"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://devault.design/pricing"
+        },
+        {
+          "label": "Login",
+          "url": "https://devault.design/login"
+        },
+        {
+          "label": "DESIGN.md",
+          "url": "https://devault.design/design-md"
+        },
+        {
+          "label": "Pricing & Comparison",
+          "url": "https://devault.design/design-md/pricing-comparison"
+        },
+        {
+          "label": "Use via MCP",
+          "url": "https://devault.design/mcp"
+        },
+        {
+          "label": "Orbital Matrix light clinical aerospace telemetry translated into an exacting multi-tier commercial pricing architecture.",
+          "url": "https://devault.design/design-md/pricing-comparison/orbital-matrix--a2f52b02"
+        },
+        {
+          "label": "Systemic Transition light clinical scientific clarity transforming chaotic research pipelines into structured compound workflows",
+          "url": "https://devault.design/design-md/pricing-comparison/systemic-transition--2da733d5"
+        },
+        {
+          "label": "Chiaroscuro Protocol dark stark light-to-dark polarity bridging chaotic manual friction with automated obsidian telemetry",
+          "url": "https://devault.design/design-md/pricing-comparison/chiaroscuro-protocol--54eac007"
+        },
+        {
+          "label": "Clinical Pine light sterile laboratory precision framed in deep evergreen, engineered for high-compliance enterprise confidence.",
+          "url": "https://devault.design/design-md/pricing-comparison/clinical-pine--beb165ef"
+        },
+        {
+          "label": "Raunak",
+          "url": "https://x.com/Skirook"
+        },
+        {
+          "label": "Prasenjit",
+          "url": "https://x.com/stretchcloud"
+        },
+        {
+          "label": "",
+          "url": "https://x.com/Devault_design"
+        },
+        {
+          "label": "",
+          "url": "https://www.codehype.ai/product/devault?utm_source=codehype_badge"
+        },
+        {
+          "label": "Real-world Designs",
+          "url": "https://devault.design/#explore"
+        },
+        {
+          "label": "Exclusive Designs",
+          "url": "https://devault.design/#concepts"
+        },
+        {
+          "label": "Flows",
+          "url": "https://devault.design/#flows"
+        },
+        {
+          "label": "UI Evolutions",
+          "url": "https://devault.design/#evolution"
+        },
+        {
+          "label": "Email Templates",
+          "url": "https://devault.design/#emails"
+        },
+        {
+          "label": "Visual assets",
+          "url": "https://devault.design/#gradients"
+        },
+        {
+          "label": "Free visual assets",
+          "url": "https://devault.design/assets"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://devault.design/pricing"
+        },
+        {
+          "label": "Devault Web to Figma",
+          "url": "https://devault.design/#web-to-figma"
+        },
+        {
+          "label": "Devault for Figma",
+          "url": "https://devault.design/#figma-plugin"
+        },
+        {
+          "label": "Why choose us?",
+          "url": "https://devault.design/why-choose-us"
+        },
+        {
+          "label": "MCP for agents",
+          "url": "https://devault.design/mcp"
+        },
+        {
+          "label": "Security",
+          "url": "https://devault.design/security"
+        },
+        {
+          "label": "Terms of Use",
+          "url": "https://devault.design/terms"
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "https://devault.design/privacy"
+        },
+        {
+          "label": "Copyright",
+          "url": "https://devault.design/copyright"
+        },
+        {
+          "label": "Support",
+          "url": "https://devault.design/support"
+        }
+      ],
+      "icons": [
+        "https://devault.design/favicon-light.png",
+        "https://devault.design/favicon-dark.png",
+        "https://devault.design/apple-icon.png"
+      ],
+      "ogImage": "https://devault.design/opengraph-image.jpg?opengraph-image.1qzy5p7v2hsx0.jpg",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://devault.design/design-md/pricing-comparison/synaptic-clinical-matrix--db2b303a",
+      "finalUrl": "https://devault.design/design-md/pricing-comparison/synaptic-clinical-matrix--db2b303a",
+      "status": 200,
+      "title": "Synaptic Clinical Matrix \u2014 DESIGN.md & design tokens | Devault",
+      "text": "Synaptic Clinical Matrix \u2014 DESIGN.md & design tokens | Devault\nExplore\nWhy Choose us\nDESIGN.md\nMCP\nPlugins\nPricing\nLogin\nDESIGN.md\n/\nPricing & Comparison\n/\nSynaptic Clinical Matrix\nSynaptic Clinical Matrix\ndark-room clinical intelligence where elevated spotlight columns reveal modern precision against legacy friction.\nTheme\ndark\nColours\n9\nDensity\ncomfortable\nBase\n8px\nThe interface operates on a cosmic deep-slate canvas (#020612) calibrated for high-focus enterprise biotechnology decisions. Hierarchy is asserted primarily through luminous contrast: while legacy alternatives recede in muted graphite (#64748b), the proprietary platform is cradled in an elevated spotlight column bordered with a neon cyan top-glow (#38bdf8). Typography relies on a modern humanist-geometric sans set at crisp sizes, punctuated by an italicized sky-blue highlight in the 42px primary display header. Spacing follows a strict 8px harmonic grid with generous 24px vertical cell spacing across five parallel horizontal capability rows. Rounded structural containers (16px outer radius, 12px highlighted column radius) create softened boundaries within an otherwise rigid analytical data grid. The first element commanding attention is the glowing top lip of the center column, which directs the viewer downward through paired feature advantages.\nPalette\n9 tokens\nObsidian Deep\n#020612\n--color-obsidian-deep\nDeepest canvas background providing high-contrast backdrop for clinical comparison matrix\nSlate Void\n#080e1e\n--color-slate-void\nPrimary matrix container background with subtle slate undercurrent\nSpotlight Core\n#0b1733\n--color-spotlight-core\nCenter column active fill representing the modern platform surface\nElectric Cyan\n#38bdf8\n--color-electric-cyan\nHero emphasis text, glowing borders, active check icons, and eyebrow glyph\nCyan Halo Gradient\ngradient\n--gradient-cyan-halo-gradient\nSubtle top inner glow illuminating the recommended column header\nPure White\n#ffffff\n--color-pure-white\nDisplay headings, column titles, and affirmative feature titles\nClinical Slate\n#94a3b8\n--color-clinical-slate\nDescriptive copy, legacy comparison labels, and body explanations\nMuted Ash\n#475569\n--color-muted-ash\nNegative check glyphs, tracking category headers, and column dividers\nContainer Stroke\n#1e293b\n--color-container-stroke\nFaint structural boundary enclosing the comparison table and capability icon badges\nContrast\nWCAG 2.1, every text-on-surface pair\nText on \u2192\nObsidian Deep\nSlate Void\nSpotlight Core\nElectric Cyan\nContainer Stroke\nPure White\n20.2\nAAA\n19.2\nAAA\n17.7\nAAA\n2.1\nFail\n14.6\nAAA\nClinical Slate\n7.9\nAAA\n7.5\nAAA\n6.9\nAA\n1.2\nFail\n5.7\nAA\nMuted Ash\n2.7\nFail\n2.5\nFail\n2.3\nFail\n3.5\nAA-lg\n1.9\nFail\nWCAG 2.1 contrast ratio.\nAAA\nneeds 7:1,\nAA\n4.5:1, and\nAA-lg\n3:1 for text at 24px or bold 18.66px and above. Gradients are graded on their first stop.\nType\nInter\n42\npx\nDesign is how it works\n18\npx\nDesign is how it works\n16\npx\nDesign is how it works\n14\npx\nDesign is how it works\n13\npx\nDesign is how it works\n11\npx\nDesign is how it works\nFamily\nInter\nWeights\n400, 500, 600\nLine height\n1.15-1.5\nTracking\n-0.02em at display, 0.08em at uppercase captions\nSubstitute\nGeist, SF Pro Text, Plus Jakarta Sans\nRole\nSole typographic family across entire presentation matrix and technical copy\nIn use\nReal controls, rendered with these tokens\nRendered with these tokens\nInter at 42px\nBody copy on the page canvas, at the base size this system uses.\nA card on the secondary surface\nInput field placeholder\nPrimary action\nSecondary\nSpacing & shape\ncomfortable density\nBase unit\n8px\nGrid gap\n24px\nSection padding\n80px\nContainer\n1200px\nCard radius\n16px\nPill radius\n999px\nComponents\n7 pieces, described to rebuild from\nComparison Frame\nHouses the tri-column matrix within a unified dark container\nConstructed with a 1px solid border (#1e293b) over a deep navy background (#080e1e) and a corner radius of 16px. Internal padding of 32px to 40px keeps rows aligned horizontally across all three columns.\nSpotlight Column\nEmphasizes the proprietary product with glowing containment\nA vertical card layered over the matrix featuring a 1px border (#38bdf8) with an intense top-edge cyan halo glow. It spans the full height of the matrix with a 12px border radius, 28px horizontal padding, and a darker midnight fill (#0b1733).\nCapability Row Item\nCategorizes technical operational domains on the far left column\nConsists of a 36x36px dark rounded-square icon badge (fill #0c162d, border #1e293b, radius 8px) housing a glowing cyan/teal glyph, paired with a 16px white title and 13px muted slate (#94a3b8) subtext.\nSpotlight Feature Cell\nArticulates modern platform advantages in the center column\nFeatures a 20px circular outline checkmark in vivid cyan (#38bdf8) alongside a semibold 16px white title and a concise 13px slate supporting paragraph with 6px gap.\nLegacy Contrast Cell\nDemonstrates competitor drawbacks in the rightmost column\nDisplays an unobtrusive 18px muted circle with an 'x' icon (#475569), accompanied by a 15px silver-gray title (#94a3b8) and 13px dim body copy (#64748b).\nEyebrow Kicker\nContextual category indicator positioned above the hero headline\nComprises a miniature geometric cyan polygon glyph followed by uppercase tracking text (11px, weight 600, letter-spacing 0.12em) in light azure (#38bdf8).\nFooter Assurance Bar\nSynthesizes platform summary with primary navigation CTA\nAn inline horizontal cluster set below the table with a 14px muted summary (#94a3b8), a vertical hairline pipe separator (#334155), and an interactive link in electric cyan (#38bdf8) with an inline arrow.\nDo's and don'ts\nDo\nReserve the electric cyan highlight (#38bdf8) solely for the proprietary solution column and primary CTA.\nMaintain strict horizontal baseline alignment across all three columns for every capability row.\nUse uppercase tracking (letter-spacing: 0.1em) for table column headers to establish clear data categorization.\nApply italic styling selectively to exactly one word in the main headline for emotional cadence.\nKeep legacy comparative copy visibly muted (#64748b) to prevent visual competition with platform benefits.\nEnsure the glowing border effect is confined to the top rim of the spotlight column.\nDon't\nNever introduce warm colors (reds, oranges, yellows) even for the negative legacy column indicators.\nDo not give the outer matrix card a heavy drop shadow; depth must be achieved through surface luminosity alone.\nAvoid solid background fills on buttons or pills within this section to maintain quiet clinical rigor.\nNever collapse the 24px vertical row gap; dense text degrades scanning in high-stakes clinical comparisons.\nDo not style legacy drawback bullet points with harsh red cross marks.\nNever remove the 1px container border around the spotlight card.\nSurfaces\nElevation is expressed as surface colour, not shadow\n0\nBase Void\n#020612\nScreen foundation absorbing extraneous light for high-contrast presentation\n1\nComparison Shell\n#080e1e\nUnified background grouping three comparison columns into a coherent table\n2\nPlatform Spotlight\n#0b1733\nProtruding center column that elevates the featured solution over alternatives\nHow it behaves\nSignature element\nThe elevated center column with an incandescent top border halo. By wrapping only the proprietary offering in a glowing cyan container while leaving adjacent columns flat and desaturated, the design physically segregates the 'future' from the 'legacy' without needing overt sales badges.\nLayout\nThe layout is divided into an asymmetrical top hero split and a centered 3-column structured matrix. The hero pairs a commanding left-aligned H1 with a right-aligned three-line summary paragraph. Below, the comparison grid allocates roughly 30% to capabilities, 38% to the emphasized spotlight column, and 32% to legacy processes, anchored by a centered reassurance link bar at the base.\nElevation\nDepth is strictly planar and luminescent rather than physical. No blurred drop shadows are cast downward; instead, the spotlight column advances toward the user through a radiant top-edge linear gradient (#38bdf8) and a slight elevation in background surface luminance from #080e1e to #0b1733.\nImagery\nThis design rejects figurative photography and decorative 3D illustrations in favor of precise vector iconography. Icons are strictly geometric, monochromatic, and housed in uniform 36px rounded dark tiles. Abstract or lifestyle imagery would destroy the clinical, audit-ready software atmosphere.\nTypography voice\nThe typographic tone is authoritative, analytical, and uncluttered. Rendered in Inter (or equivalent clean grotesque sans), the type mimics scientific precision instrumentation while remaining highly accessible. The italicized sky-blue emphasis word injects subtle humanity into an otherwise rigid enterprise taxonomy.\nAgent prompts\nPaste-ready, with the values already filled in\n01\nSpotlight Column\nCreate a CSS comparison column container with background #0b1733, border 1px solid #38bdf8, border-radius 12px, padding 28px, and a box-shadow of inset 0 2px 12px 0 rgba(56, 189, 248, 0.25).\n02\nCapability Icon Tile\nBuild a 36x36px icon wrapper with 8px radius, background #0c162d, border 1px solid #1e293b, centering an electric cyan (#38bdf8) 18px SVG icon.\n03\nHero Headline\nStyle an H1 element at 42px font-size, line-height 1.15, color #ffffff, letter-spacing -0.025em, containing an embedded <span> tag with font-style italic and color #38bdf8.\n04\nLegacy Status Icon\nCode an 18px circular status indicator with 1px border #475569 containing a centered muted 'x' glyph in #64748b with zero background fill.\nAdjacent styles\nWhere else this language shows up\nLinear\nShared dark UI precision, subtle container glows, and restrained typography hierarchy\nVercel\nMonochrome contrast with selective electric cyan accenting and clean tabular layouts\nPalantir Foundry\nHigh-density technical enterprise aesthetic calibrated for complex institutional workflows\nExports\nEight targets, all generated from the same system\nDESIGN.md\nTailwind v4\nCSS Variables\nshadcn/ui\nDesign Tokens\nFigma Variables\nSwiftUI\nAndroid XML\nImage Prompt\ncompact\nextended\nCopy\nmd\nUse via MCP\n# Synaptic Clinical Matrix \u2014 Style Reference\n> dark-room clinical intelligence where elevated spotlight columns reveal modern precision against legacy friction.\n**Theme:** dark\n\nThe interface operates on a cosmic deep-slate canvas (#020612) calibrated for high-focus enterprise biotechnology decisions. Hierarchy is asserted primarily through luminous contrast: while legacy alternatives recede in muted graphite (#64748b), the proprietary platform is cradled in an elevated spotlight column bordered with a neon cyan top-glow (#38bdf8). Typography relies on a modern humanist-geometric sans set at crisp sizes, punctuated by an italicized sky-blue highlight in the 42px primary display header. Spacing follows a strict 8px harmonic grid with generous 24px vertical cell spacing across five parallel horizontal capability rows. Rounded structural containers (16px outer radius, 12px highlighted column radius) create softened boundaries within an otherwise rigid analytical data grid. The first element commanding attention is the glowing top lip of the center column, which directs the viewer downward through paired feature advantages.\n## Tokens \u2014 Colors\n| Name | Value | Token | Role |\n|------|------|------|------|\n| Obsidian Deep |\n`#020612`\n|\n`--color-obsidian-deep`\n| Deepest canvas background providing high-contrast backdrop for clinical comparison matrix |\n| Slate Void |\n`#080e1e`\n|\n`--color-slate-void`\n| Primary matrix container background with subtle slate undercurrent |\n| Spotlight Core |\n`#0b1733`\n|\n`--color-spotlight-core`\n| Center column active fill representing the modern platform surface |\n| Electric Cyan |\n`#38bdf8`\n|\n`--color-electric-cyan`\n| Hero emphasis text, glowing borders, active check icons, and eyebrow glyph |\n| Cyan Halo Gradient |\n`linear-gradient(180deg, rgba(56, 189, 248, 0.35) 0%, rgba(56, 189, 248, 0) 100%)`\n|\n`--gradient-cyan-halo-gradient`\n| Subtle top inner glow illuminating the recommended column header |\n| Pure White |\n`#ffffff`\n|\n`--color-pure-white`\n| Display headings, column titles, and affirmative feature titles |\n| Clinical Slate |\n`#94a3b8`\n|\n`--color-clinical-slate`\n| Descriptive copy, legacy comparison labels, and body explanations |\n| Muted Ash |\n`#475569`\n|\n`--color-muted-ash`\n| Negative check glyphs, tracking category headers, and column dividers |\n| Container Stroke |\n`#1e293b`\n|\n`--color-container-stroke`\n| Faint structural boundary enclosing the comparison table and capability icon badges |\n## Tokens \u2014 Typography\n### Inter \u2014 Sole typographic family across entire presentation matrix and technical copy\n-\n**Substitute:**\nGeist, SF Pro Text, Plus Jakarta Sans\n-\n**Weights:**\n400, 500, 600\n-\n**Sizes:**\n11px, 13px, 14px, 16px, 18px, 42px\n-\n**Line height:**\n1.15-1.5\n-\n**Letter spacing:**\n-0.02em at display, 0.08em at uppercase captions\n### Type Scale\n| Role | Size | Line Height | Letter Spacing | Token |\n|------|------|------|------|------|\n| caption | 11px | 1.3 | 0.1em |\n`--text-caption`\n|\n| body-sm | 13px | 1.4 | 0 |\n`--text-body-sm`\n|\n| body | 14px | 1.45 | -0.005em |\n`--text-body`\n|\n| subheading | 16px | 1.35 | -0.01em |\n`--text-subheading`\n|\n| heading | 18px | 1.25 | -0.015em |\n`--text-heading`\n|\n| display | 42px | 1.15 | -0.025em |\n`--text-display`\n|\n## Tokens \u2014 Spacing & Shape\n**Base unit:** 8px\n\n**Density:** comfortable\n### Spacing Scale\n| Name | Value | Token |\n|------|------|------|\n| 4 | 4px |\n`--spacing-4`\n|\n| 8 | 8px |\n`--spacing-8`\n|\n| 12 | 12px |\n`--spacing-12`\n|\n| 16 | 16px |\n`--spacing-16`\n|\n| 20 | 20px |\n`--spacing-20`\n|\n| 24 | 24px |\n`--spacing-24`\n|\n| 32 | 32px |\n`--spacing-32`\n|\n| 48 | 48px |\n`--spacing-48`\n|\n| 64 | 64px |\n`--spacing-64`\n|\n### Border Radius\n| Element | Value |\n|------|------|\n| cards | 16px |\n| buttons | 999px |\n| inputs | 8px |\n| links | 4px |\n### Layout\n-\n**Page max-width:**\n1200px\n-\n**Section gap:**\n48px\n-\n**Card padding:**\n36px\n-\n**Element gap:**\n20px\n## Surfaces\n| Level | Name | Value | Purpose |\n|------|------|------|------|\n| 0 | Base Void |\n`#020612`\n| Screen foundation absorbing extraneous light for high-contrast presentation |\n| 1 | Comparison Shell |\n`#080e1e`\n| Unified background grouping three comparison columns into a coherent table |\n| 2 | Platform Spotlight |\n`#0b1733`\n| Protruding center column that elevates the featured solution over alternatives |\n## Components\n### Comparison Frame\n**Role:** Houses the tri-column matrix within a unified dark container\n\nConstructed with a 1px solid border (#1e293b) over a deep navy background (#080e1e) and a corner radius of 16px. Internal padding of 32px to 40px keeps rows aligned horizontally across all three columns.\n### Spotlight Column\n**Role:** Emphasizes the proprietary product with glowing containment\n\nA vertical card layered over the matrix featuring a 1px border (#38bdf8) with an intense top-edge cyan halo glow. It spans the full height of the matrix with a 12px border radius, 28px horizontal padding, and a darker midnight fill (#0b1733).\n### Capability Row Item\n**Role:** Categorizes technical operational domains on the far left column\n\nConsists of a 36x36px dark rounded-square icon badge (fill #0c162d, border #1e293b, radius 8px) housing a glowing cyan/teal glyph, paired with a 16px white title and 13px muted slate (#94a3b8) subtext.\n### Spotlight Feature Cell\n**Role:** Articulates modern platform advantages in the center column\n\nFeatures a 20px circular outline checkmark in vivid cyan (#38bdf8) alongside a semibold 16px white title and a concise 13px slate supporting paragraph with 6px gap.\n### Legacy Contrast Cell\n**Role:** Demonstrates competitor drawbacks in the rightmost column\n\nDisplays an unobtrusive 18px muted circle with an 'x' icon (#475569), accompanied by a 15px silver-gray title (#94a3b8) and 13px dim body copy (#64748b).\n### Eyebrow Kicker\n**Role:** Contextual category indicator positioned above the hero headline\n\nComprises a miniature geometric cyan polygon glyph followed by uppercase tracking text (11px, weight 600, letter-spacing 0.12em) in light azure (#38bdf8).\n### Footer Assurance Bar\n**Role:** Synthesizes platform summary with primary navigation CTA\n\nAn inline horizontal cluster set below the table with a 14px muted summary (#94a3b8), a vertical hairline pipe separator (#334155), and an interactive link in electric cyan (#38bdf8) with an inline arrow.\n## Do's and Don'ts\n### Do\n- Reserve the electric cyan highlight (#38bdf8) solely for the proprietary solution column and primary CTA.\n- Maintain strict horizontal baseline alignment across all three columns for every capability row.\n- Use uppercase tracking (letter-spacing: 0.1em) for table column headers to establish clear data categorization.\n- Apply italic styling selectively to exactly one word in the main headline for emotional cadence.\n- Keep legacy comparative copy visibly muted (#64748b) to prevent visual competition with platform benefits.\n- Ensure the glowing border effect is confined to the top rim of the spotlight column.\n### Don't\n- Never introduce warm colors (reds, oranges, yellows) even for the negative legacy column indicators.\n- Do not give the outer matrix card a heavy drop shadow; depth must be achieved through surface luminosity alone.\n- Avoid solid background fills on buttons or pills within this section to maintain quiet clinical rigor.\n- Never collapse the 24px vertical row gap; dense text degrades scanning in high-stakes clinical comparisons.\n- Do not style legacy drawback bullet points with harsh red cross marks.\n- Never remove the 1px container border around the spotlight card.\n## Signature Element\nThe elevated center column with an incandescent top border halo. By wrapping only the proprietary offering in a glowing cyan container while leaving adjacent columns flat and desaturated, the design physically segregates the 'future' from the 'legacy' without needing overt sales badges.\n## Elevation\nDepth is strictly planar and luminescent rather than physical. No blurred drop shadows are cast downward; instead, the spotlight column advances toward the user through a radiant top-edge linear gradient (#38bdf8) and a slight elevation in background surface luminance from #080e1e to #0b1733.\n## Imagery\nThis design rejects figurative photography and decorative 3D illustrations in favor of precise vector iconography. Icons are strictly geometric, monochromatic, and housed in uniform 36px rounded dark tiles. Abstract or lifestyle imagery would destroy the clinical, audit-ready software atmosphere.\n## Layout\nThe layout is divided into an asymmetrical top hero split and a centered 3-column structured matrix. The hero pairs a commanding left-aligned H1 with a right-aligned three-line summary paragraph. Below, the comparison grid allocates roughly 30% to capabilities, 38% to the emphasized spotlight column, and 32% to legacy processes, anchored by a centered reassurance link bar at the base.\n## Typography Voice\nThe typographic tone is authoritative, analytical, and uncluttered. Rendered in Inter (or equivalent clean grotesque sans), the type mimics scientific precision instrumentation while remaining highly accessible. The italicized sky-blue emphasis word injects subtle humanity into an otherwise rigid enterprise taxonomy.\n## Similar Styles\n-\n**Linear**\n\u2014 Shared dark UI precision, subtle container glows, and restrained typography hierarchy\n-\n**Vercel**\n\u2014 Monochrome contrast with selective electric cyan accenting and clean tabular layouts\n-\n**Palantir Foundry**\n\u2014 High-density technical enterprise aesthetic calibrated for complex institutional workflows\n## Agent Prompt Guide\n**Quick Color Reference**\n\n- Text: #ffffff\n- Background: #020612\n- Elevated surface: #080e1e\n- Border: #0b1733\n- Primary action: #38bdf8\n\n**Example Component Prompts**\n\n1. **Spotlight Column**: Create a CSS comparison column container with background #0b1733, border 1px solid #38bdf8, border-radius 12px, padding 28px, and a box-shadow of inset 0 2px 12px 0 rgba(56, 189, 248, 0.25).\n\n2. **Capability Icon Tile**: Build a 36x36px icon wrapper with 8px radius, background #0c162d, border 1px solid #1e293b, centering an electric cyan (#38bdf8) 18px SVG icon.\n\n3. **Hero Headline**: Style an H1 element at 42px font-size, line-height 1.15, color #ffffff, letter-spacing -0.025em, containing an embedded <span> tag with font-style italic and color #38bdf8.\n\n4. **Legacy Status Icon**: Code an 18px circular status indicator with 1px border #475569 containing a centered muted 'x' glyph in #64748b with zero background fill.\n## Quick Start\n### CSS Custom Properties\n```css\n:root {\n  /* Colors */\n  --color-obsidian-deep: #020612;\n  --color-slate-void: #080e1e;\n  --color-spotlight-core: #0b1733;\n  --color-electric-cyan: #38bdf8;\n  --gradient-cyan-halo-gradient: linear-gradient(180deg, rgba(56, 189, 248, 0.35) 0%, rgba(56, 189, 248, 0) 100%);\n  --color-pure-white: #ffffff;\n  --color-clinical-slate: #94a3b8;\n  --color-muted-ash: #475569;\n  --color-container-stroke: #1e293b;\n\n  /* Typography \u2014 Font Families */\n  --font-inter: 'Inter', Geist, \"SF Pro Text\", \"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif;\n\n  /* Typography \u2014 Scale */\n  --text-caption: 11px;\n  --leading-caption: 1.15;\n  --text-body-sm: 13px;\n  --leading-body-sm: 1.15;\n  --text-body: 14px;\n  --leading-body: 1.15;\n  --text-body-lg: 16px;\n  --leading-body-lg: 1.15;\n  --text-subheading: 18px;\n  --leading-subheading: 1.15;\n  --text-heading: 42px;\n  --leading-heading: 1.15;\n\n  /* Spacing & Shape */\n  --space-unit: 8px;\n  --container: 1200px;\n  --section-padding: 80px;\n  --grid-gap: 24px;\n  --radius: 16px;\n  --radius-pill: 999px;\n}\n```\n### Tailwind v4\n```css\n@theme {\n  /* Colors */\n  --color-obsidian-deep: #020612;\n  --color-slate-void: #080e1e;\n  --color-spotlight-core: #0b1733;\n  --color-electric-cyan: #38bdf8;\n  --color-pure-white: #ffffff;\n  --color-clinical-slate: #94a3b8;\n  --color-muted-ash: #475569;\n  --color-container-stroke: #1e293b;\n\n  /* Typography */\n  --font-inter: 'Inter', Geist, \"SF Pro Text\", \"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif;\n\n  /* Typography \u2014 Scale */\n  --text-caption: 11px;\n  --leading-caption: 1.15;\n  --text-body-sm: 13px;\n  --leading-body-sm: 1.15;\n  --text-body: 14px;\n  --leading-body: 1.15;\n  --text-body-lg: 16px;\n  --leading-body-lg: 1.15;\n  --text-subheading: 18px;\n  --leading-subheading: 1.15;\n  --text-heading: 42px;\n  --leading-heading: 1.15;\n\n  /* Spacing & Shape */\n  --spacing: 8px;\n  --container-page: 1200px;\n  --radius-card: 16px;\n  --radius-pill: 999px;\n}\n```\nMore like this\nPrismatic Tier\nlight\ncrisp white saas surfaces anchored by radiant gradient jewel icons and disciplined financial typography.\nSubsurface Transition\nlight\nan editorial dichotomy contrasting fragmented legacy discovery with structured, violet-tinted computational clarity.\nArchitectural Cyan\ndark\ndeep midnight canvas illuminated by precise engineering cyan and crisp modular pricing tiers.\nCanary Comparative\nlight\nelevated central hero column floating over subdued competitor baselines with soft indigo illumination\nDesigned to help designers, developers, and product teams move faster \u2014 from discovery to execution.\nCreated by\nRaunak\n&\nPrasenjit\nExplore\nReal-world Designs\nExclusive Designs\nFlows\nUI Evolutions\nEmail Templates\nVisual assets\nFree visual assets\nResources\nPricing\nDevault Web to Figma\nDevault for Figma\nWhy choose us?\nMCP for agents\nCompany\nSecurity\nTerms of Use\nPrivacy Policy\nCopyright\nSupport\n\u00a9 2026 Devault, Inc.\nweb\napp",
+      "links": [
+        {
+          "label": "",
+          "url": "https://devault.design/"
+        },
+        {
+          "label": "Why Choose us",
+          "url": "https://devault.design/why-choose-us"
+        },
+        {
+          "label": "DESIGN.md",
+          "url": "https://devault.design/design-md"
+        },
+        {
+          "label": "MCP",
+          "url": "https://devault.design/mcp"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://devault.design/pricing"
+        },
+        {
+          "label": "Login",
+          "url": "https://devault.design/login"
+        },
+        {
+          "label": "DESIGN.md",
+          "url": "https://devault.design/design-md"
+        },
+        {
+          "label": "Pricing & Comparison",
+          "url": "https://devault.design/design-md/pricing-comparison"
+        },
+        {
+          "label": "Use via MCP",
+          "url": "https://devault.design/mcp"
+        },
+        {
+          "label": "Prismatic Tier light crisp white saas surfaces anchored by radiant gradient jewel icons and disciplined financial typography.",
+          "url": "https://devault.design/design-md/pricing-comparison/prismatic-tier--f18d82e2"
+        },
+        {
+          "label": "Subsurface Transition light an editorial dichotomy contrasting fragmented legacy discovery with structured, violet-tinted computational clarity.",
+          "url": "https://devault.design/design-md/pricing-comparison/subsurface-transition--220d9928"
+        },
+        {
+          "label": "Architectural Cyan dark deep midnight canvas illuminated by precise engineering cyan and crisp modular pricing tiers.",
+          "url": "https://devault.design/design-md/pricing-comparison/architectural-cyan--d76bef00"
+        },
+        {
+          "label": "Canary Comparative light elevated central hero column floating over subdued competitor baselines with soft indigo illumination",
+          "url": "https://devault.design/design-md/pricing-comparison/canary-comparative--767a8d0d"
+        },
+        {
+          "label": "Raunak",
+          "url": "https://x.com/Skirook"
+        },
+        {
+          "label": "Prasenjit",
+          "url": "https://x.com/stretchcloud"
+        },
+        {
+          "label": "",
+          "url": "https://x.com/Devault_design"
+        },
+        {
+          "label": "",
+          "url": "https://www.codehype.ai/product/devault?utm_source=codehype_badge"
+        },
+        {
+          "label": "Real-world Designs",
+          "url": "https://devault.design/#explore"
+        },
+        {
+          "label": "Exclusive Designs",
+          "url": "https://devault.design/#concepts"
+        },
+        {
+          "label": "Flows",
+          "url": "https://devault.design/#flows"
+        },
+        {
+          "label": "UI Evolutions",
+          "url": "https://devault.design/#evolution"
+        },
+        {
+          "label": "Email Templates",
+          "url": "https://devault.design/#emails"
+        },
+        {
+          "label": "Visual assets",
+          "url": "https://devault.design/#gradients"
+        },
+        {
+          "label": "Free visual assets",
+          "url": "https://devault.design/assets"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://devault.design/pricing"
+        },
+        {
+          "label": "Devault Web to Figma",
+          "url": "https://devault.design/#web-to-figma"
+        },
+        {
+          "label": "Devault for Figma",
+          "url": "https://devault.design/#figma-plugin"
+        },
+        {
+          "label": "Why choose us?",
+          "url": "https://devault.design/why-choose-us"
+        },
+        {
+          "label": "MCP for agents",
+          "url": "https://devault.design/mcp"
+        },
+        {
+          "label": "Security",
+          "url": "https://devault.design/security"
+        },
+        {
+          "label": "Terms of Use",
+          "url": "https://devault.design/terms"
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "https://devault.design/privacy"
+        },
+        {
+          "label": "Copyright",
+          "url": "https://devault.design/copyright"
+        },
+        {
+          "label": "Support",
+          "url": "https://devault.design/support"
+        }
+      ],
+      "icons": [
+        "https://devault.design/favicon-light.png",
+        "https://devault.design/favicon-dark.png",
+        "https://devault.design/apple-icon.png"
+      ],
+      "ogImage": "https://devault.design/opengraph-image.jpg?opengraph-image.1qzy5p7v2hsx0.jpg",
+      "checkedAt": "2026-10-21"
+    }
+  ]
+}

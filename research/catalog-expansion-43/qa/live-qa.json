@@ -1,0 +1,786 @@
+{
+  "status": "passed_with_disclosed_source_limits",
+  "checkedAt": "2026-10-21",
+  "productionUrl": "https://agentswipefile.com",
+  "netlifyDeployId": "6ad9557dd7f8b4aad597d2e8",
+  "githubCommit": "da3812db0682f90582562ef2a805135743af184b",
+  "scope": {
+    "approvedNewCandidates": 43,
+    "newListingsPublished": 43,
+    "totalResources": 109,
+    "existingRecordsPreservedExceptAdditiveTopics": true
+  },
+  "checks": {
+    "base": "https://agentswipefile.com",
+    "checkedAt": "2026-10-21",
+    "catalogRecords": 109,
+    "sitemapUrls": 133,
+    "pagesChecked": 133,
+    "imageAssetsChecked": 228,
+    "issueCount": 0,
+    "newMarkdownGuidesChecked": 43,
+    "specificDestinationsChecked": 17,
+    "zipMatchesArtifact": true,
+    "githubFilesChecked": 8,
+    "githubMatchesArtifact": true,
+    "newMediaFilesDecoded": 86,
+    "vendorAndEvidenceLinksChecked": 155,
+    "updatedDestinationUrlsHttpChecked": 16
+  },
+  "openFindings": [],
+  "verificationLoop": [
+    {
+      "finding": "Pricing and entitlement ambiguity",
+      "resolution": "Paid/free-preview/trial distinctions, billing cycles, native versus parent-product access and unavailable plans corrected before publication. Exact unknown amounts remain unknown."
+    },
+    {
+      "finding": "Only one incumbent initially had a secondary topic",
+      "resolution": "Evidence-based editorial tags restored onboarding/flow/component/context/skills resources, including Mobbin, Refero and Page Flows."
+    },
+    {
+      "finding": "Native setup buttons linked to generic homepages",
+      "resolution": "17 capability destinations now point to actual linked setup, API, extension or plugin pages; rechecked in live catalog and 43 live Markdown guides."
+    },
+    {
+      "finding": "Details.so sold-out Lifetime plan could look available in compact options",
+      "resolution": "Plan name and billing explicitly mark sold out; verified in final live catalog."
+    },
+    {
+      "finding": "Raw HTML differences on 3 contact forms",
+      "resolution": "Confirmed expected Netlify form-processing attribute normalization; all remaining DOM matches artifact."
+    },
+    {
+      "finding": "One transient DNS error during pre-final image crawl",
+      "resolution": "Immediate bounded GET recheck returned 200; final full 228-image crawl returned zero errors."
+    }
+  ],
+  "uncertainties": [
+    {
+      "kind": "source_anti_automation",
+      "resources": [
+        "MaxiBestOf",
+        "Savee Figma plugin page"
+      ],
+      "detail": "MaxiBestOf and Figma return 403 challenges to direct automated GET. Exact destinations are linked by official vendor pages; this is not evidence of a dead link. No challenge bypass attempted."
+    },
+    {
+      "kind": "pricing",
+      "detail": "Dynamic, regional, promotional or undisclosed checkout amounts are labeled with verified billing context or Check current plans. No purchase was made."
+    },
+    {
+      "kind": "integration",
+      "detail": "Native connections are vendor-documented, not authenticated or executed. Host subscriptions and vendor plan entitlements are separate."
+    },
+    {
+      "kind": "forms",
+      "detail": "Read-only form structure and Netlify transformation verified. No new submission or external email was sent during this audit."
+    },
+    {
+      "kind": "search",
+      "detail": "All sitemap routes are indexable and canonical. Crawlability/schema correctness does not guarantee indexing or rich-result display."
+    }
+  ],
+  "evidenceFiles": [
+    "vendor-review.json",
+    "direct-url-probes.json",
+    "extra-linked-source-review.json",
+    "generated-pass-2.json",
+    "live-audit.json",
+    "live-vendor-links.json",
+    "final-package-audit.json",
+    "final-destination-http.json",
+    "integration-destination-probes.json",
+    "savee-api-docs.json"
+  ],
+  "newMedia": [
+    {
+      "slug": "godly",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/godly.webp"
+    },
+    {
+      "slug": "godly",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/godly-fd9ae8ea34.webp"
+    },
+    {
+      "slug": "curated",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/curated.webp"
+    },
+    {
+      "slug": "curated",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/curated-979842b81a.webp"
+    },
+    {
+      "slug": "unsection",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/unsection.webp"
+    },
+    {
+      "slug": "unsection",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/unsection-f923e67f19.webp"
+    },
+    {
+      "slug": "calltoinspiration",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/calltoinspiration.webp"
+    },
+    {
+      "slug": "calltoinspiration",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/calltoinspiration-679a4db541.webp"
+    },
+    {
+      "slug": "a1-gallery",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/a1-gallery.webp"
+    },
+    {
+      "slug": "a1-gallery",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/a1-gallery-54c1bf6936.webp"
+    },
+    {
+      "slug": "prettysites",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/prettysites.webp"
+    },
+    {
+      "slug": "prettysites",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/prettysites-a44159cf21.webp"
+    },
+    {
+      "slug": "landing-love",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/landing-love.webp"
+    },
+    {
+      "slug": "landing-love",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/landing-love-27ff67515c.webp"
+    },
+    {
+      "slug": "oversight-supply-sections",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/oversight-supply-sections.webp"
+    },
+    {
+      "slug": "oversight-supply-sections",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/oversight-supply-sections-4018549bc8.webp"
+    },
+    {
+      "slug": "detail",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/detail.webp"
+    },
+    {
+      "slug": "detail",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/detail-f8031198dd.webp"
+    },
+    {
+      "slug": "the-component-gallery",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/the-component-gallery.webp"
+    },
+    {
+      "slug": "the-component-gallery",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/the-component-gallery-0f9d15e53b.webp"
+    },
+    {
+      "slug": "design-systems-surf",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/design-systems-surf.webp"
+    },
+    {
+      "slug": "design-systems-surf",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/design-systems-surf-c012beeb8b.webp"
+    },
+    {
+      "slug": "details-so",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/details-so.webp"
+    },
+    {
+      "slug": "details-so",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/details-so-bfa569ab60.webp"
+    },
+    {
+      "slug": "before-click",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/before-click.webp"
+    },
+    {
+      "slug": "before-click",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/before-click-e57c89ab63.webp"
+    },
+    {
+      "slug": "launch-videos-gallery",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/launch-videos-gallery.webp"
+    },
+    {
+      "slug": "launch-videos-gallery",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/launch-videos-gallery-a394681cc7.webp"
+    },
+    {
+      "slug": "savee",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/savee.webp"
+    },
+    {
+      "slug": "savee",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/savee-2fe70fa1a5.webp"
+    },
+    {
+      "slug": "what-ships",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/what-ships.webp"
+    },
+    {
+      "slug": "what-ships",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/what-ships-6e5db6b423.webp"
+    },
+    {
+      "slug": "appllama",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/appllama.webp"
+    },
+    {
+      "slug": "appllama",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/appllama-2de93141ad.webp"
+    },
+    {
+      "slug": "maxibestof",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/maxibestof.webp"
+    },
+    {
+      "slug": "maxibestof",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/maxibestof-d97488a846.webp"
+    },
+    {
+      "slug": "devault-design-md",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/devault-design-md.webp"
+    },
+    {
+      "slug": "devault-design-md",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/devault-design-md-505680824b.webp"
+    },
+    {
+      "slug": "katagami",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/katagami.webp"
+    },
+    {
+      "slug": "katagami",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/katagami-125c1486d5.webp"
+    },
+    {
+      "slug": "inspo-mcp",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/inspo-mcp.webp"
+    },
+    {
+      "slug": "inspo-mcp",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/inspo-mcp-95ae4d08c0.webp"
+    },
+    {
+      "slug": "ui-skills",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/ui-skills.webp"
+    },
+    {
+      "slug": "ui-skills",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/ui-skills-f199f29a95.webp"
+    },
+    {
+      "slug": "skills-sh",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/skills-sh.webp"
+    },
+    {
+      "slug": "skills-sh",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/skills-sh-0f9a8c6585.webp"
+    },
+    {
+      "slug": "prompts-chat",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/prompts-chat.webp"
+    },
+    {
+      "slug": "prompts-chat",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/prompts-chat-df48bbd8ea.webp"
+    },
+    {
+      "slug": "adpromptlab",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/adpromptlab.webp"
+    },
+    {
+      "slug": "adpromptlab",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/adpromptlab-21634911ad.webp"
+    },
+    {
+      "slug": "brand-guidelines-brandguidelines-net",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/brand-guidelines-brandguidelines-net.webp"
+    },
+    {
+      "slug": "brand-guidelines-brandguidelines-net",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/brand-guidelines-brandguidelines-net-ec4b1d5cb4.webp"
+    },
+    {
+      "slug": "brand-new-underconsideration",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/brand-new-underconsideration.webp"
+    },
+    {
+      "slug": "brand-new-underconsideration",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/brand-new-underconsideration-60f5a1e38a.webp"
+    },
+    {
+      "slug": "rebrand-gallery",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/rebrand-gallery.webp"
+    },
+    {
+      "slug": "rebrand-gallery",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/rebrand-gallery-f20a0cf027.webp"
+    },
+    {
+      "slug": "adsee-ai",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/adsee-ai.webp"
+    },
+    {
+      "slug": "adsee-ai",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/adsee-ai-27e9853b31.webp"
+    },
+    {
+      "slug": "darkugc",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/darkugc.webp"
+    },
+    {
+      "slug": "darkugc",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/darkugc-8aa0c36a48.webp"
+    },
+    {
+      "slug": "the-artoo-swipe-file",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/the-artoo-swipe-file.webp"
+    },
+    {
+      "slug": "the-artoo-swipe-file",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/the-artoo-swipe-file-728a933eed.webp"
+    },
+    {
+      "slug": "sprites-ads-library",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/sprites-ads-library.webp"
+    },
+    {
+      "slug": "sprites-ads-library",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/sprites-ads-library-7b3cd30bf0.webp"
+    },
+    {
+      "slug": "hookest",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/hookest.webp"
+    },
+    {
+      "slug": "hookest",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/hookest-6e289eea23.webp"
+    },
+    {
+      "slug": "trendtrack",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/trendtrack.webp"
+    },
+    {
+      "slug": "trendtrack",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/trendtrack-f91433515e.webp"
+    },
+    {
+      "slug": "gethookd",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/gethookd.webp"
+    },
+    {
+      "slug": "gethookd",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/gethookd-4a143864c4.webp"
+    },
+    {
+      "slug": "best-pitch-deck",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/best-pitch-deck.webp"
+    },
+    {
+      "slug": "best-pitch-deck",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/best-pitch-deck-aed9a87dda.webp"
+    },
+    {
+      "slug": "pttrns",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/pttrns.webp"
+    },
+    {
+      "slug": "pttrns",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/pttrns-5253b63cac.webp"
+    },
+    {
+      "slug": "pricingsaas",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/pricingsaas.webp"
+    },
+    {
+      "slug": "pricingsaas",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/pricingsaas-cbbd32149f.webp"
+    },
+    {
+      "slug": "saas-landing-page",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/saas-landing-page.webp"
+    },
+    {
+      "slug": "saas-landing-page",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/saas-landing-page-a9c31d17e3.webp"
+    },
+    {
+      "slug": "paywall-screens-superwall",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/paywall-screens-superwall.webp"
+    },
+    {
+      "slug": "paywall-screens-superwall",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/paywall-screens-superwall-5ae52892f4.webp"
+    },
+    {
+      "slug": "adapty-paywall-library",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/adapty-paywall-library.webp"
+    },
+    {
+      "slug": "adapty-paywall-library",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/adapty-paywall-library-c5f03bfd0e.webp"
+    },
+    {
+      "slug": "paywallpro",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/paywallpro.webp"
+    },
+    {
+      "slug": "paywallpro",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/paywallpro-c4f6a80eee.webp"
+    },
+    {
+      "slug": "sendfolio",
+      "kind": "image",
+      "format": "WEBP",
+      "width": 1200,
+      "height": 675,
+      "path": "/images/sendfolio.webp"
+    },
+    {
+      "slug": "sendfolio",
+      "kind": "icon",
+      "format": "WEBP",
+      "width": 80,
+      "height": 80,
+      "path": "/icons/sendfolio-ef42d652d7.webp"
+    }
+  ],
+  "responsibility": "Independent data, source-scope, HTTP, schema-structure, canonical, media and package verification. Main agent separately performed browser interaction/mobile and Google Rich Results checks."
+}

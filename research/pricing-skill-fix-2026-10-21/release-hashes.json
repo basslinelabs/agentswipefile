@@ -1,0 +1,10 @@
+{
+  "scripts/build.py": "1b96d5f6b76a6ceeffb5de6f9eb53473d08c35cb154d71ccf2dfa6ac8324b76a",
+  "assets/site.js": "ead7e0f69501b56d6b10603186471e29aa43f69ca9eb2a059211c47247be09b9",
+  "assets/site.css": "8bb15eccb0b61023cd819d64386f45d18ab49e3edf35da7ee4143105e71853bb",
+  "data/resources.json": "526f0a1250aaa605556c4f841207605a14051c35fff5e5b6516833423c05a1a1",
+  "data/publication.json": "76e4289637115813b1aea1b03338b340ae59b08f9a04b7a9bdf4b72289793ff5",
+  "static/site-analytics.js": "0c750fcac222f24a037829a76cbd1c956e6e23fe1738381da83ae45c0cc6914d",
+  "static/skills/agentswipefile/SKILL.md": "3f379ccc68b8b3502698540dbf6ff27cb825b082200fea1a128d4fd4ad802b66",
+  "static/downloads/agentswipefile-skill.zip": "0bb1c77779a074a60471cc5c81de3f1a7f5e4835abee34b56b74a203380b9e8c"
+}

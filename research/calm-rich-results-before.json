@@ -1,0 +1,32 @@
+[
+  {
+    "page": "https://agentswipefile.com/",
+    "report": "https://search.google.com/test/rich-results/result?id=FAwPQ_PgSpI8KlkFuk-a-g",
+    "summary": "No items detected; crawled successfully",
+    "stage": "before"
+  },
+  {
+    "page": "https://agentswipefile.com/libraries/ads/",
+    "report": "https://search.google.com/test/rich-results/result?id=6dYZfTi9TPBfBGonla2B1Q",
+    "summary": "1 valid Breadcrumbs item; crawled successfully",
+    "stage": "before"
+  },
+  {
+    "page": "https://agentswipefile.com/resources/mobbin/",
+    "report": "https://search.google.com/test/rich-results/result?id=6rvh99VVgAFnwpwVA9gBDQ",
+    "summary": "2 valid items: Article and Breadcrumbs; crawled successfully",
+    "stage": "before"
+  },
+  {
+    "page": "https://agentswipefile.com/libraries/emails/",
+    "report": "https://search.google.com/test/rich-results/result?id=y4tq0zGeUpj0vZsy5hHD0g",
+    "summary": "1 valid Breadcrumbs item; crawled successfully",
+    "stage": "before"
+  },
+  {
+    "page": "https://agentswipefile.com/resources/email-love/",
+    "report": "https://search.google.com/test/rich-results/result?id=RfzLevZCttZk2dp69VkTWg",
+    "summary": "3 valid items: Article, Breadcrumbs, and unexpected Paywalled Content classification",
+    "stage": "before"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/ramon-chanco/agentswipefile-skill",
+  "commit": "3c72507ca5b83f7442a6c3539ad7924984542b4d",
+  "files": 8,
+  "checkedPaths": [
+    "README.md",
+    "skills/agentswipefile/SKILL.md",
+    "skills/agentswipefile/scripts/find_resources.py",
+    "skills/agentswipefile/references/catalog.md",
+    "assets/agent-swipe-file-banner.png"
+  ],
+  "obsoleteReadmeArt": "replaced",
+  "unrelatedRemoteFiles": "base tree preserved",
+  "helper": "no authentication; primary agentswipefile.com origin"
+}

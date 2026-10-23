@@ -1,0 +1,1 @@
+{"cache_hit":false,"endpoint":"https://openrouter.ai/api/alpha/decisions","metadata":{"purpose":"workflow classification and exact source-span selection","resource":"tiktok-creative-center-top-ads"},"request_sha256":"62dfbced52f118a6e0dcc8a7d40a8c9a4091e6b2dc77d445174b8cb5a5a92939","requested_model":"typesafe/jev-1.14","started_at_unix":1792568567.2744262,"status":"pending"}

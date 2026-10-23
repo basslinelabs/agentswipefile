@@ -1,0 +1,17 @@
+{
+  "id": "6ad8dce6c77612b67053564e",
+  "state": "issued",
+  "domains": [
+    "agentswipefile.com",
+    "www.agentswipefile.com"
+  ],
+  "created_at": "2026-10-21T15:40:22.123Z",
+  "updated_at": "2026-10-21T15:40:22.123Z",
+  "expires_at": "2027-01-19T14:41:49.000Z",
+  "custom": false,
+  "migrate_to_le_running": false,
+  "renewal_error_message": null,
+  "renewable": true,
+  "renew_running": false,
+  "other_sites": []
+}

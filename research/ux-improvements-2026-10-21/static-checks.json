@@ -1,0 +1,8 @@
+{
+  "resourcesWithHeroCopy": 66,
+  "oneCanonicalPromptPerGuide": true,
+  "catalogAndSkillHashesPreserved": true,
+  "analytics": "Concurrent update preserved without modification; output matches current source.",
+  "submissionFields": "product name, asset type, URL, message, optional integrations, reply contact, consent",
+  "existingFormNamePreserved": true
+}

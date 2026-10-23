@@ -1,0 +1,112 @@
+Browser tab: 14, Title: "URL Inspection", URL: "https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fagentswipefile.com%2F&id=Erx4PilG_OEkfX90diomJQ&alt_id=lVc0o1Za8J17FTejrXMhTw".
+1 AXWebArea URL Inspection, URL: search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fagentswipefile.com%2F&id=Erx4PilG_OEkfX90diomJQ&alt_id=lVc0o1Za8J17FTejrXMhTw
+	2 container
+		3 container yDmH0d
+			4 container gb
+				5 container
+					6 button (collapsed) Description: Main menu, Secondary Actions: Expand
+						7 image
+					8 link Description: Google Search Console, Value: search.google.com/search-console?resource_id=https%3A%2F%2Fagentswipefile.com%2F, ID: sdgBod
+					9 container
+						10 combo box (collapsed, settable) Description: Inspect any URL in https://agentswipefile.com/, Secondary Actions: Expand
+					11 button Search
+						12 image
+					13 button Help
+					14 button User settings
+					15 container
+						16 button Unread messages: 1
+						17 text 1
+					18 button (collapsed) Description: Google apps, Secondary Actions: Expand
+					19 button (collapsed) Description: Google Account: Ramon Chanco (ramon@usebassline.com), Secondary Actions: Expand
+			20 container navigational drawer
+				21 container
+					22 container Primary
+						23 pop up button (collapsed) Description: Search property, Secondary Actions: Expand
+							24 image favicon
+							25 combo box (collapsed, settable) Description: https://agentswipefile.com/, Secondary Actions: Expand
+						26 container
+							27 link Description: Overview, Value: search.google.com/search-console?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							28 link Description: Insights, Value: search.google.com/search-console/performance/insights?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							29 link Description: Performance, Value: search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							30 button URL inspection
+								31 text URL inspection
+							32 container
+								33 text Indexing
+								34 button (expanded) Description: Indexing report section, Secondary Actions: Collapse
+								35 link Description: Pages, Value: search.google.com/search-console/index?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+								36 link Description: Sitemaps, Value: search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+								37 link Description: Removals, Value: search.google.com/search-console/removals?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							38 container
+								39 text Experience
+								40 button (expanded) Description: Experience report section, Secondary Actions: Collapse
+								41 link Description: Core Web Vitals, Value: search.google.com/search-console/core-web-vitals?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							42 container
+								43 text Security & Manual Actions
+								44 button (collapsed) Description: Security & Manual Actions report section, Secondary Actions: Expand
+							45 link Description: Links report, Value: search.google.com/search-console/links?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							46 link Description: Achievements, Value: search.google.com/search-console/achievements?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							47 link Description: Settings, Value: search.google.com/search-console/settings?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							48 button Submit feedback
+								49 text Submit feedback
+							50 button About Search Console
+								51 text About Search Console
+							52 link Description: Privacy, Value: myaccount.google.com/privacypolicy?hl=en
+							53 link Description: Terms, Value: myaccount.google.com/termsofservice?hl=en
+			54 container
+				55 text https://agentswipefile.com/sitemap.xml
+				56 container
+					57 container Breadcrumbs
+						58 heading URL Inspection, Value: 1
+							59 text URL Inspection
+					60 container
+						61 link Description: GOOGLE INDEX, Value: search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fagentswipefile.com%2F&id=lVc0o1Za8J17FTejrXMhTw&alt_id=Erx4PilG_OEkfX90diomJQ
+						62 button (disabled) LIVE TEST
+							63 text LIVE TEST
+					64 text Tested on: Oct 21, 2026, 2:30 PM
+					65 button Retest URL
+					66 container
+						67 text URL is available to Google
+						68 container
+							69 text If it gets indexed and selected as canonical, it could appear in Google Search results with all relevant enhancements. 
+							70 link Description: Learn more, Value: support.google.com/webmasters/answer/9012289#url_can_be_on_google
+						71 button View tested page
+							72 text VIEW TESTED PAGE
+						73 text Page changed?
+						74 button Request indexingRequest again
+							75 text REQUEST INDEXING
+					85 container
+						86 button (expanded) Page availability Page can be indexed, Secondary Actions: Collapse
+							87 text Page availability
+							88 text Page can be indexed
+						89 container
+							90 text URL will be indexed only if 
+							91 link Description: certain conditions, Value: support.google.com/webmasters/answer/9012289#will_i_be_indexed
+							92 text  are met
+						93 text Discovery
+						94 text Not checked in live tests
+						95 text Crawl
+						96 text Time
+						97 text Oct 21, 2026, 2:30:24 PM
+						98 text Crawled as
+						99 text Google Inspection Tool smartphone
+						100 text Crawl allowed?
+						101 text Yes
+						102 text Page fetch
+						103 text Successful
+						104 text Indexing allowed?
+						105 text Yes
+						106 text Indexing
+						107 text User-declared canonical
+						108 text None
+						109 text Google-selected canonical
+						110 button (collapsed) Description: null, Secondary Actions: Expand
+						111 text Only determined after indexing
+						112 link Description: Link to more extensive documentation, Value: support.google.com/webmasters/answer/9012289#url_can_be_on_google
+					79 text Enhancements & Experience
+					80 text URL has no enhancements
+		81 container reCAPTCHA
+			82 AXWebArea reCAPTCHA, URL: google.com/recaptcha/api2/anchor?ar=1&k=6LeKMsIjAAAAAGP5PskdMId0tLXc7dL3LiO07Avf&co=aHR0cHM6Ly9zZWFyY2guZ29vZ2xlLmNvbTo0NDM.&hl=en&v=NhfdZHzre16wrc2m6BxEdu7J&size=invisible&anchor-ms=20000&execute-ms=30000&cb=y71f52x69yl2
+				83 text protected by 
+				84 text reCAPTCHA
+
+The focused UI element is 86 button (expanded) Page availability Page can be indexed, Secondary Actions: Collapse

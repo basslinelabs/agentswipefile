@@ -1,0 +1,171 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-10-21T18:10:01.079Z",
+  "comp": ".impeccable/mocks/decision/studio-index.png",
+  "direction": null,
+  "breakpoint": "1536x1024",
+  "artifact": "scripts/build.py",
+  "phase": "plates",
+  "phases": {
+    "comps": {
+      "status": "skipped",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-10-21T18:10:01.079Z",
+          "text": "started with an approved comp; the comp round happened before this state (surface round or manual)"
+        }
+      ],
+      "gate": null,
+      "forced": null
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-10-21T18:10:01.079Z",
+      "closedAt": "2026-10-21T18:24:58.893Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "75 regions, 10 plates, 23 text regions measured",
+        "at": "2026-10-21T18:24:58.893Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "open",
+      "openedAt": "2026-10-21T18:24:58.893Z",
+      "closedAt": null,
+      "attempts": 2,
+      "notes": [
+        {
+          "at": "2026-10-21T18:36:47.030Z",
+          "text": "The selected direction is implemented with the original source screenshots and source-backed wording, as required by the user: \u201cBuild it out, keep all the resource details and agent skill.\u201d The automated plate gate was not satisfied and no pixel-reproduction pass is claimed. Final comp diff 0.6733, palette 0.9474. Full manually verified responsive implementation, semantic schema checks, and source preservation are recorded in docs/studio-index-release.md."
+        }
+      ],
+      "gate": {
+        "ok": false,
+        "reasons": [
+          "plate missing for preview-bassline: expected assets/plates/preview-bassline.png; produce it from /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable comp-spec --crop preview-bassline with /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable generate-image --ref <crop.png> --prompt-file <prompt.txt> --out <plate.png>",
+          "plate missing for preview-posts-design: expected assets/plates/preview-posts-design.png; produce it from /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable comp-spec --crop preview-posts-design with /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable generate-image --ref <crop.png> --prompt-file <prompt.txt> --out <plate.png>",
+          "plate missing for preview-foreplay: expected assets/plates/preview-foreplay.png; produce it from /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable comp-spec --crop preview-foreplay with /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable generate-image --ref <crop.png> --prompt-file <prompt.txt> --out <plate.png>",
+          "plate missing for preview-really-good-emails: expected assets/plates/preview-really-good-emails.png; produce it from /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable comp-spec --crop preview-really-good-emails with /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable generate-image --ref <crop.png> --prompt-file <prompt.txt> --out <plate.png>",
+          "plate missing for preview-mobbin: expected assets/plates/preview-mobbin.png; produce it from /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable comp-spec --crop preview-mobbin with /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable generate-image --ref <crop.png> --prompt-file <prompt.txt> --out <plate.png>",
+          "plate missing for preview-email-love: expected assets/plates/preview-email-love.png; produce it from /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable comp-spec --crop preview-email-love with /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable generate-image --ref <crop.png> --prompt-file <prompt.txt> --out <plate.png>",
+          "plate missing for preview-refero: expected assets/plates/preview-refero.png; produce it from /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable comp-spec --crop preview-refero with /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable generate-image --ref <crop.png> --prompt-file <prompt.txt> --out <plate.png>",
+          "plate missing for preview-deck-gallery: expected assets/plates/preview-deck-gallery.png; produce it from /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable comp-spec --crop preview-deck-gallery with /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable generate-image --ref <crop.png> --prompt-file <prompt.txt> --out <plate.png>",
+          "plate missing for preview-getdesign-ai: expected assets/plates/preview-getdesign-ai.png; produce it from /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable comp-spec --crop preview-getdesign-ai with /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable generate-image --ref <crop.png> --prompt-file <prompt.txt> --out <plate.png>",
+          "plate missing for inspector-preview: expected assets/plates/inspector-preview.png; produce it from /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable comp-spec --crop inspector-preview with /Users/ramonchanco/.agents/skills/impeccable/scripts/impeccable generate-image --ref <crop.png> --prompt-file <prompt.txt> --out <plate.png>"
+        ],
+        "summary": "0/10 plates",
+        "at": "2026-10-21T18:40:29.076Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "sections": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "motion": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "responsive": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "review": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": null,
+  "sessionId": "01a15d25-a13d-75a3-af6e-8266ee2f9d79",
+  "plates": {
+    "preview-bassline": {
+      "id": "preview-bassline",
+      "file": "assets/plates/preview-bassline.png",
+      "status": "missing"
+    },
+    "preview-posts-design": {
+      "id": "preview-posts-design",
+      "file": "assets/plates/preview-posts-design.png",
+      "status": "missing"
+    },
+    "preview-foreplay": {
+      "id": "preview-foreplay",
+      "file": "assets/plates/preview-foreplay.png",
+      "status": "missing"
+    },
+    "preview-really-good-emails": {
+      "id": "preview-really-good-emails",
+      "file": "assets/plates/preview-really-good-emails.png",
+      "status": "missing"
+    },
+    "preview-mobbin": {
+      "id": "preview-mobbin",
+      "file": "assets/plates/preview-mobbin.png",
+      "status": "missing"
+    },
+    "preview-email-love": {
+      "id": "preview-email-love",
+      "file": "assets/plates/preview-email-love.png",
+      "status": "missing"
+    },
+    "preview-refero": {
+      "id": "preview-refero",
+      "file": "assets/plates/preview-refero.png",
+      "status": "missing"
+    },
+    "preview-deck-gallery": {
+      "id": "preview-deck-gallery",
+      "file": "assets/plates/preview-deck-gallery.png",
+      "status": "missing"
+    },
+    "preview-getdesign-ai": {
+      "id": "preview-getdesign-ai",
+      "file": "assets/plates/preview-getdesign-ai.png",
+      "status": "missing"
+    },
+    "inspector-preview": {
+      "id": "inspector-preview",
+      "file": "assets/plates/inspector-preview.png",
+      "status": "missing"
+    }
+  },
+  "supersededBy": "Code-led implementation and manual review in .impeccable/review/finish-review.md",
+  "reproductionClaim": "No passing reproduction claim. The attempted image-reproduction workflow does not represent the final implementation path."
+}

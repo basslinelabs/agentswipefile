@@ -1,0 +1,22 @@
+[
+  {
+    "id": "6ad86842c25e4cf6133efc5a",
+    "site_id": "dda58790-b835-43e6-acff-dab89a38211a",
+    "form_id": null,
+    "organization_id": null,
+    "form_name": null,
+    "user_id": "693f4d3a7ffa03aaa6777df8",
+    "type": "email",
+    "event": "submission_created",
+    "data": {
+      "email": "ramon@usebassline.com",
+      "subject_template": "Agent Swipe File: new directory request"
+    },
+    "success": null,
+    "created_at": "2026-10-21T07:22:42.300Z",
+    "updated_at": "2026-10-21T07:22:42.300Z",
+    "actor": "form_submission",
+    "disabled": null,
+    "restricted": false
+  }
+]

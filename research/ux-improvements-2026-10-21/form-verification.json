@@ -1,0 +1,12 @@
+{
+  "submissionId": "6ad947bacb2871838e8d51eb",
+  "formName": "suggest-resource",
+  "createdAt": "2026-10-21T23:16:10.736Z",
+  "matchingQASubmissions": 1,
+  "productNameReceived": true,
+  "categoryReceived": true,
+  "integrationDetailsReceived": true,
+  "testOnlyNotAListing": true,
+  "privateNotificationHook": "submission_created email hook configured to requested private recipient for all forms",
+  "inboxDelivery": "not independently verified"
+}

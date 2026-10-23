@@ -1,0 +1,208 @@
+{
+  "catalogSource": "local file",
+  "usedTemporaryFallback": false,
+  "updatedAt": "2026-10-21",
+  "matches": [
+    {
+      "workflow": {
+        "primaryJob": "Browse creative references",
+        "included": "Study brand emails, campaign journeys, and email design references across ecommerce and other industries.",
+        "capabilities": {
+          "mcp": {
+            "status": "documented",
+            "checkedAt": "2026-10-21"
+          },
+          "api": {
+            "status": "documented",
+            "checkedAt": "2026-10-21"
+          },
+          "figmaPlugin": {
+            "status": "documented",
+            "checkedAt": "2026-10-21"
+          },
+          "browserExtension": {
+            "status": "not_established",
+            "checkedAt": "2026-10-21"
+          },
+          "markdown": {
+            "status": "not_established",
+            "checkedAt": "2026-10-21"
+          }
+        },
+        "integrations": [
+          {
+            "kind": "mcp",
+            "label": "MCP",
+            "url": "https://emaillove.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=email-love",
+            "sourceUrl": "https://emaillove.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=email-love",
+            "scope": "resource",
+            "status": "documented",
+            "connectionTested": false,
+            "checkedAt": "2026-10-21",
+            "evidenceSummary": "MCP is described on the linked vendor page.",
+            "requirements": "Check the vendor for account, plan, permissions and usage limits."
+          },
+          {
+            "kind": "api",
+            "label": "API",
+            "url": "https://emaillove.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=email-love",
+            "sourceUrl": "https://emaillove.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=email-love",
+            "scope": "resource",
+            "status": "documented",
+            "connectionTested": false,
+            "checkedAt": "2026-10-21",
+            "evidenceSummary": "API is described on the linked vendor page.",
+            "requirements": "Check the vendor for account, plan, permissions and usage limits."
+          },
+          {
+            "kind": "figmaPlugin",
+            "label": "Figma plugin",
+            "url": "https://emaillove.com/figma-plugin?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=email-love",
+            "sourceUrl": "https://emaillove.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=email-love",
+            "scope": "resource",
+            "status": "documented",
+            "connectionTested": false,
+            "checkedAt": "2026-10-21",
+            "evidenceSummary": "Figma plugin is described on the linked vendor page.",
+            "requirements": "Check the vendor for account, plan, permissions and usage limits."
+          }
+        ],
+        "platforms": [
+          {
+            "platform": "ChatGPT",
+            "status": "documented",
+            "scope": "resource",
+            "sourceUrl": "https://emaillove.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=email-love",
+            "connectionTested": false,
+            "checkedAt": "2026-10-21"
+          },
+          {
+            "platform": "Claude",
+            "status": "documented",
+            "scope": "resource",
+            "sourceUrl": "https://emaillove.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=email-love",
+            "connectionTested": false,
+            "checkedAt": "2026-10-21"
+          },
+          {
+            "platform": "Figma",
+            "status": "documented",
+            "scope": "resource",
+            "sourceUrl": "https://emaillove.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=email-love",
+            "connectionTested": false,
+            "checkedAt": "2026-10-21"
+          },
+          {
+            "platform": "HubSpot",
+            "status": "documented",
+            "scope": "vendor_product",
+            "sourceUrl": "https://emaillove.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=email-love",
+            "connectionTested": false,
+            "checkedAt": "2026-10-21"
+          },
+          {
+            "platform": "Klaviyo",
+            "status": "documented",
+            "scope": "vendor_product",
+            "sourceUrl": "https://emaillove.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=email-love",
+            "connectionTested": false,
+            "checkedAt": "2026-10-21"
+          }
+        ],
+        "pricing": {
+          "accessLabel": "See source",
+          "freeAccess": true,
+          "summary": "Browsing inspiration, the Email Love MCP and REST API are free with an account. The Figma plugin has a free tier; paid plugin plans and the Enterprise Builder are separate offers.",
+          "plans": [
+            {
+              "name": "Figma plugin Free",
+              "price": "$0",
+              "billing": "Free tier",
+              "included": [
+                "Five HTML exports per month",
+                "One AI Import per month",
+                "100+ prebuilt components and AI Copilot"
+              ],
+              "limits": "Export and AI Import limits apply."
+            },
+            {
+              "name": "Figma plugin Starter",
+              "price": "$19/user/month",
+              "billing": "Monthly, or $15.20/user/month billed yearly",
+              "included": [
+                "Ten HTML exports per month",
+                "One design system",
+                "Ten AI Imports per month"
+              ],
+              "limits": "Builder is a separately quoted Enterprise product."
+            }
+          ],
+          "sourceUrl": "https://emaillove.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=email-love",
+          "checkedAt": "2026-10-21",
+          "status": "reviewed",
+          "scope": "not_established",
+          "unknowns": [
+            "Taxes, regional currency and current checkout terms",
+            "Plan-specific integration quotas and permissions"
+          ]
+        },
+        "limitations": [
+          "Public vendor documentation reviewed; no authenticated integration test.",
+          "A screenshot is a preview of the source page, not proof of access to its private library.",
+          "Some documented integrations belong to the wider vendor product; they are not established as access to this reference gallery."
+        ],
+        "reviewedAt": "2026-10-21",
+        "screenshot": {
+          "url": "/images/email-love.webp",
+          "kind": "source-page preview",
+          "checkedAt": "2026-10-21"
+        }
+      },
+      "slug": "email-love",
+      "name": "Email Love",
+      "url": "https://emaillove.com/",
+      "outboundUrl": "https://emaillove.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=email-love",
+      "description": "Study brand emails, campaign journeys, and email design references across ecommerce and other industries.",
+      "categories": [
+        "emails"
+      ],
+      "kind": "Email research library",
+      "bestFor": [
+        "Email campaign research",
+        "Customer-journey references",
+        "Email design and structure"
+      ],
+      "editorialNote": "Useful for moving beyond one isolated campaign. Look at how the message fits into the customer's journey and what changes from email to email.",
+      "pricing": "See source",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://emaillove.com/",
+          "status": "Public page reviewed"
+        },
+        {
+          "label": "MCP",
+          "url": "https://emaillove.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=email-love",
+          "status": "Vendor documented; connection not tested"
+        },
+        {
+          "label": "API",
+          "url": "https://emaillove.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=email-love",
+          "status": "Vendor documented; connection not tested"
+        },
+        {
+          "label": "Figma plugin",
+          "url": "https://emaillove.com/figma-plugin?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=email-love",
+          "status": "Vendor documented; connection not tested"
+        }
+      ],
+      "agentPrompt": "I am making [asset and goal] for [brand, audience, and product]. Use Email Love (https://emaillove.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=email-love) as a reference source, within the access available to me. Focus on email campaign research, customer-journey references. Find three relevant references and return their original source URLs. For each, explain the opening message, structure, visual or narrative choices, and call to action. Say why it fits our task and identify anything you could not access. Then propose three original directions grounded in our brand voice and actual product facts. Use references to understand patterns; do not copy another brand's wording, claims, identity, or footage.",
+      "checkedAt": "2026-10-21",
+      "sourceStatus": "Public page reviewed",
+      "image": "/images/email-love.webp",
+      "featured": false,
+      "keywordScore": 11
+    }
+  ],
+  "note": "Keyword shortlist only. Check current official pricing and integration requirements before recommending."
+}

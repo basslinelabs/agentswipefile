@@ -1,0 +1,511 @@
+Browser tab: 15, Title: "PageSpeed Insights", URL: "https://pagespeed.web.dev/analysis/https-agentswipefile-com/885vv774zy?form_factor=mobile".
+0 AXWebArea PageSpeed Insights, URL: pagespeed.web.dev/analysis/https-agentswipefile-com/885vv774zy?form_factor=mobile
+	1 container yDmH0d
+		2 container kO001e
+			3 link Description: PageSpeed Insights logo PageSpeed Insights, Value: pagespeed.web.dev/
+			4 button Copy Link
+				5 image
+				6 text Copy Link
+			7 container
+				8 link Description: Docs, Value: developers.google.com/speed/docs/insights/v5/about
+		9 container
+			10 container
+				11 text This site uses cookies from Google to deliver its services and to analyze traffic.
+				12 container
+					13 link Description: Learn More., Value: policies.google.com/technologies/cookies
+				14 button Ok, Got it.
+					15 text Ok, Got it.
+				42 text Report from  Oct 21, 2026, 1:54:24 PM
+				43 text field (settable) Value: https://agentswipefile.com/, ID: c2
+				44 button Analyze
+					45 text Analyze
+				46 tab group
+					47 tab (selected, settable, boolean) Mobile, Value: 1, ID: mobile_tab
+					48 tab (selectable, settable, boolean) Desktop, Value: 0, ID: desktop_tab
+				49 container Mobile
+					50 text Discover what your real users are experiencing
+					51 button button
+					52 text No Data
+					53 text Diagnose performance issues
+					54 container
+						55 container
+							56 link Description: 76 Performance, Value: pagespeed.web.dev/#performance
+							57 link Description: 100 Accessibility, Value: pagespeed.web.dev/#accessibility
+							58 link Description: 100 Best Practices, Value: pagespeed.web.dev/#best-practices
+							59 link Description: 100 SEO, Value: pagespeed.web.dev/#seo
+							60 link Description: 3/3 Agentic Browsing, Value: pagespeed.web.dev/#agentic-browsing
+						61 container performance
+							62 image
+								63 text 76
+								64 text FCP
+								65 text +8
+								66 text LCP
+								67 text +4
+								68 text TBT
+								69 text +30
+								70 text CLS
+								71 text +25
+								72 text SI
+								73 text +9
+								74 text Performance
+							75 container
+								76 text Values are estimated and may vary. The 
+								77 link Description: performance score is calculated, Value: developer.chrome.com/docs/lighthouse/performance/performance-scoring/?utm_source=lighthouse&utm_medium=lr
+								78 text  directly from these metrics.
+								79 link Description: See calculator., Value: googlechrome.github.io/lighthouse/scorecalc/#FCP=2101&LCP=5743&TBT=0&CLS=0&SI=3141&TTI=5743&device=mobile&version=13.5.0
+							80 text 0–49 50–89 90–100
+							81 image Final Screenshot
+							82 container
+								83 checkbox (settable, integer) Description: Toggle the display of metric descriptions, Value: 0, ID: lh-metrics-toggle40
+								84 text METRICS Expand view
+								85 container first-contentful-paint
+									86 text First Contentful Paint
+									87 text 2.1 s
+								88 container largest-contentful-paint
+									89 text Largest Contentful Paint
+									90 text 5.7 s
+								91 container total-blocking-time
+									92 text Total Blocking Time
+									93 text 0 ms
+								94 container cumulative-layout-shift
+									95 text Cumulative Layout Shift
+									96 text 0.005
+								97 container speed-index
+									98 text Speed Index
+									99 text 3.1 s
+								100 content list
+									101 text Captured at Oct 21, 2026, 1:54 PM PDT
+									102 text Emulated Moto G Power with Lighthouse 13.5.0
+									103 text Single page session
+									104 text Initial page load
+									105 text Slow 4G throttling
+									106 text Using HeadlessChromium 153.0.8010.36 with lr
+								107 button View Treemap
+							108 container screenshot-thumbnails
+								109 image Screenshot
+								110 image Screenshot
+								111 image Screenshot
+								112 image Screenshot
+								113 image Screenshot
+								114 image Screenshot
+								115 image Screenshot
+								116 image Screenshot
+							117 text Show audits relevant to:
+							118 radio button (settable, integer) Description: All, Value: 1, ID: metric-All-55
+							119 radio button (settable, integer) Description: FCP, Value: 0, ID: metric-FCP-55
+							120 container First Contentful Paint
+								121 text FCP
+							122 radio button (settable, integer) Description: LCP, Value: 0, ID: metric-LCP-55
+							123 container Largest Contentful Paint
+								124 text LCP
+							125 radio button (settable, integer) Description: TBT, Value: 0, ID: metric-TBT-55
+							126 container Total Blocking Time
+								127 text TBT
+							128 radio button (settable, integer) Description: CLS, Value: 0, ID: metric-CLS-55
+							129 container Cumulative Layout Shift
+								130 text CLS
+							131 container
+								132 text INSIGHTS
+								286 container
+									287 button (expanded) Improve image delivery —Est savings of 625 KiB, Secondary Actions: Collapse
+										288 text Improve image delivery
+										289 text —
+										290 text Est savings of 625 KiB
+									291 text Reducing the download time of images can improve the perceived load time of the page and LCP. 
+									292 link Description: Learn more about optimizing image size, Value: developer.chrome.com/docs/performance/insights/image-delivery?utm_source=lighthouse&utm_medium=lr
+									293 text LCP
+									294 text FCP
+									295 text Unscored
+									296 table
+										297 row
+											298 cell
+												299 text URL
+											300 cell
+												301 text Resource Size
+											302 cell
+												303 text Est Savings
+										304 row
+											305 cell
+												306 text agentswipefile.com
+												307 text 1st Party
+											308 cell
+												309 text 795.5 KiB
+											310 cell
+												311 text 625.1 KiB
+										312 row
+											313 cell
+												314 container main#main > section#collection > section.archive-masthead > img
+													315 text Agent Swipe File. Good references. Better starting points.
+													316 text <img src="/images/brand-banner-transparent-v1.webp" alt="Agent Swipe File. Good references. Better starting points." width="1600" height="533" fetchpriority="high">
+											317 cell
+												318 container https://agentswipefile.com/images/brand-banner-transparent-v1.webp
+													319 link Description: /images/brand-banner-transparent-v1.webp, Value: agentswipefile.com/images/brand-banner-transparent-v1.webp
+													320 text (agentswipefile.com)
+											321 cell
+												322 text 369.3 KiB
+											323 cell
+												324 text 345.8 KiB
+										325 row
+											326 cell
+												327 text Increasing the image compression factor could improve this image's download size.
+											328 cell
+												329 text 230.5 KiB
+										330 row
+											331 cell
+												332 text This image file is larger than it needs to be (1600x533) for its displayed dimensions (658x219). Use responsive images to reduce the image download size.
+											333 cell
+												334 text 306.9 KiB
+										335 row
+											336 cell
+												337 container div.resource-grid > article.resource-card > a.card-preview > img
+													338 text Preview of Bassline
+													339 text <img class="" src="/images/bassline.webp" alt="Preview of Bassline" width="1200" height="800" loading="eager" decoding="async">
+											340 cell
+												341 container https://agentswipefile.com/images/bassline.webp
+													342 link Description: /images/bassline.webp, Value: agentswipefile.com/images/bassline.webp
+													343 text (agentswipefile.com)
+											344 cell
+												345 text 99.9 KiB
+											346 cell
+												347 text 65.4 KiB
+										348 row
+											349 cell
+												350 text This image file is larger than it needs to be (1113x675) for its displayed dimensions (679x382). Use responsive images to reduce the image download size.
+											351 cell
+												352 text 65.4 KiB
+										353 row
+											354 cell
+												355 container div.resource-grid > article.resource-card > a.card-preview > img
+													356 text Preview of Deck.gallery
+													357 text <img class="" src="/images/deck-gallery.webp" alt="Preview of Deck.gallery" width="1200" height="800" loading="lazy" decoding="async">
+											358 cell
+												359 container https://agentswipefile.com/images/deck-gallery.webp
+													360 link Description: /images/deck-gallery.webp, Value: agentswipefile.com/images/deck-gallery.webp
+													361 text (agentswipefile.com)
+											362 cell
+												363 text 62.0 KiB
+											364 cell
+												365 text 40.6 KiB
+										366 row
+											367 cell
+												368 text This image file is larger than it needs to be (1113x675) for its displayed dimensions (679x382). Use responsive images to reduce the image download size.
+											369 cell
+												370 text 40.6 KiB
+										371 row
+											372 cell
+												373 container div.resource-grid > article.resource-card > a.card-preview > img
+													374 text Preview of Email Love
+													375 text <img class="" src="/images/email-love.webp" alt="Preview of Email Love" width="1200" height="800" loading="eager" decoding="async">
+											376 cell
+												377 container https://agentswipefile.com/images/email-love.webp
+													378 link Description: /images/email-love.webp, Value: agentswipefile.com/images/email-love.webp
+													379 text (agentswipefile.com)
+											380 cell
+												381 text 61.1 KiB
+											382 cell
+												383 text 40.1 KiB
+										384 row
+											385 cell
+												386 text This image file is larger than it needs to be (1113x675) for its displayed dimensions (679x382). Use responsive images to reduce the image download size.
+											387 cell
+												388 text 40.1 KiB
+										389 row
+											390 cell
+												391 container div.resource-grid > article.resource-card > a.card-preview > img
+													392 text Preview of Really Good Emails
+													393 text <img class="" src="/images/really-good-emails.webp" alt="Preview of Really Good Emails" width="1200" height="800" loading="eager" decoding="async">
+											394 cell
+												395 container https://agentswipefile.com/images/really-good-emails.webp
+													396 link Description: /images/really-good-emails.webp, Value: agentswipefile.com/images/really-good-emails.webp
+													397 text (agentswipefile.com)
+											398 cell
+												399 text 57.7 KiB
+											400 cell
+												401 text 37.8 KiB
+										402 row
+											403 cell
+												404 text This image file is larger than it needs to be (1113x675) for its displayed dimensions (679x382). Use responsive images to reduce the image download size.
+											405 cell
+												406 text 37.8 KiB
+										407 row
+											408 cell
+												409 container div.resource-grid > article.resource-card > a.card-preview > img
+													410 text Preview of posts.design
+													411 text <img class="" src="/images/posts-design.webp" alt="Preview of posts.design" width="1200" height="800" loading="eager" decoding="async">
+											412 cell
+												413 container https://agentswipefile.com/images/posts-design.webp
+													414 link Description: /images/posts-design.webp, Value: agentswipefile.com/images/posts-design.webp
+													415 text (agentswipefile.com)
+											416 cell
+												417 text 54.6 KiB
+											418 cell
+												419 text 35.7 KiB
+										420 row
+											421 cell
+												422 text This image file is larger than it needs to be (1113x675) for its displayed dimensions (679x382). Use responsive images to reduce the image download size.
+											423 cell
+												424 text 35.7 KiB
+										425 row
+											426 cell
+												427 container div.resource-grid > article.resource-card > a.card-preview > img
+													428 text Preview of Foreplay
+													429 text <img class="" src="/images/foreplay.webp" alt="Preview of Foreplay" width="1200" height="800" loading="eager" decoding="async">
+											430 cell
+												431 container https://agentswipefile.com/images/foreplay.webp
+													432 link Description: /images/foreplay.webp, Value: agentswipefile.com/images/foreplay.webp
+													433 text (agentswipefile.com)
+											434 cell
+												435 text 41.6 KiB
+											436 cell
+												437 text 27.2 KiB
+										438 row
+											439 cell
+												440 text This image file is larger than it needs to be (1113x675) for its displayed dimensions (679x382). Use responsive images to reduce the image download size.
+											441 cell
+												442 text 27.2 KiB
+										443 row
+											444 cell
+												445 container div.resource-grid > article.resource-card > a.card-preview > img
+													446 text Preview of Refero
+													447 text <img class="" src="/images/refero.webp" alt="Preview of Refero" width="1200" height="800" loading="lazy" decoding="async">
+											448 cell
+												449 container https://agentswipefile.com/images/refero.webp
+													450 link Description: /images/refero.webp, Value: agentswipefile.com/images/refero.webp
+													451 text (agentswipefile.com)
+											452 cell
+												453 text 29.5 KiB
+											454 cell
+												455 text 19.3 KiB
+										456 row
+											457 cell
+												458 text This image file is larger than it needs to be (1113x675) for its displayed dimensions (679x382). Use responsive images to reduce the image download size.
+											459 cell
+												460 text 19.3 KiB
+										461 row
+											462 cell
+												463 container div.resource-grid > article.resource-card > a.card-preview > img
+													464 text Preview of Mobbin
+													465 text <img class="" src="/images/mobbin.webp" alt="Preview of Mobbin" width="1200" height="800" loading="eager" decoding="async">
+											466 cell
+												467 container https://agentswipefile.com/images/mobbin.webp
+													468 link Description: /images/mobbin.webp, Value: agentswipefile.com/images/mobbin.webp
+													469 text (agentswipefile.com)
+											470 cell
+												471 text 19.9 KiB
+											472 cell
+												473 text 13.0 KiB
+										474 row
+											475 cell
+												476 text This image file is larger than it needs to be (1113x675) for its displayed dimensions (679x382). Use responsive images to reduce the image download size.
+											477 cell
+												478 text 13.0 KiB
+								137 button (collapsed) Use efficient cache lifetimes —Est savings of 341 KiB, Secondary Actions: Expand
+									138 text Use efficient cache lifetimes
+									139 text —
+									140 text Est savings of 341 KiB
+								141 button (collapsed) Render-blocking requests —Est savings of 1,560 ms, Secondary Actions: Expand
+									142 text Render-blocking requests
+									143 text —
+									144 text Est savings of 1,560 ms
+								145 button (collapsed) Forced reflow, Secondary Actions: Expand
+									146 text Forced reflow
+								147 button (collapsed) LCP request discovery, Secondary Actions: Expand
+									148 text LCP request discovery
+								149 button (collapsed) Network dependency tree, Secondary Actions: Expand
+									150 text Network dependency tree
+								151 button (collapsed) Layout shift culprits, Secondary Actions: Expand
+									152 text Layout shift culprits
+								153 button (collapsed) Optimize DOM size, Secondary Actions: Expand
+									154 text Optimize DOM size
+								479 container
+									480 button (expanded) LCP breakdown, Secondary Actions: Collapse
+										481 text LCP breakdown
+									482 text Each 
+									483 link Description: subpart has specific improvement strategies, Value: developer.chrome.com/docs/performance/insights/lcp-breakdown?utm_source=lighthouse&utm_medium=lr
+									484 text . Ideally, most of the LCP time should be spent on loading the resources, not within delays.
+									485 text LCP
+									486 text Unscored
+									487 table
+										488 row
+											489 cell
+												490 text Subpart
+											491 cell
+												492 text Duration
+										493 row
+											494 cell
+												495 text Time to first byte
+											496 cell
+												497 text 10 ms
+										498 row
+											499 cell
+												500 text Resource load delay
+											501 cell
+												502 text 90 ms
+										503 row
+											504 cell
+												505 text Resource load duration
+											506 cell
+												507 text 90 ms
+										508 row
+											509 cell
+												510 text Element render delay
+											511 cell
+												512 text 1,080 ms
+									513 container div.resource-grid > article.resource-card > a.card-preview > img
+										514 text Preview of Bassline
+										515 text <img class="" src="/images/bassline.webp" alt="Preview of Bassline" width="1200" height="800" loading="eager" decoding="async">
+								157 text These insights are also available in the Chrome DevTools Performance Panel - 
+								158 link Description: record a trace, Value: developer.chrome.com/docs/devtools/performance/reference?utm_source=lighthouse&utm_medium=lr
+								159 text  to view more detailed information.
+							160 container
+								161 text DIAGNOSTICS
+								162 button (collapsed) Avoid long main-thread tasks —1 long task found, Secondary Actions: Expand
+									163 text Avoid long main-thread tasks
+									164 text —
+									165 text 1 long task found
+								166 text More information about the performance of your application. These numbers don't 
+								167 link Description: directly affect, Value: developer.chrome.com/docs/lighthouse/performance/performance-scoring/?utm_source=lighthouse&utm_medium=lr
+								168 text  the Performance score.
+							169 button (collapsed) PASSED AUDITS (17) Show, Secondary Actions: Expand
+								170 container
+									171 text PASSED AUDITS (17)
+								172 text Show
+						173 container accessibility
+							174 heading 100 Accessibility, Value: 2
+								175 container
+									176 image
+									177 text 100 Accessibility
+							178 container
+								179 text These checks highlight opportunities to 
+								180 link Description: improve the accessibility of your web app, Value: developer.chrome.com/docs/lighthouse/accessibility/?utm_source=lighthouse&utm_medium=lr
+								181 text . Automatic detection can only detect a subset of issues and does not guarantee the accessibility of your web app, so 
+								182 link Description: manual testing, Value: web.dev/articles/how-to-review?utm_source=lighthouse&utm_medium=lr
+								183 text  is also encouraged.
+							184 container
+								185 button (expanded) ADDITIONAL ITEMS TO MANUALLY CHECK (10) Hide, Secondary Actions: Collapse
+									186 container
+										187 text ADDITIONAL ITEMS TO MANUALLY CHECK (10)
+									188 text Hide
+								189 button (collapsed) Interactive controls are keyboard focusable, Secondary Actions: Expand
+									190 text Interactive controls are keyboard focusable
+								191 button (collapsed) Interactive elements indicate their purpose and state, Secondary Actions: Expand
+									192 text Interactive elements indicate their purpose and state
+								193 button (collapsed) The page has a logical tab order, Secondary Actions: Expand
+									194 text The page has a logical tab order
+								195 button (collapsed) Visual order on the page follows DOM order, Secondary Actions: Expand
+									196 text Visual order on the page follows DOM order
+								197 button (collapsed) User focus is not accidentally trapped in a region, Secondary Actions: Expand
+									198 text User focus is not accidentally trapped in a region
+								199 button (collapsed) The user's focus is directed to new content added to the page, Secondary Actions: Expand
+									200 text The user's focus is directed to new content added to the page
+								201 button (collapsed) HTML5 landmark elements are used to improve navigation, Secondary Actions: Expand
+									202 text HTML5 landmark elements are used to improve navigation
+								203 button (collapsed) Offscreen content is hidden from assistive technology, Secondary Actions: Expand
+									204 text Offscreen content is hidden from assistive technology
+								205 button (collapsed) Custom controls have associated labels, Secondary Actions: Expand
+									206 text Custom controls have associated labels
+								207 button (collapsed) Custom controls have ARIA roles, Secondary Actions: Expand
+									208 text Custom controls have ARIA roles
+								209 text These items address areas which an automated testing tool cannot cover. Learn more in our guide on 
+								210 link Description: conducting an accessibility review, Value: web.dev/articles/how-to-review?utm_source=lighthouse&utm_medium=lr
+								211 text .
+							212 button (collapsed) PASSED AUDITS (26) Show, Secondary Actions: Expand
+								213 container
+									214 text PASSED AUDITS (26)
+								215 text Show
+							216 button (collapsed) NOT APPLICABLE (37) Show, Secondary Actions: Expand
+								217 container
+									218 text NOT APPLICABLE (37)
+								219 text Show
+						220 container best-practices
+							221 heading 100 Best Practices, Value: 2
+								222 container
+									223 image
+									224 text 100 Best Practices
+							225 container
+								226 text TRUST AND SAFETY
+								227 button (collapsed) Ensure CSP is effective against XSS attacks, Secondary Actions: Expand
+									228 text Ensure CSP is effective against XSS attacks
+								229 button (collapsed) Use a strong HSTS policy, Secondary Actions: Expand
+									230 text Use a strong HSTS policy
+								231 button (collapsed) Ensure proper origin isolation with COOP, Secondary Actions: Expand
+									232 text Ensure proper origin isolation with COOP
+								233 button (collapsed) Mitigate DOM-based XSS with Trusted Types, Secondary Actions: Expand
+									234 text Mitigate DOM-based XSS with Trusted Types
+							235 container
+								236 text BROWSER COMPATIBILITY
+								237 button (collapsed) Baseline Features, Secondary Actions: Expand
+									238 text Baseline Features
+							239 button (collapsed) PASSED AUDITS (13) Show, Secondary Actions: Expand
+								240 container
+									241 text PASSED AUDITS (13)
+								242 text Show
+							243 button (collapsed) NOT APPLICABLE (3) Show, Secondary Actions: Expand
+								244 container
+									245 text NOT APPLICABLE (3)
+								246 text Show
+						247 container seo
+							248 heading 100 SEO, Value: 2
+								249 container
+									250 image
+									251 text 100 SEO
+							252 container
+								253 text These checks ensure that your page is following basic search engine optimization advice. There are many additional factors Lighthouse does not score here that may affect your search ranking, including performance on 
+								254 link Description: Core Web Vitals, Value: web.dev/explore/vitals?utm_source=lighthouse&utm_medium=lr
+								255 text . 
+								256 link Description: Learn more about Google Search Essentials, Value: support.google.com/webmasters/answer/35769
+								257 text .
+							258 container
+								259 button (expanded) ADDITIONAL ITEMS TO MANUALLY CHECK (1) Hide, Secondary Actions: Collapse
+									260 container
+										261 text ADDITIONAL ITEMS TO MANUALLY CHECK (1)
+									262 text Hide
+								263 button (collapsed) Structured data is valid, Secondary Actions: Expand
+									264 text Structured data is valid
+								265 text Run these additional validators on your site to check additional SEO best practices.
+							266 button (collapsed) PASSED AUDITS (10) Show, Secondary Actions: Expand
+								267 container
+									268 text PASSED AUDITS (10)
+								269 text Show
+						270 container agentic-browsing
+							271 heading 3/3 Agentic Browsing, Value: 2
+								272 container
+									273 text 3/3 Agentic Browsing
+							274 container
+								275 text These checks ensure high-quality, 
+								276 link Description: browsable websites for AI agents, Value: goo.gle/lighthouse-agentic-web
+								277 text  and validate the correctness of WebMCP integrations. This category is still under development and subject to change.
+							278 button (collapsed) PASSED AUDITS (3) Show, Secondary Actions: Expand
+								279 container
+									280 text PASSED AUDITS (3)
+								281 text Show
+							282 button (collapsed) NOT APPLICABLE (4) Show, Secondary Actions: Expand
+								283 container
+									284 text NOT APPLICABLE (4)
+								285 text Show
+		18 container ZCHFDb
+			19 text More on PageSpeed Insights
+			20 link Description: What's new, Value: developers.google.com/speed/docs/insights/release_notes
+			21 link Description: Documentation, Value: developers.google.com/speed/docs/insights/v5/about
+			22 link Description: Learn about Web Performance, Value: developers.google.com/speed
+			23 link Description: Ask questions on Stack Overflow, Value: stackoverflow.com/questions/tagged/pagespeed-insights
+			24 link Description: Mailing list, Value: groups.google.com/g/pagespeed-insights-discuss
+			25 text Related Content
+			26 link Description: Updates, Value: developer.chrome.com/blog
+			27 link Description: Web Fundamentals, Value: developers.google.com/focus/web-development
+			28 link Description: Case Studies, Value: web.dev/case-studies
+			29 link Description: Podcasts, Value: web.dev/shows
+			30 text Connect
+			31 link Description: Twitter, Value: twitter.com/ChromiumDev
+			32 link Description: Youtube, Value: youtube.com/user/ChromeDevelopers
+			33 link Description: Google Developers Logo, Value: developers.google.com/
+			34 link Description: Chrome, Value: developer.chrome.com/
+			35 link Description: Firebase, Value: firebase.google.com/
+			36 link Description: All products, Value: developers.google.com/products/
+			37 link Description: Terms and Privacy Policy, Value: policies.google.com/
+			38 container
+				39 text For details, see the 
+				40 link Description: Google Developers Site Policies, Value: developers.google.com/terms/site-policies
+				41 text .
+
+The focused UI element is 480 button (expanded) LCP breakdown, Secondary Actions: Collapse

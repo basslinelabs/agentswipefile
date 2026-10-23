@@ -1,0 +1,17 @@
+{
+  "disposition": "ship",
+  "reviewMode": "inline",
+  "implementationPath": "code-led selected direction",
+  "domain": "https://agentswipefile.com",
+  "deploy": "6ad907fad4b5106ac1b9ffc5",
+  "automaticPixelReproduction": "not claimed; superseded experiment retained in build/state.json",
+  "evidence": [
+    "docs/studio-index-release.md",
+    "research/studio-live-verification.json",
+    "research/agentswipefile-studio-live.png",
+    ".impeccable/review/finish-review.md",
+    "DESIGN.md",
+    ".impeccable/design.json"
+  ],
+  "googleResult": "https://search.google.com/test/rich-results/result?id=lsD1aDDOqNeiGr7slND-jg"
+}

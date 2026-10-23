@@ -1,0 +1,582 @@
+{
+  "url": "https://github.com/pricing",
+  "kind": "pricing",
+  "text": "GitHub \u00b7 Plans & pricing for every developer and team \u00b7 GitHub\nSkip to content\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nTry GitHub, the complete developer platform\nWe get it, there's a lot you can do with GitHub.\n    That\u2019s why we've packed all of it into a single risk-free trial that includes GitHub Enterprise, Copilot,\n    and Advanced Security.\nStart free for 30 days\nFree\nThe basics for individuals\nand organizations\n$\n0\nUSD\nper month\n$\n0\nUSD\nper month\nforever\nJoin for free\nUnlimited public/private repositories\nHost open source projects in public GitHub repositories, accessible via web or command line. Public repositories are accessible to anyone at GitHub.com.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nDependabot security and version updates\nKeep projects secure by automatically opening pull requests to update vulnerable dependencies and keep them up to date.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\n2,000 CI/CD minutes/month\nFree for public repositories\nUse execution minutes with GitHub Actions to automate your software development workflows. Write tasks and combine them to build, test, and deploy any code project on GitHub.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\n500MB of Packages storage\nFree for public repositories\nHost your own software packages or use them as dependencies in other projects. Both private and public hosting available.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nIssues & Projects\nGive your developers flexible features for project management that adapts to any team, project, and workflow \u2014 all alongside your code.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nCommunity support\nGet help with most of your GitHub questions and issues in our Community Forum.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nFeatured add-ons\nGitHub Codespaces Access\nWith\nGitHub Codespaces\n, get an instant dev environment in the cloud, so you can code anywhere on any device.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nShow features\nMost popular\nTeam\nAdvanced collaboration for\nindividuals and organizations\n$\n4\nUSD\nper user/month\n$\n4\nUSD\nper user/month\nfor the first 12 months\n*\nContinue with Team\nEverything included in Free, plus...\nAccess to GitHub Codespaces\nBlazing fast cloud developer environments with flexible compute and pre-configured containers, developers can code, collaborate, and debug from any browser. Pay only for what you use with compute fees starting at $0.18/hr and storage fees at $0.07/GB per month.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nRepository rules\nEnforce restrictions on how code branches and tags are merged across your organization, including requiring reviews by selected collaborators, or allowing only specific contributors to work on a particular branch.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nMultiple reviewers in pull requests\nAssign multiple users or a team to review a pull request.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nDraft pull requests\nEasily discuss and collaborate on pull requests before submitting to formal review.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nCode owners\nAutomatically request reviews\u2014or require approval\u2014by selected contributors when changes are made to sections of code that they own.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nRequired reviewers\nEnsure that pull requests have a specific number of approving reviews before collaborators can make changes to a protected branch.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPages and Wikis\nHost documentation and simple websites for your project in a wiki format that contributors can easily edit either on the web or command line.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nEnvironment deployment branches and secrets\nA job cannot access secrets that are defined in an environment unless it is running on the specified branch.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\n3,000 CI/CD minutes/month\nFree for public repositories\nUse execution minutes with GitHub Actions to automate your software development workflows. Write tasks and combine them to build, test, and deploy any code project on GitHub.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\n2GB of Packages storage\nFree for public repositories\nHost your own software packages or use them as dependencies in other projects. Both private and public hosting available.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nWeb-based support\nGitHub Support can help you troubleshoot issues you run into while using GitHub.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nFeatured add-ons\nGitHub Secret Protection\nEnsure your secrets stay secure. Mitigate risk associated with exposed secrets in your repositories, while preventing new leaks before they happen with push protection.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nGitHub Code Security\nFind and fix vulnerabilities in your code before they reach production. Prioritize your Dependabot alerts with automated triage rules.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nShow features\nRecommended\nEnterprise\nSecurity, compliance,\nand flexible deployment\nStarting at\n$\n21\nUSD\nper user/month\n$\n21\nUSD\nper user/month\nfor the first 12 months\n*\nStart a free trial\nContact Sales\nEverything included in Team, plus...\nData residency\nGitHub Enterprise Cloud offers a multi-tenant enterprise SaaS solution on Microsoft Azure, allowing you to choose a regional cloud deployment for data residency, so your in-scope data is stored at rest in a designated location.\nStart a free 30 day trial\ntoday or\ncontact our sales team\nfor more information.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nEnterprise Managed Users\nOwn and control the user accounts of your enterprise members through your identity provider (IdP).\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nUser provisioning through SCIM\nAutomatically invite members to join your organization when you grant access on your IdP. If you remove a member's access to your GitHub organization on your SAML IdP, the member will be automatically removed from the GitHub organization.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nEnterprise Account to centrally manage multiple organizations\nGitHub Enterprise Cloud includes the option to create an enterprise account, which enables collaboration between multiple organizations, gives administrators a single point of visibility and management and brings license cost savings for identical users in multiple organizations.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nEnvironment protection rules\nWhen a workflow job references an environment, the job won't start until all of the environment's protection rules pass.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nRepository rules\nEnforce branch and tag protections, as well as push rules across your enterprise. Rule insights allow you to assess impact of rules before and during enforcement.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nAudit Log API\nAs a GitHub Enterprise Cloud organization administrator, you can now access log events using our GraphQL API and monitor the activity in your organization.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nSOC1, SOC2, type 2 reports annually\nGitHub offers AICPA System and Organization Controls (SOC) 1 Type 2 and SOC 2 Type 2 reports with IAASB International Standards on Assurance Engagements, ISAE 3000, and ISAE 3402.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nFedRAMP Tailored Authority to Operate (ATO)\nGovernment users can host projects on GitHub Enterprise Cloud with the confidence that our platform meets the low impact software-as-a-service (SaaS) baseline of security standards set by our U.S. federal government partners.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nSAML single sign-on\nUse an identity provider to manage the identities of GitHub users and applications.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nAdvanced auditing\nQuickly review the actions performed by members of your organization. Keep copies of audit log data to ensure secure IP and maintain compliance for your organization.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nGitHub Connect\nShare features and workflows between your GitHub Enterprise Server instance and GitHub Enterprise Cloud.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\n50,000 CI/CD minutes/month\nFree for public repositories\nUse execution minutes with GitHub Actions to automate your software development workflows. Write tasks and combine them to build, test, and deploy any code project on GitHub.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\n50GB of Packages storage\nFree for public repositories\nHost your own software packages or use them as dependencies in other projects. Both private and public hosting available.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nExclusive add-on\nPremium support\nWith Premium, get a 30-minute SLA on Urgent tickets and 24/7 web and phone support via callback request. With Premium Plus, get everything in Premium, assigned Customer Reliability Engineer and more.\nLearn more about Premium\u00a0Support\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nShow features\nAdditional add-ons\nGitHub Copilot\nGet started for free with up to 2,000 completions per month.\nCompare plans\nPremium support\nGet expert help for Enterprise Cloud and Enterprise\u2014any hour your team needs it.\nLearn more\nGitHub Advanced Security\nGain peace of mind with our security, privacy, and responsible AI policies.\nLearn more\nGitHub Codespaces\nStarting at $0.18 per hour of compute and $0.07 per GB of storage.\nLearn more\nPreview\nGitHub sandbox (public preview)\nRun Copilot agent workflows in isolated, resumable cloud environments.\nSee pricing details\nGit Large File Storage\n$5 per month for 50 GB bandwidth and 50 GB of storage.\nLearn more\nCreate a custom estimate with the\npricing calculator\n.\nCompare all features\n\u201c\nGitHub is the world\u2019s mono repository, so sharing our open source there is natural.\u201d\n\u2014 Martin Andersen, VP of Engineering, Trustpilot\nRead the case study\n\u201c\nGitHub Advanced Security is there for every pull request and excels compared to other static analysis tools we have used.\u201d\n\u2014 Dimosthenis Kaponis, CTO, Netdata\nRead the case study\n\u201c\nGitHub keeps us up to speed with the industry\u2019s best tools. We want new hires to know GitHub is in our toolchain\u2014it makes them excited to join us.\u201d\n\u2014 Spencer Kaiser, Principal Architect of Emerging Tech, American Airlines\nRead the case study\n\u201c\nThis collaborative way of building software is unstoppable. It isn\u2019t going away\u2014and GitHub has its place in that. We can make the whole company rethink how they build software.\u201d\n\u2014 Ingo Sauerzapf, SAP Cloud Development Tools Manager\nRead the case study\n\u201c\nPeople know what a pull request is because it\u2019s how they contribute to open source projects. We have many developers who are well-versed with GitHub, either for personal development or previous roles. With GitHub Enterprise, no one has to relearn the wheel.\u201d\n\u2014 Laurent Ploix, Product Manager, Spotify\nRead the case study\n\u201c\nI have seen some truly revolutionary actions happen in communities on GitHub. People are collaborating on code but they\u2019re also having foundational conversations on best practices and how software, as a whole, is built. More and more, GitHub is an internet archive. It\u2019s a deeply social and critical piece of our infrastructure.\u201d\n\u2014 Michael Glukhovsky, Developer, Stripe\nRead the case study\n\u201c\nWhen we started talking about code reuse, we felt like we already had the perfect platform in place: GitHub.\u201d\n\u2014 Timothy Carmean, Software Processes and Tools Supervisor, Ford\nRead the case study\n\u201c\nUsing GitHub Enterprise Cloud removes the burden of managing infrastructure, and we don\u2019t need to worry about the availability of our versioning code, source code and versioning tools. It lets us focus on what\u2019s important for our business, and that\u2019s our customers.\u201d\n\u2014 Victor Gomes, Infosec Tech Manager, Nubank\nRead the case study\nCompare features\nFeatures on\nteam\nSwitch plans\nSelect a plan to review its features\nFree\nTeam\nEnterprise\nFeatures\nFree\nTeam\nEnterprise\nPricing\n$\n0\nUSD\nper month\n$\n0\nUSD\nper month\n          forever\n$\n4\nUSD\nper user/month\n$\n4\nUSD\nper user/month\nfor the first 12 months\n*\n$\n21\nUSD\nper user/month\n$\n21\nUSD\nper user/month\nfor the first 12 months\n*\nHow to get started\nJoin for free\nContinue with Team\nStart a free trial\nContact Sales\nCode management\nPublic repositories\nUnlimited\nUnlimited\nUnlimited\nHost open source projects in public GitHub repositories, accessible via web or command line. Public repositories are accessible to anyone at GitHub.com.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nUnlimited\nUnlimited\nUnlimited\nPrivate repositories\nUnlimited\nUnlimited\nUnlimited\nHost code in private GitHub repositories, accessible via appliance, web, and command line. Private repositories are only accessible to you and people you share them with.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nUnlimited\nUnlimited\nUnlimited\nCode workflow\nGitHub Codespaces\n$0 spend limit\nWith policies and controls\nAbility to increase spend limit\nAbility to increase spend limit\nSpin up fully configured dev environments in the cloud with the power of your favorite editor. A \"core hour\" denotes compute usage. On a 2-core machine, you would get 60 hours free. On a 4-core machine, you would get 30 hours free, etc. Free hours are assigned to personal accounts, rather than free organizations.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\n$0 spend limit\nWith policies and controls\nAbility to increase spend limit\nAbility to increase spend limit\nGitHub Actions\n2,000 minutes/month\nFree for public repositories\n3,000 minutes/month\nFree for public repositories\n50,000 minutes/month\nFree for public repositories\nUse execution minutes with GitHub Actions to automate your software development workflows. Write tasks and combine them to build, test, and deploy any code project on GitHub. Minutes are free for public repositories.\nLearn more about billing\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\n2,000 minutes/month\nFree for public repositories\n3,000 minutes/month\nFree for public repositories\n50,000 minutes/month\nFree for public repositories\nGitHub Packages\n500 MB\nFree for public repositories\n2GB\nFree for public repositories\n50GB\nFree for public repositories\nHost your own software packages or use them as dependencies in other projects. Both private and public hosting available. Packages are free for public repositories.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\n500 MB\nFree for public repositories\n2GB\nFree for public repositories\n50GB\nFree for public repositories\nGitHub sandbox (public preview)\nUsage-based\nUsage-based\nUsage-based\nRun agent-generated code safely in isolated, stateful cloud environments with snapshot and resume.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nUsage-based\nUsage-based\nUsage-based\nCode reviews\nReview new code, see visual code changes, and confidently merge code changes with automated status checks.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPull requests\nAllow contributors to easily notify you of changes they've pushed to a repository \u2013 with access limited to the contributors you specify. Easily merge changes you accept.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nRepository rules\nPublic repositories\nEnforce restrictions on how code branches are merged, including requiring reviews by selected collaborators, or allowing only specific contributors to work on a particular branch.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nCode owners\nPublic repositories\nAutomatically request reviews \u2013 or require approval \u2013 by selected contributors when changes are made to sections of code that they own.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nDraft pull requests\nPublic repositories\nEasily discuss and collaborate on pull requests before submitting to formal review.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nMultiple pull request assignees\nPublic repositories\nAssign more than one person to a pull request.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nRepository insights\nPublic repositories\nSee data about activity and contributions within your repositories, including trends. You can use this data to improve collaboration and make development faster and more effective.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nScheduled reminders\nPublic repositories\nSend scheduled messages to you or your team listing open pull requests.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nAutomatic code review assignment\nPublic repositories\nAutomatically assign code reviews to members of your team based on one of two algorithms.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nEnvironment protection rules\nPublic repositories\nPublic repositories\nWhen a workflow job references an environment, the job won't start until all of the environment's protection rules pass.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nPublic repositories\nEnvironment deployment branches and secrets\nPublic repositories\nA job cannot access secrets that are defined in an environment unless it is running on the specified branch.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nCollaboration\nCollaborators for public repositories\nUnlimited\nUnlimited\nUnlimited\nInvite any GitHub member, or all GitHub members, to work with you on code in a public repository you control \u2013 including making changes and opening issues.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nUnlimited\nUnlimited\nUnlimited\nCollaborators for private repositories\nUnlimited\n$\n4\nper user/month\n$\n21\nper user/month\nInvite any GitHub member, or all GitHub members, to work with you on code in a private repository you control \u2013 including making changes and opening issues.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nUnlimited\n$\n4\nper user/month\n$\n21\nper user/month\nIssues\nTrack bugs, enhancements, and other requests, prioritize work, and communicate with stakeholders as changes are proposed and merged.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nProjects\nVisualize and manage issues and pull requests across tables, boards, and roadmaps with custom fields and views that you can arrange to suit your workflow.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nMilestones\nTrack progress on groups of issues or pull requests in a repository, and map groups to overall project goals.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nOrganization and team management\nManage access to projects on a team-by-team, or individual user, basis.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPages and wikis\nPublic repositories\nHost documentation and simple websites for your project in a wiki format that contributors can easily edit either on the web or command line.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nMultiple issue assignees\nPublic repositories\nAssign more than one person to an issue.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nGitHub Secret Protection\nPush protection\nPublic repositories\nPrevent secret exposures by proactively blocking secrets before they reach your code.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nSecret scanning\nPublic repositories\nDetect and manage exposed secrets across git history, pull requests, issues, and wikis.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nProvider patterns\nPublic repositories\nGitHub collaborates with AWS, Azure, and Google Cloud to detect secrets with high accuracy. This minimizes false positives, letting you focus on what matters.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nProvider notification\nPublic repositories\nPublic repositories\nPublic repositories\nProviders get real-time alerts when their tokens appear in public code, enabling them to notify, quarantine, or revoke secrets.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nPublic repositories\nPublic repositories\nValidity checks\nPrioritize active secrets with validity checks for provider patterns.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nAI detection for alerts\nUse AI to detect unstructured secrets, like passwords, in existing code.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nAI detection for push protection\nUsage-based\nUsage-based\nUse AI to detect unstructured secrets, like passwords, and block pushes that contain them.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nUsage-based\nUsage-based\nGeneric patterns\nDetect tokens from unknown providers, including HTTP authentication headers, connection strings, and private keys.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nCustom patterns\nCreate your own patterns and find organization-specific secrets.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPush protection bypass controls\nManage who can bypass push protection and when.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nInsights in security overview\nUnderstand how risk is distributed across your organization with security metrics and insight dashboards.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nScan history API\nReview how and when GitHub scans your repositories for secrets.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nCode Security\nCopilot Autofix\nPublic repositories\nPowered by GitHub Copilot, generate automatic fixes for 90% of alert types in JavaScript, Typescript, Java, and Python.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nThird party extensibility for code scanning alerts\nPublic repositories\nCentralize your findings across all your scanning tools via SARIF upload to GitHub.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nContextual vulnerability intelligence and advice\nPublic repositories\nQuickly remediate with context provided by Copilot Autofix.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nCodeQL\nPublic repositories\nUncover vulnerabilities in your code with our industry-leading semantic code analysis.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nSecurity campaigns\nReduce security debt and burn down your security backlog with security campaigns.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nDependency graph\nGet a clear view of your project\u2019s dependencies with a summary of manifest, lock files, and submitted dependencies via the API.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nDependency review action\nCatch insecure dependencies before adding them and get insights on licenses, dependents, and age.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nDependabot custom auto-triage rules\nDefine alert-centric policies to control how Dependabot handles alerts and pull requests.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nDependabot security updates with grouped updates\nAutomated pull requests that batch dependency updates for known vulnerabilities.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nDependabot version updates\nAutomated pull requests that keep your dependencies up to date.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nInsights in security overview\nGet a clear view of risk distribution with security metrics and dashboards.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPlatform security and compliance\nRepository rules\nPublic repositories\nEnforce consistent code standards, security, and compliance across branches and tags.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nSBOMs\nExport a software bill of materials (SBOM) for your repository.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nArtifact attestations\nPublic repositories\nPublic repositories\nEnsure unfalsifiable provenance and integrity for your software.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPublic repositories\nPublic repositories\nGitHub Security Advisories\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nRole-based access control\nDefine users' level of access to your code, data and settings.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nRequired 2FA\nUse an extra layer of security with two factor authentication (2FA) when logging into GitHub.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nAudit log\nQuickly review the actions performed by members of your organization.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nAudit log API\nKeep copies of audit log data to ensure secure IP and maintain compliance for your organization.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nGitHub Connect\nShare features and workflows between your GitHub Enterprise Server instance and GitHub Enterprise Cloud.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nSAML single sign-on (SSO)\nUse an identity provider to manage the identities of GitHub users and applications.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nLDAP\nAccess GitHub Enterprise Server using your existing accounts and centrally manage repository access.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nIP allow list\nEnterprise Cloud\nLimit access to known allowed IP addresses.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nEnterprise Cloud\nMarketplace and integrations\nGitHub Apps\nUnlimited\nUnlimited\nUnlimited\nInstall apps that integrate directly with GitHub's API to improve development workflows \u2013 or build your own for private use or publication in the GitHub Marketplace.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nUnlimited\nUnlimited\nUnlimited\nStatus checks\nDefine tests that GitHub automatically runs against code being committed to your repository, and get details about failures and what is causing them.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPre-receive hooks\nEnterprise Server\nCreate requirements for automatically accepting or rejecting a push based on the contents of the push.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nEnterprise Server\nSupport and deployment\nCommunity Support\nGet help with most of your GitHub questions and issues in our Community Forum.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nStandard Support\nGitHub Support can help you troubleshoot issues you run into while using GitHub. Get support via the web.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nPremium and Premium Plus Support\nAvailable\nWith Premium, get a 30-minute SLA on Urgent tickets and 24/7 web and phone support via callback request. With Premium Plus, get everything in Premium, assigned Customer Reliability Engineer and more.\nLearn more about Premium\u00a0Support\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nAvailable\nInvoice billing\nPay bills via invoice, rather than using your credit card.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nSelf-hosted deployment\nEnterprise Server\nSelf-hosted GitHub for on-prem appliances or self-managed cloud tenants.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nEnterprise Server\nData residency\nEnterprise Cloud\nMulti-tenant enterprise SaaS solution on Microsoft Azure, allowing you to choose a regional cloud deployment for data residency, so your in-scope data is stored at rest in a designated location. This is available in the EU and Australia with additional regions coming soon.\nContact our sales team\nto learn more.\nUh oh!\nThere was an error while loading.\nPlease reload this page\n.\nEnterprise Cloud\nWe love people who are changing the\u00a0world\nOpen source teams\nIf you manage multiple contributors, there\u2019s a free option. We also run GitHub Sponsors, where we help fund your work.\nLearn more\nStudents and teachers\nWe\u2019ve partnered with industry leaders to give students and teachers free access to the best developer tools\u2014for the school year and beyond.\nLearn more\nNonprofits\nWork for a government-recognized nonprofit, association, or 501(c)(3)? Get a discounted Organization on us.\nLearn more\nYou can\u2019t perform that action at this time.",
+  "links": [
+    {
+      "label": "Skip to content",
+      "url": "https://github.com/pricing#start-of-content"
+    },
+    {
+      "label": "Reload",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Reload",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Reload",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Start free for 30 days",
+      "url": "https://github.com/organizations/enterprise_plan"
+    },
+    {
+      "label": "Join for free",
+      "url": "https://github.com/join?plan=free&ref_cta=Join%2520for%2520free&ref_loc=cards&ref_page=%2Fpricing&source=pricing-card-free"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "GitHub Codespaces",
+      "url": "https://github.com/features/codespaces"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Continue with Team",
+      "url": "https://github.com/join?plan=business&pricing_exp=true&ref_cta=Continue%2520with%2520Team&ref_loc=cards&ref_page=%2Fpricing&setup_organization=true&source=pricing-card-team"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Start a free trial",
+      "url": "https://github.com/organizations/enterprise_plan?ref_cta=Start%2520a%2520free%2520trial&ref_loc=card&ref_page=pricing"
+    },
+    {
+      "label": "Contact Sales",
+      "url": "https://github.com/enterprise/contact?ref_page=/pricing&ref_cta=Contact%20Sales&ref_loc=cards"
+    },
+    {
+      "label": "Start a free 30 day trial",
+      "url": "https://github.com/account/enterprises/new"
+    },
+    {
+      "label": "contact our sales team",
+      "url": "https://github.com/enterprise/contact/data-residency"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Learn more about Premium\u00a0Support",
+      "url": "https://github.com/premium-support"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "GitHub Copilot Get started for free with up to 2,000 completions per month. Compare plans",
+      "url": "https://github.com/features/copilot/plans"
+    },
+    {
+      "label": "Premium support Get expert help for Enterprise Cloud and Enterprise\u2014any hour your team needs it. Learn more",
+      "url": "https://github.com/enterprise/premium-support"
+    },
+    {
+      "label": "GitHub Advanced Security Gain peace of mind with our security, privacy, and responsible AI policies. Learn more",
+      "url": "https://github.com/security/plans"
+    },
+    {
+      "label": "GitHub Codespaces Starting at $0.18 per hour of compute and $0.07 per GB of storage. Learn more",
+      "url": "https://github.com/features/codespaces"
+    },
+    {
+      "label": "Preview GitHub sandbox (public preview) Run Copilot agent workflows in isolated, resumable cloud environments. See pricing details",
+      "url": "https://docs.github.com/billing/concepts/product-billing/cloud-and-local-sandboxes"
+    },
+    {
+      "label": "Git Large File Storage $5 per month for 50 GB bandwidth and 50 GB of storage. Learn more",
+      "url": "https://docs.github.com/repositories/working-with-files/managing-large-files/about-git-large-file-storage"
+    },
+    {
+      "label": "pricing calculator",
+      "url": "https://github.com/pricing/calculator"
+    },
+    {
+      "label": "Compare all features",
+      "url": "https://github.com/pricing#compare-features"
+    },
+    {
+      "label": "Read the case study",
+      "url": "https://github.com/customer-stories/trustpilot"
+    },
+    {
+      "label": "Read the case study",
+      "url": "https://github.com/customer-stories/netdata"
+    },
+    {
+      "label": "Read the case study",
+      "url": "https://github.com/customer-stories/american-airlines"
+    },
+    {
+      "label": "Read the case study",
+      "url": "https://github.com/customer-stories/sap"
+    },
+    {
+      "label": "Read the case study",
+      "url": "https://github.com/customer-stories/spotify"
+    },
+    {
+      "label": "Read the case study",
+      "url": "https://github.com/customer-stories/stripe"
+    },
+    {
+      "label": "Read the case study",
+      "url": "https://github.com/customer-stories/ford"
+    },
+    {
+      "label": "Read the case study",
+      "url": "https://github.com/customer-stories/nubank"
+    },
+    {
+      "label": "Join for free",
+      "url": "https://github.com/join?ref_cta=Join%2520for%2520free&ref_loc=pricing%2520comparison&ref_page=%2Fpricing&source=pricing-comparison-free"
+    },
+    {
+      "label": "Continue with Team",
+      "url": "https://github.com/join?plan=business&ref_cta=Continue%2520with%2520Team&ref_loc=pricing-comparison&ref_page=%2Fpricing&setup_organization=true&source=pricing-comparison-team"
+    },
+    {
+      "label": "Start a free trial",
+      "url": "https://github.com/organizations/enterprise_plan?ref_cta=Start%2520a%2520free%2520trial&ref_loc=card&ref_page=pricing"
+    },
+    {
+      "label": "Contact Sales",
+      "url": "https://github.com/enterprise/contact?ref_page=/pricing&ref_cta=Contact%20Sales&ref_loc=pricing%20comparison"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Learn more about billing",
+      "url": "https://docs.github.com/billing/managing-billing-for-github-actions/about-billing-for-github-actions"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Learn more about Premium\u00a0Support",
+      "url": "https://github.com/premium-support"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Contact our sales team",
+      "url": "https://github.com/enterprise/contact/data-residency"
+    },
+    {
+      "label": "Please reload this page",
+      "url": "https://github.com/pricing"
+    },
+    {
+      "label": "Open source teams If you manage multiple contributors, there\u2019s a free option. We also run GitHub Sponsors, where we help fund your work. Learn more",
+      "url": "https://github.com/team"
+    },
+    {
+      "label": "Students and teachers We\u2019ve partnered with industry leaders to give students and teachers free access to the best developer tools\u2014for the school year and beyond. Learn more",
+      "url": "https://education.github.com/"
+    },
+    {
+      "label": "Nonprofits Work for a government-recognized nonprofit, association, or 501(c)(3)? Get a discounted Organization on us. Learn more",
+      "url": "https://github.com/solutions/industry/nonprofits"
+    }
+  ],
+  "finalUrl": "https://github.com/pricing",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

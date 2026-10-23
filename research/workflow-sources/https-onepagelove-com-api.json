@@ -1,0 +1,14 @@
+{
+  "url": "https://onepagelove.com/api",
+  "kind": "integration",
+  "text": "One Page Love API - One Page Love\nSkip to content\nPrivate Beta\nOne Page Love API\nA fast API for developers and AI tools to search, filter and retrieve One Page Love's curated single-page website data. Powers apps, training datasets and design workflows.\nThe API is in active development. Drop your email below and I\u2019ll notify you the moment beta access opens \u2014 expect your first key, example queries, and a short personal note from me.\nAPI Beta Notification\nNotify me\nLeave this empty\nWhat you\u2019ll be able to do\nSearch inspirations\n\u2014 filter by genre, color, style, typeface, platform, sections, or any combination.\nPull section crops\n\u2014 cropped screenshots of specific page sections (pricing tables, heroes, testimonials) for design research.\nTrack trends\n\u2014 aggregate taxonomy usage over time to surface what\u2019s popular.\nAccess the archive\n\u2014 20,000+ curated sites going back to 2008, with screenshots preserved even for sites now offline.\nDesigned for AI\nStructured JSON responses, consistent taxonomy, and LLM-friendly documentation \u2014 so Claude, ChatGPT, and custom agents can work with the data directly, not scrape it.",
+  "links": [
+    {
+      "label": "Skip to content",
+      "url": "https://onepagelove.com/api#container"
+    }
+  ],
+  "finalUrl": "https://onepagelove.com/api",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

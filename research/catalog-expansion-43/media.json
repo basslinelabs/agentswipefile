@@ -1,0 +1,655 @@
+[
+  {
+    "slug": "godly",
+    "icon": {
+      "slug": "godly",
+      "sourcePage": "https://godly.design/",
+      "sourceUrl": "https://recent.design/favicon.svg",
+      "mime": "image/svg+xml",
+      "bytes": 259,
+      "checkedAt": "2026-10-22T00:01:29.533072+00:00",
+      "rawPath": "research/icon-sources/godly.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/godly.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-e8f53862-dbe1-4e55-9c79-c8be68e512fd.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793206309&Signature=vl7swKp9t35nTosRu5Shq%2B2%2FJu3o3F9ZtmcA5wfj8nKmq0vtSgvEC%2FFNlJpWc2q%2FmJpM5SS6s6rrXz6rcSndRHqck6pw0yOmRW0eA9tKczNw1rJf%2Bt3bUGnP547h8wPXH8HU2zQTePxfjvoKL3ymeqVtfZXwl8KIr9Yl65YeSsqZ3z68onaxss%2BVw7KWdcinF0U3BB0iU4xRieXDEnefEAVFVNeEmgujX5ZNEL0ZWxMgZv1jiG32lIfvnerhcMGwVY7Lxh5o6TR1aNMC%2FW6YhAY%2B6RCsShDlFMC6MyF%2F3ngL0BgIgXOj5kzEOwU2Ga6T1N0YTTrVZ%2BDsOe1Wam4oww%3D%3D"
+  },
+  {
+    "slug": "curated",
+    "icon": {
+      "slug": "curated",
+      "sourcePage": "https://curated.design/",
+      "sourceUrl": "https://curated.design/apple-touch-icon.png",
+      "mime": "image/png",
+      "bytes": 2981,
+      "checkedAt": "2026-10-22T00:01:29.872585+00:00",
+      "rawPath": "research/icon-sources/curated.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/curated.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-f5b60b40-c64e-4fa3-8e42-3690ebdd1c3d.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231850&Signature=g2znw4HEd3VcBExfRBGe%2FlqTnddrEogPMNQa9l%2FkckZUdcaRdYJXeqyZRlK3VsZKTW3S7lNe2n4H%2FzelkKDw4tX2csyZ9yJeIsERinXEAeBPj%2Fz9PniGicNDZtOlwXeo39jMo7dGkF36ZkugAmVbKk8yHrbcdevJWmma7Jlm4ZdJra5G2YhFx%2FP8TBmWi4cWnpu8Q3YyIOX9cxVN5nKaWTeFMh75lu9GNeylXKNiSrq4vrd5hQLLcfk1SxIvpKXAddQUIcE2LXfbb57IpfMcYAVuIcssb2K4W2emclQ1FiZhbMUEL5GZTQ80tFgPnqTuzTnD1GCouqprGV7alMbblw%3D%3D"
+  },
+  {
+    "slug": "unsection",
+    "icon": {
+      "slug": "unsection",
+      "sourcePage": "https://www.unsection.com/",
+      "sourceUrl": "https://www.unsection.com/apple-touch-icon.png",
+      "mime": "image/png",
+      "bytes": 1485,
+      "checkedAt": "2026-10-22T00:01:30.402178+00:00",
+      "rawPath": "research/icon-sources/unsection.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/unsection.webp",
+    "sourceUrl": "https://www.unsection.com/",
+    "captureMethod": "Browser viewport capture"
+  },
+  {
+    "slug": "calltoinspiration",
+    "icon": {
+      "slug": "calltoinspiration",
+      "sourcePage": "https://calltoinspiration.com/",
+      "sourceUrl": "https://calltoinspiration.com/favicon.png",
+      "mime": "image/png",
+      "bytes": 3795,
+      "checkedAt": "2026-10-22T00:01:31.084869+00:00",
+      "rawPath": "research/icon-sources/calltoinspiration.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/calltoinspiration.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-e08114a4-620d-415a-a6a9-89a90e9ddb9e.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231845&Signature=KkoNG57VLnr%2BWXhpOTbXz1l5AV2a%2BngJfEt1%2FFFBD7cw%2F6drLnTIfjo9EzvsLkQkAE%2F2tQ3KGWDxq02Bpgnkw9ErBZ86EfslSah4Hd%2BxMlG9U9sJXjETIs3Wee83zfMSBsaHgQPvgNbBw40QN4Tx8Ijyx3pb2odHn%2BiFYusXMsYJ2oxGW06bKaDFphmze0pEczp744RF19x0m0gfyVH7uH8eYjdZwtUCbzTlRilv9QU9fpfb9rNtFnURRlHgujJOy0%2FtlzCxFsYDwq8n72AFHS8BjIzyA0wj5Pbs2HSpje%2BGt6APL2tSHOOPxXsMwKL0Xuw2W%2FFOvT6Yv44yVxna0Q%3D%3D"
+  },
+  {
+    "slug": "a1-gallery",
+    "icon": {
+      "slug": "a1-gallery",
+      "sourcePage": "https://www.a1.gallery/",
+      "sourceUrl": "https://www.a1.gallery/images/a1-favicon-192.png",
+      "mime": "image/png",
+      "bytes": 27066,
+      "checkedAt": "2026-10-22T00:01:29.718909+00:00",
+      "rawPath": "research/icon-sources/a1-gallery.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/a1-gallery.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-8be0bd4c-3031-4ec1-9475-c9b034c3dbf0.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231754&Signature=jdqGb%2Fc83h%2FYGXz2v5hwCTpIZyBw%2FzP8yUBGTQAkTaAmnQGd1%2Fq3MkHNR4nl2H3fQict6FH6KCE9r7b8neEQA8MEzuwx2My6WHShrqBQ%2FL%2F53CXxUY8HXHi4z8uI7AnZQ%2BVco2UmELHkrBWEBlY0pirIqeG3r29z7psSYzu8AI2TjOr6O4T5F1ybAIqyxWLUbimC1Ek2dpOmTignPRnj7ci7TT6KVnTwwY%2BCnQUvQ99fzyCArc4VkG%2BdkYEBNKnG6DqVbWN1%2FRLYgxIpNMH6hgcOhRBj60Vin%2F5%2FTVQuBz%2BweEezDM6aIDiT32gf%2Frkg6RVGUPWTqEA5uERas1aiPQ%3D%3D"
+  },
+  {
+    "slug": "prettysites",
+    "icon": {
+      "slug": "prettysites",
+      "sourcePage": "https://prettysites.io/",
+      "sourceUrl": "https://prettysites.io/brand/prettysites-mark.png",
+      "mime": "image/png",
+      "bytes": 303575,
+      "checkedAt": "2026-10-22T00:01:30.023652+00:00",
+      "rawPath": "research/icon-sources/prettysites.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/prettysites.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-800ee826-8c3d-4bea-b568-25ef64e61f7a.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231996&Signature=gTed5QXNRa3U9tjUmdKp9rUbiG5JUhp71CsLsDudEw0qgIxsdtE4JUpO8TOUlhYhQeqUjE20TyubLgR9q%2BzeCCC5mHDTkOFMMPExY2%2B3ujrimKIvLVywAqz0C0%2FAlk1kUGDXwCQiVE0CWNhy2bvg%2FdKj30WpBAtQorEDy%2Bg9oa4NP6UwrjOpgYhFFFyB8H%2BLkNcp9WHU4Yjk6MNF%2BRDfkpvaA%2Ff3QgRsozX5S%2BzWvsyjYA5lKdAq8gbwflG6fXgqgO3JXvQy2AGVQyhw0vx6jTb0W0gSEX5cCGyN%2B8WxslD%2F9o1m2bjw17ilYFiaeldMcM33hJvRESk%2BwnsTh%2BRmuw%3D%3D"
+  },
+  {
+    "slug": "landing-love",
+    "icon": {
+      "slug": "landing-love",
+      "sourcePage": "https://www.landing.love/",
+      "sourceUrl": "https://www.landing.love/img/favicon.png",
+      "mime": "image/png",
+      "bytes": 7909,
+      "checkedAt": "2026-10-22T00:01:29.986076+00:00",
+      "rawPath": "research/icon-sources/landing-love.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/landing-love.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-276c04cc-0e95-43a4-b2a1-9e434c728dae.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231939&Signature=ehCmI36r9fbquJ4UZApDF4waYl1ssz2M9iXIWLEb%2Be8gZ3PviRLnVc4h0W5DyMSi313ooK0y0qrYq3Vtle71HdTJi11fcTAy1AuuwuLLWqUFiniYqiqR5xP%2BYyrPjyVTItDDrJ53SBlkPY%2BgQZBelCfMcQEaoGR97Uyt3j5yosdQOz0fLfjcCjGpS0v6Oul3MfxzyFRT4HL0YOZqSAIOeMEMMhwDmMHYV8770W63iyqa2vF5jod5bZbirwoSRCsxhgVVbJ0v4SuXKWKpKJ2SIN3oRaEE72Q7B9cImhMB%2B68mPBmjUjETr6Yv%2BIiVOi5LRmbJZzx29nILPnTrOd1DJQ%3D%3D"
+  },
+  {
+    "slug": "oversight-supply-sections",
+    "icon": {
+      "slug": "oversight-supply-sections",
+      "sourcePage": "https://supply.madebyoversight.com/sections",
+      "sourceUrl": "https://supply.madebyoversight.com/apple-icon.png?apple-icon.39aniua4loar6.png",
+      "mime": "image/png",
+      "bytes": 3744,
+      "checkedAt": "2026-10-22T00:01:31.059141+00:00",
+      "rawPath": "research/icon-sources/oversight-supply-sections.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/oversight-supply-sections.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-c7f59076-3523-4109-bebf-9b39fe5c3832.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231963&Signature=ldHuzHh7gD6q2WsU1xy7EQXa3DVH50EgUfovx2391i05IIHZZDeuQuuP8yHvq1vDrnQczwUSRHiPqLCaiy%2FXzxMvhTd83NaDTpevQXm5oA0JM%2Fe5nt9fdrXCtcVS56xVpsP6Jnv34gbj7JM5axWZU94L5eq0Xz0bVoyc2%2F99VDWEHpdsMabQPcFGg355docQVFe4PaT1JPuC%2FrjDR8G%2BC7%2FHuSI7UHjz1VuEKavaTnKcVAXG2Q5jZ5A2QjqZZK68wqNzB3yV3NMmxGlY7HPNNyKG81jWXCCCP6mNTUM6mhdFqMwkg48O8mkTW3d%2BaOlCwpqypPAxQL074lkM4drAIw%3D%3D"
+  },
+  {
+    "slug": "detail",
+    "icon": {
+      "slug": "detail",
+      "sourcePage": "https://detail.design/",
+      "sourceUrl": "https://detail.design/favicon.ico?favicon.3fgmecbgqgesf.ico",
+      "mime": "image/vnd.microsoft.icon",
+      "bytes": 1561,
+      "checkedAt": "2026-10-22T00:01:30.708229+00:00",
+      "rawPath": "research/icon-sources/detail.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/detail.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-5583073b-2649-44b0-93e5-a7cd0b4cb1de.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231874&Signature=dIuJM8sDsIo63rGR1%2BIzGr88fnBWlvbyIZ73ERHpEWpmNUhnSt36FTUeDnE2iCZ%2FIX73rlRh0jL7h6B1o%2B62FRpY7ERrFV4bkb5lCVDJoixhD4T0ZhunmvB%2BIdZuOKIXKVwCwkYmHJwVr8nc5RylpuW3PvRWbCt967txBsmosW7hv4P%2BuCxktAsDJb0sGkCRnWOuB21zlyW3GxkPPM2t1m49mNuPUTbPTiPn7RwyRLreMdy0DYtexJrH0Y7qOGEXiLZ0dE0HYkmQw%2FQruDhzYN%2FY719lmW8%2B0qW4q6m4nUCaNCOwrkZDa7LUjVWKHc49VAmOCZirXYKsJZDjOzuwwQ%3D%3D"
+  },
+  {
+    "slug": "the-component-gallery",
+    "icon": {
+      "slug": "the-component-gallery",
+      "sourcePage": "https://component.gallery/",
+      "sourceUrl": "https://component.gallery/apple-touch-icon.png",
+      "mime": "image/png",
+      "bytes": 4456,
+      "checkedAt": "2026-10-22T00:01:30.748130+00:00",
+      "rawPath": "research/icon-sources/the-component-gallery.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/the-component-gallery.webp",
+    "sourceUrl": "https://component.gallery/",
+    "captureMethod": "Browser viewport capture"
+  },
+  {
+    "slug": "design-systems-surf",
+    "icon": {
+      "slug": "design-systems-surf",
+      "sourcePage": "https://designsystems.surf/",
+      "sourceUrl": "https://framerusercontent.com/images/DYo9UMNI98uGRwbaTgDsr6wjvo.svg",
+      "mime": "image/svg+xml",
+      "bytes": 601,
+      "checkedAt": "2026-10-22T00:01:31.016745+00:00",
+      "rawPath": "research/icon-sources/design-systems-surf.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/design-systems-surf.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-776dd917-62f3-4516-a89b-9d1ec219948c.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231867&Signature=q9nVuvBiD7wihOF1OHw64joa7ip0NxATak59PbbrYWKXlMqVjAwlde6KQsZ2TLa%2BRDYr9NUvn6uOIlMJtIGsGWAOCZrEv1TYg1g6x%2FaP10OUTIsXP91vqxcYkkheYXdZNH%2F%2FVnE5UsWTds%2BLsO7Q%2F8Ga9GX135ei0YK2k2jpsH8vCuSgbxD%2F3y1yQb8fMjBzCNEbELRTD65mCtyZCNRy9v2ki%2BcsUrHBZahsa%2BGGUwo5qXb7ChENlDR2gtfgoWaQrmdf0sYPiMaeO44ahPtYSDRXSf25swOP%2Bh240N14789xfzIs%2FEM34ZGdoyvx%2F57L3UnzYCbRHhO5CAoXGPW3Kw%3D%3D"
+  },
+  {
+    "slug": "details-so",
+    "icon": {
+      "slug": "details-so",
+      "sourcePage": "https://www.details.so/inspo",
+      "sourceUrl": "https://www.details.so/favicons/apple-touch-icon.png?v=20260516",
+      "mime": "image/png",
+      "bytes": 4676,
+      "checkedAt": "2026-10-22T00:01:31.006370+00:00",
+      "rawPath": "research/icon-sources/details-so.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/details-so.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-8f0c89e0-6b42-43e5-be16-264e9f7aae97.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793221228&Signature=usw9%2F%2BtIjl7Bc%2B1DElpFJ6rAS0HHCPUNI6WqJM7%2Fo1wPvfNf24E4ksm2Fvc4Ht8nuDnGI5BCMlKj0CVbXllcLPXZ5OabK2rH%2F0YE%2FofVmaPBa5BCPXaCy%2FnOoR%2Fk%2Bcih%2BW3R%2BIIhbpCq70xcneTqAyaNqzyeeqD%2BJGR9sl2oWJt6EwYA%2BxemzcuGZzOxhZaFnWGg4G5zLxqm0jzHlmlL4PskAw0MMetC8eEK73TNH8cXUioZ6wJ%2B6j8%2BP%2BxeL%2BJ7WdAEaheeIjxjfrYU5Aq%2FyjVQBJPBR2CvKQ2u1iQTY86W0SBmd0BiQD7kk4WKQM38vDYAjwhxy%2BoGGldnvbCfMQ%3D%3D"
+  },
+  {
+    "slug": "before-click",
+    "icon": {
+      "slug": "before-click",
+      "sourcePage": "https://before.click/",
+      "sourceUrl": "https://before.click/favicon-32.png",
+      "mime": "image/png",
+      "bytes": 923,
+      "checkedAt": "2026-10-22T00:01:31.157785+00:00",
+      "rawPath": "research/icon-sources/before-click.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/before-click.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-01c1b01f-fe83-4de8-a094-6ed5c955d655.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231803&Signature=wXXxyqhhjor5yABIJUnUxreSRb968nmfnu2CWp4EwRAlSe5SkuKh1Ec29GunwBIbrcFey4z3vC%2BPnNRZFUL%2BvMU0dlE3j%2BNnZxdWQlmTBDVm%2FWxJXwWGbvfsCMDYq8HAWl%2Bu5XF5Ky50PbnRzO3J%2B8uqHWKVEOPexk%2FioGkru3oPCySde6YogbwmLcPe%2FxN9kckAkhgoxh2Pup5DMd27uoMZtty9mlJX8ZZqISbeYxRDpfzDhF%2BBrketQ9JseDKktLhSztkS%2FANwEuq4%2BgeVqqNe4cUIZ7J36rYKZ7vT0QWhCrg3pKRDpsq%2FzUDdI3D85B%2B%2BuWp22v%2B%2BVPAYZ6KaXQ%3D%3D"
+  },
+  {
+    "slug": "launch-videos-gallery",
+    "icon": {
+      "slug": "launch-videos-gallery",
+      "sourcePage": "https://launchvideos.gallery/",
+      "sourceUrl": "https://launchvideos.gallery/apple-touch-icon.png",
+      "mime": "image/png",
+      "bytes": 4697,
+      "checkedAt": "2026-10-22T00:01:31.874514+00:00",
+      "rawPath": "research/icon-sources/launch-videos-gallery.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/launch-videos-gallery.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-1fa42405-2bef-41fe-983e-996aca5b63d3.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231957&Signature=jX0FE0bpZXrzFsJa3noYThd%2BwX%2F4ZTKeaf8VAAX31yBbJxcNK228XT2BQ6Vm10O7t7lChjWsFWqg2hCn%2B29ANR24DzDXkivNn5Q3WKDwuQSTLoqY8q3LSp%2FwJfMpqFtfu8inSmGrchN3l%2BBJj%2FAxHi46fRZSinHTgpapZ2TNQXPKoeZHJOu%2BnGx7vuFrRoAgRLPBJLU9aGn742gkNdc1gor5lkv0QQ6nJCPrpeS5RD%2FYdETY57tbMhKREu48sEBeVUePe9pjvliPhLA9iAtXvrZ5k3Cg0u7l3XZsUBRV5LMh1FwS4fCcvF%2F31%2BvF6DkxHQ26nkhwCo1kclOUm8GHdw%3D%3D"
+  },
+  {
+    "slug": "savee",
+    "icon": {
+      "slug": "savee",
+      "sourcePage": "https://savee.com/",
+      "sourceUrl": "https://st.savee-cdn.com/favicons/apple-icon-57x57.png",
+      "mime": "image/png",
+      "bytes": 1770,
+      "checkedAt": "2026-10-22T00:01:32.106200+00:00",
+      "rawPath": "research/icon-sources/savee.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/savee.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-e4d0c945-46e4-40b1-9ddf-8657e72853a0.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793232042&Signature=lcvN6OsLsezCmPHIlxVJ4csZ52E5TZbptvtejYoTAVqFHc%2BwdlFUC8mdc7ZXRO5TiUouRSZq1Bk5O%2BAnvzC7MWtreFXS1pkRjttjTVdMeP0SmO5OrSK0WJ6WAFAvdGXUfH%2FGs3WQLVdO9spf7E0CYalPmEUFI8iYPfUH%2BVTmuRD7ASKFaDJ5QkXMssN8x6zB%2F5NE2VurBjbPQfWboRkWnDSEa%2F%2Fv%2F1DG1uHEO9sfo3VClQyxd%2FDF9p%2Bdvq3SohGn%2B0aKEi2U1VjR0ydztzsYo2moJRt6OjnLQvj3Zwb6dOm5me45S8LCspL2CESTfqFqBAmiIBxXb8F657l%2FGZrY9Q%3D%3D"
+  },
+  {
+    "slug": "what-ships",
+    "icon": {
+      "slug": "what-ships",
+      "sourcePage": "https://whatships.com/",
+      "sourceUrl": "https://whatships.com/favicon.svg",
+      "mime": "image/svg+xml",
+      "bytes": 289,
+      "checkedAt": "2026-10-22T00:01:31.877354+00:00",
+      "rawPath": "research/icon-sources/what-ships.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/what-ships.webp",
+    "sourceUrl": "https://whatships.com/",
+    "captureMethod": "Browser viewport capture"
+  },
+  {
+    "slug": "appllama",
+    "icon": {
+      "slug": "appllama",
+      "sourcePage": "https://appllama.io/",
+      "sourceUrl": "https://appllama.io/apple-icon.png?e68f30e28a6d986f",
+      "mime": "image/png",
+      "bytes": 14945,
+      "checkedAt": "2026-10-22T00:01:31.998693+00:00",
+      "rawPath": "research/icon-sources/appllama.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/appllama.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-a44a0073-d95b-4037-b22e-4a3941e0f27f.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231792&Signature=EPVoQYvkdxzlOetgocZp2ayUofkjUQ%2FTg12%2B%2BxCc%2F88MCIx9s5E9Kvsp5zsVNr700ujRlbyKj%2F%2BneGck7Ra86ZYV2Q6CWoC%2FPsuYVvApmC5mYdMw1vMV8Ajl8c5%2B5bMTQnOriRkoT%2Bk0Y6scuDy%2BX6gim%2F928Zh%2FLkmJqu%2Bg1CRM2YwnTSLHadJrNA8iilHNZmM%2FR98bwYc1RRk1%2FDf0OWR4p6QPIGTv3LGacmRqEgNJhnGV2GrV0kceXfRsYRb7HxqQMuQqDNzC%2F%2BqWTSIZBhCdJGHxhNbeSdLPdsW0VBkW9hz01ehDK2IrIGsq2m735KmjUWndhoCq1PbAdjcxNg%3D%3D"
+  },
+  {
+    "slug": "maxibestof",
+    "icon": {
+      "slug": "maxibestof",
+      "sourcePage": "https://maxibestof.one/",
+      "sourceUrl": "https://maxibestof.one/favicon.png",
+      "mime": "image/png",
+      "bytes": 3002,
+      "checkedAt": "2026-10-22T00:01:32.703612+00:00",
+      "rawPath": "research/icon-sources/maxibestof.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/maxibestof.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-7d700afb-0fdb-43fc-a192-55c243abeacb.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793139710&Signature=MqBcKOcfin3Hj3QH1cFY21FsunPoK86s7R8DftsIv3zIzvQQNE2yHDRek0r56fsg6LecdYyl%2FpZ4h4zdir6wOZay5lKzD8SYPJ%2FS3cDnlXL3gAFRyufEpXz9seetefh76sfb%2BiyLv1xh573PkKZM%2FqFEVbYYVLdmIte%2FWLlQLCRoS3Wg14ASG%2BYO97c2L2Nm9mF7aTQj%2FDzpU8YgLmhhM7%2BBbFhBQjXz5Ne4ChT%2B%2Fr0wIM5tnGAj%2FOtanEMFSeu47ymeLYqCk%2Fnqor%2FSVgQsPV%2B3irdcQ0Vw%2F3ExRdYumMjFLjGdnXT8FHwSpJ6yI4DY3rq4j3oPnkf1kJ%2FSdtKtlw%3D%3D"
+  },
+  {
+    "slug": "devault-design-md",
+    "icon": {
+      "slug": "devault-design-md",
+      "sourcePage": "https://devault.design/design-md",
+      "sourceUrl": "https://devault.design/apple-icon.png",
+      "mime": "image/png",
+      "bytes": 29312,
+      "checkedAt": "2026-10-22T00:01:33.314194+00:00",
+      "rawPath": "research/icon-sources/devault-design-md.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/devault-design-md.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-80585bd1-91f1-4c88-8f63-aa6bb02e227a.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231892&Signature=CLhfzGMhK1qdBiqq0oItuZZjUKg16XR2c6cdYENjvt2UeOf9DCdMfOlTWtVnxxDmhyJfeddJCP4HW2%2Ba11utDQ0oasyStY9yyrvSpTlm2RkHS013OVZb2A1y%2FXJf2T0D6qiNUOTIIPl7FE9WH78DJvvkNRi6xBg9NZKEHF3WSR154HXuWSDkxqC%2FiIk%2FTy9uA1r22%2BIENuV6JcyeYKxuILOBgToNlqnk6J0%2F4de%2FYe3NkegEDl0RS3AKPfPkiVwdBiwW3QrxFb5UMtNgeNDpJ7shKC%2B1VkqXUWcbggulP%2FIOEIS7hO9IQnIG203cF66FXq2we6U0cmjsKmZPJCmoYQ%3D%3D"
+  },
+  {
+    "slug": "katagami",
+    "icon": {
+      "slug": "katagami",
+      "sourcePage": "https://katagami.ai/",
+      "sourceUrl": "https://katagami.ai/icon.svg?e8454a7918b5be5e",
+      "mime": "image/svg+xml",
+      "bytes": 432,
+      "checkedAt": "2026-10-22T00:01:32.516509+00:00",
+      "rawPath": "research/icon-sources/katagami.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/katagami.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-59b9e8ce-0fdd-499f-9721-54603461c4c3.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231931&Signature=eopbzW3j5m6tD544dMl8qGQOS9wGTzuMuR6x6nLMiCj3RWUhcyc0tpue1XexbqOsJFxNI6aN84AYJ0oWwD30097RR632fD3db3pVlkCeYFyk0LzTURfQ29h9Np8UJX42KOtCZoibVDT3ffMxlrfDAnRNEqEgHkcUM5G9cmnTHY06r83NSS5JOLOU9nZ%2BvDgIEdj3EPMBJg9%2BgzC%2FU3fPqD02My7uUj9LZj0wX3xwehTL6TUs0CFj%2FHBk9jTOukRdHB26nIwN1z0auFCGuyPqShL4H7WzOGFN4Ao7ye6eqG%2BqS3jPjsoGxVTdDKbBXW%2F4mC8O21eeoXpiSPSnhFRk7w%3D%3D"
+  },
+  {
+    "slug": "inspo-mcp",
+    "icon": {
+      "slug": "inspo-mcp",
+      "sourcePage": "https://inspomcp.dev/",
+      "sourceUrl": "https://inspomcp.dev/apple-icon.png?apple-icon.3g9p7_4a74vvx.png",
+      "mime": "image/png",
+      "bytes": 1586,
+      "checkedAt": "2026-10-22T00:01:32.904795+00:00",
+      "rawPath": "research/icon-sources/inspo-mcp.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/inspo-mcp.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-917e18b3-084c-40b0-a0a8-1daff1a0a5e6.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231922&Signature=eSikzlO5pUfoB%2By2ngI%2FX5zuUdXUDwjv7KnLy7N682fPXqqi1AIWustdvz2pgf76gCi%2BQU8m5TvBjOMbn%2FdAyeaiUx23nDlQcSZOZ3xT9HprKrGhbzP7Bx1dbEV%2F5FfHjtUxpCJkn5Us%2BTJIMIX%2BX29gRPafKQFc9Kq9OlNKUexD%2FGopMqP%2BlWXNzHv2wT4uFugiTXYTYFJh%2BSI5OplUdVxspOtQ4ShSM%2FVv0g3WOyzqJN4jW49MLwIliaEE1d7CLutTR8L302ndfgqipKpVpib4lVzqbNls5o9SLUnBmipruLF1GXeI4uLwSwLDjW9bli003aKnZMLnvGTt3wUPbQ%3D%3D"
+  },
+  {
+    "slug": "ui-skills",
+    "icon": {
+      "slug": "ui-skills",
+      "sourcePage": "https://www.ui-skills.com/",
+      "sourceUrl": "https://www.ui-skills.com/uiskills-favicon-light.webp",
+      "mime": "image/webp",
+      "bytes": 274,
+      "checkedAt": "2026-10-22T00:01:32.815447+00:00",
+      "rawPath": "research/icon-sources/ui-skills.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/ui-skills.webp",
+    "sourceUrl": "https://www.ui-skills.com/",
+    "captureMethod": "Browser viewport capture"
+  },
+  {
+    "slug": "skills-sh",
+    "icon": {
+      "slug": "skills-sh",
+      "sourcePage": "https://www.skills.sh/",
+      "sourceUrl": "https://www.skills.sh/favicon.ico?favicon.3fpu2ql9ns1a0.ico",
+      "mime": "image/vnd.microsoft.icon",
+      "bytes": 25931,
+      "checkedAt": "2026-10-22T00:01:33.110333+00:00",
+      "rawPath": "research/icon-sources/skills-sh.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/skills-sh.webp",
+    "sourceUrl": "https://www.skills.sh/",
+    "captureMethod": "Browser viewport capture"
+  },
+  {
+    "slug": "prompts-chat",
+    "icon": {
+      "slug": "prompts-chat",
+      "sourcePage": "https://prompts.chat/",
+      "sourceUrl": "https://prompts.chat/favicon/apple-touch-icon.png",
+      "mime": "image/png",
+      "bytes": 4538,
+      "checkedAt": "2026-10-22T00:01:34.453813+00:00",
+      "rawPath": "research/icon-sources/prompts-chat.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/prompts-chat.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-2a6e0664-a746-408b-9880-18e0d1fb7f87.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793232005&Signature=dpPOE6uDVtHl06Q2pRvEHuFcO%2FGy%2FXyW%2BJE9BeWXyydXgFC9DoBk81LbCOzL1RCjFN%2FkE7mJbCFOjH82GqyjnAtXELb5ImyIG0olxFK50v75SSQSotFEA3umZCpJxR27E40qUX6xpWEUTz%2BhWaEe51Ofs%2BNHLkYvf9h1EwpddLy2WpXYyVus7BYsP90yxf33cdAmcfVTiTgJzELggb6FtqaWa9bi3XRg6hS5v25i8OMNHvHRLOydgHokDfBHv3ug%2FPclUBI0vgt1NXWzav8XUcj26hDzfG0YFVaptFEzqWAs4dmX%2Fdtef4QZ2AQbLaa7LMF9Jx1OZ76IyZ2NJNyHjw%3D%3D"
+  },
+  {
+    "slug": "adpromptlab",
+    "icon": {
+      "slug": "adpromptlab",
+      "sourcePage": "https://www.adpromptlab.com/",
+      "sourceUrl": "https://www.adpromptlab.com/favicon.png",
+      "mime": "image/png",
+      "bytes": 32523,
+      "checkedAt": "2026-10-22T00:01:33.486334+00:00",
+      "rawPath": "research/icon-sources/adpromptlab.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/adpromptlab.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-b4161f79-3284-4761-a418-03264f448505.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231766&Signature=HeOv0RfujzNfwXE7njJbl9eKdEOkgQVaxyGAbWjw1ftz2sirBKGuXbCPAGqeI8LjHxSBqVPwjzUBpmJeG0bMmZ%2FkWiUl9RSQthRz%2BbZQNPEZ3vdIqanddlKSG5XK5%2FtVRSXACpsFYKIwOBnrpUNhdXjQc9%2F7iaHv2Fjd4Lw0fNaEQ1Qzj8Puy%2BKf39tSi8zQkZacqGKfgzO28fuvYBFNpXgC3PI8WVKruveJ54r%2BkitAxwaIcWLsjWtB56uiu8nv4DepO8c%2BQgavGDcff7oKsbAWaw%2B9lP8wxtvM5vxJYr16aeMm4QKPAd0wvZ8bNO%2B8dxEl2F2zXYlJTpO1qHo%2BqQ%3D%3D"
+  },
+  {
+    "slug": "brand-guidelines-brandguidelines-net",
+    "icon": {
+      "slug": "brand-guidelines-brandguidelines-net",
+      "sourcePage": "https://www.brandguidelines.net/",
+      "sourceUrl": "https://framerusercontent.com/images/f4xMOyU2UefHMWppK1tYDOPRYA.png",
+      "mime": "image/png",
+      "bytes": 343,
+      "checkedAt": "2026-10-22T00:01:33.945589+00:00",
+      "rawPath": "research/icon-sources/brand-guidelines-brandguidelines-net.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/brand-guidelines-brandguidelines-net.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-bad0cd81-c487-4700-9350-6ef0973d0d69.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231826&Signature=mwCh%2BPVH%2FmBHEfb3bOsBYJNO85CLifJjAIvYMM1pao9d44580guTnYhh%2BNi9uXJ6u0AhIhv1SkobblVxou2f7noOpBRTAQundsWXs%2F2N6uGxDGPh12kDE94XenNDplnQPyGamnT2ojLs8bGQfjEF6YYdzbtTxA60x7rRYWzo8h5wM8PFjSd5ya0Y0SitFNcTFeAxaFdZrNnm5iI7EjH7zZReThnh1cJZNGVYZaNa2MMnkyk5UQYpGIgrid2qEzYUrd26OR1kJaWLSDafUx3Q1zeo%2BOlYKAi%2BKWUyHvEel08eWlyYpxvdKk0JpI%2BxOdIY0aZqRGFC%2FawD4lBjHRF4sQ%3D%3D"
+  },
+  {
+    "slug": "brand-new-underconsideration",
+    "icon": {
+      "slug": "brand-new-underconsideration",
+      "sourcePage": "https://www.underconsideration.com/brandnew/",
+      "sourceUrl": "https://www.underconsideration.com/brandnew/wp/wp-content/themes/make/_favicon/apple-touch-icon.png",
+      "mime": "image/png",
+      "bytes": 2541,
+      "checkedAt": "2026-10-22T00:01:34.287941+00:00",
+      "rawPath": "research/icon-sources/brand-new-underconsideration.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/brand-new-underconsideration.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-f41820aa-b37c-4b0b-83b5-452cf1e97e9e.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793205446&Signature=Zfih3eC%2BZZc703RRT%2BC8HoyQCt0XITLzOeKYsUS5%2FuHcE0ZGG8v5f699NnT8RpFJgB28YuYFP0r5Yfba2J61xI9X2xY8kpeA9x5TkyCyK42cm%2Fs4x%2BcFdhaKTP5dYFvZYHNFE4bEBdHP6ICDdE82WFiRyPEv%2Bd61eSYvJnW4Z3Q3KYSZg0QZTnJgqzX8kJE4RDThDxFRCuLZT47pTgVAM2gGni39IlHIojFnEhx4Or7Es3wbvQm2Iz7Qht7dcnC9pslcxA3BMvICGAIgW3Ka18JYj8jJ9QcmIhzGNkb0haiLkSRAKrGeTpnUvFANEZJrVZ6g1kaNBUc48YDhLNWqEw%3D%3D"
+  },
+  {
+    "slug": "rebrand-gallery",
+    "icon": {
+      "slug": "rebrand-gallery",
+      "sourcePage": "https://www.rebrand.gallery/",
+      "sourceUrl": "https://www.rebrand.gallery/apple-icon.png",
+      "mime": "image/png",
+      "bytes": 5981,
+      "checkedAt": "2026-10-22T00:01:33.858914+00:00",
+      "rawPath": "research/icon-sources/rebrand-gallery.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/rebrand-gallery.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-e60b0709-4874-4e25-8c2b-a1bac1a8c348.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793232043&Signature=Jp5lQTPWSzumgOvRAmCdPCME6V4GftkqWJ7BtWiKR%2F0No87qzUbjrvaYgFyDiah6EbVE2i0vEokrAn2mBTnusnvaLOic%2FKCHotr6idXzYkBAVpb5yh2%2FR4i%2FNnus%2F78yib4OfJMTJWE4V%2FJa7NdBNTlkXn86rlPCtnsBxhIU%2FTgMdLPmDpdHy5qCcWFI8jzhfv%2BENSQ0Qk2sb0mvfF7jTid1OoIQE%2FBHmOrizAlZjx8Z61WwWZ9RGKBdCR4xHAnU9C2Sp1eB0Kvvj7rgNionpRdEGbI0yN%2F9CxFhsxZLG4BpSlrELGb5z06MRjqDikDzuI0WnUqJ9eHRSdz6gdnMcA%3D%3D"
+  },
+  {
+    "slug": "adsee-ai",
+    "icon": {
+      "slug": "adsee-ai",
+      "sourcePage": "https://www.adsee.ai/",
+      "sourceUrl": "https://www.adsee.ai/apple-touch-icon.png",
+      "mime": "image/png",
+      "bytes": 5910,
+      "checkedAt": "2026-10-22T00:01:35.894986+00:00",
+      "rawPath": "research/icon-sources/adsee-ai.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/adsee-ai.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-45167107-4d68-41f5-afb3-288b8c8363dd.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231780&Signature=X8lq0hVQGY7W9oZrKYkR7o6BzBKdsrOukNgfOe9uWHOTPNpl5TcGKBAGnJFmW37iD%2F8OyPvoU0zQH2IuKe9lL5PeTvgsEpSw%2FCGxkgu0l1dK567WTBM19VgNHQtI2ZrVmMlEgelL15xcqVjeLYx2GcPU3uG05QAvUy59QQpWD3SU%2B0za0j4ujI4TziUOQqm%2BzuLNgFpkPdQToFNgPgGA3lBRu4rgzLWiGwYeuIf3gyyJIYNu6auK1pVGziNIZ%2F8Ykc9oGnatEvVO%2BDHM5qfMn3US5E6prhWlv0V1ZoYiFbaCUOZEx0nEX4IHUfMgQq%2FZ0%2BRs9AL2Ka7QSEizfSqT6w%3D%3D"
+  },
+  {
+    "slug": "darkugc",
+    "icon": {
+      "slug": "darkugc",
+      "sourcePage": "https://darkugc.com/",
+      "sourceUrl": "https://darkugc.com/apple-touch-icon.png",
+      "mime": "image/png",
+      "bytes": 16839,
+      "checkedAt": "2026-10-22T00:01:34.426713+00:00",
+      "rawPath": "research/icon-sources/darkugc.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/darkugc.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-8e51da29-0d8a-4510-9945-2cd32761a8ba.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231864&Signature=HoG6iKsmBXh4FYxjGk%2BjrNi4gud7q3TwNe9NhQtM4gyOqFWkz7qQ8HuPbazpVoR39dODuw7gv7yATqtgDLlPbQKy3WnUDBqdC23PzSyV4znjRqfNLgOdb8Ylrvk1fcVQv%2FkTGTO7DmBw%2Fx9JwzgiPkbOOEnYeDhjJC%2FM9KA7qYuUg%2Bi8guc4SAWBio91JEXsFBNoEA2hlmhhpOH59SbPe9lKFJmVV00vdoyYR86sdeIbmItzHM6eTs5%2BJ%2BPpOTvboe3dujlbi3GS5MjeyVVgIm1GMwN88EKx3Loy8%2Bfr7mTF8O5WAQj47fyeQWacfFITyy%2BOHHxbddB%2BgQpgjUzTUg%3D%3D"
+  },
+  {
+    "slug": "the-artoo-swipe-file",
+    "icon": {
+      "slug": "the-artoo-swipe-file",
+      "sourcePage": "https://swipe.artoodesign.com/",
+      "sourceUrl": "https://swipe.artoodesign.com/brand/artoo-logo-icon.svg",
+      "mime": "image/svg+xml",
+      "bytes": 969,
+      "checkedAt": "2026-10-22T00:01:34.681608+00:00",
+      "rawPath": "research/icon-sources/the-artoo-swipe-file.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/the-artoo-swipe-file.webp",
+    "sourceUrl": "https://swipe.artoodesign.com/",
+    "captureMethod": "Browser viewport capture"
+  },
+  {
+    "slug": "sprites-ads-library",
+    "icon": {
+      "slug": "sprites-ads-library",
+      "sourcePage": "https://www.sprites.ai/ads-library",
+      "sourceUrl": "https://www.sprites.ai/favicon.ico",
+      "mime": "image/x-icon",
+      "bytes": 15086,
+      "checkedAt": "2026-10-22T00:01:35.070539+00:00",
+      "rawPath": "research/icon-sources/sprites-ads-library.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/sprites-ads-library.webp",
+    "sourceUrl": "https://www.sprites.ai/ads-library",
+    "captureMethod": "Browser viewport capture"
+  },
+  {
+    "slug": "hookest",
+    "icon": {
+      "slug": "hookest",
+      "sourcePage": "https://hookest.com/",
+      "sourceUrl": "https://hookest.com/apple-touch-icon.png",
+      "mime": "image/png",
+      "bytes": 5615,
+      "checkedAt": "2026-10-22T00:01:35.557075+00:00",
+      "rawPath": "research/icon-sources/hookest.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/hookest.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-f26d6674-713b-4200-ad77-0b439413293c.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231915&Signature=LU9cwTE9MdG%2B75P8LPdXyR0%2Fzy2c0eIqGRB4CVFyM0KCVJ7R7OsM%2B2IVj5IRLh%2FsO9O0KubClPL6qavqNZnX8fpyQSOXM6BpVFyTnzrMtB7bpXH1JALVc9UUDbPJ8vIhtm95UZxJwjlPxRNbjR8Hr1KgGHS%2Fuv3287oh1sxrWD%2B1y0egP%2BP3WoT%2B6XiM8CucukH95xRUmItoG1CFqdtQDSOBZquP3C%2B6Jtoz1MyJ1IebLepCh0Hnv330YHZ3Af99eSSfCGUJFocO3vcV7u9T%2Fmav3Jm1JAZy0k7de1e80kVs0U97xVJKAZOjNqvYyAPk0djNPI%2FDErOWdVFQoM8kcg%3D%3D"
+  },
+  {
+    "slug": "trendtrack",
+    "icon": {
+      "slug": "trendtrack",
+      "sourcePage": "https://www.trendtrack.io/",
+      "sourceUrl": "https://cdn.prod.website-files.com/695e742d565a221d25f5a9d4/69c38a81644b4e9a10d16a20_Webclip.png",
+      "mime": "image/png",
+      "bytes": 54474,
+      "checkedAt": "2026-10-22T00:01:35.303192+00:00",
+      "rawPath": "research/icon-sources/trendtrack.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/trendtrack.webp",
+    "sourceUrl": "https://www.trendtrack.io/",
+    "captureMethod": "Browser viewport capture"
+  },
+  {
+    "slug": "gethookd",
+    "icon": {
+      "slug": "gethookd",
+      "sourcePage": "https://www.gethookd.ai/",
+      "sourceUrl": "https://www.gethookd.ai/webclip.png",
+      "mime": "image/png",
+      "bytes": 4190,
+      "checkedAt": "2026-10-22T00:01:35.864160+00:00",
+      "rawPath": "research/icon-sources/gethookd.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/gethookd.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-0a2a1762-1c4b-43cc-979b-8281530df2fd.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231898&Signature=JSWET%2FQMlco3NePG1NJPiY2Gqi%2BjZfLTI85nwIsuz9MmFiPhefxrZrlE745BNC9cuLdnr1FaivdF%2FEFMJiz90UwHux4HBb8hMKAc1wmqzxAdBafn1rDFV%2FKFarCu8bo9xlXNEjRzy1%2F%2Fyvx8Nj4IgdSZ7M82ugCkWxbXhIK0gA15pY%2FlP%2FL7GWGh6megKolGwWpfKNMwc8O8630BrTufXBGg0GtOTUxP9q1J9xA49yLxaxvza8svLiZahOBJBrFK5F%2FtLX46NaitA4mfqGOhv53WxJDQdN9hvF2de%2B1F5KUFwgJO5KLa9N6tZmtk0wEA2oWhPxBdj2Ojk15DqUwBCA%3D%3D"
+  },
+  {
+    "slug": "best-pitch-deck",
+    "icon": {
+      "slug": "best-pitch-deck",
+      "sourcePage": "https://bestpitchdeck.com/",
+      "sourceUrl": "https://bestpitchdeck.com/logo.png",
+      "mime": "image/png",
+      "bytes": 30980,
+      "checkedAt": "2026-10-22T00:01:35.897316+00:00",
+      "rawPath": "research/icon-sources/best-pitch-deck.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/best-pitch-deck.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-11417748-5ff3-49c1-88b2-c923f81634ba.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231820&Signature=WoTSkvyajX79Xh%2Fl9tybshlenYWONHbt5j1GU9%2Biw2ypBWxm0T%2FYiI8rHphF%2FYtyrNz5PX429ewX9nMWVrmipOao%2BHmjE3m%2Bib0K5zN4aEJOrjldb1xvW56XUzHHE851%2BvmXUwEEZEAVQd1qMmycRrrGsQlKIaj%2B3MGWE13dPxsFUutnn6265nWWgePdnegDcWv8Tp4ZRi2RSV7A5ZI5MMoXBT5MX6NJtsc6Ef4NsapY%2BiHO58W52%2FsFKM4JQXNAO0MzY4Lcnzz2SrPwbcMn7IgcvFkKdLnMBuFdNjmtqWKFRVNraXc4yC3kePifkbo%2F0qyboVRU%2FzCcORsY1TSGvQ%3D%3D"
+  },
+  {
+    "slug": "pttrns",
+    "icon": {
+      "slug": "pttrns",
+      "sourcePage": "https://www.pttrns.com/",
+      "sourceUrl": "https://www.pttrns.com/wp-content/uploads/2022/07/favicon-300x300.png",
+      "mime": "image/png",
+      "bytes": 10800,
+      "checkedAt": "2026-10-22T00:01:36.355256+00:00",
+      "rawPath": "research/icon-sources/pttrns.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/pttrns.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-21e6bef0-a916-4bc9-a559-c7ca9a5e9606.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793232011&Signature=StsW9zodwGGgo%2BBT7FWJ0fanwvCbRpMKzIwjuLkjuUn5bKyMZPRrI5tJuPdFK3q%2B2Ty%2B%2FlaHl6dv8sFzbVoHwezKlsIi6vHWsV3aO5P1Ligv9R03EIUJPT9tafAOK48B0k6CexOu9%2FQkSU1IGD4G7thvY0wRmiNkqyjIpqvSjrEyCIvHqKnbE%2FutU5jQYqEmzgucD%2FvnEqcS28Ph5xctD6Od33afr2AY0ALvrKnnQvoTuH4PinNDChLKYuDla35ogFO9lRzUK6o%2BFFaQhlqZ5NKnCLrmoFvn5jaR7zGyvclkQ%2BgvDYeJikXTCABQQuH6rH7lmFVxRe8jcWQsytlZkA%3D%3D"
+  },
+  {
+    "slug": "pricingsaas",
+    "icon": {
+      "slug": "pricingsaas",
+      "sourcePage": "https://pricingsaas.com/",
+      "sourceUrl": "https://pricingsaas.com/apple-icon.png?apple-icon.3vctt0zb_iwfz.png",
+      "mime": "image/png",
+      "bytes": 2205,
+      "checkedAt": "2026-10-22T00:01:36.579819+00:00",
+      "rawPath": "research/icon-sources/pricingsaas.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/pricingsaas.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-48b194b8-5915-4e63-b278-30aa01c9dfab.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231994&Signature=MNZkraRaMNHaB%2BDQyiMz6AbOCP9c4nz3wIJ%2FMMpuk8jDfVKdbO0CGmm2brUeVt0BHzLSiG28HZ3oIZR%2BVtYPeRoLPeuhJRhlNcDXU1ah8JdMU3uOOCsT%2Fvhpen7KIFtb5Bc1%2Fl4V6JBQY30JkQ4eTK%2Fb2pD6ijFwUbwY02R%2B%2FV%2FKW%2BADotx5%2Bywn4vzTr5FNFpvbVfUFaBzYq2RkwUlwIPIlyS%2FT%2BllZSd6Wg%2FoA3UoOfVpil4fMV%2BYiQtMryLzmqgvUdTrt1qnqM7A5YNlPYeKGsYilKDCYeCk0CbX85%2FEC7QKMPAQzvGSoB9f%2FITzHwH8UQj0yUA6htwDosdzvyQ%3D%3D"
+  },
+  {
+    "slug": "saas-landing-page",
+    "icon": {
+      "slug": "saas-landing-page",
+      "sourcePage": "https://saaslandingpage.com/",
+      "sourceUrl": "https://saaslandingpage.com/wp-content/themes/saaslandingpage/dist/images/apple-touch-icon.png",
+      "mime": "image/png",
+      "bytes": 8180,
+      "checkedAt": "2026-10-22T00:01:36.570562+00:00",
+      "rawPath": "research/icon-sources/saas-landing-page.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/saas-landing-page.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-34084aaa-90ba-40b0-bf26-7bc72ffffeb7.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793224870&Signature=Z9UxBvO6cpQLJJeN3MF27SwPDpAhMagg%2FpTalVu2FCBUxys9x%2FNSqSpkxGgu0WlU%2F5j4HkUksPwdPF0uunCdNzm8yV%2FuPQMUlDwRx2gkttZkpH5ymseE23p%2BYoBcu3kUEMKHUqpDlJBRW1VqtWo5eRf%2B1iC3QRcHh8dyNthdxAD6lVn7p%2F%2FbUXW6OQQU1Y%2FYAQOhsomLdUlTo2lcb8zFbhJOOrm9QO74OQXuLBxDKfL4xRL6CUUOiBx6%2Bz7DJNZLB9OoTMgavW87OBgNXktp2%2BWmAVIa8Di88Sfk1i13qOEFf%2FZ9TCe0qSCGZh54rMUt1XoZy2SctXYfJIV6VcTrDQ%3D%3D"
+  },
+  {
+    "slug": "paywall-screens-superwall",
+    "icon": {
+      "slug": "paywall-screens-superwall",
+      "sourcePage": "https://www.paywallscreens.com/",
+      "sourceUrl": "https://www.paywallscreens.com/favicon.ico",
+      "mime": "image/vnd.microsoft.icon",
+      "bytes": 15406,
+      "checkedAt": "2026-10-22T00:01:38.293735+00:00",
+      "rawPath": "research/icon-sources/paywall-screens-superwall.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/paywall-screens-superwall.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-eb734c76-b69b-4f14-b55e-d3608fb4eafe.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231972&Signature=JmzkJPDI%2BFKJBwrve1DcmUTka6j8KhKjaSYWqLBUyoLL16X8ZhEitNF5xMyXhBIIB9gIzxH5vgaGC%2F2%2FYpt11poa7MT5%2FQ6e9mfDWByEvBbehtG1SQRoWJS4IQCV%2FCbFYjCGKKiQhpwrqopk0BGHodJEh89m0YystR4QvWYCeEOPbWPMrsmPe1naP%2FAH6UgcIczwT%2F94Qb9tsGz7PZAqZ698r1315R5HLDPH1n1Fx30M00ky1C0cIcrJ841dYE%2B0VUCVUOepUeNpaVz60wy0ueXePOHuf5YSRBSDrltLx%2B%2BBuAER%2Bj8Ol1WzH1bZh8wWyRFNssODwu3fKzuljWQYhg%3D%3D"
+  },
+  {
+    "slug": "adapty-paywall-library",
+    "icon": {
+      "slug": "adapty-paywall-library",
+      "sourcePage": "https://adapty.io/paywall-library/",
+      "sourceUrl": "https://adapty.io/pl-static/img/favicon/apple-touch-icon-180x180.png",
+      "mime": "image/png",
+      "bytes": 2440,
+      "checkedAt": "2026-10-22T00:01:36.756987+00:00",
+      "rawPath": "research/icon-sources/adapty-paywall-library.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/adapty-paywall-library.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-3ee69501-4a94-42c1-ab2a-ac7d2e7fd9eb.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231810&Signature=wzgq2QK6FgB9a8rLrRtVUGULMRARSQvOSKvcKhyVC3Geb7nx08MvxCtn7czhZOt25O6pK0CeQ5Ea6TWo8DymZ9mdHGfHbdKwWksz2uAv6B4Xy%2FgVZwnhpG3ZOYtqy0xeSyeani8xPa02c2HOyJVOHIsd2O4gn2%2FXFubsJy3SjbhkXpvjjch%2FD5ReS4CJG8Zja%2BE8kTSvGz0EsIEyvnJYyT7Z%2BJZAbPGIkCWeEMJOxOeNiBmi5%2F9azQVFAWkNjUG2h5DjgNaUe1X2bIsg1Aw6T7A6eBZ%2B5YLAYbh4eyXzSwGAp5eNEL%2BsUWilvo1csZSZGsLI1Iz6vEOfQpuOCYOLjA%3D%3D"
+  },
+  {
+    "slug": "paywallpro",
+    "icon": {
+      "slug": "paywallpro",
+      "sourcePage": "https://www.paywallpro.app/",
+      "sourceUrl": "https://cdn.dingyuebao.cn/paywall/assets/favicon.ico",
+      "mime": "image/vnd.microsoft.icon",
+      "bytes": 67646,
+      "checkedAt": "2026-10-22T00:01:37.491594+00:00",
+      "rawPath": "research/icon-sources/paywallpro.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/paywallpro.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-f53ec9b7-8e1d-49dc-b614-c55344629776.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793231981&Signature=qQikS57YJpWFRflcN8%2FuSLy8GSAis1ur38CdU4O77j4ZGoCtMd%2BEbW8qhf0ACdb3%2FaoZh8vmgks0eOqiIN4W2R89yd0SjcY7lWiSbcTLa4s9t%2FCQuNlcQYod7sT1gv82ma7aMH%2BrNLwJjQj0kYI63JYBhmQqEjQMM861Hnu9IFYd5TvPFBxOtZ%2FGzn6KDALWohB9DBwriPuXlINEyj6X2qkUfG%2Bb5xF0DhRD4FqJhBT0pU9M2jgSPqeEjCXYVvfAGs03MWEcp%2B3wcTGybwIacl2QvNe%2F6Uyqj366FidwlUoET%2BeEzoGFX1Idb5gM25SwJac4ig7vRyJFQwzZMp3Auw%3D%3D"
+  },
+  {
+    "slug": "sendfolio",
+    "icon": {
+      "slug": "sendfolio",
+      "sourcePage": "https://sendfolio.com/",
+      "sourceUrl": "https://sendfolio.com/static/images/favicons/apple-touch-icon.5b82f703389c.png",
+      "mime": "image/png",
+      "bytes": 2239,
+      "checkedAt": "2026-10-22T00:01:38.380134+00:00",
+      "rawPath": "research/icon-sources/sendfolio.raw"
+    },
+    "previewKind": "source-page preview",
+    "image": "/images/sendfolio.webp",
+    "sourceUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-a952c5e7-446a-4fc3-9081-d80bfe4179d6.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1793232055&Signature=IgLhUoAN%2FgMYT23c5AHQorq3COipe%2Fwz3mMfCzKFDa6F8zrtVzY7DupWGxlEHhmceHtDD%2F%2FxHimPoysTCedRNIE0AWAhMztsuJH8SZjqsoGFMOBzDmxkgmn5Am4Oww2g8f8kD8dpbQAwCA5VVb84fdd%2FAKGdOhoyk3aU1eLrNavp4w169fIP9yjryPyJFDQMWQBOrneleO7KVwEnYd0FZY6dIBFGDQcFtnDVSzDU4ZElvpuFzPkxWisamWIeZnAkPDkompflMvtnLqq%2Fp66S4UWPPiUUhd2qiEYfC97PgXc7MwQO4wflx1lCplAOO8HwYlLC%2FzPz1Bdg0A%2BYzhYpFA%3D%3D"
+  }
+]

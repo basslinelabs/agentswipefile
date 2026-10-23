@@ -1,0 +1,158 @@
+{
+  "url": "https://jiro.build/mcp",
+  "kind": "integration",
+  "text": "Jiro Build MCP Server \u2014 use 1000+ components from your AI editor\nJiro AI MCP\nConnect Jiro MCP\nto\nYour Daily AI Assistant\nUse JIRO directly inside the AI tools you already use and bring\n1,366\nwebsite sections and full-page templates into your workflow.\nWorks with\nClaude Code\nClaude Desktop\nCodex\nCursor\nLovable\nReplit\nBolt\nVS Code\nAny MCP client\nConnect Jiro MCP\nConnect Jiro MCP\n1,366\ncomponents\n\u00b7\nMCP-powered\nTrusted by\n9,635\n+\nbuilders\n\u00b7\nLogin JIRO \u2192 Connect MCP \u2192 Build\nThe library\n1000+ components,\none prompt away.\nEvery section, UI block and full-page template on Jiro Build \u2014 searchable and installable from your editor right now.\nConnect\nPick your editor,\npaste one line.\nAdd the server, approve the sign-in your browser opens, and you are connected. No keys to generate, nothing to paste into a .env file.\nClaude Code\nClaude Desktop\nCodex\nCursor\nLovable\nReplit\nBolt\nVS Code\nAny MCP client\nConnect\nClaude Code\nTerminal\nCopy\nclaude mcp add --transport http jiro https://mcp.jiro.build\nThen run\nclaude\n, type\n/mcp\n, pick\njiro\n, hit\nAuthenticate\n.\nConnect\nClaude Desktop\nServer URL\nCopy\nhttps://mcp.jiro.build\nSettings \u2192 Connectors \u2192\nAdd custom connector\n\u2192 name it\nJiro Build\n, paste this URL \u2192 approve the sign-in your browser opens.\nConnect\nCodex\n~/.codex/config.toml\nCopy\n[mcp_servers.jiro]\nurl = \"https://mcp.jiro.build\"\nDrop it in\n~/.codex/config.toml\n, then run\ncodex mcp login jiro\n.\nConnect\nCursor\n~/.cursor/mcp.json\nCopy\n{\n  \"mcpServers\": {\n    \"jiro\": {\n      \"url\": \"https://mcp.jiro.build\"\n    }\n  }\n}\nPaste it into Cursor's MCP settings or\n~/.cursor/mcp.json\n, then click the server to sign in.\nConnect\nLovable\nServer URL\nCopy\nhttps://mcp.jiro.build\nConnectors \u2192\n+\n\u2192\nMCP server\n\u2192 name + URL \u2192\nAdd & authorize\n.\nConnect\nReplit\nServer URL\nCopy\nhttps://mcp.jiro.build\nIn the Agent's MCP/integrations settings, add a remote MCP server with this URL, then approve the sign-in.\nConnect\nBolt\nServer URL\nCopy\nhttps://mcp.jiro.build\nConnectors (MCP) \u2192\nCustom MCP server\n\u2192 name + URL, Transport\nHTTP\n, Auth\nMCP OAuth\n\u2192\nConnect\n.\nConnect\nVS Code\n.vscode/mcp.json\nCopy\n{\n  \"servers\": {\n    \"jiro\": {\n      \"type\": \"http\",\n      \"url\": \"https://mcp.jiro.build\"\n    }\n  }\n}\nCommand Palette \u2192\nMCP: Add Server\n\u2192\nHTTP\n\u2192 the URL, or paste this into\n.vscode/mcp.json\n\u2014 then trust it, sign in, and use it in agent mode.\nConnect\nAny MCP client\nServer URL\nCopy\nhttps://mcp.jiro.build\nPoint it at\nhttps://mcp.jiro.build\n\u2014 anything supporting MCP over Streamable HTTP with OAuth works.\nGot questions?\nWe've got answers.\nEverything you need to know about the Jiro Build MCP server.\nIs there an API key?\nWhich editors work?\nDoes it work with free accounts?\nWhat counts against my daily limit?\nHow do I disconnect an editor?",
+  "links": [
+    {
+      "label": "Connect Jiro MCP Connect Jiro MCP",
+      "url": "https://jiro.build/mcp#connect"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/dentist-clinic-header-dental"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/creative-digital-studio-header-pixelforge"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/templates/agency/landscaping-services-landing-page-greenscape"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/designer-portfolio-header-onkon"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/templates/agency/roofing-and-home-renovation-landing-page-ziroroof"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/entertainment-platform-header-visura"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/pet-care-header-section-kittypaw"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/ai-employee-marketing-header-vetala"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/creative-design-agency-header-orvan"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/road-trip-and-adventure-travel-header-roamer"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/digital-art-3d-header-cube"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/templates/agency/ai-seo-agency-landing-page"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/interactive-ai-mascot-technology-animoraal"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/templates/events-conferences/ai-learning-meetup-landing-page-monday"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/book-library-header-reado"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/developer-portfolio-header-niron"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/video-photography-studio-header"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/smokey-peace-header"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/roofing-and-home-renovation-header-ziroroof"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/dream-world-park-header-whimsy"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/mindful-living-and-slow-lifestyle-header-zenpanda"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/human-synthesis-header-the-world"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/luxury-residential-properties-header-estaymart"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/ai-viral-clip-generator-header-viraclip"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/templates/health-wellness/dental-clinic-landing-page-dental"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/digital-art-header-auren"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/templates/travel-hospitality/luxury-resort-and-vacation-rentals-landing-page-palmora"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/ai-kids-machine-learning-header"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/creative-studio-header"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/travel-tourism-header-escape"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/pet-care-header-cozy"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/ai-creative-workflow-platform-header-creativflow"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/ai-chatbot-agent-header-robo"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/templates/local-services/restaurant-landing-page-rumindo"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/components/header/jellypo-header-section"
+    },
+    {
+      "label": "",
+      "url": "https://jiro.build/templates/agency/halal-travel-business-agency-landing-page-safar"
+    }
+  ],
+  "finalUrl": "https://jiro.build/mcp",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

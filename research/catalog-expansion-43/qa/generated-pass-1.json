@@ -1,0 +1,18 @@
+{
+  "phase": "generated-pass-1-before-latest-vendor-review-recompile",
+  "checks": {
+    "resourceCount": 109,
+    "incumbentUnchangedExceptTopics": true,
+    "featuredOrder": [
+      "bassline",
+      "mobbin",
+      "refero"
+    ],
+    "totalHtmlFiles": 135,
+    "resourcePages": 109,
+    "newImagesLocalWebP": true,
+    "newIconsLocalWebP": true,
+    "schemaAndLinkIssues": 0
+  },
+  "issues": []
+}

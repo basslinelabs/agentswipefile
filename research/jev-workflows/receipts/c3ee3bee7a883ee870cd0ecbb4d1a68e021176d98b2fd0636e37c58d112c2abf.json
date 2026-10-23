@@ -1,0 +1,1 @@
+{"cache_hit":false,"endpoint":"https://openrouter.ai/api/alpha/decisions","metadata":{"purpose":"workflow classification and exact source-span selection","resource":"backgrounds-supply-freebies"},"request_sha256":"c3ee3bee7a883ee870cd0ecbb4d1a68e021176d98b2fd0636e37c58d112c2abf","requested_model":"typesafe/jev-1.14","started_at_unix":1792568554.234024,"status":"pending"}

@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-21T19:51:42.499770+00:00",
+  "title": "Design System: Agent Swipe File",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Primary",
+        "tonalRamp": [
+          "oklch(15% 0.1714 262.61)",
+          "oklch(25% 0.1714 262.61)",
+          "oklch(35% 0.1714 262.61)",
+          "oklch(45% 0.1714 262.61)",
+          "oklch(60% 0.1714 262.61)",
+          "oklch(72% 0.1714 262.61)",
+          "oklch(84% 0.1714 262.61)",
+          "oklch(95% 0.1714 262.61)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Primary Hover",
+        "tonalRamp": [
+          "oklch(15% 0.1326 261.63)",
+          "oklch(25% 0.1326 261.63)",
+          "oklch(35% 0.1326 261.63)",
+          "oklch(45% 0.1326 261.63)",
+          "oklch(60% 0.1326 261.63)",
+          "oklch(72% 0.1326 261.63)",
+          "oklch(84% 0.1326 261.63)",
+          "oklch(95% 0.1326 261.63)"
+        ]
+      },
+      "neutral-bg": {
+        "role": "neutral",
+        "displayName": "Neutral Bg",
+        "canonical": "#FAF8F2",
+        "tonalRamp": [
+          "oklch(15% 0.0082 91.48)",
+          "oklch(25% 0.0082 91.48)",
+          "oklch(35% 0.0082 91.48)",
+          "oklch(45% 0.0082 91.48)",
+          "oklch(60% 0.0082 91.48)",
+          "oklch(72% 0.0082 91.48)",
+          "oklch(84% 0.0082 91.48)",
+          "oklch(95% 0.0082 91.48)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "#FFFEFA",
+        "tonalRamp": [
+          "oklch(15% 0.0054 95.10)",
+          "oklch(25% 0.0054 95.10)",
+          "oklch(35% 0.0054 95.10)",
+          "oklch(45% 0.0054 95.10)",
+          "oklch(60% 0.0054 95.10)",
+          "oklch(72% 0.0054 95.10)",
+          "oklch(84% 0.0054 95.10)",
+          "oklch(95% 0.0054 95.10)"
+        ]
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "Rail",
+        "canonical": "#F4F1E9",
+        "tonalRamp": [
+          "oklch(15% 0.0111 89.72)",
+          "oklch(25% 0.0111 89.72)",
+          "oklch(35% 0.0111 89.72)",
+          "oklch(45% 0.0111 89.72)",
+          "oklch(60% 0.0111 89.72)",
+          "oklch(72% 0.0111 89.72)",
+          "oklch(84% 0.0111 89.72)",
+          "oklch(95% 0.0111 89.72)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0584 261.19)",
+          "oklch(25% 0.0584 261.19)",
+          "oklch(35% 0.0584 261.19)",
+          "oklch(45% 0.0584 261.19)",
+          "oklch(60% 0.0584 261.19)",
+          "oklch(72% 0.0584 261.19)",
+          "oklch(84% 0.0584 261.19)",
+          "oklch(95% 0.0584 261.19)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0405 264.82)",
+          "oklch(25% 0.0405 264.82)",
+          "oklch(35% 0.0405 264.82)",
+          "oklch(45% 0.0405 264.82)",
+          "oklch(60% 0.0405 264.82)",
+          "oklch(72% 0.0405 264.82)",
+          "oklch(84% 0.0405 264.82)",
+          "oklch(95% 0.0405 264.82)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#E1DDD4",
+        "tonalRamp": [
+          "oklch(15% 0.0129 86.83)",
+          "oklch(25% 0.0129 86.83)",
+          "oklch(35% 0.0129 86.83)",
+          "oklch(45% 0.0129 86.83)",
+          "oklch(60% 0.0129 86.83)",
+          "oklch(72% 0.0129 86.83)",
+          "oklch(84% 0.0129 86.83)",
+          "oklch(95% 0.0129 86.83)"
+        ]
+      },
+      "pink": {
+        "role": "secondary",
+        "displayName": "Pink",
+        "tonalRamp": [
+          "oklch(15% 0.0313 12.83)",
+          "oklch(25% 0.0313 12.83)",
+          "oklch(35% 0.0313 12.83)",
+          "oklch(45% 0.0313 12.83)",
+          "oklch(60% 0.0313 12.83)",
+          "oklch(72% 0.0313 12.83)",
+          "oklch(84% 0.0313 12.83)",
+          "oklch(95% 0.0313 12.83)"
+        ]
+      },
+      "butter": {
+        "role": "secondary",
+        "displayName": "Butter",
+        "tonalRamp": [
+          "oklch(15% 0.0796 95.95)",
+          "oklch(25% 0.0796 95.95)",
+          "oklch(35% 0.0796 95.95)",
+          "oklch(45% 0.0796 95.95)",
+          "oklch(60% 0.0796 95.95)",
+          "oklch(72% 0.0796 95.95)",
+          "oklch(84% 0.0796 95.95)",
+          "oklch(95% 0.0796 95.95)"
+        ]
+      },
+      "mint": {
+        "role": "secondary",
+        "displayName": "Mint",
+        "tonalRamp": [
+          "oklch(15% 0.0292 130.74)",
+          "oklch(25% 0.0292 130.74)",
+          "oklch(35% 0.0292 130.74)",
+          "oklch(45% 0.0292 130.74)",
+          "oklch(60% 0.0292 130.74)",
+          "oklch(72% 0.0292 130.74)",
+          "oklch(84% 0.0292 130.74)",
+          "oklch(95% 0.0292 130.74)"
+        ]
+      },
+      "lilac": {
+        "role": "secondary",
+        "displayName": "Lilac",
+        "tonalRamp": [
+          "oklch(15% 0.0262 297.91)",
+          "oklch(25% 0.0262 297.91)",
+          "oklch(35% 0.0262 297.91)",
+          "oklch(45% 0.0262 297.91)",
+          "oklch(60% 0.0262 297.91)",
+          "oklch(72% 0.0262 297.91)",
+          "oklch(84% 0.0262 297.91)",
+          "oklch(95% 0.0262 297.91)"
+        ]
+      },
+      "periwinkle": {
+        "role": "secondary",
+        "displayName": "Periwinkle",
+        "tonalRamp": [
+          "oklch(15% 0.0256 268.84)",
+          "oklch(25% 0.0256 268.84)",
+          "oklch(35% 0.0256 268.84)",
+          "oklch(45% 0.0256 268.84)",
+          "oklch(60% 0.0256 268.84)",
+          "oklch(72% 0.0256 268.84)",
+          "oklch(84% 0.0256 268.84)",
+          "oklch(95% 0.0256 268.84)"
+        ]
+      },
+      "tag-ads-bg": {
+        "role": "secondary",
+        "displayName": "Tag Ads Bg",
+        "canonical": "#e8eefb",
+        "tonalRamp": [
+          "oklch(15% 0.0187 265.98)",
+          "oklch(25% 0.0187 265.98)",
+          "oklch(35% 0.0187 265.98)",
+          "oklch(45% 0.0187 265.98)",
+          "oklch(60% 0.0187 265.98)",
+          "oklch(72% 0.0187 265.98)",
+          "oklch(84% 0.0187 265.98)",
+          "oklch(95% 0.0187 265.98)"
+        ]
+      },
+      "tag-ads-ink": {
+        "role": "secondary",
+        "displayName": "Tag Ads Ink",
+        "canonical": "#284e91",
+        "tonalRamp": [
+          "oklch(15% 0.1189 260.82)",
+          "oklch(25% 0.1189 260.82)",
+          "oklch(35% 0.1189 260.82)",
+          "oklch(45% 0.1189 260.82)",
+          "oklch(60% 0.1189 260.82)",
+          "oklch(72% 0.1189 260.82)",
+          "oklch(84% 0.1189 260.82)",
+          "oklch(95% 0.1189 260.82)"
+        ]
+      },
+      "tag-ugc-bg": {
+        "role": "secondary",
+        "displayName": "Tag Ugc Bg",
+        "canonical": "#f5e7ec",
+        "tonalRamp": [
+          "oklch(15% 0.0165 353.64)",
+          "oklch(25% 0.0165 353.64)",
+          "oklch(35% 0.0165 353.64)",
+          "oklch(45% 0.0165 353.64)",
+          "oklch(60% 0.0165 353.64)",
+          "oklch(72% 0.0165 353.64)",
+          "oklch(84% 0.0165 353.64)",
+          "oklch(95% 0.0165 353.64)"
+        ]
+      },
+      "tag-ugc-ink": {
+        "role": "secondary",
+        "displayName": "Tag Ugc Ink",
+        "canonical": "#864059",
+        "tonalRamp": [
+          "oklch(15% 0.0998 359.07)",
+          "oklch(25% 0.0998 359.07)",
+          "oklch(35% 0.0998 359.07)",
+          "oklch(45% 0.0998 359.07)",
+          "oklch(60% 0.0998 359.07)",
+          "oklch(72% 0.0998 359.07)",
+          "oklch(84% 0.0998 359.07)",
+          "oklch(95% 0.0998 359.07)"
+        ]
+      },
+      "tag-emails-bg": {
+        "role": "secondary",
+        "displayName": "Tag Emails Bg",
+        "canonical": "#f6edcc",
+        "tonalRamp": [
+          "oklch(15% 0.0442 94.47)",
+          "oklch(25% 0.0442 94.47)",
+          "oklch(35% 0.0442 94.47)",
+          "oklch(45% 0.0442 94.47)",
+          "oklch(60% 0.0442 94.47)",
+          "oklch(72% 0.0442 94.47)",
+          "oklch(84% 0.0442 94.47)",
+          "oklch(95% 0.0442 94.47)"
+        ]
+      },
+      "tag-emails-ink": {
+        "role": "secondary",
+        "displayName": "Tag Emails Ink",
+        "canonical": "#6b571f",
+        "tonalRamp": [
+          "oklch(15% 0.0780 89.15)",
+          "oklch(25% 0.0780 89.15)",
+          "oklch(35% 0.0780 89.15)",
+          "oklch(45% 0.0780 89.15)",
+          "oklch(60% 0.0780 89.15)",
+          "oklch(72% 0.0780 89.15)",
+          "oklch(84% 0.0780 89.15)",
+          "oklch(95% 0.0780 89.15)"
+        ]
+      },
+      "tag-sms-bg": {
+        "role": "secondary",
+        "displayName": "Tag Sms Bg",
+        "canonical": "#e4eee4",
+        "tonalRamp": [
+          "oklch(15% 0.0170 145.44)",
+          "oklch(25% 0.0170 145.44)",
+          "oklch(35% 0.0170 145.44)",
+          "oklch(45% 0.0170 145.44)",
+          "oklch(60% 0.0170 145.44)",
+          "oklch(72% 0.0170 145.44)",
+          "oklch(84% 0.0170 145.44)",
+          "oklch(95% 0.0170 145.44)"
+        ]
+      },
+      "tag-sms-ink": {
+        "role": "secondary",
+        "displayName": "Tag Sms Ink",
+        "canonical": "#386044",
+        "tonalRamp": [
+          "oklch(15% 0.0647 152.70)",
+          "oklch(25% 0.0647 152.70)",
+          "oklch(35% 0.0647 152.70)",
+          "oklch(45% 0.0647 152.70)",
+          "oklch(60% 0.0647 152.70)",
+          "oklch(72% 0.0647 152.70)",
+          "oklch(84% 0.0647 152.70)",
+          "oklch(95% 0.0647 152.70)"
+        ]
+      },
+      "tag-websites-bg": {
+        "role": "secondary",
+        "displayName": "Tag Websites Bg",
+        "canonical": "#ece9f8",
+        "tonalRamp": [
+          "oklch(15% 0.0203 295.18)",
+          "oklch(25% 0.0203 295.18)",
+          "oklch(35% 0.0203 295.18)",
+          "oklch(45% 0.0203 295.18)",
+          "oklch(60% 0.0203 295.18)",
+          "oklch(72% 0.0203 295.18)",
+          "oklch(84% 0.0203 295.18)",
+          "oklch(95% 0.0203 295.18)"
+        ]
+      },
+      "tag-websites-ink": {
+        "role": "secondary",
+        "displayName": "Tag Websites Ink",
+        "canonical": "#594879",
+        "tonalRamp": [
+          "oklch(15% 0.0808 299.04)",
+          "oklch(25% 0.0808 299.04)",
+          "oklch(35% 0.0808 299.04)",
+          "oklch(45% 0.0808 299.04)",
+          "oklch(60% 0.0808 299.04)",
+          "oklch(72% 0.0808 299.04)",
+          "oklch(84% 0.0808 299.04)",
+          "oklch(95% 0.0808 299.04)"
+        ]
+      },
+      "tag-apps-bg": {
+        "role": "secondary",
+        "displayName": "Tag Apps Bg",
+        "canonical": "#e4eef0",
+        "tonalRamp": [
+          "oklch(15% 0.0110 211.04)",
+          "oklch(25% 0.0110 211.04)",
+          "oklch(35% 0.0110 211.04)",
+          "oklch(45% 0.0110 211.04)",
+          "oklch(60% 0.0110 211.04)",
+          "oklch(72% 0.0110 211.04)",
+          "oklch(84% 0.0110 211.04)",
+          "oklch(95% 0.0110 211.04)"
+        ]
+      },
+      "tag-apps-ink": {
+        "role": "secondary",
+        "displayName": "Tag Apps Ink",
+        "canonical": "#355e66",
+        "tonalRamp": [
+          "oklch(15% 0.0477 211.49)",
+          "oklch(25% 0.0477 211.49)",
+          "oklch(35% 0.0477 211.49)",
+          "oklch(45% 0.0477 211.49)",
+          "oklch(60% 0.0477 211.49)",
+          "oklch(72% 0.0477 211.49)",
+          "oklch(84% 0.0477 211.49)",
+          "oklch(95% 0.0477 211.49)"
+        ]
+      },
+      "tag-social-bg": {
+        "role": "secondary",
+        "displayName": "Tag Social Bg",
+        "canonical": "#eee6f3",
+        "tonalRamp": [
+          "oklch(15% 0.0193 312.80)",
+          "oklch(25% 0.0193 312.80)",
+          "oklch(35% 0.0193 312.80)",
+          "oklch(45% 0.0193 312.80)",
+          "oklch(60% 0.0193 312.80)",
+          "oklch(72% 0.0193 312.80)",
+          "oklch(84% 0.0193 312.80)",
+          "oklch(95% 0.0193 312.80)"
+        ]
+      },
+      "tag-social-ink": {
+        "role": "secondary",
+        "displayName": "Tag Social Ink",
+        "canonical": "#684b7b",
+        "tonalRamp": [
+          "oklch(15% 0.0828 311.17)",
+          "oklch(25% 0.0828 311.17)",
+          "oklch(35% 0.0828 311.17)",
+          "oklch(45% 0.0828 311.17)",
+          "oklch(60% 0.0828 311.17)",
+          "oklch(72% 0.0828 311.17)",
+          "oklch(84% 0.0828 311.17)",
+          "oklch(95% 0.0828 311.17)"
+        ]
+      },
+      "tag-presentations-bg": {
+        "role": "secondary",
+        "displayName": "Tag Presentations Bg",
+        "canonical": "#f6eadf",
+        "tonalRamp": [
+          "oklch(15% 0.0197 65.14)",
+          "oklch(25% 0.0197 65.14)",
+          "oklch(35% 0.0197 65.14)",
+          "oklch(45% 0.0197 65.14)",
+          "oklch(60% 0.0197 65.14)",
+          "oklch(72% 0.0197 65.14)",
+          "oklch(84% 0.0197 65.14)",
+          "oklch(95% 0.0197 65.14)"
+        ]
+      },
+      "tag-presentations-ink": {
+        "role": "secondary",
+        "displayName": "Tag Presentations Ink",
+        "canonical": "#7c5238",
+        "tonalRamp": [
+          "oklch(15% 0.0685 52.19)",
+          "oklch(25% 0.0685 52.19)",
+          "oklch(35% 0.0685 52.19)",
+          "oklch(45% 0.0685 52.19)",
+          "oklch(60% 0.0685 52.19)",
+          "oklch(72% 0.0685 52.19)",
+          "oklch(84% 0.0685 52.19)",
+          "oklch(95% 0.0685 52.19)"
+        ]
+      },
+      "tag-context-bg": {
+        "role": "secondary",
+        "displayName": "Tag Context Bg",
+        "canonical": "#e9edf3",
+        "tonalRamp": [
+          "oklch(15% 0.0092 258.34)",
+          "oklch(25% 0.0092 258.34)",
+          "oklch(35% 0.0092 258.34)",
+          "oklch(45% 0.0092 258.34)",
+          "oklch(60% 0.0092 258.34)",
+          "oklch(72% 0.0092 258.34)",
+          "oklch(84% 0.0092 258.34)",
+          "oklch(95% 0.0092 258.34)"
+        ]
+      },
+      "tag-context-ink": {
+        "role": "secondary",
+        "displayName": "Tag Context Ink",
+        "canonical": "#42526e",
+        "tonalRamp": [
+          "oklch(15% 0.0507 261.39)",
+          "oklch(25% 0.0507 261.39)",
+          "oklch(35% 0.0507 261.39)",
+          "oklch(45% 0.0507 261.39)",
+          "oklch(60% 0.0507 261.39)",
+          "oklch(72% 0.0507 261.39)",
+          "oklch(84% 0.0507 261.39)",
+          "oklch(95% 0.0507 261.39)"
+        ]
+      },
+      "tag-design-bg": {
+        "role": "secondary",
+        "displayName": "Tag Design Bg",
+        "canonical": "#ecefdf",
+        "tonalRamp": [
+          "oklch(15% 0.0214 115.43)",
+          "oklch(25% 0.0214 115.43)",
+          "oklch(35% 0.0214 115.43)",
+          "oklch(45% 0.0214 115.43)",
+          "oklch(60% 0.0214 115.43)",
+          "oklch(72% 0.0214 115.43)",
+          "oklch(84% 0.0214 115.43)",
+          "oklch(95% 0.0214 115.43)"
+        ]
+      },
+      "tag-design-ink": {
+        "role": "secondary",
+        "displayName": "Tag Design Ink",
+        "canonical": "#566236",
+        "tonalRamp": [
+          "oklch(15% 0.0669 121.46)",
+          "oklch(25% 0.0669 121.46)",
+          "oklch(35% 0.0669 121.46)",
+          "oklch(45% 0.0669 121.46)",
+          "oklch(60% 0.0669 121.46)",
+          "oklch(72% 0.0669 121.46)",
+          "oklch(84% 0.0669 121.46)",
+          "oklch(95% 0.0669 121.46)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Printed headline",
+        "purpose": "Condensed italic collection and page titles."
+      },
+      "flourish": {
+        "displayName": "Serif flourish",
+        "purpose": "Wordmark File, masthead emphasis and editorial section headings."
+      },
+      "body": {
+        "displayName": "Readable facts",
+        "purpose": "Workflow context, pricing, forms and source assessment."
+      }
+    },
+    "shadows": [
+      {
+        "name": "source-preview",
+        "value": "0 10px 28px #584e3810",
+        "purpose": "Subtle lift beneath the canonical source preview."
+      },
+      {
+        "name": "toast",
+        "value": "0 6px 24px #24242421",
+        "purpose": "Neutral elevation beneath temporary status feedback."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state",
+        "value": "180\u2013250ms cubic-bezier(.22,.8,.25,1)",
+        "purpose": "Control feedback; reduced-motion support suppresses animation."
+      },
+      {
+        "name": "paper-settle",
+        "value": "700ms cubic-bezier(.22,.8,.25,1)",
+        "purpose": "A single settle on the home brand poster; reduced motion disables it."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "1450px"
+      },
+      {
+        "name": "two-column-desktop",
+        "value": "1250px"
+      },
+      {
+        "name": "inline-inspector",
+        "value": "980px"
+      },
+      {
+        "name": "mobile",
+        "value": "700px"
+      },
+      {
+        "name": "single-column",
+        "value": "420px"
+      }
+    ],
+    "brandKit": {
+      "approvedDisplay": "branding/brand-kit/logos/primary-color-transparent.png",
+      "publicLibrary": "/brand/",
+      "download": "/downloads/agentswipefile-brand-kit.zip",
+      "masthead": "full-width transparent artwork; ten written asset chips; horizontal phone chips",
+      "sourceFormats": "expressive raster display art and separately labeled native vector utility marks"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Copy the brief or continue to the next action.",
+      "html": "<button class=\"ds-primary\">Copy agent brief</button>",
+      "css": ".ds-primary{font:600 13px/1.35 Manrope,system-ui,sans-serif;background:var(--blue,#1646ac);color:white;padding:13px 20px;border:0;border-radius:8px;min-height:46px;cursor:pointer;transition:background .18s,transform .18s}.ds-primary:hover{background:#103781}.ds-primary:active{transform:translateY(1px)}.ds-primary:focus-visible{outline:2px solid #1646ac;outline-offset:4px}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "description": "A source visit or secondary choice.",
+      "html": "<button class=\"ds-secondary\">Visit resource</button>",
+      "css": ".ds-secondary{font:600 13px/1.35 Manrope,system-ui,sans-serif;background:#edeae2;border:0;border-radius:8px;color:#223351;padding:13px 20px;min-height:46px;cursor:pointer}.ds-secondary:hover{background:#f0f4fd;color:#1646ac}.ds-secondary:focus-visible{outline:2px solid #1646ac;outline-offset:4px}"
+    },
+    {
+      "name": "Search field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A compact warm-white search control with visible keyboard focus.",
+      "html": "<label class=\"ds-search\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m16 16 4 4\"/></svg><input aria-label=\"Search resources\" placeholder=\"Search resources\u2026\"></label>",
+      "css": ".ds-search{display:flex;align-items:center;gap:9px;border:1px solid #bfb7a8;border-radius:8px;height:44px;padding:0 13px;background:#fff;color:#63738e}.ds-search input{font:400 13px Manrope,system-ui,sans-serif;min-width:0;border:0;background:transparent;outline:none;width:100%;height:100%;color:#223351}.ds-search:focus-within{border-color:#1646ac;outline:2px solid #1646ac;outline-offset:3px}"
+    },
+    {
+      "name": "Asset navigation",
+      "kind": "nav",
+      "description": "A neutral current-category surface with written name and source count.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Asset types\"><a href=\"/libraries/apps/\" aria-current=\"page\">Apps <span>12</span></a><a href=\"/libraries/emails/\">Emails <span>13</span></a></nav>",
+      "css": ".ds-nav{display:grid;gap:4px;width:210px;padding:12px;background:#f4f1e9;font:400 13px Manrope,system-ui,sans-serif}.ds-nav a{display:flex;justify-content:space-between;padding:10px 11px;border-radius:11px;text-decoration:none;color:#344460}.ds-nav a[aria-current]{background:#e8e6de;color:#103781;font-weight:700}.ds-nav a:hover{background:#dfe6f7}.ds-nav a:focus-visible{outline:2px solid #1646ac;outline-offset:2px}.ds-nav span{font-size:12px;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Documented access",
+      "kind": "chip",
+      "description": "A neutral written label for the documented access method; asset tags carry classification color.",
+      "html": "<span class=\"ds-access\">MCP</span>",
+      "css": ".ds-access{display:inline-flex;font:600 12px/1.5 Manrope,system-ui,sans-serif;background:#f0ede6;color:#49546b;padding:3px 8px;border-radius:6px}"
+    },
+    {
+      "name": "Resource card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "A uniform warm-white source card with explicit asset tags and factual access information.",
+      "html": "<article class=\"ds-card\"><a href=\"/resources/mobbin/\">Mobbin</a><p>UI and UX library</p><span>MCP</span></article>",
+      "css": ".ds-card{font-family:Manrope,system-ui,sans-serif;background:#fff;border:1px solid #e1ddd4;border-radius:16px;padding:20px;color:#223351;max-width:280px}.ds-card a{font-size:16px;font-weight:800;text-decoration:none;color:inherit}.ds-card a:hover{color:#1646ac}.ds-card a:focus-visible{outline:2px solid #1646ac;outline-offset:4px}.ds-card p{font-size:12px;line-height:1.5;color:#49546b;margin:7px 0 14px}.ds-card span{font-size:12px;font-weight:600;background:#f0ede6;color:#49546b;padding:3px 8px;border-radius:6px} .ds-identity{display:flex;align-items:center;gap:10px;margin-bottom:14px}.ds-identity img{width:36px;height:36px;object-fit:contain;padding:3px;border:1px solid #e5e9f1;border-radius:10px;background:#fff}.ds-identity p{margin:3px 0 0}"
+    },
+    {
+      "name": "Asset tags",
+      "kind": "chip",
+      "description": "Reviewed asset categories shown with words and stable muted color pairs.",
+      "html": "<div class=\"ds-tags\"><a class=\"ds-tag ds-ads\" href=\"/libraries/ads/\">Ads</a><a class=\"ds-tag ds-ugc\" href=\"/libraries/ugc/\">UGC</a></div>",
+      "css": ".ds-tags{display:flex;flex-wrap:wrap;gap:6px}.ds-tag{display:inline-flex;align-items:center;min-height:25px;padding:3px 8px;border-radius:5px;font:600 12px/1.5 Manrope,system-ui,sans-serif;text-decoration:none}.ds-ads{background:var(--tag-ads-bg,#e8eefb);color:var(--tag-ads-ink,#284e91)}.ds-ugc{background:var(--tag-ugc-bg,#f5e7ec);color:var(--tag-ugc-ink,#864059)}.ds-tag:hover{text-decoration:underline}.ds-tag:focus-visible{outline:2px solid #1646ac;outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Quiet Archive",
+    "overview": "A creative swipe archive with expressive cobalt lettering, a light beige fine-grain field and uniform warm-white source cards. The original graphic keeps the handmade character in a contained region. Color communicates asset type through written tags; practical source assessment stays calm and legible.",
+    "keyCharacteristics": [
+      "Light beige fine grain, cobalt identity and consistent warm-white source surfaces.",
+      "Condensed italic display type paired with a serif flourish.",
+      "Real source screenshots and icons, with named asset tags and readable workflow facts.",
+      "A persistent desktop inspector and an inline phone preview."
+    ],
+    "rules": [
+      {
+        "name": "The Asset Color Rule",
+        "body": "Reserve classification color for named asset tags; keep card bodies, access badges and working panels neutral. Preserve cobalt for identity and actions.",
+        "section": "colors"
+      },
+      {
+        "name": "The Readable Facts Rule",
+        "body": "Expressive type belongs to identity and headings; descriptions, integrations, pricing, forms and agent briefs use factual, readable type.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "**Do** keep the approved graphic contained and the page grain gentle, with no folds or wrinkles.",
+      "**Do** use one card color and explicit colored asset tags, with neutral access labels.",
+      "**Do** preserve source screenshots, icons and honest access/pricing qualifiers.",
+      "**Do** keep machine-readable formats and full guide links easy to find.",
+      "**Do** use clear focus states and respect reduced motion."
+    ],
+    "donts": [
+      "**Don't** replace actual references with invented product demonstrations.",
+      "**Don't** apply display type to dense workflow facts or small form text.",
+      "**Don't** communicate access or selection through color alone.",
+      "**Don't** add fabricated proof, review scores or unsupported capabilities."
+    ]
+  }
+}

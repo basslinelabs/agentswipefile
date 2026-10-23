@@ -1,0 +1,15 @@
+MAP .impeccable/build/map-inspections/1792606352830739000-23335/index.html
+OVERLAY .impeccable/build/map-inspections/1792606352830739000-23335/overlay.png
+62 regions, 0 errors, 0 partial masks to inspect. Zero errors does not certify crop accuracy. Reference only; no build state or approvals changed.
+warning map: region category-rail: "container": true set in the regions file (the region-size refusal is overridden: one undivided element)
+warning map: region preview-bassline: "bleed": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)
+warning map: region preview-posts-design: "bleed": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)
+warning map: region preview-foreplay: "bleed": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)
+warning map: region preview-really-good-emails: "bleed": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)
+warning map: region preview-mobbin: "bleed": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)
+warning map: region preview-email-love: "bleed": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)
+warning map: region preview-refero: "bleed": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)
+warning map: region preview-deck-gallery: "bleed": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)
+warning map: region preview-getdesign-ai: "bleed": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)
+warning map: region inspector-preview: "bleed": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)
+warning map: 8 grid cells have detail outside named regions. This is a coverage heuristic, not proof of missing components.

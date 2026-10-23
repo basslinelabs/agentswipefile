@@ -1,0 +1,1 @@
+{"cache_hit":false,"endpoint":"https://openrouter.ai/api/alpha/decisions","metadata":{"purpose":"workflow classification and exact source-span selection","resource":"refero"},"request_sha256":"aaf5793487762be0f1b267d7065655c3710579da05141d25d9a6b34ee81db1f7","requested_model":"typesafe/jev-1.14","started_at_unix":1792568911.6889431,"status":"pending"}

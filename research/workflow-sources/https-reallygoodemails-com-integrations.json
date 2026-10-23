@@ -1,0 +1,230 @@
+{
+  "url": "https://reallygoodemails.com/integrations",
+  "kind": "integration",
+  "text": "Email Builder Integrations | RGE Studio\nFits your workflow\nOne click.\nMultiple ways to export.\nPush to any platform\nSend your design directly to your sending platform with our native connectors.\nGrab the HTML\nGrab the code and paste it in your sending platform. Images stay hosted on RGE Studio.\nDownload\nInstantly grab a ZIP file that's ready to deploy, with clean HTML and all images bundled.\nPlays nice with your stack\nFeatured integrations\nRGE Studio email integrations work with any platform already part of your team's workflow.\nExplore the native connectors\n, or learn how to export clean HTML\u00a0code that you'll only have to paste.\nView all\nSalesforce ecosystem\nMarketing & CRM\nEmail platforms\nHigh-volume &\u00a0compliance-ready\nSalesforce\nMarketing Cloud\nLearn more\nSalesforce Account\nEngagement (Pardot)\nLearn more\nHubSpot\nLearn more\nAdobe Marketo Engage\nLearn more\nSlate\nLearn more\nCustom connector\nLearn more\nSalesforce ecosystem\nAlready sending through Salesforce? Design in RGE Studio and push\nstraight into Marketing Cloud or Account Engagement (Pardot), no rebuilding required.\nSalesforce\nMarketing Cloud\nLearn more\nSalesforce Account\nEngagement (Pardot)\nLearn more\nMarketing & CRM\nPowerful CRM integrations to manage contacts, automate workflows, and send campaigns.\nHubspot\nLearn more\nBraze\nLearn more\nIterable\nLearn more\nAdobe Marketo Engage\nLearn more\nSlate\nLearn more\nIterable\nEmail platforms\nCreate in RGE Studio and send through your favorite email platforms, thanks to ESP integrations.\nMailchimp\nLearn more\nKlaviyo\nLearn more\nActiveCampaign\nLearn more\nConstant Contact\nLearn more\nCampaign Monitor\nLearn more\nBrevo\nLearn more\nMailUp\nLearn more\nZoho Mail\nLearn more\nZoho Campaigns\nLearn more\nZeptoMail\nLearn more\nAcumbamail\nLearn more\nGmail\nLearn more\nOutlook Web\nLearn more\nOutlook App\nLearn more\nHigh-volume &\u00a0compliance-ready\nBuilt for regulated industries and high-volume transactional senders.\nAmazon SES\nLearn more\nSendGrid\nLearn more\nTalk to our team\nOr start free\nDesigning in Canva?\nImport your designs straight into RGE Studio and save hours of back-and-forth.\nLearn more\nSet it and ship it\nSee RGE Studio integrations in action\nWatch how RGE Studio takes care of your email creation process from start to finish: from ideation to the approval flow, our builder is the piece you were missing.\nRGE Studio is an HTML email and landing page builder. All work is organized within workspaces, which serve as central hubs for creating, organizing, and managing designs. Each account includes at least one workspace. Multiple workspaces can be assigned to specific brands, business units, or clients, with separate designs, styles, templates, users, and integrations. Multiple workspaces are available on Business and Enterprise plans.\n\nThe Projects tab provides access to email and landing page designs with search and management capabilities. Users can create new emails, landing pages, folders, or import designs from other RGE Studio accounts. The platform includes a template catalog with over 1700 email and landing page templates for various occasions, industries, and seasons.\n\nThe HTML email builder uses drag and drop functionality for adding elements, editing text, and uploading media. Users can modify subject lines, preheaders, and UTMs in the Edit Details page. Additional functions include sending test emails, creating templates, exporting to email service providers, and initiating team review processes. Designs can be organized using folders and located using the search function.\n\nThe Library tab stores reusable content including templates, saved rows, and uploaded media. Saved rows are reusable content blocks that can be added to multiple designs. Synced rows are saved rows that automatically update across all designs when edited, such as headers or footers used in multiple newsletters.\n\nThe Settings tab manages workspace-specific configurations. Each workspace has independent settings, styles, templates, user permissions, and connectors. The Styles feature establishes centralized brand guidelines controlling colors, typography, and overall brand appearance. Connectors enable export of designs to email sending platforms, marketing automation systems, and email applications. Designs can be exported to any platform by copying HTML or creating custom connectors.\n\nUser management includes role assignment and access control. Available roles include admin, manager, editor, and contributor. User roles and permissions control editing access and visibility of sensitive information. This feature is available on Professional, Business, and Enterprise plans. Users can be assigned to individual workspaces or multiple workspaces as needed. Advanced permissions control access to specific editing options, allowing restriction of junior team members while granting full access to senior staff.\n\nWhen creating a new workspace, users can copy settings from existing workspaces including styles, templates, and saved rows, or start from scratch.\n\nThe builder interface consists of the Stage (canvas for dragging and dropping content blocks and rows) and the Sidebar (controls for adjusting properties like colors, fonts, and padding). Content blocks include text elements (title, paragraph, list) and media elements (images, videos, gifs). Rows define horizontal layout structure and column arrangement. The Settings tab establishes global design elements that rows and content blocks inherit. If Styles are configured in the workspace, settings apply automatically to new designs.\n\nBrand Styles and Advanced Style Kit lock fonts, colors, buttons, and spacing so projects start on-brand. Advanced User Permissions control who can edit brand settings, templates, and designs.\n\nThe approval workflow system includes commenting directly on designs. The Activity Dashboard displays project activity including comments and design review updates.\n\nSmart Check identifies issues before export including missing links, missing subject lines, large images, and large HTML files. The AI Assistant adds ALT text to images, identifies typos and grammatical errors, and checks language translations. Once a design is approved through the Approval Flow, it is locked to prevent alterations.\n\nAccessibility features include clean, structured HTML generation with semantic heading levels (H1, H2, H3). Smart Check identifies accessibility issues including missing headings, missing alt text, language attribute problems, small text, and color contrast issues. Mobile design mode adjusts text size, element visibility, stacking, and padding for smaller screens. Bulk alt text addition scans all images and allows adding alt text across multiple images simultaneously. Dark mode preview enables design refinement for dark backgrounds. The editor aligns with WCAG 2.2 accessibility principles.\nYour best ally in a tool migration\nMigrating ESPs? Your designs move over in under 10 seconds\nYour team has outgrown your current ESP, but the thought of migrating to a new one gives you cold sweats?\nBy using RGE Studio alongside Pardot, Minnesota State Mankato moved\nfrom Oracle to Pardot in a breeze\n, cutting costs, shortening deployment time, and keeping the whole Uni running without interruption.\n40+ departments stayed on one platform through the switch\nUnder 10 seconds to move a design from Studio into Pardot\n50% faster approvals once the new workflow was in place\nRead Mankato's story\n\"\nRGE Studio has evolved with us and provided solutions as new challenges come.\n\"\nKyle Snay\nCRM Administrator\nMinnesota State University, Mankato\nTailored to your email production workflow\nMeet your team where the work already happens\nTired of chasing notifications across five different tools? RGE Studio's integrations plug straight into the\nproject management tools\nyour team already runs on: Slack, Jira, or whatever is in your stack.\nReal-time automation\nUse webhooks to trigger real-time updates from RGE Studio to Slack, Jira, and other project management tools.\nTrigger approval workflows\nAutomate approvals and notify stakeholders the moment something needs their eyes.\nExport anywhere (no, seriously)\nHave a unique tool stack? RGE Studio's\nCustom Connector\nlets your team export email and landing page designs anywhere.\n65%\nof SDK customers achieve ROI in less than six months\n80%\nof teams integrated our builder in under 3 weeks. Half did it in just one week!\nFAQs\nHow often are new integrations added to RGE Studio?\nWe're always adding connectors based on what our community asks for. If you don't see yours yet,\nlet us know\n. Remember that a native integration isn't necessary to connect RGE Studio to your platforms: our\nCustom Connector\nworks with everything.\nCan I request an integration that is not listed here?\nYes. If your platform isn't in the list, you can\nvote for it\nto flag demand to our product team, or set up a\nCustom Connector\nand start using it immediately without waiting on a native build.\nHow do I know which integration is right for my workflow?\nStart with the native connector list. If your platform's there (Salesforce Marketing Cloud, Pardot, HubSpot, Mailchimp, and 20 more), that's a one-click, no-setup integration built for it. Not listed? The Custom Connector works with virtually any platform that accepts webhooks. Prefer to skip integrations entirely? Clean HTML export works everywhere, no setup required. Some teams use a mix of methods. It's really up to what your team prefers.\nDo integrations vary by plan or setup?\nCore integrations are available on every plan, including free. Two things scale up: managing separate connectors across multiple workspaces (Business and Enterprise), and real-time webhook-based automation into tools like Slack or Jira (Enterprise only). Check what is included in each plan at the\nPricing page\n.\nCan teams use more than one integration at a time?\nYes, there's no limit. Agencies and larger teams often set up a separate workspace per client or department, each with its own connector, so a\nHubSpot\nworkspace and a\nSalesforce Marketing Cloud\nworkspace can run side by side without mixing up credentials.\nCan agencies manage integrations separately for each client?\nYes. If you're running email for multiple clients who use the same or different sending platforms, you can set up a\nseparate workspace\nfor each one, each with its own connected account. An agency with 10 clients all on HubSpot, for example, can create 10 workspaces, each connected to that client's specific HubSpot account, so nothing gets mixed up and no one has to switch logins before exporting.\nDoes RGE Studio connect to both Salesforce Marketing Cloud and Account Engagement (Pardot)?\nYes. RGE Studio has native, one-click connectors for both\nSalesforce Marketing Cloud\nand\nSalesforce Account Engagement (Pardot)\n, so your team can design once in Studio and push straight into whichever platform your organization sends from.\nWhere can I learn more about a specific integration?\nEvery integration has its own setup guide with platform-specific steps. You'll find the link on that platform's card above.\nTalk to our team\nRead all Salesforce FAQs\nSee what it takes\nThe fastest way to know if RGE Studio fits your workflow is to try it. Talk to us, and we'll design the best plan to integrate RGE\u00a0Studio in the stack you already use and love.\nTalk to our team\nOr start free",
+  "links": [
+    {
+      "label": "",
+      "url": "https://reallygoodemails.com/"
+    },
+    {
+      "label": "View all",
+      "url": "https://reallygoodemails.com/integrations#"
+    },
+    {
+      "label": "Salesforce ecosystem",
+      "url": "https://reallygoodemails.com/integrations#salesforce-ecosystem"
+    },
+    {
+      "label": "Marketing & CRM",
+      "url": "https://reallygoodemails.com/integrations#marketing-crm"
+    },
+    {
+      "label": "Email platforms",
+      "url": "https://reallygoodemails.com/integrations#email-platforms"
+    },
+    {
+      "label": "High-volume &\u00a0compliance-ready",
+      "url": "https://reallygoodemails.com/integrations#high-volume-compliance-ready"
+    },
+    {
+      "label": "Salesforce Marketing Cloud Learn more",
+      "url": "https://reallygoodemails.com/integrations/salesforce-marketing-cloud"
+    },
+    {
+      "label": "Salesforce Account Engagement (Pardot) Learn more",
+      "url": "https://beefree.io/integrations/salesforce-account-engagement-pardot"
+    },
+    {
+      "label": "HubSpot Learn more",
+      "url": "https://reallygoodemails.com/integrations/hubspot"
+    },
+    {
+      "label": "Adobe Marketo Engage Learn more",
+      "url": "https://beefree.io/integrations/marketo"
+    },
+    {
+      "label": "Slate Learn more",
+      "url": "https://reallygoodemails.com/integrations/slate"
+    },
+    {
+      "label": "Custom connector Learn more",
+      "url": "https://support.reallygoodemails.com/hc/en-us/articles/17219323902482-Custom-Connector"
+    },
+    {
+      "label": "Salesforce Marketing Cloud Learn more",
+      "url": "https://reallygoodemails.com/integrations/salesforce-marketing-cloud"
+    },
+    {
+      "label": "Salesforce Account Engagement (Pardot) Learn more",
+      "url": "https://reallygoodemails.com/integrations/salesforce-account-engagement-pardot"
+    },
+    {
+      "label": "Hubspot Learn more",
+      "url": "https://reallygoodemails.com/integrations/hubspot"
+    },
+    {
+      "label": "Braze Learn more",
+      "url": "https://beefree.io/integrations/braze"
+    },
+    {
+      "label": "Iterable Learn more",
+      "url": "https://support.beefree.io/hc/en-us/articles/21550026214418-Exporting-your-emails-to-Iterable"
+    },
+    {
+      "label": "Adobe Marketo Engage Learn more",
+      "url": "https://beefree.io/integrations/marketo"
+    },
+    {
+      "label": "Slate Learn more",
+      "url": "https://reallygoodemails.com/integrations/slate"
+    },
+    {
+      "label": "Iterable",
+      "url": "https://reallygoodemails.com/integrations#"
+    },
+    {
+      "label": "Mailchimp Learn more",
+      "url": "https://beefree.io/integrations/mailchimp"
+    },
+    {
+      "label": "Klaviyo Learn more",
+      "url": "https://beefree.io/integrations/klaviyo"
+    },
+    {
+      "label": "ActiveCampaign Learn more",
+      "url": "https://beefree.io/integrations/activecampaign"
+    },
+    {
+      "label": "Constant Contact Learn more",
+      "url": "https://beefree.io/integrations/constant-contact"
+    },
+    {
+      "label": "Campaign Monitor Learn more",
+      "url": "https://beefree.io/integrations/campaign-monitor"
+    },
+    {
+      "label": "Brevo Learn more",
+      "url": "https://beefree.io/integrations/brevo"
+    },
+    {
+      "label": "MailUp Learn more",
+      "url": "https://beefree.io/integrations/mailup"
+    },
+    {
+      "label": "Zoho Mail Learn more",
+      "url": "https://support.reallygoodemails.com/hc/en-us/articles/15772587947794-Exporting-to-Zoho-Mail?pk_vid=808c2ff04734fc62178610103922ec7a"
+    },
+    {
+      "label": "Zoho Campaigns Learn more",
+      "url": "https://support.reallygoodemails.com/hc/en-us/articles/15772572066066-Exporting-to-Zoho-Campaigns?pk_vid=808c2ff04734fc62178610105622ec7a"
+    },
+    {
+      "label": "ZeptoMail Learn more",
+      "url": "https://beefree.io/integrations/zeptomail"
+    },
+    {
+      "label": "Acumbamail Learn more",
+      "url": "https://beefree.io/integrations/acumbamail"
+    },
+    {
+      "label": "Gmail Learn more",
+      "url": "https://beefree.io/integrations/gmail"
+    },
+    {
+      "label": "Outlook Web Learn more",
+      "url": "https://beefree.io/integrations/outlook-web"
+    },
+    {
+      "label": "Outlook App Learn more",
+      "url": "https://support.reallygoodemails.com/hc/en-us/articles/18904867308818-Exporting-to-Outlook-App?pk_vid=808c2ff04734fc62178825830322ec7a"
+    },
+    {
+      "label": "Amazon SES Learn more",
+      "url": "https://beefree.io/integrations/amazon-ses"
+    },
+    {
+      "label": "SendGrid Learn more",
+      "url": "https://beefree.io/integrations/sendgrid"
+    },
+    {
+      "label": "Talk to our team",
+      "url": "https://reallygoodemails.com/talk-to-sales"
+    },
+    {
+      "label": "Or start free",
+      "url": "https://reallygoodemails.com/app/signup"
+    },
+    {
+      "label": "Learn more",
+      "url": "https://beefree.io/integrations/canva"
+    },
+    {
+      "label": "Read Mankato's story",
+      "url": "https://beefree.io/customer-stories/minnesota-state-university-mankato"
+    },
+    {
+      "label": "Custom Connector",
+      "url": "https://support.reallygoodemails.com/hc/en-us/articles/17219323902482-Custom-Connector"
+    },
+    {
+      "label": "let us know",
+      "url": "https://growens.typeform.com/to/cBmSwj3e?typeform-source=www.google.com"
+    },
+    {
+      "label": "Custom Connector",
+      "url": "https://support.reallygoodemails.com/hc/en-us/articles/17219323902482-Custom-Connector"
+    },
+    {
+      "label": "vote for it",
+      "url": "https://growens.typeform.com/to/cBmSwj3e?typeform-source=www.google.com"
+    },
+    {
+      "label": "Custom Connector",
+      "url": "https://support.reallygoodemails.com/hc/en-us/articles/17219323902482-Custom-Connector"
+    },
+    {
+      "label": "Pricing page",
+      "url": "https://reallygoodemails.com/pricing"
+    },
+    {
+      "label": "HubSpot",
+      "url": "https://beefree.io/integrations/hubspot"
+    },
+    {
+      "label": "Salesforce Marketing Cloud",
+      "url": "https://reallygoodemails.com/integrations/salesforce-marketing-cloud"
+    },
+    {
+      "label": "separate workspace",
+      "url": "https://support.reallygoodemails.com/hc/en-us/articles/360004495492-Using-Multiple-Workspaces"
+    },
+    {
+      "label": "Salesforce Marketing Cloud",
+      "url": "https://reallygoodemails.com/integrations/salesforce-marketing-cloud"
+    },
+    {
+      "label": "Salesforce Account Engagement (Pardot)",
+      "url": "https://reallygoodemails.com/integrations/salesforce-account-engagement-pardot"
+    },
+    {
+      "label": "Talk to our team",
+      "url": "https://reallygoodemails.com/talk-to-sales"
+    },
+    {
+      "label": "Read all Salesforce FAQs",
+      "url": "https://support.reallygoodemails.com/hc/en-us/articles/37100867090066-RGE-Studio-and-Salesforce-Frequently-Asked-Questions"
+    },
+    {
+      "label": "Talk to our team",
+      "url": "https://reallygoodemails.com/talk-to-sales"
+    },
+    {
+      "label": "Or start free",
+      "url": "https://reallygoodemails.com/app/signup"
+    }
+  ],
+  "finalUrl": "https://reallygoodemails.com/integrations",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

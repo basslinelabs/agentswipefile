@@ -1,0 +1,30 @@
+[
+  {
+    "path": "/resources/mobbin.md",
+    "status": 200,
+    "canonicalHeader": "<https://agentswipefile.com/resources/mobbin/>; rel=\"canonical\"",
+    "cacheControl": "public,max-age=0,must-revalidate",
+    "type": "text/markdown; charset=utf-8"
+  },
+  {
+    "path": "/fonts/manrope-400.woff2",
+    "status": 200,
+    "canonicalHeader": null,
+    "cacheControl": "public,max-age=604800",
+    "type": "font/woff2"
+  },
+  {
+    "path": "/images/responsive/bassline-800.webp",
+    "status": 200,
+    "canonicalHeader": null,
+    "cacheControl": "public,max-age=604800",
+    "type": "image/webp"
+  },
+  {
+    "path": "/sitemap.xml.gz",
+    "status": 200,
+    "canonicalHeader": null,
+    "cacheControl": "public,max-age=0,must-revalidate",
+    "type": "application/gzip"
+  }
+]

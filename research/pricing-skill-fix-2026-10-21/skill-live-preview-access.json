@@ -1,0 +1,321 @@
+{
+  "catalogSource": "https://agentswipefile.com/catalog.json",
+  "usedTemporaryFallback": false,
+  "updatedAt": "2026-10-21",
+  "matches": [
+    {
+      "workflow": {
+        "primaryJob": "Browse creative references",
+        "included": "Research real product interfaces and user flows across web and iOS.",
+        "capabilities": {
+          "mcp": {
+            "status": "documented",
+            "freeAccess": false,
+            "checkedAt": "2026-10-21"
+          },
+          "api": {
+            "status": "documented",
+            "freeAccess": false,
+            "checkedAt": "2026-10-21"
+          },
+          "figmaPlugin": {
+            "status": "documented",
+            "freeAccess": false,
+            "checkedAt": "2026-10-21"
+          },
+          "browserExtension": {
+            "status": "not_established",
+            "freeAccess": null,
+            "checkedAt": "2026-10-21"
+          },
+          "markdown": {
+            "status": "not_established",
+            "freeAccess": null,
+            "checkedAt": "2026-10-21"
+          }
+        },
+        "integrations": [
+          {
+            "kind": "mcp",
+            "label": "MCP",
+            "url": "https://refero.design/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero",
+            "sourceUrl": "https://refero.design/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=refero",
+            "scope": "resource",
+            "status": "documented",
+            "connectionTested": false,
+            "checkedAt": "2026-10-21",
+            "evidenceSummary": "MCP is described on the linked vendor page.",
+            "requirements": "Pro, Team and Lifetime include MCP for each licensed user. The free preview does not include MCP. Customer-facing product integrations require separate business terms."
+          },
+          {
+            "kind": "api",
+            "label": "API",
+            "url": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero",
+            "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=refero",
+            "scope": "resource",
+            "status": "documented",
+            "connectionTested": false,
+            "checkedAt": "2026-10-21",
+            "evidenceSummary": "API is described on the linked vendor page.",
+            "requirements": "Customer-facing MCP or API product integrations require a separate business plan. Individual Pro, Team or Lifetime access does not establish this entitlement."
+          },
+          {
+            "kind": "figmaPlugin",
+            "label": "Figma plugin",
+            "url": "https://www.figma.com/community/plugin/1583968086662940972?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero",
+            "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=refero",
+            "scope": "resource",
+            "status": "documented",
+            "connectionTested": false,
+            "checkedAt": "2026-10-21",
+            "evidenceSummary": "Figma plugin is described on the linked vendor page.",
+            "requirements": "The pricing comparison excludes the Figma plugin from the free preview and includes it with Pro and Team. Check the vendor for current account and plan requirements."
+          }
+        ],
+        "platforms": [
+          {
+            "platform": "ChatGPT",
+            "status": "documented",
+            "scope": "resource",
+            "sourceUrl": "https://refero.design/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=refero",
+            "connectionTested": false,
+            "freeAccess": null,
+            "checkedAt": "2026-10-21"
+          },
+          {
+            "platform": "Claude",
+            "status": "documented",
+            "scope": "resource",
+            "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=refero",
+            "connectionTested": false,
+            "freeAccess": null,
+            "checkedAt": "2026-10-21"
+          },
+          {
+            "platform": "Codex",
+            "status": "documented",
+            "scope": "resource",
+            "sourceUrl": "https://refero.design/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=refero",
+            "connectionTested": false,
+            "freeAccess": null,
+            "checkedAt": "2026-10-21"
+          },
+          {
+            "platform": "Figma",
+            "status": "documented",
+            "scope": "resource",
+            "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=refero",
+            "connectionTested": false,
+            "freeAccess": null,
+            "checkedAt": "2026-10-21"
+          }
+        ],
+        "pricing": {
+          "model": "freemium",
+          "freeAccessType": "limited_preview",
+          "paidPlansAvailable": true,
+          "display": {
+            "headline": "Free preview + paid plans",
+            "detail": "~3% free preview. Pro: $17/month or $120/year. Team: per-seat volume pricing. Lifetime: $250 once."
+          },
+          "accessLabel": "Free preview + paid plans",
+          "freeAccess": true,
+          "summary": "Free access is a limited preview of about 3% of the library. Pro is $17/month or $120/year ($10/month equivalent, billed annually). Team is $20/seat/month or $140/seat/year for 1–5 seats, with lower per-seat rates for larger teams. Lifetime is $250 once for one licensed user. Pro, Team and Lifetime include MCP; the free preview excludes MCP and the Figma plugin. Enterprise and customer-facing product integrations use separate quoted plans.",
+          "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+          "checkedAt": "2026-10-21",
+          "status": "reviewed",
+          "scope": "resource",
+          "unknowns": [
+            "Regional checkout currency, taxes and current payment options",
+            "Current MCP allowances and account-specific restrictions"
+          ],
+          "plans": [
+            {
+              "name": "Free preview",
+              "price": "$0",
+              "billing": "Free plan; no time-limited trial",
+              "planType": "free",
+              "billingCycle": "none",
+              "included": [
+                "Approximately 3% of the full library",
+                "Basic tag and company search",
+                "Research mode: 3 searches per day"
+              ],
+              "limits": "Limited search and downloads. MCP and the Figma plugin are not included.",
+              "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+              "checkedAt": "2026-10-21",
+              "status": "documented"
+            },
+            {
+              "name": "Pro monthly",
+              "price": "$17/month",
+              "billing": "Billed monthly; one licensed user",
+              "planType": "paid",
+              "billingCycle": "month",
+              "included": [
+                "Full Web and iOS reference library and user flows",
+                "Figma plugin",
+                "Refero MCP and Refero Skill"
+              ],
+              "limits": "Customer-facing product integrations require a separate business plan. Confirm current usage allowances and tax at checkout.",
+              "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+              "checkedAt": "2026-10-21",
+              "status": "documented"
+            },
+            {
+              "name": "Pro annual",
+              "price": "$120/year",
+              "billing": "$10/month equivalent, billed $120 annually; one licensed user",
+              "planType": "paid",
+              "billingCycle": "year",
+              "included": [
+                "Full Web and iOS reference library and user flows",
+                "Figma plugin",
+                "Refero MCP and Refero Skill"
+              ],
+              "limits": "Annual commitment. Customer-facing integrations require a separate business plan.",
+              "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+              "checkedAt": "2026-10-21",
+              "status": "documented"
+            },
+            {
+              "name": "Team monthly",
+              "price": "From $16/seat/month",
+              "billing": "$20/seat/month for 1–5 seats; $18 for 6–10; $16 for 11+",
+              "planType": "paid",
+              "billingCycle": "month",
+              "included": [
+                "All Pro features for each licensed seat",
+                "Collaborative bookmarks",
+                "Team member and billing management"
+              ],
+              "limits": "Each member needs a seat. The lowest per-seat amount requires at least 11 seats.",
+              "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+              "checkedAt": "2026-10-21",
+              "status": "documented"
+            },
+            {
+              "name": "Team annual",
+              "price": "From $120/seat/year",
+              "billing": "$140/seat/year for 1–5 seats; $130 for 6–10; $120 for 11+",
+              "planType": "paid",
+              "billingCycle": "year",
+              "included": [
+                "All Pro features for each licensed seat",
+                "Collaborative bookmarks",
+                "Team member and billing management"
+              ],
+              "limits": "Billed annually per seat. The lowest per-seat amount requires at least 11 seats. The vendor rounds the 1–5-seat monthly equivalent to $12; the annual charge is $140.",
+              "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+              "checkedAt": "2026-10-21",
+              "status": "documented"
+            },
+            {
+              "name": "Lifetime",
+              "price": "$250 once",
+              "billing": "One-time payment; one licensed user; no recurring renewal",
+              "planType": "paid",
+              "billingCycle": "one_time",
+              "included": [
+                "Individual Pro access",
+                "Refero MCP"
+              ],
+              "limits": "Not a customer-facing business integration license.",
+              "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+              "checkedAt": "2026-10-21",
+              "status": "documented"
+            },
+            {
+              "name": "Enterprise",
+              "price": "Contact sales",
+              "billing": "Custom terms and volume seats",
+              "planType": "custom",
+              "billingCycle": "custom",
+              "included": [
+                "SSO",
+                "Procurement support and custom contracts",
+                "Custom volume pricing"
+              ],
+              "limits": "Amounts and terms require a vendor quote.",
+              "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+              "checkedAt": "2026-10-21",
+              "status": "documented"
+            },
+            {
+              "name": "Product integrations",
+              "price": "Contact sales",
+              "billing": "Separate business plan for customer-facing MCP or API use",
+              "planType": "custom",
+              "billingCycle": "custom",
+              "included": [
+                "Design-aware product features through MCP or API"
+              ],
+              "limits": "Individual Pro, Team or Lifetime access does not grant the separate business integration license.",
+              "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+              "checkedAt": "2026-10-21",
+              "status": "documented"
+            }
+          ]
+        },
+        "limitations": [
+          "Public vendor documentation reviewed; no authenticated integration test.",
+          "A screenshot is a preview of the source page, not proof of access to its private library.",
+          "Refero free access is a limited preview. MCP and Figma access require an eligible paid plan. Customer-facing integrations require separate business terms."
+        ],
+        "reviewedAt": "2026-10-21",
+        "screenshot": {
+          "url": "/images/refero.webp",
+          "kind": "source-page preview",
+          "checkedAt": "2026-10-21"
+        }
+      },
+      "slug": "refero",
+      "name": "Refero",
+      "url": "https://refero.design/",
+      "outboundUrl": "https://refero.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=refero",
+      "description": "Research real product interfaces and user flows across web and iOS.",
+      "categories": [
+        "websites",
+        "apps"
+      ],
+      "kind": "Product-reference library",
+      "bestFor": [
+        "Interface pattern research",
+        "Web and mobile flows",
+        "Giving an agent visual product context"
+      ],
+      "editorialNote": "Start with the interaction you need to solve, such as onboarding or search. Compare how several real products handle the same decision.",
+      "pricing": "Free preview + paid plans",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://refero.design/",
+          "status": "Public page reviewed"
+        },
+        {
+          "label": "MCP",
+          "url": "https://refero.design/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero",
+          "status": "Vendor documented; connection not tested"
+        },
+        {
+          "label": "API",
+          "url": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero",
+          "status": "Vendor documented; connection not tested"
+        },
+        {
+          "label": "Figma plugin",
+          "url": "https://www.figma.com/community/plugin/1583968086662940972?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero",
+          "status": "Vendor documented; connection not tested"
+        }
+      ],
+      "agentPrompt": "I am making [asset and goal] for [brand, audience, and product]. Use Refero (https://refero.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=refero) as a reference source, within the access available to me. Focus on interface pattern research, web and mobile flows. Find three relevant references and return their original source URLs. For each, explain the opening message, structure, visual or narrative choices, and call to action. Say why it fits our task and identify anything you could not access. Then propose three original directions grounded in our brand voice and actual product facts. Use references to understand patterns; do not copy another brand's wording, claims, identity, or footage.",
+      "checkedAt": "2026-10-21",
+      "sourceStatus": "Public page reviewed",
+      "image": "/images/refero.webp",
+      "icon": "/icons/refero-58af473772.webp",
+      "featured": true,
+      "keywordScore": 2
+    }
+  ],
+  "note": "Keyword shortlist only. Free access can be a limited preview; read all relevant pricing plans, billing periods and connector entitlements before recommending."
+}

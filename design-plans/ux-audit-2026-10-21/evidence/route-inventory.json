@@ -1,0 +1,2920 @@
+[
+  {
+    "path": "/",
+    "family": "supporting",
+    "h1": "Find your next creative reference.",
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "input"
+      },
+      {
+        "label": "All access Agent access Free access MCP API Figma plugin Browser extension Markdown context Works with Claude Works with Cursor Works with ChatGPT Works with Codex",
+        "tag": "select"
+      },
+      {
+        "label": "Curated Name A\u2013Z",
+        "tag": "select"
+      },
+      {
+        "label": "Saved",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Mobbin details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Bassline details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Refero details",
+        "tag": "button"
+      },
+      {
+        "label": "Save posts.design",
+        "tag": "button"
+      },
+      {
+        "label": "Preview posts.design details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Foreplay details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Really Good Emails details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Love",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Email Love details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Deck.gallery",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Deck.gallery details",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/suggest/",
+    "family": "form",
+    "h1": "Found something worth keeping?",
+    "controls": [
+      {
+        "label": "form-name",
+        "tag": "input"
+      },
+      {
+        "label": "website-company",
+        "tag": "input"
+      },
+      {
+        "label": "name",
+        "tag": "input"
+      },
+      {
+        "label": "email",
+        "tag": "input"
+      },
+      {
+        "label": "resource-url",
+        "tag": "input"
+      },
+      {
+        "label": "contact-consent",
+        "tag": "input"
+      },
+      {
+        "label": "Send your request",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/privacy/",
+    "family": "supporting",
+    "h1": "Privacy, plainly.",
+    "controls": []
+  },
+  {
+    "path": "/skill/",
+    "family": "supporting",
+    "h1": "Good references. One simple ask.",
+    "controls": [
+      {
+        "label": "Copy example",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/brand/",
+    "family": "supporting",
+    "h1": "The brand, all in one place.",
+    "controls": []
+  },
+  {
+    "path": "/terms/",
+    "family": "supporting",
+    "h1": "A few sensible terms.",
+    "controls": []
+  },
+  {
+    "path": "/about/",
+    "family": "supporting",
+    "h1": "A thoughtfully edited shelf.",
+    "controls": []
+  },
+  {
+    "path": "/for-agents/",
+    "family": "supporting",
+    "h1": "A little more context. A much better start.",
+    "controls": []
+  },
+  {
+    "path": "/guides/",
+    "family": "guide",
+    "h1": "A few notes for the creative process.",
+    "controls": []
+  },
+  {
+    "path": "/sponsor/",
+    "family": "form",
+    "h1": "A good place to be discovered.",
+    "controls": [
+      {
+        "label": "form-name",
+        "tag": "input"
+      },
+      {
+        "label": "website-company",
+        "tag": "input"
+      },
+      {
+        "label": "name",
+        "tag": "input"
+      },
+      {
+        "label": "email",
+        "tag": "input"
+      },
+      {
+        "label": "resource-url",
+        "tag": "input"
+      },
+      {
+        "label": "contact-consent",
+        "tag": "input"
+      },
+      {
+        "label": "Send your request",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/thanks/",
+    "family": "supporting",
+    "h1": "Your request is in.",
+    "controls": []
+  },
+  {
+    "path": "/removal/",
+    "family": "form",
+    "h1": "Keep the collection useful.",
+    "controls": [
+      {
+        "label": "form-name",
+        "tag": "input"
+      },
+      {
+        "label": "website-company",
+        "tag": "input"
+      },
+      {
+        "label": "name",
+        "tag": "input"
+      },
+      {
+        "label": "email",
+        "tag": "input"
+      },
+      {
+        "label": "resource-url",
+        "tag": "input"
+      },
+      {
+        "label": "contact-consent",
+        "tag": "input"
+      },
+      {
+        "label": "Send your request",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/guides/email-inspiration-by-campaign/",
+    "family": "guide",
+    "h1": "Better email references start with the campaign.",
+    "controls": [
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Inspire",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/guides/ugc-reference-to-brief/",
+    "family": "guide",
+    "h1": "From a UGC reference to an original brief.",
+    "controls": [
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/guides/choose-ad-inspiration/",
+    "family": "guide",
+    "h1": "Where to find your next ad reference.",
+    "controls": [
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/libraries/ads/",
+    "family": "category",
+    "h1": "Ad inspiration libraries",
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "input"
+      },
+      {
+        "label": "All access Agent access Free access MCP API Figma plugin Browser extension Markdown context Works with Claude Works with Cursor Works with ChatGPT Works with Codex",
+        "tag": "select"
+      },
+      {
+        "label": "Curated Name A\u2013Z",
+        "tag": "select"
+      },
+      {
+        "label": "Saved",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Bassline details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Foreplay details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Motion Creative Strategy Library details",
+        "tag": "button"
+      },
+      {
+        "label": "Save AdCreative.ai Ad Library",
+        "tag": "button"
+      },
+      {
+        "label": "Preview AdCreative.ai Ad Library details",
+        "tag": "button"
+      },
+      {
+        "label": "Save AppKittie",
+        "tag": "button"
+      },
+      {
+        "label": "Preview AppKittie details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Backgrounds.supply freebies",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Backgrounds.supply freebies details",
+        "tag": "button"
+      },
+      {
+        "label": "Save BigSpy",
+        "tag": "button"
+      },
+      {
+        "label": "Preview BigSpy details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Billo Creative Insider",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Billo Creative Insider details",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/libraries/design/",
+    "family": "category",
+    "h1": "Design and visual reference libraries",
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "input"
+      },
+      {
+        "label": "All access Agent access Free access MCP API Figma plugin Browser extension Markdown context Works with Claude Works with Cursor Works with ChatGPT Works with Codex",
+        "tag": "select"
+      },
+      {
+        "label": "Curated Name A\u2013Z",
+        "tag": "select"
+      },
+      {
+        "label": "Saved",
+        "tag": "button"
+      },
+      {
+        "label": "Save Awwwards",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Awwwards details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Backgrounds.supply freebies",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Backgrounds.supply freebies details",
+        "tag": "button"
+      },
+      {
+        "label": "Save inspora.design",
+        "tag": "button"
+      },
+      {
+        "label": "Preview inspora.design details",
+        "tag": "button"
+      },
+      {
+        "label": "Save recent.design",
+        "tag": "button"
+      },
+      {
+        "label": "Preview recent.design details",
+        "tag": "button"
+      },
+      {
+        "label": "Clear filters",
+        "tag": "button"
+      },
+      {
+        "label": "Close resource preview",
+        "tag": "button"
+      },
+      {
+        "label": "Copy agent brief",
+        "tag": "button"
+      },
+      {
+        "label": "Close resource preview",
+        "tag": "button"
+      },
+      {
+        "label": null,
+        "tag": "button"
+      },
+      {
+        "label": "Close resource preview",
+        "tag": "button"
+      },
+      {
+        "label": null,
+        "tag": "button"
+      },
+      {
+        "label": "Close resource preview",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/libraries/context/",
+    "family": "category",
+    "h1": "Creative context for AI agents",
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "input"
+      },
+      {
+        "label": "All access Agent access Free access MCP API Figma plugin Browser extension Markdown context Works with Claude Works with Cursor Works with ChatGPT Works with Codex",
+        "tag": "select"
+      },
+      {
+        "label": "Curated Name A\u2013Z",
+        "tag": "select"
+      },
+      {
+        "label": "Saved",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Bassline details",
+        "tag": "button"
+      },
+      {
+        "label": "Save posts.design",
+        "tag": "button"
+      },
+      {
+        "label": "Preview posts.design details",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      },
+      {
+        "label": "Preview getdesign.ai details",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.md",
+        "tag": "button"
+      },
+      {
+        "label": "Preview getdesign.md details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Jiro",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Jiro details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Kage",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Kage details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Landingfolio",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Landingfolio details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Marketing MCP",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Marketing MCP details",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/libraries/ugc/",
+    "family": "category",
+    "h1": "UGC reference libraries",
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "input"
+      },
+      {
+        "label": "All access Agent access Free access MCP API Figma plugin Browser extension Markdown context Works with Claude Works with Cursor Works with ChatGPT Works with Codex",
+        "tag": "select"
+      },
+      {
+        "label": "Curated Name A\u2013Z",
+        "tag": "select"
+      },
+      {
+        "label": "Saved",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Foreplay details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Monroe details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Motion Creative Strategy Library details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Aspire Content Hub",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Aspire Content Hub details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Billo Creative Insider",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Billo Creative Insider details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Cohley",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Cohley details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Insense",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Insense details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Meta Ad Library",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Meta Ad Library details",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/libraries/sms/",
+    "family": "category",
+    "h1": "SMS campaign libraries",
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "input"
+      },
+      {
+        "label": "All access Agent access Free access MCP API Figma plugin Browser extension Markdown context Works with Claude Works with Cursor Works with ChatGPT Works with Codex",
+        "tag": "select"
+      },
+      {
+        "label": "Curated Name A\u2013Z",
+        "tag": "select"
+      },
+      {
+        "label": "Saved",
+        "tag": "button"
+      },
+      {
+        "label": "Save Recart Campaign Library",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Recart Campaign Library details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Attentive Texts We Love",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Attentive Texts We Love details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Klaviyo Flow Library",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Klaviyo Flow Library details",
+        "tag": "button"
+      },
+      {
+        "label": "Save MailCharts",
+        "tag": "button"
+      },
+      {
+        "label": "Preview MailCharts details",
+        "tag": "button"
+      },
+      {
+        "label": "Save MessageDuck",
+        "tag": "button"
+      },
+      {
+        "label": "Preview MessageDuck details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Panoramata",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Panoramata details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Panoramata SMS",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Panoramata SMS details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Postscript Flow Templates",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Postscript Flow Templates details",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/libraries/emails/",
+    "family": "category",
+    "h1": "Email inspiration libraries",
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "input"
+      },
+      {
+        "label": "All access Agent access Free access MCP API Figma plugin Browser extension Markdown context Works with Claude Works with Cursor Works with ChatGPT Works with Codex",
+        "tag": "select"
+      },
+      {
+        "label": "Curated Name A\u2013Z",
+        "tag": "select"
+      },
+      {
+        "label": "Saved",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Really Good Emails details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Love",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Email Love details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Inspire",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Email Inspire details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Inboox.ai",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Inboox.ai details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Klaviyo Flow Library",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Klaviyo Flow Library details",
+        "tag": "button"
+      },
+      {
+        "label": "Save MailCharts",
+        "tag": "button"
+      },
+      {
+        "label": "Preview MailCharts details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Marketing Skills",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Marketing Skills details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Milled",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Milled details",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/libraries/social/",
+    "family": "category",
+    "h1": "Social content reference libraries",
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "input"
+      },
+      {
+        "label": "All access Agent access Free access MCP API Figma plugin Browser extension Markdown context Works with Claude Works with Cursor Works with ChatGPT Works with Codex",
+        "tag": "select"
+      },
+      {
+        "label": "Curated Name A\u2013Z",
+        "tag": "select"
+      },
+      {
+        "label": "Saved",
+        "tag": "button"
+      },
+      {
+        "label": "Save posts.design",
+        "tag": "button"
+      },
+      {
+        "label": "Preview posts.design details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Monroe details",
+        "tag": "button"
+      },
+      {
+        "label": "Save 60fps.design",
+        "tag": "button"
+      },
+      {
+        "label": "Preview 60fps.design details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Aspire Content Hub",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Aspire Content Hub details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Marketing MCP",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Marketing MCP details",
+        "tag": "button"
+      },
+      {
+        "label": "Save OG Folio",
+        "tag": "button"
+      },
+      {
+        "label": "Preview OG Folio details",
+        "tag": "button"
+      },
+      {
+        "label": "Clear filters",
+        "tag": "button"
+      },
+      {
+        "label": "Close resource preview",
+        "tag": "button"
+      },
+      {
+        "label": "Copy agent brief",
+        "tag": "button"
+      },
+      {
+        "label": "Close resource preview",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/libraries/presentations/",
+    "family": "category",
+    "h1": "Presentation inspiration libraries",
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "input"
+      },
+      {
+        "label": "All access Agent access Free access MCP API Figma plugin Browser extension Markdown context Works with Claude Works with Cursor Works with ChatGPT Works with Codex",
+        "tag": "select"
+      },
+      {
+        "label": "Curated Name A\u2013Z",
+        "tag": "select"
+      },
+      {
+        "label": "Saved",
+        "tag": "button"
+      },
+      {
+        "label": "Save Deck.gallery",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Deck.gallery details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Pitch Deck Hunt",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Pitch Deck Hunt details",
+        "tag": "button"
+      },
+      {
+        "label": "Clear filters",
+        "tag": "button"
+      },
+      {
+        "label": "Close resource preview",
+        "tag": "button"
+      },
+      {
+        "label": "Copy agent brief",
+        "tag": "button"
+      },
+      {
+        "label": "Close resource preview",
+        "tag": "button"
+      },
+      {
+        "label": null,
+        "tag": "button"
+      },
+      {
+        "label": "Close resource preview",
+        "tag": "button"
+      },
+      {
+        "label": null,
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/libraries/apps/",
+    "family": "category",
+    "h1": "App design reference libraries",
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "input"
+      },
+      {
+        "label": "All access Agent access Free access MCP API Figma plugin Browser extension Markdown context Works with Claude Works with Cursor Works with ChatGPT Works with Codex",
+        "tag": "select"
+      },
+      {
+        "label": "Curated Name A\u2013Z",
+        "tag": "select"
+      },
+      {
+        "label": "Saved",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Mobbin details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Refero details",
+        "tag": "button"
+      },
+      {
+        "label": "Save 60fps.design",
+        "tag": "button"
+      },
+      {
+        "label": "Preview 60fps.design details",
+        "tag": "button"
+      },
+      {
+        "label": "Save AppKittie",
+        "tag": "button"
+      },
+      {
+        "label": "Preview AppKittie details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Appshots",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Appshots details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Collect UI",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Collect UI details",
+        "tag": "button"
+      },
+      {
+        "label": "Save loadmo.re",
+        "tag": "button"
+      },
+      {
+        "label": "Preview loadmo.re details",
+        "tag": "button"
+      },
+      {
+        "label": "Save navbar.gallery",
+        "tag": "button"
+      },
+      {
+        "label": "Preview navbar.gallery details",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/libraries/websites/",
+    "family": "category",
+    "h1": "Website inspiration libraries",
+    "controls": [
+      {
+        "label": "Search resources",
+        "tag": "input"
+      },
+      {
+        "label": "All access Agent access Free access MCP API Figma plugin Browser extension Markdown context Works with Claude Works with Cursor Works with ChatGPT Works with Codex",
+        "tag": "select"
+      },
+      {
+        "label": "Curated Name A\u2013Z",
+        "tag": "select"
+      },
+      {
+        "label": "Saved",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Mobbin details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Refero details",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      },
+      {
+        "label": "Preview getdesign.ai details",
+        "tag": "button"
+      },
+      {
+        "label": "Save 60fps.design",
+        "tag": "button"
+      },
+      {
+        "label": "Preview 60fps.design details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Awwwards",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Awwwards details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Backgrounds.supply freebies",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Backgrounds.supply freebies details",
+        "tag": "button"
+      },
+      {
+        "label": "Save Collect UI",
+        "tag": "button"
+      },
+      {
+        "label": "Preview Collect UI details",
+        "tag": "button"
+      },
+      {
+        "label": "Save cta.gallery",
+        "tag": "button"
+      },
+      {
+        "label": "Preview cta.gallery details",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/pipiads/",
+    "family": "resource",
+    "h1": "PiPiADS",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/insense/",
+    "family": "resource",
+    "h1": "Insense",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/milled/",
+    "family": "resource",
+    "h1": "Milled",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Inspire",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/swipekit/",
+    "family": "resource",
+    "h1": "Swipekit",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/recart-campaign-library/",
+    "family": "resource",
+    "h1": "Recart Campaign Library",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Attentive Texts We Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Klaviyo Flow Library",
+        "tag": "button"
+      },
+      {
+        "label": "Save MailCharts",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/aspire-content-hub/",
+    "family": "resource",
+    "h1": "Aspire Content Hub",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save posts.design",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/60fps-design/",
+    "family": "resource",
+    "h1": "60fps.design",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save posts.design",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/saasframe-email-flows/",
+    "family": "resource",
+    "h1": "SaaSFrame Email Flows",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Inspire",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/motion-creative-strategy-library/",
+    "family": "resource",
+    "h1": "Motion Creative Strategy Library",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/supahero-io/",
+    "family": "resource",
+    "h1": "supahero.io",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/tiktok-creative-center-top-ads/",
+    "family": "resource",
+    "h1": "TikTok Creative Center Top Ads",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/appshots/",
+    "family": "resource",
+    "h1": "Appshots",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save 60fps.design",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/seesaw/",
+    "family": "resource",
+    "h1": "Seesaw",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/landingfolio/",
+    "family": "resource",
+    "h1": "Landingfolio",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/one-page-love/",
+    "family": "resource",
+    "h1": "One Page Love",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/inspora-design/",
+    "family": "resource",
+    "h1": "inspora.design",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/marketing-mcp/",
+    "family": "resource",
+    "h1": "Marketing MCP",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/appkittie/",
+    "family": "resource",
+    "h1": "AppKittie",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/collect-ui/",
+    "family": "resource",
+    "h1": "Collect UI",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/deck-gallery/",
+    "family": "resource",
+    "h1": "Deck.gallery",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Pitch Deck Hunt",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/monroe/",
+    "family": "resource",
+    "h1": "Monroe",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save posts.design",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/tiny-texts/",
+    "family": "resource",
+    "h1": "Tiny Texts",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Recart Campaign Library",
+        "tag": "button"
+      },
+      {
+        "label": "Save Attentive Texts We Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Klaviyo Flow Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/page-flows/",
+    "family": "resource",
+    "h1": "Page Flows",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/ui-sources/",
+    "family": "resource",
+    "h1": "ScreensDesign",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/email-inspire/",
+    "family": "resource",
+    "h1": "Email Inspire",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Inboox.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/bassline/",
+    "family": "resource",
+    "h1": "Bassline",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save posts.design",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/pitch-deck-hunt/",
+    "family": "resource",
+    "h1": "Pitch Deck Hunt",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Deck.gallery",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/swipe-worthy/",
+    "family": "resource",
+    "h1": "Swipe-Worthy",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/tiktok-commercial-content-library/",
+    "family": "resource",
+    "h1": "TikTok Commercial Content Library",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/email-love/",
+    "family": "resource",
+    "h1": "Email Love",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Inspire",
+        "tag": "button"
+      },
+      {
+        "label": "Save Inboox.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/land-book/",
+    "family": "resource",
+    "h1": "Land-book",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/mobbin/",
+    "family": "resource",
+    "h1": "Mobbin",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      },
+      {
+        "label": "Save 60fps.design",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/inboox-ai/",
+    "family": "resource",
+    "h1": "Inboox.ai",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Inspire",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/marketing-skills/",
+    "family": "resource",
+    "h1": "Marketing Skills",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/jiro/",
+    "family": "resource",
+    "h1": "Jiro",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/refero/",
+    "family": "resource",
+    "h1": "Refero",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      },
+      {
+        "label": "Save 60fps.design",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/really-good-emails/",
+    "family": "resource",
+    "h1": "Really Good Emails",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Inspire",
+        "tag": "button"
+      },
+      {
+        "label": "Save Inboox.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/awwwards/",
+    "family": "resource",
+    "h1": "Awwwards",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/foreplay/",
+    "family": "resource",
+    "h1": "Foreplay",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/backgrounds-supply-freebies/",
+    "family": "resource",
+    "h1": "Backgrounds.supply freebies",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/bigspy/",
+    "family": "resource",
+    "h1": "BigSpy",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/og-folio/",
+    "family": "resource",
+    "h1": "OG Folio",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save posts.design",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/postscript-flow-templates/",
+    "family": "resource",
+    "h1": "Postscript Flow Templates",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Recart Campaign Library",
+        "tag": "button"
+      },
+      {
+        "label": "Save Attentive Texts We Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Klaviyo Flow Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/getdesign-md/",
+    "family": "resource",
+    "h1": "getdesign.md",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/recent-design/",
+    "family": "resource",
+    "h1": "recent.design",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/attentive-texts-we-love/",
+    "family": "resource",
+    "h1": "Attentive Texts We Love",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Recart Campaign Library",
+        "tag": "button"
+      },
+      {
+        "label": "Save Klaviyo Flow Library",
+        "tag": "button"
+      },
+      {
+        "label": "Save MailCharts",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/mailcharts/",
+    "family": "resource",
+    "h1": "MailCharts",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Recart Campaign Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/nicelydone/",
+    "family": "resource",
+    "h1": "Nicelydone",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/posts-design/",
+    "family": "resource",
+    "h1": "posts.design",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/meta-ad-library/",
+    "family": "resource",
+    "h1": "Meta Ad Library",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/lapa-ninja/",
+    "family": "resource",
+    "h1": "Lapa Ninja",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/getdesign-ai/",
+    "family": "resource",
+    "h1": "getdesign.ai",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/klaviyo-flow-library/",
+    "family": "resource",
+    "h1": "Klaviyo Flow Library",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      },
+      {
+        "label": "Save Email Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Recart Campaign Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/panoramata-sms/",
+    "family": "resource",
+    "h1": "Panoramata SMS",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Recart Campaign Library",
+        "tag": "button"
+      },
+      {
+        "label": "Save Attentive Texts We Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Klaviyo Flow Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/loadmo-re/",
+    "family": "resource",
+    "h1": "loadmo.re",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/cta-gallery/",
+    "family": "resource",
+    "h1": "cta.gallery",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/navbar-gallery/",
+    "family": "resource",
+    "h1": "navbar.gallery",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save getdesign.ai",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/messageduck/",
+    "family": "resource",
+    "h1": "MessageDuck",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Recart Campaign Library",
+        "tag": "button"
+      },
+      {
+        "label": "Save Attentive Texts We Love",
+        "tag": "button"
+      },
+      {
+        "label": "Save Klaviyo Flow Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/tiktok-one-content-suite/",
+    "family": "resource",
+    "h1": "TikTok One Content Suite",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/minea/",
+    "family": "resource",
+    "h1": "Minea",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/billo-creative-insider/",
+    "family": "resource",
+    "h1": "Billo Creative Insider",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/cohley/",
+    "family": "resource",
+    "h1": "Cohley",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Monroe",
+        "tag": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/adcreative-ai-ad-library/",
+    "family": "resource",
+    "h1": "AdCreative.ai Ad Library",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Motion Creative Strategy Library",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/panoramata/",
+    "family": "resource",
+    "h1": "Panoramata",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Foreplay",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/kage/",
+    "family": "resource",
+    "h1": "Kage",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Bassline",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      }
+    ]
+  },
+  {
+    "path": "/resources/saasframe/",
+    "family": "resource",
+    "h1": "SaaSFrame",
+    "controls": [
+      {
+        "label": "Save resource",
+        "tag": "button"
+      },
+      {
+        "label": "Copy research brief",
+        "tag": "button"
+      },
+      {
+        "label": "Save Mobbin",
+        "tag": "button"
+      },
+      {
+        "label": "Save Refero",
+        "tag": "button"
+      },
+      {
+        "label": "Save Really Good Emails",
+        "tag": "button"
+      }
+    ]
+  }
+]

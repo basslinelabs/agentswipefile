@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Commerce Cream",
+    "url": "https://commercecream.com/",
+    "reason": "Public scrape unavailable; retained in internal backlog."
+  },
+  {
+    "name": "Godly",
+    "url": "https://godly.website/",
+    "reason": "Now redirects to Recent.design, already included as its own canonical resource."
+  },
+  {
+    "name": "Fantastic Texts",
+    "url": "https://fantastictexts.com/",
+    "reason": "Public scrape unavailable; retained in internal backlog."
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "url": "https://nicelydone.club/mcp",
+  "kind": "integration",
+  "text": "MCP Server \u2014 Give your AI agent real design references\nRemote MCP server\nfor AI agents\nA centrally hosted and authenticated server that connects your agent to 212,600+ real screens and 8,000+ user flows from the best SaaS apps. Connect with your Nicelydone account through OAuth \u2014 no separate API key required.\nInstall\nSign in for MCP\nWhat your agent\ncan do\n12 tools. Search screens, flows, components, and apps. Access your favorites and collections. Your agent does the research \u2014 you review the output.\nFind screen references\nYour agent searches real app screens to find designs that match what you're building \u2014 dashboards, settings pages, login screens, pricing pages, and more.\n\"Find dark-themed analytics dashboard designs from SaaS apps\"\nStudy user flows\nSearch multi-step user flows from real products \u2014 onboarding sequences, checkout processes, invite flows \u2014 to inform your own.\n\"Show me onboarding flows with email verification and team invite steps\"\nBrowse components\nSearch modals, forms, navbars, tables, dropdowns, and other UI patterns extracted from shipped products.\n\"Find data table components with sorting and filtering\"\nExplore app showcases\nDiscover apps by category \u2014 project management, CRM, analytics \u2014 and browse their full screen collections for end-to-end inspiration.\n\"Show me project management apps similar to Linear\"\nUse your saved references\nYour agent searches your favorited screens, flows, components, and apps as a personal design library.\n\"Use my saved references for the settings page layout\"\nOrganize into collections\nCreate collections and save screens directly from agent conversations \u2014 build a curated moodboard without leaving your editor.\n\"Save these dashboard screens to a new \"Admin redesign\" collection\"\nAutomated design research\nin seconds\nEvery screen includes structured metadata \u2014 page type, UI elements, layout patterns, descriptions. Your agent reads the blueprint before it looks at the image. It can review hundreds of screens in seconds \u2014 more design context than a person gathers in a full day of research.\nSetup\ninstructions\nUse the native remote MCP connection when your client supports it, or use mcp-remote for backwards compatibility.\nClaude Code\nHide\nConnect natively from the terminal.\nSign in to view setup\nClaude Desktop\nShow setup\nUse the remote connector, or mcp-remote on older versions.\nCursor\nShow setup\nOne-click install or paste the config manually.\nLovable\nShow setup\nPaste the MCP server URL in project settings.\nChatGPT\nShow setup\nAdd as a connector in Settings. Requires ChatGPT connector access in your OpenAI plan.\nCodex\nShow setup\nConnect from the CLI or shared config.toml.\nWindsurf\nShow setup\nUse mcp-remote for backwards-compatible setup.\nVS Code\nShow setup\nUse mcp-remote with MCP-compatible extensions.\nZed\nShow setup\nUse mcp-remote in your context_servers config.\nOther clients\nShow setup\nUse the hosted URL natively or bridge it with mcp-remote.\nGeneral\nNicelydone supports Streamable HTTP with OAuth 2.1 and dynamic client registration. Authentication opens in your browser on first use.\nStreamable HTTP\nOAuth 2.1\nNo API key\nhttps://mcp.nicelydone.club/mcp\nPricing\nPaid access unlocks MCP. The same account that unlocks the design library can power your AI agent \u2014 no separate API key, no extra cost.\nSee pricing\nQuestions\nNeed help setting things up or have a question about the MCP server?\nGet in touch\nResearch in seconds,\nnot hours.\nStart searching free",
+  "links": [
+    {
+      "label": "Install",
+      "url": "https://nicelydone.club/mcp#install"
+    },
+    {
+      "label": "Sign in for MCP",
+      "url": "https://nicelydone.club/auth?redirect=/mcp"
+    },
+    {
+      "label": "Sign in to view setup",
+      "url": "https://nicelydone.club/auth?redirect=/mcp"
+    },
+    {
+      "label": "See pricing",
+      "url": "https://nicelydone.club/pricing"
+    },
+    {
+      "label": "Get in touch",
+      "url": "mailto:contact@nicelydone.club"
+    },
+    {
+      "label": "Start searching free",
+      "url": "https://nicelydone.club/auth"
+    }
+  ],
+  "finalUrl": "https://nicelydone.club/mcp",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

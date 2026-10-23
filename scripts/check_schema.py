@@ -1,0 +1,149 @@
+"""Semantic release checks: canonical graph identities and rendered catalog fidelity.
+
+These checks validate our output, not Google rich-result eligibility or indexing.
+"""
+from pathlib import Path
+from urllib.parse import urlparse
+import json
+import os
+import xml.etree.ElementTree as ET
+from bs4 import BeautifulSoup
+
+ROOT=Path(__file__).resolve().parents[1]
+OUT=Path(os.environ.get('BUILD_DIR',str(ROOT/'dist')))
+SITE='https://agentswipefile.com'
+source={r['slug']:r for r in json.loads((ROOT/'data/resources.json').read_text())}
+catalog=json.loads((OUT/'catalog.json').read_text())
+indexable=set()
+counts={'pages':0,'collections':0,'guides':0,'resources':0,'code':0}
+
+def walk(value):
+    if isinstance(value,dict):
+        yield value
+        for child in value.values():yield from walk(child)
+    elif isinstance(value,list):
+        for child in value:yield from walk(child)
+
+for file in OUT.rglob('*.html'):
+    soup=BeautifulSoup(file.read_text(),'html.parser')
+    canonical=soup.select_one('link[rel=canonical]')['href']
+    assert canonical.startswith(SITE+'/') and not urlparse(canonical).query, file
+    if 'noindex' not in soup.select_one('meta[name=robots]')['content']:indexable.add(canonical)
+    scripts=soup.select('script[type="application/ld+json"]')
+    assert len(scripts)==1, file
+    document=json.loads(scripts[0].string)
+    assert document['@context']=='https://schema.org'
+    graph=document['@graph'];ids=[node['@id'] for node in graph]
+    assert len(ids)==len(set(ids)),f'Duplicate entity: {file}'
+    lookup={node['@id']:node for node in graph}
+    page=lookup[canonical+'#webpage']
+    assert page['url']==canonical and page['isPartOf']['@id']==SITE+'/#website'
+    assert lookup[SITE+'/#website']['publisher']['@id']==SITE+'/#publisher'
+    assert lookup[SITE+'/#publisher']['name']=='Agent Swipe File'
+    publisher=lookup[SITE+'/#publisher']
+    assert publisher['logo']['width']==publisher['logo']['height']==512
+    assert (OUT/'images/publisher-mark-512.png').is_file()
+    search=lookup[SITE+'/#website']['potentialAction']
+    assert search['@type']=='SearchAction' and search['target']['urlTemplate']==SITE+'/?q={search_term_string}'
+    for node in walk(graph):
+        if set(node)=={'@id'} and node['@id'].startswith(SITE+'/' ):
+            assert node['@id'] in lookup,f'Dangling reference {node} in {file}'
+        assert node.get('@type') not in ['Product','AggregateRating','Review','FAQPage'],file
+    crumb=lookup.get(canonical+'#breadcrumbs')
+    if crumb:
+        items=crumb['itemListElement']
+        assert [x['position'] for x in items]==list(range(1,len(items)+1))
+        visible=soup.select_one('nav[aria-label=Breadcrumb]')
+        assert visible, f'Schema breadcrumb missing from visible HTML: {file}'
+        for item in items:assert item['name'] in visible.get_text(' ',strip=True),file
+    if page['@type']=='CollectionPage':
+        listing=lookup[page['mainEntity']['@id']]
+        cards=soup.select('[data-catalog] .resource-card')
+        names=[card.select_one('.card-title').get_text(strip=True) for card in cards]
+        assert listing['numberOfItems']==len(cards)
+        assert names==[item['name'] for item in listing['itemListElement']],file
+        for card in cards:
+            categories=source[card['data-resource']]['categories']
+            tags=card.select('.card-asset-tags .asset-tag')
+            assert [tag['href'] for tag in tags]==['/libraries/'+category+'/' for category in categories],f'Asset tags disagree with reviewed categories: {file}'
+        for i,(item,card) in enumerate(zip(listing['itemListElement'],cards),1):
+            assert item['position']==i and item['url']==SITE+card.select_one('.card-title')['href']
+            resource=source[card['data-resource']]
+            assert item['image']['url']==SITE+card.select_one('.vendor-icon')['src']==SITE+resource['icon']
+            assert item.get('description')==('Featured resource' if resource['featured'] else None)
+            assert item['image']['caption']==resource['name']+' logo'
+            template=soup.select_one(f'template[data-inspector-template="{card["data-resource"]}"]')
+            assert template and str(template.select_one('.inspector-brief').string)==source[card['data-resource']]['agentPrompt']
+        counts['collections']+=1
+        if '/libraries/' in canonical or '/collections/' in canonical:
+            topic=lookup[page['about']['@id']]
+            assert topic['@type']=='DefinedTerm' and topic['url']==canonical
+            assert soup.select_one('.category-guide h2') and soup.select_one('.category-guide li')
+    if '/resources/' in canonical:
+        slug=urlparse(canonical).path.strip('/').split('/')[-1]
+        resource=source[slug]
+        assert resource['description'] in soup.get_text(' ',strip=True)
+        assert resource['agentPrompt'] in soup.select_one('.prompt-copy').get_text()
+        assert soup.select_one('link[rel=alternate][type="text/markdown"]')['href']==SITE+'/resources/'+slug+'.md'
+        for plan in resource['workflow']['pricing']['plans']:
+            assert plan['price'] in soup.get_text(' ',strip=True) and plan['billing'] in soup.get_text(' ',strip=True)
+        article=lookup[page['mainEntity']['@id']]
+        assert article['@type']=='Article' and article['dateModified'].endswith('Z') and page['lastReviewed']==resource['checkedAt']
+        assert article['image']==SITE+resource['image'],f'Article image differs from the visible source preview: {file}'
+        assert article['about']==page['about'] and lookup[article['about']['@id']]['name']==resource['name']
+        assert page['primaryImageOfPage']['url']==article['image']
+        assert lookup[page['about']['@id']]['thumbnailUrl']==SITE+resource['icon']
+        assert soup.select_one('.resource-type .vendor-icon')['src']==resource['icon']
+        assert article['url']==canonical and article['inLanguage']=='en'
+        assert soup.select_one('.editorial-byline a')['href']=='/about/'
+        assert soup.select_one('.editorial-byline time')['datetime']==article['dateModified']
+        assert soup.select_one('meta[property="og:image"]')['content']==article['image']
+        assert article['citation'] and article['articleSection']
+        assert 'isAccessibleForFree' not in page['about'],f'Vendor access should stay in qualified pricing context, not trigger content-paywall markup: {file}'
+        counts['resources']+=1
+    if '/guides/' in canonical and canonical!=SITE+'/guides/':
+        article=lookup[page['mainEntity']['@id']]
+        assert article['@type']=='Article' and article['headline']==soup.h1.get_text()
+        assert article['image'] and article['author']['@id']==SITE+'/#publisher'
+        counts['guides']+=1
+    if canonical==SITE+'/skill/':
+        code=lookup[page['mainEntity']['@id']]
+        assert code['@type']=='SoftwareSourceCode' and code['isAccessibleForFree'] is True
+        assert code['codeRepository']=='https://github.com/ramon-chanco/agentswipefile-skill'
+        assert (OUT/'downloads/agentswipefile-skill.zip').is_file()
+        counts['code']+=1
+    counts['pages']+=1
+
+# Public machine-readable facts must remain lossless after the visual redesign.
+for r in catalog['resources']:
+    assert all(r[k]==source[r['slug']][k] for k in r),r['slug']
+    md=(OUT/'resources'/f'{r["slug"]}.md').read_text()
+    assert r['agentPrompt'] in md and r['workflow']['pricing']['summary'] in md
+assert len(source)==len(catalog['resources'])==catalog['resourceCount']
+sitemap=ET.parse(OUT/'sitemap.xml')
+locations={node.text for node in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+assert locations==indexable,(locations-indexable,indexable-locations)
+assert f'Sitemap: {SITE}/sitemap.xml' in (OUT/'robots.txt').read_text()
+import gzip
+assert gzip.decompress((OUT/'sitemap.xml.gz').read_bytes())==(OUT/'sitemap.xml').read_bytes()
+assert 'Disallow: /assets' not in (OUT/'robots.txt').read_text()
+assert SITE+'/catalog.json' in (OUT/'llms.txt').read_text()
+publication=json.loads((ROOT/'data/publication.json').read_text())
+assert {node.text for node in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod')}=={publication['contentModifiedAt']}
+
+# The published branding must preserve genuine transparency and a clean bundle.
+from PIL import Image
+import zipfile
+with Image.open(OUT/'images/brand-banner-transparent-v1.webp') as banner:
+    assert banner.mode=='RGBA' and banner.getchannel('A').getextrema()==(0,255)
+home=BeautifulSoup((OUT/'index.html').read_text(),'html.parser')
+assert len(home.select('.studio-categories a[href^="/collections/"]'))==9
+assert home.select_one('.masthead-link')['href'].startswith('https://github.com/ramon-chanco/agentswipefile-skill')
+with zipfile.ZipFile(OUT/'downloads/agentswipefile-brand-kit.zip') as kit:
+    assert kit.testzip() is None
+    for name in kit.namelist():
+        assert name.startswith('agentswipefile-brand-kit/') and not any(part.startswith('.') for part in Path(name).parts)
+        if name.endswith(('.html','.md','.json','.css','.svg','.txt')):
+            body=kit.read(name).decode()
+            assert 'ramon@' not in body and 'Bassline Labs' not in body and '/Users/' not in body
+print(json.dumps({**counts,'indexablePages':len(indexable),'graphReferences':'resolved','catalogFidelity':f'{len(source)} complete records preserved','sitemap':'matches all canonical indexable pages','richResults':'requires independent Google evaluation'},indent=2))

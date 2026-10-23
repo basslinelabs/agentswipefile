@@ -1,0 +1,9 @@
+{
+  "headerCount": "1",
+  "saveButton": {
+    "label": "Save resource",
+    "pressed": "true"
+  },
+  "toast": "Saved in this browser.",
+  "url": "https://agentswipefile.com/resources/mobbin/"
+}

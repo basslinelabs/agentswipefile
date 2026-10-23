@@ -1,0 +1,45 @@
+{
+  "slug": "the-artoo-swipe-file",
+  "discovery": {
+    "name": "The Artoo Swipe File",
+    "url": "https://swipe.artoodesign.com/",
+    "categories": "ads",
+    "description": "Free, growing library of DTC static ads filterable by industry, format, awareness level and emotion.",
+    "pricing": "Free",
+    "mcp_api_plugin": "none established",
+    "x_source_url": "https://x.com/helloitsdrew_/status/2108561142750888129",
+    "fit_score": "5",
+    "url_status": "200 (https://swipe.artoodesign.com/)"
+  },
+  "home": {
+    "url": "https://swipe.artoodesign.com/",
+    "finalUrl": "https://swipe.artoodesign.com/",
+    "status": 200,
+    "title": "The Artoo Swipe File",
+    "text": "The Artoo Swipe File\nSkip to ads\nSearch ads\nGet ads like these\nFree library\nThe Artoo Swipe File\n0\nDTC static ads from\n0\nbrands. Filter by\nawareness level\n,\nemotion\n,\nad format\nand industry. New ads added every week.\nFilters\nClear all\n\u00d7\nFilters\n0\nSort\nMixed\nBrand A\u2013Z\nTop of funnel first\nNo ads match those filters.\nClear filters\nAds are shown for inspiration and education. Each ad belongs to its brand, and every ad here was publicly shown on Meta. Spot something that should come down?\nTell us\n.\n\u00d7\n\u2039\n\u203a\nUnlock the swipe file\nEnter your email to browse every ad. Instant access, no password.\nEmail\nGet instant access\nBy continuing you agree to get emails from Artoo Design. Unsubscribe anytime.",
+    "links": [
+      {
+        "label": "Skip to ads",
+        "url": "https://swipe.artoodesign.com/#grid"
+      },
+      {
+        "label": "",
+        "url": "https://swipe.artoodesign.com/"
+      },
+      {
+        "label": "Get ads like these",
+        "url": "https://swipe.artoodesign.com/#"
+      },
+      {
+        "label": "Tell us",
+        "url": "https://swipe.artoodesign.com/#"
+      }
+    ],
+    "icons": [
+      "https://swipe.artoodesign.com/brand/artoo-logo-icon.svg"
+    ],
+    "ogImage": "",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": []
+}

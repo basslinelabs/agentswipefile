@@ -1,0 +1,115 @@
+{
+  "slug": "pttrns",
+  "discovery": {
+    "name": "Pttrns",
+    "url": "https://www.pttrns.com/",
+    "categories": "apps",
+    "description": "Archive of 7k+ mobile UI patterns to learn interface best practices.",
+    "pricing": "Free account $0, full access",
+    "mcp_api_plugin": "none established",
+    "x_source_url": "https://x.com/leiroc_lia/status/2103579903828390235",
+    "fit_score": "4",
+    "url_status": "200 (https://www.pttrns.com/)"
+  },
+  "home": {
+    "url": "https://www.pttrns.com/",
+    "finalUrl": "https://www.pttrns.com/",
+    "status": 200,
+    "title": "Pttrns Homepage - Pttrns",
+    "text": "Pttrns Homepage - Pttrns\nFree access\nBlog\nTechnologies\nTroubleshoot\nHow To\nDesign\nSoftware\nCanva\nLog in\nStay ahead of the curve and become a better\ninterface designer.\nPttrns is now completely free.\nCreate an account and get full access to thousands of curated mobile design patterns, get online advice, and connect with other designers from all over the world.\nSign up free\nUsed daily by individuals, teams, and companies of all sizes\nWhat you get\nUX and UI Patterns\nLearn and follow industry best practices that can be applied to your app to help ensure the best user experience possible.\nApp database\nSave hours of research time with Pttrns\u2019 curated collection of the best in-production app interfaces and screenshots.\nFavorites and Collections\nStay organized, store and reference all your best research and inspirational finds with Favorites or create a Collection for each project you are working on.\nWhere the best designers go for inspiration and community.\nOver 40,000 designers trust Pttrns as one of their top sources for production UI design research and inspiration.\nImprove your ideation and concept generation skills while saving hours of research time.\nPttrns is now completely free.\nJoin designers from across the globe focused on continual improvement and inspiration you can use.\nCreate an account and get full access to everything. No card, no trial, no upgrade.\nSpec\nFREE ACCOUNT\n$0\nPttrns is completely free\nNo credit card required\nFull access to everything \u2013 7k+ patterns and counting\nSave your favorites for future reference\nSpec\nNo trial, no upgrade, nothing held back\nCreate your free account\nNo widgets added. You can disable footer widget area in theme options - footer options\nPTTRNS\nContact\nSupport\nPrivacy & Terms\nTwitter\nDISCLAIMER\nSign Up for Newsletter\nLog In\nUsername\nPassword\nLost Password?\nRemember me\nLogin",
+    "links": [
+      {
+        "label": "",
+        "url": "https://www.pttrns.com"
+      },
+      {
+        "label": "Free access",
+        "url": "https://www.pttrns.com#pricing"
+      },
+      {
+        "label": "Blog",
+        "url": "https://www.pttrns.com/articles/"
+      },
+      {
+        "label": "Technologies",
+        "url": "https://www.pttrns.com/category/technologies/"
+      },
+      {
+        "label": "Troubleshoot",
+        "url": "https://www.pttrns.com/category/troubleshoot/"
+      },
+      {
+        "label": "How To",
+        "url": "https://www.pttrns.com/category/how-to/"
+      },
+      {
+        "label": "Design",
+        "url": "https://www.pttrns.com/category/design/"
+      },
+      {
+        "label": "Software",
+        "url": "https://www.pttrns.com/category/software/"
+      },
+      {
+        "label": "Canva",
+        "url": "https://www.pttrns.com/category/canva/"
+      },
+      {
+        "label": "Log in",
+        "url": "https://pttrns.outseta.com/auth?widgetMode=login#o-anonymous"
+      },
+      {
+        "label": "Sign up free",
+        "url": "https://pttrns.outseta.com/auth?widgetMode=register&planUid=xmeVZRQV&planPaymentTerm=month&skipPlanOptions=true#o-anonymous"
+      },
+      {
+        "label": "Create your free account",
+        "url": "https://pttrns.outseta.com/auth?widgetMode=register&planUid=xmeVZRQV&planPaymentTerm=month&skipPlanOptions=true#o-anonymous"
+      },
+      {
+        "label": "Contact",
+        "url": "https://www.pttrns.com/cdn-cgi/l/email-protection#7d15181111123d0d09090f130e531e1210"
+      },
+      {
+        "label": "Support",
+        "url": "https://pttrns.outseta.com/support/kb"
+      },
+      {
+        "label": "Privacy & Terms",
+        "url": "https://www.pttrns.com/privacy"
+      },
+      {
+        "label": "Twitter",
+        "url": "https://twitter.com/pttrns"
+      },
+      {
+        "label": "DISCLAIMER",
+        "url": "https://www.pttrns.com/disclaimer/"
+      },
+      {
+        "label": "",
+        "url": "https://twitter.com/pttrns"
+      },
+      {
+        "label": "",
+        "url": "https://www.pttrns.com"
+      },
+      {
+        "label": "",
+        "url": "https://www.pttrns.com"
+      },
+      {
+        "label": "Lost Password?",
+        "url": "https://www.pttrns.com/wp-login.php?action=lostpassword"
+      }
+    ],
+    "icons": [
+      "https://www.pttrns.com/wp-content/uploads/2022/07/favicon-100x100.png",
+      "https://www.pttrns.com/wp-content/uploads/2022/07/favicon-300x300.png",
+      "https://www.pttrns.com/wp-content/uploads/2022/07/favicon-300x300.png"
+    ],
+    "ogImage": "",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": []
+}

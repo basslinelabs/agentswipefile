@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://agentswipefile.com/#publisher",
+      "name": "Agent Swipe File",
+      "url": "https://agentswipefile.com/",
+      "description": "A curated directory of creative reference libraries for people and AI agents.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://agentswipefile.com/images/publisher-mark-512.png",
+        "contentUrl": "https://agentswipefile.com/images/publisher-mark-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Agent Swipe File"
+      },
+      "publishingPrinciples": "https://agentswipefile.com/about/",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "Editorial corrections and removal",
+          "url": "https://agentswipefile.com/removal/"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "Sponsorship",
+          "url": "https://agentswipefile.com/sponsor/"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://agentswipefile.com/#website",
+      "name": "Agent Swipe File",
+      "url": "https://agentswipefile.com/",
+      "description": "A curated directory of creative reference libraries for people and AI agents.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://agentswipefile.com/#publisher"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://agentswipefile.com/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://agentswipefile.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Websites",
+          "item": "https://agentswipefile.com/libraries/websites/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Refero"
+        }
+      ],
+      "@id": "https://agentswipefile.com/resources/refero/#breadcrumbs"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://refero.design/#resource",
+      "name": "Refero",
+      "url": "https://refero.design/",
+      "description": "Research real product interfaces and user flows across web and iOS.",
+      "genre": [
+        "Websites",
+        "Apps"
+      ],
+      "image": "https://agentswipefile.com/images/refero.webp"
+    },
+    {
+      "@type": "Article",
+      "headline": "Refero: reference guide and agent brief",
+      "description": "Research real product interfaces and user flows across web and iOS.",
+      "dateModified": "2026-10-21T21:02:33Z",
+      "author": {
+        "@id": "https://agentswipefile.com/#publisher"
+      },
+      "articleBody": "Start with the interaction you need to solve, such as onboarding or search. Compare how several real products handle the same decision.",
+      "articleSection": [
+        "Websites",
+        "Apps"
+      ],
+      "citation": [
+        "https://refero.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=refero",
+        "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+        "https://refero.design/",
+        "https://refero.design/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero",
+        "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero",
+        "https://www.figma.com/community/plugin/1583968086662940972?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero"
+      ],
+      "@id": "https://agentswipefile.com/resources/refero/#article",
+      "mainEntityOfPage": {
+        "@id": "https://agentswipefile.com/resources/refero/#webpage"
+      },
+      "publisher": {
+        "@id": "https://agentswipefile.com/#publisher"
+      },
+      "url": "https://agentswipefile.com/resources/refero/",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://refero.design/#resource"
+      },
+      "image": "https://agentswipefile.com/images/refero.webp",
+      "datePublished": "2026-10-21T07:25:34.802Z"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://agentswipefile.com/resources/refero/#webpage",
+      "url": "https://agentswipefile.com/resources/refero/",
+      "name": "Refero resource guide",
+      "description": "Research real product interfaces and user flows across web and iOS.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://agentswipefile.com/#website"
+      },
+      "publisher": {
+        "@id": "https://agentswipefile.com/#publisher"
+      },
+      "breadcrumb": {
+        "@id": "https://agentswipefile.com/resources/refero/#breadcrumbs"
+      },
+      "dateModified": "2026-10-21T21:02:33Z",
+      "about": {
+        "@id": "https://refero.design/#resource"
+      },
+      "mainEntity": {
+        "@id": "https://agentswipefile.com/resources/refero/#article"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://agentswipefile.com/images/refero.webp",
+        "contentUrl": "https://agentswipefile.com/images/refero.webp"
+      },
+      "lastReviewed": "2026-10-21"
+    }
+  ]
+}

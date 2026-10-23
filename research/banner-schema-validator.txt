@@ -1,0 +1,1880 @@
+Browser tab: 11, Title: "Schema Markup Validator", URL: "https://validator.schema.org/#url=https%3A%2F%2Fagentswipefile.com%2F".
+0 AXWebArea Schema Markup Validator, URL: validator.schema.org/#url=https%3A%2F%2Fagentswipefile.com%2F
+	1 container
+		2 container pagehead1
+			3 link Description: Schema.org, Value: schema.org/
+			4 content list
+				5 link Description: Documentation, Value: schema.org/docs/documents.html
+				6 link Description: Schemas, Value: schema.org/docs/schemas.html
+				7 link Description: Validate, Value: validator.schema.org/
+				8 link Description: About, Value: schema.org/docs/about.html
+			9 container gsc-iw-id1
+				10 text field (settable) Description: search, ID: gsc-i-id1
+		11 container fetch-bar
+			12 text public
+			21 text https://agentswipefile.com/
+			14 container button-panel
+				15 button Run new test, ID: new-test
+				16 button language_japanese_kana, ID: select-language
+				17 button info, ID: settings-help
+		22 container
+			23 text entry area (settable)
+			24 container
+				25 container (showing 0-500 of 1363 items)
+					26 text <!doctype html> < html lang = "en" >< head >< meta charset = "utf-8" >< meta name = "viewport" content = "width=device-width, initial-scale=1" >< title > Agent Swipe File | Creative Reference Libraries for AI Workflows </ title >< meta name = "description" content = "Find curated ad libraries, UGC references, email inspiration, SMS examples, website galleries, app screens, and creative context for AI agents." >< meta name = "robots" content = "index,follow,max-image-preview:large" >< link rel = "canonical" href = "https://agentswipefile.com/" >< link rel = "icon" href = "/favicon.svg" type = "image/svg+xml" >< meta name = "theme-color" content = "#FAF8F2" >< meta property = "og:type" content = "website" >< meta property = "og:site_name" content = "Agent Swipe File" >< meta property = "og:title" content = "Agent Swipe File | Creative Reference Libraries for AI Workflows" >< meta property = "og:description" content = "Find curated ad libraries, UGC references, email inspiration, SMS examples, website galleries, app screens, and creative context for AI agents." >< meta property = "og:url" content = "https://agentswipefile.com/" >< meta property = "og:image" content = "https://agentswipefile.com/images/social-masthead-v1.png" >< meta property = "og:image:width" content = "1200" >< meta property = "og:image:height" content = "630" >< meta property = "og:image:alt" content = "Agent Swipe File, cobalt lettering and written asset labels on a quiet ivory background" >< meta name = "twitter:card" content = "summary_large_image" >< meta name = "twitter:image" content = "https://agentswipefile.com/images/social-masthead-v1.png" >< link rel = "preload" href = "/fonts/manrope-400.ttf" as = "font" type = "font/ttf" crossorigin >< link rel = "stylesheet" href = "/assets/site.css?v=05be232b326e" >< script src = "/assets/site.js?v=c019e4bfd8ec" defer ></ script >< script type = "application/ld+json" > { "@context" :  "https://schema.org" ,  "@graph" : [{ "@type" :  "Organization" ,  "@id" :  "https://agentswipefile.com/#publisher" ,  "name" :  "Agent Swipe File" ,  "url" :  "https://agentswipefile.com/" ,  "description" :  "A curated directory of creative reference libraries for people and AI agents." ,  "logo" : { "@type" :  "ImageObject" ,  "url" :  "https://agentswipefile.com/images/publisher-mark-512.png" ,  "contentUrl" :  "https://agentswipefile.com/images/publisher-mark-512.png" ,  "width" :  512 ,  "height" :  512 ,  "caption" :  "Agent Swipe File" },  "publishingPrinciples" :  "https://agentswipefile.com/about/" ,  "contactPoint" : [{ "@type" :  "ContactPoint" ,  "contactType" :  "Editorial corrections and removal" ,  "url" :  "https://agentswipefile.com/removal/" }, { "@type" :  "ContactPoint" ,  "contactType" :  "Sponsorship" ,  "url" :  "https://agentswipefile.com/sponsor/" }]}, { "@type" :  "WebSite" ,  "@id" :  "https://agentswipefile.com/#website" ,  "name" :  "Agent Swipe File" ,  "url" :  "https://agentswipefile.com/" ,  "description" :  "A curated directory of creative reference libraries for people and AI agents." ,  "inLanguage" :  "en" ,  "publisher" : { "@id" :  "https://agentswipefile.com/#publisher" },  "potentialAction" : { "@type" :  "SearchAction" ,  "target" : { "@type" :  "EntryPoint" ,  "urlTemplate" :  "https://agentswipefile.com/?q={search_term_string}" },  "query-input" :  "required name=search_term_string" }}, { "@type" :  "ItemList" ,  "numberOfItems" :  66 ,  "itemListElement" : [{ "@type" :  "ListItem" ,  "position" :  1 ,  "url" :  "https://agentswipefile.com/resources/bassline/" ,  "name" :  "Bassline" }, { "@type" :  "ListItem" ,  "position" :  2 ,  "url" :  "https://agentswipefile.com/resources/posts-design/" ,  "name" :  "posts.design" }, { "@type" :  "ListItem" ,  "position" :  3 ,  "url" :  "https://agentswipefile.com/resources/foreplay/" ,  "name" :  "Foreplay" }, { "@type" :  "ListItem" ,  "position" :  4 ,  "url" :  "https://agentswipefile.com/resources/really-good-emails/" ,  "name" :  "Really Good Emails" }, { "@type" :  "ListItem" ,  "position" :  5 ,  "url" :  "https://agentswipefile.com/resources/mobbin/" ,  "name" :  "Mobbin" }, { "@type" :  "ListItem" ,  "position" :  6 ,  "url" :  "https://agentswipefile.com/resources/email-love/" ,  "name" :  "Email Love" }, { "@type" :  "ListItem" ,  "position" :  7 ,  "url" :  "https://agentswipefile.com/resources/refero/" ,  "name" :  "Refero" }, { "@type" :  "ListItem"
+		27 container
+			28 text CollectionPage
+			29 button All (1) arrow_drop_down, ID: filter-menu
+				30 text All (1)
+				31 text arrow_drop_down
+			32 content list
+				33 container
+					34 text CollectionPage ID: https://agentswipefile.com/#webpage 0 ERRORS 0 WARNINGS expand_less
+				35 table
+					36 row
+						37 cell
+							38 text @type
+						39 cell
+							40 text CollectionPage
+					41 row
+						42 cell
+							43 text @id
+						44 cell
+							45 text https://agentswipefile.com/#webpage
+					46 row
+						47 cell
+							48 text url
+						49 cell
+							50 text https://agentswipefile.com/
+					51 row
+						52 cell
+							53 text name
+						54 cell
+							55 text Creative reference libraries for people and AI agents
+					56 row
+						57 cell
+							58 text description
+						59 cell
+							60 text Find curated reference libraries for ads, UGC, emails, SMS, websites, apps, presentations, and agent context.
+					61 row
+						62 cell
+							63 text inLanguage
+						64 cell
+							65 text en
+					66 row
+						67 cell
+							68 text isPartOf
+					69 row
+						70 cell
+							71 text @type
+						72 cell
+							73 text WebSite
+					74 row
+						75 cell
+							76 text @id
+						77 cell
+							78 text https://agentswipefile.com/#website
+					79 row
+						80 cell
+							81 text name
+						82 cell
+							83 text Agent Swipe File
+					84 row
+						85 cell
+							86 text url
+						87 cell
+							88 text https://agentswipefile.com/
+					89 row
+						90 cell
+							91 text description
+						92 cell
+							93 text A curated directory of creative reference libraries for people and AI agents.
+					94 row
+						95 cell
+							96 text inLanguage
+						97 cell
+							98 text en
+					99 row
+						100 cell
+							101 text publisher
+					102 row
+						103 cell
+							104 text @type
+						105 cell
+							106 text Organization
+					107 row
+						108 cell
+							109 text @id
+						110 cell
+							111 text https://agentswipefile.com/#publisher
+					112 row
+						113 cell
+							114 text name
+						115 cell
+							116 text Agent Swipe File
+					117 row
+						118 cell
+							119 text url
+						120 cell
+							121 text https://agentswipefile.com/
+					122 row
+						123 cell
+							124 text description
+						125 cell
+							126 text A curated directory of creative reference libraries for people and AI agents.
+					127 row
+						128 cell
+							129 text publishingPrinciples
+						130 cell
+							131 text https://agentswipefile.com/about/
+					132 row
+						133 cell
+							134 text logo
+					135 row
+						136 cell
+							137 text @type
+						138 cell
+							139 text ImageObject
+					140 row
+						141 cell
+							142 text url
+						143 cell
+							144 text https://agentswipefile.com/images/publisher-mark-512.png
+					145 row
+						146 cell
+							147 text contentUrl
+						148 cell
+							149 text https://agentswipefile.com/images/publisher-mark-512.png
+					150 row
+						151 cell
+							152 text width
+						153 cell
+							154 text 512
+					155 row
+						156 cell
+							157 text height
+						158 cell
+							159 text 512
+					160 row
+						161 cell
+							162 text caption
+						163 cell
+							164 text Agent Swipe File
+					165 row
+						166 cell
+							167 text contactPoint
+					168 row
+						169 cell
+							170 text @type
+						171 cell
+							172 text ContactPoint
+					173 row
+						174 cell
+							175 text contactType
+						176 cell
+							177 text Editorial corrections and removal
+					178 row
+						179 cell
+							180 text url
+						181 cell
+							182 text https://agentswipefile.com/removal/
+					183 row
+						184 cell
+							185 text contactPoint
+					186 row
+						187 cell
+							188 text @type
+						189 cell
+							190 text ContactPoint
+					191 row
+						192 cell
+							193 text contactType
+						194 cell
+							195 text Sponsorship
+					196 row
+						197 cell
+							198 text url
+						199 cell
+							200 text https://agentswipefile.com/sponsor/
+					201 row
+						202 cell
+							203 text potentialAction
+					204 row
+						205 cell
+							206 text @type
+						207 cell
+							208 text SearchAction
+					209 row
+						210 cell
+							211 text target
+					212 row
+						213 cell
+							214 text @type
+						215 cell
+							216 text EntryPoint
+					217 row
+						218 cell
+							219 text urlTemplate
+						220 cell
+							221 text https://agentswipefile.com/?q={search_term_string}
+					222 row
+						223 cell
+							224 text query-input
+					225 row
+						226 cell
+							227 text @type
+						228 cell
+							229 text PropertyValueSpecification
+					230 row
+						231 cell
+							232 text valueRequired
+						233 cell
+							234 text http://schema.org/True
+					235 row
+						236 cell
+							237 text valueName
+						238 cell
+							239 text search_term_string
+					240 row
+						241 cell
+							242 text publisher
+					243 row
+						244 cell
+							245 text @type
+						246 cell
+							247 text Organization
+					248 row
+						249 cell
+							250 text @id
+						251 cell
+							252 text https://agentswipefile.com/#publisher
+					253 row
+						254 cell
+							255 text name
+						256 cell
+							257 text Agent Swipe File
+					258 row
+						259 cell
+							260 text url
+						261 cell
+							262 text https://agentswipefile.com/
+					263 row
+						264 cell
+							265 text description
+						266 cell
+							267 text A curated directory of creative reference libraries for people and AI agents.
+					268 row
+						269 cell
+							270 text publishingPrinciples
+						271 cell
+							272 text https://agentswipefile.com/about/
+					273 row
+						274 cell
+							275 text logo
+					276 row
+						277 cell
+							278 text @type
+						279 cell
+							280 text ImageObject
+					281 row
+						282 cell
+							283 text url
+						284 cell
+							285 text https://agentswipefile.com/images/publisher-mark-512.png
+					286 row
+						287 cell
+							288 text contentUrl
+						289 cell
+							290 text https://agentswipefile.com/images/publisher-mark-512.png
+					291 row
+						292 cell
+							293 text width
+						294 cell
+							295 text 512
+					296 row
+						297 cell
+							298 text height
+						299 cell
+							300 text 512
+					301 row
+						302 cell
+							303 text caption
+						304 cell
+							305 text Agent Swipe File
+					306 row
+						307 cell
+							308 text contactPoint
+					309 row
+						310 cell
+							311 text @type
+						312 cell
+							313 text ContactPoint
+					314 row
+						315 cell
+							316 text contactType
+						317 cell
+							318 text Editorial corrections and removal
+					319 row
+						320 cell
+							321 text url
+						322 cell
+							323 text https://agentswipefile.com/removal/
+					324 row
+						325 cell
+							326 text contactPoint
+					327 row
+						328 cell
+							329 text @type
+						330 cell
+							331 text ContactPoint
+					332 row
+						333 cell
+							334 text contactType
+						335 cell
+							336 text Sponsorship
+					337 row
+						338 cell
+							339 text url
+						340 cell
+							341 text https://agentswipefile.com/sponsor/
+					342 row
+						343 cell
+							344 text mainEntity
+					345 row
+						346 cell
+							347 text @type
+						348 cell
+							349 text ItemList
+					350 row
+						351 cell
+							352 text @id
+						353 cell
+							354 text https://agentswipefile.com/#resources
+					355 row
+						356 cell
+							357 text numberOfItems
+						358 cell
+							359 text 66
+					360 row
+						361 cell
+							362 text itemListElement
+					363 row
+						364 cell
+							365 text @type
+						366 cell
+							367 text ListItem
+					368 row
+						369 cell
+							370 text position
+						371 cell
+							372 text 1
+					373 row
+						374 cell
+							375 text url
+						376 cell
+							377 text https://agentswipefile.com/resources/bassline/
+					378 row
+						379 cell
+							380 text name
+						381 cell
+							382 text Bassline
+					383 row
+						384 cell
+							385 text itemListElement
+					386 row
+						387 cell
+							388 text @type
+						389 cell
+							390 text ListItem
+					391 row
+						392 cell
+							393 text position
+						394 cell
+							395 text 2
+					396 row
+						397 cell
+							398 text url
+						399 cell
+							400 text https://agentswipefile.com/resources/posts-design/
+					401 row
+						402 cell
+							403 text name
+						404 cell
+							405 text posts.design
+					406 row
+						407 cell
+							408 text itemListElement
+					409 row
+						410 cell
+							411 text @type
+						412 cell
+							413 text ListItem
+					414 row
+						415 cell
+							416 text position
+						417 cell
+							418 text 3
+					419 row
+						420 cell
+							421 text url
+						422 cell
+							423 text https://agentswipefile.com/resources/foreplay/
+					424 row
+						425 cell
+							426 text name
+						427 cell
+							428 text Foreplay
+					429 row
+						430 cell
+							431 text itemListElement
+					432 row
+						433 cell
+							434 text @type
+						435 cell
+							436 text ListItem
+					437 row
+						438 cell
+							439 text position
+						440 cell
+							441 text 4
+					442 row
+						443 cell
+							444 text url
+						445 cell
+							446 text https://agentswipefile.com/resources/really-good-emails/
+					447 row
+						448 cell
+							449 text name
+						450 cell
+							451 text Really Good Emails
+					452 row
+						453 cell
+							454 text itemListElement
+					455 row
+						456 cell
+							457 text @type
+						458 cell
+							459 text ListItem
+					460 row
+						461 cell
+							462 text position
+						463 cell
+							464 text 5
+					465 row
+						466 cell
+							467 text url
+						468 cell
+							469 text https://agentswipefile.com/resources/mobbin/
+					470 row
+						471 cell
+							472 text name
+						473 cell
+							474 text Mobbin
+					475 row
+						476 cell
+							477 text itemListElement
+					478 row
+						479 cell
+							480 text @type
+						481 cell
+							482 text ListItem
+					483 row
+						484 cell
+							485 text position
+						486 cell
+							487 text 6
+					488 row
+						489 cell
+							490 text url
+						491 cell
+							492 text https://agentswipefile.com/resources/email-love/
+					493 row
+						494 cell
+							495 text name
+						496 cell
+							497 text Email Love
+					498 row
+						499 cell
+							500 text itemListElement
+					501 row
+						502 cell
+							503 text @type
+						504 cell
+							505 text ListItem
+					506 row
+						507 cell
+							508 text position
+						509 cell
+							510 text 7
+					511 row
+						512 cell
+							513 text url
+						514 cell
+							515 text https://agentswipefile.com/resources/refero/
+					516 row
+						517 cell
+							518 text name
+						519 cell
+							520 text Refero
+					521 row
+						522 cell
+							523 text itemListElement
+					524 row
+						525 cell
+							526 text @type
+						527 cell
+							528 text ListItem
+					529 row
+						530 cell
+							531 text position
+						532 cell
+							533 text 8
+					534 row
+						535 cell
+							536 text url
+						537 cell
+							538 text https://agentswipefile.com/resources/deck-gallery/
+					539 row
+						540 cell
+							541 text name
+						542 cell
+							543 text Deck.gallery
+					544 row
+						545 cell
+							546 text itemListElement
+					547 row
+						548 cell
+							549 text @type
+						550 cell
+							551 text ListItem
+					552 row
+						553 cell
+							554 text position
+						555 cell
+							556 text 9
+					557 row
+						558 cell
+							559 text url
+						560 cell
+							561 text https://agentswipefile.com/resources/getdesign-ai/
+					562 row
+						563 cell
+							564 text name
+						565 cell
+							566 text getdesign.ai
+					567 row
+						568 cell
+							569 text itemListElement
+					570 row
+						571 cell
+							572 text @type
+						573 cell
+							574 text ListItem
+					575 row
+						576 cell
+							577 text position
+						578 cell
+							579 text 10
+					580 row
+						581 cell
+							582 text url
+						583 cell
+							584 text https://agentswipefile.com/resources/monroe/
+					585 row
+						586 cell
+							587 text name
+						588 cell
+							589 text Monroe
+					590 row
+						591 cell
+							592 text itemListElement
+					593 row
+						594 cell
+							595 text @type
+						596 cell
+							597 text ListItem
+					598 row
+						599 cell
+							600 text position
+						601 cell
+							602 text 11
+					603 row
+						604 cell
+							605 text url
+						606 cell
+							607 text https://agentswipefile.com/resources/recart-campaign-library/
+					608 row
+						609 cell
+							610 text name
+						611 cell
+							612 text Recart Campaign Library
+					613 row
+						614 cell
+							615 text itemListElement
+					616 row
+						617 cell
+							618 text @type
+						619 cell
+							620 text ListItem
+					621 row
+						622 cell
+							623 text position
+						624 cell
+							625 text 12
+					626 row
+						627 cell
+							628 text url
+						629 cell
+							630 text https://agentswipefile.com/resources/motion-creative-strategy-library/
+					631 row
+						632 cell
+							633 text name
+						634 cell
+							635 text Motion Creative Strategy Library
+					636 row
+						637 cell
+							638 text itemListElement
+					639 row
+						640 cell
+							641 text @type
+						642 cell
+							643 text ListItem
+					644 row
+						645 cell
+							646 text position
+						647 cell
+							648 text 13
+					649 row
+						650 cell
+							651 text url
+						652 cell
+							653 text https://agentswipefile.com/resources/60fps-design/
+					654 row
+						655 cell
+							656 text name
+						657 cell
+							658 text 60fps.design
+					659 row
+						660 cell
+							661 text itemListElement
+					662 row
+						663 cell
+							664 text @type
+						665 cell
+							666 text ListItem
+					667 row
+						668 cell
+							669 text position
+						670 cell
+							671 text 14
+					672 row
+						673 cell
+							674 text url
+						675 cell
+							676 text https://agentswipefile.com/resources/adcreative-ai-ad-library/
+					677 row
+						678 cell
+							679 text name
+						680 cell
+							681 text AdCreative.ai Ad Library
+					682 row
+						683 cell
+							684 text itemListElement
+					685 row
+						686 cell
+							687 text @type
+						688 cell
+							689 text ListItem
+					690 row
+						691 cell
+							692 text position
+						693 cell
+							694 text 15
+					695 row
+						696 cell
+							697 text url
+						698 cell
+							699 text https://agentswipefile.com/resources/appkittie/
+					700 row
+						701 cell
+							702 text name
+						703 cell
+							704 text AppKittie
+					705 row
+						706 cell
+							707 text itemListElement
+					708 row
+						709 cell
+							710 text @type
+						711 cell
+							712 text ListItem
+					713 row
+						714 cell
+							715 text position
+						716 cell
+							717 text 16
+					718 row
+						719 cell
+							720 text url
+						721 cell
+							722 text https://agentswipefile.com/resources/appshots/
+					723 row
+						724 cell
+							725 text name
+						726 cell
+							727 text Appshots
+					728 row
+						729 cell
+							730 text itemListElement
+					731 row
+						732 cell
+							733 text @type
+						734 cell
+							735 text ListItem
+					736 row
+						737 cell
+							738 text position
+						739 cell
+							740 text 17
+					741 row
+						742 cell
+							743 text url
+						744 cell
+							745 text https://agentswipefile.com/resources/aspire-content-hub/
+					746 row
+						747 cell
+							748 text name
+						749 cell
+							750 text Aspire Content Hub
+					751 row
+						752 cell
+							753 text itemListElement
+					754 row
+						755 cell
+							756 text @type
+						757 cell
+							758 text ListItem
+					759 row
+						760 cell
+							761 text position
+						762 cell
+							763 text 18
+					764 row
+						765 cell
+							766 text url
+						767 cell
+							768 text https://agentswipefile.com/resources/attentive-texts-we-love/
+					769 row
+						770 cell
+							771 text name
+						772 cell
+							773 text Attentive Texts We Love
+					774 row
+						775 cell
+							776 text itemListElement
+					777 row
+						778 cell
+							779 text @type
+						780 cell
+							781 text ListItem
+					782 row
+						783 cell
+							784 text position
+						785 cell
+							786 text 19
+					787 row
+						788 cell
+							789 text url
+						790 cell
+							791 text https://agentswipefile.com/resources/awwwards/
+					792 row
+						793 cell
+							794 text name
+						795 cell
+							796 text Awwwards
+					797 row
+						798 cell
+							799 text itemListElement
+					800 row
+						801 cell
+							802 text @type
+						803 cell
+							804 text ListItem
+					805 row
+						806 cell
+							807 text position
+						808 cell
+							809 text 20
+					810 row
+						811 cell
+							812 text url
+						813 cell
+							814 text https://agentswipefile.com/resources/backgrounds-supply-freebies/
+					815 row
+						816 cell
+							817 text name
+						818 cell
+							819 text Backgrounds.supply freebies
+					820 row
+						821 cell
+							822 text itemListElement
+					823 row
+						824 cell
+							825 text @type
+						826 cell
+							827 text ListItem
+					828 row
+						829 cell
+							830 text position
+						831 cell
+							832 text 21
+					833 row
+						834 cell
+							835 text url
+						836 cell
+							837 text https://agentswipefile.com/resources/bigspy/
+					838 row
+						839 cell
+							840 text name
+						841 cell
+							842 text BigSpy
+					843 row
+						844 cell
+							845 text itemListElement
+					846 row
+						847 cell
+							848 text @type
+						849 cell
+							850 text ListItem
+					851 row
+						852 cell
+							853 text position
+						854 cell
+							855 text 22
+					856 row
+						857 cell
+							858 text url
+						859 cell
+							860 text https://agentswipefile.com/resources/billo-creative-insider/
+					861 row
+						862 cell
+							863 text name
+						864 cell
+							865 text Billo Creative Insider
+					866 row
+						867 cell
+							868 text itemListElement
+					869 row
+						870 cell
+							871 text @type
+						872 cell
+							873 text ListItem
+					874 row
+						875 cell
+							876 text position
+						877 cell
+							878 text 23
+					879 row
+						880 cell
+							881 text url
+						882 cell
+							883 text https://agentswipefile.com/resources/cohley/
+					884 row
+						885 cell
+							886 text name
+						887 cell
+							888 text Cohley
+					889 row
+						890 cell
+							891 text itemListElement
+					892 row
+						893 cell
+							894 text @type
+						895 cell
+							896 text ListItem
+					897 row
+						898 cell
+							899 text position
+						900 cell
+							901 text 24
+					902 row
+						903 cell
+							904 text url
+						905 cell
+							906 text https://agentswipefile.com/resources/collect-ui/
+					907 row
+						908 cell
+							909 text name
+						910 cell
+							911 text Collect UI
+					912 row
+						913 cell
+							914 text itemListElement
+					915 row
+						916 cell
+							917 text @type
+						918 cell
+							919 text ListItem
+					920 row
+						921 cell
+							922 text position
+						923 cell
+							924 text 25
+					925 row
+						926 cell
+							927 text url
+						928 cell
+							929 text https://agentswipefile.com/resources/cta-gallery/
+					930 row
+						931 cell
+							932 text name
+						933 cell
+							934 text cta.gallery
+					935 row
+						936 cell
+							937 text itemListElement
+					938 row
+						939 cell
+							940 text @type
+						941 cell
+							942 text ListItem
+					943 row
+						944 cell
+							945 text position
+						946 cell
+							947 text 26
+					948 row
+						949 cell
+							950 text url
+						951 cell
+							952 text https://agentswipefile.com/resources/email-inspire/
+					953 row
+						954 cell
+							955 text name
+						956 cell
+							957 text Email Inspire
+					958 row
+						959 cell
+							960 text itemListElement
+					961 row
+						962 cell
+							963 text @type
+						964 cell
+							965 text ListItem
+					966 row
+						967 cell
+							968 text position
+						969 cell
+							970 text 27
+					971 row
+						972 cell
+							973 text url
+						974 cell
+							975 text https://agentswipefile.com/resources/getdesign-md/
+					976 row
+						977 cell
+							978 text name
+						979 cell
+							980 text getdesign.md
+					981 row
+						982 cell
+							983 text itemListElement
+					984 row
+						985 cell
+							986 text @type
+						987 cell
+							988 text ListItem
+					989 row
+						990 cell
+							991 text position
+						992 cell
+							993 text 28
+					994 row
+						995 cell
+							996 text url
+						997 cell
+							998 text https://agentswipefile.com/resources/inboox-ai/
+					999 row
+						1000 cell
+							1001 text name
+						1002 cell
+							1003 text Inboox.ai
+					1004 row
+						1005 cell
+							1006 text itemListElement
+					1007 row
+						1008 cell
+							1009 text @type
+						1010 cell
+							1011 text ListItem
+					1012 row
+						1013 cell
+							1014 text position
+						1015 cell
+							1016 text 29
+					1017 row
+						1018 cell
+							1019 text url
+						1020 cell
+							1021 text https://agentswipefile.com/resources/insense/
+					1022 row
+						1023 cell
+							1024 text name
+						1025 cell
+							1026 text Insense
+					1027 row
+						1028 cell
+							1029 text itemListElement
+					1030 row
+						1031 cell
+							1032 text @type
+						1033 cell
+							1034 text ListItem
+					1035 row
+						1036 cell
+							1037 text position
+						1038 cell
+							1039 text 30
+					1040 row
+						1041 cell
+							1042 text url
+						1043 cell
+							1044 text https://agentswipefile.com/resources/inspora-design/
+					1045 row
+						1046 cell
+							1047 text name
+						1048 cell
+							1049 text inspora.design
+					1050 row
+						1051 cell
+							1052 text itemListElement
+					1053 row
+						1054 cell
+							1055 text @type
+						1056 cell
+							1057 text ListItem
+					1058 row
+						1059 cell
+							1060 text position
+						1061 cell
+							1062 text 31
+					1063 row
+						1064 cell
+							1065 text url
+						1066 cell
+							1067 text https://agentswipefile.com/resources/jiro/
+					1068 row
+						1069 cell
+							1070 text name
+						1071 cell
+							1072 text Jiro
+					1073 row
+						1074 cell
+							1075 text itemListElement
+					1076 row
+						1077 cell
+							1078 text @type
+						1079 cell
+							1080 text ListItem
+					1081 row
+						1082 cell
+							1083 text position
+						1084 cell
+							1085 text 32
+					1086 row
+						1087 cell
+							1088 text url
+						1089 cell
+							1090 text https://agentswipefile.com/resources/kage/
+					1091 row
+						1092 cell
+							1093 text name
+						1094 cell
+							1095 text Kage
+					1096 row
+						1097 cell
+							1098 text itemListElement
+					1099 row
+						1100 cell
+							1101 text @type
+						1102 cell
+							1103 text ListItem
+					1104 row
+						1105 cell
+							1106 text position
+						1107 cell
+							1108 text 33
+					1109 row
+						1110 cell
+							1111 text url
+						1112 cell
+							1113 text https://agentswipefile.com/resources/klaviyo-flow-library/
+					1114 row
+						1115 cell
+							1116 text name
+						1117 cell
+							1118 text Klaviyo Flow Library
+					1119 row
+						1120 cell
+							1121 text itemListElement
+					1122 row
+						1123 cell
+							1124 text @type
+						1125 cell
+							1126 text ListItem
+					1127 row
+						1128 cell
+							1129 text position
+						1130 cell
+							1131 text 34
+					1132 row
+						1133 cell
+							1134 text url
+						1135 cell
+							1136 text https://agentswipefile.com/resources/land-book/
+					1137 row
+						1138 cell
+							1139 text name
+						1140 cell
+							1141 text Land-book
+					1142 row
+						1143 cell
+							1144 text itemListElement
+					1145 row
+						1146 cell
+							1147 text @type
+						1148 cell
+							1149 text ListItem
+					1150 row
+						1151 cell
+							1152 text position
+						1153 cell
+							1154 text 35
+					1155 row
+						1156 cell
+							1157 text url
+						1158 cell
+							1159 text https://agentswipefile.com/resources/landingfolio/
+					1160 row
+						1161 cell
+							1162 text name
+						1163 cell
+							1164 text Landingfolio
+					1165 row
+						1166 cell
+							1167 text itemListElement
+					1168 row
+						1169 cell
+							1170 text @type
+						1171 cell
+							1172 text ListItem
+					1173 row
+						1174 cell
+							1175 text position
+						1176 cell
+							1177 text 36
+					1178 row
+						1179 cell
+							1180 text url
+						1181 cell
+							1182 text https://agentswipefile.com/resources/lapa-ninja/
+					1183 row
+						1184 cell
+							1185 text name
+						1186 cell
+							1187 text Lapa Ninja
+					1188 row
+						1189 cell
+							1190 text itemListElement
+					1191 row
+						1192 cell
+							1193 text @type
+						1194 cell
+							1195 text ListItem
+					1196 row
+						1197 cell
+							1198 text position
+						1199 cell
+							1200 text 37
+					1201 row
+						1202 cell
+							1203 text url
+						1204 cell
+							1205 text https://agentswipefile.com/resources/loadmo-re/
+					1206 row
+						1207 cell
+							1208 text name
+						1209 cell
+							1210 text loadmo.re
+					1211 row
+						1212 cell
+							1213 text itemListElement
+					1214 row
+						1215 cell
+							1216 text @type
+						1217 cell
+							1218 text ListItem
+					1219 row
+						1220 cell
+							1221 text position
+						1222 cell
+							1223 text 38
+					1224 row
+						1225 cell
+							1226 text url
+						1227 cell
+							1228 text https://agentswipefile.com/resources/mailcharts/
+					1229 row
+						1230 cell
+							1231 text name
+						1232 cell
+							1233 text MailCharts
+					1234 row
+						1235 cell
+							1236 text itemListElement
+					1237 row
+						1238 cell
+							1239 text @type
+						1240 cell
+							1241 text ListItem
+					1242 row
+						1243 cell
+							1244 text position
+						1245 cell
+							1246 text 39
+					1247 row
+						1248 cell
+							1249 text url
+						1250 cell
+							1251 text https://agentswipefile.com/resources/marketing-mcp/
+					1252 row
+						1253 cell
+							1254 text name
+						1255 cell
+							1256 text Marketing MCP
+					1257 row
+						1258 cell
+							1259 text itemListElement
+					1260 row
+						1261 cell
+							1262 text @type
+						1263 cell
+							1264 text ListItem
+					1265 row
+						1266 cell
+							1267 text position
+						1268 cell
+							1269 text 40
+					1270 row
+						1271 cell
+							1272 text url
+						1273 cell
+							1274 text https://agentswipefile.com/resources/marketing-skills/
+					1275 row
+						1276 cell
+							1277 text name
+						1278 cell
+							1279 text Marketing Skills
+					1280 row
+						1281 cell
+							1282 text itemListElement
+					1283 row
+						1284 cell
+							1285 text @type
+						1286 cell
+							1287 text ListItem
+					1288 row
+						1289 cell
+							1290 text position
+						1291 cell
+							1292 text 41
+					1293 row
+						1294 cell
+							1295 text url
+						1296 cell
+							1297 text https://agentswipefile.com/resources/messageduck/
+					1298 row
+						1299 cell
+							1300 text name
+						1301 cell
+							1302 text MessageDuck
+					1303 row
+						1304 cell
+							1305 text itemListElement
+					1306 row
+						1307 cell
+							1308 text @type
+						1309 cell
+							1310 text ListItem
+					1311 row
+						1312 cell
+							1313 text position
+						1314 cell
+							1315 text 42
+					1316 row
+						1317 cell
+							1318 text url
+						1319 cell
+							1320 text https://agentswipefile.com/resources/meta-ad-library/
+					1321 row
+						1322 cell
+							1323 text name
+						1324 cell
+							1325 text Meta Ad Library
+					1326 row
+						1327 cell
+							1328 text itemListElement
+					1329 row
+						1330 cell
+							1331 text @type
+						1332 cell
+							1333 text ListItem
+					1334 row
+						1335 cell
+							1336 text position
+						1337 cell
+							1338 text 43
+					1339 row
+						1340 cell
+							1341 text url
+						1342 cell
+							1343 text https://agentswipefile.com/resources/milled/
+					1344 row
+						1345 cell
+							1346 text name
+						1347 cell
+							1348 text Milled
+					1349 row
+						1350 cell
+							1351 text itemListElement
+					1352 row
+						1353 cell
+							1354 text @type
+						1355 cell
+							1356 text ListItem
+					1357 row
+						1358 cell
+							1359 text position
+						1360 cell
+							1361 text 44
+					1362 row
+						1363 cell
+							1364 text url
+						1365 cell
+							1366 text https://agentswipefile.com/resources/minea/
+					1367 row
+						1368 cell
+							1369 text name
+						1370 cell
+							1371 text Minea
+					1372 row
+						1373 cell
+							1374 text itemListElement
+					1375 row
+						1376 cell
+							1377 text @type
+						1378 cell
+							1379 text ListItem
+					1380 row
+						1381 cell
+							1382 text position
+						1383 cell
+							1384 text 45
+					1385 row
+						1386 cell
+							1387 text url
+						1388 cell
+							1389 text https://agentswipefile.com/resources/navbar-gallery/
+					1390 row
+						1391 cell
+							1392 text name
+						1393 cell
+							1394 text navbar.gallery
+					1395 row
+						1396 cell
+							1397 text itemListElement
+					1398 row
+						1399 cell
+							1400 text @type
+						1401 cell
+							1402 text ListItem
+					1403 row
+						1404 cell
+							1405 text position
+						1406 cell
+							1407 text 46
+					1408 row
+						1409 cell
+							1410 text url
+						1411 cell
+							1412 text https://agentswipefile.com/resources/nicelydone/
+					1413 row
+						1414 cell
+							1415 text name
+						1416 cell
+							1417 text Nicelydone
+					1418 row
+						1419 cell
+							1420 text itemListElement
+					1421 row
+						1422 cell
+							1423 text @type
+						1424 cell
+							1425 text ListItem
+					1426 row
+						1427 cell
+							1428 text position
+						1429 cell
+							1430 text 47
+					1431 row
+						1432 cell
+							1433 text url
+						1434 cell
+							1435 text https://agentswipefile.com/resources/og-folio/
+					1436 row
+						1437 cell
+							1438 text name
+						1439 cell
+							1440 text OG Folio
+					1441 row
+						1442 cell
+							1443 text itemListElement
+					1444 row
+						1445 cell
+							1446 text @type
+						1447 cell
+							1448 text ListItem
+					1449 row
+						1450 cell
+							1451 text position
+						1452 cell
+							1453 text 48
+					1454 row
+						1455 cell
+							1456 text url
+						1457 cell
+							1458 text https://agentswipefile.com/resources/one-page-love/
+					1459 row
+						1460 cell
+							1461 text name
+						1462 cell
+							1463 text One Page Love
+					1464 row
+						1465 cell
+							1466 text itemListElement
+					1467 row
+						1468 cell
+							1469 text @type
+						1470 cell
+							1471 text ListItem
+					1472 row
+						1473 cell
+							1474 text position
+						1475 cell
+							1476 text 49
+					1477 row
+						1478 cell
+							1479 text url
+						1480 cell
+							1481 text https://agentswipefile.com/resources/page-flows/
+					1482 row
+						1483 cell
+							1484 text name
+						1485 cell
+							1486 text Page Flows
+					1487 row
+						1488 cell
+							1489 text itemListElement
+					1490 row
+						1491 cell
+							1492 text @type
+						1493 cell
+							1494 text ListItem
+					1495 row
+						1496 cell
+							1497 text position
+						1498 cell
+							1499 text 50
+					1500 row
+						1501 cell
+							1502 text url
+						1503 cell
+							1504 text https://agentswipefile.com/resources/panoramata/
+					1505 row
+						1506 cell
+							1507 text name
+						1508 cell
+							1509 text Panoramata
+					1510 row
+						1511 cell
+							1512 text itemListElement
+					1513 row
+						1514 cell
+							1515 text @type
+						1516 cell
+							1517 text ListItem
+					1518 row
+						1519 cell
+							1520 text position
+						1521 cell
+							1522 text 51
+					1523 row
+						1524 cell
+							1525 text url
+						1526 cell
+							1527 text https://agentswipefile.com/resources/panoramata-sms/
+					1528 row
+						1529 cell
+							1530 text name
+						1531 cell
+							1532 text Panoramata SMS
+					1533 row
+						1534 cell
+							1535 text itemListElement
+					1536 row
+						1537 cell
+							1538 text @type
+						1539 cell
+							1540 text ListItem
+					1541 row
+						1542 cell
+							1543 text position
+						1544 cell
+							1545 text 52
+					1546 row
+						1547 cell
+							1548 text url
+						1549 cell
+							1550 text https://agentswipefile.com/resources/pipiads/
+					1551 row
+						1552 cell
+							1553 text name
+						1554 cell
+							1555 text PiPiADS
+					1556 row
+						1557 cell
+							1558 text itemListElement
+					1559 row
+						1560 cell
+							1561 text @type
+						1562 cell
+							1563 text ListItem
+					1564 row
+						1565 cell
+							1566 text position
+						1567 cell
+							1568 text 53
+					1569 row
+						1570 cell
+							1571 text url
+						1572 cell
+							1573 text https://agentswipefile.com/resources/pitch-deck-hunt/
+					1574 row
+						1575 cell
+							1576 text name
+						1577 cell
+							1578 text Pitch Deck Hunt
+					1579 row
+						1580 cell
+							1581 text itemListElement
+					1582 row
+						1583 cell
+							1584 text @type
+						1585 cell
+							1586 text ListItem
+					1587 row
+						1588 cell
+							1589 text position
+						1590 cell
+							1591 text 54
+					1592 row
+						1593 cell
+							1594 text url
+						1595 cell
+							1596 text https://agentswipefile.com/resources/postscript-flow-templates/
+					1597 row
+						1598 cell
+							1599 text name
+						1600 cell
+							1601 text Postscript Flow Templates
+					1602 row
+						1603 cell
+							1604 text itemListElement
+					1605 row
+						1606 cell
+							1607 text @type
+						1608 cell
+							1609 text ListItem
+					1610 row
+						1611 cell
+							1612 text position
+						1613 cell
+							1614 text 55
+					1615 row
+						1616 cell
+							1617 text url
+						1618 cell
+							1619 text https://agentswipefile.com/resources/recent-design/
+					1620 row
+						1621 cell
+							1622 text name
+						1623 cell
+							1624 text recent.design
+					1625 row
+						1626 cell
+							1627 text itemListElement
+					1628 row
+						1629 cell
+							1630 text @type
+						1631 cell
+							1632 text ListItem
+					1633 row
+						1634 cell
+							1635 text position
+						1636 cell
+							1637 text 56
+					1638 row
+						1639 cell
+							1640 text url
+						1641 cell
+							1642 text https://agentswipefile.com/resources/saasframe/
+					1643 row
+						1644 cell
+							1645 text name
+						1646 cell
+							1647 text SaaSFrame
+					1648 row
+						1649 cell
+							1650 text itemListElement
+					1651 row
+						1652 cell
+							1653 text @type
+						1654 cell
+							1655 text ListItem
+					1656 row
+						1657 cell
+							1658 text position
+						1659 cell
+							1660 text 57
+					1661 row
+						1662 cell
+							1663 text url
+						1664 cell
+							1665 text https://agentswipefile.com/resources/saasframe-email-flows/
+					1666 row
+						1667 cell
+							1668 text name
+						1669 cell
+							1670 text SaaSFrame Email Flows
+					1671 row
+						1672 cell
+							1673 text itemListElement
+					1674 row
+						1675 cell
+							1676 text @type
+						1677 cell
+							1678 text ListItem
+					1679 row
+						1680 cell
+							1681 text position
+						1682 cell
+							1683 text 58
+					1684 row
+						1685 cell
+							1686 text url
+						1687 cell
+							1688 text https://agentswipefile.com/resources/ui-sources/
+					1689 row
+						1690 cell
+							1691 text name
+						1692 cell
+							1693 text ScreensDesign
+					1694 row
+						1695 cell
+							1696 text itemListElement
+					1697 row
+						1698 cell
+							1699 text @type
+						1700 cell
+							1701 text ListItem
+					1702 row
+						1703 cell
+							1704 text position
+						1705 cell
+							1706 text 59
+					1707 row
+						1708 cell
+							1709 text url
+						1710 cell
+							1711 text https://agentswipefile.com/resources/seesaw/
+					1712 row
+						1713 cell
+							1714 text name
+						1715 cell
+							1716 text Seesaw
+					1717 row
+						1718 cell
+							1719 text itemListElement
+					1720 row
+						1721 cell
+							1722 text @type
+						1723 cell
+							1724 text ListItem
+					1725 row
+						1726 cell
+							1727 text position
+						1728 cell
+							1729 text 60
+					1730 row
+						1731 cell
+							1732 text url
+						1733 cell
+							1734 text https://agentswipefile.com/resources/supahero-io/
+					1735 row
+						1736 cell
+							1737 text name
+						1738 cell
+							1739 text supahero.io
+					1740 row
+						1741 cell
+							1742 text itemListElement
+					1743 row
+						1744 cell
+							1745 text @type
+						1746 cell
+							1747 text ListItem
+					1748 row
+						1749 cell
+							1750 text position
+						1751 cell
+							1752 text 61
+					1753 row
+						1754 cell
+							1755 text url
+						1756 cell
+							1757 text https://agentswipefile.com/resources/swipe-worthy/
+					1758 row
+						1759 cell
+							1760 text name
+						1761 cell
+							1762 text Swipe-Worthy
+					1763 row
+						1764 cell
+							1765 text itemListElement
+					1766 row
+						1767 cell
+							1768 text @type
+						1769 cell
+							1770 text ListItem
+					1771 row
+						1772 cell
+							1773 text position
+						1774 cell
+							1775 text 62
+					1776 row
+						1777 cell
+							1778 text url
+						1779 cell
+							1780 text https://agentswipefile.com/resources/swipekit/
+					1781 row
+						1782 cell
+							1783 text name
+						1784 cell
+							1785 text Swipekit
+					1786 row
+						1787 cell
+							1788 text itemListElement
+					1789 row
+						1790 cell
+							1791 text @type
+						1792 cell
+							1793 text ListItem
+					1794 row
+						1795 cell
+							1796 text position
+						1797 cell
+							1798 text 63
+					1799 row
+						1800 cell
+							1801 text url
+						1802 cell
+							1803 text https://agentswipefile.com/resources/tiktok-commercial-content-library/
+					1804 row
+						1805 cell
+							1806 text name
+						1807 cell
+							1808 text TikTok Commercial Content Library
+					1809 row
+						1810 cell
+							1811 text itemListElement
+					1812 row
+						1813 cell
+							1814 text @type
+						1815 cell
+							1816 text ListItem
+					1817 row
+						1818 cell
+							1819 text position
+						1820 cell
+							1821 text 64
+					1822 row
+						1823 cell
+							1824 text url
+						1825 cell
+							1826 text https://agentswipefile.com/resources/tiktok-creative-center-top-ads/
+					1827 row
+						1828 cell
+							1829 text name
+						1830 cell
+							1831 text TikTok Creative Center Top Ads
+					1832 row
+						1833 cell
+							1834 text itemListElement
+					1835 row
+						1836 cell
+							1837 text @type
+						1838 cell
+							1839 text ListItem
+					1840 row
+						1841 cell
+							1842 text position
+						1843 cell
+							1844 text 65
+					1845 row
+						1846 cell
+							1847 text url
+						1848 cell
+							1849 text https://agentswipefile.com/resources/tiktok-one-content-suite/
+					1850 row
+						1851 cell
+							1852 text name
+						1853 cell
+							1854 text TikTok One Content Suite
+					1855 row
+						1856 cell
+							1857 text itemListElement
+					1858 row
+						1859 cell
+							1860 text @type
+						1861 cell
+							1862 text ListItem
+					1863 row
+						1864 cell
+							1865 text position
+						1866 cell
+							1867 text 66
+					1868 row
+						1869 cell
+							1870 text url
+						1871 cell
+							1872 text https://agentswipefile.com/resources/tiny-texts/
+					1873 row
+						1874 cell
+							1875 text name
+						1876 cell
+							1877 text Tiny Texts
+		18 button (disabled) play_arrow, ID: validate-button
+			19 text play_arrow
+		20 text VALIDATE
+
+The focused UI element is 0 AXWebArea Schema Markup Validator, URL: validator.schema.org/#url=https%3A%2F%2Fagentswipefile.com%2F

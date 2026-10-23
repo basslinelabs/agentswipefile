@@ -1,0 +1,249 @@
+Browser tab: 20, Title: "PageSpeed Insights", URL: "https://pagespeed.web.dev/analysis/https-agentswipefile-com-resources-mobbin/rd81fsbz12?form_factor=desktop".
+0 AXWebArea PageSpeed Insights, URL: pagespeed.web.dev/analysis/https-agentswipefile-com-resources-mobbin/rd81fsbz12?form_factor=desktop
+	1 container yDmH0d
+		2 container kO001e
+			3 link Description: PageSpeed Insights logo PageSpeed Insights, Value: pagespeed.web.dev/
+			4 button Copy Link
+				5 image
+				6 text Copy Link
+			7 container
+				8 link Description: Docs, Value: developers.google.com/speed/docs/insights/v5/about
+		9 container
+			10 container
+				11 text This site uses cookies from Google to deliver its services and to analyze traffic.
+				12 container
+					13 link Description: Learn More., Value: policies.google.com/technologies/cookies
+				14 button Ok, Got it.
+					15 text Ok, Got it.
+				42 text Report from  Oct 21, 2026, 2:19:12 PM
+				43 text field (settable) Value: https://agentswipefile.com/resources/mobbin/, ID: c2
+				44 button Analyze
+					45 text Analyze
+				46 tab group
+					47 tab (selectable, settable, boolean) Mobile, Value: 0, ID: mobile_tab
+					48 tab (selected, settable, boolean) Desktop, Value: 1, ID: desktop_tab
+						49 text Desktop
+				50 container Desktop
+					51 text Discover what your real users are experiencing
+					52 button button
+					53 text No Data
+					54 text Diagnose performance issues
+					55 container
+						56 container
+							57 link Description: 100 Performance, Value: pagespeed.web.dev/#performance
+							58 link Description: 100 Accessibility, Value: pagespeed.web.dev/#accessibility
+							59 link Description: 100 Best Practices, Value: pagespeed.web.dev/#best-practices
+							60 link Description: 100 SEO, Value: pagespeed.web.dev/#seo
+							61 link Description: 3/3 Agentic Browsing, Value: pagespeed.web.dev/#agentic-browsing
+						62 container performance
+							63 image
+								64 text 100
+								65 text FCP
+								66 text +10
+								67 text LCP
+								68 text +25
+								69 text TBT
+								70 text +30
+								71 text CLS
+								72 text +25
+								73 text SI
+								74 text +10
+								75 text Performance
+							76 container
+								77 text Values are estimated and may vary. The 
+								78 link Description: performance score is calculated, Value: developer.chrome.com/docs/lighthouse/performance/performance-scoring/?utm_source=lighthouse&utm_medium=lr
+								79 text  directly from these metrics.
+								80 link Description: See calculator., Value: googlechrome.github.io/lighthouse/scorecalc/#FCP=241&LCP=321&TBT=0&CLS=0&SI=265&TTI=321&device=desktop&version=13.5.0
+							81 text 0–49 50–89 90–100
+							82 image Final Screenshot
+							83 container
+								84 checkbox (settable, integer) Description: Toggle the display of metric descriptions, Value: 0, ID: lh-metrics-toggle0
+								85 text METRICS Expand view
+								86 container first-contentful-paint
+									87 text First Contentful Paint
+									88 text 0.2 s
+								89 container largest-contentful-paint
+									90 text Largest Contentful Paint
+									91 text 0.3 s
+								92 container total-blocking-time
+									93 text Total Blocking Time
+									94 text 0 ms
+								95 container cumulative-layout-shift
+									96 text Cumulative Layout Shift
+									97 text 0.002
+								98 container speed-index
+									99 text Speed Index
+									100 text 0.3 s
+								101 content list
+									102 text Captured at Oct 21, 2026, 2:19 PM PDT
+									103 text Emulated Desktop with Lighthouse 13.5.0
+									104 text Single page session
+									105 text Initial page load
+									106 text Custom throttling
+									107 text Using HeadlessChromium 153.0.8010.36 with lr
+								108 button View Treemap
+							109 container screenshot-thumbnails
+								110 image Screenshot
+								111 image Screenshot
+								112 image Screenshot
+								113 image Screenshot
+								114 image Screenshot
+								115 image Screenshot
+								116 image Screenshot
+								117 image Screenshot
+							118 text Show audits relevant to:
+							119 radio button (settable, integer) Description: All, Value: 1, ID: metric-All-8
+							120 radio button (settable, integer) Description: FCP, Value: 0, ID: metric-FCP-8
+							121 container First Contentful Paint
+								122 text FCP
+							123 radio button (settable, integer) Description: LCP, Value: 0, ID: metric-LCP-8
+							124 container Largest Contentful Paint
+								125 text LCP
+							126 radio button (settable, integer) Description: CLS, Value: 0, ID: metric-CLS-8
+							127 container Cumulative Layout Shift
+								128 text CLS
+							129 container
+								130 text INSIGHTS
+								131 button (collapsed) Use efficient cache lifetimes —Est savings of 43 KiB, Secondary Actions: Expand
+									132 text Use efficient cache lifetimes
+									133 text —
+									134 text Est savings of 43 KiB
+								135 button (collapsed) Network dependency tree, Secondary Actions: Expand
+									136 text Network dependency tree
+								137 button (collapsed) Render-blocking requests, Secondary Actions: Expand
+									138 text Render-blocking requests
+								139 button (collapsed) Layout shift culprits, Secondary Actions: Expand
+									140 text Layout shift culprits
+								141 button (collapsed) LCP breakdown, Secondary Actions: Expand
+									142 text LCP breakdown
+								143 text These insights are also available in the Chrome DevTools Performance Panel - 
+								144 link Description: record a trace, Value: developer.chrome.com/docs/devtools/performance/reference?utm_source=lighthouse&utm_medium=lr
+								145 text  to view more detailed information.
+							146 button (collapsed) PASSED AUDITS (22) Show, Secondary Actions: Expand
+								147 container
+									148 text PASSED AUDITS (22)
+								149 text Show
+						150 container accessibility
+							151 heading 100 Accessibility, Value: 2
+								152 container
+									153 image
+									154 text 100 Accessibility
+							155 container
+								156 text These checks highlight opportunities to 
+								157 link Description: improve the accessibility of your web app, Value: developer.chrome.com/docs/lighthouse/accessibility/?utm_source=lighthouse&utm_medium=lr
+								158 text . Automatic detection can only detect a subset of issues and does not guarantee the accessibility of your web app, so 
+								159 link Description: manual testing, Value: web.dev/articles/how-to-review?utm_source=lighthouse&utm_medium=lr
+								160 text  is also encouraged.
+							161 container
+								162 text BEST PRACTICES
+								163 button (collapsed) Identical links have the same purpose., Secondary Actions: Expand
+									164 text Identical links have the same purpose.
+								165 text These items highlight common accessibility best practices.
+							166 container
+								167 button (collapsed) ADDITIONAL ITEMS TO MANUALLY CHECK (10) Show, Secondary Actions: Expand
+									168 container
+										169 text ADDITIONAL ITEMS TO MANUALLY CHECK (10)
+									170 text Show
+								171 text These items address areas which an automated testing tool cannot cover. Learn more in our guide on 
+								172 link Description: conducting an accessibility review, Value: web.dev/articles/how-to-review?utm_source=lighthouse&utm_medium=lr
+								173 text .
+							174 button (collapsed) PASSED AUDITS (26) Show, Secondary Actions: Expand
+								175 container
+									176 text PASSED AUDITS (26)
+								177 text Show
+							178 button (collapsed) NOT APPLICABLE (36) Show, Secondary Actions: Expand
+								179 container
+									180 text NOT APPLICABLE (36)
+								181 text Show
+						182 container best-practices
+							183 heading 100 Best Practices, Value: 2
+								184 container
+									185 image
+									186 text 100 Best Practices
+							187 container
+								188 text TRUST AND SAFETY
+								189 button (collapsed) Ensure CSP is effective against XSS attacks, Secondary Actions: Expand
+									190 text Ensure CSP is effective against XSS attacks
+								191 button (collapsed) Use a strong HSTS policy, Secondary Actions: Expand
+									192 text Use a strong HSTS policy
+								193 button (collapsed) Ensure proper origin isolation with COOP, Secondary Actions: Expand
+									194 text Ensure proper origin isolation with COOP
+								195 button (collapsed) Mitigate DOM-based XSS with Trusted Types, Secondary Actions: Expand
+									196 text Mitigate DOM-based XSS with Trusted Types
+							197 container
+								198 text BROWSER COMPATIBILITY
+								199 button (collapsed) Baseline Features, Secondary Actions: Expand
+									200 text Baseline Features
+							201 button (collapsed) PASSED AUDITS (13) Show, Secondary Actions: Expand
+								202 container
+									203 text PASSED AUDITS (13)
+								204 text Show
+							205 button (collapsed) NOT APPLICABLE (3) Show, Secondary Actions: Expand
+								206 container
+									207 text NOT APPLICABLE (3)
+								208 text Show
+						209 container seo
+							210 heading 100 SEO, Value: 2
+								211 container
+									212 image
+									213 text 100 SEO
+							214 container
+								215 text These checks ensure that your page is following basic search engine optimization advice. There are many additional factors Lighthouse does not score here that may affect your search ranking, including performance on 
+								216 link Description: Core Web Vitals, Value: web.dev/explore/vitals?utm_source=lighthouse&utm_medium=lr
+								217 text . 
+								218 link Description: Learn more about Google Search Essentials, Value: support.google.com/webmasters/answer/35769
+								219 text .
+							220 container
+								221 button (expanded) ADDITIONAL ITEMS TO MANUALLY CHECK (1) Hide, Secondary Actions: Collapse
+									222 container
+										223 text ADDITIONAL ITEMS TO MANUALLY CHECK (1)
+									224 text Hide
+								225 button (collapsed) Structured data is valid, Secondary Actions: Expand
+									226 text Structured data is valid
+								227 text Run these additional validators on your site to check additional SEO best practices.
+							228 button (collapsed) PASSED AUDITS (10) Show, Secondary Actions: Expand
+								229 container
+									230 text PASSED AUDITS (10)
+								231 text Show
+						232 container agentic-browsing
+							233 heading 3/3 Agentic Browsing, Value: 2
+								234 container
+									235 text 3/3 Agentic Browsing
+							236 container
+								237 text These checks ensure high-quality, 
+								238 link Description: browsable websites for AI agents, Value: goo.gle/lighthouse-agentic-web
+								239 text  and validate the correctness of WebMCP integrations. This category is still under development and subject to change.
+							240 button (collapsed) PASSED AUDITS (3) Show, Secondary Actions: Expand
+								241 container
+									242 text PASSED AUDITS (3)
+								243 text Show
+							244 button (collapsed) NOT APPLICABLE (4) Show, Secondary Actions: Expand
+								245 container
+									246 text NOT APPLICABLE (4)
+								247 text Show
+		18 container ZCHFDb
+			19 text More on PageSpeed Insights
+			20 link Description: What's new, Value: developers.google.com/speed/docs/insights/release_notes
+			21 link Description: Documentation, Value: developers.google.com/speed/docs/insights/v5/about
+			22 link Description: Learn about Web Performance, Value: developers.google.com/speed
+			23 link Description: Ask questions on Stack Overflow, Value: stackoverflow.com/questions/tagged/pagespeed-insights
+			24 link Description: Mailing list, Value: groups.google.com/g/pagespeed-insights-discuss
+			25 text Related Content
+			26 link Description: Updates, Value: developer.chrome.com/blog
+			27 link Description: Web Fundamentals, Value: developers.google.com/focus/web-development
+			28 link Description: Case Studies, Value: web.dev/case-studies
+			29 link Description: Podcasts, Value: web.dev/shows
+			30 text Connect
+			31 link Description: Twitter, Value: twitter.com/ChromiumDev
+			32 link Description: Youtube, Value: youtube.com/user/ChromeDevelopers
+			33 link Description: Google Developers Logo, Value: developers.google.com/
+			34 link Description: Chrome, Value: developer.chrome.com/
+			35 link Description: Firebase, Value: firebase.google.com/
+			36 link Description: All products, Value: developers.google.com/products/
+			37 link Description: Terms and Privacy Policy, Value: policies.google.com/
+			38 container
+				39 text For details, see the 
+				40 link Description: Google Developers Site Policies, Value: developers.google.com/terms/site-policies
+				41 text .
+
+The focused UI element is 48 tab (selected, settable, boolean) Desktop, Value: 1, ID: desktop_tab

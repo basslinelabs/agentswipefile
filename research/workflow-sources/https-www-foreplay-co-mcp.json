@@ -1,0 +1,66 @@
+{
+  "url": "https://www.foreplay.co/mcp",
+  "kind": "integration",
+  "text": "Foreplay Ad Library MCP - Competitor Creative Data for Any Agent\nForeplay\nMCP\nTurn chats & agents into your creative research expert\nConnect Foreplay to Claude, ChatGPT and more to scale, systemize and automate your performance creative research.\nStart now\nView Pricing\nClaude\nChatGPT\n1\nOpen Claude Settings\nLaunch the desktop app or open claude.ai and go to:\nSettings\nConnectors\n2\nAdd a custom connector\nName it \"Foreplay\" and then copy/paste the URL:\nhttps://public.api.foreplay.co/mcp\n3\nConnect and sign in\nClick Add \u2192 Connect, sign in with your Foreplay account.\nYou're all set, now Claude has the power of Foreplay.\n1\nEnable Dev Mode\nLaunch settings, Click Apps \u2192 Advanced and enable dev mode.\nSettings\nApps\nAdvanced\n2\nCreate a Custom App\nName it \"Foreplay MCP\" and then copy/paste the URL:\nhttps://public.api.foreplay.co/mcp\n3\nConnect and sign in\nClick Create and then sign in with your Foreplay account.\nYou're all set, now ChatGPT has the power of Foreplay.\nSkills & Workflows\nAutomate Your Research & Ideation Work\nTurn your manual Foreplay work into automated skills and workflows wherever you are building the agentic layer for your performance marketing.\nConnect MCP\nBrand Tracking\nDiscover Unknown Brands & Competitiors\nTurn your manual Foreplay work into automated skills and workflows wherever you are building the agentic layer for your performance marketing.\nConnect MCP\nInteractive Artifacts\nProper Human-In-The-Loop Interactions\nTransform, analyze and visualize Foreplay data directly in Claude co-work through interactive artifacts.\nConnect MCP\nLive Ad Library\nAccess 200M Ads in Real-Time\nGive your Claude & ChatGPT projects the real-time context it needs with rich data including, timestamps, transcript and more.\nConnect MCP\nFAQ\nQuestions about the MCP?\nMost common questions about the Foreplay MCP connection and features.\nHow current is the data?\nReal-time. When Claude searches for ads or pulls brand analytics, it's hitting the same live database that powers the Foreplay dashboard. If an ad launched today, you can find it today.\nDoes it work with ChatGPT too, or just Claude?\nForeplay's MCP works with Claude, ChatGPT, and any other MCP-compatible client. The setup flow is nearly identical \u2014 add the connector, authenticate with your Foreplay account, and start asking questions. The same tools and data are available regardless of which AI you connect to.\nCan Claude access my swipe file and boards?\nYes. Claude can browse your personal\nswipe file\nand any of your boards, with the same filters you'd use in the app. You can ask things like \"show me the longest-running video ads in my swipe file\" or \"pull the carousel ads from my Q2 Inspiration board.\"\nWhat ad data does Claude/Chat have access to?\nForeplay's full discovery database, over 200M ads across Facebook, Instagram, TikTok, YouTube, LinkedIn, and more. You can filter by niche, format (video, image, carousel, DCO), language, market target (B2B/B2C), running duration, and date range. Every ad includes the creative, copy, CTA, landing page URL, live status, and how long it's been running.\nWhat can I actually do with the Foreplay MCP?\nAnything you'd normally do in the Foreplay dashboard, but through a conversation. Search for ads by niche, format, or platform. Look up any brand's active creatives and media mix. Pull domain intelligence \u2014 ads, hooks, landing pages, and offers associated with any website. Check your Spyder watchlist for new launches or creative shifts. Browse your boards and swipe file. Ask Claude to analyze what it finds and you'll get strategic takeaways, not just raw data.\nHow does Foreplay connect to Claude or ChatGPT?\nForeplay uses MCP (Model Context Protocol), an open standard that lets AI assistants like Claude and ChatGPT access external tools directly. You add the Foreplay connector in your settings, no API key, no code. Once connected, Claude can search ads, pull competitor intel, browse your swipe file, and monitor your tracked brands, all inside the conversation.\nContact support\nKnowledge Base",
+  "links": [
+    {
+      "label": "Foreplay",
+      "url": "https://www.foreplay.co/"
+    },
+    {
+      "label": "Start now",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "View Pricing",
+      "url": "https://www.foreplay.co/pricing"
+    },
+    {
+      "label": "Settings Connectors",
+      "url": "https://claude.ai/customize/connectors"
+    },
+    {
+      "label": "https://public.api.foreplay.co/mcp",
+      "url": "https://www.foreplay.co/mcp#"
+    },
+    {
+      "label": "Settings Apps Advanced",
+      "url": "https://chatgpt.com/#settings/Connectors/Advanced"
+    },
+    {
+      "label": "https://public.api.foreplay.co/mcp",
+      "url": "https://www.foreplay.co/mcp#"
+    },
+    {
+      "label": "Connect MCP",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "Connect MCP",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "Connect MCP",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "Connect MCP",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "swipe file",
+      "url": "https://www.foreplay.co/swipe-file"
+    },
+    {
+      "label": "Contact support",
+      "url": "https://www.foreplay.co/mcp#"
+    },
+    {
+      "label": "Knowledge Base",
+      "url": "https://foreplay.featurebase.app/help"
+    }
+  ],
+  "finalUrl": "https://www.foreplay.co/mcp",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

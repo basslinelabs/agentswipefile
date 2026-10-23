@@ -1,0 +1,31 @@
+{
+  "slug": "before-click",
+  "discovery": {
+    "name": "before.click",
+    "url": "https://before.click/",
+    "categories": "apps,ads",
+    "description": "Curated gallery of App Store screenshot designs from top iOS apps.",
+    "pricing": "not visible",
+    "mcp_api_plugin": "none established",
+    "x_source_url": "https://x.com/noahelhadedy/status/2110758791767629936",
+    "fit_score": "4",
+    "url_status": "200 (https://before.click/)"
+  },
+  "home": {
+    "url": "https://before.click/",
+    "finalUrl": "https://before.click/",
+    "status": 200,
+    "title": "App Store Screenshot Design Inspiration | before.click",
+    "text": "App Store Screenshot Design Inspiration | before.click",
+    "links": [],
+    "icons": [
+      "https://before.click/favicon-32.png",
+      "https://before.click/favicon-64.png",
+      "https://before.click/favicon-124.png",
+      "https://before.click/favicon-264.png"
+    ],
+    "ogImage": "https://before.click/og.png",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": []
+}

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "R1",
+    "title": "Swipe file for UI/UX practices idea",
+    "url": "https://www.reddit.com/r/ProductManagement/comments/spgdnb/swipe_file_for_uiux_practices_idea/",
+    "subreddit": "ProductManagement",
+    "date": "2022-02-10",
+    "why_relevant": "Directly about building a visual swipe-file/reference database for UI/UX, landing pages, signup flows, payment pages, welcome emails, navbars, footers, and other SaaS/product examples.",
+    "relevance": 0.98
+  },
+  {
+    "id": "R2",
+    "title": "SAAS Marketers: Do you Use swipefiles? Which ones do you like?",
+    "url": "https://www.reddit.com/r/SaaS/comments/19505td/saas_marketers_do_you_use_swipefiles_which_ones/",
+    "subreddit": "SaaS",
+    "date": "2024-01-12",
+    "why_relevant": "Discusses swipe-file workflows for marketers, designers, and copywriters, including organizing ads, homepages, landing pages, emails, screenshots, and competitive touchpoints.",
+    "relevance": 0.96
+  },
+  {
+    "id": "R3",
+    "title": "How Do You Guys Create Your Swipe File?",
+    "url": "https://www.reddit.com/r/copywriting/comments/qgtjpp/how_do_you_guys_create_your_swipe_file/",
+    "subreddit": "copywriting",
+    "date": "2021-10-27",
+    "why_relevant": "Thread about how copywriters store swipe files across Google Drive, Google Docs, Trello, Notion, Gmail folders, screenshots, landing pages, and email examples.",
+    "relevance": 0.94
+  },
+  {
+    "id": "R4",
+    "title": "Zettelkasten + Swipe File?",
+    "url": "https://www.reddit.com/r/Zettelkasten/comments/sx0kkx/zettelkasten_swipe_file/",
+    "subreddit": "Zettelkasten",
+    "date": "2022-02-20",
+    "why_relevant": "Discusses combining structured notes with swipe files for copy examples, website screenshots, design galleries, print, web, email, and text reference libraries.",
+    "relevance": 0.93
+  },
+  {
+    "id": "R5",
+    "title": "Swipe files",
+    "url": "https://www.reddit.com/r/copywriting/comments/12dltd5/swipe_files/",
+    "subreddit": "copywriting",
+    "date": "2023-04-06",
+    "why_relevant": "Copywriting thread asking where to find swipe files for emails and sales pages, especially in specific niches; includes advice on building email swipe folders.",
+    "relevance": 0.9
+  },
+  {
+    "id": "R6",
+    "title": "Modern swipe files",
+    "url": "https://www.reddit.com/r/copywriting/comments/icy0c7/modern_swipe_files/",
+    "subreddit": "copywriting",
+    "date": "2020-08-19",
+    "why_relevant": "Discussion about modern swipe files, sales-letter collections, email lists, modern campaigns, and inspiration folders.",
+    "relevance": 0.88
+  },
+  {
+    "id": "R7",
+    "title": "Essential tools for copywriters?",
+    "url": "https://www.reddit.com/r/copywriting/comments/hu5z27/essential_tools_for_copywriters/",
+    "subreddit": "copywriting",
+    "date": "2020-07-19",
+    "why_relevant": "Includes discussion of using Notion as a swipe-file system and organizing examples such as email, ads, power words, and frameworks.",
+    "relevance": 0.82
+  },
+  {
+    "id": "R8",
+    "title": "I work with an archive of 1.5M+ ecommerce emails. Here are the patterns in the best abandoned cart emails.",
+    "url": "https://www.reddit.com/r/emailmarketingnow/comments/1u46oo4/i_work_with_an_archive_of_15m_ecommerce_emails/",
+    "subreddit": "emailmarketingnow",
+    "date": "2026-06-12",
+    "why_relevant": "Directly about an ecommerce email archive/swipe-file tool and extracting reusable patterns from large email reference libraries.",
+    "relevance": 0.92
+  },
+  {
+    "id": "R9",
+    "title": "We build a tool to find, bookmark and explore the finest emails \ud83d\udc8c",
+    "url": "https://www.reddit.com/r/SideProject/comments/1dbq3yl/we_build_a_tool_to_find_bookmark_and_explore_the/",
+    "subreddit": "SideProject",
+    "date": "2024-06-09",
+    "why_relevant": "Launch discussion for an email swipe-file/reference library that helps users discover, bookmark, monitor competitors, and analyze email campaign inspiration.",
+    "relevance": 0.9
+  },
+  {
+    "id": "R10",
+    "title": "12 cold email frameworks that are currently working for B2B SaaS (free swipe file)",
+    "url": "https://www.reddit.com/r/FindingPMF/comments/1scq38c/12_cold_email_frameworks_that_are_currently/",
+    "subreddit": "FindingPMF",
+    "date": "2026-04-05",
+    "why_relevant": "Cold-email swipe-file thread focused on reusable email frameworks for B2B SaaS, including structure, examples, and use cases.",
+    "relevance": 0.86
+  },
+  {
+    "id": "R11",
+    "title": "How do I create professional marketing emails without knowing how to code?",
+    "url": "https://www.reddit.com/r/Emailmarketing/comments/1xaohoj/how_do_i_create_professional_marketing_emails/",
+    "subreddit": "Emailmarketing",
+    "date": "2026-10-20",
+    "why_relevant": "Discusses email design workflows, templates, AI tools, and using Really Good Emails as a swipe file for marketing email inspiration.",
+    "relevance": 0.84
+  },
+  {
+    "id": "R12",
+    "title": "These UGC formats keep showing up in winning ads (1200+ ads analyzed)",
+    "url": "https://www.reddit.com/r/UGCcreators/comments/1s5tmkf/these_ugc_formats_keep_showing_up_in_winning_ads/",
+    "subreddit": "UGCcreators",
+    "date": "2026-03-28",
+    "why_relevant": "Analyzes Meta Ad Library examples and UGC ad formats, with a mentioned UGC swipe file; highly relevant to UGC content libraries and ad inspiration.",
+    "relevance": 0.93
+  },
+  {
+    "id": "R13",
+    "title": "A better way to get UGC creatives for your Amazon video ads.",
+    "url": "https://www.reddit.com/r/FulfillmentByAmazon/comments/w5e004/a_better_way_to_get_ugc_creatives_for_your_amazon/",
+    "subreddit": "FulfillmentByAmazon",
+    "date": "2022-07-22",
+    "why_relevant": "Discusses building a UGC content library for ecommerce/Amazon video ads and sourcing UGC creatives at scale.",
+    "relevance": 0.88
+  },
+  {
+    "id": "R14",
+    "title": "A better way to get UGC creatives for your video ads.",
+    "url": "https://www.reddit.com/r/PPC/comments/wdn4f5/a_better_way_to_get_ugc_creatives_for_your_video/",
+    "subreddit": "PPC",
+    "date": "2022-08-01",
+    "why_relevant": "PPC-focused version of the UGC content-library discussion, covering UGC creatives, video ads, and scalable creator sourcing.",
+    "relevance": 0.86
+  },
+  {
+    "id": "R15",
+    "title": "A brand I worked with was running a creator's video 5 years later. The creator had no idea.",
+    "url": "https://www.reddit.com/r/UGCcreators/comments/1v9uvn2/a_brand_i_worked_with_was_running_a_creators/",
+    "subreddit": "UGCcreators",
+    "date": "2026-07-29",
+    "why_relevant": "Discusses brand creative libraries, UGC usage tracking, Meta Ad Library monitoring, and potential app/tool needs for creators.",
+    "relevance": 0.82
+  },
+  {
+    "id": "R16",
+    "title": "Has a brand ever kept running your content after the usage window ended?",
+    "url": "https://www.reddit.com/r/UGCcreators/comments/1una5va/has_a_brand_ever_kept_running_your_content_after/",
+    "subreddit": "UGCcreators",
+    "date": "2026-07-04",
+    "why_relevant": "Relevant to UGC content tracking and ad-library workflows; discusses creator-side spreadsheets/tools and checking Meta Ad Library for active creative.",
+    "relevance": 0.78
+  },
+  {
+    "id": "R17",
+    "title": "Established lists?",
+    "url": "https://www.reddit.com/r/UGCcreators/comments/1sbm31h/established_lists/",
+    "subreddit": "UGCcreators",
+    "date": "2026-04-03",
+    "why_relevant": "Discusses finding UGC opportunities and using Meta Ad Library to identify brands running UGC-style video ads.",
+    "relevance": 0.76
+  },
+  {
+    "id": "R18",
+    "title": "Is the visual hierarchy clear enough for a UI inspiration library?",
+    "url": "https://www.reddit.com/r/UI_Design/comments/1x7kqrz/is_the_visual_hierarchy_clear_enough_for_a_ui/",
+    "subreddit": "UI_Design",
+    "date": "2026-10-16",
+    "why_relevant": "Very direct match for UI/design inspiration libraries; asks for feedback on a library of website interactions and animations.",
+    "relevance": 0.92
+  },
+  {
+    "id": "R19",
+    "title": "Feedback needed: is this screenshot library useful or just noise?",
+    "url": "https://www.reddit.com/r/microsaas/comments/1nq8ogz/feedback_needed_is_this_screenshot_library_useful/",
+    "subreddit": "microsaas",
+    "date": "2025-09-25",
+    "why_relevant": "Product-validation thread for a UI/UX screenshot library with thousands of images from SaaS websites across devices, intended for design inspiration and references.",
+    "relevance": 0.91
+  },
+  {
+    "id": "R20",
+    "title": "Where do you get UI inspiration for new app screens?",
+    "url": "https://www.reddit.com/r/UI_Design/comments/1vaq3uq/where_do_you_get_ui_inspiration_for_new_app/",
+    "subreddit": "UI_Design",
+    "date": "2026-07-30",
+    "why_relevant": "Discusses app-screen inspiration sources like Mobbin, Refero, Dribbble, competitor apps, screenshots, Eagle libraries, AI tools, and bookmark/reference workflows.",
+    "relevance": 0.9
+  },
+  {
+    "id": "R21",
+    "title": "As an app product designer, do you often take screenshots of apps on your phone for inspiration? My phone is currently filled with a lot of messy screenshots.",
+    "url": "https://www.reddit.com/r/FigmaDesign/comments/1im89gz/as_an_app_product_designer_do_you_often_take/",
+    "subreddit": "FigmaDesign",
+    "date": "2025-02-10",
+    "why_relevant": "Long discussion about collecting app screenshots for inspiration, organizing UI reference libraries, Mobbin, Notion, Figma, Google Drive, Pinterest, and screenshot retrieval.",
+    "relevance": 0.89
+  },
+  {
+    "id": "R22",
+    "title": "What\u2019s the one design inspiration tool you actually use over and over and why???",
+    "url": "https://www.reddit.com/r/web_design/comments/1pqdd4b/whats_the_one_design_inspiration_tool_you/",
+    "subreddit": "web_design",
+    "date": "2025-12-19",
+    "why_relevant": "Discusses design/UX inspiration tools, screenshot libraries, pattern sites, flows, Awwwards, Maxibestof, UI libraries, and real-world website/product examples.",
+    "relevance": 0.88
+  },
+  {
+    "id": "R23",
+    "title": "How do you make sense of your design inspiration collections?",
+    "url": "https://www.reddit.com/r/Design/comments/1h7vb18/how_do_you_make_sense_of_your_design_inspiration/",
+    "subreddit": "Design",
+    "date": "2024-12-06",
+    "why_relevant": "Directly about saving, tagging, organizing, and analyzing design inspiration collections, screenshots, bookmarks, boards, and long-term inspiration libraries.",
+    "relevance": 0.87
+  },
+  {
+    "id": "R24",
+    "title": "Design Inspiration Websites",
+    "url": "https://www.reddit.com/r/graphic_design/comments/1m6ar19/design_inspiration_websites/",
+    "subreddit": "graphic_design",
+    "date": "2025-07-22",
+    "why_relevant": "Thread sharing design inspiration sites and visual references; includes recommendations for resources like Pinterest, Behance, Fonts in Use, and conversion libraries.",
+    "relevance": 0.82
+  },
+  {
+    "id": "R25",
+    "title": "Does anyone here REALLY use AI and agents for actual design?",
+    "url": "https://www.reddit.com/r/UXDesign/comments/1uke7pb/does_anyone_here_really_use_ai_and_agents_for/",
+    "subreddit": "UXDesign",
+    "date": "2026-07-01",
+    "why_relevant": "Discussion of AI agents in design workflows, including using agents for UI sketching, prototyping, critique, design systems, prompts, and design inspiration resources.",
+    "relevance": 0.84
+  }
+]

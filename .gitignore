@@ -1,0 +1,10 @@
+.firecrawl/
+.netlify/
+node_modules/
+dist/
+.env*
+research/x/
+research/notion-source-snapshot.md
+research/notion-seeds.json
+research/netlify-*.json
+

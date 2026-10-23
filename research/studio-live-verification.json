@@ -1,0 +1,119 @@
+{
+  "domain": "https://agentswipefile.com",
+  "deploy": "6ad907fad4b5106ac1b9ffc5",
+  "wwwRedirect": "apex canonical verified",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 461060
+    },
+    {
+      "path": "/libraries/ads/",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 126776
+    },
+    {
+      "path": "/libraries/emails/",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 104467
+    },
+    {
+      "path": "/resources/mobbin/",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 27144
+    },
+    {
+      "path": "/resources/email-love/",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 29524
+    },
+    {
+      "path": "/skill/",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 10614
+    },
+    {
+      "path": "/for-agents/",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 11640
+    },
+    {
+      "path": "/catalog.json",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "application/json",
+      "bytes": 344742
+    },
+    {
+      "path": "/resources/mobbin.md",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/markdown; charset=utf-8",
+      "bytes": 4497
+    },
+    {
+      "path": "/llms.txt",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/plain; charset=UTF-8",
+      "bytes": 11920
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "application/xml",
+      "bytes": 8957
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/plain; charset=UTF-8",
+      "bytes": 110
+    },
+    {
+      "path": "/sponsor/",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 8313
+    },
+    {
+      "path": "/removal/",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 8261
+    },
+    {
+      "path": "/suggest/",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 8176
+    },
+    {
+      "path": "/downloads/agentswipefile-skill.zip",
+      "status": 200,
+      "indexingHeader": "no restriction",
+      "contentType": "application/zip",
+      "bytes": 55334
+    }
+  ]
+}

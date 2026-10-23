@@ -1,0 +1,2158 @@
+{
+  "slug": "skills-sh",
+  "discovery": {
+    "name": "skills.sh",
+    "url": "https://www.skills.sh/",
+    "categories": "context",
+    "description": "Agent Skills Directory to discover and install skills for AI agents.",
+    "pricing": "not visible",
+    "mcp_api_plugin": "documented: https://www.skills.sh/docs/api",
+    "x_source_url": "https://x.com/frankiefab100/status/2105024259294716309",
+    "fit_score": "4",
+    "url_status": "200 (https://www.skills.sh/)"
+  },
+  "home": {
+    "url": "https://www.skills.sh/",
+    "finalUrl": "https://www.skills.sh/",
+    "status": 200,
+    "title": "The Agent Skills Directory",
+    "text": "The Agent Skills Directory\nSkills\nPacks\nTopics\nOfficial\nAudits\nDocs\nNavigate\nPacks\nTopics\nOfficial\nAudits\nDocs\nSkills\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2557  \u2588\u2588\u2557\u2588\u2588\u2557\u2588\u2588\u2557     \u2588\u2588\u2557     \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\n\u2588\u2588\u2554\u2550\u2550\u2550\u2550\u255d\u2588\u2588\u2551 \u2588\u2588\u2554\u255d\u2588\u2588\u2551\u2588\u2588\u2551     \u2588\u2588\u2551     \u2588\u2588\u2554\u2550\u2550\u2550\u2550\u255d\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2554\u255d \u2588\u2588\u2551\u2588\u2588\u2551     \u2588\u2588\u2551     \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\n\u255a\u2550\u2550\u2550\u2550\u2588\u2588\u2551\u2588\u2588\u2554\u2550\u2588\u2588\u2557 \u2588\u2588\u2551\u2588\u2588\u2551     \u2588\u2588\u2551     \u255a\u2550\u2550\u2550\u2550\u2588\u2588\u2551\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2551\u2588\u2588\u2551  \u2588\u2588\u2557\u2588\u2588\u2551\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2551\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u255d\u255a\u2550\u255d  \u255a\u2550\u255d\u255a\u2550\u255d\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u255d\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u255d\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u255d\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2557  \u2588\u2588\u2557\u2588\u2588\u2557\u2588\u2588\u2557     \u2588\u2588\u2557     \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\n\u2588\u2588\u2554\u2550\u2550\u2550\u2550\u255d\u2588\u2588\u2551 \u2588\u2588\u2554\u255d\u2588\u2588\u2551\u2588\u2588\u2551     \u2588\u2588\u2551     \u2588\u2588\u2554\u2550\u2550\u2550\u2550\u255d\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2554\u255d \u2588\u2588\u2551\u2588\u2588\u2551     \u2588\u2588\u2551     \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\n\u255a\u2550\u2550\u2550\u2550\u2588\u2588\u2551\u2588\u2588\u2554\u2550\u2588\u2588\u2557 \u2588\u2588\u2551\u2588\u2588\u2551     \u2588\u2588\u2551     \u255a\u2550\u2550\u2550\u2550\u2588\u2588\u2551\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2551\u2588\u2588\u2551  \u2588\u2588\u2557\u2588\u2588\u2551\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2551\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u255d\u255a\u2550\u255d  \u255a\u2550\u255d\u255a\u2550\u255d\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u255d\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u255d\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u255d\nThe Open Agent Skills Ecosystem\nSkills are reusable capabilities for AI agents. Install them with a single command to enhance your agents with access to procedural knowledge.\nTry it now\n$\nnpx skills\nadd\n<owner/repo>\nAvailable for these agents\nSkills Leaderboard\nSearch skills...\n/\nAll Time (1,439,866)\nTrending (24h)\nHot\n#\nSkill\n8W Activity\nInstalls\n1\nfind-skills\nvercel-labs/skills\n4.0M\n2\ngrill-me\nmattpocock/skills\n1.4M\n3\nagent-browser\nvercel-labs/agent-browser\n1.2M\n4\ngrill-with-docs\nmattpocock/skills\n1.2M\n5\nhyperframes-cli\nheygen-com/hyperframes\n1.2M\n6\nimprove-codebase-architecture\nmattpocock/skills\n1.2M\n7\nhyperframes\nheygen-com/hyperframes\n1.1M\n8\ntdd\nmattpocock/skills\n1.1M\n9\nmedia-use\nheygen-com/hyperframes\n1.0M\n10\nsetup-matt-pocock-skills\nmattpocock/skills\n1.0M\n11\nreddit-automation\nflowkit-labs/skills\n1.0M\n12\nhandoff\nmattpocock/skills\n1.0M\n13\nfrontend-design\nanthropics/skills\n1.0M\n14\nhyperframes-animation\nheygen-com/hyperframes\n1.0M\n15\ntriage\nmattpocock/skills\n978.4K\n16\nprototype\nmattpocock/skills\n975.1K\n17\ngrilling\nmattpocock/skills\n963.8K\n18\ndesign-mobile-apps\ndesigned-by-ai/skills\n957.2K\n19\nhyperframes-registry\nheygen-com/hyperframes\n940.7K\n20\nhyperframes-core\nheygen-com/hyperframes\n930.4K\n21\nhyperframes-creative\nheygen-com/hyperframes\n916.4K\n22\ndomain-modeling\nmattpocock/skills\n863.3K\n23\nteach\nmattpocock/skills\n849.9K\n24\ncodebase-design\nmattpocock/skills\n837.7K\n25\nai-video-generation\n101-skills/superpowers\n831.1K\n+\n3\nmore from\n101-skills/superpowers\n(\n3.3M\ntotal)\n29\nvercel-react-best-practices\nvercel-labs/agent-skills\n826.4K\n30\ndiagnosing-bugs\nmattpocock/skills\n822.5K\n31\nlark-doc\nopen.feishu.cn\n797.0K\n+\n21\nmore from\nopen.feishu.cn\n(\n17.5M\ntotal)\n53\ncode-review\nmattpocock/skills\n776.6K\n54\nlark-okr\nopen.feishu.cn\n774.4K\n55\nweb-design-guidelines\nvercel-labs/agent-skills\n768.2K\n56\nimplement\nmattpocock/skills\n761.7K\n57\nlark-markdown\nopen.feishu.cn\n760.2K\n58\nask-matt\nmattpocock/skills\n755.5K\n59\nhyperframes-keyframes\nheygen-com/hyperframes\n754.1K\n60\nlark-vc-agent\nopen.feishu.cn\n736.9K\n61\nui-taste\nuizze.sh\n708.4K\n62\nai-image-generation\nmagentosh/superpowers\n706.0K\n63\nwayfinder\nmattpocock/skills\n706.0K\n64\nai-video-generation\nmagentosh/superpowers\n705.7K\n65\nai-avatar-video\nmagentosh/superpowers\n705.6K\n66\ntwitter-automation\nmagentosh/superpowers\n705.5K\n67\nlark-apps\nopen.feishu.cn\n705.2K\n68\nto-spec\nmattpocock/skills\n702.9K\n69\nresearch\nmattpocock/skills\n698.8K\n70\nto-tickets\nmattpocock/skills\n698.4K\n71\nhyperframes-audio\nheygen-com/hyperframes\n663.2K\n72\ngeneral-video\nheygen-com/hyperframes\n661.1K\n73\nremotion-best-practices\nremotion-dev/skills\n658.9K\n74\ndesign-taste-frontend\nleonxlnx/taste-skill\n654.2K\n75\ncaveman\njuliusbrussee/caveman\n585.7K\n76\nlark-note\nopen.feishu.cn\n577.2K\n77\nmicrosoft-foundry\nmicrosoft/azure-skills\n573.2K\n+\n14\nmore from\nmicrosoft/azure-skills\n(\n8.4M\ntotal)\n92\nresolving-merge-conflicts\nmattpocock/skills\n551.1K\n93\nwizard\nmattpocock/skills\n542.3K\n94\nproduct-launch-video\nheygen-com/hyperframes\n538.7K\n95\nfaceless-explainer\nheygen-com/hyperframes\n521.3K\n96\nazure-compute\nmicrosoft/azure-skills\n517.4K\n97\nai-avatar-video\nqu-skills/superpowers\n514.2K\n+\n3\nmore from\nqu-skills/superpowers\n(\n2.1M\ntotal)\n101\nmotion-graphics\nheygen-com/hyperframes\n513.7K\n102\nazure-cloud-migrate\nmicrosoft/azure-skills\n510.2K\n103\ngoogle-agents-cli-adk-code\ngoogle/agents-cli\n507.1K\n+\n6\nmore from\ngoogle/agents-cli\n(\n3.5M\ntotal)\n110\ngit-guardrails-claude-code\nmattpocock/skills\n491.5K\n111\nto-questionnaire\nmattpocock/skills\n487.3K\n112\nremotion-to-hyperframes\nheygen-com/hyperframes\n483.9K\n113\nsetup-pre-commit\nmattpocock/skills\n481.0K\n114\nlark-doc\nlarksuite/cli\n475.5K\n115\nwriting-beats\nmattpocock/skills\n474.5K\n116\nwriting-shape\nmattpocock/skills\n474.0K\n117\nwriting-fragments\nmattpocock/skills\n473.4K\n118\nlark-base\nlarksuite/cli\n473.1K\n119\nscaffold-exercises\nmattpocock/skills\n472.1K\n120\nlark-shared\nlarksuite/cli\n472.0K\n121\nlark-im\nlarksuite/cli\n470.0K\n122\nlark-drive\nlarksuite/cli\n469.9K\n123\npaper-context-resolver\nlllllllama/rigorpilot-skills\n469.4K\n124\nlark-sheets\nlarksuite/cli\n469.3K\n125\nlark-wiki\nlarksuite/cli\n468.7K\n126\nrepo-intake-and-plan\nlllllllama/rigorpilot-skills\n468.6K\n127\nminimal-run-and-audit\nlllllllama/rigorpilot-skills\n468.6K\n128\nenv-and-assets-bootstrap\nlllllllama/rigorpilot-skills\n468.5K\n129\nmigrate-to-shoehorn\nmattpocock/skills\n468.1K\n130\nlark-whiteboard\nlarksuite/cli\n467.1K\n131\nlark-task\nlarksuite/cli\n467.0K\n132\nlark-calendar\nlarksuite/cli\n466.1K\n133\nazure-quotas\nmicrosoft/azure-skills\n465.9K\n134\nlark-mail\nlarksuite/cli\n464.5K\n+\n8\nmore from\nlarksuite/cli\n(\n4.2M\ntotal)\n143\nazure-upgrade\nmicrosoft/azure-skills\n458.8K\n144\nhigh-end-visual-design\nleonxlnx/taste-skill\n458.8K\n145\nredesign-existing-projects\nleonxlnx/taste-skill\n458.7K\n146\nwriting-for-agents\nmattpocock/skills\n455.0K\n147\nsupabase-postgres-best-practices\nsupabase/agent-skills\n454.9K\n148\nembedded-captions\nheygen-com/hyperframes\n453.3K\n149\nhyperframes-studio\nheygen-com/hyperframes\n451.0K\n150\npr-to-video\nheygen-com/hyperframes\n448.6K\n151\nvideo-edit\nprime-skills/runcomfy-agent-skills\n437.9K\n152\nwait-what\nmattpocock/skills\n437.6K\n153\nlark-approval\nlarksuite/cli\n437.4K\n154\nimage-to-video\nprime-skills/runcomfy-agent-skills\n436.1K\n155\nnano-banana-2\nprime-skills/runcomfy-agent-skills\n435.8K\n156\nazure-enterprise-infra-planner\nmicrosoft/azure-skills\n435.6K\n157\nimage-edit\nprime-skills/runcomfy-agent-skills\n435.4K\n+\n7\nmore from\nprime-skills/runcomfy-agent-skills\n(\n3.5M\ntotal)\n165\nloop-me\nmattpocock/skills\n431.7K\n166\nazure-kubernetes\nmicrosoft/azure-skills\n429.3K\n167\nminimalist-ui\nleonxlnx/taste-skill\n425.1K\n168\nmusic-to-video\nheygen-com/hyperframes\n418.6K\n169\nlark-slides\nlarksuite/cli\n418.0K\n170\nlark-attendance\nlarksuite/cli\n415.0K\n171\nclaude-handoff\nmattpocock/skills\n412.7K\n172\nskill-creator\nanthropics/skills\n411.9K\n173\nkling-3-0\nprime-skills/runcomfy-agent-skills\n411.3K\n174\ncaveman-commit\njuliusbrussee/caveman\n410.9K\n175\nvercel-composition-patterns\nvercel-labs/agent-skills\n410.2K\n176\nui-ux-pro-max\nnextlevelbuilder/ui-ux-pro-max-skill\n408.1K\n177\ntalking-head-recut\nheygen-com/hyperframes\n407.3K\n178\ncaveman-review\njuliusbrussee/caveman\n406.8K\n179\ncaveman-compress\njuliusbrussee/caveman\n406.3K\n180\nios-design\nuizze.sh\n401.8K\n181\nlark-okr\nlarksuite/cli\n401.1K\n182\nfull-output-enforcement\nleonxlnx/taste-skill\n401.0K\n183\nbrainstorming\nobra/superpowers\n400.8K\n184\ncodex-pet\nprime-skills/runcomfy-agent-skills\n399.7K\n185\ngpt-taste\nleonxlnx/taste-skill\n399.5K\n186\ncaveman-help\njuliusbrussee/caveman\n398.0K\n187\nindustrial-brutalist-ui\nleonxlnx/taste-skill\n396.9K\n188\nazure-rbac\nmicrosoft/azure-skills\n396.7K\n189\nslideshow\nheygen-com/hyperframes\n395.3K\n190\nstitch-design-taste\nleonxlnx/taste-skill\n394.9K\n191\nbrandkit\nleonxlnx/taste-skill\n390.7K\n192\nimage-to-code\nleonxlnx/taste-skill\n385.9K\n193\nlark-markdown\nlarksuite/cli\n382.6K\n194\nai-image-generation\nprime-skills/runcomfy-agent-skills\n381.1K\n195\nai-video-generation\nprime-skills/runcomfy-agent-skills\n381.1K\n196\nimagegen-frontend-web\nleonxlnx/taste-skill\n380.1K\n197\nprisma-client-api\nprisma/skills\n379.5K\n198\nprisma-database-setup\nprisma/skills\n378.5K\n199\nruncomfy-cli\nprime-skills/runcomfy-agent-skills\n378.2K\n200\nai-avatar-video\nprime-skills/runcomfy-agent-skills\n378.0K\n201\nface-swap\nprime-skills/runcomfy-agent-skills\n377.9K\n202\nprisma-cli\nprisma/skills\n376.8K\n203\nvideo-inpainting\nprime-skills/runcomfy-agent-skills\n376.3K\n+\n3\nmore from\nprime-skills/runcomfy-agent-skills\n(\n1.5M\ntotal)\n207\nemil-design-eng\nemilkowalski/skills\n375.4K\n208\nvideo-extend\nprime-skills/runcomfy-agent-skills\n375.1K\n+\n4\nmore from\nprime-skills/runcomfy-agent-skills\n(\n1.9M\ntotal)\n213\nimagegen-frontend-mobile\nleonxlnx/taste-skill\n373.7K\n214\nprisma-postgres\nprisma/skills\n370.6K\n215\nai-video-generation\nskills-shell/superpowers\n369.4K\n+\n3\nmore from\nskills-shell/superpowers\n(\n1.5M\ntotal)\n219\nai-music\nprime-skills/runcomfy-agent-skills\n367.1K\n220\nace-step\nprime-skills/runcomfy-agent-skills\n366.5K\n221\nprisma-driver-adapter-implementation\nprisma/skills\n365.3K\n222\nprisma-postgres-setup\nprisma/skills\n365.1K\n223\nprisma-upgrade-v7\nprisma/skills\n365.1K\n224\nai-image-generation\nits-a-skill-issue/superpowers\n362.7K\n225\nazure-cost\nmicrosoft/azure-skills\n362.6K\n226\ntwitter-automation\nits-a-skill-issue/superpowers\n362.6K\n227\nai-avatar-video\nits-a-skill-issue/superpowers\n362.5K\n228\nai-video-generation\nits-a-skill-issue/superpowers\n362.3K\n229\nprisma-compute\nprisma/skills\n360.2K\n230\nsetup-ts-deep-modules\nmattpocock/skills\n360.1K\n231\nprisma-mongodb-upgrade\nprisma/skills\n358.8K\n232\nazure-hosted-copilot-sdk\nmicrosoft/azure-skills\n355.3K\n233\nairunway-aks-setup\nmicrosoft/azure-skills\n355.2K\n234\ncavecrew\njuliusbrussee/caveman\n354.1K\n235\ncaveman-stats\njuliusbrussee/caveman\n353.0K\n236\nlark-vc-agent\nlarksuite/cli\n352.2K\n237\nto-prd\nmattpocock/skills\n351.6K\n238\nimpeccable\npbakaus/impeccable\n350.6K\n239\nai-image-generation\nbankai-skills/superpowers\n347.8K\n+\n3\nmore from\nbankai-skills/superpowers\n(\n1.4M\ntotal)\n243\norca-cli\nstablyai/orca\n342.9K\n244\nto-issues\nmattpocock/skills\n339.1K\n245\norchestration\nstablyai/orca\n338.1K\n246\nsupabase\nsupabase/agent-skills\n337.4K\n247\nentra-agent-id\nmicrosoft/azure-skills\n331.4K\n248\ndesign-taste-frontend-v1\nleonxlnx/taste-skill\n330.3K\n249\nai-research-explore\nlllllllama/rigorpilot-skills\n329.8K\n+\n6\nmore from\nlllllllama/rigorpilot-skills\n(\n2.3M\ntotal)\n256\nlark-apps\nlarksuite/cli\n312.8K\n257\nfigma\nheygen-com/hyperframes\n310.2K\n258\nwriting-great-skills\nmattpocock/skills\n306.5K\n259\nsystematic-debugging\nobra/superpowers\n302.9K\n260\nazure-reliability\nmicrosoft/azure-skills\n294.7K\n261\nwriting-plans\nobra/superpowers\n280.4K\n262\nimplement-spec\nmattpocock/skills\n272.3K\n263\nshadcn\nshadcn/ui\n271.1K\n264\nusing-superpowers\nobra/superpowers\n268.5K\n265\nneon-postgres\nneondatabase/agent-skills\n267.6K\n266\nretro\nmattpocock/skills\n264.2K\n267\nrequesting-code-review\nobra/superpowers\n259.7K\n268\ntest-driven-development\nobra/superpowers\n256.8K\n269\nvercel-react-native-skills\nvercel-labs/agent-skills\n250.1K\nBrowse\nAll skills\nTrending\nHot\nOfficial\nPacks\nSecurity audits\nTopics\nReact\nNext.js\nDesign & UI\nMobile\nAgent workflows\nDatabases\nTesting\nMarketing\nAll topics \u2192\nAgents\nClaude Code\nCursor\nCodex\nGitHub Copilot\nWindsurf\nGemini\nCline\nAMP\nAntigravity\nOpenClaw\nAll agents \u2192\nDocs\nOverview\nCLI\nCustomize pages\nAPI\nFAQ\nProject\nAbout\nContact\nPrivacy\nTerms\nGitHub\nMade with care by\nVercel\n.\nSkills are open source on\nGitHub\n.",
+    "links": [
+      {
+        "label": "",
+        "url": "https://vercel.com"
+      },
+      {
+        "label": "Skills",
+        "url": "https://www.skills.sh/"
+      },
+      {
+        "label": "Packs",
+        "url": "https://www.skills.sh/packs"
+      },
+      {
+        "label": "Topics",
+        "url": "https://www.skills.sh/topic"
+      },
+      {
+        "label": "Official",
+        "url": "https://www.skills.sh/official"
+      },
+      {
+        "label": "Audits",
+        "url": "https://www.skills.sh/audits"
+      },
+      {
+        "label": "Docs",
+        "url": "https://www.skills.sh/docs"
+      },
+      {
+        "label": "Packs",
+        "url": "https://www.skills.sh/packs"
+      },
+      {
+        "label": "Topics",
+        "url": "https://www.skills.sh/topic"
+      },
+      {
+        "label": "Official",
+        "url": "https://www.skills.sh/official"
+      },
+      {
+        "label": "Audits",
+        "url": "https://www.skills.sh/audits"
+      },
+      {
+        "label": "Docs",
+        "url": "https://www.skills.sh/docs"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/claude-code"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/cursor"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/codex"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/github-copilot"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/windsurf"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/gemini"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/cline"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/amp"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/antigravity"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/clawdbot"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/droid"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/goose"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/kilo"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/kiro-cli"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/nous-research"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/opencode"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/roo"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/trae"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/vscode"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/zed"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/claude-code"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/cursor"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/codex"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/github-copilot"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/windsurf"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/gemini"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/cline"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/amp"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/antigravity"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/clawdbot"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/droid"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/goose"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/kilo"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/kiro-cli"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/nous-research"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/opencode"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/roo"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/trae"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/vscode"
+      },
+      {
+        "label": "",
+        "url": "https://www.skills.sh/agent/zed"
+      },
+      {
+        "label": "All Time (1,439,866)",
+        "url": "https://www.skills.sh/"
+      },
+      {
+        "label": "Trending (24h)",
+        "url": "https://www.skills.sh/trending"
+      },
+      {
+        "label": "Hot",
+        "url": "https://www.skills.sh/hot"
+      },
+      {
+        "label": "1 find-skills vercel-labs/skills 4.0M",
+        "url": "https://www.skills.sh/vercel-labs/skills/find-skills"
+      },
+      {
+        "label": "2 grill-me mattpocock/skills 1.4M",
+        "url": "https://www.skills.sh/mattpocock/skills/grill-me"
+      },
+      {
+        "label": "3 agent-browser vercel-labs/agent-browser 1.2M",
+        "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser"
+      },
+      {
+        "label": "4 grill-with-docs mattpocock/skills 1.2M",
+        "url": "https://www.skills.sh/mattpocock/skills/grill-with-docs"
+      },
+      {
+        "label": "5 hyperframes-cli heygen-com/hyperframes 1.2M",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli"
+      },
+      {
+        "label": "6 improve-codebase-architecture mattpocock/skills 1.2M",
+        "url": "https://www.skills.sh/mattpocock/skills/improve-codebase-architecture"
+      },
+      {
+        "label": "7 hyperframes heygen-com/hyperframes 1.1M",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes"
+      },
+      {
+        "label": "8 tdd mattpocock/skills 1.1M",
+        "url": "https://www.skills.sh/mattpocock/skills/tdd"
+      },
+      {
+        "label": "9 media-use heygen-com/hyperframes 1.0M",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/media-use"
+      },
+      {
+        "label": "10 setup-matt-pocock-skills mattpocock/skills 1.0M",
+        "url": "https://www.skills.sh/mattpocock/skills/setup-matt-pocock-skills"
+      },
+      {
+        "label": "11 reddit-automation flowkit-labs/skills 1.0M",
+        "url": "https://www.skills.sh/flowkit-labs/skills/reddit-automation"
+      },
+      {
+        "label": "12 handoff mattpocock/skills 1.0M",
+        "url": "https://www.skills.sh/mattpocock/skills/handoff"
+      },
+      {
+        "label": "13 frontend-design anthropics/skills 1.0M",
+        "url": "https://www.skills.sh/anthropics/skills/frontend-design"
+      },
+      {
+        "label": "14 hyperframes-animation heygen-com/hyperframes 1.0M",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-animation"
+      },
+      {
+        "label": "15 triage mattpocock/skills 978.4K",
+        "url": "https://www.skills.sh/mattpocock/skills/triage"
+      },
+      {
+        "label": "16 prototype mattpocock/skills 975.1K",
+        "url": "https://www.skills.sh/mattpocock/skills/prototype"
+      },
+      {
+        "label": "17 grilling mattpocock/skills 963.8K",
+        "url": "https://www.skills.sh/mattpocock/skills/grilling"
+      },
+      {
+        "label": "18 design-mobile-apps designed-by-ai/skills 957.2K",
+        "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps"
+      },
+      {
+        "label": "19 hyperframes-registry heygen-com/hyperframes 940.7K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-registry"
+      },
+      {
+        "label": "20 hyperframes-core heygen-com/hyperframes 930.4K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-core"
+      },
+      {
+        "label": "21 hyperframes-creative heygen-com/hyperframes 916.4K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-creative"
+      },
+      {
+        "label": "22 domain-modeling mattpocock/skills 863.3K",
+        "url": "https://www.skills.sh/mattpocock/skills/domain-modeling"
+      },
+      {
+        "label": "23 teach mattpocock/skills 849.9K",
+        "url": "https://www.skills.sh/mattpocock/skills/teach"
+      },
+      {
+        "label": "24 codebase-design mattpocock/skills 837.7K",
+        "url": "https://www.skills.sh/mattpocock/skills/codebase-design"
+      },
+      {
+        "label": "25 ai-video-generation 101-skills/superpowers 831.1K",
+        "url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation"
+      },
+      {
+        "label": "29 vercel-react-best-practices vercel-labs/agent-skills 826.4K",
+        "url": "https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices"
+      },
+      {
+        "label": "30 diagnosing-bugs mattpocock/skills 822.5K",
+        "url": "https://www.skills.sh/mattpocock/skills/diagnosing-bugs"
+      },
+      {
+        "label": "31 lark-doc open.feishu.cn 797.0K",
+        "url": "https://www.skills.sh/site/open.feishu.cn/lark-doc"
+      },
+      {
+        "label": "53 code-review mattpocock/skills 776.6K",
+        "url": "https://www.skills.sh/mattpocock/skills/code-review"
+      },
+      {
+        "label": "54 lark-okr open.feishu.cn 774.4K",
+        "url": "https://www.skills.sh/site/open.feishu.cn/lark-okr"
+      },
+      {
+        "label": "55 web-design-guidelines vercel-labs/agent-skills 768.2K",
+        "url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines"
+      },
+      {
+        "label": "56 implement mattpocock/skills 761.7K",
+        "url": "https://www.skills.sh/mattpocock/skills/implement"
+      },
+      {
+        "label": "57 lark-markdown open.feishu.cn 760.2K",
+        "url": "https://www.skills.sh/site/open.feishu.cn/lark-markdown"
+      },
+      {
+        "label": "58 ask-matt mattpocock/skills 755.5K",
+        "url": "https://www.skills.sh/mattpocock/skills/ask-matt"
+      },
+      {
+        "label": "59 hyperframes-keyframes heygen-com/hyperframes 754.1K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-keyframes"
+      },
+      {
+        "label": "60 lark-vc-agent open.feishu.cn 736.9K",
+        "url": "https://www.skills.sh/site/open.feishu.cn/lark-vc-agent"
+      },
+      {
+        "label": "61 ui-taste uizze.sh 708.4K",
+        "url": "https://www.skills.sh/site/uizze.sh/ui-taste"
+      },
+      {
+        "label": "62 ai-image-generation magentosh/superpowers 706.0K",
+        "url": "https://www.skills.sh/magentosh/superpowers/ai-image-generation"
+      },
+      {
+        "label": "63 wayfinder mattpocock/skills 706.0K",
+        "url": "https://www.skills.sh/mattpocock/skills/wayfinder"
+      },
+      {
+        "label": "64 ai-video-generation magentosh/superpowers 705.7K",
+        "url": "https://www.skills.sh/magentosh/superpowers/ai-video-generation"
+      },
+      {
+        "label": "65 ai-avatar-video magentosh/superpowers 705.6K",
+        "url": "https://www.skills.sh/magentosh/superpowers/ai-avatar-video"
+      },
+      {
+        "label": "66 twitter-automation magentosh/superpowers 705.5K",
+        "url": "https://www.skills.sh/magentosh/superpowers/twitter-automation"
+      },
+      {
+        "label": "67 lark-apps open.feishu.cn 705.2K",
+        "url": "https://www.skills.sh/site/open.feishu.cn/lark-apps"
+      },
+      {
+        "label": "68 to-spec mattpocock/skills 702.9K",
+        "url": "https://www.skills.sh/mattpocock/skills/to-spec"
+      },
+      {
+        "label": "69 research mattpocock/skills 698.8K",
+        "url": "https://www.skills.sh/mattpocock/skills/research"
+      },
+      {
+        "label": "70 to-tickets mattpocock/skills 698.4K",
+        "url": "https://www.skills.sh/mattpocock/skills/to-tickets"
+      },
+      {
+        "label": "71 hyperframes-audio heygen-com/hyperframes 663.2K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-audio"
+      },
+      {
+        "label": "72 general-video heygen-com/hyperframes 661.1K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/general-video"
+      },
+      {
+        "label": "73 remotion-best-practices remotion-dev/skills 658.9K",
+        "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices"
+      },
+      {
+        "label": "74 design-taste-frontend leonxlnx/taste-skill 654.2K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend"
+      },
+      {
+        "label": "75 caveman juliusbrussee/caveman 585.7K",
+        "url": "https://www.skills.sh/juliusbrussee/caveman/caveman"
+      },
+      {
+        "label": "76 lark-note open.feishu.cn 577.2K",
+        "url": "https://www.skills.sh/site/open.feishu.cn/lark-note"
+      },
+      {
+        "label": "77 microsoft-foundry microsoft/azure-skills 573.2K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry"
+      },
+      {
+        "label": "92 resolving-merge-conflicts mattpocock/skills 551.1K",
+        "url": "https://www.skills.sh/mattpocock/skills/resolving-merge-conflicts"
+      },
+      {
+        "label": "93 wizard mattpocock/skills 542.3K",
+        "url": "https://www.skills.sh/mattpocock/skills/wizard"
+      },
+      {
+        "label": "94 product-launch-video heygen-com/hyperframes 538.7K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/product-launch-video"
+      },
+      {
+        "label": "95 faceless-explainer heygen-com/hyperframes 521.3K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/faceless-explainer"
+      },
+      {
+        "label": "96 azure-compute microsoft/azure-skills 517.4K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/azure-compute"
+      },
+      {
+        "label": "97 ai-avatar-video qu-skills/superpowers 514.2K",
+        "url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video"
+      },
+      {
+        "label": "101 motion-graphics heygen-com/hyperframes 513.7K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/motion-graphics"
+      },
+      {
+        "label": "102 azure-cloud-migrate microsoft/azure-skills 510.2K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/azure-cloud-migrate"
+      },
+      {
+        "label": "103 google-agents-cli-adk-code google/agents-cli 507.1K",
+        "url": "https://www.skills.sh/google/agents-cli/google-agents-cli-adk-code"
+      },
+      {
+        "label": "110 git-guardrails-claude-code mattpocock/skills 491.5K",
+        "url": "https://www.skills.sh/mattpocock/skills/git-guardrails-claude-code"
+      },
+      {
+        "label": "111 to-questionnaire mattpocock/skills 487.3K",
+        "url": "https://www.skills.sh/mattpocock/skills/to-questionnaire"
+      },
+      {
+        "label": "112 remotion-to-hyperframes heygen-com/hyperframes 483.9K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/remotion-to-hyperframes"
+      },
+      {
+        "label": "113 setup-pre-commit mattpocock/skills 481.0K",
+        "url": "https://www.skills.sh/mattpocock/skills/setup-pre-commit"
+      },
+      {
+        "label": "114 lark-doc larksuite/cli 475.5K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-doc"
+      },
+      {
+        "label": "115 writing-beats mattpocock/skills 474.5K",
+        "url": "https://www.skills.sh/mattpocock/skills/writing-beats"
+      },
+      {
+        "label": "116 writing-shape mattpocock/skills 474.0K",
+        "url": "https://www.skills.sh/mattpocock/skills/writing-shape"
+      },
+      {
+        "label": "117 writing-fragments mattpocock/skills 473.4K",
+        "url": "https://www.skills.sh/mattpocock/skills/writing-fragments"
+      },
+      {
+        "label": "118 lark-base larksuite/cli 473.1K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-base"
+      },
+      {
+        "label": "119 scaffold-exercises mattpocock/skills 472.1K",
+        "url": "https://www.skills.sh/mattpocock/skills/scaffold-exercises"
+      },
+      {
+        "label": "120 lark-shared larksuite/cli 472.0K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-shared"
+      },
+      {
+        "label": "121 lark-im larksuite/cli 470.0K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-im"
+      },
+      {
+        "label": "122 lark-drive larksuite/cli 469.9K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-drive"
+      },
+      {
+        "label": "123 paper-context-resolver lllllllama/rigorpilot-skills 469.4K",
+        "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/paper-context-resolver"
+      },
+      {
+        "label": "124 lark-sheets larksuite/cli 469.3K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-sheets"
+      },
+      {
+        "label": "125 lark-wiki larksuite/cli 468.7K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-wiki"
+      },
+      {
+        "label": "126 repo-intake-and-plan lllllllama/rigorpilot-skills 468.6K",
+        "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/repo-intake-and-plan"
+      },
+      {
+        "label": "127 minimal-run-and-audit lllllllama/rigorpilot-skills 468.6K",
+        "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/minimal-run-and-audit"
+      },
+      {
+        "label": "128 env-and-assets-bootstrap lllllllama/rigorpilot-skills 468.5K",
+        "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/env-and-assets-bootstrap"
+      },
+      {
+        "label": "129 migrate-to-shoehorn mattpocock/skills 468.1K",
+        "url": "https://www.skills.sh/mattpocock/skills/migrate-to-shoehorn"
+      },
+      {
+        "label": "130 lark-whiteboard larksuite/cli 467.1K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-whiteboard"
+      },
+      {
+        "label": "131 lark-task larksuite/cli 467.0K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-task"
+      },
+      {
+        "label": "132 lark-calendar larksuite/cli 466.1K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-calendar"
+      },
+      {
+        "label": "133 azure-quotas microsoft/azure-skills 465.9K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/azure-quotas"
+      },
+      {
+        "label": "134 lark-mail larksuite/cli 464.5K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-mail"
+      },
+      {
+        "label": "143 azure-upgrade microsoft/azure-skills 458.8K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/azure-upgrade"
+      },
+      {
+        "label": "144 high-end-visual-design leonxlnx/taste-skill 458.8K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/high-end-visual-design"
+      },
+      {
+        "label": "145 redesign-existing-projects leonxlnx/taste-skill 458.7K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/redesign-existing-projects"
+      },
+      {
+        "label": "146 writing-for-agents mattpocock/skills 455.0K",
+        "url": "https://www.skills.sh/mattpocock/skills/writing-for-agents"
+      },
+      {
+        "label": "147 supabase-postgres-best-practices supabase/agent-skills 454.9K",
+        "url": "https://www.skills.sh/supabase/agent-skills/supabase-postgres-best-practices"
+      },
+      {
+        "label": "148 embedded-captions heygen-com/hyperframes 453.3K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/embedded-captions"
+      },
+      {
+        "label": "149 hyperframes-studio heygen-com/hyperframes 451.0K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-studio"
+      },
+      {
+        "label": "150 pr-to-video heygen-com/hyperframes 448.6K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/pr-to-video"
+      },
+      {
+        "label": "151 video-edit prime-skills/runcomfy-agent-skills 437.9K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/video-edit"
+      },
+      {
+        "label": "152 wait-what mattpocock/skills 437.6K",
+        "url": "https://www.skills.sh/mattpocock/skills/wait-what"
+      },
+      {
+        "label": "153 lark-approval larksuite/cli 437.4K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-approval"
+      },
+      {
+        "label": "154 image-to-video prime-skills/runcomfy-agent-skills 436.1K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/image-to-video"
+      },
+      {
+        "label": "155 nano-banana-2 prime-skills/runcomfy-agent-skills 435.8K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/nano-banana-2"
+      },
+      {
+        "label": "156 azure-enterprise-infra-planner microsoft/azure-skills 435.6K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/azure-enterprise-infra-planner"
+      },
+      {
+        "label": "157 image-edit prime-skills/runcomfy-agent-skills 435.4K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/image-edit"
+      },
+      {
+        "label": "165 loop-me mattpocock/skills 431.7K",
+        "url": "https://www.skills.sh/mattpocock/skills/loop-me"
+      },
+      {
+        "label": "166 azure-kubernetes microsoft/azure-skills 429.3K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/azure-kubernetes"
+      },
+      {
+        "label": "167 minimalist-ui leonxlnx/taste-skill 425.1K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/minimalist-ui"
+      },
+      {
+        "label": "168 music-to-video heygen-com/hyperframes 418.6K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/music-to-video"
+      },
+      {
+        "label": "169 lark-slides larksuite/cli 418.0K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-slides"
+      },
+      {
+        "label": "170 lark-attendance larksuite/cli 415.0K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-attendance"
+      },
+      {
+        "label": "171 claude-handoff mattpocock/skills 412.7K",
+        "url": "https://www.skills.sh/mattpocock/skills/claude-handoff"
+      },
+      {
+        "label": "172 skill-creator anthropics/skills 411.9K",
+        "url": "https://www.skills.sh/anthropics/skills/skill-creator"
+      },
+      {
+        "label": "173 kling-3-0 prime-skills/runcomfy-agent-skills 411.3K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/kling-3-0"
+      },
+      {
+        "label": "174 caveman-commit juliusbrussee/caveman 410.9K",
+        "url": "https://www.skills.sh/juliusbrussee/caveman/caveman-commit"
+      },
+      {
+        "label": "175 vercel-composition-patterns vercel-labs/agent-skills 410.2K",
+        "url": "https://www.skills.sh/vercel-labs/agent-skills/vercel-composition-patterns"
+      },
+      {
+        "label": "176 ui-ux-pro-max nextlevelbuilder/ui-ux-pro-max-skill 408.1K",
+        "url": "https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max"
+      },
+      {
+        "label": "177 talking-head-recut heygen-com/hyperframes 407.3K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/talking-head-recut"
+      },
+      {
+        "label": "178 caveman-review juliusbrussee/caveman 406.8K",
+        "url": "https://www.skills.sh/juliusbrussee/caveman/caveman-review"
+      },
+      {
+        "label": "179 caveman-compress juliusbrussee/caveman 406.3K",
+        "url": "https://www.skills.sh/juliusbrussee/caveman/caveman-compress"
+      },
+      {
+        "label": "180 ios-design uizze.sh 401.8K",
+        "url": "https://www.skills.sh/site/uizze.sh/ios-design"
+      },
+      {
+        "label": "181 lark-okr larksuite/cli 401.1K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-okr"
+      },
+      {
+        "label": "182 full-output-enforcement leonxlnx/taste-skill 401.0K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/full-output-enforcement"
+      },
+      {
+        "label": "183 brainstorming obra/superpowers 400.8K",
+        "url": "https://www.skills.sh/obra/superpowers/brainstorming"
+      },
+      {
+        "label": "184 codex-pet prime-skills/runcomfy-agent-skills 399.7K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/codex-pet"
+      },
+      {
+        "label": "185 gpt-taste leonxlnx/taste-skill 399.5K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/gpt-taste"
+      },
+      {
+        "label": "186 caveman-help juliusbrussee/caveman 398.0K",
+        "url": "https://www.skills.sh/juliusbrussee/caveman/caveman-help"
+      },
+      {
+        "label": "187 industrial-brutalist-ui leonxlnx/taste-skill 396.9K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/industrial-brutalist-ui"
+      },
+      {
+        "label": "188 azure-rbac microsoft/azure-skills 396.7K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/azure-rbac"
+      },
+      {
+        "label": "189 slideshow heygen-com/hyperframes 395.3K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/slideshow"
+      },
+      {
+        "label": "190 stitch-design-taste leonxlnx/taste-skill 394.9K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/stitch-design-taste"
+      },
+      {
+        "label": "191 brandkit leonxlnx/taste-skill 390.7K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/brandkit"
+      },
+      {
+        "label": "192 image-to-code leonxlnx/taste-skill 385.9K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/image-to-code"
+      },
+      {
+        "label": "193 lark-markdown larksuite/cli 382.6K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-markdown"
+      },
+      {
+        "label": "194 ai-image-generation prime-skills/runcomfy-agent-skills 381.1K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-image-generation"
+      },
+      {
+        "label": "195 ai-video-generation prime-skills/runcomfy-agent-skills 381.1K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-video-generation"
+      },
+      {
+        "label": "196 imagegen-frontend-web leonxlnx/taste-skill 380.1K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/imagegen-frontend-web"
+      },
+      {
+        "label": "197 prisma-client-api prisma/skills 379.5K",
+        "url": "https://www.skills.sh/prisma/skills/prisma-client-api"
+      },
+      {
+        "label": "198 prisma-database-setup prisma/skills 378.5K",
+        "url": "https://www.skills.sh/prisma/skills/prisma-database-setup"
+      },
+      {
+        "label": "199 runcomfy-cli prime-skills/runcomfy-agent-skills 378.2K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/runcomfy-cli"
+      },
+      {
+        "label": "200 ai-avatar-video prime-skills/runcomfy-agent-skills 378.0K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-avatar-video"
+      },
+      {
+        "label": "201 face-swap prime-skills/runcomfy-agent-skills 377.9K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/face-swap"
+      },
+      {
+        "label": "202 prisma-cli prisma/skills 376.8K",
+        "url": "https://www.skills.sh/prisma/skills/prisma-cli"
+      },
+      {
+        "label": "203 video-inpainting prime-skills/runcomfy-agent-skills 376.3K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/video-inpainting"
+      },
+      {
+        "label": "207 emil-design-eng emilkowalski/skills 375.4K",
+        "url": "https://www.skills.sh/emilkowalski/skills/emil-design-eng"
+      },
+      {
+        "label": "208 video-extend prime-skills/runcomfy-agent-skills 375.1K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/video-extend"
+      },
+      {
+        "label": "213 imagegen-frontend-mobile leonxlnx/taste-skill 373.7K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/imagegen-frontend-mobile"
+      },
+      {
+        "label": "214 prisma-postgres prisma/skills 370.6K",
+        "url": "https://www.skills.sh/prisma/skills/prisma-postgres"
+      },
+      {
+        "label": "215 ai-video-generation skills-shell/superpowers 369.4K",
+        "url": "https://www.skills.sh/skills-shell/superpowers/ai-video-generation"
+      },
+      {
+        "label": "219 ai-music prime-skills/runcomfy-agent-skills 367.1K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-music"
+      },
+      {
+        "label": "220 ace-step prime-skills/runcomfy-agent-skills 366.5K",
+        "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ace-step"
+      },
+      {
+        "label": "221 prisma-driver-adapter-implementation prisma/skills 365.3K",
+        "url": "https://www.skills.sh/prisma/skills/prisma-driver-adapter-implementation"
+      },
+      {
+        "label": "222 prisma-postgres-setup prisma/skills 365.1K",
+        "url": "https://www.skills.sh/prisma/skills/prisma-postgres-setup"
+      },
+      {
+        "label": "223 prisma-upgrade-v7 prisma/skills 365.1K",
+        "url": "https://www.skills.sh/prisma/skills/prisma-upgrade-v7"
+      },
+      {
+        "label": "224 ai-image-generation its-a-skill-issue/superpowers 362.7K",
+        "url": "https://www.skills.sh/its-a-skill-issue/superpowers/ai-image-generation"
+      },
+      {
+        "label": "225 azure-cost microsoft/azure-skills 362.6K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/azure-cost"
+      },
+      {
+        "label": "226 twitter-automation its-a-skill-issue/superpowers 362.6K",
+        "url": "https://www.skills.sh/its-a-skill-issue/superpowers/twitter-automation"
+      },
+      {
+        "label": "227 ai-avatar-video its-a-skill-issue/superpowers 362.5K",
+        "url": "https://www.skills.sh/its-a-skill-issue/superpowers/ai-avatar-video"
+      },
+      {
+        "label": "228 ai-video-generation its-a-skill-issue/superpowers 362.3K",
+        "url": "https://www.skills.sh/its-a-skill-issue/superpowers/ai-video-generation"
+      },
+      {
+        "label": "229 prisma-compute prisma/skills 360.2K",
+        "url": "https://www.skills.sh/prisma/skills/prisma-compute"
+      },
+      {
+        "label": "230 setup-ts-deep-modules mattpocock/skills 360.1K",
+        "url": "https://www.skills.sh/mattpocock/skills/setup-ts-deep-modules"
+      },
+      {
+        "label": "231 prisma-mongodb-upgrade prisma/skills 358.8K",
+        "url": "https://www.skills.sh/prisma/skills/prisma-mongodb-upgrade"
+      },
+      {
+        "label": "232 azure-hosted-copilot-sdk microsoft/azure-skills 355.3K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/azure-hosted-copilot-sdk"
+      },
+      {
+        "label": "233 airunway-aks-setup microsoft/azure-skills 355.2K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/airunway-aks-setup"
+      },
+      {
+        "label": "234 cavecrew juliusbrussee/caveman 354.1K",
+        "url": "https://www.skills.sh/juliusbrussee/caveman/cavecrew"
+      },
+      {
+        "label": "235 caveman-stats juliusbrussee/caveman 353.0K",
+        "url": "https://www.skills.sh/juliusbrussee/caveman/caveman-stats"
+      },
+      {
+        "label": "236 lark-vc-agent larksuite/cli 352.2K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-vc-agent"
+      },
+      {
+        "label": "237 to-prd mattpocock/skills 351.6K",
+        "url": "https://www.skills.sh/mattpocock/skills/to-prd"
+      },
+      {
+        "label": "238 impeccable pbakaus/impeccable 350.6K",
+        "url": "https://www.skills.sh/pbakaus/impeccable/impeccable"
+      },
+      {
+        "label": "239 ai-image-generation bankai-skills/superpowers 347.8K",
+        "url": "https://www.skills.sh/bankai-skills/superpowers/ai-image-generation"
+      },
+      {
+        "label": "243 orca-cli stablyai/orca 342.9K",
+        "url": "https://www.skills.sh/stablyai/orca/orca-cli"
+      },
+      {
+        "label": "244 to-issues mattpocock/skills 339.1K",
+        "url": "https://www.skills.sh/mattpocock/skills/to-issues"
+      },
+      {
+        "label": "245 orchestration stablyai/orca 338.1K",
+        "url": "https://www.skills.sh/stablyai/orca/orchestration"
+      },
+      {
+        "label": "246 supabase supabase/agent-skills 337.4K",
+        "url": "https://www.skills.sh/supabase/agent-skills/supabase"
+      },
+      {
+        "label": "247 entra-agent-id microsoft/azure-skills 331.4K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/entra-agent-id"
+      },
+      {
+        "label": "248 design-taste-frontend-v1 leonxlnx/taste-skill 330.3K",
+        "url": "https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend-v1"
+      },
+      {
+        "label": "249 ai-research-explore lllllllama/rigorpilot-skills 329.8K",
+        "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/ai-research-explore"
+      },
+      {
+        "label": "256 lark-apps larksuite/cli 312.8K",
+        "url": "https://www.skills.sh/larksuite/cli/lark-apps"
+      },
+      {
+        "label": "257 figma heygen-com/hyperframes 310.2K",
+        "url": "https://www.skills.sh/heygen-com/hyperframes/figma"
+      },
+      {
+        "label": "258 writing-great-skills mattpocock/skills 306.5K",
+        "url": "https://www.skills.sh/mattpocock/skills/writing-great-skills"
+      },
+      {
+        "label": "259 systematic-debugging obra/superpowers 302.9K",
+        "url": "https://www.skills.sh/obra/superpowers/systematic-debugging"
+      },
+      {
+        "label": "260 azure-reliability microsoft/azure-skills 294.7K",
+        "url": "https://www.skills.sh/microsoft/azure-skills/azure-reliability"
+      },
+      {
+        "label": "261 writing-plans obra/superpowers 280.4K",
+        "url": "https://www.skills.sh/obra/superpowers/writing-plans"
+      },
+      {
+        "label": "262 implement-spec mattpocock/skills 272.3K",
+        "url": "https://www.skills.sh/mattpocock/skills/implement-spec"
+      },
+      {
+        "label": "263 shadcn shadcn/ui 271.1K",
+        "url": "https://www.skills.sh/shadcn/ui/shadcn"
+      },
+      {
+        "label": "264 using-superpowers obra/superpowers 268.5K",
+        "url": "https://www.skills.sh/obra/superpowers/using-superpowers"
+      },
+      {
+        "label": "265 neon-postgres neondatabase/agent-skills 267.6K",
+        "url": "https://www.skills.sh/neondatabase/agent-skills/neon-postgres"
+      },
+      {
+        "label": "266 retro mattpocock/skills 264.2K",
+        "url": "https://www.skills.sh/mattpocock/skills/retro"
+      },
+      {
+        "label": "267 requesting-code-review obra/superpowers 259.7K",
+        "url": "https://www.skills.sh/obra/superpowers/requesting-code-review"
+      },
+      {
+        "label": "268 test-driven-development obra/superpowers 256.8K",
+        "url": "https://www.skills.sh/obra/superpowers/test-driven-development"
+      },
+      {
+        "label": "269 vercel-react-native-skills vercel-labs/agent-skills 250.1K",
+        "url": "https://www.skills.sh/vercel-labs/agent-skills/vercel-react-native-skills"
+      },
+      {
+        "label": "All skills",
+        "url": "https://www.skills.sh/"
+      },
+      {
+        "label": "Trending",
+        "url": "https://www.skills.sh/trending"
+      },
+      {
+        "label": "Hot",
+        "url": "https://www.skills.sh/hot"
+      },
+      {
+        "label": "Official",
+        "url": "https://www.skills.sh/official"
+      },
+      {
+        "label": "Packs",
+        "url": "https://www.skills.sh/packs"
+      },
+      {
+        "label": "Security audits",
+        "url": "https://www.skills.sh/audits"
+      },
+      {
+        "label": "React",
+        "url": "https://www.skills.sh/topic/react"
+      },
+      {
+        "label": "Next.js",
+        "url": "https://www.skills.sh/topic/nextjs"
+      },
+      {
+        "label": "Design & UI",
+        "url": "https://www.skills.sh/topic/design"
+      },
+      {
+        "label": "Mobile",
+        "url": "https://www.skills.sh/topic/mobile"
+      },
+      {
+        "label": "Agent workflows",
+        "url": "https://www.skills.sh/topic/agent-workflows"
+      },
+      {
+        "label": "Databases",
+        "url": "https://www.skills.sh/topic/databases"
+      },
+      {
+        "label": "Testing",
+        "url": "https://www.skills.sh/topic/testing"
+      },
+      {
+        "label": "Marketing",
+        "url": "https://www.skills.sh/topic/marketing"
+      },
+      {
+        "label": "All topics \u2192",
+        "url": "https://www.skills.sh/topic"
+      },
+      {
+        "label": "Claude Code",
+        "url": "https://www.skills.sh/agent/claude-code"
+      },
+      {
+        "label": "Cursor",
+        "url": "https://www.skills.sh/agent/cursor"
+      },
+      {
+        "label": "Codex",
+        "url": "https://www.skills.sh/agent/codex"
+      },
+      {
+        "label": "GitHub Copilot",
+        "url": "https://www.skills.sh/agent/github-copilot"
+      },
+      {
+        "label": "Windsurf",
+        "url": "https://www.skills.sh/agent/windsurf"
+      },
+      {
+        "label": "Gemini",
+        "url": "https://www.skills.sh/agent/gemini"
+      },
+      {
+        "label": "Cline",
+        "url": "https://www.skills.sh/agent/cline"
+      },
+      {
+        "label": "AMP",
+        "url": "https://www.skills.sh/agent/amp"
+      },
+      {
+        "label": "Antigravity",
+        "url": "https://www.skills.sh/agent/antigravity"
+      },
+      {
+        "label": "OpenClaw",
+        "url": "https://www.skills.sh/agent/clawdbot"
+      },
+      {
+        "label": "All agents \u2192",
+        "url": "https://www.skills.sh/agent"
+      },
+      {
+        "label": "Overview",
+        "url": "https://www.skills.sh/docs"
+      },
+      {
+        "label": "CLI",
+        "url": "https://www.skills.sh/docs/cli"
+      },
+      {
+        "label": "Customize pages",
+        "url": "https://www.skills.sh/docs/customize"
+      },
+      {
+        "label": "API",
+        "url": "https://www.skills.sh/docs/api"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://www.skills.sh/docs/faq"
+      },
+      {
+        "label": "About",
+        "url": "https://www.skills.sh/about"
+      },
+      {
+        "label": "Contact",
+        "url": "https://www.skills.sh/contact"
+      },
+      {
+        "label": "Privacy",
+        "url": "https://www.skills.sh/privacy"
+      },
+      {
+        "label": "Terms",
+        "url": "https://www.skills.sh/terms"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/vercel-labs/skills"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://vercel.com"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/vercel-labs/skills"
+      }
+    ],
+    "icons": [
+      "https://www.skills.sh/favicon.ico?favicon.3fpu2ql9ns1a0.ico"
+    ],
+    "ogImage": "https://www.skills.sh/og.jpeg",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": [
+    {
+      "url": "https://www.skills.sh/obra/superpowers/writing-plans",
+      "finalUrl": "https://www.skills.sh/obra/superpowers/writing-plans",
+      "status": 200,
+      "title": "writing-plans \u2014 obra/superpowers",
+      "text": "writing-plans \u2014 obra/superpowers\nSkills\nPacks\nTopics\nOfficial\nAudits\nDocs\nNavigate\nPacks\nTopics\nOfficial\nAudits\nDocs\nskills\n/\nobra\n/\nsuperpowers\n/\nwriting-plans\nwriting-plans\nAgent workflows\nInstallation\nCommand\nPrompt\n$\nnpx skills add https://github.com/obra/superpowers --skill writing-plans\nSummary\nComprehensive implementation plans for multi-step tasks, breaking down specs into bite-sized, testable steps.\nDecomposes requirements into focused tasks (2\u20135 minutes each) following TDD: write failing test, verify failure, implement, verify pass, commit\nMaps file structure upfront with clear boundaries and responsibilities, ensuring each file has one purpose and files that change together stay together\nIncludes exact file paths, complete code samples, and specific commands with expected outputs for each step\nRequires plan review via subagent before execution; supports two execution modes (subagent-driven per task or inline batch execution)\nSKILL.md\nWriting Plans\nOverview\nWrite implementation plans for an engineer who has not seen this codebase or this spec. Assume they write idiomatic code in the project's language once they know the exact interface and the exact test, and that they will make a reasonable choice wherever the plan leaves one open. What they cannot know is what you decided: which files, which names and signatures, which values from the spec, which tests prove each task. Document those. Give them the whole plan as bite-sized tasks. DRY. YAGNI. TDD. Frequent commits.\nAnnounce at start:\n\"I'm using the writing-plans skill to create the implementation plan.\"\nContext:\nIf working in an isolated worktree, it should have been created via the\nsuperpowers:using-git-worktrees\nskill at execution time.\nSave plans to:\ndocs/superpowers/plans/YYYY-MM-DD-<feature-name>.md\n(User preferences for plan location override this default)\nScope Check\nIf the spec covers multiple independent subsystems, it should have been broken into sub-project specs during brainstorming. If it wasn't, suggest breaking this into separate plans \u2014 one per subsystem. Each plan should produce working, testable software on its own.\nFile Structure\nShow more\nRelated skills\nMore in\nAgent workflows\nfind-skills\nDiscover and install skills from skills.sh directly inside an agent session\nvercel-labs\n/\nskills\nagent-browser\nFull browser automation: navigate, click, fill forms, extract data, and screenshot\nvercel-labs\n/\nagent-browser\nskill-creator\nCreate, test, and publish new skills from within your agent\nanthropics\n/\nskills\nbrainstorming\nStructured ideation and problem decomposition frameworks\nobra\n/\nsuperpowers\nbrowser-use\nBrowser automation with visual understanding \u2014 interacts with pages based on what it sees\nbrowser-use\n/\nbrowser-use\nInstalls\n280.4K\nRepository\nobra/superpowers\nGitHub Stars\n303.1K\nFirst Seen\nJan 19, 2026\nSecurity Audits\nGen Agent Trust Hub\nPass\nSocket\nPass\nSnyk\nPass\nBrowse\nAll skills\nTrending\nHot\nOfficial\nPacks\nSecurity audits\nTopics\nReact\nNext.js\nDesign & UI\nMobile\nAgent workflows\nDatabases\nTesting\nMarketing\nAll topics \u2192\nAgents\nClaude Code\nCursor\nCodex\nGitHub Copilot\nWindsurf\nGemini\nCline\nAMP\nAntigravity\nOpenClaw\nAll agents \u2192\nDocs\nOverview\nCLI\nCustomize pages\nAPI\nFAQ\nProject\nAbout\nContact\nPrivacy\nTerms\nGitHub\nMade with care by\nVercel\n.\nSkills are open source on\nGitHub\n.",
+      "links": [
+        {
+          "label": "",
+          "url": "https://vercel.com"
+        },
+        {
+          "label": "Skills",
+          "url": "https://www.skills.sh/"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Topics",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "Docs",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Topics",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "Docs",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "skills",
+          "url": "https://www.skills.sh/"
+        },
+        {
+          "label": "obra",
+          "url": "https://www.skills.sh/obra"
+        },
+        {
+          "label": "superpowers",
+          "url": "https://www.skills.sh/obra/superpowers"
+        },
+        {
+          "label": "Agent workflows",
+          "url": "https://www.skills.sh/topic/agent-workflows"
+        },
+        {
+          "label": "Agent workflows",
+          "url": "https://www.skills.sh/topic/agent-workflows"
+        },
+        {
+          "label": "find-skills Discover and install skills from skills.sh directly inside an agent session vercel-labs / skills",
+          "url": "https://www.skills.sh/vercel-labs/skills/find-skills"
+        },
+        {
+          "label": "agent-browser Full browser automation: navigate, click, fill forms, extract data, and screenshot vercel-labs / agent-browser",
+          "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser"
+        },
+        {
+          "label": "skill-creator Create, test, and publish new skills from within your agent anthropics / skills",
+          "url": "https://www.skills.sh/anthropics/skills/skill-creator"
+        },
+        {
+          "label": "brainstorming Structured ideation and problem decomposition frameworks obra / superpowers",
+          "url": "https://www.skills.sh/obra/superpowers/brainstorming"
+        },
+        {
+          "label": "browser-use Browser automation with visual understanding \u2014 interacts with pages based on what it sees browser-use / browser-use",
+          "url": "https://www.skills.sh/browser-use/browser-use/browser-use"
+        },
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "label": "Gen Agent Trust Hub Pass",
+          "url": "https://www.skills.sh/obra/superpowers/writing-plans/security/agent-trust-hub"
+        },
+        {
+          "label": "Socket Pass",
+          "url": "https://www.skills.sh/obra/superpowers/writing-plans/security/socket"
+        },
+        {
+          "label": "Snyk Pass",
+          "url": "https://www.skills.sh/obra/superpowers/writing-plans/security/snyk"
+        },
+        {
+          "label": "All skills",
+          "url": "https://www.skills.sh/"
+        },
+        {
+          "label": "Trending",
+          "url": "https://www.skills.sh/trending"
+        },
+        {
+          "label": "Hot",
+          "url": "https://www.skills.sh/hot"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Security audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "React",
+          "url": "https://www.skills.sh/topic/react"
+        },
+        {
+          "label": "Next.js",
+          "url": "https://www.skills.sh/topic/nextjs"
+        },
+        {
+          "label": "Design & UI",
+          "url": "https://www.skills.sh/topic/design"
+        },
+        {
+          "label": "Mobile",
+          "url": "https://www.skills.sh/topic/mobile"
+        },
+        {
+          "label": "Agent workflows",
+          "url": "https://www.skills.sh/topic/agent-workflows"
+        },
+        {
+          "label": "Databases",
+          "url": "https://www.skills.sh/topic/databases"
+        },
+        {
+          "label": "Testing",
+          "url": "https://www.skills.sh/topic/testing"
+        },
+        {
+          "label": "Marketing",
+          "url": "https://www.skills.sh/topic/marketing"
+        },
+        {
+          "label": "All topics \u2192",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Claude Code",
+          "url": "https://www.skills.sh/agent/claude-code"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://www.skills.sh/agent/cursor"
+        },
+        {
+          "label": "Codex",
+          "url": "https://www.skills.sh/agent/codex"
+        },
+        {
+          "label": "GitHub Copilot",
+          "url": "https://www.skills.sh/agent/github-copilot"
+        },
+        {
+          "label": "Windsurf",
+          "url": "https://www.skills.sh/agent/windsurf"
+        },
+        {
+          "label": "Gemini",
+          "url": "https://www.skills.sh/agent/gemini"
+        },
+        {
+          "label": "Cline",
+          "url": "https://www.skills.sh/agent/cline"
+        },
+        {
+          "label": "AMP",
+          "url": "https://www.skills.sh/agent/amp"
+        },
+        {
+          "label": "Antigravity",
+          "url": "https://www.skills.sh/agent/antigravity"
+        },
+        {
+          "label": "OpenClaw",
+          "url": "https://www.skills.sh/agent/clawdbot"
+        },
+        {
+          "label": "All agents \u2192",
+          "url": "https://www.skills.sh/agent"
+        },
+        {
+          "label": "Overview",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "CLI",
+          "url": "https://www.skills.sh/docs/cli"
+        },
+        {
+          "label": "Customize pages",
+          "url": "https://www.skills.sh/docs/customize"
+        },
+        {
+          "label": "API",
+          "url": "https://www.skills.sh/docs/api"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://www.skills.sh/docs/faq"
+        },
+        {
+          "label": "About",
+          "url": "https://www.skills.sh/about"
+        },
+        {
+          "label": "Contact",
+          "url": "https://www.skills.sh/contact"
+        },
+        {
+          "label": "Privacy",
+          "url": "https://www.skills.sh/privacy"
+        },
+        {
+          "label": "Terms",
+          "url": "https://www.skills.sh/terms"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vercel-labs/skills"
+        },
+        {
+          "label": "Vercel",
+          "url": "https://vercel.com"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vercel-labs/skills"
+        }
+      ],
+      "icons": [
+        "https://www.skills.sh/favicon.ico?favicon.3fpu2ql9ns1a0.ico"
+      ],
+      "ogImage": "https://www.skills.sh/obra/superpowers/writing-plans/opengraph-image?1a82f7707f2a479f",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://www.skills.sh/docs",
+      "finalUrl": "https://www.skills.sh/docs",
+      "status": 200,
+      "title": "Documentation | Skills",
+      "text": "Documentation | Skills\nSkills\nPacks\nTopics\nOfficial\nAudits\nDocs\nNavigate\nPacks\nTopics\nOfficial\nAudits\nDocs\nOverview\nCLI\nPacks\nAPI\nFAQ\nCustomize\nDocumentation\nLearn how to discover, install, and use skills with your AI agents.\nThe\nskills\nCLI that powers this leaderboard is open source at\ngithub.com/vercel-labs/skills\n.\nWhat are skills?\nSkills are reusable capabilities for AI agents. They provide procedural knowledge that helps agents accomplish specific tasks more effectively. Think of them as plugins or extensions that enhance what your AI agent can do.\nGetting started\nTo install a skill, use the\nskills\nCLI:\nnpx skills add vercel-labs/agent-skills\nThis will install the skill and make it available to your AI agent.\nBrowse skills\nVisit the\nhomepage\nto browse the skills leaderboard and discover new capabilities for your agents.\nHow skills are ranked\nThe skills leaderboard ranks skills based on anonymous telemetry data collected from the\nskills\nCLI. When users install skills, aggregated usage data helps surface the most popular and useful skills in the ecosystem.\nThis telemetry is completely anonymous and only tracks which skills are being installed\u2014no personal information or usage patterns are collected.\nSkill packs\nPacks let you bundle public and private skills into one shareable install command. Learn how to create and manage packs in the\npacks documentation\n.\nBadge\nAdd an install count badge to your README:\n[![skills.sh](https://skills.sh/b/owner/repo)](https://skills.sh/owner/repo)\nReplace\nowner/repo\nwith your GitHub source. For example:\n[![skills.sh](https://skills.sh/b/anthropics/skills)](https://skills.sh/anthropics/skills)\nHow are you securing skills?\nThere are routine security audits that assess skills and their contents for malicious content. To report security issues, please visit\nsecurity.vercel.com\n.\nWe do our best to maintain a safe ecosystem, but we cannot guarantee the quality or security of every skill listed on skills.sh. We encourage you to review skills before installing and use your own judgment.\nBrowse\nAll skills\nTrending\nHot\nOfficial\nPacks\nSecurity audits\nTopics\nReact\nNext.js\nDesign & UI\nMobile\nAgent workflows\nDatabases\nTesting\nMarketing\nAll topics \u2192\nAgents\nClaude Code\nCursor\nCodex\nGitHub Copilot\nWindsurf\nGemini\nCline\nAMP\nAntigravity\nOpenClaw\nAll agents \u2192\nDocs\nOverview\nCLI\nCustomize pages\nAPI\nFAQ\nProject\nAbout\nContact\nPrivacy\nTerms\nGitHub\nMade with care by\nVercel\n.\nSkills are open source on\nGitHub\n.",
+      "links": [
+        {
+          "label": "",
+          "url": "https://vercel.com"
+        },
+        {
+          "label": "Skills",
+          "url": "https://www.skills.sh/"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Topics",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "Docs",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Topics",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "Docs",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "Overview",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "CLI",
+          "url": "https://www.skills.sh/docs/cli"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/docs/packs"
+        },
+        {
+          "label": "API",
+          "url": "https://www.skills.sh/docs/api"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://www.skills.sh/docs/faq"
+        },
+        {
+          "label": "Customize",
+          "url": "https://www.skills.sh/docs/customize"
+        },
+        {
+          "label": "github.com/vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills"
+        },
+        {
+          "label": "homepage",
+          "url": "https://www.skills.sh/"
+        },
+        {
+          "label": "packs documentation",
+          "url": "https://www.skills.sh/docs/packs"
+        },
+        {
+          "label": "security.vercel.com",
+          "url": "https://security.vercel.com/"
+        },
+        {
+          "label": "All skills",
+          "url": "https://www.skills.sh/"
+        },
+        {
+          "label": "Trending",
+          "url": "https://www.skills.sh/trending"
+        },
+        {
+          "label": "Hot",
+          "url": "https://www.skills.sh/hot"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Security audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "React",
+          "url": "https://www.skills.sh/topic/react"
+        },
+        {
+          "label": "Next.js",
+          "url": "https://www.skills.sh/topic/nextjs"
+        },
+        {
+          "label": "Design & UI",
+          "url": "https://www.skills.sh/topic/design"
+        },
+        {
+          "label": "Mobile",
+          "url": "https://www.skills.sh/topic/mobile"
+        },
+        {
+          "label": "Agent workflows",
+          "url": "https://www.skills.sh/topic/agent-workflows"
+        },
+        {
+          "label": "Databases",
+          "url": "https://www.skills.sh/topic/databases"
+        },
+        {
+          "label": "Testing",
+          "url": "https://www.skills.sh/topic/testing"
+        },
+        {
+          "label": "Marketing",
+          "url": "https://www.skills.sh/topic/marketing"
+        },
+        {
+          "label": "All topics \u2192",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Claude Code",
+          "url": "https://www.skills.sh/agent/claude-code"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://www.skills.sh/agent/cursor"
+        },
+        {
+          "label": "Codex",
+          "url": "https://www.skills.sh/agent/codex"
+        },
+        {
+          "label": "GitHub Copilot",
+          "url": "https://www.skills.sh/agent/github-copilot"
+        },
+        {
+          "label": "Windsurf",
+          "url": "https://www.skills.sh/agent/windsurf"
+        },
+        {
+          "label": "Gemini",
+          "url": "https://www.skills.sh/agent/gemini"
+        },
+        {
+          "label": "Cline",
+          "url": "https://www.skills.sh/agent/cline"
+        },
+        {
+          "label": "AMP",
+          "url": "https://www.skills.sh/agent/amp"
+        },
+        {
+          "label": "Antigravity",
+          "url": "https://www.skills.sh/agent/antigravity"
+        },
+        {
+          "label": "OpenClaw",
+          "url": "https://www.skills.sh/agent/clawdbot"
+        },
+        {
+          "label": "All agents \u2192",
+          "url": "https://www.skills.sh/agent"
+        },
+        {
+          "label": "Overview",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "CLI",
+          "url": "https://www.skills.sh/docs/cli"
+        },
+        {
+          "label": "Customize pages",
+          "url": "https://www.skills.sh/docs/customize"
+        },
+        {
+          "label": "API",
+          "url": "https://www.skills.sh/docs/api"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://www.skills.sh/docs/faq"
+        },
+        {
+          "label": "About",
+          "url": "https://www.skills.sh/about"
+        },
+        {
+          "label": "Contact",
+          "url": "https://www.skills.sh/contact"
+        },
+        {
+          "label": "Privacy",
+          "url": "https://www.skills.sh/privacy"
+        },
+        {
+          "label": "Terms",
+          "url": "https://www.skills.sh/terms"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vercel-labs/skills"
+        },
+        {
+          "label": "Vercel",
+          "url": "https://vercel.com"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vercel-labs/skills"
+        }
+      ],
+      "icons": [
+        "https://www.skills.sh/favicon.ico?favicon.3fpu2ql9ns1a0.ico"
+      ],
+      "ogImage": "https://www.skills.sh/og.jpeg",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://www.skills.sh/docs/cli",
+      "finalUrl": "https://www.skills.sh/docs/cli",
+      "status": 200,
+      "title": "CLI | Skills Documentation",
+      "text": "CLI | Skills Documentation\nSkills\nPacks\nTopics\nOfficial\nAudits\nDocs\nNavigate\nPacks\nTopics\nOfficial\nAudits\nDocs\nOverview\nCLI\nPacks\nAPI\nFAQ\nCustomize\nCLI Reference\nThe\nskills\nCLI is the primary way to install and manage skills for your AI agents.\nInstallation\nThe CLI can be run directly with npx\u2014no installation required:\nnpx skills add <skill-name>\nBasic usage\nInstall a skill by specifying the owner and skill name:\nnpx skills add vercel-labs/agent-skills\nThis downloads the skill and configures it for use with your AI agent.\nExamples\nInstall the agent skills collection:\nnpx skills add vercel-labs/agent-skills\nInstall every skill in a pack:\nnpx skills add https://skills.sh/p/<pack-id>\nTelemetry\nBy default, the CLI collects anonymous telemetry data to help rank skills on the leaderboard. This data includes the skill name, skill files, and a timestamp\u2014no personal or device information is collected.\nTo opt out, set the\nDISABLE_TELEMETRY=1\nenvironment variable.\nBrowse\nAll skills\nTrending\nHot\nOfficial\nPacks\nSecurity audits\nTopics\nReact\nNext.js\nDesign & UI\nMobile\nAgent workflows\nDatabases\nTesting\nMarketing\nAll topics \u2192\nAgents\nClaude Code\nCursor\nCodex\nGitHub Copilot\nWindsurf\nGemini\nCline\nAMP\nAntigravity\nOpenClaw\nAll agents \u2192\nDocs\nOverview\nCLI\nCustomize pages\nAPI\nFAQ\nProject\nAbout\nContact\nPrivacy\nTerms\nGitHub\nMade with care by\nVercel\n.\nSkills are open source on\nGitHub\n.",
+      "links": [
+        {
+          "label": "",
+          "url": "https://vercel.com"
+        },
+        {
+          "label": "Skills",
+          "url": "https://www.skills.sh/"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Topics",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "Docs",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Topics",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "Docs",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "Overview",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "CLI",
+          "url": "https://www.skills.sh/docs/cli"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/docs/packs"
+        },
+        {
+          "label": "API",
+          "url": "https://www.skills.sh/docs/api"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://www.skills.sh/docs/faq"
+        },
+        {
+          "label": "Customize",
+          "url": "https://www.skills.sh/docs/customize"
+        },
+        {
+          "label": "All skills",
+          "url": "https://www.skills.sh/"
+        },
+        {
+          "label": "Trending",
+          "url": "https://www.skills.sh/trending"
+        },
+        {
+          "label": "Hot",
+          "url": "https://www.skills.sh/hot"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Security audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "React",
+          "url": "https://www.skills.sh/topic/react"
+        },
+        {
+          "label": "Next.js",
+          "url": "https://www.skills.sh/topic/nextjs"
+        },
+        {
+          "label": "Design & UI",
+          "url": "https://www.skills.sh/topic/design"
+        },
+        {
+          "label": "Mobile",
+          "url": "https://www.skills.sh/topic/mobile"
+        },
+        {
+          "label": "Agent workflows",
+          "url": "https://www.skills.sh/topic/agent-workflows"
+        },
+        {
+          "label": "Databases",
+          "url": "https://www.skills.sh/topic/databases"
+        },
+        {
+          "label": "Testing",
+          "url": "https://www.skills.sh/topic/testing"
+        },
+        {
+          "label": "Marketing",
+          "url": "https://www.skills.sh/topic/marketing"
+        },
+        {
+          "label": "All topics \u2192",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Claude Code",
+          "url": "https://www.skills.sh/agent/claude-code"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://www.skills.sh/agent/cursor"
+        },
+        {
+          "label": "Codex",
+          "url": "https://www.skills.sh/agent/codex"
+        },
+        {
+          "label": "GitHub Copilot",
+          "url": "https://www.skills.sh/agent/github-copilot"
+        },
+        {
+          "label": "Windsurf",
+          "url": "https://www.skills.sh/agent/windsurf"
+        },
+        {
+          "label": "Gemini",
+          "url": "https://www.skills.sh/agent/gemini"
+        },
+        {
+          "label": "Cline",
+          "url": "https://www.skills.sh/agent/cline"
+        },
+        {
+          "label": "AMP",
+          "url": "https://www.skills.sh/agent/amp"
+        },
+        {
+          "label": "Antigravity",
+          "url": "https://www.skills.sh/agent/antigravity"
+        },
+        {
+          "label": "OpenClaw",
+          "url": "https://www.skills.sh/agent/clawdbot"
+        },
+        {
+          "label": "All agents \u2192",
+          "url": "https://www.skills.sh/agent"
+        },
+        {
+          "label": "Overview",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "CLI",
+          "url": "https://www.skills.sh/docs/cli"
+        },
+        {
+          "label": "Customize pages",
+          "url": "https://www.skills.sh/docs/customize"
+        },
+        {
+          "label": "API",
+          "url": "https://www.skills.sh/docs/api"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://www.skills.sh/docs/faq"
+        },
+        {
+          "label": "About",
+          "url": "https://www.skills.sh/about"
+        },
+        {
+          "label": "Contact",
+          "url": "https://www.skills.sh/contact"
+        },
+        {
+          "label": "Privacy",
+          "url": "https://www.skills.sh/privacy"
+        },
+        {
+          "label": "Terms",
+          "url": "https://www.skills.sh/terms"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vercel-labs/skills"
+        },
+        {
+          "label": "Vercel",
+          "url": "https://vercel.com"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vercel-labs/skills"
+        }
+      ],
+      "icons": [
+        "https://www.skills.sh/favicon.ico?favicon.3fpu2ql9ns1a0.ico"
+      ],
+      "ogImage": "https://www.skills.sh/og.jpeg",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://www.skills.sh/docs/customize",
+      "finalUrl": "https://www.skills.sh/docs/customize",
+      "status": 200,
+      "title": "Customize repo pages | Skills Documentation",
+      "text": "Customize repo pages | Skills Documentation\nSkills\nPacks\nTopics\nOfficial\nAudits\nDocs\nNavigate\nPacks\nTopics\nOfficial\nAudits\nDocs\nOverview\nCLI\nPacks\nAPI\nFAQ\nCustomize\nCustomize repo pages\nIf you own a repository listed on skills.sh, add a\nskills.sh.json\nfile to control how its repository page appears. This is available to every public GitHub repository listed on skills.sh, with no approval or allowlist required.\nWhat this is for\nThis feature is for owners and maintainers of repositories that have pages on skills.sh. A repository page lists every skill we have seen from a GitHub repo. If your repo has many skills, the default installs-sorted list can be hard to scan. Use\nskills.sh.json\nto group related skills into sections like React, Vercel, Design, Security, or Data.\nThis file only changes the display on skills.sh. It does not change how the\nskills\nCLI installs skills and it does not change the contents of any\nSKILL.md\nfile.\nFile location\nCommit the file at the root of your GitHub repository on its default branch:\nskills.sh.json\nFor example, a repo might look like this:\nskills.sh.json\nskills/react-best-practices/SKILL.md\nskills/deploy-to-vercel/SKILL.md\nskills/web-design-guidelines/SKILL.md\nExample\nSee a live example in the\nvercel-labs/agent-skills repo\n.\n{\n  \"$schema\": \"https://skills.sh/schemas/skills.sh.schema.json\",\n  \"notGrouped\": \"bottom\",\n  \"groupings\": [\n    {\n      \"title\": \"React\",\n      \"description\": \"Skills for React and frontend engineering.\",\n      \"skills\": [\n        \"vercel-react-best-practices\",\n        \"vercel-composition-patterns\",\n        \"vercel-react-view-transitions\"\n      ]\n    },\n    {\n      \"title\": \"Vercel\",\n      \"description\": \"Skills for deploying and optimizing on Vercel.\",\n      \"skills\": [\n        \"deploy-to-vercel\",\n        \"vercel-cli-with-tokens\",\n        \"vercel-optimize\"\n      ]\n    }\n  ]\n}\nTop-level fields\nField\nType\nRequired\nDescription\n$schema\nstring\nNo\nJSON schema URL for editor autocomplete and validation. You can omit it if you do not use schema validation.\nnotGrouped\n\"top\" | \"bottom\"\nNo\nWhere to place skills that are not listed in any group. Defaults to \"bottom\".\ngroupings\narray\nYes\nThe sections to show on your repo page. Each grouping has a title and a list of skills.\nGrouping fields\nField\nType\nRequired\nDescription\ntitle\nstring\nYes\nThe section title shown on the repo page. Keep it short, usually one to three words.\ndescription\nstring\nNo\nA short sentence that explains what the group is for. This appears under the title.\nskills\nstring[]\nYes\nSkill names or slugs to include in this group. Use the skill slug from the skills.sh URL when possible.\nHow skill matching works\nThe safest value to put in\nskills\nis the skill slug from the skills.sh URL. For example, if the skill page is:\nhttps://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices\nUse this value in your config:\nvercel-react-best-practices\nMatching is case-insensitive. Spaces and underscores are treated like hyphens. If a skill appears in more than one group, the first group wins. If a skill name is listed but does not exist in the repo, it is ignored.\nUngrouped skills\nYou do not have to list every skill. Any skill that is not listed in a group is shown in an\nOther skills\nsection.\nSet\nnotGrouped\nto\nbottom\nif you want your curated groups first. Set it to\ntop\nif you want the ungrouped skills first.\nLimits and validation\nThe file must be valid JSON.\ngroupings\nmust be an array with at least one valid group.\nEach group must have a non-empty title and at least one skill.\nOnly the first 50 groups are used.\nOnly the first 500 skills in each group are used.\nInvalid groups are skipped.\nIf the file is missing or invalid, the repo page uses the default list.\nWhen changes appear\nskills.sh picks up\nskills.sh.json\nafter the repository is installed with the\nskills\nCLI with telemetry enabled. Each install checks the file on your default branch in the background. Visiting the repo page does not trigger a GitHub check.\nRepo pages are cached, so a valid change may not appear immediately. To update an existing stored config, install a skill from your repo with CLI telemetry enabled, then allow time for processing and the page cache to refresh.\nRemoving the file or making it invalid restores the default list after the next install is processed and the page cache refreshes.\nBrowse\nAll skills\nTrending\nHot\nOfficial\nPacks\nSecurity audits\nTopics\nReact\nNext.js\nDesign & UI\nMobile\nAgent workflows\nDatabases\nTesting\nMarketing\nAll topics \u2192\nAgents\nClaude Code\nCursor\nCodex\nGitHub Copilot\nWindsurf\nGemini\nCline\nAMP\nAntigravity\nOpenClaw\nAll agents \u2192\nDocs\nOverview\nCLI\nCustomize pages\nAPI\nFAQ\nProject\nAbout\nContact\nPrivacy\nTerms\nGitHub\nMade with care by\nVercel\n.\nSkills are open source on\nGitHub\n.",
+      "links": [
+        {
+          "label": "",
+          "url": "https://vercel.com"
+        },
+        {
+          "label": "Skills",
+          "url": "https://www.skills.sh/"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Topics",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "Docs",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Topics",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "Docs",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "Overview",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "CLI",
+          "url": "https://www.skills.sh/docs/cli"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/docs/packs"
+        },
+        {
+          "label": "API",
+          "url": "https://www.skills.sh/docs/api"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://www.skills.sh/docs/faq"
+        },
+        {
+          "label": "Customize",
+          "url": "https://www.skills.sh/docs/customize"
+        },
+        {
+          "label": "vercel-labs/agent-skills repo",
+          "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills.sh.json"
+        },
+        {
+          "label": "All skills",
+          "url": "https://www.skills.sh/"
+        },
+        {
+          "label": "Trending",
+          "url": "https://www.skills.sh/trending"
+        },
+        {
+          "label": "Hot",
+          "url": "https://www.skills.sh/hot"
+        },
+        {
+          "label": "Official",
+          "url": "https://www.skills.sh/official"
+        },
+        {
+          "label": "Packs",
+          "url": "https://www.skills.sh/packs"
+        },
+        {
+          "label": "Security audits",
+          "url": "https://www.skills.sh/audits"
+        },
+        {
+          "label": "React",
+          "url": "https://www.skills.sh/topic/react"
+        },
+        {
+          "label": "Next.js",
+          "url": "https://www.skills.sh/topic/nextjs"
+        },
+        {
+          "label": "Design & UI",
+          "url": "https://www.skills.sh/topic/design"
+        },
+        {
+          "label": "Mobile",
+          "url": "https://www.skills.sh/topic/mobile"
+        },
+        {
+          "label": "Agent workflows",
+          "url": "https://www.skills.sh/topic/agent-workflows"
+        },
+        {
+          "label": "Databases",
+          "url": "https://www.skills.sh/topic/databases"
+        },
+        {
+          "label": "Testing",
+          "url": "https://www.skills.sh/topic/testing"
+        },
+        {
+          "label": "Marketing",
+          "url": "https://www.skills.sh/topic/marketing"
+        },
+        {
+          "label": "All topics \u2192",
+          "url": "https://www.skills.sh/topic"
+        },
+        {
+          "label": "Claude Code",
+          "url": "https://www.skills.sh/agent/claude-code"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://www.skills.sh/agent/cursor"
+        },
+        {
+          "label": "Codex",
+          "url": "https://www.skills.sh/agent/codex"
+        },
+        {
+          "label": "GitHub Copilot",
+          "url": "https://www.skills.sh/agent/github-copilot"
+        },
+        {
+          "label": "Windsurf",
+          "url": "https://www.skills.sh/agent/windsurf"
+        },
+        {
+          "label": "Gemini",
+          "url": "https://www.skills.sh/agent/gemini"
+        },
+        {
+          "label": "Cline",
+          "url": "https://www.skills.sh/agent/cline"
+        },
+        {
+          "label": "AMP",
+          "url": "https://www.skills.sh/agent/amp"
+        },
+        {
+          "label": "Antigravity",
+          "url": "https://www.skills.sh/agent/antigravity"
+        },
+        {
+          "label": "OpenClaw",
+          "url": "https://www.skills.sh/agent/clawdbot"
+        },
+        {
+          "label": "All agents \u2192",
+          "url": "https://www.skills.sh/agent"
+        },
+        {
+          "label": "Overview",
+          "url": "https://www.skills.sh/docs"
+        },
+        {
+          "label": "CLI",
+          "url": "https://www.skills.sh/docs/cli"
+        },
+        {
+          "label": "Customize pages",
+          "url": "https://www.skills.sh/docs/customize"
+        },
+        {
+          "label": "API",
+          "url": "https://www.skills.sh/docs/api"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://www.skills.sh/docs/faq"
+        },
+        {
+          "label": "About",
+          "url": "https://www.skills.sh/about"
+        },
+        {
+          "label": "Contact",
+          "url": "https://www.skills.sh/contact"
+        },
+        {
+          "label": "Privacy",
+          "url": "https://www.skills.sh/privacy"
+        },
+        {
+          "label": "Terms",
+          "url": "https://www.skills.sh/terms"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vercel-labs/skills"
+        },
+        {
+          "label": "Vercel",
+          "url": "https://vercel.com"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vercel-labs/skills"
+        }
+      ],
+      "icons": [
+        "https://www.skills.sh/favicon.ico?favicon.3fpu2ql9ns1a0.ico"
+      ],
+      "ogImage": "https://www.skills.sh/og.jpeg",
+      "checkedAt": "2026-10-21"
+    }
+  ]
+}

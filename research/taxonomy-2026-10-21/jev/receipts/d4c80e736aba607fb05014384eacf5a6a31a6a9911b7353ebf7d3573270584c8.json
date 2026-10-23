@@ -1,0 +1,1 @@
+{"cache_hit":false,"endpoint":"https://openrouter.ai/api/alpha/decisions","metadata":{"purpose":"multi-label collection membership and section coverage","resource":"meta-ad-library"},"request_sha256":"d4c80e736aba607fb05014384eacf5a6a31a6a9911b7353ebf7d3573270584c8","requested_model":"typesafe/jev-1.14","started_at_unix":1792629229.634772,"status":"pending"}

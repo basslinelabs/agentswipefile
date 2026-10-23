@@ -1,0 +1,236 @@
+{
+  "slug": "inspo-mcp",
+  "discovery": {
+    "name": "Inspo MCP",
+    "url": "https://inspomcp.dev/",
+    "categories": "websites,context",
+    "description": "Archive of real production sites with desktop/mobile captures, reference components and a DESIGN.md per site.",
+    "pricing": "not visible",
+    "mcp_api_plugin": "documented: https://inspomcp.dev/mcp",
+    "x_source_url": "https://x.com/guillaume_rygn/status/2102402496777883744",
+    "fit_score": "5",
+    "url_status": "200 (https://inspomcp.dev/)"
+  },
+  "home": {
+    "url": "https://inspomcp.dev/",
+    "finalUrl": "https://inspomcp.dev/",
+    "status": 200,
+    "title": "Inspo - Real websites worth studying.",
+    "text": "Inspo - Real websites worth studying.\nInspo\n.\nArchive\nExamples\nMCP\nAbout\n912\n\u2318K\nReal websites as\ninspiration\nfor your agent.\nA curated archive of\n832\nproduction sites. Browse it yourself, or plug it straight into your coding agent.\n$\nnpx -y inspo-mcp install\nCopy\nBrowse the archive\nWorks with any MCP client -\nsee setup\n. Or press\n\u2318K\nto search\n2,320\nscreens.\nNorth\nMarquee Hero\nClockout\nMarquee Hero\nOvermind\n4 pages\nTracebit\n4 pages\nSanity\n4 pages\nShelby\nMarquee Hero\nSupaste\n3 pages\nAspen Search\nSplit Studio\nGlyphs\n4 pages\nWild\n2 pages\nDaybridge\n3 pages\nMCKP\n4 pages\nVercel\n5 pages\nLinear\n7 pages\nTokens Studio\n4 pages\nSynthesis\n4 pages\nAave\n4 pages\nAI Analytics Platform for Your Whole Team | Hex\nBento Grid\nBevel\n3 pages\nWorkos\nSplit Studio\nRaycast\n5 pages\nGhost\n6 pages\nNopan\n4 pages\nAlma\n4 pages\nBrowse all\n832\nsites\n\u2192\nFor coding agents\nYour agent doesn\u2019t have taste.\nLend it some.\nOne line turns this whole archive into an MCP server: ask for a vibe and your agent pulls real captures, reference components, and each site\u2019s DESIGN.md to build from.\n$\nnpx -y inspo-mcp install\nSee what it can do\n\u2192\nInspo\nA thousand websites\nworth studying.\nTypefaces\nFraunces\nInter Tight\nBuilt on\nNext.js\nTailwind\nPostgres\nTogether AI\n\u00a9\n2026\nAll sites credited to their authors.\nTakedowns\n-\nColophon\nMade by Youssef & Hassan",
+    "links": [
+      {
+        "label": "Inspo .",
+        "url": "https://inspomcp.dev/"
+      },
+      {
+        "label": "Archive",
+        "url": "https://inspomcp.dev/screens"
+      },
+      {
+        "label": "Examples",
+        "url": "https://inspomcp.dev/examples"
+      },
+      {
+        "label": "MCP",
+        "url": "https://inspomcp.dev/mcp"
+      },
+      {
+        "label": "About",
+        "url": "https://inspomcp.dev/about"
+      },
+      {
+        "label": "912",
+        "url": "https://github.com/Nutlope/inspo"
+      },
+      {
+        "label": "Browse the archive",
+        "url": "https://inspomcp.dev/screens"
+      },
+      {
+        "label": "see setup",
+        "url": "https://inspomcp.dev/mcp"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/screens/northmail-app"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/screens/goclockout-app"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/overmindlab-ai"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/tracebit-com"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/sanity-io"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/screens/shelby-xyz"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/supaste-com"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/screens/aspensearch-com"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/glyphsapp-com"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/craft-wild-as"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/daybridge-com"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/mckp-live"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/vercel-com"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/linear-app"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/tokens-studio"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/synthesis-partners"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/aave-com"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/screens/hex-tech"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/bevel-health"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/screens/workos-com"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/raycast-com"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/ghost-org"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/nopan-com"
+      },
+      {
+        "label": "",
+        "url": "https://inspomcp.dev/sites/alma-food"
+      },
+      {
+        "label": "Browse all 832 sites \u2192",
+        "url": "https://inspomcp.dev/screens"
+      },
+      {
+        "label": "See what it can do \u2192",
+        "url": "https://inspomcp.dev/mcp"
+      },
+      {
+        "label": "Takedowns",
+        "url": "https://inspomcp.dev/dmca"
+      },
+      {
+        "label": "Colophon",
+        "url": "https://inspomcp.dev/colophon"
+      }
+    ],
+    "icons": [
+      "https://inspomcp.dev/favicon.ico?favicon.1yegl41jum7qs.ico",
+      "https://inspomcp.dev/icon.svg?icon.3rc1pdbgnjjws.svg",
+      "https://inspomcp.dev/apple-icon.png?apple-icon.3g9p7_4a74vvx.png"
+    ],
+    "ogImage": "https://inspomcp.dev/opengraph-image.png?opengraph-image.0zquvc8g5wnia.png",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": [
+    {
+      "url": "https://inspomcp.dev/mcp",
+      "finalUrl": "https://inspomcp.dev/mcp",
+      "status": 200,
+      "title": "MCP - Inspo",
+      "text": "MCP - Inspo\nInspo\n.\nArchive\nExamples\nMCP\nAbout\n912\n\u2318K\nFor coding agents \u00b7 free, hosted, no auth\nYour agent doesn\u2019t have taste.\nLend it some.\nOne install gives your agent\n2,320\nreal screens\nacross\n832\ncurated sites\n,\n68\nreference components\n, and a DESIGN.md per site - palette roles, type ramp, spacing, already extracted.\nOne command\nAsk your agent\nClaude Code\nCursor\nCodex\nVS Code\nWindsurf\nZed\nEndpoint\nDetects Claude Code, Cursor, Codex, VS Code, Windsurf, Zed and Claude Desktop, then writes the config. Add --dry-run to see the plan first.\n$\nnpx -y inspo-mcp install\nCopy\nTry it before you install.\nThe same queries the MCP runs, right here in the browser.\nsearch_screens\nHits the same code as the MCP tool\nsearch_screens(\n)\nRun\nTry:\nwarm editorial photography studio\ndark developer tools landing page\nbento grid agency portfolio\nminimal type specimen\nPress Run, or pick an example above.\nName the macrostructure.\nInspo gives you the reference.\nBefore writing code, an agent picks one of 19 named shapes - Bento Grid, Specimen, Manifesto, Letter\u2026 - and gets four real production sites that embody it. Shape and reference, in one prompt.\n// Pick a shape, get exemplars\nfind_examples_for_macrostructure({ name: \"Bento Grid\" })\nSee Bento Grid examples in the archive\n\u2192\nUnder the hood: the\n15\ntools\nyour agent calls these for you - nothing to memorise\nAsk your agent for \u201ca calm banking hero\u201d and it picks the right call itself. The\n9\nmarked\nlite\nform the lean profile served to text-first clients; every list tool takes a\nmaxTokens\nceiling.\nStart here\nrecommend\n(brief, filters?)\nlite\nThe orchestrator. One call turns a plain-English brief into a macrostructure pick, five real exemplars, matching reference components, and a palette.\nSearch\nsearch_screens\n(query, filters?)\nlite\nPlain-language archive search: screenshots, palettes, fonts, components.\nfind_similar\n(slug)\nNearest design neighbours of a screen, by embedding.\nfind_by_color\n(hex)\nPerceptual OKLAB colour search near a brand colour.\nfind_examples_for_macrostructure\n(name)\nlite\nReal sites embodying one of the 19 named macrostructures.\nStudy\nget_screen\n(slug)\nlite\nOne screen's full record - every viewport, the fold-by-fold autopsy.\nget_design_system\n(slug)\nlite\nThe DESIGN.md: fonts, ranked palette, type ramp, spacing, radii.\ncompare\n(slugs[])\nSide-by-side breakdown of 2 to 4 sites, plus what they share.\nComponents\nfind_components\n(type)\nReal sites featuring a component type, with crops.\nfind_reference_components\n(type?, macro?)\nlite\nIndex of the canonical reference components, stamped by macrostructure.\nget_reference_jsx\n(type, id)\nlite\nFull source for one reference component, copy-pasteable.\nFlows and collections\nget_site_pages\n(siteSlug?)\nlite\nA site's captured pages as an ordered flow.\nlist_collections\n()\nEvery editor-curated issue, in publication order.\nget_collection\n(slug)\nOne issue - the blurb plus its ordered screens.\nMeta\nget_filters\n()\nlite\nEvery accepted filter and enum value, so the agent never guesses.\nOpen source, MIT, owned and operated by\nTogether\u00a0AI\n. Free for everyone. No tiers, no paywall.\nThe catalogue is read-only. The hosted endpoint is free and unauthenticated but abuse-resistant: the one path that fetches an outside URL is SSRF-guarded, and every request is rate-limited per IP.\nAbout + self-host\n\u2192\nInspo\nA thousand websites\nworth studying.\nTypefaces\nFraunces\nInter Tight\nBuilt on\nNext.js\nTailwind\nPostgres\nTogether AI\n\u00a9\n2026\nAll sites credited to their authors.\nTakedowns\n-\nColophon\nMade by Youssef & Hassan",
+      "links": [
+        {
+          "label": "Inspo .",
+          "url": "https://inspomcp.dev/"
+        },
+        {
+          "label": "Archive",
+          "url": "https://inspomcp.dev/screens"
+        },
+        {
+          "label": "Examples",
+          "url": "https://inspomcp.dev/examples"
+        },
+        {
+          "label": "MCP",
+          "url": "https://inspomcp.dev/mcp"
+        },
+        {
+          "label": "About",
+          "url": "https://inspomcp.dev/about"
+        },
+        {
+          "label": "912",
+          "url": "https://github.com/Nutlope/inspo"
+        },
+        {
+          "label": "See Bento Grid examples in the archive \u2192",
+          "url": "https://inspomcp.dev/screens?macro=bento-grid"
+        },
+        {
+          "label": "Together\u00a0AI",
+          "url": "https://www.together.ai"
+        },
+        {
+          "label": "About + self-host \u2192",
+          "url": "https://inspomcp.dev/about"
+        },
+        {
+          "label": "Takedowns",
+          "url": "https://inspomcp.dev/dmca"
+        },
+        {
+          "label": "Colophon",
+          "url": "https://inspomcp.dev/colophon"
+        }
+      ],
+      "icons": [
+        "https://inspomcp.dev/favicon.ico?favicon.1yegl41jum7qs.ico",
+        "https://inspomcp.dev/icon.svg?icon.3rc1pdbgnjjws.svg",
+        "https://inspomcp.dev/apple-icon.png?apple-icon.3g9p7_4a74vvx.png"
+      ],
+      "ogImage": "https://inspomcp.dev/opengraph-image.png?opengraph-image.0zquvc8g5wnia.png",
+      "checkedAt": "2026-10-21"
+    }
+  ]
+}

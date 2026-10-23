@@ -1,0 +1,2707 @@
+{
+  "tool": "comp-diff",
+  "version": 1,
+  "createdAt": "2026-10-21T18:31:32.541Z",
+  "label": "Studio Index with preserved source evidence",
+  "comp": ".impeccable/mocks/decision/studio-index.png",
+  "build": "research/studio-desktop-final.png",
+  "spec": ".impeccable/build/spec.json",
+  "compSize": "1536x1024",
+  "buildSize": "1536x1024",
+  "align": "top",
+  "overall": 0.6733,
+  "verdict": "drift",
+  "scores": {
+    "overall": 0.6733,
+    "structure": 0.4543,
+    "color": 0.9132,
+    "colorIntersection": 0.8497,
+    "paletteMatch": 0.9474,
+    "detail": 0.5741,
+    "detailRaw": 0.6158,
+    "detailAdded": 0.0833,
+    "bands": 0.95
+  },
+  "palette": {
+    "comp": [
+      {
+        "hex": "#f4f4f7",
+        "coverage": 0.8663
+      },
+      {
+        "hex": "#101316",
+        "coverage": 0.0709
+      },
+      {
+        "hex": "#181e30",
+        "coverage": 0.0202
+      },
+      {
+        "hex": "#c0cfe3",
+        "coverage": 0.0193
+      },
+      {
+        "hex": "#1d5af8",
+        "coverage": 0.0137
+      },
+      {
+        "hex": "#3c3f43",
+        "coverage": 0.0096
+      }
+    ],
+    "build": [
+      {
+        "hex": "#f4f4f7",
+        "coverage": 0.875
+      },
+      {
+        "hex": "#0f0e0f",
+        "coverage": 0.0833
+      },
+      {
+        "hex": "#b0b0b5",
+        "coverage": 0.016
+      },
+      {
+        "hex": "#7b7d81",
+        "coverage": 0.0099
+      },
+      {
+        "hex": "#2858f8",
+        "coverage": 0.0082
+      },
+      {
+        "hex": "#eedcc2",
+        "coverage": 0.0077
+      }
+    ]
+  },
+  "regions": [
+    {
+      "id": "category-rail",
+      "x": 0,
+      "y": 0,
+      "w": 0.1536,
+      "h": 1,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.8024,
+        "structure": 0.8406,
+        "color": 0.9655,
+        "colorIntersection": 0.9448,
+        "paletteMatch": 0.9766,
+        "detail": 0.5959,
+        "detailRaw": 0.6324,
+        "detailAdded": 0.0729,
+        "bands": 0.7857
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 21,
+          "y": 21,
+          "w": 192,
+          "h": 954
+        },
+        "build": {
+          "x": 22,
+          "y": 26,
+          "w": 189,
+          "h": 977
+        }
+      }
+    },
+    {
+      "id": "wordmark",
+      "x": 0.0397,
+      "y": 0.0273,
+      "w": 0.0951,
+      "h": 0.0205,
+      "kind": "text",
+      "score": {
+        "overall": 0.4989,
+        "structure": 0.4083,
+        "color": 0.6432,
+        "colorIntersection": 0.462,
+        "paletteMatch": 0.7407,
+        "detail": 0.4247,
+        "detailRaw": 0.4924,
+        "detailAdded": 0.1354,
+        "bands": 0.7029
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 2,
+          "y": 0,
+          "w": 140,
+          "h": 20
+        },
+        "build": {
+          "x": 0,
+          "y": 5,
+          "w": 107,
+          "h": 15
+        }
+      }
+    },
+    {
+      "id": "rail-tagline",
+      "x": 0.0143,
+      "y": 0.0664,
+      "w": 0.1172,
+      "h": 0.0371,
+      "kind": "text",
+      "score": {
+        "overall": 0.473,
+        "structure": 0.531,
+        "color": 0.7051,
+        "colorIntersection": 0.5316,
+        "paletteMatch": 0.7985,
+        "detail": 0.075,
+        "detailRaw": 0.1531,
+        "detailAdded": 0.1563,
+        "bands": 0.2
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 1,
+          "y": 1,
+          "w": 170,
+          "h": 37
+        },
+        "build": {
+          "x": 0,
+          "y": 13,
+          "w": 133,
+          "h": 25
+        }
+      }
+    },
+    {
+      "id": "rail-count",
+      "x": 0.0143,
+      "y": 0.1172,
+      "w": 0.1172,
+      "h": 0.0176,
+      "kind": "text",
+      "score": {
+        "overall": 0.5816,
+        "structure": 0.7492,
+        "color": 0.6682,
+        "colorIntersection": 0.5395,
+        "paletteMatch": 0.7375,
+        "detail": 0,
+        "detailRaw": 0.0029,
+        "detailAdded": 0.0938,
+        "bands": 0.4
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 1,
+          "y": 0,
+          "w": 140,
+          "h": 12
+        },
+        "build": {
+          "x": 1,
+          "y": 16,
+          "w": 59,
+          "h": 2
+        }
+      }
+    },
+    {
+      "id": "nav-0",
+      "x": 0.0078,
+      "y": 0.1611,
+      "w": 0.1374,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.5721,
+        "structure": 0.6745,
+        "color": 0.7673,
+        "colorIntersection": 0.6509,
+        "paletteMatch": 0.8299,
+        "detail": 0,
+        "detailRaw": 0.1261,
+        "detailAdded": 0.2604,
+        "bands": 0.32
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 11,
+          "y": 9,
+          "w": 190,
+          "h": 17
+        },
+        "build": {
+          "x": 12,
+          "y": 22,
+          "w": 187,
+          "h": 14
+        }
+      }
+    },
+    {
+      "id": "nav-1",
+      "x": 0.0078,
+      "y": 0.2051,
+      "w": 0.1374,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.6915,
+        "structure": 0.8299,
+        "color": 0.9087,
+        "colorIntersection": 0.8244,
+        "paletteMatch": 0.954,
+        "detail": 0,
+        "detailRaw": 0.0694,
+        "detailAdded": 0.1667,
+        "bands": 0.4
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 12,
+          "y": 8,
+          "w": 188,
+          "h": 19
+        },
+        "build": {
+          "x": 12,
+          "y": 23,
+          "w": 187,
+          "h": 13
+        }
+      }
+    },
+    {
+      "id": "nav-2",
+      "x": 0.0078,
+      "y": 0.249,
+      "w": 0.1374,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.6945,
+        "structure": 0.7963,
+        "color": 0.9606,
+        "colorIntersection": 0.9355,
+        "paletteMatch": 0.9741,
+        "detail": 0,
+        "detailRaw": 0.058,
+        "detailAdded": 0.1771,
+        "bands": 0.4
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 12,
+          "y": 9,
+          "w": 188,
+          "h": 17
+        },
+        "build": {
+          "x": 12,
+          "y": 23,
+          "w": 187,
+          "h": 13
+        }
+      }
+    },
+    {
+      "id": "nav-3",
+      "x": 0.0078,
+      "y": 0.293,
+      "w": 0.1374,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.6854,
+        "structure": 0.7774,
+        "color": 0.9529,
+        "colorIntersection": 0.9209,
+        "paletteMatch": 0.9702,
+        "detail": 0.0103,
+        "detailRaw": 0.0989,
+        "detailAdded": 0.1771,
+        "bands": 0.4
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 12,
+          "y": 10,
+          "w": 188,
+          "h": 15
+        },
+        "build": {
+          "x": 12,
+          "y": 24,
+          "w": 187,
+          "h": 12
+        }
+      }
+    },
+    {
+      "id": "nav-4",
+      "x": 0.0078,
+      "y": 0.3369,
+      "w": 0.1374,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.717,
+        "structure": 0.8258,
+        "color": 0.9593,
+        "colorIntersection": 0.924,
+        "paletteMatch": 0.9783,
+        "detail": 0.0479,
+        "detailRaw": 0.1208,
+        "detailAdded": 0.1458,
+        "bands": 0.4
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 12,
+          "y": 10,
+          "w": 188,
+          "h": 17
+        },
+        "build": {
+          "x": 12,
+          "y": 21,
+          "w": 187,
+          "h": 15
+        }
+      }
+    },
+    {
+      "id": "nav-5",
+      "x": 0.0078,
+      "y": 0.3809,
+      "w": 0.1374,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.694,
+        "structure": 0.7784,
+        "color": 0.9389,
+        "colorIntersection": 0.9036,
+        "paletteMatch": 0.9579,
+        "detail": 0.0754,
+        "detailRaw": 0.1691,
+        "detailAdded": 0.1875,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 12,
+          "y": 10,
+          "w": 188,
+          "h": 17
+        },
+        "build": {
+          "x": 12,
+          "y": 22,
+          "w": 187,
+          "h": 14
+        }
+      }
+    },
+    {
+      "id": "nav-6",
+      "x": 0.0078,
+      "y": 0.4248,
+      "w": 0.1374,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.7631,
+        "structure": 0.874,
+        "color": 0.961,
+        "colorIntersection": 0.9423,
+        "paletteMatch": 0.971,
+        "detail": 0.1675,
+        "detailRaw": 0.23,
+        "detailAdded": 0.125,
+        "bands": 1
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 14,
+          "y": 10,
+          "w": 186,
+          "h": 19
+        },
+        "build": {
+          "x": 14,
+          "y": 22,
+          "w": 185,
+          "h": 14
+        }
+      }
+    },
+    {
+      "id": "nav-7",
+      "x": 0.0078,
+      "y": 0.4688,
+      "w": 0.1374,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.7355,
+        "structure": 0.8676,
+        "color": 0.956,
+        "colorIntersection": 0.9303,
+        "paletteMatch": 0.9699,
+        "detail": 0.0522,
+        "detailRaw": 0.1303,
+        "detailAdded": 0.1563,
+        "bands": 0.4
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 12,
+          "y": 12,
+          "w": 187,
+          "h": 16
+        },
+        "build": {
+          "x": 12,
+          "y": 23,
+          "w": 187,
+          "h": 13
+        }
+      }
+    },
+    {
+      "id": "nav-8",
+      "x": 0.0078,
+      "y": 0.5127,
+      "w": 0.1374,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.7127,
+        "structure": 0.821,
+        "color": 0.9239,
+        "colorIntersection": 0.8664,
+        "paletteMatch": 0.9548,
+        "detail": 0.0992,
+        "detailRaw": 0.193,
+        "detailAdded": 0.1875,
+        "bands": 0.2833
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 12,
+          "y": 13,
+          "w": 187,
+          "h": 17
+        },
+        "build": {
+          "x": 12,
+          "y": 22,
+          "w": 187,
+          "h": 14
+        }
+      }
+    },
+    {
+      "id": "nav-9",
+      "x": 0.0078,
+      "y": 0.5566,
+      "w": 0.1374,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.7342,
+        "structure": 0.8409,
+        "color": 0.9261,
+        "colorIntersection": 0.8826,
+        "paletteMatch": 0.9496,
+        "detail": 0.1583,
+        "detailRaw": 0.2416,
+        "detailAdded": 0.1667,
+        "bands": 0.5
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 12,
+          "y": 13,
+          "w": 188,
+          "h": 18
+        },
+        "build": {
+          "x": 12,
+          "y": 23,
+          "w": 187,
+          "h": 13
+        }
+      }
+    },
+    {
+      "id": "nav-10",
+      "x": 0.0078,
+      "y": 0.6006,
+      "w": 0.1374,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.7459,
+        "structure": 0.8465,
+        "color": 0.9249,
+        "colorIntersection": 0.8905,
+        "paletteMatch": 0.9435,
+        "detail": 0.2065,
+        "detailRaw": 0.2794,
+        "detailAdded": 0.1458,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 12,
+          "y": 15,
+          "w": 188,
+          "h": 17
+        },
+        "build": {
+          "x": 12,
+          "y": 23,
+          "w": 187,
+          "h": 13
+        }
+      }
+    },
+    {
+      "id": "rail-saved",
+      "x": 0.0078,
+      "y": 0.6885,
+      "w": 0.1374,
+      "h": 0.0371,
+      "kind": "control",
+      "score": {
+        "overall": 0.776,
+        "structure": 0.8661,
+        "color": 0.9571,
+        "colorIntersection": 0.925,
+        "paletteMatch": 0.9744,
+        "detail": 0.2562,
+        "detailRaw": 0.3187,
+        "detailAdded": 0.125,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 14,
+          "y": 5,
+          "w": 72,
+          "h": 19
+        },
+        "build": {
+          "x": 14,
+          "y": 1,
+          "w": 179,
+          "h": 14
+        }
+      }
+    },
+    {
+      "id": "rail-skill",
+      "x": 0.0143,
+      "y": 0.9219,
+      "w": 0.125,
+      "h": 0.0352,
+      "kind": "control",
+      "score": {
+        "overall": 0.5686,
+        "structure": 0.6126,
+        "color": 0.837,
+        "colorIntersection": 0.7807,
+        "paletteMatch": 0.8674,
+        "detail": 0,
+        "detailRaw": 0.089,
+        "detailAdded": 0.4063,
+        "bands": 0
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 5,
+          "y": 9,
+          "w": 178,
+          "h": 22
+        },
+        "build": {
+          "x": 0,
+          "y": 5,
+          "w": 159,
+          "h": 31
+        }
+      }
+    },
+    {
+      "id": "search",
+      "x": 0.1706,
+      "y": 0.0146,
+      "w": 0.3757,
+      "h": 0.043,
+      "kind": "control",
+      "score": {
+        "overall": 0.7669,
+        "structure": 0.9161,
+        "color": 0.9378,
+        "colorIntersection": 0.9063,
+        "paletteMatch": 0.9548,
+        "detail": 0.132,
+        "detailRaw": 0.2779,
+        "detailAdded": 0.2917,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 16,
+          "y": 13,
+          "w": 541,
+          "h": 18
+        },
+        "build": {
+          "x": 16,
+          "y": 15,
+          "w": 526,
+          "h": 15
+        }
+      }
+    },
+    {
+      "id": "access-filter",
+      "x": 0.5599,
+      "y": 0.0146,
+      "w": 0.0924,
+      "h": 0.043,
+      "kind": "control",
+      "score": {
+        "overall": 0.6967,
+        "structure": 0.7265,
+        "color": 0.9276,
+        "colorIntersection": 0.8905,
+        "paletteMatch": 0.9475,
+        "detail": 0.2255,
+        "detailRaw": 0.3088,
+        "detailAdded": 0.1667,
+        "bands": 0.4571
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 18,
+          "y": 16,
+          "w": 107,
+          "h": 12
+        },
+        "build": {
+          "x": 0,
+          "y": 17,
+          "w": 118,
+          "h": 9
+        }
+      }
+    },
+    {
+      "id": "sort",
+      "x": 0.6628,
+      "y": 0.0146,
+      "w": 0.0924,
+      "h": 0.043,
+      "kind": "control",
+      "score": {
+        "overall": 0.6984,
+        "structure": 0.7067,
+        "color": 0.9267,
+        "colorIntersection": 0.8912,
+        "paletteMatch": 0.9458,
+        "detail": 0.2804,
+        "detailRaw": 0.3741,
+        "detailAdded": 0.1875,
+        "bands": 0.3714
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 15,
+          "y": 14,
+          "w": 109,
+          "h": 17
+        },
+        "build": {
+          "x": 0,
+          "y": 14,
+          "w": 118,
+          "h": 15
+        }
+      }
+    },
+    {
+      "id": "collection-title",
+      "x": 0.1719,
+      "y": 0.0879,
+      "w": 0.2279,
+      "h": 0.0371,
+      "kind": "text",
+      "score": {
+        "overall": 0.6025,
+        "structure": 0.5031,
+        "color": 0.8688,
+        "colorIntersection": 0.7768,
+        "paletteMatch": 0.9183,
+        "detail": 0.5392,
+        "detailRaw": 0.5653,
+        "detailAdded": 0.0521,
+        "bands": 0.5286
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 2,
+          "y": 2,
+          "w": 244,
+          "h": 29
+        },
+        "build": {
+          "x": 0,
+          "y": 3,
+          "w": 205,
+          "h": 25
+        }
+      }
+    },
+    {
+      "id": "result-count",
+      "x": 0.1719,
+      "y": 0.1328,
+      "w": 0.1953,
+      "h": 0.0195,
+      "kind": "text",
+      "score": {
+        "overall": 0.7364,
+        "structure": 0.862,
+        "color": 0.9415,
+        "colorIntersection": 0.906,
+        "paletteMatch": 0.9606,
+        "detail": 0.4672,
+        "detailRaw": 0.5192,
+        "detailAdded": 0.1042,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 2,
+          "y": 0,
+          "w": 147,
+          "h": 12
+        },
+        "build": {
+          "x": 0,
+          "y": 4,
+          "w": 128,
+          "h": 12
+        }
+      }
+    },
+    {
+      "id": "preview-bassline",
+      "x": 0.1706,
+      "y": 0.168,
+      "w": 0.1901,
+      "h": 0.1934,
+      "kind": "image",
+      "score": {
+        "overall": 0.2877,
+        "structure": 0.0849,
+        "color": 0.1418,
+        "colorIntersection": 0.166,
+        "paletteMatch": 0.1287,
+        "detail": 0.3843,
+        "detailRaw": 0.5249,
+        "detailAdded": 0.2813,
+        "bands": 0.92
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 292,
+          "h": 198
+        },
+        "build": {
+          "x": 2,
+          "y": 10,
+          "w": 280,
+          "h": 187
+        }
+      }
+    },
+    {
+      "id": "card-title-bassline",
+      "x": 0.1758,
+      "y": 0.3711,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.7114,
+        "structure": 0.84,
+        "color": 0.9599,
+        "colorIntersection": 0.9414,
+        "paletteMatch": 0.9698,
+        "detail": 0.3425,
+        "detailRaw": 0.4415,
+        "detailAdded": 0.1979,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 9,
+          "y": 4,
+          "w": 257,
+          "h": 15
+        },
+        "build": {
+          "x": 9,
+          "y": 9,
+          "w": 241,
+          "h": 14
+        }
+      }
+    },
+    {
+      "id": "card-kind-bassline",
+      "x": 0.1758,
+      "y": 0.3955,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.7172,
+        "structure": 0.8537,
+        "color": 0.9522,
+        "colorIntersection": 0.9179,
+        "paletteMatch": 0.9706,
+        "detail": 0.0155,
+        "detailRaw": 0.1301,
+        "detailAdded": 0.2292,
+        "bands": 0.5
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 9,
+          "y": 2,
+          "w": 105,
+          "h": 11
+        },
+        "build": {
+          "x": 9,
+          "y": 11,
+          "w": 115,
+          "h": 9
+        }
+      }
+    },
+    {
+      "id": "card-access-bassline",
+      "x": 0.1758,
+      "y": 0.417,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "control",
+      "score": {
+        "overall": 0.7308,
+        "structure": 0.9191,
+        "color": 0.9063,
+        "colorIntersection": 0.8571,
+        "paletteMatch": 0.9327,
+        "detail": 0,
+        "detailRaw": 0.0574,
+        "detailAdded": 0.1875,
+        "bands": 1
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 19,
+          "y": 7,
+          "w": 39,
+          "h": 9
+        },
+        "build": {
+          "x": 15,
+          "y": 22,
+          "w": 235,
+          "h": 4
+        }
+      }
+    },
+    {
+      "id": "preview-posts-design",
+      "x": 0.3698,
+      "y": 0.168,
+      "w": 0.1901,
+      "h": 0.1934,
+      "kind": "image",
+      "score": {
+        "overall": 0.3335,
+        "structure": 0.2998,
+        "color": 0.6704,
+        "colorIntersection": 0.5228,
+        "paletteMatch": 0.7499,
+        "detail": 0.164,
+        "detailRaw": 0.3359,
+        "detailAdded": 0.3438,
+        "bands": 0.85
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 13,
+          "y": 13,
+          "w": 268,
+          "h": 182
+        },
+        "build": {
+          "x": 0,
+          "y": 14,
+          "w": 292,
+          "h": 183
+        }
+      }
+    },
+    {
+      "id": "card-title-posts-design",
+      "x": 0.375,
+      "y": 0.3711,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.7226,
+        "structure": 0.8326,
+        "color": 0.9382,
+        "colorIntersection": 0.9271,
+        "paletteMatch": 0.9442,
+        "detail": 0.2915,
+        "detailRaw": 0.3905,
+        "detailAdded": 0.1979,
+        "bands": 0.28
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 10,
+          "y": 4,
+          "w": 253,
+          "h": 17
+        },
+        "build": {
+          "x": 1,
+          "y": 9,
+          "w": 240,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "card-kind-posts-design",
+      "x": 0.375,
+      "y": 0.3955,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.6697,
+        "structure": 0.8555,
+        "color": 0.9558,
+        "colorIntersection": 0.9237,
+        "paletteMatch": 0.9731,
+        "detail": 0.02,
+        "detailRaw": 0.1345,
+        "detailAdded": 0.2292,
+        "bands": 0
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 10,
+          "y": 2,
+          "w": 109,
+          "h": 11
+        },
+        "build": {
+          "x": 1,
+          "y": 11,
+          "w": 108,
+          "h": 12
+        }
+      }
+    },
+    {
+      "id": "card-access-posts-design",
+      "x": 0.375,
+      "y": 0.417,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "control",
+      "score": {
+        "overall": 0.7567,
+        "structure": 0.943,
+        "color": 0.9495,
+        "colorIntersection": 0.9173,
+        "paletteMatch": 0.9668,
+        "detail": 0,
+        "detailRaw": 0.0697,
+        "detailAdded": 0.2188,
+        "bands": 1
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 20,
+          "y": 7,
+          "w": 25,
+          "h": 9
+        },
+        "build": {
+          "x": 7,
+          "y": 0,
+          "w": 235,
+          "h": 26
+        }
+      }
+    },
+    {
+      "id": "preview-foreplay",
+      "x": 0.569,
+      "y": 0.168,
+      "w": 0.1901,
+      "h": 0.1934,
+      "kind": "image",
+      "score": {
+        "overall": 0.3666,
+        "structure": 0.1833,
+        "color": 0.4939,
+        "colorIntersection": 0.1727,
+        "paletteMatch": 0.6668,
+        "detail": 0.3548,
+        "detailRaw": 0.4278,
+        "detailAdded": 0.1458,
+        "bands": 0.8905
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 292,
+          "h": 198
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 292,
+          "h": 198
+        }
+      }
+    },
+    {
+      "id": "card-title-foreplay",
+      "x": 0.5742,
+      "y": 0.3711,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.6726,
+        "structure": 0.7958,
+        "color": 0.9702,
+        "colorIntersection": 0.9478,
+        "paletteMatch": 0.9823,
+        "detail": 0.2146,
+        "detailRaw": 0.3084,
+        "detailAdded": 0.1875,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 6,
+          "y": 4,
+          "w": 255,
+          "h": 17
+        },
+        "build": {
+          "x": 0,
+          "y": 9,
+          "w": 234,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "card-kind-foreplay",
+      "x": 0.5742,
+      "y": 0.3955,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.7431,
+        "structure": 0.8922,
+        "color": 0.9664,
+        "colorIntersection": 0.938,
+        "paletteMatch": 0.9816,
+        "detail": 0.0362,
+        "detailRaw": 0.1404,
+        "detailAdded": 0.2083,
+        "bands": 0.5
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 6,
+          "y": 2,
+          "w": 76,
+          "h": 11
+        },
+        "build": {
+          "x": 0,
+          "y": 11,
+          "w": 107,
+          "h": 12
+        }
+      }
+    },
+    {
+      "id": "card-access-foreplay",
+      "x": 0.5742,
+      "y": 0.417,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "control",
+      "score": {
+        "overall": 0.7111,
+        "structure": 0.9027,
+        "color": 0.8709,
+        "colorIntersection": 0.787,
+        "paletteMatch": 0.9161,
+        "detail": 0,
+        "detailRaw": 0.0606,
+        "detailAdded": 0.2396,
+        "bands": 0.6
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 16,
+          "y": 7,
+          "w": 74,
+          "h": 9
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 233,
+          "h": 26
+        }
+      }
+    },
+    {
+      "id": "preview-really-good-emails",
+      "x": 0.1706,
+      "y": 0.4668,
+      "w": 0.1901,
+      "h": 0.1934,
+      "kind": "image",
+      "score": {
+        "overall": 0.4188,
+        "structure": 0.4915,
+        "color": 0.7602,
+        "colorIntersection": 0.5605,
+        "paletteMatch": 0.8678,
+        "detail": 0.2037,
+        "detailRaw": 0.3496,
+        "detailAdded": 0.2917,
+        "bands": 0.841
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 17,
+          "y": 14,
+          "w": 261,
+          "h": 181
+        },
+        "build": {
+          "x": 2,
+          "y": 25,
+          "w": 280,
+          "h": 173
+        }
+      }
+    },
+    {
+      "id": "card-title-really-good-emails",
+      "x": 0.1758,
+      "y": 0.668,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.6165,
+        "structure": 0.7215,
+        "color": 0.8492,
+        "colorIntersection": 0.8278,
+        "paletteMatch": 0.8608,
+        "detail": 0.1208,
+        "detailRaw": 0.1729,
+        "detailAdded": 0.1042,
+        "bands": 0.2533
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 9,
+          "y": 0,
+          "w": 257,
+          "h": 26
+        },
+        "build": {
+          "x": 9,
+          "y": 0,
+          "w": 256,
+          "h": 26
+        }
+      }
+    },
+    {
+      "id": "card-kind-really-good-emails",
+      "x": 0.1758,
+      "y": 0.6914,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.6888,
+        "structure": 0.7335,
+        "color": 0.9268,
+        "colorIntersection": 0.8743,
+        "paletteMatch": 0.9551,
+        "detail": 0.3357,
+        "detailRaw": 0.5389,
+        "detailAdded": 0.4063,
+        "bands": 0.4
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 9,
+          "y": 0,
+          "w": 105,
+          "h": 13
+        },
+        "build": {
+          "x": 9,
+          "y": 1,
+          "w": 241,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "card-access-really-good-emails",
+      "x": 0.1758,
+      "y": 0.7109,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "control",
+      "score": {
+        "overall": 0.8168,
+        "structure": 0.8755,
+        "color": 0.9165,
+        "colorIntersection": 0.8341,
+        "paletteMatch": 0.9609,
+        "detail": 0.5102,
+        "detailRaw": 0.63,
+        "detailAdded": 0.2396,
+        "bands": 0.6
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 20,
+          "y": 8,
+          "w": 44,
+          "h": 9
+        },
+        "build": {
+          "x": 9,
+          "y": 8,
+          "w": 126,
+          "h": 12
+        }
+      }
+    },
+    {
+      "id": "preview-mobbin",
+      "x": 0.3698,
+      "y": 0.4668,
+      "w": 0.1901,
+      "h": 0.1934,
+      "kind": "image",
+      "score": {
+        "overall": 0.3103,
+        "structure": 0.3244,
+        "color": 0.6389,
+        "colorIntersection": 0.4175,
+        "paletteMatch": 0.7581,
+        "detail": 0.1412,
+        "detailRaw": 0.2349,
+        "detailAdded": 0.1875,
+        "bands": 0.6175
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 292,
+          "h": 198
+        },
+        "build": {
+          "x": 0,
+          "y": 22,
+          "w": 292,
+          "h": 176
+        }
+      }
+    },
+    {
+      "id": "card-title-mobbin",
+      "x": 0.375,
+      "y": 0.668,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.7001,
+        "structure": 0.8605,
+        "color": 0.9194,
+        "colorIntersection": 0.9179,
+        "paletteMatch": 0.9202,
+        "detail": 0,
+        "detailRaw": 0.042,
+        "detailAdded": 0.1667,
+        "bands": 0.4
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 11,
+          "y": 0,
+          "w": 252,
+          "h": 26
+        },
+        "build": {
+          "x": 1,
+          "y": 0,
+          "w": 267,
+          "h": 26
+        }
+      }
+    },
+    {
+      "id": "card-kind-mobbin",
+      "x": 0.375,
+      "y": 0.6914,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.6383,
+        "structure": 0.7817,
+        "color": 0.933,
+        "colorIntersection": 0.8978,
+        "paletteMatch": 0.9519,
+        "detail": 0.095,
+        "detailRaw": 0.2409,
+        "detailAdded": 0.2917,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 10,
+          "y": 0,
+          "w": 129,
+          "h": 13
+        },
+        "build": {
+          "x": 1,
+          "y": 0,
+          "w": 267,
+          "h": 26
+        }
+      }
+    },
+    {
+      "id": "card-access-mobbin",
+      "x": 0.375,
+      "y": 0.7109,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "control",
+      "score": {
+        "overall": 0.804,
+        "structure": 0.9065,
+        "color": 0.9177,
+        "colorIntersection": 0.8657,
+        "paletteMatch": 0.9457,
+        "detail": 0.3743,
+        "detailRaw": 0.4941,
+        "detailAdded": 0.2396,
+        "bands": 0.6
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 21,
+          "y": 8,
+          "w": 24,
+          "h": 9
+        },
+        "build": {
+          "x": 1,
+          "y": 0,
+          "w": 267,
+          "h": 26
+        }
+      }
+    },
+    {
+      "id": "preview-email-love",
+      "x": 0.569,
+      "y": 0.4668,
+      "w": 0.1901,
+      "h": 0.1934,
+      "kind": "image",
+      "score": {
+        "overall": 0.2981,
+        "structure": 0.1843,
+        "color": 0.6464,
+        "colorIntersection": 0.2518,
+        "paletteMatch": 0.859,
+        "detail": 0.1659,
+        "detailRaw": 0.3742,
+        "detailAdded": 0.4167,
+        "bands": 0.795
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 12,
+          "y": 15,
+          "w": 260,
+          "h": 180
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 292,
+          "h": 198
+        }
+      }
+    },
+    {
+      "id": "card-title-email-love",
+      "x": 0.5742,
+      "y": 0.668,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.6394,
+        "structure": 0.6918,
+        "color": 0.9045,
+        "colorIntersection": 0.7991,
+        "paletteMatch": 0.9613,
+        "detail": 0.1561,
+        "detailRaw": 0.2394,
+        "detailAdded": 0.1667,
+        "bands": 0.44
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 6,
+          "y": 0,
+          "w": 255,
+          "h": 26
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 258,
+          "h": 26
+        }
+      }
+    },
+    {
+      "id": "card-kind-email-love",
+      "x": 0.5742,
+      "y": 0.6914,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.665,
+        "structure": 0.816,
+        "color": 0.9116,
+        "colorIntersection": 0.853,
+        "paletteMatch": 0.9432,
+        "detail": 0.1939,
+        "detailRaw": 0.3189,
+        "detailAdded": 0.25,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 6,
+          "y": 0,
+          "w": 103,
+          "h": 13
+        },
+        "build": {
+          "x": 0,
+          "y": 1,
+          "w": 234,
+          "h": 14
+        }
+      }
+    },
+    {
+      "id": "card-access-email-love",
+      "x": 0.5742,
+      "y": 0.7109,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "control",
+      "score": {
+        "overall": 0.6432,
+        "structure": 0.7664,
+        "color": 0.7713,
+        "colorIntersection": 0.5769,
+        "paletteMatch": 0.876,
+        "detail": 0.1415,
+        "detailRaw": 0.2196,
+        "detailAdded": 0.1563,
+        "bands": 0.4
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 16,
+          "y": 7,
+          "w": 168,
+          "h": 12
+        },
+        "build": {
+          "x": 0,
+          "y": 8,
+          "w": 109,
+          "h": 12
+        }
+      }
+    },
+    {
+      "id": "preview-refero",
+      "x": 0.1706,
+      "y": 0.7598,
+      "w": 0.1901,
+      "h": 0.1445,
+      "kind": "image",
+      "score": {
+        "overall": 0.3567,
+        "structure": 0.5079,
+        "color": 0.8099,
+        "colorIntersection": 0.6623,
+        "paletteMatch": 0.8894,
+        "detail": 0.0755,
+        "detailRaw": 0.1223,
+        "detailAdded": 0.0938,
+        "bands": 0.6
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 17,
+          "y": 12,
+          "w": 268,
+          "h": 133
+        },
+        "build": {
+          "x": 2,
+          "y": 49,
+          "w": 225,
+          "h": 89
+        }
+      }
+    },
+    {
+      "id": "card-title-refero",
+      "x": 0.1758,
+      "y": 0.9102,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.6034,
+        "structure": 0.7588,
+        "color": 0.8959,
+        "colorIntersection": 0.8456,
+        "paletteMatch": 0.923,
+        "detail": 0,
+        "detailRaw": 0.0845,
+        "detailAdded": 0.3333,
+        "bands": 0
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 8,
+          "y": 1,
+          "w": 258,
+          "h": 25
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 208,
+          "h": 26
+        }
+      }
+    },
+    {
+      "id": "preview-deck-gallery",
+      "x": 0.3698,
+      "y": 0.7598,
+      "w": 0.1901,
+      "h": 0.1445,
+      "kind": "image",
+      "score": {
+        "overall": 0.3748,
+        "structure": 0.3681,
+        "color": 0.8184,
+        "colorIntersection": 0.717,
+        "paletteMatch": 0.8731,
+        "detail": 0.1706,
+        "detailRaw": 0.2904,
+        "detailAdded": 0.2396,
+        "bands": 0.6762
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 18,
+          "y": 14,
+          "w": 259,
+          "h": 132
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 292,
+          "h": 144
+        }
+      }
+    },
+    {
+      "id": "card-title-deck-gallery",
+      "x": 0.375,
+      "y": 0.9102,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.2944,
+        "structure": 0.245,
+        "color": 0.606,
+        "colorIntersection": 0.1022,
+        "paletteMatch": 0.8773,
+        "detail": 0.1359,
+        "detailRaw": 0.438,
+        "detailAdded": 0.6042,
+        "bands": 0
+      },
+      "verdict": "contradicted",
+      "inkBox": {
+        "comp": {
+          "x": 11,
+          "y": 2,
+          "w": 252,
+          "h": 24
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 268,
+          "h": 26
+        }
+      }
+    },
+    {
+      "id": "preview-getdesign-ai",
+      "x": 0.569,
+      "y": 0.7598,
+      "w": 0.1901,
+      "h": 0.1445,
+      "kind": "image",
+      "score": {
+        "overall": 0.2955,
+        "structure": 0.2263,
+        "color": 0.7335,
+        "colorIntersection": 0.4392,
+        "paletteMatch": 0.892,
+        "detail": 0.1168,
+        "detailRaw": 0.2209,
+        "detailAdded": 0.2083,
+        "bands": 0.6773
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 13,
+          "y": 14,
+          "w": 273,
+          "h": 132
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 292,
+          "h": 148
+        }
+      }
+    },
+    {
+      "id": "card-title-getdesign-ai",
+      "x": 0.5742,
+      "y": 0.9102,
+      "w": 0.1745,
+      "h": 0.0254,
+      "kind": "text",
+      "score": {
+        "overall": 0.4743,
+        "structure": 0.567,
+        "color": 0.7631,
+        "colorIntersection": 0.4455,
+        "paletteMatch": 0.9342,
+        "detail": 0,
+        "detailRaw": 0.2775,
+        "detailAdded": 0.7396,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 6,
+          "y": 2,
+          "w": 255,
+          "h": 24
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 258,
+          "h": 26
+        }
+      }
+    },
+    {
+      "id": "inspector-title",
+      "x": 0.819,
+      "y": 0.0273,
+      "w": 0.1432,
+      "h": 0.0293,
+      "kind": "text",
+      "score": {
+        "overall": 0.676,
+        "structure": 0.7672,
+        "color": 0.9343,
+        "colorIntersection": 0.8933,
+        "paletteMatch": 0.9564,
+        "detail": 0.3923,
+        "detailRaw": 0.434,
+        "detailAdded": 0.0833,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 2,
+          "y": 7,
+          "w": 78,
+          "h": 18
+        },
+        "build": {
+          "x": 0,
+          "y": 1,
+          "w": 60,
+          "h": 19
+        }
+      }
+    },
+    {
+      "id": "inspector-preview",
+      "x": 0.7813,
+      "y": 0.0781,
+      "w": 0.207,
+      "h": 0.2617,
+      "kind": "image",
+      "score": {
+        "overall": 0.3051,
+        "structure": 0.3633,
+        "color": 0.6146,
+        "colorIntersection": 0.3525,
+        "paletteMatch": 0.7558,
+        "detail": 0.1327,
+        "detailRaw": 0.2108,
+        "detailAdded": 0.1563,
+        "bands": 0.5
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 14,
+          "y": 21,
+          "w": 283,
+          "h": 230
+        },
+        "build": {
+          "x": 0,
+          "y": 10,
+          "w": 292,
+          "h": 237
+        }
+      }
+    },
+    {
+      "id": "inspector-kind",
+      "x": 0.7832,
+      "y": 0.3564,
+      "w": 0.2018,
+      "h": 0.0234,
+      "kind": "text",
+      "score": {
+        "overall": 0.6419,
+        "structure": 0.6757,
+        "color": 0.9354,
+        "colorIntersection": 0.8952,
+        "paletteMatch": 0.9571,
+        "detail": 0.344,
+        "detailRaw": 0.3908,
+        "detailAdded": 0.0938,
+        "bands": 0.1857
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 1,
+          "y": 3,
+          "w": 169,
+          "h": 17
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 125,
+          "h": 17
+        }
+      }
+    },
+    {
+      "id": "inspector-purpose",
+      "x": 0.7832,
+      "y": 0.3916,
+      "w": 0.2018,
+      "h": 0.0537,
+      "kind": "text",
+      "score": {
+        "overall": 0.7307,
+        "structure": 0.7561,
+        "color": 0.9362,
+        "colorIntersection": 0.888,
+        "paletteMatch": 0.9622,
+        "detail": 0.6217,
+        "detailRaw": 0.6477,
+        "detailAdded": 0.0521,
+        "bands": 0.2533
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 1,
+          "y": 0,
+          "w": 302,
+          "h": 35
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 289,
+          "h": 35
+        }
+      }
+    },
+    {
+      "id": "inspector-access",
+      "x": 0.7813,
+      "y": 0.4688,
+      "w": 0.207,
+      "h": 0.0605,
+      "kind": "control",
+      "score": {
+        "overall": 0.7323,
+        "structure": 0.8703,
+        "color": 0.9732,
+        "colorIntersection": 0.9519,
+        "paletteMatch": 0.9846,
+        "detail": 0,
+        "detailRaw": 0.1041,
+        "detailAdded": 0.2813,
+        "bands": 0
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 4,
+          "y": 10,
+          "w": 171,
+          "h": 12
+        },
+        "build": {
+          "x": 0,
+          "y": 5,
+          "w": 262,
+          "h": 57
+        }
+      }
+    },
+    {
+      "id": "inspector-platforms",
+      "x": 0.7813,
+      "y": 0.5293,
+      "w": 0.207,
+      "h": 0.0605,
+      "kind": "control",
+      "score": {
+        "overall": 0.6247,
+        "structure": 0.631,
+        "color": 0.9737,
+        "colorIntersection": 0.9596,
+        "paletteMatch": 0.9812,
+        "detail": 0,
+        "detailRaw": 0.0335,
+        "detailAdded": 0.3125,
+        "bands": 0
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 4,
+          "y": 6,
+          "w": 304,
+          "h": 23
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 262,
+          "h": 58
+        }
+      }
+    },
+    {
+      "id": "inspector-price",
+      "x": 0.7813,
+      "y": 0.5928,
+      "w": 0.207,
+      "h": 0.0605,
+      "kind": "control",
+      "score": {
+        "overall": 0.7035,
+        "structure": 0.754,
+        "color": 0.958,
+        "colorIntersection": 0.956,
+        "paletteMatch": 0.959,
+        "detail": 0.1445,
+        "detailRaw": 0.2487,
+        "detailAdded": 0.2083,
+        "bands": 0.25
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 4,
+          "y": 4,
+          "w": 213,
+          "h": 39
+        },
+        "build": {
+          "x": 81,
+          "y": 5,
+          "w": 152,
+          "h": 34
+        }
+      }
+    },
+    {
+      "id": "inspector-status",
+      "x": 0.7813,
+      "y": 0.6777,
+      "w": 0.207,
+      "h": 0.0605,
+      "kind": "control",
+      "score": {
+        "overall": 0.4346,
+        "structure": 0.3761,
+        "color": 0.7582,
+        "colorIntersection": 0.4236,
+        "paletteMatch": 0.9384,
+        "detail": 0,
+        "detailRaw": 0.1705,
+        "detailAdded": 0.375,
+        "bands": 0.18
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 3,
+          "y": 2,
+          "w": 310,
+          "h": 60
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 318,
+          "h": 62
+        }
+      }
+    },
+    {
+      "id": "copy-brief",
+      "x": 0.7832,
+      "y": 0.7256,
+      "w": 0.2025,
+      "h": 0.0469,
+      "kind": "control",
+      "score": {
+        "overall": 0.4676,
+        "structure": 0.4982,
+        "color": 0.6439,
+        "colorIntersection": 0.0913,
+        "paletteMatch": 0.9414,
+        "detail": 0.0904,
+        "detailRaw": 0.2363,
+        "detailAdded": 0.2917,
+        "bands": 0.3
+      },
+      "verdict": "contradicted",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 311,
+          "h": 48
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 301,
+          "h": 21
+        }
+      }
+    },
+    {
+      "id": "visit-resource",
+      "x": 0.7832,
+      "y": 0.7832,
+      "w": 0.2025,
+      "h": 0.0469,
+      "kind": "control",
+      "score": {
+        "overall": 0.699,
+        "structure": 0.8124,
+        "color": 0.9527,
+        "colorIntersection": 0.9252,
+        "paletteMatch": 0.9676,
+        "detail": 0,
+        "detailRaw": 0.0587,
+        "detailAdded": 0.3021,
+        "bands": 0
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 99,
+          "y": 17,
+          "w": 117,
+          "h": 15
+        },
+        "build": {
+          "x": 0,
+          "y": 17,
+          "w": 295,
+          "h": 31
+        }
+      }
+    },
+    {
+      "id": "card-surface-0-0",
+      "x": 0.1706,
+      "y": 0.168,
+      "w": 0.1914,
+      "h": 0.2852,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.4721,
+        "structure": 0.273,
+        "color": 0.4272,
+        "colorIntersection": 0.4273,
+        "paletteMatch": 0.4272,
+        "detail": 0.4923,
+        "detailRaw": 0.5861,
+        "detailAdded": 0.1875,
+        "bands": 0.9778
+      },
+      "verdict": "contradicted",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 294,
+          "h": 292
+        },
+        "build": {
+          "x": 2,
+          "y": 10,
+          "w": 280,
+          "h": 276
+        }
+      }
+    },
+    {
+      "id": "card-surface-0-1",
+      "x": 0.3698,
+      "y": 0.168,
+      "w": 0.1914,
+      "h": 0.2852,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.5406,
+        "structure": 0.4,
+        "color": 0.775,
+        "colorIntersection": 0.6737,
+        "paletteMatch": 0.8295,
+        "detail": 0.2935,
+        "detailRaw": 0.4393,
+        "detailAdded": 0.2917,
+        "bands": 0.8898
+      },
+      "verdict": "contradicted",
+      "inkBox": {
+        "comp": {
+          "x": 13,
+          "y": 13,
+          "w": 268,
+          "h": 258
+        },
+        "build": {
+          "x": 0,
+          "y": 14,
+          "w": 294,
+          "h": 272
+        }
+      }
+    },
+    {
+      "id": "card-surface-0-2",
+      "x": 0.569,
+      "y": 0.168,
+      "w": 0.1914,
+      "h": 0.2852,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.4858,
+        "structure": 0.3186,
+        "color": 0.6568,
+        "colorIntersection": 0.4326,
+        "paletteMatch": 0.7776,
+        "detail": 0.3573,
+        "detailRaw": 0.4511,
+        "detailAdded": 0.1875,
+        "bands": 0.805
+      },
+      "verdict": "contradicted",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 294,
+          "h": 292
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 294,
+          "h": 292
+        }
+      }
+    },
+    {
+      "id": "card-surface-1-0",
+      "x": 0.1706,
+      "y": 0.4668,
+      "w": 0.1914,
+      "h": 0.2822,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.5797,
+        "structure": 0.5065,
+        "color": 0.8337,
+        "colorIntersection": 0.6955,
+        "paletteMatch": 0.9081,
+        "detail": 0.2804,
+        "detailRaw": 0.4419,
+        "detailAdded": 0.3229,
+        "bands": 0.8259
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 17,
+          "y": 14,
+          "w": 261,
+          "h": 253
+        },
+        "build": {
+          "x": 2,
+          "y": 25,
+          "w": 280,
+          "h": 245
+        }
+      }
+    },
+    {
+      "id": "card-surface-1-1",
+      "x": 0.3698,
+      "y": 0.4668,
+      "w": 0.1914,
+      "h": 0.2822,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.4966,
+        "structure": 0.3816,
+        "color": 0.7366,
+        "colorIntersection": 0.5649,
+        "paletteMatch": 0.8291,
+        "detail": 0.2637,
+        "detailRaw": 0.3158,
+        "detailAdded": 0.1042,
+        "bands": 0.7529
+      },
+      "verdict": "contradicted",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 293,
+          "h": 284
+        },
+        "build": {
+          "x": 0,
+          "y": 22,
+          "w": 294,
+          "h": 267
+        }
+      }
+    },
+    {
+      "id": "card-surface-1-2",
+      "x": 0.569,
+      "y": 0.4668,
+      "w": 0.1914,
+      "h": 0.2822,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.4848,
+        "structure": 0.2868,
+        "color": 0.7452,
+        "colorIntersection": 0.4469,
+        "paletteMatch": 0.9058,
+        "detail": 0.2402,
+        "detailRaw": 0.4277,
+        "detailAdded": 0.375,
+        "bands": 0.9204
+      },
+      "verdict": "contradicted",
+      "inkBox": {
+        "comp": {
+          "x": 12,
+          "y": 15,
+          "w": 260,
+          "h": 254
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 294,
+          "h": 289
+        }
+      }
+    },
+    {
+      "id": "card-surface-2-0",
+      "x": 0.1706,
+      "y": 0.7598,
+      "w": 0.1914,
+      "h": 0.2246,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.5248,
+        "structure": 0.5151,
+        "color": 0.8349,
+        "colorIntersection": 0.7098,
+        "paletteMatch": 0.9022,
+        "detail": 0.1131,
+        "detailRaw": 0.1808,
+        "detailAdded": 0.1354,
+        "bands": 0.7167
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 16,
+          "y": 12,
+          "w": 269,
+          "h": 205
+        },
+        "build": {
+          "x": 2,
+          "y": 49,
+          "w": 280,
+          "h": 181
+        }
+      }
+    },
+    {
+      "id": "card-surface-2-1",
+      "x": 0.3698,
+      "y": 0.7598,
+      "w": 0.1914,
+      "h": 0.2246,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.4732,
+        "structure": 0.2648,
+        "color": 0.8276,
+        "colorIntersection": 0.659,
+        "paletteMatch": 0.9183,
+        "detail": 0.1909,
+        "detailRaw": 0.4044,
+        "detailAdded": 0.4271,
+        "bands": 0.8395
+      },
+      "verdict": "contradicted",
+      "inkBox": {
+        "comp": {
+          "x": 18,
+          "y": 14,
+          "w": 259,
+          "h": 204
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 294,
+          "h": 230
+        }
+      }
+    },
+    {
+      "id": "card-surface-2-2",
+      "x": 0.569,
+      "y": 0.7598,
+      "w": 0.1914,
+      "h": 0.2246,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.4347,
+        "structure": 0.2846,
+        "color": 0.7702,
+        "colorIntersection": 0.5066,
+        "paletteMatch": 0.9121,
+        "detail": 0.147,
+        "detailRaw": 0.3241,
+        "detailAdded": 0.3542,
+        "bands": 0.7055
+      },
+      "verdict": "contradicted",
+      "inkBox": {
+        "comp": {
+          "x": 13,
+          "y": 14,
+          "w": 273,
+          "h": 203
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 278,
+          "h": 230
+        }
+      }
+    },
+    {
+      "id": "inspector-icon",
+      "x": 0.7813,
+      "y": 0.0176,
+      "w": 0.0313,
+      "h": 0.043,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.4529,
+        "structure": 0.5146,
+        "color": 0.7347,
+        "colorIntersection": 0.6117,
+        "paletteMatch": 0.801,
+        "detail": 0.1165,
+        "detailRaw": 0.2102,
+        "detailAdded": 0.1875,
+        "bands": 0.4
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 5,
+          "y": 16,
+          "w": 41,
+          "h": 21
+        },
+        "build": {
+          "x": 0,
+          "y": 11,
+          "w": 48,
+          "h": 18
+        }
+      }
+    },
+    {
+      "id": "inspector-rule",
+      "x": 0.7773,
+      "y": 0.3418,
+      "w": 0.2155,
+      "h": 0.123,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.7759,
+        "structure": 0.6949,
+        "color": 0.9635,
+        "colorIntersection": 0.9434,
+        "paletteMatch": 0.9743,
+        "detail": 0.7051,
+        "detailRaw": 0.7364,
+        "detailAdded": 0.0625,
+        "bands": 0.77
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 10,
+          "y": 18,
+          "w": 302,
+          "h": 68
+        },
+        "build": {
+          "x": 0,
+          "y": 13,
+          "w": 298,
+          "h": 73
+        }
+      }
+    },
+    {
+      "id": "inspector-price-billing",
+      "x": 0.7813,
+      "y": 0.6475,
+      "w": 0.207,
+      "h": 0.0264,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.6869,
+        "structure": 0.9982,
+        "color": 0.9901,
+        "colorIntersection": 0.9721,
+        "paletteMatch": 0.9998,
+        "detail": 0,
+        "detailRaw": 0.004,
+        "detailAdded": 0.1979,
+        "bands": 0.6
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": null,
+        "build": {
+          "x": 7,
+          "y": 25,
+          "w": 172,
+          "h": 2
+        }
+      }
+    },
+    {
+      "id": "grid-heading",
+      "x": 0.1706,
+      "y": 0.0869,
+      "w": 0.5846,
+      "h": 0.0684,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.8229,
+        "structure": 0.9376,
+        "color": 0.9703,
+        "colorIntersection": 0.9497,
+        "paletteMatch": 0.9814,
+        "detail": 0.6088,
+        "detailRaw": 0.6348,
+        "detailAdded": 0.0521,
+        "bands": 0.6667
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 4,
+          "y": 3,
+          "w": 244,
+          "h": 56
+        },
+        "build": {
+          "x": 0,
+          "y": 4,
+          "w": 874,
+          "h": 59
+        }
+      }
+    }
+  ],
+  "files": {
+    "sideBySide": "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/side-by-side.png",
+    "heatmap": "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/heatmap.png",
+    "regionFiles": [
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/category-rail.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/wordmark.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/rail-tagline.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/rail-count.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/nav-0.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/nav-1.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/nav-2.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/nav-3.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/nav-4.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/nav-5.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/nav-6.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/nav-7.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/nav-8.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/nav-9.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/nav-10.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/rail-saved.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/rail-skill.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/search.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/access-filter.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/sort.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/collection-title.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/result-count.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/preview-bassline.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-title-bassline.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-kind-bassline.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-access-bassline.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/preview-posts-design.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-title-posts-design.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-kind-posts-design.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-access-posts-design.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/preview-foreplay.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-title-foreplay.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-kind-foreplay.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-access-foreplay.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/preview-really-good-emails.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-title-really-good-emails.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-kind-really-good-emails.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-access-really-good-emails.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/preview-mobbin.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-title-mobbin.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-kind-mobbin.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-access-mobbin.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/preview-email-love.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-title-email-love.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-kind-email-love.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-access-email-love.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/preview-refero.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-title-refero.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/preview-deck-gallery.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-title-deck-gallery.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/preview-getdesign-ai.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-title-getdesign-ai.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/inspector-title.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/inspector-preview.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/inspector-kind.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/inspector-purpose.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/inspector-access.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/inspector-platforms.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/inspector-price.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/inspector-status.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/copy-brief.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/visit-resource.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-surface-0-0.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-surface-0-1.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-surface-0-2.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-surface-1-0.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-surface-1-1.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-surface-1-2.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-surface-2-0.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-surface-2-1.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/card-surface-2-2.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/inspector-icon.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/inspector-rule.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/inspector-price-billing.png",
+      "/Users/ramonchanco/Documents/Codex/2026-10-20/i-wanna-create-a-directory-of/.impeccable/review/diff/final/regions/grid-heading.png"
+    ]
+  }
+}

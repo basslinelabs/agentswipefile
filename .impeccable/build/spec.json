@@ -1,0 +1,4429 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-10-21T18:16:19.559Z",
+  "comp": ".impeccable/mocks/decision/studio-index.png",
+  "warnings": [
+    "region category-rail: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region preview-bassline: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region preview-posts-design: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region preview-foreplay: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region preview-really-good-emails: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region preview-mobbin: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region preview-email-love: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region preview-refero: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region preview-deck-gallery: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region preview-getdesign-ai: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region inspector-preview: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region card-surface-0-0: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region card-surface-0-1: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region card-surface-0-2: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region card-surface-1-0: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region card-surface-1-1: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region card-surface-1-2: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region card-surface-2-0: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region card-surface-2-1: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region card-surface-2-2: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region inspector-icon: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region inspector-rule: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region inspector-price-billing: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region grid-heading: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
+  ],
+  "uncoveredInkCells": [
+    "E7",
+    "F7",
+    "G7"
+  ],
+  "compSize": {
+    "width": 1536,
+    "height": 1024
+  },
+  "aspect": 1.5,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#f4f4f7",
+      "coverage": 0.8747
+    },
+    {
+      "hex": "#101316",
+      "coverage": 0.0716
+    },
+    {
+      "hex": "#181e30",
+      "coverage": 0.0204
+    },
+    {
+      "hex": "#c0cfe3",
+      "coverage": 0.0195
+    },
+    {
+      "hex": "#1d5af8",
+      "coverage": 0.0138
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0471,
+      "strength": 0.3356
+    },
+    {
+      "y": 0.0941,
+      "strength": 0.3176
+    },
+    {
+      "y": 0.1647,
+      "strength": 0.8191
+    },
+    {
+      "y": 0.2941,
+      "strength": 0.3565
+    },
+    {
+      "y": 0.3176,
+      "strength": 0.2551
+    },
+    {
+      "y": 0.3647,
+      "strength": 0.5065
+    },
+    {
+      "y": 0.4824,
+      "strength": 0.2977
+    },
+    {
+      "y": 0.5176,
+      "strength": 0.2952
+    },
+    {
+      "y": 0.6588,
+      "strength": 0.4557
+    },
+    {
+      "y": 0.7294,
+      "strength": 0.2643
+    },
+    {
+      "y": 0.7647,
+      "strength": 0.2079
+    },
+    {
+      "y": 0.7882,
+      "strength": 0.27
+    },
+    {
+      "y": 0.8235,
+      "strength": 0.2147
+    },
+    {
+      "y": 0.9059,
+      "strength": 0.4108
+    }
+  ],
+  "regions": [
+    {
+      "id": "category-rail",
+      "kind": "chrome",
+      "note": "Periwinkle navigation surface containing the asset taxonomy",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 0.1536,
+        "h": 1
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 1024
+      },
+      "aspect": 0.2305,
+      "palette": [
+        {
+          "hex": "#e7e9f8",
+          "coverage": 0.968
+        },
+        {
+          "hex": "#6f7b96",
+          "coverage": 0.0102
+        },
+        {
+          "hex": "#424d6c",
+          "coverage": 0.0091
+        },
+        {
+          "hex": "#a9b1c7",
+          "coverage": 0.0081
+        },
+        {
+          "hex": "#1c56f8",
+          "coverage": 0.0046
+        }
+      ],
+      "detail": {
+        "energy": 11.385
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "wordmark",
+      "kind": "text",
+      "note": "Agent Swipe File wordmark set in Manrope semibold",
+      "grid": null,
+      "box": {
+        "x": 0.0397,
+        "y": 0.0273,
+        "w": 0.0951,
+        "h": 0.0205
+      },
+      "px": {
+        "x": 61,
+        "y": 28,
+        "w": 146,
+        "h": 21
+      },
+      "aspect": 6.9524,
+      "palette": [
+        {
+          "hex": "#e9f0f8",
+          "coverage": 0.6416
+        },
+        {
+          "hex": "#0a0c20",
+          "coverage": 0.1717
+        },
+        {
+          "hex": "#98a0b8",
+          "coverage": 0.1024
+        },
+        {
+          "hex": "#29334f",
+          "coverage": 0.0482
+        },
+        {
+          "hex": "#5f6080",
+          "coverage": 0.0361
+        }
+      ],
+      "detail": {
+        "energy": 70.4103
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 14,
+          "capHeightPx": 15,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5837,
+          "advTall": 0.2001,
+          "advX": 0.6337,
+          "gap": 0.1001,
+          "xRatio": 0.6969,
+          "stemW": 0.1843,
+          "contrast": 1.1571,
+          "serif": 0.5001,
+          "densTall": 0.7815,
+          "densX": 0.6472,
+          "weight": 0.7815
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "rail-tagline",
+      "kind": "text",
+      "note": "Good references and Better starting points in two lines",
+      "grid": null,
+      "box": {
+        "x": 0.0143,
+        "y": 0.0664,
+        "w": 0.1172,
+        "h": 0.0371
+      },
+      "px": {
+        "x": 22,
+        "y": 68,
+        "w": 180,
+        "h": 38
+      },
+      "aspect": 4.7368,
+      "palette": [
+        {
+          "hex": "#e8edf7",
+          "coverage": 0.7679
+        },
+        {
+          "hex": "#253251",
+          "coverage": 0.0849
+        },
+        {
+          "hex": "#bcc4da",
+          "coverage": 0.0531
+        },
+        {
+          "hex": "#8b95af",
+          "coverage": 0.0491
+        },
+        {
+          "hex": "#5b6885",
+          "coverage": 0.0451
+        }
+      ],
+      "detail": {
+        "energy": 65.6449
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 33,
+          "capHeightPx": 13.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5725,
+          "advTall": 0.4606,
+          "advX": 0.6083,
+          "gap": 0.0768,
+          "xRatio": 0.694,
+          "stemW": 0.1621,
+          "contrast": 1.0874,
+          "serif": 0.6598,
+          "densTall": 0.4726,
+          "densX": 0.5826,
+          "weight": 0.4726
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "rail-count",
+      "kind": "text",
+      "note": "66 curated resources count beneath the tagline",
+      "grid": null,
+      "box": {
+        "x": 0.0143,
+        "y": 0.1172,
+        "w": 0.1172,
+        "h": 0.0176
+      },
+      "px": {
+        "x": 22,
+        "y": 120,
+        "w": 180,
+        "h": 18
+      },
+      "aspect": 10,
+      "palette": [
+        {
+          "hex": "#e7ecf7",
+          "coverage": 0.8028
+        },
+        {
+          "hex": "#677390",
+          "coverage": 0.0722
+        },
+        {
+          "hex": "#b9c3db",
+          "coverage": 0.0667
+        },
+        {
+          "hex": "#969fbc",
+          "coverage": 0.0583
+        }
+      ],
+      "detail": {
+        "energy": 35.8943
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 18,
+          "capHeightPx": 11.3,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6197,
+          "advTall": 0.664,
+          "advX": 0.6197,
+          "gap": 0.0885,
+          "xRatio": 0.7287,
+          "stemW": 0.1763,
+          "contrast": 1.1231,
+          "serif": 0.6091,
+          "densTall": 0.5182,
+          "densX": 0.586,
+          "weight": 0.5182
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "nav-0",
+      "kind": "control",
+      "note": "Category navigation link The collection",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.1611,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 165,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#dae9f8",
+          "coverage": 0.8777
+        },
+        {
+          "hex": "#1953f8",
+          "coverage": 0.0534
+        },
+        {
+          "hex": "#386ef8",
+          "coverage": 0.0273
+        },
+        {
+          "hex": "#a3c0f8",
+          "coverage": 0.0249
+        },
+        {
+          "hex": "#618ef7",
+          "coverage": 0.0166
+        }
+      ],
+      "detail": {
+        "energy": 21.7377
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-1",
+      "kind": "control",
+      "note": "Category navigation link Ads",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.2051,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 210,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9554
+        },
+        {
+          "hex": "#4b5372",
+          "coverage": 0.0246
+        },
+        {
+          "hex": "#7c809e",
+          "coverage": 0.0094
+        },
+        {
+          "hex": "#adbaca",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#303058",
+          "coverage": 0.0023
+        }
+      ],
+      "detail": {
+        "energy": 10.5452
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-2",
+      "kind": "control",
+      "note": "Category navigation link UGC",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.249,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 255,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e8f8",
+          "coverage": 0.9448
+        },
+        {
+          "hex": "#455271",
+          "coverage": 0.0293
+        },
+        {
+          "hex": "#8996ad",
+          "coverage": 0.0188
+        },
+        {
+          "hex": "#b8bdd8",
+          "coverage": 0.0035
+        },
+        {
+          "hex": "#6d7398",
+          "coverage": 0.0035
+        }
+      ],
+      "detail": {
+        "energy": 11.1616
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-3",
+      "kind": "control",
+      "note": "Category navigation link Emails",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.293,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 300,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9354
+        },
+        {
+          "hex": "#4f5a77",
+          "coverage": 0.0446
+        },
+        {
+          "hex": "#78819a",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#9fadbf",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#c3c3e3",
+          "coverage": 0.0035
+        }
+      ],
+      "detail": {
+        "energy": 13.1728
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-4",
+      "kind": "control",
+      "note": "Category navigation link SMS",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.3369,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 345,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9472
+        },
+        {
+          "hex": "#636e8c",
+          "coverage": 0.0305
+        },
+        {
+          "hex": "#b1b8cf",
+          "coverage": 0.0141
+        },
+        {
+          "hex": "#383f5f",
+          "coverage": 0.0082
+        }
+      ],
+      "detail": {
+        "energy": 11.8228
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-5",
+      "kind": "control",
+      "note": "Category navigation link Websites",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.3809,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 390,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9566
+        },
+        {
+          "hex": "#5b6583",
+          "coverage": 0.02
+        },
+        {
+          "hex": "#3a4161",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#c6c8e3",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#909bb3",
+          "coverage": 0.007
+        }
+      ],
+      "detail": {
+        "energy": 16.562
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-6",
+      "kind": "control",
+      "note": "Category navigation link Apps",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.4248,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 435,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9425
+        },
+        {
+          "hex": "#838da7",
+          "coverage": 0.0399
+        },
+        {
+          "hex": "#4d5a78",
+          "coverage": 0.0164
+        },
+        {
+          "hex": "#b8b8d8",
+          "coverage": 0.0012
+        }
+      ],
+      "detail": {
+        "energy": 10.9707
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-7",
+      "kind": "control",
+      "note": "Category navigation link Social",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.4688,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 480,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9472
+        },
+        {
+          "hex": "#45506e",
+          "coverage": 0.0223
+        },
+        {
+          "hex": "#a8b4c7",
+          "coverage": 0.0153
+        },
+        {
+          "hex": "#6f7d98",
+          "coverage": 0.0153
+        }
+      ],
+      "detail": {
+        "energy": 11.2658
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-8",
+      "kind": "control",
+      "note": "Category navigation link Presentations",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.5127,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 525,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e7e9f7",
+          "coverage": 0.9507
+        },
+        {
+          "hex": "#555f7d",
+          "coverage": 0.0235
+        },
+        {
+          "hex": "#949fb5",
+          "coverage": 0.0176
+        },
+        {
+          "hex": "#c5c5e5",
+          "coverage": 0.007
+        },
+        {
+          "hex": "#383858",
+          "coverage": 0.0012
+        }
+      ],
+      "detail": {
+        "energy": 19.7624
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-9",
+      "kind": "control",
+      "note": "Category navigation link Agent context",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.5566,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 570,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8eaf8",
+          "coverage": 0.912
+        },
+        {
+          "hex": "#b2b9d1",
+          "coverage": 0.0305
+        },
+        {
+          "hex": "#7a85a0",
+          "coverage": 0.0293
+        },
+        {
+          "hex": "#4c5776",
+          "coverage": 0.0258
+        },
+        {
+          "hex": "#283050",
+          "coverage": 0.0023
+        }
+      ],
+      "detail": {
+        "energy": 21.0666
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-10",
+      "kind": "control",
+      "note": "Category navigation link Design assets",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.6006,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 615,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e7e8f7",
+          "coverage": 0.9013
+        },
+        {
+          "hex": "#495471",
+          "coverage": 0.0529
+        },
+        {
+          "hex": "#6d7b92",
+          "coverage": 0.0212
+        },
+        {
+          "hex": "#9ea9be",
+          "coverage": 0.0165
+        },
+        {
+          "hex": "#c1c3e3",
+          "coverage": 0.0082
+        }
+      ],
+      "detail": {
+        "energy": 21.0152
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "rail-saved",
+      "kind": "control",
+      "note": "Saved resource navigation link with bookmark icon",
+      "grid": null,
+      "box": {
+        "x": 0.0078,
+        "y": 0.6885,
+        "w": 0.1374,
+        "h": 0.0371
+      },
+      "px": {
+        "x": 12,
+        "y": 705,
+        "w": 211,
+        "h": 38
+      },
+      "aspect": 5.5526,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9533
+        },
+        {
+          "hex": "#24314f",
+          "coverage": 0.0239
+        },
+        {
+          "hex": "#6f7b95",
+          "coverage": 0.012
+        },
+        {
+          "hex": "#b0b8cd",
+          "coverage": 0.0065
+        },
+        {
+          "hex": "#40586c",
+          "coverage": 0.0043
+        }
+      ],
+      "detail": {
+        "energy": 12.0541
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "rail-skill",
+      "kind": "control",
+      "note": "Get the free skill link at the base of navigation",
+      "grid": null,
+      "box": {
+        "x": 0.0143,
+        "y": 0.9219,
+        "w": 0.125,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 22,
+        "y": 944,
+        "w": 192,
+        "h": 36
+      },
+      "aspect": 5.3333,
+      "palette": [
+        {
+          "hex": "#e8eaf8",
+          "coverage": 0.8972
+        },
+        {
+          "hex": "#1e53f8",
+          "coverage": 0.0334
+        },
+        {
+          "hex": "#8baff8",
+          "coverage": 0.0294
+        },
+        {
+          "hex": "#3970f7",
+          "coverage": 0.0227
+        },
+        {
+          "hex": "#648ff7",
+          "coverage": 0.0174
+        }
+      ],
+      "detail": {
+        "energy": 21.9806
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "search",
+      "kind": "control",
+      "note": "Search resources input with search icon and keyboard shortcut",
+      "grid": null,
+      "box": {
+        "x": 0.1706,
+        "y": 0.0146,
+        "w": 0.3757,
+        "h": 0.043
+      },
+      "px": {
+        "x": 262,
+        "y": 15,
+        "w": 577,
+        "h": 44
+      },
+      "aspect": 13.1136,
+      "palette": [
+        {
+          "hex": "#f7f8f8",
+          "coverage": 0.9394
+        },
+        {
+          "hex": "#858fa2",
+          "coverage": 0.0249
+        },
+        {
+          "hex": "#babfcf",
+          "coverage": 0.0235
+        },
+        {
+          "hex": "#5d6681",
+          "coverage": 0.0114
+        },
+        {
+          "hex": "#384858",
+          "coverage": 0.0007
+        }
+      ],
+      "detail": {
+        "energy": 16.7332
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "access-filter",
+      "kind": "control",
+      "note": "All access selection control above the catalog",
+      "grid": null,
+      "box": {
+        "x": 0.5599,
+        "y": 0.0146,
+        "w": 0.0924,
+        "h": 0.043
+      },
+      "px": {
+        "x": 860,
+        "y": 15,
+        "w": 142,
+        "h": 44
+      },
+      "aspect": 3.2273,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.952
+        },
+        {
+          "hex": "#a0a0ad",
+          "coverage": 0.0197
+        },
+        {
+          "hex": "#565866",
+          "coverage": 0.0141
+        },
+        {
+          "hex": "#080d18",
+          "coverage": 0.0085
+        },
+        {
+          "hex": "#2c2c3c",
+          "coverage": 0.0056
+        }
+      ],
+      "detail": {
+        "energy": 14.6211
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "sort",
+      "kind": "control",
+      "note": "Grid and sorting control above the catalog",
+      "grid": null,
+      "box": {
+        "x": 0.6628,
+        "y": 0.0146,
+        "w": 0.0924,
+        "h": 0.043
+      },
+      "px": {
+        "x": 1018,
+        "y": 15,
+        "w": 142,
+        "h": 44
+      },
+      "aspect": 3.2273,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9301
+        },
+        {
+          "hex": "#08080e",
+          "coverage": 0.0224
+        },
+        {
+          "hex": "#c0c1c5",
+          "coverage": 0.0196
+        },
+        {
+          "hex": "#5f5f6a",
+          "coverage": 0.0196
+        },
+        {
+          "hex": "#90959b",
+          "coverage": 0.0084
+        }
+      ],
+      "detail": {
+        "energy": 14.247
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "collection-title",
+      "kind": "text",
+      "note": "The collection large headline in Manrope bold",
+      "grid": null,
+      "box": {
+        "x": 0.1719,
+        "y": 0.0879,
+        "w": 0.2279,
+        "h": 0.0371
+      },
+      "px": {
+        "x": 264,
+        "y": 90,
+        "w": 350,
+        "h": 38
+      },
+      "aspect": 9.2105,
+      "palette": [
+        {
+          "hex": "#f6f8f8",
+          "coverage": 0.7821
+        },
+        {
+          "hex": "#080a1a",
+          "coverage": 0.1511
+        },
+        {
+          "hex": "#7f8394",
+          "coverage": 0.0267
+        },
+        {
+          "hex": "#b8bccb",
+          "coverage": 0.0207
+        },
+        {
+          "hex": "#4a4f65",
+          "coverage": 0.0194
+        }
+      ],
+      "detail": {
+        "energy": 69.6143
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 13,
+          "capHeightPx": 27.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6545,
+          "advTall": 0.2,
+          "advX": 0.6909,
+          "gap": 0.1091,
+          "xRatio": 0.7273,
+          "stemW": 0.1896,
+          "contrast": 1.1485,
+          "serif": 0.5735,
+          "densTall": 0.8435,
+          "densX": 0.5638,
+          "weight": 0.8435
+        },
+        "widthClass": "normal",
+        "weightClass": "black",
+        "chosen": {
+          "family": "Asta Sans",
+          "weight": 700,
+          "fontSizePx": 39,
+          "source": "catalog",
+          "estimatedSize": true,
+          "stamp": "f4865e1e313b"
+        }
+      }
+    },
+    {
+      "id": "result-count",
+      "kind": "text",
+      "note": "Resource count and browsing context",
+      "grid": null,
+      "box": {
+        "x": 0.1719,
+        "y": 0.1328,
+        "w": 0.1953,
+        "h": 0.0195
+      },
+      "px": {
+        "x": 264,
+        "y": 136,
+        "w": 300,
+        "h": 20
+      },
+      "aspect": 15,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.8971
+        },
+        {
+          "hex": "#b6bdcb",
+          "coverage": 0.0457
+        },
+        {
+          "hex": "#9598b4",
+          "coverage": 0.0214
+        },
+        {
+          "hex": "#6d7a8d",
+          "coverage": 0.02
+        },
+        {
+          "hex": "#555c7c",
+          "coverage": 0.0157
+        }
+      ],
+      "detail": {
+        "energy": 34.2889
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 18,
+          "capHeightPx": 11.9,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6142,
+          "advTall": 0.67,
+          "advX": 0.5863,
+          "gap": 0.0838,
+          "xRatio": 0.7433,
+          "stemW": 0.1673,
+          "contrast": 1.0434,
+          "serif": null,
+          "densTall": 0.5317,
+          "densX": 0.5348,
+          "weight": 0.5317
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "preview-bassline",
+      "kind": "image",
+      "note": "Source-page preview for Bassline; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.1706,
+        "y": 0.168,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 262,
+        "y": 172,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#0f0f12",
+          "coverage": 0.6692
+        },
+        {
+          "hex": "#443e3f",
+          "coverage": 0.1237
+        },
+        {
+          "hex": "#f0eee9",
+          "coverage": 0.1019
+        },
+        {
+          "hex": "#6f6057",
+          "coverage": 0.0623
+        },
+        {
+          "hex": "#c0b9ae",
+          "coverage": 0.0428
+        }
+      ],
+      "detail": {
+        "energy": 43.0117
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-bassline.png",
+      "text": null
+    },
+    {
+      "id": "card-title-bassline",
+      "kind": "text",
+      "note": "Resource title Bassline",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.1758,
+        "y": 0.3711,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 270,
+        "y": 380,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9218
+        },
+        {
+          "hex": "#0b0b13",
+          "coverage": 0.0285
+        },
+        {
+          "hex": "#6e7380",
+          "coverage": 0.0261
+        },
+        {
+          "hex": "#343c48",
+          "coverage": 0.0136
+        },
+        {
+          "hex": "#aaaab0",
+          "coverage": 0.0099
+        }
+      ],
+      "detail": {
+        "energy": 31.5233
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 9,
+          "capHeightPx": 12.7,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6115,
+          "advTall": 0.2367,
+          "advX": 0.6313,
+          "gap": 0.0789,
+          "xRatio": 0.7338,
+          "stemW": 0.2143,
+          "contrast": 1.1512,
+          "serif": 1.3594,
+          "densTall": 0.7998,
+          "densX": 0.7267,
+          "weight": 0.7998
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "card-kind-bassline",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.1758,
+        "y": 0.3955,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 270,
+        "y": 405,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.9605
+        },
+        {
+          "hex": "#7d859d",
+          "coverage": 0.0185
+        },
+        {
+          "hex": "#bac3cc",
+          "coverage": 0.0185
+        },
+        {
+          "hex": "#606080",
+          "coverage": 0.0025
+        }
+      ],
+      "detail": {
+        "energy": 19.47
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 15,
+          "capHeightPx": 10.7,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6244,
+          "advTall": 0.4371,
+          "advX": 0.6557,
+          "gap": 0.0624,
+          "xRatio": 0.7141,
+          "stemW": 0.1827,
+          "contrast": 1.1283,
+          "serif": 0.6801,
+          "densTall": 0.5166,
+          "densX": 0.5711,
+          "weight": 0.5166
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "card-access-bassline",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.1758,
+        "y": 0.417,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 270,
+        "y": 427,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f7f6f8",
+          "coverage": 0.9653
+        },
+        {
+          "hex": "#ecd4f8",
+          "coverage": 0.0112
+        },
+        {
+          "hex": "#9260f0",
+          "coverage": 0.0099
+        },
+        {
+          "hex": "#c1a8f6",
+          "coverage": 0.0087
+        },
+        {
+          "hex": "#b080f4",
+          "coverage": 0.005
+        }
+      ],
+      "detail": {
+        "energy": 9.525
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "preview-posts-design",
+      "kind": "image",
+      "note": "Source-page preview for posts.design; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.3698,
+        "y": 0.168,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 568,
+        "y": 172,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#f7f6f6",
+          "coverage": 0.5922
+        },
+        {
+          "hex": "#16181f",
+          "coverage": 0.1828
+        },
+        {
+          "hex": "#d6e7c3",
+          "coverage": 0.0888
+        },
+        {
+          "hex": "#c7e3f6",
+          "coverage": 0.0717
+        },
+        {
+          "hex": "#9687f8",
+          "coverage": 0.0645
+        }
+      ],
+      "detail": {
+        "energy": 33.3454
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-posts-design.png",
+      "text": null
+    },
+    {
+      "id": "card-title-posts-design",
+      "kind": "text",
+      "note": "Resource title posts.design",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.375,
+        "y": 0.3711,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 576,
+        "y": 380,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.881
+        },
+        {
+          "hex": "#0b0b16",
+          "coverage": 0.0359
+        },
+        {
+          "hex": "#7b7c8b",
+          "coverage": 0.0359
+        },
+        {
+          "hex": "#3b4250",
+          "coverage": 0.031
+        },
+        {
+          "hex": "#b4b7bd",
+          "coverage": 0.0161
+        }
+      ],
+      "detail": {
+        "energy": 46.1086
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 12,
+          "capHeightPx": 12.9,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5823,
+          "advTall": 0.4658,
+          "advX": 0.6017,
+          "gap": 0.0776,
+          "xRatio": 0.7249,
+          "stemW": 0.2138,
+          "contrast": 1.176,
+          "serif": 1.2652,
+          "densTall": 0.5925,
+          "densX": 0.6901,
+          "weight": 0.5925
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "card-kind-posts-design",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.375,
+        "y": 0.3955,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 576,
+        "y": 405,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.9506
+        },
+        {
+          "hex": "#9299af",
+          "coverage": 0.0235
+        },
+        {
+          "hex": "#c1c8d4",
+          "coverage": 0.0136
+        },
+        {
+          "hex": "#6a7090",
+          "coverage": 0.0123
+        }
+      ],
+      "detail": {
+        "energy": 19.9469
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 14,
+          "capHeightPx": 10.4,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6724,
+          "advTall": 0.4322,
+          "advX": 0.6724,
+          "gap": 0.0961,
+          "xRatio": 0.729,
+          "stemW": 0.1892,
+          "contrast": 1.1159,
+          "serif": 0.4778,
+          "densTall": 0.6352,
+          "densX": 0.5975,
+          "weight": 0.6352
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "card-access-posts-design",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.375,
+        "y": 0.417,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 576,
+        "y": 427,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f5f7f8",
+          "coverage": 0.979
+        },
+        {
+          "hex": "#9ac0ec",
+          "coverage": 0.0099
+        },
+        {
+          "hex": "#4b80d8",
+          "coverage": 0.0074
+        },
+        {
+          "hex": "#1058c8",
+          "coverage": 0.0025
+        },
+        {
+          "hex": "#1858e8",
+          "coverage": 0.0012
+        }
+      ],
+      "detail": {
+        "energy": 6.8397
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "preview-foreplay",
+      "kind": "image",
+      "note": "Source-page preview for Foreplay; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.569,
+        "y": 0.168,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 874,
+        "y": 172,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#18191b",
+          "coverage": 0.6531
+        },
+        {
+          "hex": "#e6e6ea",
+          "coverage": 0.1845
+        },
+        {
+          "hex": "#d1a18a",
+          "coverage": 0.0675
+        },
+        {
+          "hex": "#61a6e8",
+          "coverage": 0.0507
+        },
+        {
+          "hex": "#4b4d54",
+          "coverage": 0.0441
+        }
+      ],
+      "detail": {
+        "energy": 39.9576
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-foreplay.png",
+      "text": null
+    },
+    {
+      "id": "card-title-foreplay",
+      "kind": "text",
+      "note": "Resource title Foreplay",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.5742,
+        "y": 0.3711,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 882,
+        "y": 380,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9356
+        },
+        {
+          "hex": "#090c17",
+          "coverage": 0.026
+        },
+        {
+          "hex": "#343948",
+          "coverage": 0.0161
+        },
+        {
+          "hex": "#6d707e",
+          "coverage": 0.0124
+        },
+        {
+          "hex": "#acaeb8",
+          "coverage": 0.0099
+        }
+      ],
+      "detail": {
+        "energy": 32.479
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 8,
+          "capHeightPx": 12.7,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6318,
+          "advTall": 0.3949,
+          "advX": 0.7107,
+          "gap": 0.079,
+          "xRatio": 0.7364,
+          "stemW": 0.2116,
+          "contrast": 1.1563,
+          "serif": 1.0425,
+          "densTall": 0.7389,
+          "densX": 0.6492,
+          "weight": 0.7389
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "card-kind-foreplay",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.5742,
+        "y": 0.3955,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 882,
+        "y": 405,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.9617
+        },
+        {
+          "hex": "#777d94",
+          "coverage": 0.021
+        },
+        {
+          "hex": "#bfc3cf",
+          "coverage": 0.0173
+        }
+      ],
+      "detail": {
+        "energy": 14.3977
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 9,
+          "capHeightPx": 10.4,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6732,
+          "advTall": 0.6732,
+          "advX": 0.6251,
+          "gap": 0.0641,
+          "xRatio": 0.7273,
+          "stemW": 0.1924,
+          "contrast": 1.1545,
+          "serif": 0.4214,
+          "densTall": 0.5173,
+          "densX": 0.6055,
+          "weight": 0.5173
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "card-access-foreplay",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.5742,
+        "y": 0.417,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 882,
+        "y": 427,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f4f6f8",
+          "coverage": 0.9775
+        },
+        {
+          "hex": "#73a5e5",
+          "coverage": 0.0075
+        },
+        {
+          "hex": "#185ecb",
+          "coverage": 0.0062
+        },
+        {
+          "hex": "#b4bcbc",
+          "coverage": 0.005
+        },
+        {
+          "hex": "#b8ddf3",
+          "coverage": 0.0038
+        }
+      ],
+      "detail": {
+        "energy": 12.6898
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "preview-really-good-emails",
+      "kind": "image",
+      "note": "Source-page preview for Really Good Emails; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.1706,
+        "y": 0.4668,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 262,
+        "y": 478,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#f7f4f2",
+          "coverage": 0.9032
+        },
+        {
+          "hex": "#2d44ee",
+          "coverage": 0.0312
+        },
+        {
+          "hex": "#d3d9e7",
+          "coverage": 0.0283
+        },
+        {
+          "hex": "#f8bbbb",
+          "coverage": 0.0215
+        },
+        {
+          "hex": "#141519",
+          "coverage": 0.0159
+        }
+      ],
+      "detail": {
+        "energy": 24.5543
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-really-good-emails.png",
+      "text": null
+    },
+    {
+      "id": "card-title-really-good-emails",
+      "kind": "text",
+      "note": "Resource title Really Good Emails",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.1758,
+        "y": 0.668,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 270,
+        "y": 684,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.8637
+        },
+        {
+          "hex": "#b8bcc5",
+          "coverage": 0.042
+        },
+        {
+          "hex": "#08080e",
+          "coverage": 0.0382
+        },
+        {
+          "hex": "#3e4759",
+          "coverage": 0.0293
+        },
+        {
+          "hex": "#12142e",
+          "coverage": 0.0268
+        }
+      ],
+      "detail": {
+        "energy": 62.584
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 18,
+          "capHeightPx": 13.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5935,
+          "advTall": 0.3895,
+          "advX": 0.6306,
+          "gap": 0.1113,
+          "xRatio": 0.6938,
+          "stemW": 0.1953,
+          "contrast": 1.1684,
+          "serif": 0.4997,
+          "densTall": 0.7277,
+          "densX": 0.7044,
+          "weight": 0.7277
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "card-kind-really-good-emails",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.1758,
+        "y": 0.6914,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 270,
+        "y": 708,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.9062
+        },
+        {
+          "hex": "#7b8198",
+          "coverage": 0.0617
+        },
+        {
+          "hex": "#b6b9c9",
+          "coverage": 0.0284
+        },
+        {
+          "hex": "#58636d",
+          "coverage": 0.0037
+        }
+      ],
+      "detail": {
+        "energy": 17.9473
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 16,
+          "capHeightPx": 10.2,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6181,
+          "advTall": 0.1952,
+          "advX": 0.6506,
+          "gap": 0.0976,
+          "xRatio": 0.7996,
+          "stemW": 0.1942,
+          "contrast": 1.1383,
+          "serif": 0.3902,
+          "densTall": 0.7324,
+          "densX": 0.5853,
+          "weight": 0.7324
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "card-access-really-good-emails",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.1758,
+        "y": 0.7109,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 270,
+        "y": 728,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f6f7f8",
+          "coverage": 0.974
+        },
+        {
+          "hex": "#55596e",
+          "coverage": 0.0136
+        },
+        {
+          "hex": "#838b9b",
+          "coverage": 0.0074
+        },
+        {
+          "hex": "#b8b8c8",
+          "coverage": 0.0025
+        },
+        {
+          "hex": "#283050",
+          "coverage": 0.0025
+        }
+      ],
+      "detail": {
+        "energy": 10.5042
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "preview-mobbin",
+      "kind": "image",
+      "note": "Source-page preview for Mobbin; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.3698,
+        "y": 0.4668,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 568,
+        "y": 478,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#f1f4f8",
+          "coverage": 0.5997
+        },
+        {
+          "hex": "#0a1115",
+          "coverage": 0.1714
+        },
+        {
+          "hex": "#1d2435",
+          "coverage": 0.1128
+        },
+        {
+          "hex": "#c8d8f0",
+          "coverage": 0.0628
+        },
+        {
+          "hex": "#90a6c5",
+          "coverage": 0.0532
+        }
+      ],
+      "detail": {
+        "energy": 34.0377
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-mobbin.png",
+      "text": null
+    },
+    {
+      "id": "card-title-mobbin",
+      "kind": "text",
+      "note": "Resource title Mobbin",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.375,
+        "y": 0.668,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 576,
+        "y": 684,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9349
+        },
+        {
+          "hex": "#090913",
+          "coverage": 0.025
+        },
+        {
+          "hex": "#b9bbc5",
+          "coverage": 0.0188
+        },
+        {
+          "hex": "#525c6f",
+          "coverage": 0.0138
+        },
+        {
+          "hex": "#2d354d",
+          "coverage": 0.0075
+        }
+      ],
+      "detail": {
+        "energy": 29.8582
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 8,
+          "capHeightPx": 13.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6496,
+          "advTall": 0.6496,
+          "advX": 0.631,
+          "gap": 0.1114,
+          "xRatio": 0.6945,
+          "stemW": 0.1909,
+          "contrast": 1.2301,
+          "serif": 0.517,
+          "densTall": 0.6233,
+          "densX": 0.6552,
+          "weight": 0.6233
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "card-kind-mobbin",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.375,
+        "y": 0.6914,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 576,
+        "y": 708,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.9074
+        },
+        {
+          "hex": "#7c859e",
+          "coverage": 0.0531
+        },
+        {
+          "hex": "#aeb3c2",
+          "coverage": 0.0395
+        }
+      ],
+      "detail": {
+        "energy": 21.5421
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 16,
+          "capHeightPx": 10.3,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6666,
+          "advTall": 0.6341,
+          "advX": 0.6666,
+          "gap": 0.065,
+          "xRatio": 0.8003,
+          "stemW": 0.201,
+          "contrast": 1.0506,
+          "serif": null,
+          "densTall": 0.559,
+          "densX": 0.6322,
+          "weight": 0.559
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "card-access-mobbin",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.375,
+        "y": 0.7109,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 576,
+        "y": 728,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f5f6f8",
+          "coverage": 0.9802
+        },
+        {
+          "hex": "#286acd",
+          "coverage": 0.0087
+        },
+        {
+          "hex": "#1050c0",
+          "coverage": 0.0049
+        },
+        {
+          "hex": "#9cbcf0",
+          "coverage": 0.0049
+        },
+        {
+          "hex": "#5888d8",
+          "coverage": 0.0012
+        }
+      ],
+      "detail": {
+        "energy": 6.6143
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "preview-email-love",
+      "kind": "image",
+      "note": "Source-page preview for Email Love; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.569,
+        "y": 0.4668,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 874,
+        "y": 478,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#f7f6f6",
+          "coverage": 0.8107
+        },
+        {
+          "hex": "#f8d9e4",
+          "coverage": 0.152
+        },
+        {
+          "hex": "#c2c2c8",
+          "coverage": 0.0173
+        },
+        {
+          "hex": "#f03a3b",
+          "coverage": 0.0105
+        },
+        {
+          "hex": "#ec5c52",
+          "coverage": 0.0095
+        }
+      ],
+      "detail": {
+        "energy": 21.5563
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-email-love.png",
+      "text": null
+    },
+    {
+      "id": "card-title-email-love",
+      "kind": "text",
+      "note": "Resource title Email Love",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.5742,
+        "y": 0.668,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 882,
+        "y": 684,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9276
+        },
+        {
+          "hex": "#0a0a12",
+          "coverage": 0.0262
+        },
+        {
+          "hex": "#a3a5b3",
+          "coverage": 0.0187
+        },
+        {
+          "hex": "#7f848f",
+          "coverage": 0.0137
+        },
+        {
+          "hex": "#212839",
+          "coverage": 0.0137
+        }
+      ],
+      "detail": {
+        "energy": 36.1922
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 9,
+          "capHeightPx": 13.9,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5954,
+          "advTall": 0.3969,
+          "advX": 0.5954,
+          "gap": 0.1083,
+          "xRatio": 0.7028,
+          "stemW": 0.1912,
+          "contrast": 1.1823,
+          "serif": null,
+          "densTall": 0.7391,
+          "densX": 0.6813,
+          "weight": 0.7391
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "card-kind-email-love",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.5742,
+        "y": 0.6914,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 882,
+        "y": 708,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f6f7f8",
+          "coverage": 0.916
+        },
+        {
+          "hex": "#828d9f",
+          "coverage": 0.0481
+        },
+        {
+          "hex": "#c6cad4",
+          "coverage": 0.0222
+        },
+        {
+          "hex": "#5f6a86",
+          "coverage": 0.0086
+        },
+        {
+          "hex": "#a4b0b8",
+          "coverage": 0.0049
+        }
+      ],
+      "detail": {
+        "energy": 18.3996
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 16,
+          "capHeightPx": 10.2,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6183,
+          "advTall": 0.2278,
+          "advX": 0.6508,
+          "gap": 0.0976,
+          "xRatio": 0.7997,
+          "stemW": 0.1893,
+          "contrast": 1.0808,
+          "serif": null,
+          "densTall": 0.7286,
+          "densX": 0.5845,
+          "weight": 0.7286
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "card-access-email-love",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.5742,
+        "y": 0.7109,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 882,
+        "y": 728,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f1f5f8",
+          "coverage": 0.9469
+        },
+        {
+          "hex": "#c2c9ce",
+          "coverage": 0.0177
+        },
+        {
+          "hex": "#484c5b",
+          "coverage": 0.0152
+        },
+        {
+          "hex": "#232831",
+          "coverage": 0.0114
+        },
+        {
+          "hex": "#9a9da8",
+          "coverage": 0.0088
+        }
+      ],
+      "detail": {
+        "energy": 29.3973
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "preview-refero",
+      "kind": "image",
+      "note": "Source-page preview for Refero; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.1706,
+        "y": 0.7598,
+        "w": 0.1901,
+        "h": 0.1445
+      },
+      "px": {
+        "x": 262,
+        "y": 778,
+        "w": 292,
+        "h": 148
+      },
+      "aspect": 1.973,
+      "palette": [
+        {
+          "hex": "#f6f7f8",
+          "coverage": 0.7401
+        },
+        {
+          "hex": "#c9ddf5",
+          "coverage": 0.1253
+        },
+        {
+          "hex": "#0d1115",
+          "coverage": 0.0745
+        },
+        {
+          "hex": "#212c2e",
+          "coverage": 0.043
+        },
+        {
+          "hex": "#56595e",
+          "coverage": 0.0171
+        }
+      ],
+      "detail": {
+        "energy": 29.849
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-refero.png",
+      "text": null
+    },
+    {
+      "id": "card-title-refero",
+      "kind": "text",
+      "note": "Resource title Refero",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.1758,
+        "y": 0.9102,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 270,
+        "y": 932,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9374
+        },
+        {
+          "hex": "#080810",
+          "coverage": 0.0263
+        },
+        {
+          "hex": "#414956",
+          "coverage": 0.0163
+        },
+        {
+          "hex": "#787d88",
+          "coverage": 0.0113
+        },
+        {
+          "hex": "#262d46",
+          "coverage": 0.0088
+        }
+      ],
+      "detail": {
+        "energy": 26.542
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 6,
+          "capHeightPx": 12.6,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.9696,
+          "advTall": 0.9696,
+          "advX": 0.93,
+          "gap": 0.0396,
+          "xRatio": 0.7434,
+          "stemW": 0.2149,
+          "contrast": 1.1545,
+          "serif": 0.8272,
+          "densTall": 0.6199,
+          "densX": 0.6577,
+          "weight": 0.6199
+        },
+        "widthClass": "wide",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "preview-deck-gallery",
+      "kind": "image",
+      "note": "Source-page preview for Deck.gallery; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.3698,
+        "y": 0.7598,
+        "w": 0.1901,
+        "h": 0.1445
+      },
+      "px": {
+        "x": 568,
+        "y": 778,
+        "w": 292,
+        "h": 148
+      },
+      "aspect": 1.973,
+      "palette": [
+        {
+          "hex": "#f6f6f7",
+          "coverage": 0.7479
+        },
+        {
+          "hex": "#0c1016",
+          "coverage": 0.1249
+        },
+        {
+          "hex": "#081939",
+          "coverage": 0.0765
+        },
+        {
+          "hex": "#e9ddc5",
+          "coverage": 0.0311
+        },
+        {
+          "hex": "#c1cad1",
+          "coverage": 0.0197
+        }
+      ],
+      "detail": {
+        "energy": 38.3702
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-deck-gallery.png",
+      "text": null
+    },
+    {
+      "id": "card-title-deck-gallery",
+      "kind": "text",
+      "note": "Resource title Deck.gallery",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.375,
+        "y": 0.9102,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 576,
+        "y": 932,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9016
+        },
+        {
+          "hex": "#5c5e6c",
+          "coverage": 0.0386
+        },
+        {
+          "hex": "#0a0a15",
+          "coverage": 0.0299
+        },
+        {
+          "hex": "#bcbec7",
+          "coverage": 0.0249
+        },
+        {
+          "hex": "#303444",
+          "coverage": 0.005
+        }
+      ],
+      "detail": {
+        "energy": 43.7996
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 12,
+          "capHeightPx": 12.6,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6357,
+          "advTall": 0.437,
+          "advX": 0.6555,
+          "gap": 0.0795,
+          "xRatio": 0.7401,
+          "stemW": 0.2148,
+          "contrast": 1.1304,
+          "serif": 0.7232,
+          "densTall": 0.7174,
+          "densX": 0.6879,
+          "weight": 0.7174
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "preview-getdesign-ai",
+      "kind": "image",
+      "note": "Source-page preview for getdesign.ai; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.569,
+        "y": 0.7598,
+        "w": 0.1901,
+        "h": 0.1445
+      },
+      "px": {
+        "x": 874,
+        "y": 778,
+        "w": 292,
+        "h": 148
+      },
+      "aspect": 1.973,
+      "palette": [
+        {
+          "hex": "#f6f6f7",
+          "coverage": 0.8155
+        },
+        {
+          "hex": "#121211",
+          "coverage": 0.0499
+        },
+        {
+          "hex": "#c0c1c3",
+          "coverage": 0.0491
+        },
+        {
+          "hex": "#cea2f8",
+          "coverage": 0.0476
+        },
+        {
+          "hex": "#3c5140",
+          "coverage": 0.0378
+        }
+      ],
+      "detail": {
+        "energy": 35.3584
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-getdesign-ai.png",
+      "text": null
+    },
+    {
+      "id": "card-title-getdesign-ai",
+      "kind": "text",
+      "note": "Resource title getdesign.ai",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.5742,
+        "y": 0.9102,
+        "w": 0.1745,
+        "h": 0.0254
+      },
+      "px": {
+        "x": 882,
+        "y": 932,
+        "w": 268,
+        "h": 26
+      },
+      "aspect": 10.3077,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9531
+        },
+        {
+          "hex": "#b0b1ba",
+          "coverage": 0.0309
+        },
+        {
+          "hex": "#40404d",
+          "coverage": 0.0074
+        },
+        {
+          "hex": "#75757e",
+          "coverage": 0.0062
+        },
+        {
+          "hex": "#081018",
+          "coverage": 0.0025
+        }
+      ],
+      "detail": {
+        "energy": 24.3237
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 8,
+          "capHeightPx": 12.6,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6759,
+          "advTall": 0.4175,
+          "advX": 1.0735,
+          "gap": 0.0795,
+          "xRatio": 0.7411,
+          "stemW": 0.2054,
+          "contrast": 1.1153,
+          "serif": 0.4612,
+          "densTall": 0.6383,
+          "densX": 0.6603,
+          "weight": 0.6383
+        },
+        "widthClass": "wide",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "inspector-title",
+      "kind": "text",
+      "note": "Selected resource name Mobbin",
+      "grid": null,
+      "box": {
+        "x": 0.819,
+        "y": 0.0273,
+        "w": 0.1432,
+        "h": 0.0293
+      },
+      "px": {
+        "x": 1258,
+        "y": 28,
+        "w": 220,
+        "h": 30
+      },
+      "aspect": 7.3333,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.878
+        },
+        {
+          "hex": "#0d0e0f",
+          "coverage": 0.0569
+        },
+        {
+          "hex": "#5e5f5f",
+          "coverage": 0.0298
+        },
+        {
+          "hex": "#c5c5c6",
+          "coverage": 0.0217
+        },
+        {
+          "hex": "#98989d",
+          "coverage": 0.0136
+        }
+      ],
+      "detail": {
+        "energy": 30.4554
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 6,
+          "capHeightPx": 17,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.7054,
+          "advTall": 0.7054,
+          "advX": 0.676,
+          "gap": 0.1176,
+          "xRatio": 0.7472,
+          "stemW": 0.1952,
+          "contrast": 1.0766,
+          "serif": null,
+          "densTall": 0.6029,
+          "densX": 0.6072,
+          "weight": 0.6029
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "inspector-preview",
+      "kind": "image",
+      "note": "Actual Mobbin source-page preview; preserve source truth rather than mocked app screens",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.7813,
+        "y": 0.0781,
+        "w": 0.207,
+        "h": 0.2617
+      },
+      "px": {
+        "x": 1200,
+        "y": 80,
+        "w": 318,
+        "h": 268
+      },
+      "aspect": 1.1866,
+      "palette": [
+        {
+          "hex": "#eff3f6",
+          "coverage": 0.5776
+        },
+        {
+          "hex": "#0b1619",
+          "coverage": 0.1912
+        },
+        {
+          "hex": "#272a36",
+          "coverage": 0.12
+        },
+        {
+          "hex": "#a9bcdd",
+          "coverage": 0.0919
+        },
+        {
+          "hex": "#526483",
+          "coverage": 0.0194
+        }
+      ],
+      "detail": {
+        "energy": 27.3419
+      },
+      "medium": "raster",
+      "plate": "assets/plates/inspector-preview.png",
+      "text": null
+    },
+    {
+      "id": "inspector-kind",
+      "kind": "text",
+      "note": "App screens and flows resource kind",
+      "grid": null,
+      "box": {
+        "x": 0.7832,
+        "y": 0.3564,
+        "w": 0.2018,
+        "h": 0.0234
+      },
+      "px": {
+        "x": 1203,
+        "y": 365,
+        "w": 310,
+        "h": 24
+      },
+      "aspect": 12.9167,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8606
+        },
+        {
+          "hex": "#090b13",
+          "coverage": 0.0582
+        },
+        {
+          "hex": "#50525d",
+          "coverage": 0.0388
+        },
+        {
+          "hex": "#898e97",
+          "coverage": 0.0303
+        },
+        {
+          "hex": "#c3c2cb",
+          "coverage": 0.0121
+        }
+      ],
+      "detail": {
+        "energy": 62.2663
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 16,
+          "capHeightPx": 13.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6664,
+          "advTall": 0.6294,
+          "advX": 0.6664,
+          "gap": 0.074,
+          "xRatio": 0.7578,
+          "stemW": 0.2051,
+          "contrast": 1.1164,
+          "serif": null,
+          "densTall": 0.5786,
+          "densX": 0.6362,
+          "weight": 0.5786
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "inspector-purpose",
+      "kind": "text",
+      "note": "Selected resource original editorial description",
+      "grid": null,
+      "box": {
+        "x": 0.7832,
+        "y": 0.3916,
+        "w": 0.2018,
+        "h": 0.0537
+      },
+      "px": {
+        "x": 1203,
+        "y": 401,
+        "w": 310,
+        "h": 55
+      },
+      "aspect": 5.6364,
+      "palette": [
+        {
+          "hex": "#f7f8f8",
+          "coverage": 0.8709
+        },
+        {
+          "hex": "#c2c5d2",
+          "coverage": 0.0689
+        },
+        {
+          "hex": "#7c8299",
+          "coverage": 0.0562
+        },
+        {
+          "hex": "#525b78",
+          "coverage": 0.0025
+        },
+        {
+          "hex": "#9dadad",
+          "coverage": 0.0015
+        }
+      ],
+      "detail": {
+        "energy": 34.2816
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 74,
+          "capHeightPx": 10.8,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5842,
+          "advTall": 0.4481,
+          "advX": 0.5924,
+          "gap": 0.0889,
+          "xRatio": 0.7267,
+          "stemW": 0.1762,
+          "contrast": 1.0718,
+          "serif": 0.5051,
+          "densTall": 0.5311,
+          "densX": 0.5887,
+          "weight": 0.5311
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "inspector-access",
+      "kind": "control",
+      "note": "Documented MCP access",
+      "grid": null,
+      "reviewGroup": "inspector-fact",
+      "box": {
+        "x": 0.7813,
+        "y": 0.4688,
+        "w": 0.207,
+        "h": 0.0605
+      },
+      "px": {
+        "x": 1200,
+        "y": 480,
+        "w": 318,
+        "h": 62
+      },
+      "aspect": 5.129,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.9905
+        },
+        {
+          "hex": "#c8c8d8",
+          "coverage": 0.0036
+        },
+        {
+          "hex": "#adc3f8",
+          "coverage": 0.0027
+        },
+        {
+          "hex": "#1b52f8",
+          "coverage": 0.0023
+        },
+        {
+          "hex": "#585878",
+          "coverage": 0.0009
+        }
+      ],
+      "detail": {
+        "energy": 7.668
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "inspector-platforms",
+      "kind": "control",
+      "note": "Documented supported clients",
+      "grid": null,
+      "reviewGroup": "inspector-fact",
+      "box": {
+        "x": 0.7813,
+        "y": 0.5293,
+        "w": 0.207,
+        "h": 0.0605
+      },
+      "px": {
+        "x": 1200,
+        "y": 542,
+        "w": 318,
+        "h": 62
+      },
+      "aspect": 5.129,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9559
+        },
+        {
+          "hex": "#4b5163",
+          "coverage": 0.0202
+        },
+        {
+          "hex": "#a0a3a9",
+          "coverage": 0.0147
+        },
+        {
+          "hex": "#383e42",
+          "coverage": 0.0046
+        },
+        {
+          "hex": "#787b90",
+          "coverage": 0.0046
+        }
+      ],
+      "detail": {
+        "energy": 19.4145
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "inspector-price",
+      "kind": "control",
+      "note": "Pro pricing with annual billing qualifier",
+      "grid": null,
+      "reviewGroup": "inspector-fact",
+      "box": {
+        "x": 0.7813,
+        "y": 0.5928,
+        "w": 0.207,
+        "h": 0.0605
+      },
+      "px": {
+        "x": 1200,
+        "y": 607,
+        "w": 318,
+        "h": 62
+      },
+      "aspect": 5.129,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9477
+        },
+        {
+          "hex": "#b3b7c6",
+          "coverage": 0.0159
+        },
+        {
+          "hex": "#858fa1",
+          "coverage": 0.0132
+        },
+        {
+          "hex": "#080819",
+          "coverage": 0.0118
+        },
+        {
+          "hex": "#666b84",
+          "coverage": 0.0114
+        }
+      ],
+      "detail": {
+        "energy": 19.4257
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "inspector-status",
+      "kind": "control",
+      "note": "Connection not tested verification label",
+      "grid": null,
+      "reviewGroup": "inspector-fact",
+      "box": {
+        "x": 0.7813,
+        "y": 0.6777,
+        "w": 0.207,
+        "h": 0.0605
+      },
+      "px": {
+        "x": 1200,
+        "y": 694,
+        "w": 318,
+        "h": 62
+      },
+      "aspect": 5.129,
+      "palette": [
+        {
+          "hex": "#f6f7f8",
+          "coverage": 0.7559
+        },
+        {
+          "hex": "#1958f8",
+          "coverage": 0.1841
+        },
+        {
+          "hex": "#82899f",
+          "coverage": 0.028
+        },
+        {
+          "hex": "#b9bcca",
+          "coverage": 0.0203
+        },
+        {
+          "hex": "#545d74",
+          "coverage": 0.0117
+        }
+      ],
+      "detail": {
+        "energy": 25.5994
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "copy-brief",
+      "kind": "control",
+      "note": "Primary cobalt Copy agent brief action",
+      "grid": null,
+      "box": {
+        "x": 0.7832,
+        "y": 0.7256,
+        "w": 0.2025,
+        "h": 0.0469
+      },
+      "px": {
+        "x": 1203,
+        "y": 743,
+        "w": 311,
+        "h": 48
+      },
+      "aspect": 6.4792,
+      "palette": [
+        {
+          "hex": "#1a58f8",
+          "coverage": 0.9236
+        },
+        {
+          "hex": "#eff4f8",
+          "coverage": 0.0373
+        },
+        {
+          "hex": "#b6cef8",
+          "coverage": 0.0156
+        },
+        {
+          "hex": "#7ea7f8",
+          "coverage": 0.012
+        },
+        {
+          "hex": "#467bf5",
+          "coverage": 0.0114
+        }
+      ],
+      "detail": {
+        "energy": 17.6483
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "visit-resource",
+      "kind": "control",
+      "note": "Secondary Visit resource action",
+      "grid": null,
+      "box": {
+        "x": 0.7832,
+        "y": 0.7832,
+        "w": 0.2025,
+        "h": 0.0469
+      },
+      "px": {
+        "x": 1203,
+        "y": 802,
+        "w": 311,
+        "h": 48
+      },
+      "aspect": 6.4792,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.9573
+        },
+        {
+          "hex": "#c0c3cf",
+          "coverage": 0.0162
+        },
+        {
+          "hex": "#798092",
+          "coverage": 0.0132
+        },
+        {
+          "hex": "#3f475b",
+          "coverage": 0.0072
+        },
+        {
+          "hex": "#222848",
+          "coverage": 0.006
+        }
+      ],
+      "detail": {
+        "energy": 12.7131
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "card-surface-0-0",
+      "kind": "chrome",
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately.",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.1706,
+        "y": 0.168,
+        "w": 0.1914,
+        "h": 0.2852
+      },
+      "px": {
+        "x": 262,
+        "y": 172,
+        "w": 294,
+        "h": 292
+      },
+      "aspect": 1.0068,
+      "palette": [
+        {
+          "hex": "#f6f6f6",
+          "coverage": 0.4348
+        },
+        {
+          "hex": "#0f0f12",
+          "coverage": 0.4245
+        },
+        {
+          "hex": "#443e3e",
+          "coverage": 0.075
+        },
+        {
+          "hex": "#6f5f56",
+          "coverage": 0.0374
+        },
+        {
+          "hex": "#c4cedb",
+          "coverage": 0.0283
+        }
+      ],
+      "detail": {
+        "energy": 35.7723
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": true
+      }
+    },
+    {
+      "id": "card-surface-0-1",
+      "kind": "chrome",
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately.",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.3698,
+        "y": 0.168,
+        "w": 0.1914,
+        "h": 0.2852
+      },
+      "px": {
+        "x": 568,
+        "y": 172,
+        "w": 294,
+        "h": 292
+      },
+      "aspect": 1.0068,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.7312
+        },
+        {
+          "hex": "#16181f",
+          "coverage": 0.1196
+        },
+        {
+          "hex": "#d6e7c3",
+          "coverage": 0.0567
+        },
+        {
+          "hex": "#c9e4f7",
+          "coverage": 0.0506
+        },
+        {
+          "hex": "#eddeed",
+          "coverage": 0.042
+        }
+      ],
+      "detail": {
+        "energy": 28.2496
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "card-surface-0-2",
+      "kind": "chrome",
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately.",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.569,
+        "y": 0.168,
+        "w": 0.1914,
+        "h": 0.2852
+      },
+      "px": {
+        "x": 874,
+        "y": 172,
+        "w": 294,
+        "h": 292
+      },
+      "aspect": 1.0068,
+      "palette": [
+        {
+          "hex": "#f3f3f5",
+          "coverage": 0.4609
+        },
+        {
+          "hex": "#17181b",
+          "coverage": 0.4311
+        },
+        {
+          "hex": "#d1a18a",
+          "coverage": 0.0443
+        },
+        {
+          "hex": "#61a6e8",
+          "coverage": 0.0334
+        },
+        {
+          "hex": "#4b4d54",
+          "coverage": 0.0303
+        }
+      ],
+      "detail": {
+        "energy": 32.049
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "card-surface-1-0",
+      "kind": "chrome",
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately.",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.1706,
+        "y": 0.4668,
+        "w": 0.1914,
+        "h": 0.2822
+      },
+      "px": {
+        "x": 262,
+        "y": 478,
+        "w": 294,
+        "h": 289
+      },
+      "aspect": 1.0173,
+      "palette": [
+        {
+          "hex": "#f7f5f4",
+          "coverage": 0.928
+        },
+        {
+          "hex": "#cbd1dd",
+          "coverage": 0.0221
+        },
+        {
+          "hex": "#2d44ee",
+          "coverage": 0.0206
+        },
+        {
+          "hex": "#14141b",
+          "coverage": 0.0151
+        },
+        {
+          "hex": "#f8bbbb",
+          "coverage": 0.0142
+        }
+      ],
+      "detail": {
+        "energy": 23.9253
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "card-surface-1-1",
+      "kind": "chrome",
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately.",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.3698,
+        "y": 0.4668,
+        "w": 0.1914,
+        "h": 0.2822
+      },
+      "px": {
+        "x": 568,
+        "y": 478,
+        "w": 294,
+        "h": 289
+      },
+      "aspect": 1.0173,
+      "palette": [
+        {
+          "hex": "#f3f5f8",
+          "coverage": 0.735
+        },
+        {
+          "hex": "#0a1115",
+          "coverage": 0.1155
+        },
+        {
+          "hex": "#1d2435",
+          "coverage": 0.0764
+        },
+        {
+          "hex": "#cadbf5",
+          "coverage": 0.0371
+        },
+        {
+          "hex": "#90a6c4",
+          "coverage": 0.036
+        }
+      ],
+      "detail": {
+        "energy": 32.0767
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": true
+      }
+    },
+    {
+      "id": "card-surface-1-2",
+      "kind": "chrome",
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately.",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.569,
+        "y": 0.4668,
+        "w": 0.1914,
+        "h": 0.2822
+      },
+      "px": {
+        "x": 874,
+        "y": 478,
+        "w": 294,
+        "h": 289
+      },
+      "aspect": 1.0173,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8632
+        },
+        {
+          "hex": "#f8d9e4",
+          "coverage": 0.1021
+        },
+        {
+          "hex": "#c0c0c7",
+          "coverage": 0.0201
+        },
+        {
+          "hex": "#111219",
+          "coverage": 0.0086
+        },
+        {
+          "hex": "#eb5d51",
+          "coverage": 0.0059
+        }
+      ],
+      "detail": {
+        "energy": 21.0724
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "card-surface-2-0",
+      "kind": "chrome",
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately.",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.1706,
+        "y": 0.7598,
+        "w": 0.1914,
+        "h": 0.2246
+      },
+      "px": {
+        "x": 262,
+        "y": 778,
+        "w": 294,
+        "h": 230
+      },
+      "aspect": 1.2783,
+      "palette": [
+        {
+          "hex": "#f5f6f8",
+          "coverage": 0.8399
+        },
+        {
+          "hex": "#c3d8f4",
+          "coverage": 0.0629
+        },
+        {
+          "hex": "#0d1115",
+          "coverage": 0.0504
+        },
+        {
+          "hex": "#1f2a2c",
+          "coverage": 0.0262
+        },
+        {
+          "hex": "#9ba2ae",
+          "coverage": 0.0205
+        }
+      ],
+      "detail": {
+        "energy": 28.2792
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "card-surface-2-1",
+      "kind": "chrome",
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately.",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.3698,
+        "y": 0.7598,
+        "w": 0.1914,
+        "h": 0.2246
+      },
+      "px": {
+        "x": 568,
+        "y": 778,
+        "w": 294,
+        "h": 230
+      },
+      "aspect": 1.2783,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8247
+        },
+        {
+          "hex": "#0b1016",
+          "coverage": 0.0846
+        },
+        {
+          "hex": "#081939",
+          "coverage": 0.0496
+        },
+        {
+          "hex": "#9ba0ad",
+          "coverage": 0.0215
+        },
+        {
+          "hex": "#e9dcc5",
+          "coverage": 0.0197
+        }
+      ],
+      "detail": {
+        "energy": 31.7933
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "card-surface-2-2",
+      "kind": "chrome",
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately.",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.569,
+        "y": 0.7598,
+        "w": 0.1914,
+        "h": 0.2246
+      },
+      "px": {
+        "x": 874,
+        "y": 778,
+        "w": 294,
+        "h": 230
+      },
+      "aspect": 1.2783,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8819
+        },
+        {
+          "hex": "#111112",
+          "coverage": 0.034
+        },
+        {
+          "hex": "#bcbec4",
+          "coverage": 0.0295
+        },
+        {
+          "hex": "#cea2f8",
+          "coverage": 0.0286
+        },
+        {
+          "hex": "#81858b",
+          "coverage": 0.026
+        }
+      ],
+      "detail": {
+        "energy": 27.453
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "inspector-icon",
+      "kind": "chrome",
+      "note": "Selected resource logo",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.7813,
+        "y": 0.0176,
+        "w": 0.0313,
+        "h": 0.043
+      },
+      "px": {
+        "x": 1200,
+        "y": 18,
+        "w": 48,
+        "h": 44
+      },
+      "aspect": 1.0909,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.6792
+        },
+        {
+          "hex": "#090909",
+          "coverage": 0.2417
+        },
+        {
+          "hex": "#585b5b",
+          "coverage": 0.0458
+        },
+        {
+          "hex": "#c6c6c6",
+          "coverage": 0.0292
+        },
+        {
+          "hex": "#888888",
+          "coverage": 0.0042
+        }
+      ],
+      "detail": {
+        "energy": 7.3991
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "inspector-rule",
+      "kind": "chrome",
+      "note": "Resource purpose surface with dividing rule",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.7773,
+        "y": 0.3418,
+        "w": 0.2155,
+        "h": 0.123
+      },
+      "px": {
+        "x": 1194,
+        "y": 350,
+        "w": 331,
+        "h": 126
+      },
+      "aspect": 2.627,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9292
+        },
+        {
+          "hex": "#c8cbd6",
+          "coverage": 0.0274
+        },
+        {
+          "hex": "#757b91",
+          "coverage": 0.0215
+        },
+        {
+          "hex": "#9ca0b0",
+          "coverage": 0.0119
+        },
+        {
+          "hex": "#090a12",
+          "coverage": 0.01
+        }
+      ],
+      "detail": {
+        "energy": 25.3205
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "inspector-price-billing",
+      "kind": "chrome",
+      "note": "Annual billing qualification",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.7813,
+        "y": 0.6475,
+        "w": 0.207,
+        "h": 0.0264
+      },
+      "px": {
+        "x": 1200,
+        "y": 663,
+        "w": 318,
+        "h": 27
+      },
+      "aspect": 11.7778,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 1
+        }
+      ],
+      "detail": {
+        "energy": 2.3059
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "grid-heading",
+      "kind": "chrome",
+      "note": "Collection heading and resource count surface",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.1706,
+        "y": 0.0869,
+        "w": 0.5846,
+        "h": 0.0684
+      },
+      "px": {
+        "x": 262,
+        "y": 89,
+        "w": 898,
+        "h": 70
+      },
+      "aspect": 12.8286,
+      "palette": [
+        {
+          "hex": "#f7f8f8",
+          "coverage": 0.9467
+        },
+        {
+          "hex": "#090b1c",
+          "coverage": 0.0313
+        },
+        {
+          "hex": "#636982",
+          "coverage": 0.0106
+        },
+        {
+          "hex": "#9499ab",
+          "coverage": 0.0087
+        },
+        {
+          "hex": "#151b3b",
+          "coverage": 0.0027
+        }
+      ],
+      "detail": {
+        "energy": 26.575
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    }
+  ],
+  "compSha256": "4623dcfa613dfbac10874a6b56e11b91764cc981ec08c251da7944229ebd4ce8",
+  "regionsSource": {
+    "path": ".impeccable/build/regions.json",
+    "sha256": "fbce5c951e8d113c8361fdcc989763a49bd28fdeff319be6364604112241903d"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "6ad8698e0e0a7ca78ea65b87",
+  "site_id": "dda58790-b835-43e6-acff-dab89a38211a",
+  "build_id": null,
+  "state": "ready",
+  "name": "agentswipefile",
+  "url": "http://agentswipefile.netlify.app",
+  "ssl_url": "https://agentswipefile.netlify.app",
+  "admin_url": "https://app.netlify.com/projects/agentswipefile",
+  "deploy_url": "http://6ad8698e0e0a7ca78ea65b87--agentswipefile.netlify.app",
+  "deploy_ssl_url": "https://6ad8698e0e0a7ca78ea65b87--agentswipefile.netlify.app",
+  "created_at": "2026-10-21T07:28:14.145Z",
+  "updated_at": "2026-10-21T07:28:19.859Z",
+  "user_id": "693f4d3a7ffa03aaa6777df8",
+  "error_message": null,
+  "required": [],
+  "required_functions": [],
+  "required_edge_functions": [],
+  "required_server": [],
+  "commit_ref": null,
+  "review_id": null,
+  "branch": null,
+  "commit_url": null,
+  "skipped": null,
+  "locked": null,
+  "title": "Clean verified launch build",
+  "commit_message": null,
+  "review_url": null,
+  "published_at": "2026-10-21T07:28:15.207Z",
+  "context": "production",
+  "deploy_time": 1,
+  "available_functions": [],
+  "screenshot_url": "https://d33wubrfki0l68.cloudfront.net/6ad8698e0e0a7ca78ea65b87/screenshot_2026-10-21-07-28-16-0000.webp",
+  "committer": null,
+  "skipped_log": null,
+  "manual_deploy": false,
+  "plugin_state": "none",
+  "lighthouse_plugin_scores": null,
+  "links": {
+    "permalink": "https://6ad8698e0e0a7ca78ea65b87--agentswipefile.netlify.app",
+    "alias": "https://agentswipefile.netlify.app",
+    "branch": null
+  },
+  "framework": null,
+  "entry_path": null,
+  "views_count": null,
+  "function_schedules": [],
+  "public_repo": null,
+  "pending_review_reason": null,
+  "lighthouse": null,
+  "edge_functions_present": null,
+  "expires_at": null,
+  "blobs_region": "us-east-2",
+  "deploy_validations_report": null,
+  "strict_contributor_verification_failure": false,
+  "agent_runner_id": null,
+  "deploy_source": "api",
+  "database_branch_id": null,
+  "database_migrations": null,
+  "database_snapshots": null,
+  "skew_protection_token": "d8f841e5d60c3a38ad514a8b98b92afb48deef1909abfdc9b714dcf5cdc9f9e2366164383639386530653061376361373865613635623837",
+  "has_source_zip": false,
+  "subdomain_alias": "6ad8698e0e0a7ca78ea65b87",
+  "functions_region": "cmh",
+  "functions_region_overrides": [],
+  "server": null,
+  "summary": {
+    "status": "ready",
+    "messages": [
+      {
+        "type": "info",
+        "title": "All files already uploaded",
+        "description": "All files already uploaded by a previous deploy with the same commits.",
+        "details": null
+      },
+      {
+        "type": "info",
+        "title": "2 redirect rules processed",
+        "description": "All redirect rules deployed without errors.",
+        "details": ""
+      },
+      {
+        "type": "info",
+        "title": "4 header rules processed",
+        "description": "All header rules deployed without errors.",
+        "details": ""
+      },
+      {
+        "type": "info",
+        "title": "No functions deployed",
+        "description": "This deploy did not include any functions. [Learn more about Netlify Functions](https://docs.netlify.com/functions/overview/)",
+        "details": null
+      },
+      {
+        "type": "info",
+        "title": "No edge functions deployed",
+        "description": "This deploy did not include any edge functions. [Learn more about Edge Functions](https://docs.netlify.com/edge-functions/overview/)",
+        "details": null
+      }
+    ]
+  }
+}

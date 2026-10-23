@@ -1,0 +1,67 @@
+"""Verify additive classification, useful facets and source-faithful agent matching."""
+from pathlib import Path
+import json
+import importlib.util
+import unittest
+from bs4 import BeautifulSoup
+
+ROOT=Path(__file__).resolve().parents[1]
+RES=json.loads((ROOT/'data/resources.json').read_text())
+BASE=json.loads((ROOT/'research/taxonomy-2026-10-21/baseline-resources.json').read_text())
+COLLECTIONS=json.loads((ROOT/'data/collections.json').read_text())
+SECTIONS=json.loads((ROOT/'data/section-types.json').read_text())
+spec=importlib.util.spec_from_file_location('finder',ROOT/'public-skill/skills/agentswipefile/scripts/find_resources.py')
+finder=importlib.util.module_from_spec(spec);spec.loader.exec_module(finder)
+
+class DiscoveryTests(unittest.TestCase):
+ def test_existing_facts_are_unchanged(self):
+  self.assertEqual(len(RES),109)
+  for old,new in zip(BASE,RES):
+   self.assertEqual(old,{k:v for k,v in new.items() if k not in ('collections','sectionTypes')})
+
+ def test_reviewed_multi_membership_and_conservative_boundaries(self):
+  self.assertGreater(sum(len(r['collections'])>1 for r in RES),20)
+  by_slug={r['slug']:r for r in RES}
+  self.assertNotIn('motion-interactions',by_slug['hookest']['collections'])
+  self.assertNotIn('design-context',by_slug['mobbin']['collections'])
+  self.assertIn('product-ui',by_slug['refero']['collections'])
+  for r in RES:
+   self.assertTrue(set(r['collections'])<=set(COLLECTIONS))
+   self.assertTrue(set(r['sectionTypes'])<=set(SECTIONS))
+   if r['sectionTypes']:self.assertIn('website-sections',r['collections'])
+
+ def test_collection_pages_and_facets_match_the_catalog(self):
+  for key in COLLECTIONS:
+   members=[r for r in RES if key in r['collections']]
+   self.assertGreaterEqual(len(members),3)
+   soup=BeautifulSoup((ROOT/f'dist/collections/{key}/index.html').read_text(),'html.parser')
+   self.assertEqual([x['data-resource'] for x in soup.select('.studio-card')],[r['slug'] for r in members])
+   graph=json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+   page=next(n for n in graph if n['@type']=='CollectionPage')
+   listing=next(n for n in graph if n.get('@id')==page['mainEntity']['@id'])
+   self.assertEqual(listing['numberOfItems'],len(members))
+   self.assertIsNone(soup.select_one('#topic-filter'))
+   for option in soup.select('#access-filter option')[1:]:
+    key=option['value']
+    if key=='free':count=sum(r['workflow']['pricing']['freeAccess'] is True for r in members)
+    elif key=='agent':count=sum(any(c['status']=='documented' for c in r['workflow']['capabilities'].values()) for r in members)
+    else:count=sum(r['workflow']['capabilities'].get(key,{}).get('status')=='documented' for r in members)
+    self.assertGreaterEqual(count,3)
+    self.assertLess(count,len(members))
+   for option in soup.select('#section-filter option')[1:]:
+    count=sum(option['value'] in r['sectionTypes'] for r in members)
+    self.assertGreaterEqual(count,3)
+    self.assertLess(count,len(members))
+
+ def test_new_helper_filters_intersect(self):
+  results=finder.shortlist({'resources':RES},collection='website-sections',section='pricing',limit=50)
+  self.assertEqual(len(results),4)
+  self.assertTrue(all('website-sections' in r['collections'] and 'pricing' in r['sectionTypes'] for r in results))
+  self.assertEqual(finder.shortlist({'resources':RES},collection='brand-identity',section='pricing'),[])
+
+ def test_non_catalog_pages_do_not_ship_the_entire_search_index(self):
+  for path,count in [('resources/mobbin/index.html',1),('about/index.html',0)]:
+   soup=BeautifulSoup((ROOT/'dist'/path).read_text(),'html.parser')
+   self.assertEqual(len(json.loads(soup.select_one('#resource-metadata').string)),count)
+
+if __name__=='__main__':unittest.main()

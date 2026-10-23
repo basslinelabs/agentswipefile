@@ -1,0 +1,29 @@
+[
+  {
+    "page": "https://agentswipefile.com/",
+    "validItems": 1,
+    "types": [
+      "Organization"
+    ],
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=NZQe8uBS0cBtd52gRWxyxQ"
+  },
+  {
+    "page": "https://agentswipefile.com/libraries/context/",
+    "validItems": 2,
+    "types": [
+      "Breadcrumbs",
+      "Organization"
+    ],
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=BYHegwPyV9DjU5p0sLjNlw"
+  },
+  {
+    "page": "https://agentswipefile.com/resources/curated/",
+    "validItems": 3,
+    "types": [
+      "Articles",
+      "Breadcrumbs",
+      "Organization"
+    ],
+    "resultUrl": "https://search.google.com/test/rich-results/result?id=487TV86eqJ5AHlMidrvZQQ"
+  }
+]

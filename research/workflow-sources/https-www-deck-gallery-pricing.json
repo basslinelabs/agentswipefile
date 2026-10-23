@@ -1,0 +1,42 @@
+{
+  "url": "https://www.deck.gallery/pricing/",
+  "kind": "pricing",
+  "text": "Membership - Deck.gallery\nVerify your email to access your membership\nVerify email\nPay monthly\nSave with yearly\nFree\nTry the library\n$\n0\nFree\n\u2713\nToday\u2019s new deck\n\u2713\n6 slides per archived deck\nJoin free\n1 person\nPopular\nPro\nFull access\n$\n12\nper month, billed yearly\nNew deck every day\n200+ full decks\n9,000+ slides\nSearch & filters\nGet Pro\n1 person\nTeam\nFor teams\n$\n16\nper person per month, billed yearly\nEverything in Pro\nMember management\nOne bill\nGet Team\nUp to 20 people\nHere for the Marketplace?\nMembership gives you access to the reference library, not editable files. Templates are available to buy separately in the\nMarketplace\n.\nCancel future renewals through your\naccount\n. Your access continues until the paid period ends. Membership payments are non-refundable, except where required by law.\nMembership terms\nDeck.Gallery Pro\nFull archive with 9,000+ slides and 200+ decks\n$\n12\nper month, billed yearly\nYearly\nSave $36\nwith yearly billing\n$144/year\nNew deck every day\n200+ full decks\n9,000+ slides\nSearch & filters\nGet Pro\nDiscover the Team plan\nVerify email\nGet Pro\nAlready a member?\nSign in\nDiscover the Team plan",
+  "links": [
+    {
+      "label": "Verify email",
+      "url": "https://www.deck.gallery/account/"
+    },
+    {
+      "label": "Marketplace",
+      "url": "https://www.deck.gallery/marketplace/"
+    },
+    {
+      "label": "account",
+      "url": "https://www.deck.gallery/account/"
+    },
+    {
+      "label": "Membership terms",
+      "url": "https://www.deck.gallery/privacy/#terms"
+    },
+    {
+      "label": "Discover the Team plan",
+      "url": "https://www.deck.gallery/pricing/#team"
+    },
+    {
+      "label": "Verify email",
+      "url": "https://www.deck.gallery/account/"
+    },
+    {
+      "label": "Sign in",
+      "url": "https://www.deck.gallery/?auth=sign-in"
+    },
+    {
+      "label": "Discover the Team plan",
+      "url": "https://www.deck.gallery/pricing/#team"
+    }
+  ],
+  "finalUrl": "https://www.deck.gallery/pricing/",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

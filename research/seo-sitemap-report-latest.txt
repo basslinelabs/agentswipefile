@@ -1,0 +1,130 @@
+Browser tab: 14, Title: "Sitemaps", URL: "https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fagentswipefile.com%2F".
+1 AXWebArea Sitemaps, URL: search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+	2 container
+		3 container yDmH0d
+			4 container gb
+				5 container
+					6 button (collapsed) Description: Main menu, Secondary Actions: Expand
+						7 image
+					8 link Description: Google Search Console, Value: search.google.com/search-console?resource_id=https%3A%2F%2Fagentswipefile.com%2F, ID: sdgBod
+					9 container
+						10 combo box (collapsed, settable) Description: Inspect any URL in https://agentswipefile.com/, Secondary Actions: Expand
+					11 button Search
+						12 image
+					13 button Help
+					14 button User settings
+					15 container
+						16 button Unread messages: 1
+						17 text 1
+					18 button (collapsed) Description: Google apps, Secondary Actions: Expand
+					19 button (collapsed) Description: Google Account: Ramon Chanco (ramon@usebassline.com), Secondary Actions: Expand
+			20 container navigational drawer
+				21 container
+					22 container Primary
+						23 pop up button (collapsed) Description: Search property, Secondary Actions: Expand
+							24 image favicon
+							25 combo box (collapsed, settable) Description: https://agentswipefile.com/, Secondary Actions: Expand
+						26 container
+							27 link Description: Overview, Value: search.google.com/search-console?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							28 link Description: Insights, Value: search.google.com/search-console/performance/insights?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							29 link Description: Performance, Value: search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							30 button URL inspection
+								31 text URL inspection
+							32 container
+								33 text Indexing
+								34 button (expanded) Description: Indexing report section, Secondary Actions: Collapse
+								35 link Description: Pages, Value: search.google.com/search-console/index?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+								36 link Description: Sitemaps, Value: search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+								37 link Description: Removals, Value: search.google.com/search-console/removals?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							38 container
+								39 text Experience
+								40 button (expanded) Description: Experience report section, Secondary Actions: Collapse
+								41 link Description: Core Web Vitals, Value: search.google.com/search-console/core-web-vitals?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							42 container
+								43 text Security & Manual Actions
+								44 button (collapsed) Description: Security & Manual Actions report section, Secondary Actions: Expand
+							45 link Description: Links report, Value: search.google.com/search-console/links?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							46 link Description: Achievements, Value: search.google.com/search-console/achievements?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							47 link Description: Settings, Value: search.google.com/search-console/settings?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							48 button Submit feedback
+								49 text Submit feedback
+							50 button About Search Console
+								51 text About Search Console
+							52 link Description: Privacy, Value: myaccount.google.com/privacypolicy?hl=en
+							53 link Description: Terms, Value: myaccount.google.com/termsofservice?hl=en
+			54 container
+				55 container Breadcrumbs
+					56 heading Sitemaps, Value: 1
+						57 text Sitemaps
+				58 container
+					59 container
+						60 text Add a new sitemap https://agentswipefile.com/
+						61 container
+							62 text field (settable) Enter sitemap URL
+						63 button (disabled) SUBMIT
+							64 text SUBMIT
+					65 heading Submitted sitemaps, Value: 1
+						66 text Submitted sitemaps
+					67 pop up button (collapsed) Description: Filter table rows, Secondary Actions: Expand
+					68 table
+						69 row
+							70 cell
+								71 text Sitemap
+							72 cell
+								73 text Type
+							74 cell
+								75 text Submitted
+							76 cell
+								77 text Last read
+							78 cell
+								79 text Status
+							80 cell
+								81 text Discovered pages
+							82 cell
+								83 text Discovered videos
+						84 row
+							85 cell
+								86 text /sitemap.xml.gz
+							87 cell
+								88 text Unknown
+							89 cell
+								90 text Oct 21, 2026
+							91 cell
+								92 text Couldn't fetch
+							93 cell
+								94 text 0
+							95 cell
+								96 text 0
+							97 cell
+								98 pop up button (collapsed) Secondary Actions: Expand
+						99 row
+							100 cell
+								101 text /sitemap.xml
+							102 cell
+								103 text Unknown
+							104 cell
+								105 text Oct 21, 2026
+							106 cell
+								107 text Couldn't fetch
+							108 cell
+								109 text 0
+							110 cell
+								111 text 0
+							112 cell
+								113 pop up button (collapsed) Secondary Actions: Expand
+					114 text Rows per page:
+					115 list Number of rows per page
+						116 5
+						117 (selected) 10
+						118 25
+						119 50
+						120 100
+						121 250
+						122 500
+					123 text 1-2 of 2
+		124 container reCAPTCHA
+			125 AXWebArea reCAPTCHA, URL: google.com/recaptcha/api2/anchor?ar=1&k=6LeKMsIjAAAAAGP5PskdMId0tLXc7dL3LiO07Avf&co=aHR0cHM6Ly9zZWFyY2guZ29vZ2xlLmNvbTo0NDM.&hl=en&v=NhfdZHzre16wrc2m6BxEdu7J&size=invisible&anchor-ms=20000&execute-ms=30000&cb=y71f52x69yl2
+				126 text protected by 
+				127 text reCAPTCHA
+
+The focused UI element is 63 button (disabled) SUBMIT

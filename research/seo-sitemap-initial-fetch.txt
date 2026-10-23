@@ -1,0 +1,76 @@
+Browser tab: 14, Title: "Sitemaps", URL: "https://search.google.com/search-console/sitemaps/info-drilldown?resource_id=https:%2F%2Fagentswipefile.com%2F&sitemap=https:%2F%2Fagentswipefile.com%2Fsitemap.xml".
+1 AXWebArea Sitemaps, URL: search.google.com/search-console/sitemaps/info-drilldown?resource_id=https:%2F%2Fagentswipefile.com%2F&sitemap=https:%2F%2Fagentswipefile.com%2Fsitemap.xml
+	2 container
+		3 container yDmH0d
+			4 container gb
+				5 container
+					6 button (collapsed) Description: Main menu, Secondary Actions: Expand
+						7 image
+					8 link Description: Google Search Console, Value: search.google.com/search-console?resource_id=https%3A%2F%2Fagentswipefile.com%2F, ID: sdgBod
+					9 container
+						10 combo box (collapsed, settable) Description: Inspect any URL in https://agentswipefile.com/, Secondary Actions: Expand
+					11 button Search
+						12 image
+					13 button Help
+					14 button User settings
+					15 container
+						16 button Unread messages: 1
+						54 text 1
+					18 button (collapsed) Description: Google apps, Secondary Actions: Expand
+					19 button (collapsed) Description: Google Account: Ramon Chanco (ramon@usebassline.com), Secondary Actions: Expand
+			20 container navigational drawer
+				21 container
+					22 container Primary
+						23 pop up button (collapsed) Description: Search property, Secondary Actions: Expand
+							24 image favicon
+							25 combo box (collapsed, settable) Description: https://agentswipefile.com/, Secondary Actions: Expand
+						26 container
+							27 link Description: Overview, Value: search.google.com/search-console?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							28 link Description: Insights, Value: search.google.com/search-console/performance/insights?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							29 link Description: Performance, Value: search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							30 button URL inspection
+								31 text URL inspection
+							32 container
+								33 text Indexing
+								34 button (expanded) Description: Indexing report section, Secondary Actions: Collapse
+								35 link Description: Pages, Value: search.google.com/search-console/index?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+								36 link Description: Sitemaps, Value: search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+								37 link Description: Removals, Value: search.google.com/search-console/removals?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							38 container
+								39 text Experience
+								40 button (expanded) Description: Experience report section, Secondary Actions: Collapse
+								41 link Description: Core Web Vitals, Value: search.google.com/search-console/core-web-vitals?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							42 container
+								43 text Security & Manual Actions
+								44 button (collapsed) Description: Security & Manual Actions report section, Secondary Actions: Expand
+							45 link Description: Links report, Value: search.google.com/search-console/links?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							46 link Description: Achievements, Value: search.google.com/search-console/achievements?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							47 link Description: Settings, Value: search.google.com/search-console/settings?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+							48 button Submit feedback
+								49 text Submit feedback
+							50 button About Search Console
+								51 text About Search Console
+							52 link Description: Privacy, Value: myaccount.google.com/privacypolicy?hl=en
+							53 link Description: Terms, Value: myaccount.google.com/termsofservice?hl=en
+			55 container
+				56 container Breadcrumbs
+					57 link Description: Sitemaps, Value: search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fagentswipefile.com%2F
+					58 heading /sitemap.xml, Value: 1
+						59 text /sitemap.xml
+				60 button OPEN SITEMAP
+					61 text OPEN SITEMAP
+				62 pop up button (collapsed) Description: More options..., Secondary Actions: Expand
+				63 container
+					64 text Last read
+					65 text 10/21/26
+					66 text Discovered pages
+					67 text 0
+					68 text Discovered videos
+					69 text 0
+					70 button (disabled) SEE PAGE INDEXING
+						71 text SEE PAGE INDEXING
+					72 button (disabled) SEE VIDEO PAGE INDEXING
+						73 text SEE VIDEO PAGE INDEXING
+					74 text Sitemap could not be read
+
+The focused UI element is 1 AXWebArea Sitemaps, URL: search.google.com/search-console/sitemaps/info-drilldown?resource_id=https:%2F%2Fagentswipefile.com%2F&sitemap=https:%2F%2Fagentswipefile.com%2Fsitemap.xml

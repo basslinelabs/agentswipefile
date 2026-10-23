@@ -1,0 +1,20 @@
+{
+  "order": [
+    "mobbin",
+    "bassline",
+    "refero"
+  ],
+  "featured": [
+    "mobbin",
+    "bassline",
+    "refero"
+  ],
+  "basslineLogoSource": "https://usebassline.com/favicon.svg?v=bassline-mark",
+  "basslineLogo": "/icons/bassline-official-mark.webp",
+  "scope": "Featured flags, curated order, official Bassline mark; pricing, integration facts and skill ranking preserved.",
+  "productionDeploy": "6ad93dd1185348236ab30bbb",
+  "liveVerified": true,
+  "localChecks": "92 HTML / 90 indexable pages; schema; 5 skill tests passed",
+  "sourceFacts": "All 66 records retained; only requested featured flags and Bassline icon changed",
+  "screenshot": "docs/screenshots/live-featured-mobbin-bassline-refero.jpg"
+}

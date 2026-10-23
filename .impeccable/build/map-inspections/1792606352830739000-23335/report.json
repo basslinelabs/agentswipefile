@@ -1,0 +1,3606 @@
+{
+  "tool": "comp-spec inspect-map",
+  "version": 1,
+  "referenceOnly": true,
+  "stateChanged": false,
+  "comp": ".impeccable/mocks/decision/studio-index.png",
+  "compSize": {
+    "width": 1536,
+    "height": 1024
+  },
+  "inputRegionCount": 62,
+  "regions": [
+    {
+      "id": "category-rail",
+      "kind": "chrome",
+      "note": "Periwinkle navigation surface containing the asset taxonomy",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 0.1536,
+        "h": 1
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 1024
+      },
+      "aspect": 0.2305,
+      "palette": [
+        {
+          "hex": "#e7e9f8",
+          "coverage": 0.968
+        },
+        {
+          "hex": "#6f7b96",
+          "coverage": 0.0102
+        },
+        {
+          "hex": "#424d6c",
+          "coverage": 0.0091
+        },
+        {
+          "hex": "#a9b1c7",
+          "coverage": 0.0081
+        },
+        {
+          "hex": "#1c56f8",
+          "coverage": 0.0046
+        }
+      ],
+      "detail": {
+        "energy": 11.385
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 1,
+      "cropPath": "region-1.png"
+    },
+    {
+      "id": "wordmark",
+      "kind": "text",
+      "note": "Agent Swipe File wordmark set in Manrope semibold",
+      "grid": null,
+      "box": {
+        "x": 0.0397,
+        "y": 0.0273,
+        "w": 0.0951,
+        "h": 0.0205
+      },
+      "px": {
+        "x": 61,
+        "y": 28,
+        "w": 146,
+        "h": 21
+      },
+      "aspect": 6.9524,
+      "palette": [
+        {
+          "hex": "#e9f0f8",
+          "coverage": 0.6416
+        },
+        {
+          "hex": "#0a0c20",
+          "coverage": 0.1717
+        },
+        {
+          "hex": "#98a0b8",
+          "coverage": 0.1024
+        },
+        {
+          "hex": "#29334f",
+          "coverage": 0.0482
+        },
+        {
+          "hex": "#5f6080",
+          "coverage": 0.0361
+        }
+      ],
+      "detail": {
+        "energy": 70.4103
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 2,
+      "cropPath": "region-2.png"
+    },
+    {
+      "id": "rail-tagline",
+      "kind": "text",
+      "note": "Good references and Better starting points in two lines",
+      "grid": null,
+      "box": {
+        "x": 0.0143,
+        "y": 0.0664,
+        "w": 0.1172,
+        "h": 0.0371
+      },
+      "px": {
+        "x": 22,
+        "y": 68,
+        "w": 180,
+        "h": 38
+      },
+      "aspect": 4.7368,
+      "palette": [
+        {
+          "hex": "#e8edf7",
+          "coverage": 0.7679
+        },
+        {
+          "hex": "#253251",
+          "coverage": 0.0849
+        },
+        {
+          "hex": "#bcc4da",
+          "coverage": 0.0531
+        },
+        {
+          "hex": "#8b95af",
+          "coverage": 0.0491
+        },
+        {
+          "hex": "#5b6885",
+          "coverage": 0.0451
+        }
+      ],
+      "detail": {
+        "energy": 65.6449
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 3,
+      "cropPath": "region-3.png"
+    },
+    {
+      "id": "rail-count",
+      "kind": "text",
+      "note": "66 curated resources count beneath the tagline",
+      "grid": null,
+      "box": {
+        "x": 0.0143,
+        "y": 0.1172,
+        "w": 0.1172,
+        "h": 0.0176
+      },
+      "px": {
+        "x": 22,
+        "y": 120,
+        "w": 180,
+        "h": 18
+      },
+      "aspect": 10,
+      "palette": [
+        {
+          "hex": "#e7ecf7",
+          "coverage": 0.8028
+        },
+        {
+          "hex": "#677390",
+          "coverage": 0.0722
+        },
+        {
+          "hex": "#b9c3db",
+          "coverage": 0.0667
+        },
+        {
+          "hex": "#969fbc",
+          "coverage": 0.0583
+        }
+      ],
+      "detail": {
+        "energy": 35.8943
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 4,
+      "cropPath": "region-4.png"
+    },
+    {
+      "id": "nav-0",
+      "kind": "control",
+      "note": "Category navigation link The collection",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.1611,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 165,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#dae9f8",
+          "coverage": 0.8777
+        },
+        {
+          "hex": "#1953f8",
+          "coverage": 0.0534
+        },
+        {
+          "hex": "#386ef8",
+          "coverage": 0.0273
+        },
+        {
+          "hex": "#a3c0f8",
+          "coverage": 0.0249
+        },
+        {
+          "hex": "#618ef7",
+          "coverage": 0.0166
+        }
+      ],
+      "detail": {
+        "energy": 21.7377
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 5,
+      "cropPath": "region-5.png"
+    },
+    {
+      "id": "nav-1",
+      "kind": "control",
+      "note": "Category navigation link Ads",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.2051,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 210,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9554
+        },
+        {
+          "hex": "#4b5372",
+          "coverage": 0.0246
+        },
+        {
+          "hex": "#7c809e",
+          "coverage": 0.0094
+        },
+        {
+          "hex": "#adbaca",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#303058",
+          "coverage": 0.0023
+        }
+      ],
+      "detail": {
+        "energy": 10.5452
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 6,
+      "cropPath": "region-6.png"
+    },
+    {
+      "id": "nav-2",
+      "kind": "control",
+      "note": "Category navigation link UGC",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.249,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 255,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e8f8",
+          "coverage": 0.9448
+        },
+        {
+          "hex": "#455271",
+          "coverage": 0.0293
+        },
+        {
+          "hex": "#8996ad",
+          "coverage": 0.0188
+        },
+        {
+          "hex": "#b8bdd8",
+          "coverage": 0.0035
+        },
+        {
+          "hex": "#6d7398",
+          "coverage": 0.0035
+        }
+      ],
+      "detail": {
+        "energy": 11.1616
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 7,
+      "cropPath": "region-7.png"
+    },
+    {
+      "id": "nav-3",
+      "kind": "control",
+      "note": "Category navigation link Emails",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.293,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 300,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9354
+        },
+        {
+          "hex": "#4f5a77",
+          "coverage": 0.0446
+        },
+        {
+          "hex": "#78819a",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#9fadbf",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#c3c3e3",
+          "coverage": 0.0035
+        }
+      ],
+      "detail": {
+        "energy": 13.1728
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 8,
+      "cropPath": "region-8.png"
+    },
+    {
+      "id": "nav-4",
+      "kind": "control",
+      "note": "Category navigation link SMS",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.3369,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 345,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9472
+        },
+        {
+          "hex": "#636e8c",
+          "coverage": 0.0305
+        },
+        {
+          "hex": "#b1b8cf",
+          "coverage": 0.0141
+        },
+        {
+          "hex": "#383f5f",
+          "coverage": 0.0082
+        }
+      ],
+      "detail": {
+        "energy": 11.8228
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 9,
+      "cropPath": "region-9.png"
+    },
+    {
+      "id": "nav-5",
+      "kind": "control",
+      "note": "Category navigation link Websites",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.3809,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 390,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9566
+        },
+        {
+          "hex": "#5b6583",
+          "coverage": 0.02
+        },
+        {
+          "hex": "#3a4161",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#c6c8e3",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#909bb3",
+          "coverage": 0.007
+        }
+      ],
+      "detail": {
+        "energy": 16.562
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 10,
+      "cropPath": "region-10.png"
+    },
+    {
+      "id": "nav-6",
+      "kind": "control",
+      "note": "Category navigation link Apps",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.4248,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 435,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9425
+        },
+        {
+          "hex": "#838da7",
+          "coverage": 0.0399
+        },
+        {
+          "hex": "#4d5a78",
+          "coverage": 0.0164
+        },
+        {
+          "hex": "#b8b8d8",
+          "coverage": 0.0012
+        }
+      ],
+      "detail": {
+        "energy": 10.9707
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 11,
+      "cropPath": "region-11.png"
+    },
+    {
+      "id": "nav-7",
+      "kind": "control",
+      "note": "Category navigation link Social",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.4688,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 480,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9472
+        },
+        {
+          "hex": "#45506e",
+          "coverage": 0.0223
+        },
+        {
+          "hex": "#a8b4c7",
+          "coverage": 0.0153
+        },
+        {
+          "hex": "#6f7d98",
+          "coverage": 0.0153
+        }
+      ],
+      "detail": {
+        "energy": 11.2658
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 12,
+      "cropPath": "region-12.png"
+    },
+    {
+      "id": "nav-8",
+      "kind": "control",
+      "note": "Category navigation link Presentations",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.5127,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 525,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e7e9f7",
+          "coverage": 0.9507
+        },
+        {
+          "hex": "#555f7d",
+          "coverage": 0.0235
+        },
+        {
+          "hex": "#949fb5",
+          "coverage": 0.0176
+        },
+        {
+          "hex": "#c5c5e5",
+          "coverage": 0.007
+        },
+        {
+          "hex": "#383858",
+          "coverage": 0.0012
+        }
+      ],
+      "detail": {
+        "energy": 19.7624
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 13,
+      "cropPath": "region-13.png"
+    },
+    {
+      "id": "nav-9",
+      "kind": "control",
+      "note": "Category navigation link Agent context",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.5566,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 570,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e8eaf8",
+          "coverage": 0.912
+        },
+        {
+          "hex": "#b2b9d1",
+          "coverage": 0.0305
+        },
+        {
+          "hex": "#7a85a0",
+          "coverage": 0.0293
+        },
+        {
+          "hex": "#4c5776",
+          "coverage": 0.0258
+        },
+        {
+          "hex": "#283050",
+          "coverage": 0.0023
+        }
+      ],
+      "detail": {
+        "energy": 21.0666
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 14,
+      "cropPath": "region-14.png"
+    },
+    {
+      "id": "nav-10",
+      "kind": "control",
+      "note": "Category navigation link Design assets",
+      "grid": null,
+      "reviewGroup": "category-navigation",
+      "box": {
+        "x": 0.0078,
+        "y": 0.6006,
+        "w": 0.1374,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 12,
+        "y": 615,
+        "w": 211,
+        "h": 36
+      },
+      "aspect": 5.8611,
+      "palette": [
+        {
+          "hex": "#e7e8f7",
+          "coverage": 0.9013
+        },
+        {
+          "hex": "#495471",
+          "coverage": 0.0529
+        },
+        {
+          "hex": "#6d7b92",
+          "coverage": 0.0212
+        },
+        {
+          "hex": "#9ea9be",
+          "coverage": 0.0165
+        },
+        {
+          "hex": "#c1c3e3",
+          "coverage": 0.0082
+        }
+      ],
+      "detail": {
+        "energy": 21.0152
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 15,
+      "cropPath": "region-15.png"
+    },
+    {
+      "id": "rail-saved",
+      "kind": "control",
+      "note": "Saved resource navigation link with bookmark icon",
+      "grid": null,
+      "box": {
+        "x": 0.0078,
+        "y": 0.6885,
+        "w": 0.1374,
+        "h": 0.0371
+      },
+      "px": {
+        "x": 12,
+        "y": 705,
+        "w": 211,
+        "h": 38
+      },
+      "aspect": 5.5526,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.9533
+        },
+        {
+          "hex": "#24314f",
+          "coverage": 0.0239
+        },
+        {
+          "hex": "#6f7b95",
+          "coverage": 0.012
+        },
+        {
+          "hex": "#b0b8cd",
+          "coverage": 0.0065
+        },
+        {
+          "hex": "#40586c",
+          "coverage": 0.0043
+        }
+      ],
+      "detail": {
+        "energy": 12.0541
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 16,
+      "cropPath": "region-16.png"
+    },
+    {
+      "id": "rail-skill",
+      "kind": "control",
+      "note": "Get the free skill link at the base of navigation",
+      "grid": null,
+      "box": {
+        "x": 0.0143,
+        "y": 0.9219,
+        "w": 0.125,
+        "h": 0.0352
+      },
+      "px": {
+        "x": 22,
+        "y": 944,
+        "w": 192,
+        "h": 36
+      },
+      "aspect": 5.3333,
+      "palette": [
+        {
+          "hex": "#e8eaf8",
+          "coverage": 0.8972
+        },
+        {
+          "hex": "#1e53f8",
+          "coverage": 0.0334
+        },
+        {
+          "hex": "#8baff8",
+          "coverage": 0.0294
+        },
+        {
+          "hex": "#3970f7",
+          "coverage": 0.0227
+        },
+        {
+          "hex": "#648ff7",
+          "coverage": 0.0174
+        }
+      ],
+      "detail": {
+        "energy": 21.9806
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 17,
+      "cropPath": "region-17.png"
+    },
+    {
+      "id": "search",
+      "kind": "control",
+      "note": "Search resources input with search icon and keyboard shortcut",
+      "grid": null,
+      "box": {
+        "x": 0.1706,
+        "y": 0.0146,
+        "w": 0.3757,
+        "h": 0.043
+      },
+      "px": {
+        "x": 262,
+        "y": 15,
+        "w": 577,
+        "h": 44
+      },
+      "aspect": 13.1136,
+      "palette": [
+        {
+          "hex": "#f7f8f8",
+          "coverage": 0.9394
+        },
+        {
+          "hex": "#858fa2",
+          "coverage": 0.0249
+        },
+        {
+          "hex": "#babfcf",
+          "coverage": 0.0235
+        },
+        {
+          "hex": "#5d6681",
+          "coverage": 0.0114
+        },
+        {
+          "hex": "#384858",
+          "coverage": 0.0007
+        }
+      ],
+      "detail": {
+        "energy": 16.7332
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 18,
+      "cropPath": "region-18.png"
+    },
+    {
+      "id": "access-filter",
+      "kind": "control",
+      "note": "All access selection control above the catalog",
+      "grid": null,
+      "box": {
+        "x": 0.5599,
+        "y": 0.0146,
+        "w": 0.0924,
+        "h": 0.043
+      },
+      "px": {
+        "x": 860,
+        "y": 15,
+        "w": 142,
+        "h": 44
+      },
+      "aspect": 3.2273,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.952
+        },
+        {
+          "hex": "#a0a0ad",
+          "coverage": 0.0197
+        },
+        {
+          "hex": "#565866",
+          "coverage": 0.0141
+        },
+        {
+          "hex": "#080d18",
+          "coverage": 0.0085
+        },
+        {
+          "hex": "#2c2c3c",
+          "coverage": 0.0056
+        }
+      ],
+      "detail": {
+        "energy": 14.6211
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 19,
+      "cropPath": "region-19.png"
+    },
+    {
+      "id": "sort",
+      "kind": "control",
+      "note": "Grid and sorting control above the catalog",
+      "grid": null,
+      "box": {
+        "x": 0.6628,
+        "y": 0.0146,
+        "w": 0.0924,
+        "h": 0.043
+      },
+      "px": {
+        "x": 1018,
+        "y": 15,
+        "w": 142,
+        "h": 44
+      },
+      "aspect": 3.2273,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9301
+        },
+        {
+          "hex": "#08080e",
+          "coverage": 0.0224
+        },
+        {
+          "hex": "#c0c1c5",
+          "coverage": 0.0196
+        },
+        {
+          "hex": "#5f5f6a",
+          "coverage": 0.0196
+        },
+        {
+          "hex": "#90959b",
+          "coverage": 0.0084
+        }
+      ],
+      "detail": {
+        "energy": 14.247
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 20,
+      "cropPath": "region-20.png"
+    },
+    {
+      "id": "collection-title",
+      "kind": "text",
+      "note": "The collection large headline in Manrope bold",
+      "grid": null,
+      "box": {
+        "x": 0.1719,
+        "y": 0.0879,
+        "w": 0.2279,
+        "h": 0.0371
+      },
+      "px": {
+        "x": 264,
+        "y": 90,
+        "w": 350,
+        "h": 38
+      },
+      "aspect": 9.2105,
+      "palette": [
+        {
+          "hex": "#f6f8f8",
+          "coverage": 0.7821
+        },
+        {
+          "hex": "#080a1a",
+          "coverage": 0.1511
+        },
+        {
+          "hex": "#7f8394",
+          "coverage": 0.0267
+        },
+        {
+          "hex": "#b8bccb",
+          "coverage": 0.0207
+        },
+        {
+          "hex": "#4a4f65",
+          "coverage": 0.0194
+        }
+      ],
+      "detail": {
+        "energy": 69.6143
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 21,
+      "cropPath": "region-21.png"
+    },
+    {
+      "id": "result-count",
+      "kind": "text",
+      "note": "Resource count and browsing context",
+      "grid": null,
+      "box": {
+        "x": 0.1719,
+        "y": 0.1328,
+        "w": 0.1953,
+        "h": 0.0195
+      },
+      "px": {
+        "x": 264,
+        "y": 136,
+        "w": 300,
+        "h": 20
+      },
+      "aspect": 15,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.8971
+        },
+        {
+          "hex": "#b6bdcb",
+          "coverage": 0.0457
+        },
+        {
+          "hex": "#9598b4",
+          "coverage": 0.0214
+        },
+        {
+          "hex": "#6d7a8d",
+          "coverage": 0.02
+        },
+        {
+          "hex": "#555c7c",
+          "coverage": 0.0157
+        }
+      ],
+      "detail": {
+        "energy": 34.2889
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 22,
+      "cropPath": "region-22.png"
+    },
+    {
+      "id": "preview-bassline",
+      "kind": "image",
+      "note": "Source-page preview for Bassline; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.1706,
+        "y": 0.168,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 262,
+        "y": 172,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#0f0f12",
+          "coverage": 0.6692
+        },
+        {
+          "hex": "#443e3f",
+          "coverage": 0.1237
+        },
+        {
+          "hex": "#f0eee9",
+          "coverage": 0.1019
+        },
+        {
+          "hex": "#6f6057",
+          "coverage": 0.0623
+        },
+        {
+          "hex": "#c0b9ae",
+          "coverage": 0.0428
+        }
+      ],
+      "detail": {
+        "energy": 43.0117
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-bassline.png",
+      "text": null,
+      "number": 23,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 57816,
+        "remainingPixels": 57816,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": []
+      },
+      "cropPath": "region-23.png",
+      "referencePath": "reference-23.png"
+    },
+    {
+      "id": "card-title-bassline",
+      "kind": "text",
+      "note": "Resource title Bassline",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.181,
+        "y": 0.373,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 278,
+        "y": 382,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9282
+        },
+        {
+          "hex": "#090913",
+          "coverage": 0.0336
+        },
+        {
+          "hex": "#4c4d5d",
+          "coverage": 0.0244
+        },
+        {
+          "hex": "#afb6bd",
+          "coverage": 0.0107
+        },
+        {
+          "hex": "#808088",
+          "coverage": 0.0031
+        }
+      ],
+      "detail": {
+        "energy": 25.5004
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 24,
+      "cropPath": "region-24.png"
+    },
+    {
+      "id": "card-kind-bassline",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.181,
+        "y": 0.3994,
+        "w": 0.1589,
+        "h": 0.0176
+      },
+      "px": {
+        "x": 278,
+        "y": 409,
+        "w": 244,
+        "h": 18
+      },
+      "aspect": 13.5556,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9289
+        },
+        {
+          "hex": "#b4b7c6",
+          "coverage": 0.0427
+        },
+        {
+          "hex": "#757e95",
+          "coverage": 0.0285
+        }
+      ],
+      "detail": {
+        "energy": 19.7574
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 25,
+      "cropPath": "region-25.png"
+    },
+    {
+      "id": "card-access-bassline",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.181,
+        "y": 0.4219,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 278,
+        "y": 432,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f7f6f8",
+          "coverage": 0.9571
+        },
+        {
+          "hex": "#e9d4f8",
+          "coverage": 0.0184
+        },
+        {
+          "hex": "#d2b2f8",
+          "coverage": 0.0123
+        },
+        {
+          "hex": "#a074f0",
+          "coverage": 0.0061
+        },
+        {
+          "hex": "#ac88f0",
+          "coverage": 0.0061
+        }
+      ],
+      "detail": {
+        "energy": 9.3465
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 26,
+      "cropPath": "region-26.png"
+    },
+    {
+      "id": "preview-posts-design",
+      "kind": "image",
+      "note": "Source-page preview for posts.design; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.3698,
+        "y": 0.168,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 568,
+        "y": 172,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#f7f6f6",
+          "coverage": 0.5922
+        },
+        {
+          "hex": "#16181f",
+          "coverage": 0.1828
+        },
+        {
+          "hex": "#d6e7c3",
+          "coverage": 0.0888
+        },
+        {
+          "hex": "#c7e3f6",
+          "coverage": 0.0717
+        },
+        {
+          "hex": "#9687f8",
+          "coverage": 0.0645
+        }
+      ],
+      "detail": {
+        "energy": 33.3454
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-posts-design.png",
+      "text": null,
+      "number": 27,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 57816,
+        "remainingPixels": 57816,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": []
+      },
+      "cropPath": "region-27.png",
+      "referencePath": "reference-27.png"
+    },
+    {
+      "id": "card-title-posts-design",
+      "kind": "text",
+      "note": "Resource title posts.design",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.3802,
+        "y": 0.373,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 584,
+        "y": 382,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9111
+        },
+        {
+          "hex": "#0c0c15",
+          "coverage": 0.0468
+        },
+        {
+          "hex": "#8b8d9a",
+          "coverage": 0.0156
+        },
+        {
+          "hex": "#c1c4c6",
+          "coverage": 0.014
+        },
+        {
+          "hex": "#303040",
+          "coverage": 0.0125
+        }
+      ],
+      "detail": {
+        "energy": 39.6357
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 28,
+      "cropPath": "region-28.png"
+    },
+    {
+      "id": "card-kind-posts-design",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.3802,
+        "y": 0.3994,
+        "w": 0.1589,
+        "h": 0.0176
+      },
+      "px": {
+        "x": 584,
+        "y": 409,
+        "w": 244,
+        "h": 18
+      },
+      "aspect": 13.5556,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9248
+        },
+        {
+          "hex": "#949cad",
+          "coverage": 0.0325
+        },
+        {
+          "hex": "#697191",
+          "coverage": 0.0224
+        },
+        {
+          "hex": "#c3c6d2",
+          "coverage": 0.0203
+        }
+      ],
+      "detail": {
+        "energy": 20.4581
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 29,
+      "cropPath": "region-29.png"
+    },
+    {
+      "id": "card-access-posts-design",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.3802,
+        "y": 0.4219,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 584,
+        "y": 432,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f5f7f8",
+          "coverage": 0.9726
+        },
+        {
+          "hex": "#a0c5eb",
+          "coverage": 0.0091
+        },
+        {
+          "hex": "#6898dd",
+          "coverage": 0.0091
+        },
+        {
+          "hex": "#2868c8",
+          "coverage": 0.0076
+        },
+        {
+          "hex": "#1848b8",
+          "coverage": 0.0015
+        }
+      ],
+      "detail": {
+        "energy": 6.9906
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 30,
+      "cropPath": "region-30.png"
+    },
+    {
+      "id": "preview-foreplay",
+      "kind": "image",
+      "note": "Source-page preview for Foreplay; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.569,
+        "y": 0.168,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 874,
+        "y": 172,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#18191b",
+          "coverage": 0.6531
+        },
+        {
+          "hex": "#e6e6ea",
+          "coverage": 0.1845
+        },
+        {
+          "hex": "#d1a18a",
+          "coverage": 0.0675
+        },
+        {
+          "hex": "#61a6e8",
+          "coverage": 0.0507
+        },
+        {
+          "hex": "#4b4d54",
+          "coverage": 0.0441
+        }
+      ],
+      "detail": {
+        "energy": 39.9576
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-foreplay.png",
+      "text": null,
+      "number": 31,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 57816,
+        "remainingPixels": 57816,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": []
+      },
+      "cropPath": "region-31.png",
+      "referencePath": "reference-31.png"
+    },
+    {
+      "id": "card-title-foreplay",
+      "kind": "text",
+      "note": "Resource title Foreplay",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.5794,
+        "y": 0.373,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 890,
+        "y": 382,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9304
+        },
+        {
+          "hex": "#080a16",
+          "coverage": 0.0263
+        },
+        {
+          "hex": "#242437",
+          "coverage": 0.017
+        },
+        {
+          "hex": "#787d8a",
+          "coverage": 0.0139
+        },
+        {
+          "hex": "#acaeba",
+          "coverage": 0.0124
+        }
+      ],
+      "detail": {
+        "energy": 26.5302
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 32,
+      "cropPath": "region-32.png"
+    },
+    {
+      "id": "card-kind-foreplay",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.5794,
+        "y": 0.3994,
+        "w": 0.1589,
+        "h": 0.0176
+      },
+      "px": {
+        "x": 890,
+        "y": 409,
+        "w": 244,
+        "h": 18
+      },
+      "aspect": 13.5556,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9533
+        },
+        {
+          "hex": "#b4b8c5",
+          "coverage": 0.0224
+        },
+        {
+          "hex": "#838a9a",
+          "coverage": 0.0183
+        },
+        {
+          "hex": "#686d8d",
+          "coverage": 0.0061
+        }
+      ],
+      "detail": {
+        "energy": 13.7586
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 33,
+      "cropPath": "region-33.png"
+    },
+    {
+      "id": "card-access-foreplay",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.5794,
+        "y": 0.4219,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 890,
+        "y": 432,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f4f6f8",
+          "coverage": 0.9675
+        },
+        {
+          "hex": "#bfc1cf",
+          "coverage": 0.0108
+        },
+        {
+          "hex": "#1b5ec8",
+          "coverage": 0.0077
+        },
+        {
+          "hex": "#124bc8",
+          "coverage": 0.0077
+        },
+        {
+          "hex": "#b0c8ec",
+          "coverage": 0.0062
+        }
+      ],
+      "detail": {
+        "energy": 12.5156
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 34,
+      "cropPath": "region-34.png"
+    },
+    {
+      "id": "preview-really-good-emails",
+      "kind": "image",
+      "note": "Source-page preview for Really Good Emails; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.1706,
+        "y": 0.4619,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 262,
+        "y": 473,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#f7f4f2",
+          "coverage": 0.9046
+        },
+        {
+          "hex": "#2e45ee",
+          "coverage": 0.0313
+        },
+        {
+          "hex": "#c5cfd8",
+          "coverage": 0.0275
+        },
+        {
+          "hex": "#15171b",
+          "coverage": 0.0197
+        },
+        {
+          "hex": "#f8bbba",
+          "coverage": 0.0169
+        }
+      ],
+      "detail": {
+        "energy": 24.2262
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-really-good-emails.png",
+      "text": null,
+      "number": 35,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 57816,
+        "remainingPixels": 57816,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": []
+      },
+      "cropPath": "region-35.png",
+      "referencePath": "reference-35.png"
+    },
+    {
+      "id": "card-title-really-good-emails",
+      "kind": "text",
+      "note": "Resource title Really Good Emails",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.181,
+        "y": 0.667,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 278,
+        "y": 683,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8603
+        },
+        {
+          "hex": "#0a0c17",
+          "coverage": 0.0683
+        },
+        {
+          "hex": "#8a8d98",
+          "coverage": 0.0254
+        },
+        {
+          "hex": "#0b0d2d",
+          "coverage": 0.0238
+        },
+        {
+          "hex": "#cbcbd5",
+          "coverage": 0.0222
+        }
+      ],
+      "detail": {
+        "energy": 58.6976
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 36,
+      "cropPath": "region-36.png"
+    },
+    {
+      "id": "card-kind-really-good-emails",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.181,
+        "y": 0.6934,
+        "w": 0.1589,
+        "h": 0.0176
+      },
+      "px": {
+        "x": 278,
+        "y": 710,
+        "w": 244,
+        "h": 18
+      },
+      "aspect": 13.5556,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9085
+        },
+        {
+          "hex": "#c5c8d6",
+          "coverage": 0.0407
+        },
+        {
+          "hex": "#929cac",
+          "coverage": 0.0325
+        },
+        {
+          "hex": "#68718a",
+          "coverage": 0.0183
+        }
+      ],
+      "detail": {
+        "energy": 18.4655
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 37,
+      "cropPath": "region-37.png"
+    },
+    {
+      "id": "card-access-really-good-emails",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.181,
+        "y": 0.7158,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 278,
+        "y": 733,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f5f6f8",
+          "coverage": 0.971
+        },
+        {
+          "hex": "#a4a8b8",
+          "coverage": 0.0122
+        },
+        {
+          "hex": "#5a6176",
+          "coverage": 0.0107
+        },
+        {
+          "hex": "#bcccd0",
+          "coverage": 0.0061
+        }
+      ],
+      "detail": {
+        "energy": 9.8139
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 38,
+      "cropPath": "region-38.png"
+    },
+    {
+      "id": "preview-mobbin",
+      "kind": "image",
+      "note": "Source-page preview for Mobbin; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.3698,
+        "y": 0.4619,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 568,
+        "y": 473,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#f1f4f8",
+          "coverage": 0.6088
+        },
+        {
+          "hex": "#091218",
+          "coverage": 0.1926
+        },
+        {
+          "hex": "#252839",
+          "coverage": 0.0843
+        },
+        {
+          "hex": "#90a5c3",
+          "coverage": 0.0573
+        },
+        {
+          "hex": "#c9d9f2",
+          "coverage": 0.0571
+        }
+      ],
+      "detail": {
+        "energy": 35.8815
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-mobbin.png",
+      "text": null,
+      "number": 39,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 57816,
+        "remainingPixels": 57816,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": []
+      },
+      "cropPath": "region-39.png",
+      "referencePath": "reference-39.png"
+    },
+    {
+      "id": "card-title-mobbin",
+      "kind": "text",
+      "note": "Resource title Mobbin",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.3802,
+        "y": 0.667,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 584,
+        "y": 683,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9383
+        },
+        {
+          "hex": "#10101e",
+          "coverage": 0.0293
+        },
+        {
+          "hex": "#363f4f",
+          "coverage": 0.0139
+        },
+        {
+          "hex": "#181838",
+          "coverage": 0.0093
+        },
+        {
+          "hex": "#c8cdd5",
+          "coverage": 0.0093
+        }
+      ],
+      "detail": {
+        "energy": 25.3252
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 40,
+      "cropPath": "region-40.png"
+    },
+    {
+      "id": "card-kind-mobbin",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.3802,
+        "y": 0.6934,
+        "w": 0.1589,
+        "h": 0.0176
+      },
+      "px": {
+        "x": 584,
+        "y": 710,
+        "w": 244,
+        "h": 18
+      },
+      "aspect": 13.5556,
+      "palette": [
+        {
+          "hex": "#f7f8f8",
+          "coverage": 0.8598
+        },
+        {
+          "hex": "#c2c5d1",
+          "coverage": 0.0752
+        },
+        {
+          "hex": "#868fa0",
+          "coverage": 0.0467
+        },
+        {
+          "hex": "#636c8c",
+          "coverage": 0.0183
+        }
+      ],
+      "detail": {
+        "energy": 22.2564
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 41,
+      "cropPath": "region-41.png"
+    },
+    {
+      "id": "card-access-mobbin",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.3802,
+        "y": 0.7158,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 584,
+        "y": 733,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f5f6f8",
+          "coverage": 0.9741
+        },
+        {
+          "hex": "#c8e0f8",
+          "coverage": 0.0091
+        },
+        {
+          "hex": "#2b68cb",
+          "coverage": 0.0076
+        },
+        {
+          "hex": "#98b8ec",
+          "coverage": 0.0061
+        },
+        {
+          "hex": "#6090e0",
+          "coverage": 0.003
+        }
+      ],
+      "detail": {
+        "energy": 6.8162
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 42,
+      "cropPath": "region-42.png"
+    },
+    {
+      "id": "preview-email-love",
+      "kind": "image",
+      "note": "Source-page preview for Email Love; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.569,
+        "y": 0.4619,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 874,
+        "y": 473,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#f7f6f7",
+          "coverage": 0.8174
+        },
+        {
+          "hex": "#f8d9e4",
+          "coverage": 0.1479
+        },
+        {
+          "hex": "#c2c0c6",
+          "coverage": 0.0144
+        },
+        {
+          "hex": "#f13738",
+          "coverage": 0.0107
+        },
+        {
+          "hex": "#131316",
+          "coverage": 0.0097
+        }
+      ],
+      "detail": {
+        "energy": 20.8142
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-email-love.png",
+      "text": null,
+      "number": 43,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 57816,
+        "remainingPixels": 57816,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": []
+      },
+      "cropPath": "region-43.png",
+      "referencePath": "reference-43.png"
+    },
+    {
+      "id": "card-title-email-love",
+      "kind": "text",
+      "note": "Resource title Email Love",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.5794,
+        "y": 0.667,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 890,
+        "y": 683,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9064
+        },
+        {
+          "hex": "#0b0e18",
+          "coverage": 0.0475
+        },
+        {
+          "hex": "#4b5161",
+          "coverage": 0.023
+        },
+        {
+          "hex": "#b8babc",
+          "coverage": 0.0123
+        },
+        {
+          "hex": "#161838",
+          "coverage": 0.0107
+        }
+      ],
+      "detail": {
+        "energy": 30.4556
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 44,
+      "cropPath": "region-44.png"
+    },
+    {
+      "id": "card-kind-email-love",
+      "kind": "text",
+      "note": "Short resource purpose and access context",
+      "grid": null,
+      "reviewGroup": "resource-kind",
+      "box": {
+        "x": 0.5794,
+        "y": 0.6934,
+        "w": 0.1589,
+        "h": 0.0176
+      },
+      "px": {
+        "x": 890,
+        "y": 710,
+        "w": 244,
+        "h": 18
+      },
+      "aspect": 13.5556,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8679
+        },
+        {
+          "hex": "#c5c9d3",
+          "coverage": 0.0833
+        },
+        {
+          "hex": "#787d96",
+          "coverage": 0.0325
+        },
+        {
+          "hex": "#9ea2b0",
+          "coverage": 0.0163
+        }
+      ],
+      "detail": {
+        "energy": 17.2446
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 45,
+      "cropPath": "region-45.png"
+    },
+    {
+      "id": "card-access-email-love",
+      "kind": "control",
+      "note": "Documented access badges and resource preview action",
+      "grid": null,
+      "reviewGroup": "resource-access",
+      "box": {
+        "x": 0.5794,
+        "y": 0.7158,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 890,
+        "y": 733,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f1f4f8",
+          "coverage": 0.9249
+        },
+        {
+          "hex": "#171726",
+          "coverage": 0.0297
+        },
+        {
+          "hex": "#2e71d5",
+          "coverage": 0.0172
+        },
+        {
+          "hex": "#4b4b5a",
+          "coverage": 0.0156
+        },
+        {
+          "hex": "#1a2828",
+          "coverage": 0.0125
+        }
+      ],
+      "detail": {
+        "energy": 27.9701
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 46,
+      "cropPath": "region-46.png"
+    },
+    {
+      "id": "preview-refero",
+      "kind": "image",
+      "note": "Source-page preview for Refero; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.1706,
+        "y": 0.7559,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 262,
+        "y": 774,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#f5f7f8",
+          "coverage": 0.8084
+        },
+        {
+          "hex": "#0f1619",
+          "coverage": 0.0881
+        },
+        {
+          "hex": "#c2d6f0",
+          "coverage": 0.0734
+        },
+        {
+          "hex": "#98a0ab",
+          "coverage": 0.0187
+        },
+        {
+          "hex": "#363a42",
+          "coverage": 0.0114
+        }
+      ],
+      "detail": {
+        "energy": 28.6612
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-refero.png",
+      "text": null,
+      "number": 47,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 57816,
+        "remainingPixels": 57816,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": []
+      },
+      "cropPath": "region-47.png",
+      "referencePath": "reference-47.png"
+    },
+    {
+      "id": "card-title-refero",
+      "kind": "text",
+      "note": "Resource title Refero",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.181,
+        "y": 0.9609,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 278,
+        "y": 984,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f0f4f8",
+          "coverage": 0.8792
+        },
+        {
+          "hex": "#303141",
+          "coverage": 0.0397
+        },
+        {
+          "hex": "#ccd0d8",
+          "coverage": 0.035
+        },
+        {
+          "hex": "#636777",
+          "coverage": 0.027
+        },
+        {
+          "hex": "#707f7f",
+          "coverage": 0.0191
+        }
+      ],
+      "detail": {
+        "energy": 40.0697
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 48,
+      "cropPath": "region-48.png"
+    },
+    {
+      "id": "preview-deck-gallery",
+      "kind": "image",
+      "note": "Source-page preview for Deck.gallery; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.3698,
+        "y": 0.7559,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 568,
+        "y": 774,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#f6f7f7",
+          "coverage": 0.8033
+        },
+        {
+          "hex": "#0c1117",
+          "coverage": 0.0868
+        },
+        {
+          "hex": "#081a3a",
+          "coverage": 0.0517
+        },
+        {
+          "hex": "#bdc4cb",
+          "coverage": 0.0322
+        },
+        {
+          "hex": "#e9dfca",
+          "coverage": 0.026
+        }
+      ],
+      "detail": {
+        "energy": 36.131
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-deck-gallery.png",
+      "text": null,
+      "number": 49,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 57816,
+        "remainingPixels": 57816,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": []
+      },
+      "cropPath": "region-49.png",
+      "referencePath": "reference-49.png"
+    },
+    {
+      "id": "card-title-deck-gallery",
+      "kind": "text",
+      "note": "Resource title Deck.gallery",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.3802,
+        "y": 0.9609,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 584,
+        "y": 984,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f5f6f8",
+          "coverage": 0.9649
+        },
+        {
+          "hex": "#505a6e",
+          "coverage": 0.0122
+        },
+        {
+          "hex": "#c3c6d6",
+          "coverage": 0.0107
+        },
+        {
+          "hex": "#343858",
+          "coverage": 0.0061
+        },
+        {
+          "hex": "#80889c",
+          "coverage": 0.0061
+        }
+      ],
+      "detail": {
+        "energy": 10.248
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 50,
+      "cropPath": "region-50.png"
+    },
+    {
+      "id": "preview-getdesign-ai",
+      "kind": "image",
+      "note": "Source-page preview for getdesign.ai; use existing reviewed source screenshot, not generated mock content",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.569,
+        "y": 0.7559,
+        "w": 0.1901,
+        "h": 0.1934
+      },
+      "px": {
+        "x": 874,
+        "y": 774,
+        "w": 292,
+        "h": 198
+      },
+      "aspect": 1.4747,
+      "palette": [
+        {
+          "hex": "#f6f7f7",
+          "coverage": 0.8678
+        },
+        {
+          "hex": "#bdc0c6",
+          "coverage": 0.0374
+        },
+        {
+          "hex": "#111113",
+          "coverage": 0.0334
+        },
+        {
+          "hex": "#cfa2f8",
+          "coverage": 0.031
+        },
+        {
+          "hex": "#36453b",
+          "coverage": 0.0303
+        }
+      ],
+      "detail": {
+        "energy": 30.4953
+      },
+      "medium": "raster",
+      "plate": "assets/plates/preview-getdesign-ai.png",
+      "text": null,
+      "number": 51,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 57816,
+        "remainingPixels": 57816,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": []
+      },
+      "cropPath": "region-51.png",
+      "referencePath": "reference-51.png"
+    },
+    {
+      "id": "card-title-getdesign-ai",
+      "kind": "text",
+      "note": "Resource title getdesign.ai",
+      "grid": null,
+      "reviewGroup": "resource-title",
+      "box": {
+        "x": 0.5794,
+        "y": 0.9609,
+        "w": 0.1589,
+        "h": 0.0215
+      },
+      "px": {
+        "x": 890,
+        "y": 984,
+        "w": 244,
+        "h": 22
+      },
+      "aspect": 11.0909,
+      "palette": [
+        {
+          "hex": "#f5f6f8",
+          "coverage": 0.9725
+        },
+        {
+          "hex": "#969db1",
+          "coverage": 0.0137
+        },
+        {
+          "hex": "#c5ced5",
+          "coverage": 0.0076
+        },
+        {
+          "hex": "#5d687d",
+          "coverage": 0.0046
+        },
+        {
+          "hex": "#182848",
+          "coverage": 0.0015
+        }
+      ],
+      "detail": {
+        "energy": 9.5992
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 52,
+      "cropPath": "region-52.png"
+    },
+    {
+      "id": "inspector-title",
+      "kind": "text",
+      "note": "Selected resource name Mobbin",
+      "grid": null,
+      "box": {
+        "x": 0.819,
+        "y": 0.0273,
+        "w": 0.1432,
+        "h": 0.0293
+      },
+      "px": {
+        "x": 1258,
+        "y": 28,
+        "w": 220,
+        "h": 30
+      },
+      "aspect": 7.3333,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.878
+        },
+        {
+          "hex": "#0d0e0f",
+          "coverage": 0.0569
+        },
+        {
+          "hex": "#5e5f5f",
+          "coverage": 0.0298
+        },
+        {
+          "hex": "#c5c5c6",
+          "coverage": 0.0217
+        },
+        {
+          "hex": "#98989d",
+          "coverage": 0.0136
+        }
+      ],
+      "detail": {
+        "energy": 30.4554
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 53,
+      "cropPath": "region-53.png"
+    },
+    {
+      "id": "inspector-preview",
+      "kind": "image",
+      "note": "Actual Mobbin source-page preview; preserve source truth rather than mocked app screens",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.7813,
+        "y": 0.0781,
+        "w": 0.207,
+        "h": 0.2617
+      },
+      "px": {
+        "x": 1200,
+        "y": 80,
+        "w": 318,
+        "h": 268
+      },
+      "aspect": 1.1866,
+      "palette": [
+        {
+          "hex": "#eff3f6",
+          "coverage": 0.5776
+        },
+        {
+          "hex": "#0b1619",
+          "coverage": 0.1912
+        },
+        {
+          "hex": "#272a36",
+          "coverage": 0.12
+        },
+        {
+          "hex": "#a9bcdd",
+          "coverage": 0.0919
+        },
+        {
+          "hex": "#526483",
+          "coverage": 0.0194
+        }
+      ],
+      "detail": {
+        "energy": 27.3419
+      },
+      "medium": "raster",
+      "plate": "assets/plates/inspector-preview.png",
+      "text": null,
+      "number": 54,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 85224,
+        "remainingPixels": 85224,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": []
+      },
+      "cropPath": "region-54.png",
+      "referencePath": "reference-54.png"
+    },
+    {
+      "id": "inspector-kind",
+      "kind": "text",
+      "note": "App screens and flows resource kind",
+      "grid": null,
+      "box": {
+        "x": 0.7832,
+        "y": 0.3564,
+        "w": 0.2018,
+        "h": 0.0234
+      },
+      "px": {
+        "x": 1203,
+        "y": 365,
+        "w": 310,
+        "h": 24
+      },
+      "aspect": 12.9167,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8606
+        },
+        {
+          "hex": "#090b13",
+          "coverage": 0.0582
+        },
+        {
+          "hex": "#50525d",
+          "coverage": 0.0388
+        },
+        {
+          "hex": "#898e97",
+          "coverage": 0.0303
+        },
+        {
+          "hex": "#c3c2cb",
+          "coverage": 0.0121
+        }
+      ],
+      "detail": {
+        "energy": 62.2663
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 55,
+      "cropPath": "region-55.png"
+    },
+    {
+      "id": "inspector-purpose",
+      "kind": "text",
+      "note": "Selected resource original editorial description",
+      "grid": null,
+      "box": {
+        "x": 0.7832,
+        "y": 0.3916,
+        "w": 0.2018,
+        "h": 0.0537
+      },
+      "px": {
+        "x": 1203,
+        "y": 401,
+        "w": 310,
+        "h": 55
+      },
+      "aspect": 5.6364,
+      "palette": [
+        {
+          "hex": "#f7f8f8",
+          "coverage": 0.8709
+        },
+        {
+          "hex": "#c2c5d2",
+          "coverage": 0.0689
+        },
+        {
+          "hex": "#7c8299",
+          "coverage": 0.0562
+        },
+        {
+          "hex": "#525b78",
+          "coverage": 0.0025
+        },
+        {
+          "hex": "#9dadad",
+          "coverage": 0.0015
+        }
+      ],
+      "detail": {
+        "energy": 34.2816
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 56,
+      "cropPath": "region-56.png"
+    },
+    {
+      "id": "inspector-access",
+      "kind": "control",
+      "note": "Documented MCP access",
+      "grid": null,
+      "reviewGroup": "inspector-fact",
+      "box": {
+        "x": 0.7813,
+        "y": 0.4688,
+        "w": 0.207,
+        "h": 0.0605
+      },
+      "px": {
+        "x": 1200,
+        "y": 480,
+        "w": 318,
+        "h": 62
+      },
+      "aspect": 5.129,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.9905
+        },
+        {
+          "hex": "#c8c8d8",
+          "coverage": 0.0036
+        },
+        {
+          "hex": "#adc3f8",
+          "coverage": 0.0027
+        },
+        {
+          "hex": "#1b52f8",
+          "coverage": 0.0023
+        },
+        {
+          "hex": "#585878",
+          "coverage": 0.0009
+        }
+      ],
+      "detail": {
+        "energy": 7.668
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 57,
+      "cropPath": "region-57.png"
+    },
+    {
+      "id": "inspector-platforms",
+      "kind": "control",
+      "note": "Documented supported clients",
+      "grid": null,
+      "reviewGroup": "inspector-fact",
+      "box": {
+        "x": 0.7813,
+        "y": 0.5293,
+        "w": 0.207,
+        "h": 0.0605
+      },
+      "px": {
+        "x": 1200,
+        "y": 542,
+        "w": 318,
+        "h": 62
+      },
+      "aspect": 5.129,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9559
+        },
+        {
+          "hex": "#4b5163",
+          "coverage": 0.0202
+        },
+        {
+          "hex": "#a0a3a9",
+          "coverage": 0.0147
+        },
+        {
+          "hex": "#383e42",
+          "coverage": 0.0046
+        },
+        {
+          "hex": "#787b90",
+          "coverage": 0.0046
+        }
+      ],
+      "detail": {
+        "energy": 19.4145
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 58,
+      "cropPath": "region-58.png"
+    },
+    {
+      "id": "inspector-price",
+      "kind": "control",
+      "note": "Pro pricing with annual billing qualifier",
+      "grid": null,
+      "reviewGroup": "inspector-fact",
+      "box": {
+        "x": 0.7813,
+        "y": 0.5928,
+        "w": 0.207,
+        "h": 0.0605
+      },
+      "px": {
+        "x": 1200,
+        "y": 607,
+        "w": 318,
+        "h": 62
+      },
+      "aspect": 5.129,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9477
+        },
+        {
+          "hex": "#b3b7c6",
+          "coverage": 0.0159
+        },
+        {
+          "hex": "#858fa1",
+          "coverage": 0.0132
+        },
+        {
+          "hex": "#080819",
+          "coverage": 0.0118
+        },
+        {
+          "hex": "#666b84",
+          "coverage": 0.0114
+        }
+      ],
+      "detail": {
+        "energy": 19.4257
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 59,
+      "cropPath": "region-59.png"
+    },
+    {
+      "id": "inspector-status",
+      "kind": "control",
+      "note": "Connection not tested verification label",
+      "grid": null,
+      "reviewGroup": "inspector-fact",
+      "box": {
+        "x": 0.7813,
+        "y": 0.6777,
+        "w": 0.207,
+        "h": 0.0605
+      },
+      "px": {
+        "x": 1200,
+        "y": 694,
+        "w": 318,
+        "h": 62
+      },
+      "aspect": 5.129,
+      "palette": [
+        {
+          "hex": "#f6f7f8",
+          "coverage": 0.7559
+        },
+        {
+          "hex": "#1958f8",
+          "coverage": 0.1841
+        },
+        {
+          "hex": "#82899f",
+          "coverage": 0.028
+        },
+        {
+          "hex": "#b9bcca",
+          "coverage": 0.0203
+        },
+        {
+          "hex": "#545d74",
+          "coverage": 0.0117
+        }
+      ],
+      "detail": {
+        "energy": 25.5994
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 60,
+      "cropPath": "region-60.png"
+    },
+    {
+      "id": "copy-brief",
+      "kind": "control",
+      "note": "Primary cobalt Copy agent brief action",
+      "grid": null,
+      "box": {
+        "x": 0.7832,
+        "y": 0.7256,
+        "w": 0.2025,
+        "h": 0.0469
+      },
+      "px": {
+        "x": 1203,
+        "y": 743,
+        "w": 311,
+        "h": 48
+      },
+      "aspect": 6.4792,
+      "palette": [
+        {
+          "hex": "#1a58f8",
+          "coverage": 0.9236
+        },
+        {
+          "hex": "#eff4f8",
+          "coverage": 0.0373
+        },
+        {
+          "hex": "#b6cef8",
+          "coverage": 0.0156
+        },
+        {
+          "hex": "#7ea7f8",
+          "coverage": 0.012
+        },
+        {
+          "hex": "#467bf5",
+          "coverage": 0.0114
+        }
+      ],
+      "detail": {
+        "energy": 17.6483
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 61,
+      "cropPath": "region-61.png"
+    },
+    {
+      "id": "visit-resource",
+      "kind": "control",
+      "note": "Secondary Visit resource action",
+      "grid": null,
+      "box": {
+        "x": 0.7832,
+        "y": 0.7832,
+        "w": 0.2025,
+        "h": 0.0469
+      },
+      "px": {
+        "x": 1203,
+        "y": 802,
+        "w": 311,
+        "h": 48
+      },
+      "aspect": 6.4792,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.9573
+        },
+        {
+          "hex": "#c0c3cf",
+          "coverage": 0.0162
+        },
+        {
+          "hex": "#798092",
+          "coverage": 0.0132
+        },
+        {
+          "hex": "#3f475b",
+          "coverage": 0.0072
+        },
+        {
+          "hex": "#222848",
+          "coverage": 0.006
+        }
+      ],
+      "detail": {
+        "energy": 12.7131
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 62,
+      "cropPath": "region-62.png"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region category-rail: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region preview-bassline: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region preview-posts-design: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region preview-foreplay: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region preview-really-good-emails: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region preview-mobbin: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region preview-email-love: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region preview-refero: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region preview-deck-gallery: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region preview-getdesign-ai: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region inspector-preview: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "uncovered-ink",
+      "regionId": null,
+      "message": "8 grid cells have detail outside named regions. This is a coverage heuristic, not proof of missing components."
+    }
+  ],
+  "overlaps": [
+    {
+      "a": "category-rail",
+      "b": "wordmark",
+      "pixels": 3066.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "rail-tagline",
+      "pixels": 6840.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "rail-count",
+      "pixels": 3240.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "nav-0",
+      "pixels": 7596.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "nav-1",
+      "pixels": 7596.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "nav-2",
+      "pixels": 7596.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "nav-3",
+      "pixels": 7596.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "nav-4",
+      "pixels": 7596.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "nav-5",
+      "pixels": 7596.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "nav-6",
+      "pixels": 7596.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "nav-7",
+      "pixels": 7596.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "nav-8",
+      "pixels": 7596.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "nav-9",
+      "pixels": 7596.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "nav-10",
+      "pixels": 7596.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "rail-saved",
+      "pixels": 8018.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "category-rail",
+      "b": "rail-skill",
+      "pixels": 6912.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "inspector-status",
+      "b": "copy-brief",
+      "pixels": 4043.0,
+      "relationship": "overlapping elements"
+    }
+  ],
+  "reviewGroups": {
+    "category-navigation": [
+      "nav-0",
+      "nav-1",
+      "nav-2",
+      "nav-3",
+      "nav-4",
+      "nav-5",
+      "nav-6",
+      "nav-7",
+      "nav-8",
+      "nav-9",
+      "nav-10"
+    ],
+    "resource-title": [
+      "card-title-bassline",
+      "card-title-posts-design",
+      "card-title-foreplay",
+      "card-title-really-good-emails",
+      "card-title-mobbin",
+      "card-title-email-love",
+      "card-title-refero",
+      "card-title-deck-gallery",
+      "card-title-getdesign-ai"
+    ],
+    "resource-kind": [
+      "card-kind-bassline",
+      "card-kind-posts-design",
+      "card-kind-foreplay",
+      "card-kind-really-good-emails",
+      "card-kind-mobbin",
+      "card-kind-email-love"
+    ],
+    "resource-access": [
+      "card-access-bassline",
+      "card-access-posts-design",
+      "card-access-foreplay",
+      "card-access-really-good-emails",
+      "card-access-mobbin",
+      "card-access-email-love"
+    ],
+    "inspector-fact": [
+      "inspector-access",
+      "inspector-platforms",
+      "inspector-price",
+      "inspector-status"
+    ]
+  },
+  "uncoveredInkCells": [
+    "I3",
+    "E4",
+    "E7",
+    "F7",
+    "G7",
+    "C9",
+    "E9",
+    "F9"
+  ],
+  "comparisonSheets": []
+}

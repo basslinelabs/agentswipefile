@@ -1,0 +1,65 @@
+{
+  "mobbin": [
+    "product-flows"
+  ],
+  "refero": [
+    "product-flows"
+  ],
+  "page-flows": [
+    "product-flows"
+  ],
+  "appkittie": [
+    "product-flows"
+  ],
+  "appshots": [
+    "product-flows"
+  ],
+  "nicelydone": [
+    "product-flows"
+  ],
+  "ui-sources": [
+    "product-flows"
+  ],
+  "getdesign-ai": [
+    "design-context"
+  ],
+  "getdesign-md": [
+    "design-context"
+  ],
+  "jiro": [
+    "prompts",
+    "sections-components"
+  ],
+  "kage": [
+    "sections-components",
+    "prompts"
+  ],
+  "marketing-skills": [
+    "agent-skills"
+  ],
+  "60fps-design": [
+    "video-motion"
+  ],
+  "collect-ui": [
+    "sections-components"
+  ],
+  "cta-gallery": [
+    "sections-components"
+  ],
+  "navbar-gallery": [
+    "sections-components"
+  ],
+  "landingfolio": [
+    "sections-components"
+  ],
+  "lapa-ninja": [
+    "sections-components"
+  ],
+  "supahero-io": [
+    "sections-components"
+  ],
+  "tiktok-creative-center-top-ads": [
+    "hooks",
+    "video-motion"
+  ]
+}

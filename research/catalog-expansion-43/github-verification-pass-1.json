@@ -1,0 +1,13 @@
+{
+  "commit": "1ab6375aff89d3bd183ce3a56ef82541ddfb70e8",
+  "filesHashMatched": [
+    "LICENSE",
+    "README.md",
+    "assets/agent-swipe-file-banner.png",
+    "skills/agentswipefile/SKILL.md",
+    "skills/agentswipefile/references/catalog.md",
+    "skills/agentswipefile/agents/openai.yaml",
+    "skills/agentswipefile/scripts/find_resources.py",
+    "skills/agentswipefile/assets/icon.svg"
+  ]
+}

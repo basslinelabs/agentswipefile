@@ -1,0 +1,48 @@
+{
+  "existing": 66,
+  "added": 43,
+  "total": 109,
+  "primaryCategories": 10,
+  "secondaryTopics": 8,
+  "sourceScreenshots": 43,
+  "officialIcons": 43,
+  "newDocumentedMcp": 17,
+  "newProfilesWithPlanDetails": 19,
+  "pricingAmountsUnestablished": [
+    "godly",
+    "calltoinspiration",
+    "landing-love",
+    "detail",
+    "the-component-gallery",
+    "before-click",
+    "launch-videos-gallery",
+    "what-ships",
+    "maxibestof",
+    "katagami",
+    "ui-skills",
+    "skills-sh",
+    "prompts-chat",
+    "adpromptlab",
+    "brand-guidelines-brandguidelines-net",
+    "brand-new-underconsideration",
+    "darkugc",
+    "sprites-ads-library",
+    "best-pitch-deck",
+    "pricingsaas",
+    "saas-landing-page",
+    "paywall-screens-superwall",
+    "adapty-paywall-library",
+    "sendfolio"
+  ],
+  "rollbackDeploy": "6ad94e50396a68f46944194a",
+  "jevBudget": {
+    "budget_usd": 5,
+    "groups": {
+      "success": {
+        "calls": 251,
+        "accounted_usd": 0.050335529999999996
+      }
+    },
+    "accounted_usd": 0.050335529999999996
+  }
+}

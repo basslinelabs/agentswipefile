@@ -1,0 +1,69 @@
+[
+  {
+    "items": [
+      "check_circleBreadcrumbs1 valid item detected",
+      "check_circleOrganization1 valid item detected"
+    ],
+    "page": "https://agentswipefile.com/libraries/ads/",
+    "report": "https://search.google.com/test/rich-results/result?id=CRQH9ihCs5-ZUz30tWATeQ",
+    "summary": "2 valid items detected"
+  },
+  {
+    "items": [
+      "check_circleArticles1 valid item detected",
+      "check_circleBreadcrumbs1 valid item detected",
+      "check_circleOrganization1 valid item detected"
+    ],
+    "page": "https://agentswipefile.com/resources/email-love/",
+    "report": "https://search.google.com/test/rich-results/result?id=zL3q_7LSdkGXiCtswPntHw",
+    "summary": "3 valid items detected"
+  },
+  {
+    "items": [
+      "check_circleArticles1 valid item detected",
+      "check_circleBreadcrumbs1 valid item detected",
+      "check_circleOrganization1 valid item detected"
+    ],
+    "page": "https://agentswipefile.com/resources/bassline/",
+    "report": "https://search.google.com/test/rich-results/result?id=ZKPum-EwFHOXAL4miSsxPQ",
+    "summary": "3 valid items detected"
+  },
+  {
+    "items": [
+      "check_circleBreadcrumbs1 valid item detected",
+      "check_circleOrganization1 valid item detected"
+    ],
+    "page": "https://agentswipefile.com/libraries/presentations/",
+    "report": "https://search.google.com/test/rich-results/result?id=LLeLU_TpfTpOvAy9LPNrGw",
+    "summary": "2 valid items detected"
+  },
+  {
+    "items": [
+      "check_circleBreadcrumbs1 valid item detected",
+      "check_circleOrganization1 valid item detected"
+    ],
+    "page": "https://agentswipefile.com/libraries/emails/",
+    "report": "https://search.google.com/test/rich-results/result?id=hFKlnjUc1RZyLBi_doio5g",
+    "summary": "2 valid items detected"
+  },
+  {
+    "items": [
+      "check_circleArticles1 valid item detected",
+      "check_circleBreadcrumbs1 valid item detected",
+      "check_circleOrganization1 valid item detected"
+    ],
+    "page": "https://agentswipefile.com/resources/mobbin/",
+    "report": "https://search.google.com/test/rich-results/result?id=7ebEbfPTGppu6_SO-KWzsQ",
+    "summary": "3 valid items detected"
+  },
+  {
+    "items": [
+      "check_circleArticles1 valid item detected",
+      "check_circleBreadcrumbs1 valid item detected",
+      "check_circleOrganization1 valid item detected"
+    ],
+    "page": "https://agentswipefile.com/resources/really-good-emails/",
+    "report": "https://search.google.com/test/rich-results/result?id=FY15VINUJ-cKZXnG_NGWlQ",
+    "summary": "3 valid items detected"
+  }
+]

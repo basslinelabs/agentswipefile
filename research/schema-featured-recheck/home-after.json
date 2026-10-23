@@ -1,0 +1,1003 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://agentswipefile.com/#publisher",
+      "name": "Agent Swipe File",
+      "url": "https://agentswipefile.com/",
+      "description": "A curated directory of creative reference libraries for people and AI agents.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://agentswipefile.com/images/publisher-mark-512.png",
+        "contentUrl": "https://agentswipefile.com/images/publisher-mark-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Agent Swipe File"
+      },
+      "publishingPrinciples": "https://agentswipefile.com/about/",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "Editorial corrections and removal",
+          "url": "https://agentswipefile.com/removal/"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "Sponsorship",
+          "url": "https://agentswipefile.com/sponsor/"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://agentswipefile.com/#website",
+      "name": "Agent Swipe File",
+      "url": "https://agentswipefile.com/",
+      "description": "A curated directory of creative reference libraries for people and AI agents.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://agentswipefile.com/#publisher"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://agentswipefile.com/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "numberOfItems": 66,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://agentswipefile.com/resources/mobbin/",
+          "name": "Mobbin",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/mobbin-14f5e28806.webp",
+            "contentUrl": "https://agentswipefile.com/icons/mobbin-14f5e28806.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Mobbin logo"
+          },
+          "description": "Featured resource"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://agentswipefile.com/resources/bassline/",
+          "name": "Bassline",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/bassline-official-mark.webp",
+            "contentUrl": "https://agentswipefile.com/icons/bassline-official-mark.webp",
+            "width": 128,
+            "height": 128,
+            "caption": "Bassline logo"
+          },
+          "description": "Featured resource"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://agentswipefile.com/resources/refero/",
+          "name": "Refero",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/refero-58af473772.webp",
+            "contentUrl": "https://agentswipefile.com/icons/refero-58af473772.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Refero logo"
+          },
+          "description": "Featured resource"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://agentswipefile.com/resources/posts-design/",
+          "name": "posts.design",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/posts-design-859733a008.webp",
+            "contentUrl": "https://agentswipefile.com/icons/posts-design-859733a008.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "posts.design logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://agentswipefile.com/resources/foreplay/",
+          "name": "Foreplay",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/foreplay-1cc4c7948d.webp",
+            "contentUrl": "https://agentswipefile.com/icons/foreplay-1cc4c7948d.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Foreplay logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://agentswipefile.com/resources/really-good-emails/",
+          "name": "Really Good Emails",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/really-good-emails-d85154ec3e.webp",
+            "contentUrl": "https://agentswipefile.com/icons/really-good-emails-d85154ec3e.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Really Good Emails logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "url": "https://agentswipefile.com/resources/email-love/",
+          "name": "Email Love",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/email-love-33e9e927a9.webp",
+            "contentUrl": "https://agentswipefile.com/icons/email-love-33e9e927a9.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Email Love logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "url": "https://agentswipefile.com/resources/deck-gallery/",
+          "name": "Deck.gallery",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/deck-gallery-8ba8840917.webp",
+            "contentUrl": "https://agentswipefile.com/icons/deck-gallery-8ba8840917.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Deck.gallery logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "url": "https://agentswipefile.com/resources/getdesign-ai/",
+          "name": "getdesign.ai",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/getdesign-ai-cd88959132.webp",
+            "contentUrl": "https://agentswipefile.com/icons/getdesign-ai-cd88959132.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "getdesign.ai logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "url": "https://agentswipefile.com/resources/monroe/",
+          "name": "Monroe",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/monroe-99a7421e83.webp",
+            "contentUrl": "https://agentswipefile.com/icons/monroe-99a7421e83.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Monroe logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "url": "https://agentswipefile.com/resources/recart-campaign-library/",
+          "name": "Recart Campaign Library",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/recart-campaign-library-9b282eb5b0.webp",
+            "contentUrl": "https://agentswipefile.com/icons/recart-campaign-library-9b282eb5b0.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Recart Campaign Library logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "url": "https://agentswipefile.com/resources/motion-creative-strategy-library/",
+          "name": "Motion Creative Strategy Library",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/motion-creative-strategy-library-b2ae7f2d31.webp",
+            "contentUrl": "https://agentswipefile.com/icons/motion-creative-strategy-library-b2ae7f2d31.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Motion Creative Strategy Library logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "url": "https://agentswipefile.com/resources/60fps-design/",
+          "name": "60fps.design",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/60fps-design-3f29b410a3.webp",
+            "contentUrl": "https://agentswipefile.com/icons/60fps-design-3f29b410a3.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "60fps.design logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "url": "https://agentswipefile.com/resources/adcreative-ai-ad-library/",
+          "name": "AdCreative.ai Ad Library",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/adcreative-ai-ad-library-b8a729005f.webp",
+            "contentUrl": "https://agentswipefile.com/icons/adcreative-ai-ad-library-b8a729005f.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "AdCreative.ai Ad Library logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "url": "https://agentswipefile.com/resources/appkittie/",
+          "name": "AppKittie",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/appkittie-7ca510fac3.webp",
+            "contentUrl": "https://agentswipefile.com/icons/appkittie-7ca510fac3.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "AppKittie logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "url": "https://agentswipefile.com/resources/appshots/",
+          "name": "Appshots",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/appshots-e74756c761.webp",
+            "contentUrl": "https://agentswipefile.com/icons/appshots-e74756c761.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Appshots logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "url": "https://agentswipefile.com/resources/aspire-content-hub/",
+          "name": "Aspire Content Hub",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/aspire-content-hub-53c0825fd3.webp",
+            "contentUrl": "https://agentswipefile.com/icons/aspire-content-hub-53c0825fd3.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Aspire Content Hub logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "url": "https://agentswipefile.com/resources/attentive-texts-we-love/",
+          "name": "Attentive Texts We Love",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/attentive-texts-we-love-a5ef4d1f8d.webp",
+            "contentUrl": "https://agentswipefile.com/icons/attentive-texts-we-love-a5ef4d1f8d.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Attentive Texts We Love logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "url": "https://agentswipefile.com/resources/awwwards/",
+          "name": "Awwwards",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/awwwards-fb59b100bf.webp",
+            "contentUrl": "https://agentswipefile.com/icons/awwwards-fb59b100bf.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Awwwards logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "url": "https://agentswipefile.com/resources/backgrounds-supply-freebies/",
+          "name": "Backgrounds.supply freebies",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/backgrounds-supply-freebies-ecc5aa3a95.webp",
+            "contentUrl": "https://agentswipefile.com/icons/backgrounds-supply-freebies-ecc5aa3a95.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Backgrounds.supply freebies logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "url": "https://agentswipefile.com/resources/bigspy/",
+          "name": "BigSpy",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/bigspy-0d7554f5fb.webp",
+            "contentUrl": "https://agentswipefile.com/icons/bigspy-0d7554f5fb.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "BigSpy logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "url": "https://agentswipefile.com/resources/billo-creative-insider/",
+          "name": "Billo Creative Insider",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/billo-creative-insider-17c5733869.webp",
+            "contentUrl": "https://agentswipefile.com/icons/billo-creative-insider-17c5733869.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Billo Creative Insider logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "url": "https://agentswipefile.com/resources/cohley/",
+          "name": "Cohley",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/cohley-18e4ad784b.webp",
+            "contentUrl": "https://agentswipefile.com/icons/cohley-18e4ad784b.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Cohley logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "url": "https://agentswipefile.com/resources/collect-ui/",
+          "name": "Collect UI",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/collect-ui-709b454265.webp",
+            "contentUrl": "https://agentswipefile.com/icons/collect-ui-709b454265.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Collect UI logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "url": "https://agentswipefile.com/resources/cta-gallery/",
+          "name": "cta.gallery",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/cta-gallery-9b5132cbc7.webp",
+            "contentUrl": "https://agentswipefile.com/icons/cta-gallery-9b5132cbc7.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "cta.gallery logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "url": "https://agentswipefile.com/resources/email-inspire/",
+          "name": "Email Inspire",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/email-inspire-91f9a66a01.webp",
+            "contentUrl": "https://agentswipefile.com/icons/email-inspire-91f9a66a01.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Email Inspire logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "url": "https://agentswipefile.com/resources/getdesign-md/",
+          "name": "getdesign.md",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/getdesign-md-fd013d8233.webp",
+            "contentUrl": "https://agentswipefile.com/icons/getdesign-md-fd013d8233.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "getdesign.md logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "url": "https://agentswipefile.com/resources/inboox-ai/",
+          "name": "Inboox.ai",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/inboox-ai-5971539f9d.webp",
+            "contentUrl": "https://agentswipefile.com/icons/inboox-ai-5971539f9d.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Inboox.ai logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "url": "https://agentswipefile.com/resources/insense/",
+          "name": "Insense",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/insense-76fa1387e3.webp",
+            "contentUrl": "https://agentswipefile.com/icons/insense-76fa1387e3.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Insense logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "url": "https://agentswipefile.com/resources/inspora-design/",
+          "name": "inspora.design",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/inspora-design-9eb6e87103.webp",
+            "contentUrl": "https://agentswipefile.com/icons/inspora-design-9eb6e87103.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "inspora.design logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "url": "https://agentswipefile.com/resources/jiro/",
+          "name": "Jiro",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/jiro-194989ee61.webp",
+            "contentUrl": "https://agentswipefile.com/icons/jiro-194989ee61.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Jiro logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "url": "https://agentswipefile.com/resources/kage/",
+          "name": "Kage",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/kage-bc5a2e008a.webp",
+            "contentUrl": "https://agentswipefile.com/icons/kage-bc5a2e008a.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Kage logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "url": "https://agentswipefile.com/resources/klaviyo-flow-library/",
+          "name": "Klaviyo Flow Library",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/klaviyo-flow-library-ae1e5a12e6.webp",
+            "contentUrl": "https://agentswipefile.com/icons/klaviyo-flow-library-ae1e5a12e6.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Klaviyo Flow Library logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 34,
+          "url": "https://agentswipefile.com/resources/land-book/",
+          "name": "Land-book",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/land-book-b102e027cd.webp",
+            "contentUrl": "https://agentswipefile.com/icons/land-book-b102e027cd.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Land-book logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 35,
+          "url": "https://agentswipefile.com/resources/landingfolio/",
+          "name": "Landingfolio",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/landingfolio-bae5c5cc99.webp",
+            "contentUrl": "https://agentswipefile.com/icons/landingfolio-bae5c5cc99.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Landingfolio logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 36,
+          "url": "https://agentswipefile.com/resources/lapa-ninja/",
+          "name": "Lapa Ninja",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/lapa-ninja-8ed0d375bc.webp",
+            "contentUrl": "https://agentswipefile.com/icons/lapa-ninja-8ed0d375bc.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Lapa Ninja logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 37,
+          "url": "https://agentswipefile.com/resources/loadmo-re/",
+          "name": "loadmo.re",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/loadmo-re-de28797f43.webp",
+            "contentUrl": "https://agentswipefile.com/icons/loadmo-re-de28797f43.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "loadmo.re logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 38,
+          "url": "https://agentswipefile.com/resources/mailcharts/",
+          "name": "MailCharts",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/mailcharts-21e21fca27.webp",
+            "contentUrl": "https://agentswipefile.com/icons/mailcharts-21e21fca27.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "MailCharts logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 39,
+          "url": "https://agentswipefile.com/resources/marketing-mcp/",
+          "name": "Marketing MCP",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/marketing-mcp-a74797c016.webp",
+            "contentUrl": "https://agentswipefile.com/icons/marketing-mcp-a74797c016.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Marketing MCP logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 40,
+          "url": "https://agentswipefile.com/resources/marketing-skills/",
+          "name": "Marketing Skills",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/marketing-skills-817243d6cc.webp",
+            "contentUrl": "https://agentswipefile.com/icons/marketing-skills-817243d6cc.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Marketing Skills logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 41,
+          "url": "https://agentswipefile.com/resources/messageduck/",
+          "name": "MessageDuck",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/messageduck-f357e732eb.webp",
+            "contentUrl": "https://agentswipefile.com/icons/messageduck-f357e732eb.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "MessageDuck logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 42,
+          "url": "https://agentswipefile.com/resources/meta-ad-library/",
+          "name": "Meta Ad Library",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/meta-ad-library-ebbf2c1143.webp",
+            "contentUrl": "https://agentswipefile.com/icons/meta-ad-library-ebbf2c1143.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Meta Ad Library logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 43,
+          "url": "https://agentswipefile.com/resources/milled/",
+          "name": "Milled",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/milled-98b1548a1b.webp",
+            "contentUrl": "https://agentswipefile.com/icons/milled-98b1548a1b.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Milled logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 44,
+          "url": "https://agentswipefile.com/resources/minea/",
+          "name": "Minea",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/minea-c263cbb970.webp",
+            "contentUrl": "https://agentswipefile.com/icons/minea-c263cbb970.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Minea logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 45,
+          "url": "https://agentswipefile.com/resources/navbar-gallery/",
+          "name": "navbar.gallery",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/navbar-gallery-d43d72f9ca.webp",
+            "contentUrl": "https://agentswipefile.com/icons/navbar-gallery-d43d72f9ca.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "navbar.gallery logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 46,
+          "url": "https://agentswipefile.com/resources/nicelydone/",
+          "name": "Nicelydone",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/nicelydone-1cfee1dac0.webp",
+            "contentUrl": "https://agentswipefile.com/icons/nicelydone-1cfee1dac0.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Nicelydone logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 47,
+          "url": "https://agentswipefile.com/resources/og-folio/",
+          "name": "OG Folio",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/og-folio-8c0af213c9.webp",
+            "contentUrl": "https://agentswipefile.com/icons/og-folio-8c0af213c9.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "OG Folio logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 48,
+          "url": "https://agentswipefile.com/resources/one-page-love/",
+          "name": "One Page Love",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/one-page-love-31346b6647.webp",
+            "contentUrl": "https://agentswipefile.com/icons/one-page-love-31346b6647.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "One Page Love logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 49,
+          "url": "https://agentswipefile.com/resources/page-flows/",
+          "name": "Page Flows",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/page-flows-20d9de0de1.webp",
+            "contentUrl": "https://agentswipefile.com/icons/page-flows-20d9de0de1.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Page Flows logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 50,
+          "url": "https://agentswipefile.com/resources/panoramata/",
+          "name": "Panoramata",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/panoramata-9ae8267bed.webp",
+            "contentUrl": "https://agentswipefile.com/icons/panoramata-9ae8267bed.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Panoramata logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 51,
+          "url": "https://agentswipefile.com/resources/panoramata-sms/",
+          "name": "Panoramata SMS",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/panoramata-sms-9ae8267bed.webp",
+            "contentUrl": "https://agentswipefile.com/icons/panoramata-sms-9ae8267bed.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Panoramata SMS logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 52,
+          "url": "https://agentswipefile.com/resources/pipiads/",
+          "name": "PiPiADS",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/pipiads-4fbe7c14b4.webp",
+            "contentUrl": "https://agentswipefile.com/icons/pipiads-4fbe7c14b4.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "PiPiADS logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 53,
+          "url": "https://agentswipefile.com/resources/pitch-deck-hunt/",
+          "name": "Pitch Deck Hunt",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/pitch-deck-hunt-2f9e761229.webp",
+            "contentUrl": "https://agentswipefile.com/icons/pitch-deck-hunt-2f9e761229.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Pitch Deck Hunt logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 54,
+          "url": "https://agentswipefile.com/resources/postscript-flow-templates/",
+          "name": "Postscript Flow Templates",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/postscript-flow-templates-8efef77b77.webp",
+            "contentUrl": "https://agentswipefile.com/icons/postscript-flow-templates-8efef77b77.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Postscript Flow Templates logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 55,
+          "url": "https://agentswipefile.com/resources/recent-design/",
+          "name": "recent.design",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/recent-design-fd9ae8ea34.webp",
+            "contentUrl": "https://agentswipefile.com/icons/recent-design-fd9ae8ea34.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "recent.design logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 56,
+          "url": "https://agentswipefile.com/resources/saasframe/",
+          "name": "SaaSFrame",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/saasframe-931bc57bb9.webp",
+            "contentUrl": "https://agentswipefile.com/icons/saasframe-931bc57bb9.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "SaaSFrame logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 57,
+          "url": "https://agentswipefile.com/resources/saasframe-email-flows/",
+          "name": "SaaSFrame Email Flows",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/saasframe-email-flows-931bc57bb9.webp",
+            "contentUrl": "https://agentswipefile.com/icons/saasframe-email-flows-931bc57bb9.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "SaaSFrame Email Flows logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 58,
+          "url": "https://agentswipefile.com/resources/ui-sources/",
+          "name": "ScreensDesign",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/ui-sources-d190ed1b8b.webp",
+            "contentUrl": "https://agentswipefile.com/icons/ui-sources-d190ed1b8b.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "ScreensDesign logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 59,
+          "url": "https://agentswipefile.com/resources/seesaw/",
+          "name": "Seesaw",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/seesaw-8aac71bb34.webp",
+            "contentUrl": "https://agentswipefile.com/icons/seesaw-8aac71bb34.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Seesaw logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 60,
+          "url": "https://agentswipefile.com/resources/supahero-io/",
+          "name": "supahero.io",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/supahero-io-0f9a8c6585.webp",
+            "contentUrl": "https://agentswipefile.com/icons/supahero-io-0f9a8c6585.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "supahero.io logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 61,
+          "url": "https://agentswipefile.com/resources/swipe-worthy/",
+          "name": "Swipe-Worthy",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/swipe-worthy-da3828ef49.webp",
+            "contentUrl": "https://agentswipefile.com/icons/swipe-worthy-da3828ef49.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Swipe-Worthy logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 62,
+          "url": "https://agentswipefile.com/resources/swipekit/",
+          "name": "Swipekit",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/swipekit-752b89421e.webp",
+            "contentUrl": "https://agentswipefile.com/icons/swipekit-752b89421e.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Swipekit logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 63,
+          "url": "https://agentswipefile.com/resources/tiktok-commercial-content-library/",
+          "name": "TikTok Commercial Content Library",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/tiktok-commercial-content-library-93ba176aa9.webp",
+            "contentUrl": "https://agentswipefile.com/icons/tiktok-commercial-content-library-93ba176aa9.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "TikTok Commercial Content Library logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 64,
+          "url": "https://agentswipefile.com/resources/tiktok-creative-center-top-ads/",
+          "name": "TikTok Creative Center Top Ads",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/tiktok-creative-center-top-ads-4feb69e6f2.webp",
+            "contentUrl": "https://agentswipefile.com/icons/tiktok-creative-center-top-ads-4feb69e6f2.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "TikTok Creative Center Top Ads logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 65,
+          "url": "https://agentswipefile.com/resources/tiktok-one-content-suite/",
+          "name": "TikTok One Content Suite",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/tiktok-one-content-suite-4feb69e6f2.webp",
+            "contentUrl": "https://agentswipefile.com/icons/tiktok-one-content-suite-4feb69e6f2.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "TikTok One Content Suite logo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 66,
+          "url": "https://agentswipefile.com/resources/tiny-texts/",
+          "name": "Tiny Texts",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://agentswipefile.com/icons/tiny-texts-fdf090c0ef.webp",
+            "contentUrl": "https://agentswipefile.com/icons/tiny-texts-fdf090c0ef.webp",
+            "width": 80,
+            "height": 80,
+            "caption": "Tiny Texts logo"
+          }
+        }
+      ],
+      "@id": "https://agentswipefile.com/#resources"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://agentswipefile.com/#webpage",
+      "url": "https://agentswipefile.com/",
+      "name": "Creative reference libraries for people and AI agents",
+      "description": "Find curated reference libraries for ads, UGC, emails, SMS, websites, apps, presentations, and agent context.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://agentswipefile.com/#website"
+      },
+      "publisher": {
+        "@id": "https://agentswipefile.com/#publisher"
+      },
+      "mainEntity": {
+        "@id": "https://agentswipefile.com/#resources"
+      }
+    }
+  ]
+}

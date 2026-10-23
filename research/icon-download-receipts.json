@@ -1,0 +1,597 @@
+[
+  {
+    "slug": "getdesign-ai",
+    "sourcePage": "https://getdesign.ai/",
+    "sourceUrl": "https://getdesign.ai/ (embedded favicon)",
+    "mime": "data:image/png;base64",
+    "bytes": 4138,
+    "checkedAt": "2026-10-21T18:53:59.702730+00:00",
+    "rawPath": "research/icon-sources/getdesign-ai.raw"
+  },
+  {
+    "slug": "recart-campaign-library",
+    "sourcePage": "https://recart.com/campaign-library",
+    "sourceUrl": "https://cdn.prod.website-files.com/60d04aaa36f3d293e9d817c2/613f3d6967bbe43a35a4c591_Favicon-blue.png",
+    "mime": "image/png",
+    "bytes": 920,
+    "checkedAt": "2026-10-21T18:53:59.795607+00:00",
+    "rawPath": "research/icon-sources/recart-campaign-library.raw"
+  },
+  {
+    "slug": "foreplay",
+    "sourcePage": "https://www.foreplay.co/",
+    "sourceUrl": "https://cdn.prod.website-files.com/62a4ed18ddad95dde8b8bfa4/647129174d2274576936dda2_Group%2048098.png",
+    "mime": "image/png",
+    "bytes": 4323,
+    "checkedAt": "2026-10-21T18:53:59.800625+00:00",
+    "rawPath": "research/icon-sources/foreplay.raw"
+  },
+  {
+    "slug": "bassline",
+    "sourcePage": "https://usebassline.com/",
+    "sourceUrl": "https://usebassline.com/favicon.svg",
+    "mime": "image/svg+xml",
+    "bytes": 224,
+    "checkedAt": "2026-10-21T18:53:59.805679+00:00",
+    "rawPath": "research/icon-sources/bassline.raw"
+  },
+  {
+    "slug": "mobbin",
+    "sourcePage": "https://mobbin.com/",
+    "sourceUrl": "https://mobbin.com/mobbin-marketing-pages/images/favicon.svg",
+    "mime": "image/svg+xml",
+    "bytes": 4431,
+    "checkedAt": "2026-10-21T18:53:59.819982+00:00",
+    "rawPath": "research/icon-sources/mobbin.raw"
+  },
+  {
+    "slug": "motion-creative-strategy-library",
+    "sourcePage": "https://motionapp.com/library/",
+    "sourceUrl": "https://cdn.prod.website-files.com/61ba3b439a672312697272c7/62193df82071173608a2eb74_motion-favicon-32x32.png",
+    "mime": "image/png",
+    "bytes": 704,
+    "checkedAt": "2026-10-21T18:53:59.851256+00:00",
+    "rawPath": "research/icon-sources/motion-creative-strategy-library.raw"
+  },
+  {
+    "slug": "deck-gallery",
+    "sourcePage": "https://deck.gallery/",
+    "sourceUrl": "https://www.deck.gallery/favicon.svg",
+    "mime": "image/svg+xml",
+    "bytes": 65187,
+    "checkedAt": "2026-10-21T18:53:59.851571+00:00",
+    "rawPath": "research/icon-sources/deck-gallery.raw"
+  },
+  {
+    "slug": "refero",
+    "sourcePage": "https://refero.design/",
+    "sourceUrl": "https://refero.design/favicon.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 1150,
+    "checkedAt": "2026-10-21T18:53:59.870850+00:00",
+    "rawPath": "research/icon-sources/refero.raw"
+  },
+  {
+    "slug": "60fps-design",
+    "sourcePage": "https://60fps.design",
+    "sourceUrl": "https://framerusercontent.com/images/MH0qBokQNWpSkheyfyMq1iiHdM.png",
+    "mime": "image/png",
+    "bytes": 340,
+    "checkedAt": "2026-10-21T18:53:59.882311+00:00",
+    "rawPath": "research/icon-sources/60fps-design.raw"
+  },
+  {
+    "slug": "adcreative-ai-ad-library",
+    "sourcePage": "https://www.adcreative.ai/ad-library",
+    "sourceUrl": "https://cdn.prod.website-files.com/661ce890f68a1d352ebbed35/66aa46775426ae4873c2f43c_32.png",
+    "mime": "image/png",
+    "bytes": 3329,
+    "checkedAt": "2026-10-21T18:53:59.911789+00:00",
+    "rawPath": "research/icon-sources/adcreative-ai-ad-library.raw"
+  },
+  {
+    "slug": "aspire-content-hub",
+    "sourcePage": "https://www.aspire.io/platform/content-management",
+    "sourceUrl": "https://cdn.prod.website-files.com/63e227b3da1f1a760ed15d21/640f2abc41823c0df4b4d9d8_32-32.png",
+    "mime": "image/png",
+    "bytes": 685,
+    "checkedAt": "2026-10-21T18:53:59.915636+00:00",
+    "rawPath": "research/icon-sources/aspire-content-hub.raw"
+  },
+  {
+    "slug": "email-love",
+    "sourcePage": "https://emaillove.com/",
+    "sourceUrl": "https://emaillove.com/wp-content/themes/emaillove/frontend/img/global/favicon-32x32.png",
+    "mime": "image/png",
+    "bytes": 1678,
+    "checkedAt": "2026-10-21T18:53:59.956947+00:00",
+    "rawPath": "research/icon-sources/email-love.raw"
+  },
+  {
+    "slug": "attentive-texts-we-love",
+    "sourcePage": "https://www.attentive.com/texts-we-love",
+    "sourceUrl": "https://cdn.prod.website-files.com/684306b795a2c402456e92ba/6a0b489c7df538bdcd753fe2_favicon.png",
+    "mime": "image/png",
+    "bytes": 1590,
+    "checkedAt": "2026-10-21T18:53:59.958216+00:00",
+    "rawPath": "research/icon-sources/attentive-texts-we-love.raw"
+  },
+  {
+    "slug": "monroe",
+    "sourcePage": "https://monroe.app/",
+    "sourceUrl": "https://monroe.app/favicons/favicon.svg",
+    "mime": "image/svg+xml",
+    "bytes": 500,
+    "checkedAt": "2026-10-21T18:53:59.999129+00:00",
+    "rawPath": "research/icon-sources/monroe.raw"
+  },
+  {
+    "slug": "posts-design",
+    "sourcePage": "https://posts.design",
+    "sourceUrl": "https://posts.design/site/logo-mark.svg",
+    "mime": "image/svg+xml",
+    "bytes": 3578,
+    "checkedAt": "2026-10-21T18:54:00.078049+00:00",
+    "rawPath": "research/icon-sources/posts-design.raw"
+  },
+  {
+    "slug": "billo-creative-insider",
+    "sourcePage": "https://billo.app/creative-insider/",
+    "sourceUrl": "https://billo.app/wp-content/uploads/2026/01/Favicon_192x192.webp",
+    "mime": "image/webp",
+    "bytes": 16192,
+    "checkedAt": "2026-10-21T18:54:00.100741+00:00",
+    "rawPath": "research/icon-sources/billo-creative-insider.raw"
+  },
+  {
+    "slug": "appshots",
+    "sourcePage": "https://appshots.design/",
+    "sourceUrl": "https://appshots.design/favicon.ico",
+    "mime": "image/x-icon",
+    "bytes": 15086,
+    "checkedAt": "2026-10-21T18:54:00.124719+00:00",
+    "rawPath": "research/icon-sources/appshots.raw"
+  },
+  {
+    "slug": "bigspy",
+    "sourcePage": "https://bigspy.com/",
+    "sourceUrl": "https://bigspy.com/favicon.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 16958,
+    "checkedAt": "2026-10-21T18:54:00.124815+00:00",
+    "rawPath": "research/icon-sources/bigspy.raw"
+  },
+  {
+    "slug": "backgrounds-supply-freebies",
+    "sourcePage": "https://backgrounds.supply/freebies",
+    "sourceUrl": "https://backgrounds.supply/favicon.ico?favicon.10rnjhsne~-gb.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 370070,
+    "checkedAt": "2026-10-21T18:54:00.154476+00:00",
+    "rawPath": "research/icon-sources/backgrounds-supply-freebies.raw"
+  },
+  {
+    "slug": "cta-gallery",
+    "sourcePage": "https://www.cta.gallery/",
+    "sourceUrl": "https://framerusercontent.com/images/Ch27BmKkG8ts2y37A6yAuyRdiw.png",
+    "mime": "image/png",
+    "bytes": 614,
+    "checkedAt": "2026-10-21T18:54:00.177323+00:00",
+    "rawPath": "research/icon-sources/cta-gallery.raw"
+  },
+  {
+    "slug": "cohley",
+    "sourcePage": "https://www.cohley.com/ugc",
+    "sourceUrl": "https://www.cohley.com/icon.svg?icon.0od0120a1ze7o.svg",
+    "mime": "image/svg+xml",
+    "bytes": 7660,
+    "checkedAt": "2026-10-21T18:54:00.196388+00:00",
+    "rawPath": "research/icon-sources/cohley.raw"
+  },
+  {
+    "slug": "really-good-emails",
+    "sourcePage": "https://reallygoodemails.com/",
+    "sourceUrl": "https://reallygoodemails.com/favicon.ico",
+    "mime": "image/x-icon",
+    "bytes": 4286,
+    "checkedAt": "2026-10-21T18:54:00.222279+00:00",
+    "rawPath": "research/icon-sources/really-good-emails.raw"
+  },
+  {
+    "slug": "collect-ui",
+    "sourcePage": "https://collectui.com",
+    "sourceUrl": "https://collectui.com/favicon.png",
+    "mime": "image/png",
+    "bytes": 1558,
+    "checkedAt": "2026-10-21T18:54:00.222369+00:00",
+    "rawPath": "research/icon-sources/collect-ui.raw"
+  },
+  {
+    "slug": "getdesign-md",
+    "sourcePage": "https://getdesign.md/",
+    "sourceUrl": "https://getdesign.md/favicon.svg?v=2",
+    "mime": "image/svg+xml",
+    "bytes": 324,
+    "checkedAt": "2026-10-21T18:54:00.242781+00:00",
+    "rawPath": "research/icon-sources/getdesign-md.raw"
+  },
+  {
+    "slug": "insense",
+    "sourcePage": "https://insense.pro/",
+    "sourceUrl": "https://cdn.prod.website-files.com/633308aadb76cf62fdcd1362/6345d1076badd2abdb43d870_insense-favicon-32x32.png",
+    "mime": "image/png",
+    "bytes": 2918,
+    "checkedAt": "2026-10-21T18:54:00.244883+00:00",
+    "rawPath": "research/icon-sources/insense.raw"
+  },
+  {
+    "slug": "email-inspire",
+    "sourcePage": "https://www.emailinspire.com/",
+    "sourceUrl": "https://www.emailinspire.com/favicon.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 4286,
+    "checkedAt": "2026-10-21T18:54:00.247511+00:00",
+    "rawPath": "research/icon-sources/email-inspire.raw"
+  },
+  {
+    "slug": "jiro",
+    "sourcePage": "https://jiro.build/",
+    "sourceUrl": "https://jiro.build/favicon.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 2308,
+    "checkedAt": "2026-10-21T18:54:00.315523+00:00",
+    "rawPath": "research/icon-sources/jiro.raw"
+  },
+  {
+    "slug": "land-book",
+    "sourcePage": "https://land-book.com/",
+    "sourceUrl": "https://land-book.com/images/favicon.png",
+    "mime": "image/png",
+    "bytes": 1202,
+    "checkedAt": "2026-10-21T18:54:00.343286+00:00",
+    "rawPath": "research/icon-sources/land-book.raw"
+  },
+  {
+    "slug": "klaviyo-flow-library",
+    "sourcePage": "https://www.klaviyo.com/features/flows",
+    "sourceUrl": "https://www.klaviyo.com/icons/icon-32x32.png",
+    "mime": "image/png",
+    "bytes": 653,
+    "checkedAt": "2026-10-21T18:54:00.343379+00:00",
+    "rawPath": "research/icon-sources/klaviyo-flow-library.raw"
+  },
+  {
+    "slug": "kage",
+    "sourcePage": "https://kage.design/",
+    "sourceUrl": "https://kage.design/favicon-63d8b3f1d504b842b917983d2ac5bfc6.ico?vsn=d",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 15086,
+    "checkedAt": "2026-10-21T18:54:00.351510+00:00",
+    "rawPath": "research/icon-sources/kage.raw"
+  },
+  {
+    "slug": "inboox-ai",
+    "sourcePage": "https://app.inboox.ai",
+    "sourceUrl": "https://app.inboox.ai/Ghost.svg",
+    "mime": "image/svg+xml",
+    "bytes": 8915,
+    "checkedAt": "2026-10-21T18:54:00.376763+00:00",
+    "rawPath": "research/icon-sources/inboox-ai.raw"
+  },
+  {
+    "slug": "landingfolio",
+    "sourcePage": "https://www.landingfolio.com/",
+    "sourceUrl": "https://www.landingfolio.com/favicon.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 9083,
+    "checkedAt": "2026-10-21T18:54:00.418096+00:00",
+    "rawPath": "research/icon-sources/landingfolio.raw"
+  },
+  {
+    "slug": "awwwards",
+    "sourcePage": "https://www.awwwards.com/",
+    "sourceUrl": "https://assets.awwwards.com/assets/images/favicon.svg",
+    "mime": "image/svg+xml",
+    "bytes": 540,
+    "checkedAt": "2026-10-21T18:54:00.446546+00:00",
+    "rawPath": "research/icon-sources/awwwards.raw"
+  },
+  {
+    "slug": "mailcharts",
+    "sourcePage": "https://www.mailcharts.com/",
+    "sourceUrl": "https://www.mailcharts.com/wp-content/themes/mailcharts/dist/images/favicons/favicon-32x32.png?v=A0e5KRoo99",
+    "mime": "image/webp",
+    "bytes": 890,
+    "checkedAt": "2026-10-21T18:54:00.456320+00:00",
+    "rawPath": "research/icon-sources/mailcharts.raw"
+  },
+  {
+    "slug": "lapa-ninja",
+    "sourcePage": "https://www.lapa.ninja/",
+    "sourceUrl": "https://www.lapa.ninja/favicon.ico",
+    "mime": "image/x-icon",
+    "bytes": 34494,
+    "checkedAt": "2026-10-21T18:54:00.459520+00:00",
+    "rawPath": "research/icon-sources/lapa-ninja.raw"
+  },
+  {
+    "slug": "marketing-skills",
+    "sourcePage": "https://github.com/coreyhaines31/marketingskills",
+    "sourceUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "mime": "image/svg+xml",
+    "bytes": 959,
+    "checkedAt": "2026-10-21T18:54:00.465999+00:00",
+    "rawPath": "research/icon-sources/marketing-skills.raw"
+  },
+  {
+    "slug": "meta-ad-library",
+    "sourcePage": "https://www.facebook.com/ads/library/",
+    "sourceUrl": "https://static.xx.fbcdn.net/rsrc.php/y-/r/dbVoeRXDvTG.webp",
+    "mime": "image/webp",
+    "bytes": 7384,
+    "checkedAt": "2026-10-21T18:54:00.506255+00:00",
+    "rawPath": "research/icon-sources/meta-ad-library.raw"
+  },
+  {
+    "slug": "minea",
+    "sourcePage": "https://www.minea.com/adspy",
+    "sourceUrl": "https://framerusercontent.com/images/xr1ctABU48XZiPCvjONXa98d48.png",
+    "mime": "image/png",
+    "bytes": 1493,
+    "checkedAt": "2026-10-21T18:54:00.511217+00:00",
+    "rawPath": "research/icon-sources/minea.raw"
+  },
+  {
+    "slug": "messageduck",
+    "sourcePage": "https://www.messageduck.com/",
+    "sourceUrl": "https://www.messageduck.com/img/site_favicon.ico",
+    "mime": "image/x-icon",
+    "bytes": 16958,
+    "checkedAt": "2026-10-21T18:54:00.527105+00:00",
+    "rawPath": "research/icon-sources/messageduck.raw"
+  },
+  {
+    "slug": "navbar-gallery",
+    "sourcePage": "https://www.navbar.gallery/",
+    "sourceUrl": "https://cdn.prod.website-files.com/65676438ff1c480b81cf0085/65d6f3f1b5990f5d4a9d1f09_favicon-navbar.svg",
+    "mime": "image/svg+xml",
+    "bytes": 2796,
+    "checkedAt": "2026-10-21T18:54:00.572758+00:00",
+    "rawPath": "research/icon-sources/navbar-gallery.raw"
+  },
+  {
+    "slug": "og-folio",
+    "sourcePage": "https://ogfolio.com",
+    "sourceUrl": "https://www.ogfolio.com/icon.png?icon.3cx16b835loqr.png",
+    "mime": "image/png",
+    "bytes": 7160,
+    "checkedAt": "2026-10-21T18:54:00.622057+00:00",
+    "rawPath": "research/icon-sources/og-folio.raw"
+  },
+  {
+    "slug": "nicelydone",
+    "sourcePage": "https://nicelydone.club/",
+    "sourceUrl": "https://nicelydone.club/favicon-96x96.png",
+    "mime": "image/png",
+    "bytes": 2531,
+    "checkedAt": "2026-10-21T18:54:00.643243+00:00",
+    "rawPath": "research/icon-sources/nicelydone.raw"
+  },
+  {
+    "slug": "one-page-love",
+    "sourcePage": "https://onepagelove.com/",
+    "sourceUrl": "https://onepagelove.com/wp-content/themes/onepagelove/frontend/img/favicon/favicon-32x32.png",
+    "mime": "image/png",
+    "bytes": 1511,
+    "checkedAt": "2026-10-21T18:54:00.668311+00:00",
+    "rawPath": "research/icon-sources/one-page-love.raw"
+  },
+  {
+    "slug": "appkittie",
+    "sourcePage": "https://appkittie.com/",
+    "sourceUrl": "https://www.appkittie.com/favicon.ico?v=5",
+    "mime": "image/x-icon",
+    "bytes": 5157,
+    "checkedAt": "2026-10-21T18:54:00.694152+00:00",
+    "rawPath": "research/icon-sources/appkittie.raw"
+  },
+  {
+    "slug": "panoramata",
+    "sourcePage": "https://www.panoramata.co/platform",
+    "sourceUrl": "https://cdn.prod.website-files.com/60d08d8f7ed64be0cd3552ae/62af6b43ef1a0b458d3b9068_favisoos.png",
+    "mime": "image/png",
+    "bytes": 1313,
+    "checkedAt": "2026-10-21T18:54:00.695307+00:00",
+    "rawPath": "research/icon-sources/panoramata.raw"
+  },
+  {
+    "slug": "page-flows",
+    "sourcePage": "https://pageflows.com/",
+    "sourceUrl": "https://pageflows.com/static/website/images/android-icon-192x192.png",
+    "mime": "image/png",
+    "bytes": 18501,
+    "checkedAt": "2026-10-21T18:54:00.717598+00:00",
+    "rawPath": "research/icon-sources/page-flows.raw"
+  },
+  {
+    "slug": "panoramata-sms",
+    "sourcePage": "https://www.panoramata.co/track/sms",
+    "sourceUrl": "https://cdn.prod.website-files.com/60d08d8f7ed64be0cd3552ae/62af6b43ef1a0b458d3b9068_favisoos.png",
+    "mime": "image/png",
+    "bytes": 1313,
+    "checkedAt": "2026-10-21T18:54:00.719424+00:00",
+    "rawPath": "research/icon-sources/panoramata-sms.raw"
+  },
+  {
+    "slug": "pitch-deck-hunt",
+    "sourcePage": "https://www.pitchdeckhunt.com/",
+    "sourceUrl": "https://cdn.prod.website-files.com/5eb6a4640e0bc85ac562ed85/5eb83f6c042e749fea12e518_pitchdeckhunt-favicon.jpg",
+    "mime": "image/jpeg",
+    "bytes": 3271,
+    "checkedAt": "2026-10-21T18:54:00.762898+00:00",
+    "rawPath": "research/icon-sources/pitch-deck-hunt.raw"
+  },
+  {
+    "slug": "pipiads",
+    "sourcePage": "https://www.pipiads.com/ad-library",
+    "sourceUrl": "https://www.pipiads.com/pipiads-seo/images/favicon.ico",
+    "mime": "image/x-icon",
+    "bytes": 4286,
+    "checkedAt": "2026-10-21T18:54:00.813059+00:00",
+    "rawPath": "research/icon-sources/pipiads.raw"
+  },
+  {
+    "slug": "saasframe",
+    "sourcePage": "https://www.saasframe.io/",
+    "sourceUrl": "https://cdn.prod.website-files.com/5e9dc792e1210c2d5df7eba4/62f47cfee4391fe6cff17380_saasframe%20logo%203%20(1).png",
+    "mime": "image/png",
+    "bytes": 661,
+    "checkedAt": "2026-10-21T18:54:00.832596+00:00",
+    "rawPath": "research/icon-sources/saasframe.raw"
+  },
+  {
+    "slug": "recent-design",
+    "sourcePage": "https://recent.design/",
+    "sourceUrl": "https://recent.design/favicon.svg",
+    "mime": "image/svg+xml",
+    "bytes": 259,
+    "checkedAt": "2026-10-21T18:54:00.833903+00:00",
+    "rawPath": "research/icon-sources/recent-design.raw"
+  },
+  {
+    "slug": "marketing-mcp",
+    "sourcePage": "https://marketingmcp.io/",
+    "sourceUrl": "https://marketingmcp.io/favicon.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 15086,
+    "checkedAt": "2026-10-21T18:54:00.836301+00:00",
+    "rawPath": "research/icon-sources/marketing-mcp.raw"
+  },
+  {
+    "slug": "postscript-flow-templates",
+    "sourcePage": "https://help.postscript.io/en/articles/13564037-automation-flow-templates",
+    "sourceUrl": "https://help.postscript.io/assets/favicon",
+    "mime": "image/png",
+    "bytes": 720,
+    "checkedAt": "2026-10-21T18:54:00.880701+00:00",
+    "rawPath": "research/icon-sources/postscript-flow-templates.raw"
+  },
+  {
+    "slug": "saasframe-email-flows",
+    "sourcePage": "https://www.saasframe.io/email/flows",
+    "sourceUrl": "https://cdn.prod.website-files.com/5e9dc792e1210c2d5df7eba4/62f47cfee4391fe6cff17380_saasframe%20logo%203%20(1).png",
+    "mime": "image/png",
+    "bytes": 661,
+    "checkedAt": "2026-10-21T18:54:00.880779+00:00",
+    "rawPath": "research/icon-sources/saasframe-email-flows.raw"
+  },
+  {
+    "slug": "ui-sources",
+    "sourcePage": "https://screensdesign.com/",
+    "sourceUrl": "https://screensdesign.com/img/logo-mobile.svg",
+    "mime": "image/svg+xml",
+    "bytes": 998,
+    "checkedAt": "2026-10-21T18:54:00.998850+00:00",
+    "rawPath": "research/icon-sources/ui-sources.raw"
+  },
+  {
+    "slug": "swipe-worthy",
+    "sourcePage": "https://swiped.co/",
+    "sourceUrl": "https://swiped.co/favicon.ico",
+    "mime": "image/x-icon",
+    "bytes": 1150,
+    "checkedAt": "2026-10-21T18:54:01.025614+00:00",
+    "rawPath": "research/icon-sources/swipe-worthy.raw"
+  },
+  {
+    "slug": "loadmo-re",
+    "sourcePage": "https://loadmo.re/",
+    "sourceUrl": "https://loadmo.re/assets/favicon/favicon.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 15086,
+    "checkedAt": "2026-10-21T18:54:01.028493+00:00",
+    "rawPath": "research/icon-sources/loadmo-re.raw"
+  },
+  {
+    "slug": "seesaw",
+    "sourcePage": "https://seesaw.website",
+    "sourceUrl": "https://www.seesaw.website/favicon.ico",
+    "mime": "image/x-icon",
+    "bytes": 8307,
+    "checkedAt": "2026-10-21T18:54:01.045629+00:00",
+    "rawPath": "research/icon-sources/seesaw.raw"
+  },
+  {
+    "slug": "swipekit",
+    "sourcePage": "https://swipekit.app/",
+    "sourceUrl": "https://swipekit.app/favicon.ico",
+    "mime": "image/x-icon",
+    "bytes": 15086,
+    "checkedAt": "2026-10-21T18:54:01.047202+00:00",
+    "rawPath": "research/icon-sources/swipekit.raw"
+  },
+  {
+    "slug": "supahero-io",
+    "sourcePage": "https://supahero.io/",
+    "sourceUrl": "https://supahero.io/favicon.ico?favicon.0b3bf435.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 25931,
+    "checkedAt": "2026-10-21T18:54:01.069287+00:00",
+    "rawPath": "research/icon-sources/supahero-io.raw"
+  },
+  {
+    "slug": "tiktok-one-content-suite",
+    "sourcePage": "https://ads.tiktok.com/business/en-US/blog/content-suite-creator-ugc-library",
+    "sourceUrl": "https://lf-tt4b.tiktokcdn.com/obj/i18nblog/tt4b_cms/en-US/tipdilz7wysq-6mlBqBF9zSXhfmSLA1d0Rc.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 4286,
+    "checkedAt": "2026-10-21T18:54:01.092219+00:00",
+    "rawPath": "research/icon-sources/tiktok-one-content-suite.raw"
+  },
+  {
+    "slug": "tiktok-commercial-content-library",
+    "sourcePage": "https://library.tiktok.com/ads",
+    "sourceUrl": "https://sf-ttem.tiktokstaticb.com/obj/ttads-events-manager-sg/adlibrary/static/image/favicon.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 27829,
+    "checkedAt": "2026-10-21T18:54:01.136473+00:00",
+    "rawPath": "research/icon-sources/tiktok-commercial-content-library.raw"
+  },
+  {
+    "slug": "tiktok-creative-center-top-ads",
+    "sourcePage": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+    "sourceUrl": "https://sf-static.tiktokcdn.com//obj/i18nblog/favicon_1572925880490.ico",
+    "mime": "image/vnd.microsoft.icon",
+    "bytes": 4286,
+    "checkedAt": "2026-10-21T18:54:01.186750+00:00",
+    "rawPath": "research/icon-sources/tiktok-creative-center-top-ads.raw"
+  },
+  {
+    "slug": "milled",
+    "sourcePage": "https://milled.com/",
+    "sourceUrl": "https://milled.com/favicon.ico",
+    "mime": "image/x-icon",
+    "bytes": 1713,
+    "checkedAt": "2026-10-21T18:54:01.412401+00:00",
+    "rawPath": "research/icon-sources/milled.raw"
+  },
+  {
+    "slug": "inspora-design",
+    "sourcePage": "https://inspora.design/",
+    "sourceUrl": "https://www.google.com/s2/favicons?domain=inspora.design&sz=128",
+    "mime": "image/png",
+    "bytes": 498,
+    "checkedAt": "2026-10-21T18:55:23.920105+00:00",
+    "rawPath": "research/icon-sources/inspora-design.raw",
+    "note": "Cached site favicon retrieved through Google because the origin refused direct icon requests."
+  },
+  {
+    "slug": "tiny-texts",
+    "sourcePage": "https://tinytexts.co/",
+    "sourceUrl": "https://tinytexts.co/icon.ico?e93c4741c7522f86",
+    "mime": "image/x-icon",
+    "bytes": 101605,
+    "checkedAt": "2026-10-21T18:54:01.597177+00:00",
+    "rawPath": "research/icon-sources/tiny-texts.raw"
+  }
+]

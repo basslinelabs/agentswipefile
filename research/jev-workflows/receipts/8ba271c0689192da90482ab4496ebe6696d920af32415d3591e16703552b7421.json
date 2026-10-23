@@ -1,0 +1,1 @@
+{"cache_hit":false,"endpoint":"https://openrouter.ai/api/alpha/decisions","metadata":{"purpose":"Capability and pricing scope, free-library access","resource":"meta-ad-library"},"request_sha256":"8ba271c0689192da90482ab4496ebe6696d920af32415d3591e16703552b7421","requested_model":"typesafe/jev-1.14","started_at_unix":1792568642.960976,"status":"pending"}

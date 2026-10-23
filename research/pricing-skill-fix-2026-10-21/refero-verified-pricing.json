@@ -1,0 +1,27 @@
+{
+  "model": "freemium",
+  "freeAccessType": "limited_preview",
+  "paidPlansAvailable": true,
+  "display": {
+    "headline": "Free preview + paid plans",
+    "detail": "~3% free preview. Pro: $17/month or $120/year. Team: per-seat volume pricing. Lifetime: $250 once."
+  },
+  "accessLabel": "Free preview + paid plans",
+  "freeAccess": true,
+  "summary": "Free access is a limited preview of about 3% of the library. Pro is $17/month or $120/year ($10/month equivalent, billed annually). Team is $20/seat/month or $140/seat/year for 1–5 seats, with lower per-seat rates for larger teams. Lifetime is $250 once for one licensed user. Pro, Team and Lifetime include MCP; the free preview excludes MCP and the Figma plugin. Enterprise and customer-facing product integrations use separate quoted plans.",
+  "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed",
+  "scope": "resource",
+  "unknowns": ["Regional checkout currency, taxes and current payment options", "Current MCP allowances and account-specific restrictions"],
+  "plans": [
+    {"name":"Free preview","price":"$0","billing":"Free plan; no time-limited trial","planType":"free","billingCycle":"none","included":["Approximately 3% of the full library","Basic tag and company search","Research mode: 3 searches per day"],"limits":"Limited search and downloads. MCP and the Figma plugin are not included."},
+    {"name":"Pro monthly","price":"$17/month","billing":"Billed monthly; one licensed user","planType":"paid","billingCycle":"month","included":["Full Web and iOS reference library and user flows","Figma plugin","Refero MCP and Refero Skill"],"limits":"Customer-facing product integrations require a separate business plan. Confirm current usage allowances and tax at checkout."},
+    {"name":"Pro annual","price":"$120/year","billing":"$10/month equivalent, billed $120 annually; one licensed user","planType":"paid","billingCycle":"year","included":["Full Web and iOS reference library and user flows","Figma plugin","Refero MCP and Refero Skill"],"limits":"Annual commitment. Customer-facing integrations require a separate business plan."},
+    {"name":"Team monthly","price":"From $16/seat/month","billing":"$20/seat/month for 1–5 seats; $18 for 6–10; $16 for 11+","planType":"paid","billingCycle":"month","included":["All Pro features for each licensed seat","Collaborative bookmarks","Team member and billing management"],"limits":"Each member needs a seat. The lowest per-seat amount requires at least 11 seats."},
+    {"name":"Team annual","price":"From $120/seat/year","billing":"$140/seat/year for 1–5 seats; $130 for 6–10; $120 for 11+","planType":"paid","billingCycle":"year","included":["All Pro features for each licensed seat","Collaborative bookmarks","Team member and billing management"],"limits":"Billed annually per seat. The lowest per-seat amount requires at least 11 seats. The vendor rounds the 1–5-seat monthly equivalent to $12; the annual charge is $140."},
+    {"name":"Lifetime","price":"$250 once","billing":"One-time payment; one licensed user; no recurring renewal","planType":"paid","billingCycle":"one_time","included":["Individual Pro access","Refero MCP"],"limits":"Not a customer-facing business integration license."},
+    {"name":"Enterprise","price":"Contact sales","billing":"Custom terms and volume seats","planType":"custom","billingCycle":"custom","included":["SSO","Procurement support and custom contracts","Custom volume pricing"],"limits":"Amounts and terms require a vendor quote."},
+    {"name":"Product integrations","price":"Contact sales","billing":"Separate business plan for customer-facing MCP or API use","planType":"custom","billingCycle":"custom","included":["Design-aware product features through MCP or API"],"limits":"Individual Pro, Team or Lifetime access does not grant the separate business integration license."}
+  ]
+}

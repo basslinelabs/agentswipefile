@@ -1,0 +1,9 @@
+{
+  "site_id": "dda58790-b835-43e6-acff-dab89a38211a",
+  "site_name": "agentswipefile",
+  "deploy_id": "6ad935e0347ffdaf4cfbe5d5",
+  "deploy_url": "https://6ad935e0347ffdaf4cfbe5d5--agentswipefile.netlify.app",
+  "logs": "https://app.netlify.com/projects/agentswipefile/deploys/6ad935e0347ffdaf4cfbe5d5",
+  "function_logs": "https://app.netlify.com/projects/agentswipefile/logs/functions?scope=deploy:6ad935e0347ffdaf4cfbe5d5",
+  "edge_function_logs": "https://app.netlify.com/projects/agentswipefile/logs/edge-functions?scope=deployid:6ad935e0347ffdaf4cfbe5d5"
+}

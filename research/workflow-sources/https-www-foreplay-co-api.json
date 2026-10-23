@@ -1,0 +1,90 @@
+{
+  "url": "https://www.foreplay.co/api",
+  "kind": "integration",
+  "text": "Competitor Advertising API - Foreplay API\nForeplay\nAPI\nPower AI\u00a0agents &\u00a0workflows with competitor ad data\nUse the Ad Library API by Foreplay to power AI agents and software workflows\nStart Free Trial\nView Pricing\nDocs GPT\nChat with the Foreplay API Docs.\nTechnical Docs\nFull API endpoint documentation.\nIntegrations\nEasily connect with...\nExtract and leverage enriched advertising data\nPower your own apps and agents with best-in-class live & historical advertising data from over 300,000 brands.\nSpyder API\nAccess competitor advertising data via API including videos, images, creative velocity, transcription, active status and more.\nStart Free Trial\nDiscovery API\nQuery the largest social advertising databased of over 100 million ads by domain, keywords, product categories and more.\nStart Free Trial\nSwipe File API\nAccess the ads saved within your Foreplay account and query for ads based on folders, boards and tags.\nStart Free Trial\nAPI Pricing\nAdditional API Credit Pricing\nOne ad = One Credit. All Foreplay trials and\nbase plans\ncome with 10,000 free monthly credits.\n100,000 Credits\n$99\n/month\nStart Free Trial\n10,000 Free credits during your trial\nNo credit card required\n250,000 Credits\n$189\n/month\nStart Free Trial\n10,000 Free credits during your trial\nNo credit card required\n500,000 Credits\n$349\n/month\nStart Free Trial\n10,000 Free credits during your trial\nNo credit card required\nENTERPRISE\nFor custom API\u00a0use cases and large credit usage.\nCustom\nSave up-to 80%\nTalk with an Expert\nLet's discuss a tailored solution that covers unique needs.\nHighly discounted API credits\nPriority in-app or Slack support\nEarly access to new features and integrations\nTrusted by over 10,000 growth teams and agencies\nFAQ\nQuestions about the API?\nMost common questions about the Foreplay API pricing and features.\nDo credits carry over?\nThere is no carryover of credits of any kind. Trial credits are not carried over. Unused credits are not carried over.\nHow does pro-rated billing work?\nThere is also no price proration.\u2028\u2028If I buy 100k mid-billing month, you get two weeks to use those 100k credits before they're refreshed\nWhen do my credits renew?\nCredits are renewed on the date of your existing Foreplay subscription bill date (e.g., If I buy 100k credits mid-billing month, I get 100k immediately and refresh my 100k credits two weeks later).\nHow are credits calculated?\n1 ad = 1 credit including all metadata associated with that single ad.\nFor example,\nExample 1: A query that pulls 100 ad transcripts, uses 100 credits.\nExample 2: A query that pulls 100 ad transcripts including video, copy, landing page etc. also uses 100 credits.\nWhen will my credits be added?\nYour API subscription will be added and charged immediately after clicking \u201cAdd API Subscription\u201d within the Foreplay app. You gain full access to the credit amount immediately.\nContact support\nKnowledge Base",
+  "links": [
+    {
+      "label": "Foreplay",
+      "url": "https://www.foreplay.co/"
+    },
+    {
+      "label": "Start Free Trial",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "View Pricing",
+      "url": "https://www.foreplay.co/api#api-pricing"
+    },
+    {
+      "label": "Docs GPT Chat with the Foreplay API Docs.",
+      "url": "https://chatgpt.com/g/g-68b06c9529548191b5d25556e66a272a-foreplay-api-docs"
+    },
+    {
+      "label": "Technical Docs Full API endpoint documentation.",
+      "url": "https://public.api.foreplay.co/docs"
+    },
+    {
+      "label": "",
+      "url": "https://www.foreplay.co/api#"
+    },
+    {
+      "label": "",
+      "url": "https://www.foreplay.co/api#"
+    },
+    {
+      "label": "",
+      "url": "https://www.foreplay.co/api#"
+    },
+    {
+      "label": "",
+      "url": "https://www.foreplay.co/api#"
+    },
+    {
+      "label": "",
+      "url": "https://www.foreplay.co/api#"
+    },
+    {
+      "label": "Start Free Trial",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "Start Free Trial",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "Start Free Trial",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "base plans",
+      "url": "https://www.foreplay.co/pricing"
+    },
+    {
+      "label": "Start Free Trial",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "Start Free Trial",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "Start Free Trial",
+      "url": "https://app.foreplay.co/sign-up"
+    },
+    {
+      "label": "Talk with an Expert",
+      "url": "https://www.foreplay.co/book-demo"
+    },
+    {
+      "label": "Contact support",
+      "url": "https://www.foreplay.co/api#"
+    },
+    {
+      "label": "Knowledge Base",
+      "url": "https://foreplay.featurebase.app/help"
+    }
+  ],
+  "finalUrl": "https://www.foreplay.co/api",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

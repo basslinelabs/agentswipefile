@@ -1,0 +1,70 @@
+[
+  {
+    "page": "home",
+    "items": [
+      {
+        "href": "https://search.google.com/test/rich-results/result/r%2Forganization-info?id=yneJug8GkTmJ0-hi9X899Q",
+        "label": "check_circle\nOrganization\n1 valid item detected\n"
+      }
+    ],
+    "report": "https://search.google.com/test/rich-results/result?id=yneJug8GkTmJ0-hi9X899Q",
+    "text": "Rich Results Test\n\n\n\n\nTest results\n\nSHARE\ncheck_circle\n1 valid item detected\nValid items are eligible for Google Search's rich results. Learn more\nVIEW TESTED PAGE\nPREVIEW RESULTS\nDetails\nCrawl\ncheck_circle\nCrawled successfully on Oct 21, 2026, 3:44:32 PM\n\nDetected structured data\ncheck_circle\nOrganization\n1 valid item detected\n\nAdditional resources\n\nMonitor Rich Results for your entire site\nGO TO SEARCH CONSOLE\nPrivacyTerms"
+  },
+  {
+    "page": "mobbin",
+    "items": [
+      {
+        "href": "https://search.google.com/test/rich-results/result/r%2Farticles?id=RVIMOPdAvzYC2wFLTUTrYw",
+        "label": "check_circle\nArticles\n1 valid item detected\n"
+      },
+      {
+        "href": "https://search.google.com/test/rich-results/result/r%2Fbreadcrumbs?id=RVIMOPdAvzYC2wFLTUTrYw",
+        "label": "check_circle\nBreadcrumbs\n1 valid item detected\n"
+      },
+      {
+        "href": "https://search.google.com/test/rich-results/result/r%2Forganization-info?id=RVIMOPdAvzYC2wFLTUTrYw",
+        "label": "check_circle\nOrganization\n1 valid item detected\n"
+      }
+    ],
+    "report": "https://search.google.com/test/rich-results/result?id=RVIMOPdAvzYC2wFLTUTrYw",
+    "text": "Rich Results Test\n\n\n\n\nTest results\n\nSHARE\ncheck_circle\n3 valid items detected\nValid items are eligible for Google Search's rich results. Learn more\nVIEW TESTED PAGE\nPREVIEW RESULTS\nDetails\nCrawl\ncheck_circle\nCrawled successfully on Oct 21, 2026, 3:44:40 PM\n\nDetected structured data\ncheck_circle\nArticles\n1 valid item detected\n\ncheck_circle\nBreadcrumbs\n1 valid item detected\n\ncheck_circle\nOrganization\n1 valid item detected\n\nAdditional resources\n\nMonitor Rich Results for your entire site\nGO TO SEARCH CONSOLE\nPrivacyTerms"
+  },
+  {
+    "page": "bassline",
+    "items": [
+      {
+        "href": "https://search.google.com/test/rich-results/result/r%2Farticles?id=q8jESJLO2p0Dnl9JjvDQAA",
+        "label": "check_circle\nArticles\n1 valid item detected\n"
+      },
+      {
+        "href": "https://search.google.com/test/rich-results/result/r%2Fbreadcrumbs?id=q8jESJLO2p0Dnl9JjvDQAA",
+        "label": "check_circle\nBreadcrumbs\n1 valid item detected\n"
+      },
+      {
+        "href": "https://search.google.com/test/rich-results/result/r%2Forganization-info?id=q8jESJLO2p0Dnl9JjvDQAA",
+        "label": "check_circle\nOrganization\n1 valid item detected\n"
+      }
+    ],
+    "report": "https://search.google.com/test/rich-results/result?id=q8jESJLO2p0Dnl9JjvDQAA",
+    "text": "Rich Results Test\n\n\n\n\nTest results\n\nSHARE\ncheck_circle\n3 valid items detected\nValid items are eligible for Google Search's rich results. Learn more\nVIEW TESTED PAGE\nPREVIEW RESULTS\nDetails\nCrawl\ncheck_circle\nCrawled successfully on Oct 21, 2026, 3:44:49 PM\n\nDetected structured data\ncheck_circle\nArticles\n1 valid item detected\n\ncheck_circle\nBreadcrumbs\n1 valid item detected\n\ncheck_circle\nOrganization\n1 valid item detected\n\nAdditional resources\n\nMonitor Rich Results for your entire site\nGO TO SEARCH CONSOLE\nPrivacyTerms\nRich Results Test - Google Search Console"
+  },
+  {
+    "page": "refero",
+    "items": [
+      {
+        "href": "https://search.google.com/test/rich-results/result/r%2Farticles?id=i8_PZ4nZ8EN3pIN5Da8WEQ",
+        "label": "check_circle\nArticles\n1 valid item detected\n"
+      },
+      {
+        "href": "https://search.google.com/test/rich-results/result/r%2Fbreadcrumbs?id=i8_PZ4nZ8EN3pIN5Da8WEQ",
+        "label": "check_circle\nBreadcrumbs\n1 valid item detected\n"
+      },
+      {
+        "href": "https://search.google.com/test/rich-results/result/r%2Forganization-info?id=i8_PZ4nZ8EN3pIN5Da8WEQ",
+        "label": "check_circle\nOrganization\n1 valid item detected\n"
+      }
+    ],
+    "report": "https://search.google.com/test/rich-results/result?id=i8_PZ4nZ8EN3pIN5Da8WEQ",
+    "text": "Rich Results Test\n\n\n\n\nTest results\n\nSHARE\ncheck_circle\n3 valid items detected\nValid items are eligible for Google Search's rich results. Learn more\nVIEW TESTED PAGE\nPREVIEW RESULTS\nDetails\nCrawl\ncheck_circle\nCrawled successfully on Oct 21, 2026, 3:44:58 PM\n\nDetected structured data\ncheck_circle\nArticles\n1 valid item detected\n\ncheck_circle\nBreadcrumbs\n1 valid item detected\n\ncheck_circle\nOrganization\n1 valid item detected\n\nAdditional resources\n\nMonitor Rich Results for your entire site\nGO TO SEARCH CONSOLE\nPrivacyTerms\nRich Results Test - Google Search Console"
+  }
+]

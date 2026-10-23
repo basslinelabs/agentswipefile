@@ -1,0 +1,3133 @@
+{
+  "summary": {
+    "base": "https://agentswipefile.com",
+    "checkedAt": "2026-10-21",
+    "catalogRecords": 109,
+    "sitemapUrls": 133,
+    "pagesChecked": 133,
+    "imageAssetsChecked": 228,
+    "issueCount": 1
+  },
+  "issues": [
+    {
+      "path": "/images/landingfolio.webp",
+      "issue": "image_fetch",
+      "error": "HTTPSConnectionPool(host='agentswipefile.com', port=443): Max retries exceeded with url: /images/landingfolio.webp (Caused by NameResolutionError(\"HTTPSConnection(host='agentswipefile.com', port=443): Failed to resolve 'agentswipefile.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "sha256": "7b83de9103a5f8a71a9fc347ba024239dc6f5100f52a7a4ce1089564bace346c",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "ItemList",
+        "CollectionPage"
+      ]
+    },
+    {
+      "path": "/about/",
+      "status": 200,
+      "sha256": "f358a0ff9d6c19b8d83422a469d6f5b42570d292d5b30f899458a62cabba5007",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "AboutPage"
+      ]
+    },
+    {
+      "path": "/brand/",
+      "status": 200,
+      "sha256": "2ede7a2edff9b2548ff51b5e849ac235f0b3e0602d4e65c791f202c393371696",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/for-agents/",
+      "status": 200,
+      "sha256": "204e8d844f79b8a1bab548b6962ad8f119c96e452a10870840ff7e8339cb7ed3",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/guides/",
+      "status": 200,
+      "sha256": "aca88ac9e3a2a0e93a46cadb109967161a0f9a76682ce6dfc4eb4b72751c30b2",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/guides/choose-ad-inspiration/",
+      "status": 200,
+      "sha256": "81174812aa9c9d6412d162cc123419d7677de7560dd349cf44346306bf8677ff",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/guides/email-inspiration-by-campaign/",
+      "status": 200,
+      "sha256": "150046df27aea8ea826d39b6eee7d081990c7bed0928a18eae071b74c6531b7f",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/guides/ugc-reference-to-brief/",
+      "status": 200,
+      "sha256": "68163823c6c9ae33f7ad5bc888253d4e77e259032766480b57b551aaa5528376",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/libraries/ads/",
+      "status": 200,
+      "sha256": "2eb43f7e86f99920d5d8ac6abff27344e62cfd77471adcfbff544e7536798b53",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "DefinedTerm",
+        "ItemList",
+        "CollectionPage"
+      ]
+    },
+    {
+      "path": "/libraries/apps/",
+      "status": 200,
+      "sha256": "d669a7097d0f463ffdc4055de01c7e8d181f8ec777a09af26f321b83cc185c47",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "DefinedTerm",
+        "ItemList",
+        "CollectionPage"
+      ]
+    },
+    {
+      "path": "/libraries/context/",
+      "status": 200,
+      "sha256": "491b4e97855c7ef156e3f536dd96d44d1ff88c537b8e6ab5bd469453e0536e01",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "DefinedTerm",
+        "ItemList",
+        "CollectionPage"
+      ]
+    },
+    {
+      "path": "/libraries/design/",
+      "status": 200,
+      "sha256": "c61db48318dfba360d008802a0d6fe7ca34a46084fdf37960574901528091a5b",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "DefinedTerm",
+        "ItemList",
+        "CollectionPage"
+      ]
+    },
+    {
+      "path": "/libraries/emails/",
+      "status": 200,
+      "sha256": "1d307887b478b23cf4f8600134d0680386f5d215a789cb0f1824639eeefcccad",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "DefinedTerm",
+        "ItemList",
+        "CollectionPage"
+      ]
+    },
+    {
+      "path": "/libraries/presentations/",
+      "status": 200,
+      "sha256": "f82e0bb7963f413efada293167ff41ed72f3e62e33cb60a88809946d1d51fa10",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "DefinedTerm",
+        "ItemList",
+        "CollectionPage"
+      ]
+    },
+    {
+      "path": "/libraries/sms/",
+      "status": 200,
+      "sha256": "d216eaf9e0d8a6b349f8caed928926e1ffa0aa22706160f4cfe3fe961d4c0858",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "DefinedTerm",
+        "ItemList",
+        "CollectionPage"
+      ]
+    },
+    {
+      "path": "/libraries/social/",
+      "status": 200,
+      "sha256": "d9b983bfbb79006a4f16fa6a18c4c91c332378feb81dfdfd1149fb3001bbf039",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "DefinedTerm",
+        "ItemList",
+        "CollectionPage"
+      ]
+    },
+    {
+      "path": "/libraries/ugc/",
+      "status": 200,
+      "sha256": "b51a1bdb185681c3b227c9039ab51a3fe9209d5a686f950dff83e9bc01e4eb86",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "DefinedTerm",
+        "ItemList",
+        "CollectionPage"
+      ]
+    },
+    {
+      "path": "/libraries/websites/",
+      "status": 200,
+      "sha256": "ecde3cab77774edebd6e75a4e3d9a8651a572a5e84e16a87bfdb43b64c9f5f20",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "DefinedTerm",
+        "ItemList",
+        "CollectionPage"
+      ]
+    },
+    {
+      "path": "/privacy/",
+      "status": 200,
+      "sha256": "a00eee0a0f5ed6a78a7c189d3e52dad0acbdb6121b7f4eed93b8bd34d1bb7660",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/removal/",
+      "status": 200,
+      "sha256": "5222766ca7e1acbc01448a303638567e60ad7c04089ab86c894ebbdd39046858",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": true,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "ContactPage"
+      ]
+    },
+    {
+      "path": "/resources/60fps-design/",
+      "status": 200,
+      "sha256": "bc35615f3a760ec958dab131e32c3840c04fb04488dd9eac5d7808597b1b8ad2",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/a1-gallery/",
+      "status": 200,
+      "sha256": "e84d771d5a2bb6692d10d248d4a1cb74cd12ea10544c5332fc7c86da60c6a52c",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/adapty-paywall-library/",
+      "status": 200,
+      "sha256": "cf5ad2de90e1aa1ae6c47ce43d21e33bc254cc4645ebdce560fb5dbfc08eadd5",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/adcreative-ai-ad-library/",
+      "status": 200,
+      "sha256": "ebc3ca9c1fb0b9f340accaeb5b8ac259a731b702335bbbc4ec16be5ff081959f",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/adpromptlab/",
+      "status": 200,
+      "sha256": "710c1aed9c40986ee79391c1f934116fcc7adc6723d639464f487220f39a7e19",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/adsee-ai/",
+      "status": 200,
+      "sha256": "e15192ffa03a7568044f730f32051d4402d22bb2a2f3199f1fd7ef630d8b7277",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/appkittie/",
+      "status": 200,
+      "sha256": "25795093f063fccdc0273c21de45f92d6bafa1b27ee3604803e56e411afed630",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/appllama/",
+      "status": 200,
+      "sha256": "1714775ec5d017d4abbcb077c56b96d06c8c356deadffbf6703979ad61ef5ef4",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/appshots/",
+      "status": 200,
+      "sha256": "3d9891ae7e934f8b09c67068b52abc9514041962a8af58b1b12501818c96ae19",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/aspire-content-hub/",
+      "status": 200,
+      "sha256": "5497775c897291ffe7e9adecfc8de38872bc4cdb331c88caa4dab0788bc898fd",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/attentive-texts-we-love/",
+      "status": 200,
+      "sha256": "3fd3070ae16ebb22b2d89b03087e6ceaf2f2a098207a4542fa2a4a19175c702c",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/awwwards/",
+      "status": 200,
+      "sha256": "3023b05497f533953bd796df767fea733c0f05f188b73e1682ba7798619fb6c3",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/backgrounds-supply-freebies/",
+      "status": 200,
+      "sha256": "2e1f205717b04553e2df4679190f51bb801e11c98f3e4dc2861d798b7ce77722",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/bassline/",
+      "status": 200,
+      "sha256": "824262dd89bbbc66a37c4ebbbee30ec6fb0c129f75dbe395c5315d442ac9a763",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/before-click/",
+      "status": 200,
+      "sha256": "81901854083969e83443ab976ec7eef169bf8bbd8efffe6669eaee535c2c9549",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/best-pitch-deck/",
+      "status": 200,
+      "sha256": "22c397d356bfadc36dde988187387fbd78fe446802d9beeef516c265127dcff7",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/bigspy/",
+      "status": 200,
+      "sha256": "e1c7ca5e971a4fb2d553575deb737cf7d5aa5bf50b6c0ab41c0b6aaef4edfa57",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/billo-creative-insider/",
+      "status": 200,
+      "sha256": "0c9e61eb7399c6ff4b68649ebd1e0ce83e84f6c4aab05e7e7e43afb3de99f18e",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/brand-guidelines-brandguidelines-net/",
+      "status": 200,
+      "sha256": "8b9849da36aa5f5ad154b73306bcf6f39802b283a17be3b872e36ff84f64d5cd",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/brand-new-underconsideration/",
+      "status": 200,
+      "sha256": "ee99fe582bda7da87137a53aff00a181956a562867b2e239811b7958bb1a5fc6",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/calltoinspiration/",
+      "status": 200,
+      "sha256": "efce7d1be0d5c762335c7eca675d57826aad759606f98a931b5d418ff8f840a8",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/cohley/",
+      "status": 200,
+      "sha256": "1aa1d7f66cdde92c9a3e683d0a242b6bc042e9e6d7d1541603f1fd2110fbf39c",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/collect-ui/",
+      "status": 200,
+      "sha256": "c64e0cd3d1cc14b7cd45cfc07858ce6ec42e74e4b179be3f2b6b3f34c1e1fc32",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/cta-gallery/",
+      "status": 200,
+      "sha256": "0cb33b5f5ec6410ae3ec990d571ed89aae1098d5b2d09a97a861cdc06e9690c7",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/curated/",
+      "status": 200,
+      "sha256": "c19e90ee558aeedd81e0a4bab7e366e489d4e52058ff63f71d617f6df41d39b4",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/darkugc/",
+      "status": 200,
+      "sha256": "406aa55f280a4195b656a297f4fbcf8e960c7a36531172e0ab63e12e6e150b5e",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/deck-gallery/",
+      "status": 200,
+      "sha256": "fa83f16d55c3355915557e24da092629d168d7934d565a3bb132c09de0d97402",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/design-systems-surf/",
+      "status": 200,
+      "sha256": "6aa2797ef16df42b606244778607fc09a2e178c5d6d11ca74b8cbff5b0dfcf39",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/detail/",
+      "status": 200,
+      "sha256": "b5f69543908e8d12fe8969e4f8f6bd513d47ecac9742b747f29446dc0ca38f22",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/details-so/",
+      "status": 200,
+      "sha256": "7b74a1e0b1bf199e9c549eebfdace24878349443e9860cb211e29f100a0e0def",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/devault-design-md/",
+      "status": 200,
+      "sha256": "d23b2893d14f1ccf72c194ed0b77f7fb8b16efaf9c64e46b59ee2893427249a0",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/email-inspire/",
+      "status": 200,
+      "sha256": "efd88c323a93c86a467ce7243f853b84a55bd24488613b1a40e59ca475630cb8",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/email-love/",
+      "status": 200,
+      "sha256": "b54a0eef0e2626fee6ac73c27865a837086f868de49c3384becde13196491784",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/foreplay/",
+      "status": 200,
+      "sha256": "f02ab738531842f1c39eb314cf3a2706bef08d41dad69477f9440d4ada0571a7",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/getdesign-ai/",
+      "status": 200,
+      "sha256": "65036683ceb7e0331f8a97e605dbb2d92390c97b58e394489cb1b74dd63fc632",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/getdesign-md/",
+      "status": 200,
+      "sha256": "382f1aedc2d746fdcaddc6a76759b1a816889e968de61b5c759a9bd02bdf579e",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/gethookd/",
+      "status": 200,
+      "sha256": "f8c93460148e8d63495cb7f7c54bb99ae453c44187e0c01ad008e08ce2076a74",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/godly/",
+      "status": 200,
+      "sha256": "7c700fc84751193ecad5e5ce0aa9e3eb7eb82ce6a77930863552f8676e214707",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/hookest/",
+      "status": 200,
+      "sha256": "8eae83d3b7d859a4c40cecce13ec22ce1d9d470a67eb6d7e2fc7bf589ffaec04",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/inboox-ai/",
+      "status": 200,
+      "sha256": "136855745be5fc91db3ab0bebef5b003b5e3350e7b8ef801a5025585c83206df",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/insense/",
+      "status": 200,
+      "sha256": "2b26a695a96a2ea4633dbfe31ba5af0945998999d8d0ad9a3b327076852a8259",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/inspo-mcp/",
+      "status": 200,
+      "sha256": "9476b228a9294913e1ac5840d97fe857909db8b3c361805a653bdc13ac8599ad",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/inspora-design/",
+      "status": 200,
+      "sha256": "b7e3edf884c61fcf7430b51f2d5acf792d3d7cfe474972189aa85cd99bff7be0",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/jiro/",
+      "status": 200,
+      "sha256": "74a16485de32ceffc5752dfaeecdfaf0204d2484fadd52cbdee10d635f40306c",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/kage/",
+      "status": 200,
+      "sha256": "65f14b5e1cba3604fab4ea675d0d64d5ce6a2bc06834b289a006f618e39b90b2",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/katagami/",
+      "status": 200,
+      "sha256": "56dbb0832c71be7b8d8489d55edf112d98edbd9f39f11f8ea8f0d8931d92134f",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/klaviyo-flow-library/",
+      "status": 200,
+      "sha256": "95fd4468443177b6293ba6deed7912579a77ec103b005ed93649a204d3f0c7df",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/land-book/",
+      "status": 200,
+      "sha256": "2b71f096c7d7987baf1326389b70ebf6d3637df1e6746d7e496d3fb344fcc2a2",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/landing-love/",
+      "status": 200,
+      "sha256": "64e42255cacbb08cf6e4687c9e5d258b906e70bc12a32f135993961118c559f3",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/landingfolio/",
+      "status": 200,
+      "sha256": "178e762740e52ebf341db849325ad5c5de2114cbcca3797ffaeaa76fc4b5f1a1",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/lapa-ninja/",
+      "status": 200,
+      "sha256": "b1751407a822dcdf5eaac2f18a6340f5b54da890bf60b97f630d8110969241b6",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/launch-videos-gallery/",
+      "status": 200,
+      "sha256": "c4d46a67584a2261db7f6b63c513fd1e12a521d114c5639a0c0caa39151a80c7",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/loadmo-re/",
+      "status": 200,
+      "sha256": "bb8e9a3e5065f49656748c03f14168ca85dc84b6369b49a061083cb50ef4b3ff",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/mailcharts/",
+      "status": 200,
+      "sha256": "2768208a25687f1dc905d12baa492ec6cd70b9d5a8137e6584439de61b3fcb8c",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/marketing-mcp/",
+      "status": 200,
+      "sha256": "933ce9791390de64b91d0bc8bcee8dec287544e4f63470951fec41307b61e228",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/marketing-skills/",
+      "status": 200,
+      "sha256": "b163e7389512c70def1c68c70876cada7a0205564d7661f64fc3181af4b48ba1",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/maxibestof/",
+      "status": 200,
+      "sha256": "c1ba09406fe21a58f8035bcf263447a9fe720c43de362cd55ff672fbc92ed188",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/messageduck/",
+      "status": 200,
+      "sha256": "726c4f8a29331b5b8c5ed84f78524ff9899c213078549981c17a86468531b043",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/meta-ad-library/",
+      "status": 200,
+      "sha256": "77ea951b933e4bc03c31a9db4eac8d6ae0e15eb2c54e07ffdd50e40881c83507",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/milled/",
+      "status": 200,
+      "sha256": "14c86d074811a404e99967d584e7684a1f3b4be0442fede42f819fa99d3fb8d6",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/minea/",
+      "status": 200,
+      "sha256": "b50037f9ffeb0b8b3cad2ba1bbfce3b49c1dad6e8312bb2617ff5d8c2789f8f6",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/mobbin/",
+      "status": 200,
+      "sha256": "80a930a5011e9e2ef74af96fea77a11335279d2ac3279423f27abb902d53c462",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/monroe/",
+      "status": 200,
+      "sha256": "61045a34c93739ff3d37ec3b39462cd8cbfc379e062817c2436a17f38f46c153",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/motion-creative-strategy-library/",
+      "status": 200,
+      "sha256": "686dd36b50ef60e8116b25e91346e5754fca5c4f5fe6ff0e427244f840573b49",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/navbar-gallery/",
+      "status": 200,
+      "sha256": "c1045bbea5a3eb1ee9b175208cf619fc5d723741513739456b854164ed69e75e",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/nicelydone/",
+      "status": 200,
+      "sha256": "6aa0d568d9e741d8e620b31e00a1776f8bf6c64cce1a02de57f46ae3c9c5232c",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/og-folio/",
+      "status": 200,
+      "sha256": "444b29f1c201dd42c3ccc849da4e07c102671d2c8cbe4af5718fc5c85795414c",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/one-page-love/",
+      "status": 200,
+      "sha256": "be8c7b3eced1bae21eeaa32bad0a4053c0106697f52950f1c253d552f2c00860",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/oversight-supply-sections/",
+      "status": 200,
+      "sha256": "53b8f6fd88e768f5f98745eb46318965c046b210397dc39465af715f5aee4fda",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/page-flows/",
+      "status": 200,
+      "sha256": "6de99eed09d3b8e1ed3c293f967f91ac641151179abf83ab4e828391033f80aa",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/panoramata-sms/",
+      "status": 200,
+      "sha256": "1bea1422321ccf1d777ae7dba972c49ef858ecd1fdffe4d0b0b5066f79090cca",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/panoramata/",
+      "status": 200,
+      "sha256": "38083424db91220bb29f0a6a06813ad54c7569cd5f73424718dddd4eae10fae0",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/paywall-screens-superwall/",
+      "status": 200,
+      "sha256": "fa4a46caf0e402714537ac663bca57e39e12d945dce38a9b1c0e6c11b896cfba",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/paywallpro/",
+      "status": 200,
+      "sha256": "8b1b40353e7738b087f398ebff88433147d3a11bc5af6eb0b97ab1e6edee7d4f",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/pipiads/",
+      "status": 200,
+      "sha256": "c5741a3c9bd784a116bdc7e573ba72068dcbcbe4389f17eca51b9d68911a31a6",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/pitch-deck-hunt/",
+      "status": 200,
+      "sha256": "7eb7ecd880d62b68a07bad6ecaf9a9607de172703a652aface3b79fae24f35de",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/posts-design/",
+      "status": 200,
+      "sha256": "ca9df449ceef086131a3d8fb9427a196a884d20db3d8aaddabcc808c7e6d2632",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/postscript-flow-templates/",
+      "status": 200,
+      "sha256": "5ff0cdb3f3fabf38ea3fe87a30a92eabfb1477f0a54d1811a81ecca9a486d89c",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/prettysites/",
+      "status": 200,
+      "sha256": "6faf948bb31d530d33a17582282114a3bc7dcea845446df63abcc250eb69729a",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/pricingsaas/",
+      "status": 200,
+      "sha256": "2a54112532896edd3a1b082f2a8734bfe0c2028ca10da585cb755d232bcb9373",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/prompts-chat/",
+      "status": 200,
+      "sha256": "1b46241e5c626ab06bbbc45cb2a44dc4001ffdff965c91daaffd1512e294401a",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/pttrns/",
+      "status": 200,
+      "sha256": "76aa2ba764d23ef40f115632d7b8045a5ea91da7dabc333915a979b138566976",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/really-good-emails/",
+      "status": 200,
+      "sha256": "aa153e245cb845f1b3ddcbcc79b6ab340495575f2c374fd4266089ef90367fd4",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/rebrand-gallery/",
+      "status": 200,
+      "sha256": "d5a77812a6204ee9bd757a2d4b47309ce1c641ec66d4ed3e6698ea43e4cce78f",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/recart-campaign-library/",
+      "status": 200,
+      "sha256": "20a0060414f5ce36fa5031214705c512b4f80c30a8b78504668121ccee8925e5",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/recent-design/",
+      "status": 200,
+      "sha256": "c4b5ea46f51de105ff0d9a9c1e5a97b6007cf4e17b2633e412d562560c5e82dc",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/refero/",
+      "status": 200,
+      "sha256": "04fbae33672868ec5aac2ba26e4a74af34cc0dcbfe4dacdd750e735fe69ed70e",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/saas-landing-page/",
+      "status": 200,
+      "sha256": "83f195c2c889adb456478f066daa108d9792441c86af144556f1da398be80f18",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/saasframe-email-flows/",
+      "status": 200,
+      "sha256": "7760ab9eefb47cc982e39685d01d54dcca2c0ec2acf5b8b7c387bfc0000d272e",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/saasframe/",
+      "status": 200,
+      "sha256": "630d71b63d219d064ee795dff9c2f04bf5a2b8870681f5188e5d49e79975ee01",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/savee/",
+      "status": 200,
+      "sha256": "f613ec11b6d042e5f316781e17255108b5fcc3571557bfb8f40360b6a0f787f9",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/seesaw/",
+      "status": 200,
+      "sha256": "a3205f5e307bffb8a3ece69af75f882a9f215b3b828bb99ae67a4a73d56c1bcc",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/sendfolio/",
+      "status": 200,
+      "sha256": "aabc98cc1aafd71fba6c466e45c56ebcb8089e36f6b0977ce3f998836814ac2d",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/skills-sh/",
+      "status": 200,
+      "sha256": "8386a2504013a0d98004476ed433eac9b51a91b9054fa43adca98def06adf5df",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/sprites-ads-library/",
+      "status": 200,
+      "sha256": "471a57fa5f3de32c6de3d26b77ec096730b0837f73315d8d13f76ff35dfe2578",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/supahero-io/",
+      "status": 200,
+      "sha256": "e923f2dac5ed9538a5e13552041f529abf5eb849cb50f4f43f8acbbc69da4628",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/swipe-worthy/",
+      "status": 200,
+      "sha256": "e01d2aed6b2213bc354718c2784384d76912fbce69d7fca09e923206df66951a",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/swipekit/",
+      "status": 200,
+      "sha256": "64b3562874ff7f8b77be0313f9bf47763de8fc92f2a2017f11383d8ed3589998",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/the-artoo-swipe-file/",
+      "status": 200,
+      "sha256": "104c8e7dfe7227ecc2ec3a81fd60fd32f0ca9f5823c60006a72845ea256f950b",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/the-component-gallery/",
+      "status": 200,
+      "sha256": "ae53a99770fdd2761765a2cd9dd4dd72894d683e297b7f1dcb2fcaff65d9dad6",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/tiktok-commercial-content-library/",
+      "status": 200,
+      "sha256": "dcd56f60d1b9727e8d0c40800541a2b2e86ddb60e408be6a7091b52fdb11dc71",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/tiktok-creative-center-top-ads/",
+      "status": 200,
+      "sha256": "082e74f92364e317185fed798fd5b180e28bcaac78a035f25f7a9de3ba1871ee",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/tiktok-one-content-suite/",
+      "status": 200,
+      "sha256": "1ce564a7231552cc1772bd7f9a91f119841e9dcdd7cdc0dc8af72b5a0500c609",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/tiny-texts/",
+      "status": 200,
+      "sha256": "ab36dfe50c99d93d8be262974cd88ce6230f38f31cd96ff81519e9107cab0598",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/trendtrack/",
+      "status": 200,
+      "sha256": "4a6fbdf14e6567619b7963606f47efad6359e6a700b27e920ed3ebc3a3f5a0bf",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/ui-skills/",
+      "status": 200,
+      "sha256": "638d1768e29166c0fc53d770efad68e6e0cd5b6956efe220cd3a4fe4e4ce9e72",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/ui-sources/",
+      "status": 200,
+      "sha256": "fc4ef73dbaeb3056d7b82aacc99e4344a50bd2f7a03576d65edd22f08311cad2",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/unsection/",
+      "status": 200,
+      "sha256": "86d61b33a7ea70471d830fbacc175088674896236e7c99cbad92f3099ebd29bb",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/resources/what-ships/",
+      "status": 200,
+      "sha256": "0a273a7fe6f11dab8b60c6dd899f44ecca32f0fb4bd53a37c2b9eaec06b93c73",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "CreativeWork",
+        "Article",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/skill/",
+      "status": 200,
+      "sha256": "e6de5f721d009273fdf1e3a004d04f622df0a2eeb8b3b39c9b38a26663f6d43d",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "SoftwareSourceCode",
+        "WebPage"
+      ]
+    },
+    {
+      "path": "/sponsor/",
+      "status": 200,
+      "sha256": "f64a527c8b22bfa390ac11536e91e78e349d0c9115e70ab2c4eb8ffbb7751315",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": true,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "ContactPage"
+      ]
+    },
+    {
+      "path": "/suggest/",
+      "status": 200,
+      "sha256": "dc49ec9ed4f3eae00a7ddac7d1b835d8d787da1d641dc1f401228ef4a7e7d37f",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": true,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "ContactPage"
+      ]
+    },
+    {
+      "path": "/terms/",
+      "status": 200,
+      "sha256": "926d58e18421427936043094446b2c4447fb0e16e3a731cd602c369882491998",
+      "artifactMatches": true,
+      "expectedNetlifyFormNormalization": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "path": "/brand-assets/logos/utility-wordmark-cobalt.svg",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/60fps-design-3f29b410a3.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/a1-gallery-54c1bf6936.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/adapty-paywall-library-c5f03bfd0e.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/adcreative-ai-ad-library-b8a729005f.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/adpromptlab-21634911ad.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/adsee-ai-27e9853b31.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/appkittie-7ca510fac3.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/appllama-2de93141ad.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/appshots-e74756c761.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/aspire-content-hub-53c0825fd3.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/attentive-texts-we-love-a5ef4d1f8d.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/awwwards-fb59b100bf.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/backgrounds-supply-freebies-ecc5aa3a95.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/bassline-official-mark.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/before-click-e57c89ab63.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/best-pitch-deck-aed9a87dda.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/bigspy-0d7554f5fb.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/billo-creative-insider-17c5733869.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/brand-guidelines-brandguidelines-net-ec4b1d5cb4.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/brand-new-underconsideration-60f5a1e38a.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/calltoinspiration-679a4db541.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/cohley-18e4ad784b.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/collect-ui-709b454265.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/cta-gallery-9b5132cbc7.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/curated-979842b81a.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/darkugc-8aa0c36a48.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/deck-gallery-8ba8840917.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/design-systems-surf-c012beeb8b.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/detail-f8031198dd.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/details-so-bfa569ab60.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/devault-design-md-505680824b.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/email-inspire-91f9a66a01.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/email-love-33e9e927a9.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/foreplay-1cc4c7948d.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/getdesign-ai-cd88959132.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/getdesign-md-fd013d8233.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/gethookd-4a143864c4.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/godly-fd9ae8ea34.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/hookest-6e289eea23.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/inboox-ai-5971539f9d.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/insense-76fa1387e3.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/inspo-mcp-95ae4d08c0.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/inspora-design-9eb6e87103.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/jiro-194989ee61.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/kage-bc5a2e008a.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/katagami-125c1486d5.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/klaviyo-flow-library-ae1e5a12e6.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/land-book-b102e027cd.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/landing-love-27ff67515c.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/landingfolio-bae5c5cc99.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/lapa-ninja-8ed0d375bc.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/launch-videos-gallery-a394681cc7.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/loadmo-re-de28797f43.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/mailcharts-21e21fca27.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/marketing-mcp-a74797c016.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/marketing-skills-817243d6cc.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/maxibestof-d97488a846.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/messageduck-f357e732eb.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/meta-ad-library-ebbf2c1143.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/milled-98b1548a1b.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/minea-c263cbb970.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/mobbin-14f5e28806.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/monroe-99a7421e83.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/motion-creative-strategy-library-b2ae7f2d31.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/navbar-gallery-d43d72f9ca.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/nicelydone-1cfee1dac0.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/og-folio-8c0af213c9.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/one-page-love-31346b6647.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/oversight-supply-sections-4018549bc8.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/page-flows-20d9de0de1.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/panoramata-9ae8267bed.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/panoramata-sms-9ae8267bed.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/paywall-screens-superwall-5ae52892f4.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/paywallpro-c4f6a80eee.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/pipiads-4fbe7c14b4.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/pitch-deck-hunt-2f9e761229.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/posts-design-859733a008.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/postscript-flow-templates-8efef77b77.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/prettysites-a44159cf21.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/pricingsaas-cbbd32149f.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/prompts-chat-df48bbd8ea.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/pttrns-5253b63cac.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/really-good-emails-d85154ec3e.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/rebrand-gallery-f20a0cf027.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/recart-campaign-library-9b282eb5b0.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/recent-design-fd9ae8ea34.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/refero-58af473772.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/saas-landing-page-a9c31d17e3.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/saasframe-931bc57bb9.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/saasframe-email-flows-931bc57bb9.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/savee-2fe70fa1a5.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/seesaw-8aac71bb34.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/sendfolio-ef42d652d7.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/skills-sh-0f9a8c6585.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/sprites-ads-library-7b3cd30bf0.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/supahero-io-0f9a8c6585.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/swipe-worthy-da3828ef49.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/swipekit-752b89421e.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/the-artoo-swipe-file-728a933eed.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/the-component-gallery-0f9d15e53b.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/tiktok-commercial-content-library-93ba176aa9.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/tiktok-creative-center-top-ads-4feb69e6f2.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/tiktok-one-content-suite-4feb69e6f2.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/tiny-texts-fdf090c0ef.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/trendtrack-f91433515e.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/ui-skills-f199f29a95.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/ui-sources-d190ed1b8b.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/unsection-f923e67f19.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/icons/what-ships-6e5db6b423.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/60fps-design.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/a1-gallery.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/adapty-paywall-library.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/adcreative-ai-ad-library.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/adpromptlab.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/adsee-ai.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/appkittie.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/appllama.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/appshots.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/aspire-content-hub.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/attentive-texts-we-love.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/awwwards.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/backgrounds-supply-freebies.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/bassline.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/before-click.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/best-pitch-deck.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/bigspy.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/billo-creative-insider.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/brand-banner-transparent-v1.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/brand-guidelines-brandguidelines-net.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/brand-new-underconsideration.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/calltoinspiration.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/cohley.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/collect-ui.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/cta-gallery.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/curated.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/darkugc.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/deck-gallery.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/design-systems-surf.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/detail.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/details-so.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/devault-design-md.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/email-inspire.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/email-love.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/foreplay.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/getdesign-ai.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/getdesign-md.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/gethookd.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/godly.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/hookest.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/inboox-ai.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/insense.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/inspo-mcp.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/inspora-design.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/jiro.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/kage.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/katagami.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/klaviyo-flow-library.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/land-book.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/landing-love.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/landingfolio.webp",
+      "status": null,
+      "ok": false
+    },
+    {
+      "path": "/images/lapa-ninja.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/launch-videos-gallery.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/loadmo-re.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/mailcharts.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/marketing-mcp.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/marketing-skills.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/maxibestof.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/messageduck.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/meta-ad-library.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/milled.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/minea.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/mobbin.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/monroe.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/motion-creative-strategy-library.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/navbar-gallery.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/nicelydone.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/og-folio.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/one-page-love.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/oversight-supply-sections.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/page-flows.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/panoramata-sms.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/panoramata.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/paywall-screens-superwall.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/paywallpro.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/pipiads.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/pitch-deck-hunt.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/posts-design.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/postscript-flow-templates.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/prettysites.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/pricingsaas.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/prompts-chat.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/pttrns.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/really-good-emails.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/rebrand-gallery.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/recart-campaign-library.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/recent-design.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/refero.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/responsive/brand-avatar-cobalt-1024-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/responsive/brand-avatar-light-1024-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/responsive/brand-avatar-navy-1024-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/responsive/brand-launch-landscape-1600x900-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/responsive/brand-launch-square-1080-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/responsive/brand-one-color-cobalt-transparent-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/responsive/brand-one-color-white-transparent-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/responsive/brand-stacked-color-transparent-800.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/saas-landing-page.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/saasframe-email-flows.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/saasframe.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/savee.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/seesaw.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/sendfolio.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/skills-sh.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/sprites-ads-library.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/supahero-io.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/swipe-worthy.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/swipekit.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/the-artoo-swipe-file.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/the-component-gallery.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/tiktok-commercial-content-library.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/tiktok-creative-center-top-ads.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/tiktok-one-content-suite.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/tiny-texts.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/trendtrack.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/ui-skills.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/ui-sources.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/unsection.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/images/what-ships.webp",
+      "status": 200,
+      "ok": true
+    }
+  ]
+}

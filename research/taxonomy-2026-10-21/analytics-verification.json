@@ -1,0 +1,15 @@
+{
+  "site": "https://agentswipefile.com",
+  "propertyId": "560087471",
+  "streamId": "16177677097",
+  "measurementId": "G-BB0R42K5CP",
+  "existingDimensionRetained": "resource_id",
+  "eventDimensionsCreatedAndConfirmedInUI": ["resource_name", "category", "collection_id", "link_type", "destination_host", "section_type"],
+  "liveRealtimeEventsObserved": ["page_view", "resource_preview", "resource_view", "resource_save", "resource_unsave", "agent_brief_copy", "resource_documentation_click", "resource_outbound_click"],
+  "saveParameterDrilldown": {"resource_id": "refero", "eventCount": 1},
+  "activityLabel": "Intentional QA activity, not customer traction",
+  "enhancedMeasurement": "Already off, retained",
+  "privacyChecks": ["No Google script before consent", "Opt-out stops events", "Global Privacy Control prevents opt-in", "No free-text queries or copied briefs in event parameters", "Page and referrer query strings removed from interaction events", "Public campaign attribution retained on page views"],
+  "verificationMethods": ["Production-browser interactions", "Signed-in GA4 Realtime and parameter drilldown", "GA4 custom-definition readback", "Production analytics code VM tests"],
+  "reportingDelaySource": "https://support.google.com/analytics/answer/14239696?hl=en"
+}

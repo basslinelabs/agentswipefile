@@ -1,0 +1,34 @@
+{
+  "url": "https://www.landingfolio.com/mcp",
+  "kind": "integration",
+  "text": "Give your AI agent design taste \u2014 LandingFolio MCP\n\u25cf\nLandingFolio MCP \u00b7 Free\nGive your AI agent\ndesign taste.\nYour coding agent can write a hero section. It just can't design one. Plug LandingFolio into Claude Code or Cursor and your agent pulls real screenshots from the best landing pages on the web. Hero sections, pricing tables, testimonials. It uses them as reference while it builds yours.\nGet your free token\n20 fetches a day \u00b7 Free \u00b7 No card\nSetup\nUp and running in a minute\n1\nCreate a free account\n2\nCopy your token from your dashboard\n3\nPaste one line into your agent config\nClaude Code\nCursor\nCodex\nWindsurf\nVS Code\nOther\nclaude mcp add --transport http landingfolio https://mcp.landingfolio.com/mcp --header \"Authorization: Bearer lf_YOUR_TOKEN\"\nCopy\nRun this in your terminal. Your agent can now browse 4,600+ components for inspiration.\nTools\nWhat your agent can call\n10 tools\nFind components\nlist_categories\nget_components\nsearch_components\nNew\npick_components\nget_components_by_id\nBuild from a page\nget_inspiration_page\nOG images\nget_og_images\nNew\nClaude Code \u00b7 landingfolio\n\u203a\nFind OG image inspiration for our SaaS launch\n\u23fa\nlandingfolio\n\u00b7\nget_og_images({ industry: \"saas\" })\n\u2713 12 OG images \u00b7 saas \u00b7 page 1\n+ og:title, og:description and a source link for each \u00b7 12 per page\nnext_steps\n1\nFetch and view every image URL above before designing anything.\n2\nTake composition, type scale and contrast from them, never their text, logos or product shots.\n3\nFor the user's own: 1200x630, their product, copy and brand colors, readable at link-preview size.\n4\nLink back to each result's source page when citing inspiration.\n\u203a\nYour collection\nadd_component\nlist_my_components\ndelete_component\nClaude Code \u00b7 landingfolio\n\u203a\nFind OG image inspiration for our SaaS launch\n\u23fa\nlandingfolio\n\u00b7\nget_og_images({ industry: \"saas\" })\n\u2713 12 OG images \u00b7 saas \u00b7 page 1\n+ og:title, og:description and a source link for each \u00b7 12 per page\nnext_steps\n1\nFetch and view every image URL above before designing anything.\n2\nTake composition, type scale and contrast from them, never their text, logos or product shots.\n3\nFor the user's own: 1200x630, their product, copy and brand colors, readable at link-preview size.\n4\nLink back to each result's source page when citing inspiration.\n\u203a\nSkills\nSkills that use it\nAll skills \u2192\nexplore-landing-sections\n\u203a\nExplore directions for our pricing section\n\u2713\ndesign-explorations/pricing.html\nExplore Landing Sections\nMCP\nThree to six directions for one section, side by side, built from real landing pages.\nlanding-page-audit\n\u203a\nAudit https://yoursite.com\n\u2713\nCritical 2 \u00b7 Major 5 \u00b7 Minor 4\nLanding Page Audit\nMCP\nA design audit of any landing page, ranked by severity and benchmarked against real ones.\nextract-design-system\n\u203a\nWrite a DESIGN.md from https://yoursite.com\n\u2713\nDESIGN.md\nExtract Design System\nMCP\nYour site\u2019s colors, type, spacing and components, written down in a DESIGN.md.\nDemo\nSee it in action\nWatch your agent pull real landing-page screenshots as it builds.\nLimits\nThe fine print\nWhat does it cost?\nNothing. 20 component fetches a day per token, with a burst cap of 10 per minute. Listing categories, the picker and your own collection don't count.\nWhat data does my agent get?\nScreenshots of component sections, whole pages and OG images from our public inspiration library, their category, and a link back to the source page. Nothing else.\nWhat about my data?\nWe log tool calls per account to keep the free tier healthy. No code, prompts, or files from your project ever reach us.\nFree \u00b7 20 fetches a day\nYour agent is one config line away\nfrom good taste.\nGet your free token",
+  "links": [
+    {
+      "label": "Get your free token",
+      "url": "https://www.landingfolio.com/signup?redirect=/profile/mcp&source=mcp_page"
+    },
+    {
+      "label": "All skills \u2192",
+      "url": "https://www.landingfolio.com/skills"
+    },
+    {
+      "label": "explore-landing-sections \u203a Explore directions for our pricing section \u2713 design-explorations/pricing.html Explore Landing Sections MCP Three to six directions for one section, side by side, built from real landing pages.",
+      "url": "https://www.landingfolio.com/skills/explore-landing-sections"
+    },
+    {
+      "label": "landing-page-audit \u203a Audit https://yoursite.com \u2713 Critical 2 \u00b7 Major 5 \u00b7 Minor 4 Landing Page Audit MCP A design audit of any landing page, ranked by severity and benchmarked against real ones.",
+      "url": "https://www.landingfolio.com/skills/landing-page-audit"
+    },
+    {
+      "label": "extract-design-system \u203a Write a DESIGN.md from https://yoursite.com \u2713 DESIGN.md Extract Design System MCP Your site\u2019s colors, type, spacing and components, written down in a DESIGN.md.",
+      "url": "https://www.landingfolio.com/skills/extract-design-system"
+    },
+    {
+      "label": "Get your free token",
+      "url": "https://www.landingfolio.com/signup?redirect=/profile/mcp&source=mcp_page"
+    }
+  ],
+  "finalUrl": "https://www.landingfolio.com/mcp",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

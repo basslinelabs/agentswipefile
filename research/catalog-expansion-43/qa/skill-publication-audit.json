@@ -1,0 +1,63 @@
+{
+  "zip": {
+    "status": 200,
+    "sha256": "9eff17c288235a49ee16c5de64f2c75e589662b0e4f1b5f5a2ca30708f2dbc06",
+    "matchesLocal": true,
+    "files": [
+      "LICENSE",
+      "README.md",
+      "assets/agent-swipe-file-banner.png",
+      "skills/agentswipefile/SKILL.md",
+      "skills/agentswipefile/agents/openai.yaml",
+      "skills/agentswipefile/assets/icon.svg",
+      "skills/agentswipefile/references/catalog.md",
+      "skills/agentswipefile/scripts/find_resources.py"
+    ],
+    "unwantedFiles": []
+  },
+  "github": {
+    "treeSha": "1ab6375aff89d3bd183ce3a56ef82541ddfb70e8",
+    "files": [
+      {
+        "path": "LICENSE",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "README.md",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "assets/agent-swipe-file-banner.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "skills/agentswipefile/SKILL.md",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "skills/agentswipefile/agents/openai.yaml",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "skills/agentswipefile/assets/icon.svg",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "skills/agentswipefile/references/catalog.md",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "skills/agentswipefile/scripts/find_resources.py",
+        "status": 200,
+        "matchesLocal": true
+      }
+    ]
+  }
+}

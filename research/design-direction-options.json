@@ -1,0 +1,216 @@
+{
+  "title": "Agent Swipe File · Design directions",
+  "question": "Compare the full mockups, then choose a direction or tell me what to change. These are visual concepts, not changes to the live site.",
+  "options": [
+    {
+      "id": "collection-edit",
+      "label": "Collection Edit",
+      "kicker": "THE ROLL",
+      "lineage": "Contemporary luxury retail collection editing",
+      "thesis": "An editorial collection that makes choosing a creative source feel considered.",
+      "palette": [
+        "#F8F7F3",
+        "#20211F",
+        "#2D4E49",
+        "#E6C6A9"
+      ],
+      "materials": [
+        "quiet ivory surfaces",
+        "large source imagery",
+        "measured editorial type"
+      ],
+      "viewport": "Top navigation, compact search, asset tabs and an asymmetric resource collection immediately in view.",
+      "risk": "The editorial pacing shows fewer options at once than a working index.",
+      "raised": [
+        {
+          "from": "Orienteering map",
+          "raise": "Stable category colors make each asset shelf recognizable."
+        },
+        {
+          "from": "Dense Japanese web",
+          "raise": "Source access remains readable above the fold."
+        },
+        {
+          "from": "Factory catalog",
+          "raise": "Every resource uses the same clear metadata order."
+        },
+        {
+          "from": "Concourse board",
+          "raise": "Price and connector labels align across the collection."
+        }
+      ],
+      "comp": ".impeccable/mocks/decision/collection-edit.png"
+    },
+    {
+      "id": "studio-index",
+      "label": "Studio Index",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "A contemporary design studio’s reference collection",
+      "thesis": "A premium working library with an inspector for choosing the right source.",
+      "palette": [
+        "#F5F7FB",
+        "#FFFFFF",
+        "#1F2937",
+        "#2855F6"
+      ],
+      "materials": [
+        "crisp product surfaces",
+        "soft rounded previews",
+        "quiet cobalt selection"
+      ],
+      "viewport": "Asset rail, three-column resource gallery and a persistent detail inspector, with search always in reach.",
+      "risk": "The most familiar polished product pattern; less surprising than the editorial directions.",
+      "comp": ".impeccable/mocks/decision/studio-index.png"
+    },
+    {
+      "id": "visual-library",
+      "label": "Visual Library",
+      "verdict": "competitive",
+      "lineage": "Streaming collection walls, translated into a bright creative library",
+      "thesis": "A visual-first library organized into asset shelves, with useful facts visible on every tile.",
+      "palette": [
+        "#FAFAF8",
+        "#24262A",
+        "#4564E9",
+        "#E2E6F1"
+      ],
+      "materials": [
+        "large real-source previews",
+        "rounded media tiles",
+        "focused selection"
+      ],
+      "viewport": "A compact category rail and large image-led shelves for Ads, Emails and Apps, with a selected resource expanded inline.",
+      "case": "Strongest for discovering a source by its visual character; less direct for comparing plan details.",
+      "risk": "Horizontal shelves can hide options; an all-resources view stays available.",
+      "comp": ".impeccable/mocks/decision/visual-library.png",
+      "hero": ".impeccable/references/visual-library-hero.webp",
+      "board": ".impeccable/references/visual-library-board.webp"
+    },
+    {
+      "id": "research-folio",
+      "label": "Research Folio",
+      "verdict": "competitive",
+      "lineage": "The aligned plates and careful annotation of a reference folio",
+      "thesis": "A warmer editorial index that makes access, price and usefulness easy to compare.",
+      "palette": [
+        "#F6F2E9",
+        "#282A25",
+        "#355C4A",
+        "#D8D2C3"
+      ],
+      "materials": [
+        "warm flat reading surfaces",
+        "editorial serif headings",
+        "precisely aligned facts"
+      ],
+      "viewport": "A restrained header, category tabs, searchable comparison rows and a source-preview panel.",
+      "case": "Strongest for deliberate resource evaluation; trades immersive browsing for comparison.",
+      "risk": "Can feel more like a reference publication than a modern inspiration gallery.",
+      "comp": ".impeccable/mocks/decision/research-folio.png",
+      "hero": ".impeccable/references/research-folio-hero.webp",
+      "board": ".impeccable/references/research-folio-board.webp"
+    },
+    {
+      "id": "orienteering",
+      "label": "Orienteering Map",
+      "verdict": "declined",
+      "thesis": "A category map with consistent semantic color.",
+      "palette": [
+        "#FFFFFF",
+        "#887544",
+        "#566D43"
+      ],
+      "materials": [
+        "disciplined information hierarchy"
+      ],
+      "viewport": "A searchable resource catalog using familiar web controls.",
+      "risk": "A terrain legend makes resource discovery harder.",
+      "case": "A terrain legend makes resource discovery harder.",
+      "kept": "Stable asset-category color coding."
+    },
+    {
+      "id": "dense-web",
+      "label": "Dense Utility",
+      "verdict": "declined",
+      "thesis": "A compact grid with more resource facts in view.",
+      "palette": [
+        "#FFFFFF",
+        "#17191F",
+        "#C63F35"
+      ],
+      "materials": [
+        "disciplined information hierarchy"
+      ],
+      "viewport": "A searchable resource catalog using familiar web controls.",
+      "risk": "The crowded modules conflict with the requested calm premium feel.",
+      "case": "The crowded modules conflict with the requested calm premium feel.",
+      "kept": "Useful metadata above the fold at readable sizes."
+    },
+    {
+      "id": "factory",
+      "label": "Factory Catalog",
+      "verdict": "declined",
+      "thesis": "A rigorously ordered visual collection.",
+      "palette": [
+        "#101112",
+        "#F2F3ED",
+        "#4564E9"
+      ],
+      "materials": [
+        "disciplined information hierarchy"
+      ],
+      "viewport": "A searchable resource catalog using familiar web controls.",
+      "risk": "Coded names and concealed information obstruct named-resource search.",
+      "case": "Coded names and concealed information obstruct named-resource search.",
+      "kept": "A consistent metadata order."
+    },
+    {
+      "id": "concourse",
+      "label": "Concourse Index",
+      "verdict": "declined",
+      "thesis": "A fixed-column board for rapidly comparing entries.",
+      "palette": [
+        "#151719",
+        "#F4F2EA",
+        "#C39845"
+      ],
+      "materials": [
+        "disciplined information hierarchy"
+      ],
+      "viewport": "A searchable resource catalog using familiar web controls.",
+      "risk": "The travel metaphor and mechanical animation distract from creative sources.",
+      "case": "The travel metaphor and mechanical animation distract from creative sources.",
+      "kept": "Stable fact alignment."
+    }
+  ],
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "buildPath": {
+    "value": "comp",
+    "toggle": true
+  },
+  "canon": true,
+  "canonCard": {
+    "label": "Porcelain Gallery",
+    "thesis": "The current bright premium gallery, kept closest to the existing site.",
+    "palette": [
+      "#F7F8FA",
+      "#FFFFFF",
+      "#17191F",
+      "#2855F6"
+    ],
+    "materials": [
+      "porcelain panels",
+      "Manrope typography",
+      "soft source-preview cards"
+    ],
+    "viewport": "A generous introduction, overlapping previews and the familiar categorized resource grid.",
+    "risk": "Keeps the resource catalog farther down the page and feels closest to today’s design.",
+    "comp": ".impeccable/mocks/decision/porcelain-gallery.png"
+  },
+  "steer": true
+}

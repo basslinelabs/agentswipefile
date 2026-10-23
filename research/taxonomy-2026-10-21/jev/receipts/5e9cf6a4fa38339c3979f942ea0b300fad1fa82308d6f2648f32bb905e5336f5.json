@@ -1,0 +1,1 @@
+{"cache_hit":false,"endpoint":"https://openrouter.ai/api/alpha/decisions","metadata":{"purpose":"multi-label collection membership and section coverage","resource":"backgrounds-supply-freebies"},"request_sha256":"5e9cf6a4fa38339c3979f942ea0b300fad1fa82308d6f2648f32bb905e5336f5","requested_model":"typesafe/jev-1.14","started_at_unix":1792629222.289312,"status":"pending"}

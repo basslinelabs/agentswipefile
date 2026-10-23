@@ -1,0 +1,216 @@
+{
+  "slug": "the-component-gallery",
+  "discovery": {
+    "name": "The Component Gallery",
+    "url": "https://component.gallery/",
+    "categories": "design,websites,context",
+    "description": "Repository of interface components with examples drawn from real design systems.",
+    "pricing": "not visible",
+    "mcp_api_plugin": "none established",
+    "x_source_url": "https://x.com/noahelhadedy/status/2107137723387584705",
+    "fit_score": "4",
+    "url_status": "200 (https://component.gallery/)"
+  },
+  "home": {
+    "url": "https://component.gallery/",
+    "finalUrl": "https://component.gallery/",
+    "status": 200,
+    "title": "The Component Gallery",
+    "text": "The Component Gallery\nThe Component Gallery\nSearch\n^\n\u2318\nK\nEsc\nSystem\nLight\nDark\nComponents\nDesign systems\nAbout\n60\u00a0components,\n95\u00a0design\u00a0systems,\n2,671\u00a0examples.\nThe Component Gallery\nis an up-to-date repository of\n          interface components based on examples from the world of\ndesign systems\n, designed to be a reference for anyone building user interfaces.\nComponents\nView all\nCarousel\nContent slider\nA means of displaying multiple slides of content, one or more at a time. Navigation between slides can be controlled via swiping, scrolling, or buttons.\nTree view\nA component for displaying nested hierarchical information, such as a table of contents or directory structure.\nPopover\nAn element that pops up from another element over other content; it differs from a tooltip in that it is usually triggered via click instead of hover and can contain interactive elements.\nRating\nRatings let users see and/or set a star rating for a product or other item.\nAccordion\nArrow toggle, Collapse, Collapsible sections, Collapsible, Details, Disclosure, Expandable, Expander, ShowyHideyThing\nAn accordion is a vertical stack of interactive headings used to toggle the display of further information; each item can be 'collapsed' with just a short label visible or 'expanded' to show the full content.\nQuote\nPull quote, Block quote\nQuotes are used to display a quotation: either from a person or another outside source or to highlight a passage of the current document (a pull quote).\nPagination\nPagination is the process of splitting information over multiple pages instead of showing it all on a single page; also the name for the interface component used for navigating between these pages.\nTabs\nTabbed interface\nTabbed interfaces are a way of navigating between multiple panels, reducing clutter and fitting more into a smaller space.\nDesign systems\nView all\nPolaris\nPolaris on Figma\nShopify\nTech\nWeb Components\nFeatures\nCode examples\nUsage guidelines\nAccessibility\nTone of voice\nElastic UI framework\nElastic UI framework on GitHub\nElastic UI framework on Figma\nElastic\nTech\nReact\nCSS-in-JS\nFeatures\nCode examples\nOpen source\nSainsbury's Design System\nSainsbury's Design System on Storybook\nTech\nReact\nSass\nFeatures\nUsage guidelines\nCode examples\nTone of voice\nAriakit\nAriakit on GitHub\nTech\nReact\nFeatures\nCode examples\nOpen source\nAccessibility\nSubZero\nSubZero on Storybook\nSubZero on Figma\nAxis Bank\nFeatures\nAccessibility issues\nWeb Awesome\nWeb Awesome on GitHub\nTech\nWeb Components\nFeatures\nOpen source\nCode examples\nRed Hat design system\nRed Hat design system on GitHub\nTech\nWeb Components\nFeatures\nCode examples\nUsage guidelines\nHeroUI\nHeroUI on GitHub\nTech\nReact\nTailwind CSS\nFeatures\nCode examples\nOpen source\nThe Component Gallery\nThe Component Gallery is a project by\nIain Bean\n, built with\nAstro\n, using data\n            from\nAirtable\n, and hosted on\nCloudflare Pages\n. Search functionality is powered by\nPagefind\n. Screenshots were generated using\nthis puppeteer script\n. The site\u2019s CSS is generated with\nTailwind\n. The fonts used are:\nInstrument Serif\n,\nInstrument Sans\n, and\nJetBrains Mono\n.\nAbout\nContribute\nChangelog",
+    "links": [
+      {
+        "label": "The Component Gallery",
+        "url": "https://component.gallery/"
+      },
+      {
+        "label": "Components",
+        "url": "https://component.gallery/components"
+      },
+      {
+        "label": "Design systems",
+        "url": "https://component.gallery/design-systems"
+      },
+      {
+        "label": "About",
+        "url": "https://component.gallery/about"
+      },
+      {
+        "label": "design systems",
+        "url": "https://component.gallery/design-systems"
+      },
+      {
+        "label": "View all",
+        "url": "https://component.gallery/components"
+      },
+      {
+        "label": "Carousel",
+        "url": "https://component.gallery/components/carousel"
+      },
+      {
+        "label": "Tree view",
+        "url": "https://component.gallery/components/tree-view"
+      },
+      {
+        "label": "Popover",
+        "url": "https://component.gallery/components/popover"
+      },
+      {
+        "label": "Rating",
+        "url": "https://component.gallery/components/rating"
+      },
+      {
+        "label": "Accordion",
+        "url": "https://component.gallery/components/accordion"
+      },
+      {
+        "label": "Quote",
+        "url": "https://component.gallery/components/quote"
+      },
+      {
+        "label": "Pagination",
+        "url": "https://component.gallery/components/pagination"
+      },
+      {
+        "label": "Tabs",
+        "url": "https://component.gallery/components/tabs"
+      },
+      {
+        "label": "View all",
+        "url": "https://component.gallery/design-systems"
+      },
+      {
+        "label": "Polaris",
+        "url": "https://shopify.dev/docs/api/app-home/web-components"
+      },
+      {
+        "label": "Polaris on Figma",
+        "url": "http://figma.com/@shopify"
+      },
+      {
+        "label": "Elastic UI framework",
+        "url": "https://eui.elastic.co/"
+      },
+      {
+        "label": "Elastic UI framework on GitHub",
+        "url": "https://github.com/elastic/eui"
+      },
+      {
+        "label": "Elastic UI framework on Figma",
+        "url": "https://www.figma.com/@elastic"
+      },
+      {
+        "label": "Sainsbury's Design System",
+        "url": "https://design-systems.sainsburys.co.uk/"
+      },
+      {
+        "label": "Sainsbury's Design System on Storybook",
+        "url": "https://sainsburys-tech.github.io/design-systems"
+      },
+      {
+        "label": "Ariakit",
+        "url": "https://ariakit.org/"
+      },
+      {
+        "label": "Ariakit on GitHub",
+        "url": "https://github.com/ariakit/ariakit"
+      },
+      {
+        "label": "SubZero",
+        "url": "https://www.subzero.axis.bank.in/"
+      },
+      {
+        "label": "SubZero on Storybook",
+        "url": "https://storybook.axis.bank.in/v2/"
+      },
+      {
+        "label": "SubZero on Figma",
+        "url": "https://www.figma.com/community/file/1192421151297647833/subzero-v-2-0-design-system"
+      },
+      {
+        "label": "Web Awesome",
+        "url": "https://webawesome.com/"
+      },
+      {
+        "label": "Web Awesome on GitHub",
+        "url": "https://github.com/shoelace-style/webawesome"
+      },
+      {
+        "label": "Red Hat design system",
+        "url": "https://ux.redhat.com/"
+      },
+      {
+        "label": "Red Hat design system on GitHub",
+        "url": "https://github.com/RedHat-UX/red-hat-design-system/"
+      },
+      {
+        "label": "HeroUI",
+        "url": "https://www.heroui.com/"
+      },
+      {
+        "label": "HeroUI on GitHub",
+        "url": "https://github.com/heroui-inc/heroui"
+      },
+      {
+        "label": "Iain Bean",
+        "url": "https://iainbean.com"
+      },
+      {
+        "label": "Astro",
+        "url": "https://astro.build/"
+      },
+      {
+        "label": "Airtable",
+        "url": "https://airtable.com/"
+      },
+      {
+        "label": "Cloudflare Pages",
+        "url": "https://pages.cloudflare.com/"
+      },
+      {
+        "label": "Pagefind",
+        "url": "https://pagefind.app/"
+      },
+      {
+        "label": "this puppeteer script",
+        "url": "https://github.com/inbn/screenshot-urls"
+      },
+      {
+        "label": "Tailwind",
+        "url": "https://tailwindcss.com/"
+      },
+      {
+        "label": "Instrument Serif",
+        "url": "https://fonts.google.com/specimen/Instrument+Serif"
+      },
+      {
+        "label": "Instrument Sans",
+        "url": "https://fonts.google.com/specimen/Instrument+Sans"
+      },
+      {
+        "label": "JetBrains Mono",
+        "url": "https://www.jetbrains.com/lp/mono/"
+      },
+      {
+        "label": "About",
+        "url": "https://component.gallery/about"
+      },
+      {
+        "label": "Contribute",
+        "url": "https://component.gallery/contribute"
+      },
+      {
+        "label": "Changelog",
+        "url": "https://component.gallery/changelog"
+      }
+    ],
+    "icons": [
+      "https://component.gallery/favicon-96x96.png",
+      "https://component.gallery/favicon.svg",
+      "https://component.gallery/favicon.ico",
+      "https://component.gallery/apple-touch-icon.png"
+    ],
+    "ogImage": "https://component.gallery/open-graph/default.png",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": []
+}

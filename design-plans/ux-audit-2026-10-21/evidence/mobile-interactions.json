@@ -1,0 +1,34 @@
+{
+  "uxMobileHome": {
+    "first": {
+      "bottom": 813.453125,
+      "height": 372.46875,
+      "left": 18,
+      "right": 361,
+      "top": 440.984375,
+      "width": 343,
+      "x": 18,
+      "y": 440.984375
+    },
+    "overflow": false,
+    "url": "https://agentswipefile.com/",
+    "viewport": {
+      "h": 844,
+      "w": 390
+    }
+  },
+  "uxEmpty": {
+    "count": "0 resources to explore",
+    "empty": "No matching resources.\n\nTry another search or clear your filters.\n\nClear filters",
+    "inspectorHidden": true
+  },
+  "uxPreview": {
+    "focused": "H2",
+    "open": true,
+    "selected": "mobbin"
+  },
+  "uxClose": {
+    "closed": true,
+    "focusReturned": "mobbin"
+  }
+}

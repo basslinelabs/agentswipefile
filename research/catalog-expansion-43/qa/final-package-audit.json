@@ -1,0 +1,468 @@
+{
+  "summary": {
+    "catalogRecords": 109,
+    "newMarkdownGuidesChecked": 43,
+    "specificDestinationsChecked": 17,
+    "zipMatchesArtifact": true,
+    "githubFilesChecked": 8,
+    "githubMatchesArtifact": true,
+    "issueCount": 0
+  },
+  "issues": [],
+  "destinations": [
+    {
+      "slug": "a1-gallery",
+      "kind": "browserExtension",
+      "expected": "https://www.a1.gallery/chrome-extension",
+      "actual": "https://www.a1.gallery/chrome-extension?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=a1-gallery",
+      "matches": true
+    },
+    {
+      "slug": "details-so",
+      "kind": "mcp",
+      "expected": "https://www.details.so/mcp",
+      "actual": "https://www.details.so/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=details-so",
+      "matches": true
+    },
+    {
+      "slug": "savee",
+      "kind": "mcp",
+      "expected": "https://savee.com/mcp/",
+      "actual": "https://savee.com/mcp/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=savee",
+      "matches": true
+    },
+    {
+      "slug": "savee",
+      "kind": "api",
+      "expected": "https://docs.savee.com/api/quickstart",
+      "actual": "https://docs.savee.com/api/quickstart?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=savee",
+      "matches": true
+    },
+    {
+      "slug": "savee",
+      "kind": "figmaPlugin",
+      "expected": "https://www.figma.com/community/plugin/1481849845615383696",
+      "actual": "https://www.figma.com/community/plugin/1481849845615383696?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=savee",
+      "matches": true
+    },
+    {
+      "slug": "savee",
+      "kind": "browserExtension",
+      "expected": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc",
+      "actual": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=savee",
+      "matches": true
+    },
+    {
+      "slug": "appllama",
+      "kind": "mcp",
+      "expected": "https://appllama.io/mcp",
+      "actual": "https://appllama.io/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=appllama",
+      "matches": true
+    },
+    {
+      "slug": "appllama",
+      "kind": "skills",
+      "expected": "https://github.com/appllama/appllama-skills",
+      "actual": "https://github.com/appllama/appllama-skills?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=appllama",
+      "matches": true
+    },
+    {
+      "slug": "maxibestof",
+      "kind": "api",
+      "expected": "https://maxibestof.one/developers",
+      "actual": "https://maxibestof.one/developers?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=maxibestof",
+      "matches": true
+    },
+    {
+      "slug": "devault-design-md",
+      "kind": "mcp",
+      "expected": "https://devault.design/mcp",
+      "actual": "https://devault.design/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=devault-design-md",
+      "matches": true
+    },
+    {
+      "slug": "katagami",
+      "kind": "mcp",
+      "expected": "https://katagami.ai/connect",
+      "actual": "https://katagami.ai/connect?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=katagami",
+      "matches": true
+    },
+    {
+      "slug": "inspo-mcp",
+      "kind": "mcp",
+      "expected": "https://inspomcp.dev/mcp",
+      "actual": "https://inspomcp.dev/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=inspo-mcp",
+      "matches": true
+    },
+    {
+      "slug": "adsee-ai",
+      "kind": "mcp",
+      "expected": "https://www.adsee.ai/#mcp",
+      "actual": "https://www.adsee.ai/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=adsee-ai#mcp",
+      "matches": true
+    },
+    {
+      "slug": "trendtrack",
+      "kind": "mcp",
+      "expected": "https://www.trendtrack.io/features/mcp",
+      "actual": "https://www.trendtrack.io/features/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=trendtrack",
+      "matches": true
+    },
+    {
+      "slug": "trendtrack",
+      "kind": "api",
+      "expected": "https://www.trendtrack.io/features/mcp",
+      "actual": "https://www.trendtrack.io/features/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=trendtrack",
+      "matches": true
+    },
+    {
+      "slug": "gethookd",
+      "kind": "api",
+      "expected": "https://www.gethookd.ai/api",
+      "actual": "https://www.gethookd.ai/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=gethookd",
+      "matches": true
+    },
+    {
+      "slug": "gethookd",
+      "kind": "browserExtension",
+      "expected": "https://chromewebstore.google.com/detail/GetHookd.AI%20Extension/amilibamfijadockdpehhkhkfmeeckdd",
+      "actual": "https://chromewebstore.google.com/detail/GetHookd.AI%20Extension/amilibamfijadockdpehhkhkfmeeckdd?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=gethookd",
+      "matches": true
+    }
+  ],
+  "markdown": [
+    {
+      "slug": "godly",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "curated",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "unsection",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "calltoinspiration",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "a1-gallery",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "prettysites",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "landing-love",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "oversight-supply-sections",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "detail",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "the-component-gallery",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "design-systems-surf",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "details-so",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "before-click",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "launch-videos-gallery",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "savee",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "what-ships",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "appllama",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "maxibestof",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "devault-design-md",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "katagami",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "inspo-mcp",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "ui-skills",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "skills-sh",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "prompts-chat",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "adpromptlab",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "brand-guidelines-brandguidelines-net",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "brand-new-underconsideration",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "rebrand-gallery",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "adsee-ai",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "darkugc",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "the-artoo-swipe-file",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "sprites-ads-library",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "hookest",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "trendtrack",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "gethookd",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "best-pitch-deck",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "pttrns",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "pricingsaas",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "saas-landing-page",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "paywall-screens-superwall",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "adapty-paywall-library",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "paywallpro",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    },
+    {
+      "slug": "sendfolio",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "matchesArtifact": true
+    }
+  ],
+  "github": [
+    {
+      "path": "LICENSE",
+      "status": 200,
+      "matchesArtifact": true
+    },
+    {
+      "path": "README.md",
+      "status": 200,
+      "matchesArtifact": true
+    },
+    {
+      "path": "assets/agent-swipe-file-banner.png",
+      "status": 200,
+      "matchesArtifact": true
+    },
+    {
+      "path": "skills/agentswipefile/SKILL.md",
+      "status": 200,
+      "matchesArtifact": true
+    },
+    {
+      "path": "skills/agentswipefile/agents/openai.yaml",
+      "status": 200,
+      "matchesArtifact": true
+    },
+    {
+      "path": "skills/agentswipefile/assets/icon.svg",
+      "status": 200,
+      "matchesArtifact": true
+    },
+    {
+      "path": "skills/agentswipefile/references/catalog.md",
+      "status": 200,
+      "matchesArtifact": true
+    },
+    {
+      "path": "skills/agentswipefile/scripts/find_resources.py",
+      "status": 200,
+      "matchesArtifact": true
+    }
+  ],
+  "skillQueries": {
+    "freeMcp": [
+      "a1-gallery",
+      "email-love",
+      "inspo-mcp",
+      "one-page-love",
+      "prompts-chat"
+    ],
+    "freeClaudeMcp": [
+      "a1-gallery",
+      "email-love",
+      "inspo-mcp",
+      "one-page-love"
+    ],
+    "productFlows": [
+      "adapty-paywall-library",
+      "appllama",
+      "appshots",
+      "before-click",
+      "calltoinspiration",
+      "mobbin",
+      "nicelydone",
+      "page-flows",
+      "paywall-screens-superwall",
+      "paywallpro",
+      "pricingsaas",
+      "pttrns",
+      "refero",
+      "saas-landing-page",
+      "ui-sources",
+      "unsection"
+    ]
+  }
+}

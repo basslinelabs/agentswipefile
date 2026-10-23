@@ -1,0 +1,43 @@
+render a1-gallery 0
+render adpromptlab 0
+render adsee-ai 0
+render appllama 0
+render before-click 0
+Traceback (most recent call last):
+  File "/Users/ramonchanco/Repos/AgentSwipeFile/scripts/collect_expansion.py", line 63, in <module>
+    if sys.argv[1:]==['render']:rendered()
+                                ~~~~~~~~^^
+  File "/Users/ramonchanco/Repos/AgentSwipeFile/scripts/collect_expansion.py", line 60, in rendered
+    time.sleep(8)
+    ~~~~~~~~~~^^^
+KeyboardInterrupt
+render adapty-paywall-library 0
+render best-pitch-deck 0
+render brand-guidelines-brandguidelines-net 0
+render brand-new-underconsideration 0
+render calltoinspiration 0
+render curated 0
+render darkugc 0
+render design-systems-surf 0
+render detail 0
+render details-so 0
+render devault-design-md 0
+render gethookd 0
+render godly 0
+render hookest 0
+render inspo-mcp 0
+render katagami 0
+render landing-love 0
+render maxibestof 0
+render launch-videos-gallery 0
+render oversight-supply-sections 0
+render paywall-screens-superwall 0
+render paywallpro 0
+render pricingsaas 0
+render prettysites 0
+render prompts-chat 0
+render pttrns 0
+render saas-landing-page 0
+render savee 0
+render rebrand-gallery 0
+render sendfolio 0

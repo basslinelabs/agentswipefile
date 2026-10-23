@@ -1,0 +1,372 @@
+{
+  "name": "Agent Swipe File",
+  "version": "1.0",
+  "url": "https://agentswipefile.com",
+  "tagline": "Good references. Better starting points.",
+  "description": "Creative reference libraries for you and your agent.",
+  "palette": {
+    "cobalt": "#1646AC",
+    "navy": "#223351",
+    "canvas": "#FAF8F2",
+    "card": "#FFFEFA"
+  },
+  "categories": {
+    "ads": {
+      "label": "Ads",
+      "background": "#e8eefb",
+      "text": "#284e91"
+    },
+    "ugc": {
+      "label": "UGC",
+      "background": "#f5e7ec",
+      "text": "#864059"
+    },
+    "emails": {
+      "label": "Emails",
+      "background": "#f6edcc",
+      "text": "#6b571f"
+    },
+    "sms": {
+      "label": "SMS",
+      "background": "#e4eee4",
+      "text": "#386044"
+    },
+    "websites": {
+      "label": "Websites",
+      "background": "#ece9f8",
+      "text": "#594879"
+    },
+    "apps": {
+      "label": "Apps",
+      "background": "#e4eef0",
+      "text": "#355e66"
+    },
+    "social": {
+      "label": "Social",
+      "background": "#eee6f3",
+      "text": "#684b7b"
+    },
+    "presentations": {
+      "label": "Presentations",
+      "background": "#f6eadf",
+      "text": "#7c5238"
+    },
+    "context": {
+      "label": "Agent context",
+      "background": "#e9edf3",
+      "text": "#42526e"
+    },
+    "design": {
+      "label": "Design assets",
+      "background": "#ecefdf",
+      "text": "#566236"
+    }
+  },
+  "formats": {
+    "displayLogos": "Transparent PNG generated artwork; preserve the approved master.",
+    "utilityLogos": "Native outlined SVG and PNG; simpler applications of the identity.",
+    "launchLayouts": "Authored SVG compositions and editable HTML; PNG logo remains raster within SVG."
+  },
+  "assets": [
+    {
+      "path": "fonts/OFL-BarlowCondensed.txt",
+      "format": "txt",
+      "bytes": 4377,
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    {
+      "path": "fonts/OFL-InstrumentSerif.txt",
+      "format": "txt",
+      "bytes": 4405,
+      "sha256": "129ed7618959716959f2941fdd5b49e0ad6e6c1d78726761786a00253d865521"
+    },
+    {
+      "path": "fonts/OFL.txt",
+      "format": "txt",
+      "bytes": 4387,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "path": "fonts/barlow-condensed-800-italic.ttf",
+      "format": "ttf",
+      "bytes": 113004,
+      "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9"
+    },
+    {
+      "path": "fonts/instrument-serif-italic.ttf",
+      "format": "ttf",
+      "bytes": 71592,
+      "sha256": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385"
+    },
+    {
+      "path": "fonts/manrope-400.ttf",
+      "format": "ttf",
+      "bytes": 94972,
+      "sha256": "a13d9b41b0a471ce58f0e46d377fa3cc76615e4632c3b15eb397caadf7a13f0a"
+    },
+    {
+      "path": "fonts/manrope-700.ttf",
+      "format": "ttf",
+      "bytes": 94928,
+      "sha256": "b9584e099e0e7f1e1e914c3037aabb9010c50346a3ce8df5eeeeecc0563044d8"
+    },
+    {
+      "path": "guidelines/brand-guide.md",
+      "format": "md",
+      "bytes": 3685,
+      "sha256": "7e617fa20b76bec7079eceaed66e937e9d31fd38b97e2fee3e68f31a31539a35"
+    },
+    {
+      "path": "guidelines/launch-copy.md",
+      "format": "md",
+      "bytes": 2715,
+      "sha256": "7536c56ebc7f4735540dfb36eeea2e76b9bcb75ead6162b4e95220ec9dcfea7a"
+    },
+    {
+      "path": "index.html",
+      "format": "html",
+      "bytes": 3818,
+      "sha256": "10960d876ac77280a8cf26ee09e968fdfbbba6b4413e63603e0ff1843a049cea"
+    },
+    {
+      "path": "logos/one-color-cobalt-transparent.png",
+      "format": "png",
+      "bytes": 739454,
+      "sha256": "d189156876133ea0f540962fdec977b1abc1bebe0c8a516dfa2b4f05495386e2",
+      "width": 2172,
+      "height": 724,
+      "transparent": true
+    },
+    {
+      "path": "logos/one-color-white-transparent.png",
+      "format": "png",
+      "bytes": 800581,
+      "sha256": "e8c12c2e2d88782749937c009dd32e6375ceeba90824d235fc921a498ef6fe93",
+      "width": 2172,
+      "height": 724,
+      "transparent": true
+    },
+    {
+      "path": "logos/orbital-mark-cobalt.png",
+      "format": "png",
+      "bytes": 12873,
+      "sha256": "b038e4453c84a05e0801f4da95faacb2df2e257aa2550df1da0fdbeccb463b9c",
+      "width": 512,
+      "height": 512,
+      "transparent": true
+    },
+    {
+      "path": "logos/orbital-mark-cobalt.svg",
+      "format": "svg",
+      "bytes": 463,
+      "sha256": "c1aa0333aa60a456ae651b589dd8567b4351831179438f8c64cde39bd3c595a5"
+    },
+    {
+      "path": "logos/orbital-mark-navy.png",
+      "format": "png",
+      "bytes": 12766,
+      "sha256": "35d779dcf2c8dde7ba3a0f3f2d8a7456f43925878233366414dd967480c98d57",
+      "width": 512,
+      "height": 512,
+      "transparent": true
+    },
+    {
+      "path": "logos/orbital-mark-navy.svg",
+      "format": "svg",
+      "bytes": 463,
+      "sha256": "2a5af5c7558dc7cbc2581191b373a8fc56af0ee6c8a83109157a464829bbeb17"
+    },
+    {
+      "path": "logos/orbital-mark-white.png",
+      "format": "png",
+      "bytes": 10010,
+      "sha256": "3929a57019bd568253c74932a9233d8bfe7ec2f319eb13020a2cebb97d280d9c",
+      "width": 512,
+      "height": 512,
+      "transparent": true
+    },
+    {
+      "path": "logos/orbital-mark-white.svg",
+      "format": "svg",
+      "bytes": 463,
+      "sha256": "2607e6113435a7f0be6079b82e8fade9c0394a5f1b4a73f8a2f9962d35b84187"
+    },
+    {
+      "path": "logos/primary-color-transparent.png",
+      "format": "png",
+      "bytes": 1365971,
+      "sha256": "5f88377ff9b059dbdbb235989446c5ce26b500aa7ad6cd42f1431acb78626e6b",
+      "width": 2172,
+      "height": 724,
+      "transparent": true
+    },
+    {
+      "path": "logos/stacked-color-transparent.png",
+      "format": "png",
+      "bytes": 1297867,
+      "sha256": "b9be97cfd51a4f24a0144da6c637eec7a19ac7df1e81c0ac37e861f8d3743bff",
+      "width": 1254,
+      "height": 1254,
+      "transparent": true
+    },
+    {
+      "path": "logos/utility-wordmark-cobalt.png",
+      "format": "png",
+      "bytes": 41118,
+      "sha256": "01ba35fabe15956eaa93b5b66f7e552c824877a7f23a1d37e39f7e4ad767419f",
+      "width": 1600,
+      "height": 394,
+      "transparent": true
+    },
+    {
+      "path": "logos/utility-wordmark-cobalt.svg",
+      "format": "svg",
+      "bytes": 8151,
+      "sha256": "b3eec9da5c862ea7da128aa2000e16c50b6d5ece272004c580028cec37e6def3"
+    },
+    {
+      "path": "logos/utility-wordmark-navy.png",
+      "format": "png",
+      "bytes": 40837,
+      "sha256": "08a86913b72106050626144c3270b2bc95f29b3dd327cea2c2ce7e5cc1026613",
+      "width": 1600,
+      "height": 394,
+      "transparent": true
+    },
+    {
+      "path": "logos/utility-wordmark-navy.svg",
+      "format": "svg",
+      "bytes": 8151,
+      "sha256": "e8a796257e8c2218a7eef739ec67feb0b682738996963b5975ae49db15843689"
+    },
+    {
+      "path": "logos/utility-wordmark-white.png",
+      "format": "png",
+      "bytes": 32838,
+      "sha256": "ad460ea010de96b77576a34431eaed449931d6b56aed69850face1a184cd7c6c",
+      "width": 1600,
+      "height": 394,
+      "transparent": true
+    },
+    {
+      "path": "logos/utility-wordmark-white.svg",
+      "format": "svg",
+      "bytes": 8151,
+      "sha256": "2cfd265efd1da8fe267f4ef7838932b7c25b290d5fcfda272dd3aed41a8d0e30"
+    },
+    {
+      "path": "social/avatar-cobalt-1024.png",
+      "format": "png",
+      "bytes": 45357,
+      "sha256": "c3b6b5da75a5ceeaa58a0b2007b4354164aaf845233ebc5e75c45af57cd5276e",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false
+    },
+    {
+      "path": "social/avatar-light-1024.png",
+      "format": "png",
+      "bytes": 46265,
+      "sha256": "e9b16540eeae4630decefb30c31f5497de7c3575d832bb645f3871538b24a764",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false
+    },
+    {
+      "path": "social/avatar-navy-1024.png",
+      "format": "png",
+      "bytes": 45599,
+      "sha256": "a3184889e93304f1c4124ea1d449b9a36515d33bf292ad3098ab5a27c7ea88d7",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false
+    },
+    {
+      "path": "social/launch-landscape-1600x900.png",
+      "format": "png",
+      "bytes": 578866,
+      "sha256": "8cef5cf64e6a148c44f7ac1e972ac92f567f0c86ec35dffa147ce01aee04c2fd",
+      "width": 1600,
+      "height": 900,
+      "transparent": false
+    },
+    {
+      "path": "social/launch-square-1080.png",
+      "format": "png",
+      "bytes": 301527,
+      "sha256": "f4280b3f49a5c87edeebccd5aa9605e8ae33285f2b724b798d744f19fdfb3555",
+      "width": 1080,
+      "height": 1080,
+      "transparent": false
+    },
+    {
+      "path": "social/launch-story-1080x1920.png",
+      "format": "png",
+      "bytes": 322452,
+      "sha256": "80a7980c2bdc9c0272db10fafaef713612e96ee4e7bb0a78b52a85d63cdf6f98",
+      "width": 1080,
+      "height": 1920,
+      "transparent": false
+    },
+    {
+      "path": "social/open-graph-1200x630.png",
+      "format": "png",
+      "bytes": 299218,
+      "sha256": "31722b18cc7b57652dbe97402714be3c01a970119f1ce0d4caa63d750e5b5117",
+      "width": 1200,
+      "height": 630,
+      "transparent": false
+    },
+    {
+      "path": "social/social-header-transparent-1500x500.png",
+      "format": "png",
+      "bytes": 680932,
+      "sha256": "e2939fe1880c05ee80f3d116e5a745debc384e912870ba74a3c410997caed0de",
+      "width": 1500,
+      "height": 500,
+      "transparent": true
+    },
+    {
+      "path": "templates/launch-landscape.svg",
+      "format": "svg",
+      "bytes": 1861010,
+      "sha256": "595fda63fd910d30b1d87147c6ab1773d98fec678f4bf68b05fcb9d71eeca5ea"
+    },
+    {
+      "path": "templates/launch-square.svg",
+      "format": "svg",
+      "bytes": 1861474,
+      "sha256": "868e757e556aaa5427284ab67dbeb3edf75cfaec7108a74c32f14badc7889d15"
+    },
+    {
+      "path": "templates/launch-story.svg",
+      "format": "svg",
+      "bytes": 1861484,
+      "sha256": "6d5fcee70a7e486bcbc0769196e63d55b20b5e27399d713d609b87021d95b73b"
+    },
+    {
+      "path": "templates/newsletter.html",
+      "format": "html",
+      "bytes": 2057,
+      "sha256": "0e8b901f250fe31cead8c39b2f5d0090fa1bf25323bf45132dd3b91227b10090"
+    },
+    {
+      "path": "templates/open-graph.svg",
+      "format": "svg",
+      "bytes": 1861481,
+      "sha256": "7837c8597a70dabd0a76e578db16be58d5eca4fe021a975afa07724a5273c7c5"
+    },
+    {
+      "path": "templates/social-post.html",
+      "format": "html",
+      "bytes": 1386,
+      "sha256": "22c2fc94d7334792d4b482fa3a6a0eac80b93b19af0e757e1a048c88ea8b1680"
+    },
+    {
+      "path": "templates/tokens.css",
+      "format": "css",
+      "bytes": 2092,
+      "sha256": "6dfd47d5080c47d0e7879e01ca5216cf5716052db2ecaa7ebc370770c5050d59"
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "resources": 109,
+  "multiCollectionResources": 28,
+  "collections": {
+    "landing-pages": 18,
+    "website-sections": 23,
+    "product-ui": 16,
+    "design-systems": 8,
+    "brand-identity": 7,
+    "motion-interactions": 9,
+    "design-context": 6,
+    "agent-skills": 6,
+    "prompts": 6
+  },
+  "sectionTypes": {
+    "hero": 9,
+    "navigation": 7,
+    "pricing": 4,
+    "testimonials": 5,
+    "forms": 3,
+    "cta": 9,
+    "footer": 8
+  },
+  "reviewedOverrides": [
+    {
+      "resource": "mobbin",
+      "collection": "landing-pages",
+      "modelChoice": "yes",
+      "confidence": 0.59,
+      "reviewedMembership": false,
+      "evidence": "Apps, sites, flows and animations are explicit. Its product-screen focus does not automatically establish a marketing landing-page collection."
+    },
+    {
+      "resource": "getdesign-ai",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.23,
+      "reviewedMembership": true,
+      "evidence": "The source explicitly lists Website, Pricing, Footer, Hero, CTA and Component categories as well as DESIGN.md design languages."
+    },
+    {
+      "resource": "deck-gallery",
+      "collection": "brand-identity",
+      "modelChoice": "yes",
+      "confidence": 0.3,
+      "reviewedMembership": true,
+      "evidence": "Dedicated guideline, logo, rebrand and font offerings establish membership; merely showing a brand logo on a website does not."
+    },
+    {
+      "resource": "refero",
+      "collection": "landing-pages",
+      "modelChoice": "yes",
+      "confidence": 0.51,
+      "reviewedMembership": false,
+      "evidence": "Product interfaces and flows are explicit. Do not infer marketing pages, reusable component exports or motion recording from screenshots alone."
+    },
+    {
+      "resource": "refero",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.72,
+      "reviewedMembership": false,
+      "evidence": "Product interfaces and flows are explicit. Do not infer marketing pages, reusable component exports or motion recording from screenshots alone."
+    },
+    {
+      "resource": "refero",
+      "collection": "motion-interactions",
+      "modelChoice": "yes",
+      "confidence": 0.27,
+      "reviewedMembership": false,
+      "evidence": "Product interfaces and flows are explicit. Do not infer marketing pages, reusable component exports or motion recording from screenshots alone."
+    },
+    {
+      "resource": "appkittie",
+      "collection": "motion-interactions",
+      "modelChoice": "yes",
+      "confidence": 0.27,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "awwwards",
+      "collection": "motion-interactions",
+      "modelChoice": "yes",
+      "confidence": 0.46,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "collect-ui",
+      "collection": "landing-pages",
+      "modelChoice": "no",
+      "confidence": 0.55,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "collect-ui",
+      "collection": "motion-interactions",
+      "modelChoice": "yes",
+      "confidence": 0.22,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "getdesign-md",
+      "collection": "brand-identity",
+      "modelChoice": "yes",
+      "confidence": 0.8,
+      "reviewedMembership": false,
+      "evidence": "Dedicated guideline, logo, rebrand and font offerings establish membership; merely showing a brand logo on a website does not."
+    },
+    {
+      "resource": "jiro",
+      "collection": "landing-pages",
+      "modelChoice": "yes",
+      "confidence": 0.8,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "kage",
+      "collection": "landing-pages",
+      "modelChoice": "yes",
+      "confidence": 0.86,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "kage",
+      "collection": "prompts",
+      "modelChoice": "yes",
+      "confidence": 0.51,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "marketing-skills",
+      "collection": "prompts",
+      "modelChoice": "yes",
+      "confidence": 0.86,
+      "reviewedMembership": false,
+      "evidence": "Installable skills qualify. Instructions inside a skill are not automatically a standalone prompt library."
+    },
+    {
+      "resource": "nicelydone",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.59,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "one-page-love",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.7,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "panoramata",
+      "collection": "landing-pages",
+      "modelChoice": "yes",
+      "confidence": 0.86,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "recent-design",
+      "collection": "landing-pages",
+      "modelChoice": "yes",
+      "confidence": 0.59,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "saasframe",
+      "collection": "landing-pages",
+      "modelChoice": "yes",
+      "confidence": 0.74,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "supahero-io",
+      "collection": "landing-pages",
+      "modelChoice": "yes",
+      "confidence": 0.69,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "swipe-worthy",
+      "collection": "landing-pages",
+      "modelChoice": "yes",
+      "confidence": 0.33,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "godly",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.31,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "godly",
+      "collection": "brand-identity",
+      "modelChoice": "no",
+      "confidence": 0.72,
+      "reviewedMembership": true,
+      "evidence": "Dedicated guideline, logo, rebrand and font offerings establish membership; merely showing a brand logo on a website does not."
+    },
+    {
+      "resource": "curated",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.35,
+      "reviewedMembership": true,
+      "evidence": "Vendor documentation establishes full websites, individual sections, design.md and a public SKILL.md. Keep plan access separate from content classification."
+    },
+    {
+      "resource": "curated",
+      "collection": "design-systems",
+      "modelChoice": "no",
+      "confidence": 0.98,
+      "reviewedMembership": true,
+      "evidence": "Vendor documentation establishes full websites, individual sections, design.md and a public SKILL.md. Keep plan access separate from content classification."
+    },
+    {
+      "resource": "curated",
+      "collection": "design-context",
+      "modelChoice": "no",
+      "confidence": 0.8,
+      "reviewedMembership": true,
+      "evidence": "Vendor documentation establishes full websites, individual sections, design.md and a public SKILL.md. Keep plan access separate from content classification."
+    },
+    {
+      "resource": "curated",
+      "collection": "agent-skills",
+      "modelChoice": "no",
+      "confidence": 0.77,
+      "reviewedMembership": true,
+      "evidence": "Vendor documentation establishes full websites, individual sections, design.md and a public SKILL.md. Keep plan access separate from content classification."
+    },
+    {
+      "resource": "calltoinspiration",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.55,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "calltoinspiration",
+      "collection": "product-ui",
+      "modelChoice": "yes",
+      "confidence": 0.16,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "a1-gallery",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.49,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "a1-gallery",
+      "collection": "brand-identity",
+      "modelChoice": "no",
+      "confidence": 0.61,
+      "reviewedMembership": true,
+      "evidence": "Dedicated guideline, logo, rebrand and font offerings establish membership; merely showing a brand logo on a website does not."
+    },
+    {
+      "resource": "prettysites",
+      "collection": "landing-pages",
+      "modelChoice": "no",
+      "confidence": 0.43,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "prettysites",
+      "collection": "motion-interactions",
+      "modelChoice": "yes",
+      "confidence": 0.18,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "oversight-supply-sections",
+      "collection": "prompts",
+      "modelChoice": "yes",
+      "confidence": 0.41,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "detail",
+      "collection": "website-sections",
+      "modelChoice": "no",
+      "confidence": 0.72,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "detail",
+      "collection": "product-ui",
+      "modelChoice": "no",
+      "confidence": 0.66,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "the-component-gallery",
+      "collection": "design-systems",
+      "modelChoice": "no",
+      "confidence": 0.7,
+      "reviewedMembership": true,
+      "evidence": "Actual design-system/component documentation supports both collections. Do not mistake the name HeroUI for a Hero reference category."
+    },
+    {
+      "resource": "design-systems-surf",
+      "collection": "design-systems",
+      "modelChoice": "yes",
+      "confidence": 0.18,
+      "reviewedMembership": true,
+      "evidence": "A directory of actual published design systems qualifies even though it does not own or license every system."
+    },
+    {
+      "resource": "before-click",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.43,
+      "reviewedMembership": false,
+      "evidence": "Rendered source establishes actual onboarding and paywalls as well as marketing screenshots and an official installable ASO skill."
+    },
+    {
+      "resource": "before-click",
+      "collection": "product-ui",
+      "modelChoice": "yes",
+      "confidence": 0.61,
+      "reviewedMembership": true,
+      "evidence": "Rendered source establishes actual onboarding and paywalls as well as marketing screenshots and an official installable ASO skill."
+    },
+    {
+      "resource": "before-click",
+      "collection": "agent-skills",
+      "modelChoice": "yes",
+      "confidence": 0.33,
+      "reviewedMembership": true,
+      "evidence": "Rendered source establishes actual onboarding and paywalls as well as marketing screenshots and an official installable ASO skill."
+    },
+    {
+      "resource": "appllama",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.23,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "appllama",
+      "collection": "motion-interactions",
+      "modelChoice": "yes",
+      "confidence": 0.55,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "appllama",
+      "collection": "agent-skills",
+      "modelChoice": "no",
+      "confidence": 0.82,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "maxibestof",
+      "collection": "brand-identity",
+      "modelChoice": "yes",
+      "confidence": 0.7,
+      "reviewedMembership": true,
+      "evidence": "Dedicated guideline, logo, rebrand and font offerings establish membership; merely showing a brand logo on a website does not."
+    },
+    {
+      "resource": "devault-design-md",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.59,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "katagami",
+      "collection": "prompts",
+      "modelChoice": "yes",
+      "confidence": 0.7,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "inspo-mcp",
+      "collection": "website-sections",
+      "modelChoice": "no",
+      "confidence": 0.13,
+      "reviewedMembership": true,
+      "evidence": "Production sites, reference components and extracted DESIGN.md systems are explicitly documented."
+    },
+    {
+      "resource": "inspo-mcp",
+      "collection": "design-systems",
+      "modelChoice": "no",
+      "confidence": 0.66,
+      "reviewedMembership": true,
+      "evidence": "Production sites, reference components and extracted DESIGN.md systems are explicitly documented."
+    },
+    {
+      "resource": "inspo-mcp",
+      "collection": "design-context",
+      "modelChoice": "uncertain",
+      "confidence": 0.14,
+      "reviewedMembership": true,
+      "evidence": "Production sites, reference components and extracted DESIGN.md systems are explicitly documented."
+    },
+    {
+      "resource": "ui-skills",
+      "collection": "motion-interactions",
+      "modelChoice": "yes",
+      "confidence": 0.27,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "ui-skills",
+      "collection": "prompts",
+      "modelChoice": "yes",
+      "confidence": 0.22,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "pttrns",
+      "collection": "product-ui",
+      "modelChoice": "yes",
+      "confidence": 0.23,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "paywall-screens-superwall",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.56,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "paywall-screens-superwall",
+      "collection": "product-ui",
+      "modelChoice": "yes",
+      "confidence": 0.4,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "adapty-paywall-library",
+      "collection": "website-sections",
+      "modelChoice": "yes",
+      "confidence": 0.72,
+      "reviewedMembership": false,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "paywallpro",
+      "collection": "product-ui",
+      "modelChoice": "yes",
+      "confidence": 0.34,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    },
+    {
+      "resource": "paywallpro",
+      "collection": "motion-interactions",
+      "modelChoice": "yes",
+      "confidence": 0.55,
+      "reviewedMembership": true,
+      "evidence": "Source-based editorial review of Jev's independent membership proposals. Multiple collections are allowed. Existing vendor facts, pricing and native capability states are preserved. A vendor's own subscription table, example brand or incidental navigation text is not a reference offering."
+    }
+  ]
+}

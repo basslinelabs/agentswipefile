@@ -1,0 +1,1062 @@
+{
+  "slug": "paywallpro",
+  "discovery": {
+    "name": "PaywallPro",
+    "url": "https://www.paywallpro.app/",
+    "categories": "apps",
+    "description": "Paywall screenshots, historical versions and onboarding flow videos from 10,000+ subscription apps.",
+    "pricing": "not visible",
+    "mcp_api_plugin": "documented: open Markdown dataset https://github.com/paywallpro/paywall-gallery",
+    "x_source_url": "web: https://github.com/paywallpro/paywall-gallery",
+    "fit_score": "4",
+    "url_status": "200 (https://www.paywallpro.app/)"
+  },
+  "home": {
+    "url": "https://www.paywallpro.app/",
+    "finalUrl": "https://www.paywallpro.app/",
+    "status": 200,
+    "title": "PaywallPro - The Ultimate Paywall Intelligence Platform",
+    "text": "PaywallPro - The Ultimate Paywall Intelligence Platform\nFind Paywall\nPricing\nLogin\nStart free\nThe Ultimate\nPaywall\nIntelligence Platform\nAccess\npaywall screenshots and get personalized subscription strategy insights.\nJoin for free\nSee our plans\nExplore\n2,000+\niOS app subscription models with real paywall screenshots and data\nChatGPT\nCleanup\nDuolingo\nCapCut\nTinder\nFlo\n0:00 / 0:00\nA constantly growing intelligence library of over 0+ subscription apps\n0+\nTracked Apps\nIn the past year, 0 apps have updated paywalls more than 3 times\n0\nPaywall Screenshots Collected\n1,613 apps achieved subscription growth after UI updates\n0\nOnboarding Flow Videos\n350+ Paywall Screenshots Updated Weekly\nWhy Choose PaywallPro?\nExplore paywalls from over\n10,000 real apps\nTrack\npaywall evolution\n, including historical versions and A/B test variants\nGain\nAI-driven insights\non pricing, UI, and trial strategies\nTailored for\niOS subscription-based apps\nHow Does PaywallPro Work?\nSearch any iOS subscription app by name\nView current and past paywall screenshots & videos\nCompare paywall strategies and data by version\nGet AI-powered monetization advice\nPopular Onboarding Flows & Paywall Screenshots\nPaywall Screenshots\nOnboarding Flows\nPaywall Screenshots\nOnboarding Flows\nReal Customer Cases\nView All\nPaywallPro Help Center\nFrequently Asked Questions (FAQ)\n1.How often do you update the database?\nWe update the PaywallPro screenshot library and app data daily to ensure you always have access to the latest screenshots, pricing changes, and monetization trends from top apps around the world.\n2.What is your refund policy?\nAs full access is granted immediately after subscription and all data becomes available, we currently do not support refund requests.\n3.Can I cancel my subscription at any time?\nYes, you can cancel your subscription at any time. After cancellation, your subscription will remain active until the end of the current billing cycle. You can easily manage your subscription in your account settings.\n4.Do you offer a free version?\nYes, you can use PaywallPro for free to browse some app paywall screenshots, use basic filters, and access a limited set of key data.\n5.Why should I subscribe to PaywallPro?\nPaywallPro helps you gain deep insights into the monetization strategies of top-grossing subscription apps worldwide. By analyzing pricing models, paywall designs, and revenue trends, you can optimize your own subscription strategy and stay ahead of the competition.\n6.What payment methods do you support?\nWe use Stripe to process payments, supporting major credit and debit cards. All transactions are encrypted and PCI-compliant to ensure secure payments.\n7.What subscription plans do you offer?\nWe offer both monthly and yearly plans to suit different needs. The Pro Plan is ideal for individual developers and small teams, while the Team Plan supports multi-user collaboration and account sharing to boost team efficiency.\n...\nMore\nPaywallPro Glossary\nContributor Program\nPaywallPro Blog\nPricing\nMonthly\nYearly\nFrequently Asked Questions\nWhat is PaywallPro?\nPaywallPro is a subscription intelligence tool for developers, PMs, and UI designers. It helps you optimize paywall design and boost revenue using competitor screenshots, historical data, and strategic insights \u2014 ideal for teams focused on subscriptions and global apps.\nWhat problems does PaywallPro solve?\nWhat are the core features of PaywallPro?\nWhat specific data can I get from PaywallPro?\nHow is PaywallPro different from Mobbin, Pinterest, RevenueCat, or Adapty?\nIs PaywallPro suitable for all app types?\nDo I need to upload my own product data?\nHow do I get started with PaywallPro?\nWill PaywallPro help improve my conversion rate?\nWhat is the pricing? Do you offer a free trial?\nHow can I contact the PaywallPro team?\nReady to optimize your app\u2019s subscription revenue?\nAccess iOS paywall screenshots and get personalized subscription strategy insights.\nJoin for free",
+    "links": [],
+    "icons": [
+      "https://cdn.dingyuebao.cn/paywall/assets/favicon.ico"
+    ],
+    "ogImage": "https://cdn.dingyuebao.cn/paywall/assets/seo.png",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/paywallpro/paywall-gallery",
+      "finalUrl": "https://github.com/paywallpro/paywall-gallery",
+      "status": 200,
+      "title": "GitHub - paywallpro/paywall-gallery: Top iOS app subscription paywall and onboarding gallery with screenshots, videos, pricing models, patterns, and monetization signals. \u00b7 GitHub",
+      "text": "GitHub - paywallpro/paywall-gallery: Top iOS app subscription paywall and onboarding gallery with screenshots, videos, pricing models, patterns, and monetization signals. \u00b7 GitHub\nSkip to content\nNavigation Menu\nSign in\nAppearance settings\nPlatform\nAI CODE CREATION\nGitHub Copilot\nWrite better code with AI\nGitHub Copilot app\nDirect agents from issue to merge\nMCP Registry\nIntegrate external tools\nDEVELOPER WORKFLOWS\nActions\nAutomate any workflow\nCodespaces\nInstant dev environments\nIssues\nPlan and track work\nCode Review\nManage code changes\nCode Quality\nEnforce quality at merge\nAPPLICATION SECURITY\nGitHub Advanced Security\nFind and fix vulnerabilities\nCode security\nSecure your code as you build\nSecret protection\nStop leaks before they start\nEXPLORE\nWhy GitHub\nDocumentation\nBlog\nChangelog\nMarketplace\nView all features\nSolutions\nBY COMPANY SIZE\nEnterprises\nSmall and medium teams\nStartups\nNonprofits\nBY USE CASE\nApp Modernization\nDevSecOps\nDevOps\nCI/CD\nView all use cases\nBY INDUSTRY\nHealthcare\nFinancial services\nManufacturing\nGovernment\nView all industries\nView all solutions\nResources\nEXPLORE BY TOPIC\nAI\nSoftware Development\nDevOps\nSecurity\nView all topics\nEXPLORE BY TYPE\nCustomer stories\nEvents & webinars\nEbooks & reports\nBusiness insights\nGitHub Skills\nSUPPORT & SERVICES\nDocumentation\nCustomer support\nCommunity forum\nTrust center\nPartners\nView all resources\nOpen Source\nCOMMUNITY\nGitHub Sponsors\nFund open source developers\nPROGRAMS\nSecurity Lab\nMaintainer Community\nGitHub Stars\nArchive Program\nREPOSITORIES\nTopics\nTrending\nCollections\nEnterprise\nENTERPRISE SOLUTIONS\nEnterprise platform\nAI-powered developer platform\nAVAILABLE ADD-ONS\nGitHub Advanced Security\nEnterprise-grade security features\nCopilot for Business\nEnterprise-grade AI features\nPremium Support\nEnterprise-grade 24/7 support\nPricing\nSearch\n/\nSign in\nSign up\nAppearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\npaywallpro\npaywall-gallery\nRepository navigation\nCode\nIssues\n4\n(\n4\n)\nPull requests\nActions\nProjects\nSecurity and quality\nInsights\nMore\nitems\npaywall-gallery\nPublic\nNotifications\nYou must be signed in to change notification settings\nFork\n123\n(\n123\n)\nStar\n811\n(\n811\n)\nYou must be signed in to star a repository\nAbout\nTop iOS app subscription paywall and onboarding gallery with screenshots, videos, pricing models, patterns, and monetization signals.\nwww.paywallpro.app\nTopics\napp-business\napp-store\ngrowth\nios\nmobile-apps\nmonetization\nonboarding\npaywall\npricing\nproduct-management\nrevenue\nsaas\nsubscription\nsubscription-apps\nux-design\nResources\nReadme\nLicense\nContributing\nContributing\nActivity\nCustom properties\nStars\n811\nstars\nWatchers\n1\nwatching\nForks\n123\nforks\nReport repository\nmain\nBranches\nTags\nGo to file\nCode\nOpen more actions menu\nLatest commit\nHistory\n53 Commits\n53 Commits\nFolders and files\nName\nName\nLast commit message\nLast commit date\n.github\n.github\napps\napps\nassets\nassets\ncategories\ncategories\ndata\ndata\ndocs\ndocs\nscreenshots\nscreenshots\n.gitignore\n.gitignore\nCONTRIBUTING.md\nCONTRIBUTING.md\nCONTRIBUTING.zh-CN.md\nCONTRIBUTING.zh-CN.md\nLICENSE\nLICENSE\nREADME.md\nREADME.md\nREADME.zh-CN.md\nREADME.zh-CN.md\nREQUESTS.md\nREQUESTS.md\nREQUESTS.zh-CN.md\nREQUESTS.zh-CN.md\nView all files\nRepository files navigation\nREADME\nContributing\nLicense\nMore\nitems\nOpen Paywall Gallery\nLanguages:\nEnglish\n|\n\u7b80\u4f53\u4e2d\u6587\nA public dataset of 1560 top iOS subscription app paywalls and onboarding flows, published by\nPaywallPro\n.\nExplore screenshots, pricing models, paywall patterns, onboarding previews, and monetization signals from real subscription apps.\nStar this repo if you want weekly updates with 50 new apps.\nOpen an Issue if you want us to add a specific app:\nrequest an app\n.\nWhat is PaywallPro?\nPaywallPro is a subscription intelligence platform for app developers, product managers, growth teams, and designers.\nIt helps teams study real iOS paywalls, onboarding flows, pricing models, historical changes, and monetization signals from leading subscription apps.\nPaywallPro tracks:\n46,000+ iOS paywall screenshots\n2,000+ onboarding flows\nHistorical paywall versions\nPricing and trial changes\nRevenue signals such as MRR, RPD, ARPU, and subscription benchmarks\nBuilt for professionals who want real subscription insights, not just visual inspiration:\nExplore competitor paywalls and learn what drives conversions\nTrack how pricing, trials, and design evolve over time\nAnalyze revenue with RPD, ARPU, and subscription benchmarks\nDiscover monetization strategies from top-performing apps\nThis open dataset is published by the PaywallPro team to give the developer and product community free access to curated paywall intelligence.\nWhy this exists\nSubscription apps are growing fast, but most teams still make paywall and pricing decisions based on guesswork, personal taste, or isolated A/B tests.\nOpen Paywall Gallery helps builders study real paywall examples before deciding what to design, build, or test.\nUse it to understand:\nHow top apps present subscription value\nHow pricing options are structured\nHow free trials are positioned\nHow onboarding flows prepare users for purchase\nHow monthly and annual plans are framed\nHow paywall patterns differ by category\nWhat monetization signals can be learned from real apps\nAbout this repository\npaywall-gallery\nis an open dataset of iOS app paywall and onboarding previews, published as machine-readable Markdown files.\nIt is a curated subset of the PaywallPro database, designed to be:\nFreely accessible, no signup required\nMachine-readable, with structured frontmatter for programmatic access\nEasy to browse, with human-readable summaries and preview screenshots\nUseful for product research, pricing research, UX reference, and growth analysis\nCurrent public release: 1560 apps. We will keep adding 50 new apps every week.\nThe complete app index lives in\napps/index.md\n.\nBrowse all 1560 apps\n.\nWhat's included\nThis public repository includes:\nRepresentative paywall screenshots\nOnboarding flow previews where available\nCompact app case pages\nPricing model summaries\nPaywall pattern classification\nSelected public-facing monetization signals\nCategory-level indexes\nLinks to explore more on PaywallPro\nWhat's kept on PaywallPro\nThis repository offers a curated public preview of each app.\nThe full PaywallPro product includes:\nFull paywall screenshot sets\nComplete onboarding flows\nAll historical paywall versions\nVersion-by-version changes\nBefore and after paywall comparisons\nHistorical pricing experiments\nA/B comparison references\nRevenue, MRR, RPD, ARPU, and ranking signals\nAdvanced filters by category, region, pricing model, and app type\nExplore the full database:\nhttps://www.paywallpro.app\nData format\nEach app entry lives in:\napps/{app-name}-{app_id}.md\nExample:\n---\napp_name\n:\n\"\nYouTube\n\"\napp_id\n:\n544007664\ndeveloper\n:\n\"\nGoogle\n\"\ncategory\n:\n\"\nPhoto & Video\n\"\npaywall_type\n:\n\"\nFree Trial - Soft Paywall\n\"\npricing_model\n:\n\"\n2 offer sets across month\n\"\nmrr\n:\n\"\n$55.84M\n\"\nrating\n:\n4.68\nversions_count\n:\n1\noffers\n:\n  -\nperiod\n:\n\"\nmonth\n\"\nprices\n:\n[\"$18.99\", \"$18.99/$29.99\"]\nonboarding_count\n:\n1\nwalkthrough_count\n:\n0\napp_detail_url\n:\n\"\nhttps://www.paywallpro.app/apps/YouTube-us?id=PAYWALLPRO_INFO_ID\n\"\n---\nSee\nData Dictionary\nfor field definitions.\nTop 20 featured apps\nApp\nCategory\nEstimated MRR\nPattern\nPage\nYouTube\nPhoto & Video\n$3.07M\nNo Free Trial - Soft Paywall\nOpen\nTelegram Messenger\nSocial Networking\n$2.13M\nNo Free Trial - Soft Paywall\nOpen\nNFL\nSports\n$2.04M\nNo Free Trial - Soft Paywall\nOpen\nNYTimes: US and Global News\nNews\n$1.48M\nNo Free Trial - Soft Paywall\nOpen\nMileIQ: Mileage Tracker & Log\nFinance\n$1.26M\nFree Trial - Soft Paywall\nOpen\nQuizlet: More than Flashcards\nEducation\n$1.16M\nFree Trial - Soft Paywall\nOpen\nTIDAL Music: HiFi Sound\nMusic\n$1.03M\nFree Trial - Soft Paywall\nOpen\nPeloton: Fitness & Workouts\nHealth & Fitness\n$1.01M\nNo Free Trial - Soft Paywall\nOpen\nLightroom: AI Photo Editor\nPhoto & Video\n$1.01M\nFree Trial - Soft Paywall\nOpen\nTinder Dating App: Date & Chat\nLifestyle\n$921.50K\nNo Free Trial - Soft Paywall\nOpen\nepocrates: Drug Info & Pill ID\nMedical\n$908.38K\nFree Trial - Soft Paywall\nOpen\nMLB\nSports\n$870.76K\nNo Free Trial - Soft Paywall\nOpen\nSimply Piano: Learn Piano Fast\nEducation\n$852.93K\nFree Trial - Soft Paywall\nOpen\nIntuit QuickBooks for Business\nBusiness\n$835.84K\nFree Trial - Soft Paywall\nOpen\nYubo: Chat Meet & Make Friends\nSocial Networking\n$807.31K\nNo Free Trial - Soft Paywall, Free Trial - Soft Paywall\nOpen\nParamount+\nEntertainment\n$756.00K\nNo Free Trial - Soft Paywall\nOpen\nPURE: Open-Minded Dating App\nLifestyle\n$752.12K\nNo Free Trial - Soft Paywall\nOpen\nSuno - AI Songs, Music, Lyrics\nMusic\n$743.32K\nNo Free Trial - Soft Paywall\nOpen\nText Me - Phone Call + Texting\nSocial Networking\n$727.67K\nNo Free Trial - Soft Paywall\nOpen\nFambase: Live & Group Chat\nUtilities\n$726.99K\nNo Free Trial - Soft Paywall, Currency Paywall\nOpen\nThe complete app index lives in\napps/index.md\n.\nBrowse all 1560 apps\n.\nBrowse by category\nPhoto & Video\nSocial Networking\nSports\nNews\nFinance\nEducation\nMusic\nHealth & Fitness\nLifestyle\nMedical\nBusiness\nEntertainment\nUtilities\nReference\nFood & Drink\nTravel\nShopping\nProductivity\nBooks\nNavigation\nWeather\nGraphics & Design\nGames\nMagazines & Newspapers\nBrowse by paywall pattern\nFree Trial Paywalls\nMonthly vs Annual Pricing\nPaywall Pattern Taxonomy\nComing soon\nWe are exploring a Skills version of this dataset so developers, product managers, and growth teams can reference real paywall examples directly in their workflows.\nImagine asking:\nShow me 10 free trial paywalls from top fitness apps\nCompare monthly vs annual pricing across productivity apps\nFind onboarding flows that transition into a soft paywall\nSuggested use cases\nFor indie developers:\nFind pricing references before launching a subscription app\nStudy how top apps explain subscription value\nCompare free trial and non-trial paywall structures\nFor product managers:\nBenchmark paywall patterns across categories\nPrepare paywall redesign references\nUnderstand how competitors package plans and benefits\nFor growth teams:\nAnalyze pricing anchors\nStudy trial positioning\nFind ideas for paywall A/B tests\nFor designers:\nStudy layout, visual hierarchy, offer cards, CTA design, and benefit presentation\nBuild a reference library for subscription UX\nRoadmap\nv0.1.0 - Top 500 Public Review Release\nWeekly Drop #1 - 50 new apps\nWeekly Drop #2 - 50 new apps\nCategory index pages\nPaywall pattern index pages\nContinuous weekly expansion\nAutomated update pipeline with GitHub Actions\nContributing\nFound a paywall worth documenting? Spotted a data error?\nSee\nCONTRIBUTING.md\nfor contribution guidelines.\nSee\nREQUESTS.md\nfor the current app request list.\nLicense and usage\nStructured metadata in this repository is available for learning, research, commentary, and internal product reference with attribution.\nYou may not bulk copy, repackage, resell, or use this dataset to build a competing commercial paywall intelligence product.\nScreenshots are copyrighted by their respective app developers.\nSee\nLICENSE\nfor details.\nPowered by PaywallPro\nOpen Paywall Gallery is published by PaywallPro.\nPaywallPro helps subscription app teams research paywalls, onboarding flows, pricing models, historical changes, and monetization signals from top iOS apps.\nAbout\nTop iOS app subscription paywall and onboarding gallery with screenshots, videos, pricing models, patterns, and monetization signals.\nwww.paywallpro.app\nTopics\napp-business\napp-store\ngrowth\nios\nmobile-apps\nmonetization\nonboarding\npaywall\npricing\nproduct-management\nrevenue\nsaas\nsubscription\nsubscription-apps\nux-design\nResources\nReadme\nLicense\nContributing\nContributing\nActivity\nCustom properties\nStars\n811\nstars\nWatchers\n1\nwatching\nForks\n123\nforks\nReport repository\nReleases\nPackages\nContributors\nFooter\n\u00a9 2026 GitHub,\u00a0Inc.\nFooter navigation\nTerms\nPrivacy\nSecurity\nStatus\nCommunity\nDocs\nContact\nManage cookies\nDo not share my personal information\nYou can\u2019t perform that action at this time.",
+      "links": [
+        {
+          "label": "Skip to content",
+          "url": "https://github.com/paywallpro/paywall-gallery#start-of-content"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/"
+        },
+        {
+          "label": "Sign in",
+          "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fpaywallpro%2Fpaywall-gallery"
+        },
+        {
+          "label": "GitHub Copilot Write better code with AI",
+          "url": "https://github.com/features/copilot"
+        },
+        {
+          "label": "GitHub Copilot app Direct agents from issue to merge",
+          "url": "https://github.com/features/ai/github-app"
+        },
+        {
+          "label": "MCP Registry Integrate external tools",
+          "url": "https://github.com/mcp"
+        },
+        {
+          "label": "Actions Automate any workflow",
+          "url": "https://github.com/features/actions"
+        },
+        {
+          "label": "Codespaces Instant dev environments",
+          "url": "https://github.com/features/codespaces"
+        },
+        {
+          "label": "Issues Plan and track work",
+          "url": "https://github.com/features/issues"
+        },
+        {
+          "label": "Code Review Manage code changes",
+          "url": "https://github.com/features/code-review"
+        },
+        {
+          "label": "Code Quality Enforce quality at merge",
+          "url": "https://github.com/features/code-quality"
+        },
+        {
+          "label": "GitHub Advanced Security Find and fix vulnerabilities",
+          "url": "https://github.com/security/advanced-security"
+        },
+        {
+          "label": "Code security Secure your code as you build",
+          "url": "https://github.com/security/advanced-security/code-security"
+        },
+        {
+          "label": "Secret protection Stop leaks before they start",
+          "url": "https://github.com/security/advanced-security/secret-protection"
+        },
+        {
+          "label": "Why GitHub",
+          "url": "https://github.com/why-github"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://docs.github.com"
+        },
+        {
+          "label": "Blog",
+          "url": "https://github.blog"
+        },
+        {
+          "label": "Changelog",
+          "url": "https://github.blog/changelog"
+        },
+        {
+          "label": "Marketplace",
+          "url": "https://github.com/marketplace"
+        },
+        {
+          "label": "View all features",
+          "url": "https://github.com/features"
+        },
+        {
+          "label": "Enterprises",
+          "url": "https://github.com/enterprise"
+        },
+        {
+          "label": "Small and medium teams",
+          "url": "https://github.com/team"
+        },
+        {
+          "label": "Startups",
+          "url": "https://github.com/enterprise/startups"
+        },
+        {
+          "label": "Nonprofits",
+          "url": "https://github.com/solutions/industry/nonprofits"
+        },
+        {
+          "label": "App Modernization",
+          "url": "https://github.com/solutions/use-case/app-modernization"
+        },
+        {
+          "label": "DevSecOps",
+          "url": "https://github.com/solutions/use-case/devsecops"
+        },
+        {
+          "label": "DevOps",
+          "url": "https://github.com/solutions/use-case/devops"
+        },
+        {
+          "label": "CI/CD",
+          "url": "https://github.com/solutions/use-case/ci-cd"
+        },
+        {
+          "label": "View all use cases",
+          "url": "https://github.com/solutions/use-case"
+        },
+        {
+          "label": "Healthcare",
+          "url": "https://github.com/solutions/industry/healthcare"
+        },
+        {
+          "label": "Financial services",
+          "url": "https://github.com/solutions/industry/financial-services"
+        },
+        {
+          "label": "Manufacturing",
+          "url": "https://github.com/solutions/industry/manufacturing"
+        },
+        {
+          "label": "Government",
+          "url": "https://github.com/solutions/industry/government"
+        },
+        {
+          "label": "View all industries",
+          "url": "https://github.com/solutions/industry"
+        },
+        {
+          "label": "View all solutions",
+          "url": "https://github.com/solutions"
+        },
+        {
+          "label": "AI",
+          "url": "https://github.com/resources/articles?topic=ai"
+        },
+        {
+          "label": "Software Development",
+          "url": "https://github.com/resources/articles?topic=software-development"
+        },
+        {
+          "label": "DevOps",
+          "url": "https://github.com/resources/articles?topic=devops"
+        },
+        {
+          "label": "Security",
+          "url": "https://github.com/resources/articles?topic=security"
+        },
+        {
+          "label": "View all topics",
+          "url": "https://github.com/resources/articles"
+        },
+        {
+          "label": "Customer stories",
+          "url": "https://github.com/customer-stories"
+        },
+        {
+          "label": "Events & webinars",
+          "url": "https://github.com/resources/events"
+        },
+        {
+          "label": "Ebooks & reports",
+          "url": "https://github.com/resources/whitepapers"
+        },
+        {
+          "label": "Business insights",
+          "url": "https://github.com/solutions/executive-insights"
+        },
+        {
+          "label": "GitHub Skills",
+          "url": "https://skills.github.com"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://docs.github.com"
+        },
+        {
+          "label": "Customer support",
+          "url": "https://support.github.com"
+        },
+        {
+          "label": "Community forum",
+          "url": "https://github.com/orgs/community/discussions"
+        },
+        {
+          "label": "Trust center",
+          "url": "https://github.com/trust-center"
+        },
+        {
+          "label": "Partners",
+          "url": "https://github.com/partners"
+        },
+        {
+          "label": "View all resources",
+          "url": "https://github.com/resources"
+        },
+        {
+          "label": "GitHub Sponsors Fund open source developers",
+          "url": "https://github.com/open-source/sponsors"
+        },
+        {
+          "label": "Security Lab",
+          "url": "https://securitylab.github.com"
+        },
+        {
+          "label": "Maintainer Community",
+          "url": "https://maintainers.github.com"
+        },
+        {
+          "label": "GitHub Stars",
+          "url": "https://stars.github.com"
+        },
+        {
+          "label": "Archive Program",
+          "url": "https://archiveprogram.github.com"
+        },
+        {
+          "label": "Topics",
+          "url": "https://github.com/topics"
+        },
+        {
+          "label": "Trending",
+          "url": "https://github.com/trending"
+        },
+        {
+          "label": "Collections",
+          "url": "https://github.com/collections"
+        },
+        {
+          "label": "Enterprise platform AI-powered developer platform",
+          "url": "https://github.com/enterprise"
+        },
+        {
+          "label": "GitHub Advanced Security Enterprise-grade security features",
+          "url": "https://github.com/security/advanced-security"
+        },
+        {
+          "label": "Copilot for Business Enterprise-grade AI features",
+          "url": "https://github.com/features/copilot/copilot-business"
+        },
+        {
+          "label": "Premium Support Enterprise-grade 24/7 support",
+          "url": "https://github.com/enterprise/premium-support"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://github.com/pricing"
+        },
+        {
+          "label": "Sign in",
+          "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fpaywallpro%2Fpaywall-gallery"
+        },
+        {
+          "label": "Sign up",
+          "url": "https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=paywallpro%2Fpaywall-gallery"
+        },
+        {
+          "label": "Reload",
+          "url": "https://github.com/paywallpro/paywall-gallery"
+        },
+        {
+          "label": "Reload",
+          "url": "https://github.com/paywallpro/paywall-gallery"
+        },
+        {
+          "label": "Reload",
+          "url": "https://github.com/paywallpro/paywall-gallery"
+        },
+        {
+          "label": "paywallpro",
+          "url": "https://github.com/paywallpro"
+        },
+        {
+          "label": "paywall-gallery",
+          "url": "https://github.com/paywallpro/paywall-gallery"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/paywallpro/paywall-gallery"
+        },
+        {
+          "label": "Issues 4 ( 4 )",
+          "url": "https://github.com/paywallpro/paywall-gallery/issues"
+        },
+        {
+          "label": "Pull requests",
+          "url": "https://github.com/paywallpro/paywall-gallery/pulls"
+        },
+        {
+          "label": "Actions",
+          "url": "https://github.com/paywallpro/paywall-gallery/actions"
+        },
+        {
+          "label": "Projects",
+          "url": "https://github.com/paywallpro/paywall-gallery/projects"
+        },
+        {
+          "label": "Security and quality",
+          "url": "https://github.com/paywallpro/paywall-gallery/security"
+        },
+        {
+          "label": "Insights",
+          "url": "https://github.com/paywallpro/paywall-gallery/pulse"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery"
+        },
+        {
+          "label": "paywall-gallery",
+          "url": "https://github.com/paywallpro/paywall-gallery"
+        },
+        {
+          "label": "Notifications",
+          "url": "https://github.com/login?return_to=%2Fpaywallpro%2Fpaywall-gallery"
+        },
+        {
+          "label": "Fork 123 ( 123 )",
+          "url": "https://github.com/login?return_to=%2Fpaywallpro%2Fpaywall-gallery"
+        },
+        {
+          "label": "Star 811 ( 811 )",
+          "url": "https://github.com/login?return_to=%2Fpaywallpro%2Fpaywall-gallery"
+        },
+        {
+          "label": "www.paywallpro.app",
+          "url": "https://www.paywallpro.app"
+        },
+        {
+          "label": "app-business",
+          "url": "https://github.com/topics/app-business"
+        },
+        {
+          "label": "app-store",
+          "url": "https://github.com/topics/app-store"
+        },
+        {
+          "label": "growth",
+          "url": "https://github.com/topics/growth"
+        },
+        {
+          "label": "ios",
+          "url": "https://github.com/topics/ios"
+        },
+        {
+          "label": "mobile-apps",
+          "url": "https://github.com/topics/mobile-apps"
+        },
+        {
+          "label": "monetization",
+          "url": "https://github.com/topics/monetization"
+        },
+        {
+          "label": "onboarding",
+          "url": "https://github.com/topics/onboarding"
+        },
+        {
+          "label": "paywall",
+          "url": "https://github.com/topics/paywall"
+        },
+        {
+          "label": "pricing",
+          "url": "https://github.com/topics/pricing"
+        },
+        {
+          "label": "product-management",
+          "url": "https://github.com/topics/product-management"
+        },
+        {
+          "label": "revenue",
+          "url": "https://github.com/topics/revenue"
+        },
+        {
+          "label": "saas",
+          "url": "https://github.com/topics/saas"
+        },
+        {
+          "label": "subscription",
+          "url": "https://github.com/topics/subscription"
+        },
+        {
+          "label": "subscription-apps",
+          "url": "https://github.com/topics/subscription-apps"
+        },
+        {
+          "label": "ux-design",
+          "url": "https://github.com/topics/ux-design"
+        },
+        {
+          "label": "Readme",
+          "url": "https://github.com/paywallpro/paywall-gallery#readme-ov-file"
+        },
+        {
+          "label": "License",
+          "url": "https://github.com/paywallpro/paywall-gallery#License-1-ov-file"
+        },
+        {
+          "label": "Contributing",
+          "url": "https://github.com/paywallpro/paywall-gallery#contributing-ov-file"
+        },
+        {
+          "label": "Activity",
+          "url": "https://github.com/paywallpro/paywall-gallery/activity"
+        },
+        {
+          "label": "Custom properties",
+          "url": "https://github.com/paywallpro/paywall-gallery/custom-properties"
+        },
+        {
+          "label": "123 forks",
+          "url": "https://github.com/paywallpro/paywall-gallery/forks"
+        },
+        {
+          "label": "Report repository",
+          "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fpaywallpro%2Fpaywall-gallery&report=paywallpro+%28user%29"
+        },
+        {
+          "label": "Branches",
+          "url": "https://github.com/paywallpro/paywall-gallery/branches"
+        },
+        {
+          "label": "Tags",
+          "url": "https://github.com/paywallpro/paywall-gallery/tags"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery/branches"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery/tags"
+        },
+        {
+          "label": "53 Commits",
+          "url": "https://github.com/paywallpro/paywall-gallery/commits/main/"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery/commits/main/"
+        },
+        {
+          "label": ".github",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/.github"
+        },
+        {
+          "label": ".github",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/.github"
+        },
+        {
+          "label": "apps",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/apps"
+        },
+        {
+          "label": "apps",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/apps"
+        },
+        {
+          "label": "assets",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/assets"
+        },
+        {
+          "label": "assets",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/assets"
+        },
+        {
+          "label": "categories",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/categories"
+        },
+        {
+          "label": "categories",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/categories"
+        },
+        {
+          "label": "data",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/data"
+        },
+        {
+          "label": "data",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/data"
+        },
+        {
+          "label": "docs",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/docs"
+        },
+        {
+          "label": "docs",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/docs"
+        },
+        {
+          "label": "screenshots",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/screenshots"
+        },
+        {
+          "label": "screenshots",
+          "url": "https://github.com/paywallpro/paywall-gallery/tree/main/screenshots"
+        },
+        {
+          "label": ".gitignore",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/.gitignore"
+        },
+        {
+          "label": ".gitignore",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/.gitignore"
+        },
+        {
+          "label": "CONTRIBUTING.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/CONTRIBUTING.md"
+        },
+        {
+          "label": "CONTRIBUTING.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/CONTRIBUTING.md"
+        },
+        {
+          "label": "CONTRIBUTING.zh-CN.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/CONTRIBUTING.zh-CN.md"
+        },
+        {
+          "label": "CONTRIBUTING.zh-CN.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/CONTRIBUTING.zh-CN.md"
+        },
+        {
+          "label": "LICENSE",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/LICENSE"
+        },
+        {
+          "label": "LICENSE",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/LICENSE"
+        },
+        {
+          "label": "README.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/README.md"
+        },
+        {
+          "label": "README.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/README.md"
+        },
+        {
+          "label": "README.zh-CN.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/README.zh-CN.md"
+        },
+        {
+          "label": "README.zh-CN.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/README.zh-CN.md"
+        },
+        {
+          "label": "REQUESTS.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/REQUESTS.md"
+        },
+        {
+          "label": "REQUESTS.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/REQUESTS.md"
+        },
+        {
+          "label": "REQUESTS.zh-CN.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/REQUESTS.zh-CN.md"
+        },
+        {
+          "label": "REQUESTS.zh-CN.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/REQUESTS.zh-CN.md"
+        },
+        {
+          "label": "README",
+          "url": "https://github.com/paywallpro/paywall-gallery#"
+        },
+        {
+          "label": "Contributing",
+          "url": "https://github.com/paywallpro/paywall-gallery#"
+        },
+        {
+          "label": "License",
+          "url": "https://github.com/paywallpro/paywall-gallery#"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#open-paywall-gallery"
+        },
+        {
+          "label": "English",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/README.md"
+        },
+        {
+          "label": "\u7b80\u4f53\u4e2d\u6587",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/README.zh-CN.md"
+        },
+        {
+          "label": "PaywallPro",
+          "url": "https://www.paywallpro.app/?utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery"
+        },
+        {
+          "label": "request an app",
+          "url": "https://github.com/paywallpro/paywall-gallery/issues/new?template=app-request.yml"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/assets/readme-hero.jpg"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#what-is-paywallpro"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#why-this-exists"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#about-this-repository"
+        },
+        {
+          "label": "apps/index.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/index.md"
+        },
+        {
+          "label": "Browse all 1560 apps",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/index.md"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#whats-included"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#whats-kept-on-paywallpro"
+        },
+        {
+          "label": "",
+          "url": "https://www.paywallpro.app/?utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery"
+        },
+        {
+          "label": "https://www.paywallpro.app",
+          "url": "https://www.paywallpro.app"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#data-format"
+        },
+        {
+          "label": "Data Dictionary",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/docs/data-dictionary.md"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#top-20-featured-apps"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/youtube-544007664.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/telegram-messenger-686449807.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/nfl-389781154.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/nytimes-us-and-global-news-284862083.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/mileiq-mileage-tracker-and-log-578830929.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/quizlet-more-than-flashcards-546473125.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/tidal-music-hifi-sound-913943275.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/peloton-fitness-and-workouts-792750948.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/lightroom-ai-photo-editor-878783582.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/tinder-dating-app-date-and-chat-547702041.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/epocrates-drug-info-and-pill-id-281935788.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/mlb-493619333.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/simply-piano-learn-piano-fast-1019442026.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/intuit-quickbooks-for-business-584606479.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/yubo-chat-meet-and-make-friends-1038653883.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/paramount-530168168.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/pure-open-minded-dating-app-690661663.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/suno-ai-songs-music-lyrics-6480136315.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/text-me-phone-call-texting-514485964.md"
+        },
+        {
+          "label": "Open",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/fambase-live-and-group-chat-1580059320.md"
+        },
+        {
+          "label": "apps/index.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/index.md"
+        },
+        {
+          "label": "Browse all 1560 apps",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/index.md"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#browse-by-category"
+        },
+        {
+          "label": "Photo & Video",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/photo-video.md"
+        },
+        {
+          "label": "Social Networking",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/social-networking.md"
+        },
+        {
+          "label": "Sports",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/sports.md"
+        },
+        {
+          "label": "News",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/news.md"
+        },
+        {
+          "label": "Finance",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/finance.md"
+        },
+        {
+          "label": "Education",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/education.md"
+        },
+        {
+          "label": "Music",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/music.md"
+        },
+        {
+          "label": "Health & Fitness",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/health-and-fitness.md"
+        },
+        {
+          "label": "Lifestyle",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/lifestyle.md"
+        },
+        {
+          "label": "Medical",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/medical.md"
+        },
+        {
+          "label": "Business",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/business.md"
+        },
+        {
+          "label": "Entertainment",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/entertainment.md"
+        },
+        {
+          "label": "Utilities",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/utilities.md"
+        },
+        {
+          "label": "Reference",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/reference.md"
+        },
+        {
+          "label": "Food & Drink",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/food-and-drink.md"
+        },
+        {
+          "label": "Travel",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/travel.md"
+        },
+        {
+          "label": "Shopping",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/shopping.md"
+        },
+        {
+          "label": "Productivity",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/productivity.md"
+        },
+        {
+          "label": "Books",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/books.md"
+        },
+        {
+          "label": "Navigation",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/navigation.md"
+        },
+        {
+          "label": "Weather",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/weather.md"
+        },
+        {
+          "label": "Graphics & Design",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/graphics-and-design.md"
+        },
+        {
+          "label": "Games",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/games.md"
+        },
+        {
+          "label": "Magazines & Newspapers",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/categories/magazines-and-newspapers.md"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#browse-by-paywall-pattern"
+        },
+        {
+          "label": "Free Trial Paywalls",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/docs/free-trial-paywalls.md"
+        },
+        {
+          "label": "Monthly vs Annual Pricing",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/docs/monthly-vs-annual-pricing.md"
+        },
+        {
+          "label": "Paywall Pattern Taxonomy",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/docs/paywall-pattern-taxonomy.md"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#coming-soon"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#suggested-use-cases"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#roadmap"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#contributing"
+        },
+        {
+          "label": "CONTRIBUTING.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/CONTRIBUTING.md"
+        },
+        {
+          "label": "REQUESTS.md",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/REQUESTS.md"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#license-and-usage"
+        },
+        {
+          "label": "LICENSE",
+          "url": "https://github.com/paywallpro/paywall-gallery/blob/main/LICENSE"
+        },
+        {
+          "label": "",
+          "url": "https://github.com/paywallpro/paywall-gallery#powered-by-paywallpro"
+        },
+        {
+          "label": "www.paywallpro.app",
+          "url": "https://www.paywallpro.app"
+        },
+        {
+          "label": "app-business",
+          "url": "https://github.com/topics/app-business"
+        },
+        {
+          "label": "app-store",
+          "url": "https://github.com/topics/app-store"
+        },
+        {
+          "label": "growth",
+          "url": "https://github.com/topics/growth"
+        },
+        {
+          "label": "ios",
+          "url": "https://github.com/topics/ios"
+        },
+        {
+          "label": "mobile-apps",
+          "url": "https://github.com/topics/mobile-apps"
+        },
+        {
+          "label": "monetization",
+          "url": "https://github.com/topics/monetization"
+        },
+        {
+          "label": "onboarding",
+          "url": "https://github.com/topics/onboarding"
+        },
+        {
+          "label": "paywall",
+          "url": "https://github.com/topics/paywall"
+        },
+        {
+          "label": "pricing",
+          "url": "https://github.com/topics/pricing"
+        },
+        {
+          "label": "product-management",
+          "url": "https://github.com/topics/product-management"
+        },
+        {
+          "label": "revenue",
+          "url": "https://github.com/topics/revenue"
+        },
+        {
+          "label": "saas",
+          "url": "https://github.com/topics/saas"
+        },
+        {
+          "label": "subscription",
+          "url": "https://github.com/topics/subscription"
+        },
+        {
+          "label": "subscription-apps",
+          "url": "https://github.com/topics/subscription-apps"
+        },
+        {
+          "label": "ux-design",
+          "url": "https://github.com/topics/ux-design"
+        },
+        {
+          "label": "Readme",
+          "url": "https://github.com/paywallpro/paywall-gallery#readme-ov-file"
+        },
+        {
+          "label": "License",
+          "url": "https://github.com/paywallpro/paywall-gallery#License-1-ov-file"
+        },
+        {
+          "label": "Contributing",
+          "url": "https://github.com/paywallpro/paywall-gallery#contributing-ov-file"
+        },
+        {
+          "label": "Activity",
+          "url": "https://github.com/paywallpro/paywall-gallery/activity"
+        },
+        {
+          "label": "Custom properties",
+          "url": "https://github.com/paywallpro/paywall-gallery/custom-properties"
+        },
+        {
+          "label": "123 forks",
+          "url": "https://github.com/paywallpro/paywall-gallery/forks"
+        },
+        {
+          "label": "Report repository",
+          "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fpaywallpro%2Fpaywall-gallery&report=paywallpro+%28user%29"
+        },
+        {
+          "label": "",
+          "url": "https://github.com"
+        },
+        {
+          "label": "Terms",
+          "url": "https://docs.github.com/site-policy/github-terms/github-terms-of-service"
+        },
+        {
+          "label": "Privacy",
+          "url": "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement"
+        },
+        {
+          "label": "Security",
+          "url": "https://github.com/security"
+        },
+        {
+          "label": "Status",
+          "url": "https://www.githubstatus.com/"
+        },
+        {
+          "label": "Community",
+          "url": "https://github.community/"
+        },
+        {
+          "label": "Docs",
+          "url": "https://docs.github.com/"
+        },
+        {
+          "label": "Contact",
+          "url": "https://support.github.com?tags=dotcom-footer"
+        }
+      ],
+      "icons": [
+        "https://github.com/fluidicon.png",
+        "https://github.githubassets.com/assets/pinned-octocat-093da3e6fa40.svg",
+        "https://github.githubassets.com/favicons/favicon.png",
+        "https://github.githubassets.com/favicons/favicon.svg"
+      ],
+      "ogImage": "https://opengraph.githubassets.com/1d0d49fd138738321daa12f7ee75763cbddf720aab653c76163af89e72af990e/paywallpro/paywall-gallery",
+      "checkedAt": "2026-10-21"
+    }
+  ]
+}

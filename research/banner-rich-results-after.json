@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-10-21T20:32:00Z",
+  "schemaOrg": {
+    "url": "https://validator.schema.org/#url=https%3A%2F%2Fagentswipefile.com%2F",
+    "errors": 0,
+    "warnings": 0,
+    "type": "CollectionPage"
+  },
+  "googleRichResults": [
+    {
+      "page": "https://agentswipefile.com/",
+      "report": "https://search.google.com/test/rich-results/result?id=nFBsbrkaloBVQ6vHF9WKAg",
+      "validItems": [
+        "Organization"
+      ]
+    },
+    {
+      "page": "https://agentswipefile.com/libraries/ads/",
+      "report": "https://search.google.com/test/rich-results/result?id=ZKxZp53jwo5GbtIcgindsQ",
+      "validItems": [
+        "Breadcrumbs",
+        "Organization"
+      ]
+    },
+    {
+      "page": "https://agentswipefile.com/resources/mobbin/",
+      "report": "https://search.google.com/test/rich-results/result?id=_lcVoOQYLbfQgYcqPVLlNw",
+      "validItems": [
+        "Articles",
+        "Breadcrumbs",
+        "Organization"
+      ]
+    }
+  ]
+}

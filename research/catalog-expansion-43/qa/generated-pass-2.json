@@ -1,0 +1,19 @@
+{
+  "phase": "generated-pass-2-after-fact-corrections",
+  "checks": {
+    "resourceCount": 109,
+    "incumbentUnchangedExceptTopics": true,
+    "featuredOrder": [
+      "mobbin",
+      "bassline",
+      "refero"
+    ],
+    "totalHtmlFiles": 135,
+    "resourcePages": 109,
+    "newImagesLocalWebP": true,
+    "newIconsLocalWebP": true,
+    "schemaAndLinkIssues": 0,
+    "incumbentWithTopics": 22
+  },
+  "issues": []
+}

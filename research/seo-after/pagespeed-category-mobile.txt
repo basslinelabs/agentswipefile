@@ -1,0 +1,261 @@
+Browser tab: 19, Title: "PageSpeed Insights", URL: "https://pagespeed.web.dev/analysis/https-agentswipefile-com-libraries-ads/myvwcwe0h9?form_factor=mobile".
+0 AXWebArea PageSpeed Insights, URL: pagespeed.web.dev/analysis/https-agentswipefile-com-libraries-ads/myvwcwe0h9?form_factor=mobile
+	1 container yDmH0d
+		2 container kO001e
+			3 link Description: PageSpeed Insights logo PageSpeed Insights, Value: pagespeed.web.dev/
+			4 button Copy Link
+				5 image
+				6 text Copy Link
+			7 container
+				8 link Description: Docs, Value: developers.google.com/speed/docs/insights/v5/about
+		9 container
+			10 container
+				11 text This site uses cookies from Google to deliver its services and to analyze traffic.
+				12 container
+					13 link Description: Learn More., Value: policies.google.com/technologies/cookies
+				14 button Ok, Got it.
+					15 text Ok, Got it.
+				42 text Report from  Oct 21, 2026, 2:19:05 PM
+				43 text field (settable) Value: https://agentswipefile.com/libraries/ads/, ID: c2
+				44 button Analyze
+					45 text Analyze
+				46 tab group
+					47 tab (selected, settable, boolean) Mobile, Value: 1, ID: mobile_tab
+					48 tab (selectable, settable, boolean) Desktop, Value: 0, ID: desktop_tab
+				49 container Mobile
+					50 text Discover what your real users are experiencing
+					51 button button
+					52 text No Data
+					53 text Diagnose performance issues
+					54 container
+						55 container
+							56 link Description: 99 Performance, Value: pagespeed.web.dev/#performance
+							57 link Description: 100 Accessibility, Value: pagespeed.web.dev/#accessibility
+							58 link Description: 100 Best Practices, Value: pagespeed.web.dev/#best-practices
+							59 link Description: 100 SEO, Value: pagespeed.web.dev/#seo
+							60 link Description: 3/3 Agentic Browsing, Value: pagespeed.web.dev/#agentic-browsing
+						61 container performance
+							62 image
+								63 text 99
+								64 text FCP
+								65 text +10
+								66 text LCP
+								67 text +24
+								68 text TBT
+								69 text +30
+								70 text CLS
+								71 text +25
+								72 text SI
+								73 text +10
+								74 text Performance
+							75 container
+								76 text Values are estimated and may vary. The 
+								77 link Description: performance score is calculated, Value: developer.chrome.com/docs/lighthouse/performance/performance-scoring/?utm_source=lighthouse&utm_medium=lr
+								78 text  directly from these metrics.
+								79 link Description: See calculator., Value: googlechrome.github.io/lighthouse/scorecalc/#FCP=1380&LCP=1980&TBT=0&CLS=0.03&SI=1380&TTI=1980&device=mobile&version=13.5.0
+							80 text 0–49 50–89 90–100
+							81 image Final Screenshot
+							82 container
+								83 checkbox (settable, integer) Description: Toggle the display of metric descriptions, Value: 0, ID: lh-metrics-toggle0
+								84 text METRICS Expand view
+								85 container first-contentful-paint
+									86 text First Contentful Paint
+									87 text 1.4 s
+								88 container largest-contentful-paint
+									89 text Largest Contentful Paint
+									90 text 2.0 s
+								91 container total-blocking-time
+									92 text Total Blocking Time
+									93 text 0 ms
+								94 container cumulative-layout-shift
+									95 text Cumulative Layout Shift
+									96 text 0.033
+								97 container speed-index
+									98 text Speed Index
+									99 text 1.4 s
+								100 content list
+									101 text Captured at Oct 21, 2026, 2:19 PM PDT
+									102 text Emulated Moto G Power with Lighthouse 13.5.0
+									103 text Single page session
+									104 text Initial page load
+									105 text Slow 4G throttling
+									106 text Using HeadlessChromium 153.0.8010.36 with lr
+								107 button View Treemap
+							108 container screenshot-thumbnails
+								109 image Screenshot
+								110 image Screenshot
+								111 image Screenshot
+								112 image Screenshot
+								113 image Screenshot
+								114 image Screenshot
+								115 image Screenshot
+								116 image Screenshot
+							117 text Show audits relevant to:
+							118 radio button (settable, integer) Description: All, Value: 1, ID: metric-All-6
+							119 radio button (settable, integer) Description: FCP, Value: 0, ID: metric-FCP-6
+							120 container First Contentful Paint
+								121 text FCP
+							122 radio button (settable, integer) Description: LCP, Value: 0, ID: metric-LCP-6
+							123 container Largest Contentful Paint
+								124 text LCP
+							125 radio button (settable, integer) Description: CLS, Value: 0, ID: metric-CLS-6
+							126 container Cumulative Layout Shift
+								127 text CLS
+							128 container
+								129 text INSIGHTS
+								130 button (collapsed) Network dependency tree, Secondary Actions: Expand
+									131 text Network dependency tree
+								132 button (collapsed) Use efficient cache lifetimes —Est savings of 56 KiB, Secondary Actions: Expand
+									133 text Use efficient cache lifetimes
+									134 text —
+									135 text Est savings of 56 KiB
+								136 button (collapsed) Layout shift culprits, Secondary Actions: Expand
+									137 text Layout shift culprits
+								138 button (collapsed) LCP breakdown, Secondary Actions: Expand
+									139 text LCP breakdown
+								140 text These insights are also available in the Chrome DevTools Performance Panel - 
+								141 link Description: record a trace, Value: developer.chrome.com/docs/devtools/performance/reference?utm_source=lighthouse&utm_medium=lr
+								142 text  to view more detailed information.
+							143 button (collapsed) PASSED AUDITS (23) Show, Secondary Actions: Expand
+								144 container
+									145 text PASSED AUDITS (23)
+								146 text Show
+						147 container accessibility
+							148 heading 100 Accessibility, Value: 2
+								149 container
+									150 image
+									151 text 100 Accessibility
+							152 container
+								153 text These checks highlight opportunities to 
+								154 link Description: improve the accessibility of your web app, Value: developer.chrome.com/docs/lighthouse/accessibility/?utm_source=lighthouse&utm_medium=lr
+								155 text . Automatic detection can only detect a subset of issues and does not guarantee the accessibility of your web app, so 
+								156 link Description: manual testing, Value: web.dev/articles/how-to-review?utm_source=lighthouse&utm_medium=lr
+								157 text  is also encouraged.
+							158 container
+								159 button (expanded) ADDITIONAL ITEMS TO MANUALLY CHECK (10) Hide, Secondary Actions: Collapse
+									160 container
+										161 text ADDITIONAL ITEMS TO MANUALLY CHECK (10)
+									162 text Hide
+								163 button (collapsed) Interactive controls are keyboard focusable, Secondary Actions: Expand
+									164 text Interactive controls are keyboard focusable
+								165 button (collapsed) Interactive elements indicate their purpose and state, Secondary Actions: Expand
+									166 text Interactive elements indicate their purpose and state
+								167 button (collapsed) The page has a logical tab order, Secondary Actions: Expand
+									168 text The page has a logical tab order
+								169 button (collapsed) Visual order on the page follows DOM order, Secondary Actions: Expand
+									170 text Visual order on the page follows DOM order
+								171 button (collapsed) User focus is not accidentally trapped in a region, Secondary Actions: Expand
+									172 text User focus is not accidentally trapped in a region
+								173 button (collapsed) The user's focus is directed to new content added to the page, Secondary Actions: Expand
+									174 text The user's focus is directed to new content added to the page
+								175 button (collapsed) HTML5 landmark elements are used to improve navigation, Secondary Actions: Expand
+									176 text HTML5 landmark elements are used to improve navigation
+								177 button (collapsed) Offscreen content is hidden from assistive technology, Secondary Actions: Expand
+									178 text Offscreen content is hidden from assistive technology
+								179 button (collapsed) Custom controls have associated labels, Secondary Actions: Expand
+									180 text Custom controls have associated labels
+								181 button (collapsed) Custom controls have ARIA roles, Secondary Actions: Expand
+									182 text Custom controls have ARIA roles
+								183 text These items address areas which an automated testing tool cannot cover. Learn more in our guide on 
+								184 link Description: conducting an accessibility review, Value: web.dev/articles/how-to-review?utm_source=lighthouse&utm_medium=lr
+								185 text .
+							186 button (collapsed) PASSED AUDITS (28) Show, Secondary Actions: Expand
+								187 container
+									188 text PASSED AUDITS (28)
+								189 text Show
+							190 button (collapsed) NOT APPLICABLE (35) Show, Secondary Actions: Expand
+								191 container
+									192 text NOT APPLICABLE (35)
+								193 text Show
+						194 container best-practices
+							195 heading 100 Best Practices, Value: 2
+								196 container
+									197 image
+									198 text 100 Best Practices
+							199 container
+								200 text TRUST AND SAFETY
+								201 button (collapsed) Ensure CSP is effective against XSS attacks, Secondary Actions: Expand
+									202 text Ensure CSP is effective against XSS attacks
+								203 button (collapsed) Use a strong HSTS policy, Secondary Actions: Expand
+									204 text Use a strong HSTS policy
+								205 button (collapsed) Ensure proper origin isolation with COOP, Secondary Actions: Expand
+									206 text Ensure proper origin isolation with COOP
+								207 button (collapsed) Mitigate DOM-based XSS with Trusted Types, Secondary Actions: Expand
+									208 text Mitigate DOM-based XSS with Trusted Types
+							209 container
+								210 text BROWSER COMPATIBILITY
+								211 button (collapsed) Baseline Features, Secondary Actions: Expand
+									212 text Baseline Features
+							213 button (collapsed) PASSED AUDITS (13) Show, Secondary Actions: Expand
+								214 container
+									215 text PASSED AUDITS (13)
+								216 text Show
+							217 button (collapsed) NOT APPLICABLE (3) Show, Secondary Actions: Expand
+								218 container
+									219 text NOT APPLICABLE (3)
+								220 text Show
+						221 container seo
+							222 heading 100 SEO, Value: 2
+								223 container
+									224 image
+									225 text 100 SEO
+							226 container
+								227 text These checks ensure that your page is following basic search engine optimization advice. There are many additional factors Lighthouse does not score here that may affect your search ranking, including performance on 
+								228 link Description: Core Web Vitals, Value: web.dev/explore/vitals?utm_source=lighthouse&utm_medium=lr
+								229 text . 
+								230 link Description: Learn more about Google Search Essentials, Value: support.google.com/webmasters/answer/35769
+								231 text .
+							232 container
+								233 button (expanded) ADDITIONAL ITEMS TO MANUALLY CHECK (1) Hide, Secondary Actions: Collapse
+									234 container
+										235 text ADDITIONAL ITEMS TO MANUALLY CHECK (1)
+									236 text Hide
+								237 button (collapsed) Structured data is valid, Secondary Actions: Expand
+									238 text Structured data is valid
+								239 text Run these additional validators on your site to check additional SEO best practices.
+							240 button (collapsed) PASSED AUDITS (10) Show, Secondary Actions: Expand
+								241 container
+									242 text PASSED AUDITS (10)
+								243 text Show
+						244 container agentic-browsing
+							245 heading 3/3 Agentic Browsing, Value: 2
+								246 container
+									247 text 3/3 Agentic Browsing
+							248 container
+								249 text These checks ensure high-quality, 
+								250 link Description: browsable websites for AI agents, Value: goo.gle/lighthouse-agentic-web
+								251 text  and validate the correctness of WebMCP integrations. This category is still under development and subject to change.
+							252 button (collapsed) PASSED AUDITS (3) Show, Secondary Actions: Expand
+								253 container
+									254 text PASSED AUDITS (3)
+								255 text Show
+							256 button (collapsed) NOT APPLICABLE (4) Show, Secondary Actions: Expand
+								257 container
+									258 text NOT APPLICABLE (4)
+								259 text Show
+		18 container ZCHFDb
+			19 text More on PageSpeed Insights
+			20 link Description: What's new, Value: developers.google.com/speed/docs/insights/release_notes
+			21 link Description: Documentation, Value: developers.google.com/speed/docs/insights/v5/about
+			22 link Description: Learn about Web Performance, Value: developers.google.com/speed
+			23 link Description: Ask questions on Stack Overflow, Value: stackoverflow.com/questions/tagged/pagespeed-insights
+			24 link Description: Mailing list, Value: groups.google.com/g/pagespeed-insights-discuss
+			25 text Related Content
+			26 link Description: Updates, Value: developer.chrome.com/blog
+			27 link Description: Web Fundamentals, Value: developers.google.com/focus/web-development
+			28 link Description: Case Studies, Value: web.dev/case-studies
+			29 link Description: Podcasts, Value: web.dev/shows
+			30 text Connect
+			31 link Description: Twitter, Value: twitter.com/ChromiumDev
+			32 link Description: Youtube, Value: youtube.com/user/ChromeDevelopers
+			33 link Description: Google Developers Logo, Value: developers.google.com/
+			34 link Description: Chrome, Value: developer.chrome.com/
+			35 link Description: Firebase, Value: firebase.google.com/
+			36 link Description: All products, Value: developers.google.com/products/
+			37 link Description: Terms and Privacy Policy, Value: policies.google.com/
+			38 container
+				39 text For details, see the 
+				40 link Description: Google Developers Site Policies, Value: developers.google.com/terms/site-policies
+				41 text .
+
+The focused UI element is 0 AXWebArea PageSpeed Insights, URL: pagespeed.web.dev/analysis/https-agentswipefile-com-libraries-ads/myvwcwe0h9?form_factor=mobile

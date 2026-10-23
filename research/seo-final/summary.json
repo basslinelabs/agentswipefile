@@ -1,0 +1,305 @@
+{
+  "checkedAt": "2026-10-21T21:26:20.670766+00:00",
+  "base": "https://agentswipefile.com",
+  "sitemapStatus": 200,
+  "indexableURLs": 90,
+  "categoryPages": 10,
+  "resourcePages": 66,
+  "http200": 90,
+  "findings": {},
+  "duplicateMetadata": {
+    "title": [],
+    "description": []
+  },
+  "orphanPages": [],
+  "maxClickDepth": 2,
+  "titlesOver65": [],
+  "descriptionsOver170": [],
+  "descriptionUnder70": [
+    "https://agentswipefile.com/resources/refero/"
+  ],
+  "variantChecks": [
+    {
+      "url": "http://agentswipefile.com/",
+      "status": 200,
+      "finalUrl": "https://agentswipefile.com/",
+      "redirects": [
+        {
+          "from": "http://agentswipefile.com/",
+          "status": 301,
+          "to": "https://agentswipefile.com/"
+        }
+      ],
+      "seconds": 0.356,
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Age": "0",
+        "Cache-Control": "public,max-age=0,must-revalidate",
+        "Cache-Status": "\"Netlify Edge\"; fwd=stale; fwd-status=200; stored",
+        "Content-Length": "606865",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Date": "Wed, 21 Oct 2026 21:26:16 GMT",
+        "Etag": "\"e97e92bfc9480d261ed1bea093ef865f-ssl\"",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Server": "Netlify",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Nf-Request-Id": "01M5G5Q4ZJW7C63QYMCT9M425K",
+        "Connection": "close"
+      },
+      "canonical": "https://agentswipefile.com/"
+    },
+    {
+      "url": "https://www.agentswipefile.com/",
+      "status": 200,
+      "finalUrl": "https://agentswipefile.com/",
+      "redirects": [
+        {
+          "from": "https://www.agentswipefile.com/",
+          "status": 301,
+          "to": "https://agentswipefile.com/"
+        }
+      ],
+      "seconds": 0.322,
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Age": "0",
+        "Cache-Control": "public,max-age=0,must-revalidate",
+        "Cache-Status": "\"Netlify Edge\"; fwd=stale; fwd-status=200; stored",
+        "Content-Length": "606865",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Date": "Wed, 21 Oct 2026 21:26:17 GMT",
+        "Etag": "\"e97e92bfc9480d261ed1bea093ef865f-ssl\"",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Server": "Netlify",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Nf-Request-Id": "01M5G5Q5F6226WKWKWFQP6V7MA",
+        "Connection": "close"
+      },
+      "canonical": "https://agentswipefile.com/"
+    },
+    {
+      "url": "http://www.agentswipefile.com/",
+      "status": 200,
+      "finalUrl": "https://agentswipefile.com/",
+      "redirects": [
+        {
+          "from": "http://www.agentswipefile.com/",
+          "status": 301,
+          "to": "https://www.agentswipefile.com/"
+        },
+        {
+          "from": "https://www.agentswipefile.com/",
+          "status": 301,
+          "to": "https://agentswipefile.com/"
+        }
+      ],
+      "seconds": 0.586,
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Age": "0",
+        "Cache-Control": "public,max-age=0,must-revalidate",
+        "Cache-Status": "\"Netlify Edge\"; fwd=stale; fwd-status=200; stored",
+        "Content-Length": "606865",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Date": "Wed, 21 Oct 2026 21:26:17 GMT",
+        "Etag": "\"e97e92bfc9480d261ed1bea093ef865f-ssl\"",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Server": "Netlify",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Nf-Request-Id": "01M5G5Q5YB7D63GGDQRDGF5ZJN",
+        "Connection": "close"
+      },
+      "canonical": "https://agentswipefile.com/"
+    },
+    {
+      "url": "https://agentswipefile.netlify.app/",
+      "status": 200,
+      "finalUrl": "https://agentswipefile.com/",
+      "redirects": [
+        {
+          "from": "https://agentswipefile.netlify.app/",
+          "status": 301,
+          "to": "https://agentswipefile.com/"
+        }
+      ],
+      "seconds": 0.514,
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Age": "0",
+        "Cache-Control": "public,max-age=0,must-revalidate",
+        "Cache-Status": "\"Netlify Edge\"; fwd=stale; fwd-status=200; stored",
+        "Content-Length": "606865",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Date": "Wed, 21 Oct 2026 21:26:18 GMT",
+        "Etag": "\"e97e92bfc9480d261ed1bea093ef865f-ssl\"",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Server": "Netlify",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Nf-Request-Id": "01M5G5Q6HXF7W57FG8CKFZBNF3",
+        "Connection": "close"
+      },
+      "canonical": "https://agentswipefile.com/"
+    },
+    {
+      "url": "https://agentswipefile.com/libraries/ads",
+      "status": 200,
+      "finalUrl": "https://agentswipefile.com/libraries/ads/",
+      "redirects": [
+        {
+          "from": "https://agentswipefile.com/libraries/ads",
+          "status": 301,
+          "to": "https://agentswipefile.com/libraries/ads/"
+        }
+      ],
+      "seconds": 0.717,
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Age": "0",
+        "Cache-Control": "public,max-age=0,must-revalidate",
+        "Cache-Status": "\"Netlify Edge\"; fwd=stale; fwd-status=200; stored",
+        "Content-Length": "207343",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Date": "Wed, 21 Oct 2026 21:26:19 GMT",
+        "Etag": "\"abb49cb3379acffac36c4f52630de94a-ssl\"",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Server": "Netlify",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Nf-Request-Id": "01M5G5Q7B7VCYAZWT64QBN1M5T",
+        "Connection": "close"
+      },
+      "canonical": "https://agentswipefile.com/libraries/ads/"
+    },
+    {
+      "url": "https://agentswipefile.com/libraries/ads/index.html",
+      "status": 200,
+      "finalUrl": "https://agentswipefile.com/libraries/ads/",
+      "redirects": [
+        {
+          "from": "https://agentswipefile.com/libraries/ads/index.html",
+          "status": 301,
+          "to": "https://agentswipefile.com/libraries/ads/"
+        }
+      ],
+      "seconds": 0.244,
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Age": "0",
+        "Cache-Control": "public,max-age=0,must-revalidate",
+        "Cache-Status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "Content-Length": "207343",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Date": "Wed, 21 Oct 2026 21:26:19 GMT",
+        "Etag": "\"abb49cb3379acffac36c4f52630de94a-ssl\"",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Server": "Netlify",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Nf-Request-Id": "01M5G5Q7R7MAJQDXTYVJZ47WNS",
+        "Connection": "close"
+      },
+      "canonical": "https://agentswipefile.com/libraries/ads/"
+    },
+    {
+      "url": "https://agentswipefile.com/this-page-does-not-exist-seo-audit/",
+      "status": 404,
+      "finalUrl": "https://agentswipefile.com/this-page-does-not-exist-seo-audit/",
+      "redirects": [],
+      "seconds": 0.212,
+      "headers": {
+        "Age": "0",
+        "Cache-Control": "public,max-age=0,must-revalidate",
+        "Cache-Status": "\"Netlify Edge\"; fwd=miss; fwd-status=404; stored",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Wed, 21 Oct 2026 21:26:19 GMT",
+        "Etag": "1792567132-ssl",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Server": "Netlify",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Nf-Request-Id": "01M5G5Q7XW8A1EMCNMAJ4GVGYW",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "canonical": "https://agentswipefile.com/404.html"
+    },
+    {
+      "url": "https://agentswipefile.com/?q=email",
+      "status": 200,
+      "finalUrl": "https://agentswipefile.com/?q=email",
+      "redirects": [],
+      "seconds": 0.289,
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Age": "0",
+        "Cache-Control": "public,max-age=0,must-revalidate",
+        "Cache-Status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "Content-Length": "606865",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Date": "Wed, 21 Oct 2026 21:26:20 GMT",
+        "Etag": "\"e97e92bfc9480d261ed1bea093ef865f-ssl\"",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Server": "Netlify",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Vary": "Accept-Encoding",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Nf-Request-Id": "01M5G5Q855NSFRYVZSS4Y6H8KB",
+        "Connection": "close"
+      },
+      "canonical": "https://agentswipefile.com/"
+    },
+    {
+      "url": "https://agentswipefile.com/robots.txt",
+      "status": 200,
+      "finalUrl": "https://agentswipefile.com/robots.txt",
+      "redirects": [],
+      "seconds": 0.125,
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Age": "0",
+        "Cache-Control": "public,max-age=0,must-revalidate",
+        "Cache-Status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "Content-Length": "74",
+        "Content-Type": "text/plain; charset=UTF-8",
+        "Date": "Wed, 21 Oct 2026 21:26:20 GMT",
+        "Etag": "\"5b27e7f48ad1e33e22f4a1de5a8ad5a1-ssl\"",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Server": "Netlify",
+        "Strict-Transport-Security": "max-age=31536000",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Nf-Request-Id": "01M5G5Q8HSGADXVJ8R8QHD5RMT",
+        "Connection": "close"
+      },
+      "canonical": null
+    }
+  ]
+}

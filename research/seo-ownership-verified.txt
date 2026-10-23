@@ -1,0 +1,21 @@
+Browser tab: 14, Title: "Oops, you don't have access to this property", URL: "https://search.google.com/search-console/not-verified?original_url=/search-console?resource_id%3Dhttps://agentswipefile.com/&original_resource_id=https://agentswipefile.com/".
+0 AXWebArea Oops, you don't have access to this property, URL: search.google.com/search-console/not-verified?original_url=/search-console?resource_id%3Dhttps://agentswipefile.com/&original_resource_id=https://agentswipefile.com/
+	1 container yDmH0d
+		24 container
+			25 text Oops, you don't have access to this property Signed in as:  ramon@usebassline.com Property:  https://agentswipefile.com/ Sign in with an account that can access this property, or request access from a property owner. Otherwise
+			26 button VERIFY YOUR OWNERSHIP
+				27 text VERIFY YOUR OWNERSHIP
+		28 container Ownership verified
+			29 heading Ownership verified Ownership verified, Value: 1
+				30 text Ownership verified Ownership verified
+			31 container
+				32 text Verification method:
+				33 text HTML tag
+			34 container
+				35 text To stay verified, don't remove the meta tag from your site's home page. To avoid losing verification, you may want to add multiple verification methods from the  Settings > Ownership verification .
+			36 button DONE
+				37 text DONE
+			38 button GO TO PROPERTY
+				39 text GO TO PROPERTY
+
+The focused UI element is 38 button GO TO PROPERTY

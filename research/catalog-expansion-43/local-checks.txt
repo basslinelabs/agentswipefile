@@ -1,0 +1,42 @@
+
+> agent-swipe-file@1.0.0 check
+> python3 scripts/check_site.py && python3 scripts/check_schema.py && python3 scripts/test_skill_matching.py && python3 scripts/test_pricing.py && node scripts/test_ui_actions.mjs
+
+{
+  "htmlPages": 135,
+  "resources": 109,
+  "markdownPages": 109,
+  "forms": 3,
+  "internalLinks": "passed",
+  "schema": "valid JSON-LD",
+  "outboundAttribution": "passed",
+  "privateDataBoundary": "passed"
+}
+{
+  "pages": 135,
+  "collections": 11,
+  "guides": 3,
+  "resources": 109,
+  "code": 1,
+  "indexablePages": 133,
+  "graphReferences": "resolved",
+  "catalogFidelity": "109 complete records preserved",
+  "sitemap": "matches all canonical indexable pages",
+  "richResults": "requires independent Google evaluation"
+}
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.004s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+Clipboard success, repeated clicks, permission fallback and retry passed.
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.405s
+
+OK

@@ -1,0 +1,60 @@
+help_outline
+Help
+manage_accounts
+User settings
+	
+notifications
+Messages
+1
+
+home
+Overview
+lightbulb_2
+Insights
+trending_up
+Performance
+search
+URL inspection
+Indexing
+keyboard_arrow_up
+file_copy
+Pages
+account_tree
+Sitemaps
+visibility_off
+Removals
+Experience
+keyboard_arrow_up
+speed
+Core Web Vitals
+Security & Manual Actions
+keyboard_arrow_down
+link_2
+Links
+trophy
+Achievements
+settings
+Settings
+feedback
+Submit feedback
+info
+About Search Console
+PrivacyTerms
+https://agentswipefile.com/
+URL Inspection
+TEST LIVE URL
+check_circle
+URL is on Google
+It can appear in Google Search results (if not subject to a manual action or removal request) with all relevant enhancements. Learn more
+VIEW CRAWLED PAGE
+Page changed?
+REQUEST INDEXING
+check_circle
+Page indexing
+Page is indexed
+
+Enhancements & Experience
+check_circle
+HTTPS
+Page is served over HTTPS
+

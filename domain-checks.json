@@ -1,0 +1,58 @@
+[
+  {
+    "domain": "contentforagents.com",
+    "rdap_url": "https://rdap.verisign.com/com/v1/domain/contentforagents.com",
+    "checked_at": "2026-10-21T06:29:49.207081+00:00",
+    "status": "REGISTERED",
+    "http": 200
+  },
+  {
+    "domain": "contentrefs.com",
+    "rdap_url": "https://rdap.verisign.com/com/v1/domain/contentrefs.com",
+    "checked_at": "2026-10-21T06:29:49.207283+00:00",
+    "status": "NO_REGISTRY_RECORD",
+    "http": 404
+  },
+  {
+    "domain": "agentcontentlibrary.com",
+    "rdap_url": "https://rdap.verisign.com/com/v1/domain/agentcontentlibrary.com",
+    "checked_at": "2026-10-21T06:29:49.207355+00:00",
+    "status": "NO_REGISTRY_RECORD",
+    "http": 404
+  },
+  {
+    "domain": "contentcontexts.com",
+    "rdap_url": "https://rdap.verisign.com/com/v1/domain/contentcontexts.com",
+    "checked_at": "2026-10-21T06:29:49.207397+00:00",
+    "status": "NO_REGISTRY_RECORD",
+    "http": 404
+  },
+  {
+    "domain": "creativecontextlibrary.com",
+    "rdap_url": "https://rdap.verisign.com/com/v1/domain/creativecontextlibrary.com",
+    "checked_at": "2026-10-21T06:29:49.407916+00:00",
+    "status": "NO_REGISTRY_RECORD",
+    "http": 404
+  },
+  {
+    "domain": "contentswipekit.com",
+    "rdap_url": "https://rdap.verisign.com/com/v1/domain/contentswipekit.com",
+    "checked_at": "2026-10-21T06:29:49.408017+00:00",
+    "status": "NO_REGISTRY_RECORD",
+    "http": 404
+  },
+  {
+    "domain": "agentcontentshelf.com",
+    "rdap_url": "https://rdap.verisign.com/com/v1/domain/agentcontentshelf.com",
+    "checked_at": "2026-10-21T06:29:49.408094+00:00",
+    "status": "NO_REGISTRY_RECORD",
+    "http": 404
+  },
+  {
+    "domain": "contentreferencehub.com",
+    "rdap_url": "https://rdap.verisign.com/com/v1/domain/contentreferencehub.com",
+    "checked_at": "2026-10-21T06:29:49.408198+00:00",
+    "status": "NO_REGISTRY_RECORD",
+    "http": 404
+  }
+]

@@ -1,0 +1,256 @@
+[
+  {
+    "category": {
+      "label": "Agent context\n10",
+      "rect": {
+        "bottom": 117.296875,
+        "height": 44,
+        "left": 1017.234375,
+        "right": 1167.0625,
+        "top": 73.296875,
+        "width": 149.828125,
+        "x": 1017.234375,
+        "y": 73.296875
+      }
+    },
+    "forms": [],
+    "h1": "Creative context for AI agents",
+    "overflow": false,
+    "primaryActions": [
+      {
+        "href": null,
+        "text": " Copy agent brief",
+        "top": 0
+      },
+      {
+        "href": "https://usebassline.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=bassline",
+        "text": "Join the waitlist ",
+        "top": 0
+      },
+      {
+        "href": null,
+        "text": "Clear filters",
+        "top": 0
+      }
+    ],
+    "url": "https://agentswipefile.com/libraries/context/",
+    "viewport": {
+      "h": 844,
+      "w": 390
+    }
+  },
+  {
+    "category": null,
+    "forms": [],
+    "h1": "Mobbin",
+    "overflow": false,
+    "primaryActions": [
+      {
+        "href": "https://mobbin.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=mobbin",
+        "text": "Visit resource",
+        "top": 497.09375
+      },
+      {
+        "href": null,
+        "text": "Save resource",
+        "top": 497.09375
+      },
+      {
+        "href": null,
+        "text": "Copy research brief",
+        "top": 3688.609375
+      }
+    ],
+    "url": "https://agentswipefile.com/resources/mobbin/",
+    "viewport": {
+      "h": 844,
+      "w": 390
+    }
+  },
+  {
+    "category": null,
+    "forms": [],
+    "h1": "A little more context. A much better start.",
+    "overflow": false,
+    "primaryActions": [
+      {
+        "href": "/skill/",
+        "text": "Get the free skill",
+        "top": 672.640625
+      },
+      {
+        "href": "/briefs/creative-research.md",
+        "text": "Creative research brief",
+        "top": 2667.734375
+      },
+      {
+        "href": "/briefs/brand-context.md",
+        "text": "Brand context template",
+        "top": 2723.734375
+      }
+    ],
+    "url": "https://agentswipefile.com/for-agents/",
+    "viewport": {
+      "h": 844,
+      "w": 390
+    }
+  },
+  {
+    "category": null,
+    "forms": [],
+    "h1": "Good references.\nOne simple ask.",
+    "overflow": false,
+    "primaryActions": [
+      {
+        "href": "https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&utm_medium=referral&utm_campaign=skill",
+        "text": "Get it on GitHub",
+        "top": 466.34375
+      },
+      {
+        "href": "/downloads/agentswipefile-skill.zip",
+        "text": "Download the skill",
+        "top": 466.34375
+      },
+      {
+        "href": null,
+        "text": "Copy example",
+        "top": 868.25
+      },
+      {
+        "href": "/catalog.json",
+        "text": "Read the catalog",
+        "top": 2100.34375
+      },
+      {
+        "href": "/for-agents/",
+        "text": "Explore the toolkit",
+        "top": 2100.34375
+      }
+    ],
+    "url": "https://agentswipefile.com/skill/",
+    "viewport": {
+      "h": 844,
+      "w": 390
+    }
+  },
+  {
+    "category": null,
+    "forms": [],
+    "h1": "Where to find your next ad reference.",
+    "overflow": false,
+    "primaryActions": [],
+    "url": "https://agentswipefile.com/guides/choose-ad-inspiration/",
+    "viewport": {
+      "h": 844,
+      "w": 390
+    }
+  },
+  {
+    "category": null,
+    "forms": [
+      {
+        "action": "/thanks/",
+        "fields": [
+          {
+            "name": "website-company",
+            "required": false,
+            "type": "text"
+          },
+          {
+            "name": "name",
+            "required": true,
+            "type": "text"
+          },
+          {
+            "name": "email",
+            "required": true,
+            "type": "email"
+          },
+          {
+            "name": "resource-url",
+            "required": true,
+            "type": "url"
+          },
+          {
+            "name": "message",
+            "required": true,
+            "type": "textarea"
+          },
+          {
+            "name": "contact-consent",
+            "required": true,
+            "type": "checkbox"
+          }
+        ]
+      }
+    ],
+    "h1": "A good place to be discovered.",
+    "overflow": false,
+    "primaryActions": [
+      {
+        "href": null,
+        "text": "Send your request",
+        "top": 1137.15625
+      }
+    ],
+    "url": "https://agentswipefile.com/sponsor/",
+    "viewport": {
+      "h": 844,
+      "w": 390
+    }
+  },
+  {
+    "category": null,
+    "forms": [
+      {
+        "action": "/thanks/",
+        "fields": [
+          {
+            "name": "website-company",
+            "required": false,
+            "type": "text"
+          },
+          {
+            "name": "name",
+            "required": true,
+            "type": "text"
+          },
+          {
+            "name": "email",
+            "required": true,
+            "type": "email"
+          },
+          {
+            "name": "resource-url",
+            "required": true,
+            "type": "url"
+          },
+          {
+            "name": "message",
+            "required": true,
+            "type": "textarea"
+          },
+          {
+            "name": "contact-consent",
+            "required": true,
+            "type": "checkbox"
+          }
+        ]
+      }
+    ],
+    "h1": "Keep the collection useful.",
+    "overflow": false,
+    "primaryActions": [
+      {
+        "href": null,
+        "text": "Send your request",
+        "top": 1137.15625
+      }
+    ],
+    "url": "https://agentswipefile.com/removal/",
+    "viewport": {
+      "h": 844,
+      "w": 390
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "data/resources.json": "7b2a212e9f76bfe528ac17f4a7156d86b043e29f1695b9ec95250bfabc1e9130",
+  "data/workflow-review.json": "c8927a3d281339fc91e058ffcc3e5da4266969bcb49e6f0282f12d0255e1f112",
+  "scripts/build.py": "1ea50befa6d69caf34f197ee85a31ad41cfb12029257b6992a18cd42a6a34552",
+  "assets/site.css": "1d662e1738cd075cff611dc844a53c89ee3eb4a7e51fe74010ea0633309a128e",
+  "public-skill/README.md": "53542a88875f43cfcb775642452c3e31f8c0c967296d37e845ad6c938b74cfa2",
+  "public-skill/skills/agentswipefile/SKILL.md": "aca347de1453b0d1781eb32f7fa60e1e21113290cd19def1049bf92746f63176",
+  "static/downloads/agentswipefile-skill.zip": "1abddacaf4e8d86155860ff9d417a55933eb3ba75cc5e213b37cdedee4f3d427"
+}

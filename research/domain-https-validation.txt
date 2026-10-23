@@ -1,0 +1,2 @@
+422
+{"error":"certificate parameter is required when updating an existing certificate"}

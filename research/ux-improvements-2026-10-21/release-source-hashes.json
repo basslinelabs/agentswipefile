@@ -1,0 +1,9 @@
+{
+  "scripts/build.py": "1ea50befa6d69caf34f197ee85a31ad41cfb12029257b6992a18cd42a6a34552",
+  "assets/site.js": "ead7e0f69501b56d6b10603186471e29aa43f69ca9eb2a059211c47247be09b9",
+  "assets/site.css": "1d662e1738cd075cff611dc844a53c89ee3eb4a7e51fe74010ea0633309a128e",
+  "static/site-analytics.js": "0c750fcac222f24a037829a76cbd1c956e6e23fe1738381da83ae45c0cc6914d",
+  "package.json": "f656f5b68a4326bdc6b42b905356d7bc5e03a8c5b08139a7401898306dcf0611",
+  "data/resources.json": "7b2a212e9f76bfe528ac17f4a7156d86b043e29f1695b9ec95250bfabc1e9130",
+  "static/downloads/agentswipefile-skill.zip": "1abddacaf4e8d86155860ff9d417a55933eb3ba75cc5e213b37cdedee4f3d427"
+}

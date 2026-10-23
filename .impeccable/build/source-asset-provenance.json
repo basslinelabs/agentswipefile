@@ -1,0 +1,540 @@
+{
+  "sourceScreenshots": [
+    {
+      "resource": "bassline",
+      "file": "static/images/bassline.webp",
+      "source": "https://usebassline.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "33ebf28e481523e08852bbe8ca95e9286134b1a82bd38a56e11e937291f454d9",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "posts-design",
+      "file": "static/images/posts-design.webp",
+      "source": "https://posts.design",
+      "checkedAt": "2026-10-21",
+      "sha256": "d34a884eca6f53723f5b155a4956ac8bffbd6e36235dfe0355e669d2e0b19174",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "foreplay",
+      "file": "static/images/foreplay.webp",
+      "source": "https://www.foreplay.co/",
+      "checkedAt": "2026-10-21",
+      "sha256": "c7454c0d75186fc2812ebd82b80ad44f74be5e31e3f8658e6042e3b0fc165e44",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "monroe",
+      "file": "static/images/monroe.webp",
+      "source": "https://monroe.app/",
+      "checkedAt": "2026-10-21",
+      "sha256": "7dbd0dc189eb5cfc357a1b79e889abb3823d4621058ef1cffaa8818e5ddcab35",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "really-good-emails",
+      "file": "static/images/really-good-emails.webp",
+      "source": "https://reallygoodemails.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "f08e7f34f2e646af4e0ffaafd9ac9403adaf740d621ae826e2a31d810ececb98",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "mobbin",
+      "file": "static/images/mobbin.webp",
+      "source": "https://mobbin.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "a9d369e6b5c2c386f605647c210fa1863e5241cf67a5dc49c7a99d3872500632",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "getdesign-ai",
+      "file": "static/images/getdesign-ai.webp",
+      "source": "https://getdesign.ai/",
+      "checkedAt": "2026-10-21",
+      "sha256": "ff272272bd4c2ca4fa1d9b462289843f8cd7dcca31b8ab8aa046e09d749849b5",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "recart-campaign-library",
+      "file": "static/images/recart-campaign-library.webp",
+      "source": "https://recart.com/campaign-library",
+      "checkedAt": "2026-10-21",
+      "sha256": "5f9de1c7fdf3f152ac538598176f0ae0e9f738b4112d11e04cbad0c4cd313904",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "deck-gallery",
+      "file": "static/images/deck-gallery.webp",
+      "source": "https://deck.gallery/",
+      "checkedAt": "2026-10-21",
+      "sha256": "758a817db0fc0807527da0ab6250ad0c2c233c6bc3989b136df077067d9f05eb",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "refero",
+      "file": "static/images/refero.webp",
+      "source": "https://refero.design/",
+      "checkedAt": "2026-10-21",
+      "sha256": "b5b0a84adad977b20f1e49cc371f7df515095e6d055ea3ce651b47c163e9c6fe",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "motion-creative-strategy-library",
+      "file": "static/images/motion-creative-strategy-library.webp",
+      "source": "https://motionapp.com/library/",
+      "checkedAt": "2026-10-21",
+      "sha256": "2062dba7c641c9162245680ae86dadcf65f3500a89fdc0cb73f53109f25009e7",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "email-love",
+      "file": "static/images/email-love.webp",
+      "source": "https://emaillove.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "1760a5c703a84710dcddcc62dc6c48253c4756b27d7d44b7389ebd15f07ee67f",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "60fps-design",
+      "file": "static/images/60fps-design.webp",
+      "source": "https://60fps.design",
+      "checkedAt": "2026-10-21",
+      "sha256": "ccc6eb27920a9d26b44540287e32453fbde71bae2caea0489fecfae391368366",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "adcreative-ai-ad-library",
+      "file": "static/images/adcreative-ai-ad-library.webp",
+      "source": "https://www.adcreative.ai/ad-library",
+      "checkedAt": "2026-10-21",
+      "sha256": "ce8cc408a3aa665b87acc573251d41f9d4a7946b1c814a14d36c4a75cc995a84",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "appkittie",
+      "file": "static/images/appkittie.webp",
+      "source": "https://appkittie.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "5068a5328faddef241cf137afc29939d5b71d29af2c1cd1f8b0a3f51218be37d",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "appshots",
+      "file": "static/images/appshots.webp",
+      "source": "https://appshots.design/",
+      "checkedAt": "2026-10-21",
+      "sha256": "3c3970884dd8714d9c3faf20d47b5ff79b350999b8c52aec85c22e147d8d34c3",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "aspire-content-hub",
+      "file": "static/images/aspire-content-hub.webp",
+      "source": "https://www.aspire.io/platform/content-management",
+      "checkedAt": "2026-10-21",
+      "sha256": "564b9ec8c899defb692819e2ae2efee1f721fca7b576e292718caf2a6c9e1181",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "attentive-texts-we-love",
+      "file": "static/images/attentive-texts-we-love.webp",
+      "source": "https://www.attentive.com/texts-we-love",
+      "checkedAt": "2026-10-21",
+      "sha256": "e160174dfa8521fb2fa1457754b0e37001f32620e20e8101caa41d30aa4be795",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "awwwards",
+      "file": "static/images/awwwards.webp",
+      "source": "https://www.awwwards.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "00019a783caf525e3c3d103432694b8edf86ba7737783c76704889d90a0ebb66",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "backgrounds-supply-freebies",
+      "file": "static/images/backgrounds-supply-freebies.webp",
+      "source": "https://backgrounds.supply/freebies",
+      "checkedAt": "2026-10-21",
+      "sha256": "6c625277835d32448899ab9050af4ecae9e9f07af20daa3a40d108a11ce24d14",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "bigspy",
+      "file": "static/images/bigspy.webp",
+      "source": "https://bigspy.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "1d211a089e2bcf5f76b2925d2fad01ec730e7e40f9a0f78bb933db9369654f1d",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "billo-creative-insider",
+      "file": "static/images/billo-creative-insider.webp",
+      "source": "https://billo.app/creative-insider/",
+      "checkedAt": "2026-10-21",
+      "sha256": "2a754a895f77c5ac6d15de49eab6e3af45134d2331bef7af1036407fd2e5437f",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "cohley",
+      "file": "static/images/cohley.webp",
+      "source": "https://www.cohley.com/ugc",
+      "checkedAt": "2026-10-21",
+      "sha256": "f54cb42930df995cf73945866f26fa65e7146556c88e1835ab764a62cc3b9611",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "collect-ui",
+      "file": "static/images/collect-ui.webp",
+      "source": "https://collectui.com",
+      "checkedAt": "2026-10-21",
+      "sha256": "a4fc207691acdd6d1de0c50b2b7a007753a5ed6814c7b41b472e59efa7d7f047",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "cta-gallery",
+      "file": "static/images/cta-gallery.webp",
+      "source": "https://www.cta.gallery/",
+      "checkedAt": "2026-10-21",
+      "sha256": "387f47340dd1463cee8a83cdcc5eade93bcce9804ca96a5a08ae9a88d6df791f",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "email-inspire",
+      "file": "static/images/email-inspire.webp",
+      "source": "https://www.emailinspire.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "df84a74b5b73736776152da1cf355efe16cc0799693bb4846c33c461222f05f4",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "getdesign-md",
+      "file": "static/images/getdesign-md.webp",
+      "source": "https://getdesign.md/",
+      "checkedAt": "2026-10-21",
+      "sha256": "b401b1b8362b1fab12585e98da70671ab433a8395de961a1f3d794669c08dcf2",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "inboox-ai",
+      "file": "static/images/inboox-ai.webp",
+      "source": "https://app.inboox.ai",
+      "checkedAt": "2026-10-21",
+      "sha256": "b899360ca43eaf915cffa891704f3b8a1ee55c7e94c7db08be2d34740e8f4178",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "insense",
+      "file": "static/images/insense.webp",
+      "source": "https://insense.pro/",
+      "checkedAt": "2026-10-21",
+      "sha256": "5f13d2d4aacc24644d5af4bff9b07fc0618881d21cde3e8d27ac70bb6bac8c31",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "inspora-design",
+      "file": "static/images/inspora-design.webp",
+      "source": "https://inspora.design/",
+      "checkedAt": "2026-10-21",
+      "sha256": "b742cf9f498f63f00b837e4b04e0e7ed4bbf34355b7c769c71382dfa589289a6",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "jiro",
+      "file": "static/images/jiro.webp",
+      "source": "https://jiro.build/",
+      "checkedAt": "2026-10-21",
+      "sha256": "e879032aa993abda906645d6bc2c3bac402cb69027d50b56bb2938eb1a8e30fd",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "kage",
+      "file": "static/images/kage.webp",
+      "source": "https://kage.design/",
+      "checkedAt": "2026-10-21",
+      "sha256": "156dc8e8354ecec578acb3d74a6047fc30128cb0e575f70d0ea5d91dca901fe5",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "klaviyo-flow-library",
+      "file": "static/images/klaviyo-flow-library.webp",
+      "source": "https://www.klaviyo.com/features/flows",
+      "checkedAt": "2026-10-21",
+      "sha256": "25ed87dd401e01914042ee3e3a95294c3be37dab6388222ceb73b86646aaff4b",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "land-book",
+      "file": "static/images/land-book.webp",
+      "source": "https://land-book.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "0eff4bdb422873326ce3d84cee314de51f633592ea60b63d1c55e1fdc8b256a9",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "landingfolio",
+      "file": "static/images/landingfolio.webp",
+      "source": "https://www.landingfolio.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "2ea03d061d67fb70bf4238521cc998daa370f4ee37187303c19f5769d1c43e55",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "lapa-ninja",
+      "file": "static/images/lapa-ninja.webp",
+      "source": "https://www.lapa.ninja/",
+      "checkedAt": "2026-10-21",
+      "sha256": "bc603adb4fabea5e7e189f53ed97f3a5bdff0c419cbb879468a00c7ff61df0aa",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "loadmo-re",
+      "file": "static/images/loadmo-re.webp",
+      "source": "https://loadmo.re/",
+      "checkedAt": "2026-10-21",
+      "sha256": "23e9f43d2864a36ca5659657af8a5a06b265662d0eb380adede3244b4a60756c",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "mailcharts",
+      "file": "static/images/mailcharts.webp",
+      "source": "https://www.mailcharts.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "fc49805a4850979d4cfb5984f4d972b7f983adb2f3edfd7e86ebb6d70bb25194",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "marketing-mcp",
+      "file": "static/images/marketing-mcp.webp",
+      "source": "https://marketingmcp.io/",
+      "checkedAt": "2026-10-21",
+      "sha256": "9946a07af3e495d3a660a58e369cf5e9e9c2857df4771c5d965257ade52bbf30",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "marketing-skills",
+      "file": "static/images/marketing-skills.webp",
+      "source": "https://github.com/coreyhaines31/marketingskills",
+      "checkedAt": "2026-10-21",
+      "sha256": "4d38cac854bdc4866b9266c2a9dcf4fd29a7bd869cb82829f997393e2d761a88",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "messageduck",
+      "file": "static/images/messageduck.webp",
+      "source": "https://www.messageduck.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "e8bdf57355b331aa1cc3923609dc162d427fb05f17b5500b84bc5ee75938a689",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "meta-ad-library",
+      "file": "static/images/meta-ad-library.webp",
+      "source": "https://www.facebook.com/ads/library/",
+      "checkedAt": "2026-10-21",
+      "sha256": "0b7d0b6c31557f7fe7d7899a8be61c646b39f14a39502cc3f5344aef430994e1",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "milled",
+      "file": "static/images/milled.webp",
+      "source": "https://milled.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "683ce0d63be22e238f7ba525640176a8e2dc16e25aeecaef04f0d4f25b6e36a1",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "minea",
+      "file": "static/images/minea.webp",
+      "source": "https://www.minea.com/adspy",
+      "checkedAt": "2026-10-21",
+      "sha256": "3118c29a24a861d4478eb52dbc6bc4dffa02f4c0965778b6ba0bc71bc1cae1b0",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "navbar-gallery",
+      "file": "static/images/navbar-gallery.webp",
+      "source": "https://www.navbar.gallery/",
+      "checkedAt": "2026-10-21",
+      "sha256": "397aef9ea5f3bf96127139dd8d261a0371fd5a0f846739034df7c42302cbc948",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "nicelydone",
+      "file": "static/images/nicelydone.webp",
+      "source": "https://nicelydone.club/",
+      "checkedAt": "2026-10-21",
+      "sha256": "a216a7e44bf3a3d0175fb3ae3880886756b1b68f4967c4a8f442770f8cc6e76d",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "og-folio",
+      "file": "static/images/og-folio.webp",
+      "source": "https://ogfolio.com",
+      "checkedAt": "2026-10-21",
+      "sha256": "8d2eaaa24ee017f8e2e81e5757f34507a2ed8efb29aeaf122d16ce553fa85b61",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "one-page-love",
+      "file": "static/images/one-page-love.webp",
+      "source": "https://onepagelove.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "baf78db2e0a52b32bb6f5385a1267c717dddf88d62de5def8992bdf5997c9bf7",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "page-flows",
+      "file": "static/images/page-flows.webp",
+      "source": "https://pageflows.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "d445964bb4c8e21aa8efac70be3bc2059d1a42f32d5036ce1ac9b6db08d00266",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "panoramata",
+      "file": "static/images/panoramata.webp",
+      "source": "https://www.panoramata.co/platform",
+      "checkedAt": "2026-10-21",
+      "sha256": "af43e198586c760fa927d96f469b7ac265b99cd4e4f0b0cd89e9ef5c1b0dee98",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "panoramata-sms",
+      "file": "static/images/panoramata-sms.webp",
+      "source": "https://www.panoramata.co/track/sms",
+      "checkedAt": "2026-10-21",
+      "sha256": "4689386a4ddbbcf55108ae638482f4346ee7e415fac04f190e23a5e3fb4c1e72",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "pipiads",
+      "file": "static/images/pipiads.webp",
+      "source": "https://www.pipiads.com/ad-library",
+      "checkedAt": "2026-10-21",
+      "sha256": "5c70b95f144ec53175a5f970089dc42610f9ebedfd75e55142ee8064458a8572",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "pitch-deck-hunt",
+      "file": "static/images/pitch-deck-hunt.webp",
+      "source": "https://www.pitchdeckhunt.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "98310e44e466703ec7ea988ba55350aa68d92ddd89015aaeb80ae0851aae8297",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "postscript-flow-templates",
+      "file": "static/images/postscript-flow-templates.webp",
+      "source": "https://help.postscript.io/en/articles/13564037-automation-flow-templates",
+      "checkedAt": "2026-10-21",
+      "sha256": "5f6ef4853608526eb4104868a9ab3f7931a5dc619eac6231a5b8e5cda8495a74",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "recent-design",
+      "file": "static/images/recent-design.webp",
+      "source": "https://recent.design/",
+      "checkedAt": "2026-10-21",
+      "sha256": "41aac2fc1d7bc7a65d548ca427a3254270514e87a92184921f68a891ce79540e",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "saasframe",
+      "file": "static/images/saasframe.webp",
+      "source": "https://www.saasframe.io/",
+      "checkedAt": "2026-10-21",
+      "sha256": "a4942568ddd445f5f8be9131c5070314215505e2f37316ae2cce14adb519d25e",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "saasframe-email-flows",
+      "file": "static/images/saasframe-email-flows.webp",
+      "source": "https://www.saasframe.io/email/flows",
+      "checkedAt": "2026-10-21",
+      "sha256": "9f533b9dc6f63cd44031278cb1a91938afc215c41d51ab90e245b944674cb3da",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "ui-sources",
+      "file": "static/images/ui-sources.webp",
+      "source": "https://screensdesign.com/",
+      "checkedAt": "2026-10-21",
+      "sha256": "087c6a5ffb0797776cc0a89a03063d117143e77b5f00352aa300d5c3a666fffa",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "seesaw",
+      "file": "static/images/seesaw.webp",
+      "source": "https://seesaw.website",
+      "checkedAt": "2026-10-21",
+      "sha256": "3d17f0cc01ef31c88bc67fb72685ee7c8eb4a93ade95d8fdc1cf771b664e9dd1",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "supahero-io",
+      "file": "static/images/supahero-io.webp",
+      "source": "https://supahero.io/",
+      "checkedAt": "2026-10-21",
+      "sha256": "000bd998bba4c4a088db6a4231f706ceb756e9374e4ef9072ab1c04ff092dad3",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "swipe-worthy",
+      "file": "static/images/swipe-worthy.webp",
+      "source": "https://swiped.co/",
+      "checkedAt": "2026-10-21",
+      "sha256": "3c7889076e8e7b65bc7460f0799375944d2041c31a773d3504c380a970dcecba",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "swipekit",
+      "file": "static/images/swipekit.webp",
+      "source": "https://swipekit.app/",
+      "checkedAt": "2026-10-21",
+      "sha256": "a0de8961a349b40ac7d62bc53fb4b34c698afadf16da9ae6c3a343fb6832c9da",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "tiktok-commercial-content-library",
+      "file": "static/images/tiktok-commercial-content-library.webp",
+      "source": "https://library.tiktok.com/ads",
+      "checkedAt": "2026-10-21",
+      "sha256": "34b1ea8f3020b47818bf7642f1f55df533e21397106b4afb430261377a363712",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "tiktok-creative-center-top-ads",
+      "file": "static/images/tiktok-creative-center-top-ads.webp",
+      "source": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+      "checkedAt": "2026-10-21",
+      "sha256": "959ef5e1876d820c971fc7d261eba6104dd78841ace331e9d48d4b1f80591b8f",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "tiktok-one-content-suite",
+      "file": "static/images/tiktok-one-content-suite.webp",
+      "source": "https://ads.tiktok.com/business/en-US/blog/content-suite-creator-ugc-library",
+      "checkedAt": "2026-10-21",
+      "sha256": "749f1cb75765ef3f2e48b6bd007d2e06ff7be6b36bf5da2e2e83fc33eefd689c",
+      "role": "Source page preview; does not establish private library access."
+    },
+    {
+      "resource": "tiny-texts",
+      "file": "static/images/tiny-texts.webp",
+      "source": "https://tinytexts.co/",
+      "checkedAt": "2026-10-21",
+      "sha256": "144a348225a9293ce64f6048571690d86089a9aece5fabed18a4bade9f4bc60d",
+      "role": "Source page preview; does not establish private library access."
+    }
+  ],
+  "brandIllustrations": {
+    "files": [
+      "static/images/brand-archive.webp",
+      "static/images/brand-skill.webp"
+    ],
+    "provenance": "docs/brand-assets.md"
+  },
+  "compException": "User: Build it out, keep all the resource details and agent skill. The approved direction uses illustrative thumbnails; production preserves source evidence and factual pricing/connection states."
+}

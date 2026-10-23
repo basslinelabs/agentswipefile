@@ -1,0 +1,1 @@
+{"cache_hit":false,"endpoint":"https://openrouter.ai/api/alpha/decisions","metadata":{"purpose":"workflow classification and exact source-span selection","resource":"lapa-ninja"},"request_sha256":"bb94cb8c16ca2ec503f1fe57a850bbd32f0d592b5fc83ea75de132e8469e36f4","requested_model":"typesafe/jev-1.14","started_at_unix":1792568558.747222,"status":"pending"}

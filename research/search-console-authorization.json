@@ -1,0 +1,8 @@
+{
+  "property": "https://agentswipefile.com/",
+  "method": "HTML tag",
+  "token": "7uxZNYcKQfVPm_XPs_vyyQZQEgUGGnPOor3-XGwOvxc",
+  "authorization": "User explicitly approved ownership verification and sitemap submission in this chat.",
+  "status": "ownership verified; homepage priority crawl requested and accepted; XML and gzip sitemaps submitted",
+  "sitemapReport": "Both submissions initially reported Could not fetch; XML live inspection confirms URL available to Google, crawl allowed, successful fetch and indexing allowed. Cause of report discrepancy not confirmed."
+}

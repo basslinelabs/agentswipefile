@@ -1,0 +1,84 @@
+Browser tab: 16, Title: "site:agentswipefile.com - Google Search", URL: "https://www.google.com/search?q=site%3Aagentswipefile.com".
+0 AXWebArea site:agentswipefile.com - Google Search, URL: google.com/search?q=site%3Aagentswipefile.com
+	1 container gsr
+		2 container
+			3 link Skip to main content
+				4 text Skip to main content
+			5 link Description: Accessibility help, Value: support.google.com/websearch/answer/181196?hl=en
+		6 container searchform
+			7 container tsf
+				8 container
+					9 link Description: Go to Google Home, Value: google.com/webhp?hl=en&sa=X&ved=2ahUKEwits9qzgsyXAxV2C0QIHS_GAIQQPHoECAYQBA, ID: logo
+					10 combo box (collapsed) Description: Search, Value: site:agentswipefile.com, ID: ti6dpd, Secondary Actions: Expand
+					11 button  Clear
+					12 button Search by voice
+					13 button Search by image
+			14 button Share
+			15 button (collapsed) Description: Google apps, Secondary Actions: Expand
+			16 pop up button (collapsed) Description: Google Account: Ramon Chanco (ramon@usebassline.com), Secondary Actions: Expand
+		17 container cnt
+			18 container
+				19 content list
+					20 link Description: AI Mode, Value: google.com/search?q=site:agentswipefile.com&sca_esv=9300dc14c27a4259&sxsrf=APpeQns2ENdtbmwgH3HjszK2SJ9Fnay8Cw:1792616915451&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cqCQj_06QnZs315LoFmPf5bBLHMJ0vMQmTbuI72DM7jnxvATrUU2Yg9dwuUGnsUHcXPuOM0_k1dPPnMiKJgy16fA_o6ggz9fufsmENEL4Z0BKdgQIXBAdAyzxUq_ArhIl1vPBll6hIu1zOtyv60dLXN6UWT3cF0J8EKXursJ2OQTF6H_rKgU9hPR0fWWzt8fFDjXsgg&vsint=&aep=1&ntc=1&cs=1&sa=X&ved=2ahUKEwits9qzgsyXAxV2C0QIHS_GAIQQ2J8OegQIEhAD
+					21 link (disabled) All
+						22 text All
+					23 link Description: Shopping, Value: google.com/search?sca_esv=9300dc14c27a4259&sxsrf=APpeQns2ENdtbmwgH3HjszK2SJ9Fnay8Cw:1792616915451&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cqCQj_06QnZs315LoFmPf5bBLHMJ0vMQmTbuI72DM7jnxvATrUU2Yg9dwuUGnsUHcXPuOM0_k1dPPnMiKJgy16fA_o6ggz9fufsmENEL4Z0BKdgQIXBAdAyzxUq_ArhIl1vPBll6hIu1zOtyv60dLXN6UWT3cF0J8EKXursJ2OQTF6H_rKgU9hPR0fWWzt8fFDjXsgg&q=site:agentswipefile.com&ved=1t:220175&ictx=111
+					24 link Description: Images, Value: google.com/search?sca_esv=9300dc14c27a4259&sxsrf=APpeQns2ENdtbmwgH3HjszK2SJ9Fnay8Cw:1792616915451&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cqCQj_06QnZs315LoFmPf5bBLHMJ0vMQmTbuI72DM7jnxvATrUU2Yg9dwuUGnsUHcXPuOM0_k1dPPnMiKJgy16fA_o6ggz9fufsmENEL4Z0BKdgQIXBAdAyzxUq_ArhIl1vPBll6hIu1zOtyv60dLXN6UWT3cF0J8EKXursJ2OQTF6H_rKgU9hPR0fWWzt8fFDjXsgg&q=site:agentswipefile.com&sa=X&ved=2ahUKEwits9qzgsyXAxV2C0QIHS_GAIQQtKgLegQIFxAB
+					25 link Description: Videos, Value: google.com/search?sca_esv=9300dc14c27a4259&sxsrf=APpeQns2ENdtbmwgH3HjszK2SJ9Fnay8Cw:1792616915451&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cqCQj_06QnZs315LoFmPf5bBLHMJ0vMQmTbuI72DM7jnxvATrUU2Yg9dwuUGnsUHcXPuOM0_k1dPPnMiKJgy16fA_o6ggz9fufsmENEL4Z0BKdgQIXBAdAyzxUq_ArhIl1vPBll6hIu1zOtyv60dLXN6UWT3cF0J8EKXursJ2OQTF6H_rKgU9hPR0fWWzt8fFDjXsgg&q=site:agentswipefile.com&sa=X&ved=2ahUKEwits9qzgsyXAxV2C0QIHS_GAIQQtKgLegQIGBAB
+					26 link Description: Short videos, Value: google.com/search?sca_esv=9300dc14c27a4259&sxsrf=APpeQns2ENdtbmwgH3HjszK2SJ9Fnay8Cw:1792616915451&udm=short_vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cqCQj_06QnZs315LoFmPf5bBLHMJ0vMQmTbuI72DM7jnxvATrUU2Yg9dwuUGnsUHcXPuOM0_k1dPPnMiKJgy16fA_o6ggz9fufsmENEL4Z0BKdgQIXBAdAyzxUq_ArhIl1vPBll6hIu1zOtyv60dLXN6UWT3cF0J8EKXursJ2OQTF6H_rKgU9hPR0fWWzt8fFDjXsgg&q=site:agentswipefile.com&sa=X&ved=2ahUKEwits9qzgsyXAxV2C0QIHS_GAIQQs6gLegQIFBAB
+					27 link Description: Forums, Value: google.com/search?sca_esv=9300dc14c27a4259&sxsrf=APpeQns2ENdtbmwgH3HjszK2SJ9Fnay8Cw:1792616915451&udm=forums&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cqCQj_06QnZs315LoFmPf5bBLHMJ0vMQmTbuI72DM7jnxvATrUU2Yg9dwuUGnsUHcXPuOM0_k1dPPnMiKJgy16fA_o6ggz9fufsmENEL4Z0BKdgQIXBAdAyzxUq_ArhIl1vPBll6hIu1zOtyv60dLXN6UWT3cF0J8EKXursJ2OQTF6H_rKgU9hPR0fWWzt8fFDjXsgg&q=site:agentswipefile.com&sa=X&ved=2ahUKEwits9qzgsyXAxV2C0QIHS_GAIQQs6gLegQIExAB
+					28 button (collapsed) More filters, Secondary Actions: Expand
+						29 container More filters
+							30 text More
+				31 button (collapsed) Tools, ID: hdtb-tls, Secondary Actions: Expand
+			32 heading Search Results, Value: 1
+				33 text Search Results
+			34 container center_col
+				35 container gevUs
+					36 container topstuff
+						37 heading Google promotion, Value: 2
+							38 text Google promotion
+						39 content list
+							40 container
+								41 heading Try Google Search Console, Value: 3
+									42 link Description: Try Google Search Console, Value: google.com/webmasters/tools/home#utm_source=en-wmxmsg&utm_medium=wmxmsg&utm_campaign=bm&authuser=0
+								43 text www.google.com/webmasters/
+								44 text Do you own  agentswipefile.com ? Get indexing and ranking data from Google.
+				45 container
+					46 heading Your search - site:agentswipefile.com - did not match any documents., Value: 3
+						47 text Your search - 
+						48 text site:agentswipefile.com
+						49 text  - did not match any documents.
+					50 text Suggestions:
+					51 content list
+						52 container
+							53 AXListMarker • 
+							54 text Make sure all words are spelled correctly.
+						55 container
+							56 AXListMarker • 
+							57 text Try different keywords.
+						58 container
+							59 AXListMarker • 
+							60 text Try more general keywords.
+					61 container An image of a yeti fishing for something in the ice
+			62 container sfooter
+				63 heading Footer Links, Value: 1
+					64 text Footer Links
+				65 container fbar
+					66 text Results are not personalized
+					67 container
+						68 button Tustin Legacy, Santa Ana, CA  - From your IP address
+							69 container
+								70 text Tustin Legacy, Santa Ana, CA
+							71 container
+								72 text  -  From your IP address
+						73 text  - 
+						74 button Update location
+							75 text Update location
+					76 container fsl
+						77 link Description: Help, Value: support.google.com/websearch/?p=ws_results_help&hl=en&fg=1
+						78 link Description: Send feedback, Value: google.com/search?q=site%3Aagentswipefile.com#
+						79 link Description: Privacy, Value: policies.google.com/privacy?hl=en&fg=1
+						80 link Description: Terms, Value: policies.google.com/terms?hl=en&fg=1
+
+The focused UI element is 0 AXWebArea site:agentswipefile.com - Google Search, URL: google.com/search?q=site%3Aagentswipefile.com

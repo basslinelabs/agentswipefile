@@ -1,0 +1,3155 @@
+{
+  "godly": {
+    "notes": [
+      "Direct GET confirms Godly serves its own gallery at 200; Recent is separately live. Copy as Markdown and Open in ChatGPT/Claude/Cursor are handoff features, not an MCP/API server."
+    ],
+    "requirements": {
+      "markdown": "Public Copy as Markdown control; follow source rights."
+    },
+    "pricing": {
+      "summary": "Public gallery available; pricing not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://godly.design/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://godly.design/",
+        "finalUrl": "https://godly.design/",
+        "httpStatus": 200,
+        "title": "Godly \u2014 Design Inspiration"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "ChatGPT",
+        "sourceUrl": "https://godly.design/"
+      },
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://godly.design/"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://godly.design/"
+      },
+      {
+        "platform": "v0",
+        "sourceUrl": "https://godly.design/"
+      }
+    ],
+    "capabilityFree": {
+      "markdown": true
+    }
+  },
+  "curated": {
+    "requirements": {
+      "mcp": "Pro subscription and OAuth sign-in or bearer key",
+      "api": "Pro subscription and bearer key",
+      "markdown": "Short version free; full DESIGN.md Pro",
+      "skills": "Public SKILL.md teaches workflow; library tools require Pro"
+    },
+    "notes": [
+      "MCP connects on Free for whoami, but all other tools require upgrade."
+    ],
+    "pricing": {
+      "summary": "Free browsing and limited samples; Pro $9/month. MCP page also advertises $84/year.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "Every website",
+            "Sample of each section type",
+            "Short design.md"
+          ],
+          "limits": [
+            "5 bookmarks",
+            "First blocks of briefs"
+          ],
+          "planType": "free"
+        },
+        {
+          "name": "Pro",
+          "price": "$9",
+          "billing": "monthly",
+          "included": [
+            "Whole sections library",
+            "Full design.md",
+            "MCP",
+            "REST API",
+            "Unlimited bookmarks"
+          ],
+          "limits": [],
+          "planType": "paid"
+        },
+        {
+          "name": "Pro annual",
+          "price": "$84",
+          "billing": "yearly",
+          "included": [
+            "Pro"
+          ],
+          "limits": [],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://curated.design/mcp/",
+      "paidPlansAvailable": true
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://curated.design/",
+        "finalUrl": "https://curated.design/",
+        "httpStatus": 200,
+        "title": "Web design inspiration from real, live websites \u2014 Curated"
+      },
+      {
+        "sourceUrl": "https://curated.design/pricing/",
+        "finalUrl": "https://curated.design/pricing/",
+        "httpStatus": 200,
+        "title": "Pricing \u2014 Curated Pro"
+      },
+      {
+        "sourceUrl": "https://curated.design/pricing/?from=free_meter",
+        "finalUrl": "https://curated.design/pricing/?from=free_meter",
+        "httpStatus": 200,
+        "title": "Pricing \u2014 Curated Pro"
+      },
+      {
+        "sourceUrl": "https://curated.design/mcp/",
+        "finalUrl": "https://curated.design/mcp/",
+        "httpStatus": 200,
+        "title": "Curated MCP: design references for coding agents"
+      },
+      {
+        "sourceUrl": "https://curated.design/api/billing/checkout/?checkout%5Bcustom%5D%5Bcurated_v2_source%5D=new_curated&checkout%5Bcustom%5D%5Bcurated_v2_transaction%5D=pro_subscription",
+        "finalUrl": "https://curated.design/signin/?redirect=%2Fapi%2Fbilling%2Fcheckout%2F%3Fcheckout%255Bcustom%255D%255Bcurated_v2_source%255D%3Dnew_curated%26checkout%255Bcustom%255D%255Bcurated_v2_transaction%255D%3Dpro_subscription",
+        "httpStatus": 200,
+        "title": "Sign in \u2014 Curated"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://curated.design/mcp/"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://curated.design/mcp/"
+      },
+      {
+        "platform": "Codex",
+        "sourceUrl": "https://curated.design/mcp/"
+      },
+      {
+        "platform": "OpenCode",
+        "sourceUrl": "https://curated.design/mcp/"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://curated.design/mcp/",
+        "excerpt": "nd prompts, never the site's code. Does it work without Pro? The server connects and tells your agent who you are. Every other answer asks you to upgrade first. Where does design.md come from? A pipeline reads the live page for fonts, colours, spacing and motion, then a model writes the system from those facts and a screenshot. New sites get theirs within a day. Let your agent look "
+      },
+      {
+        "sourceUrl": "https://curated.design/mcp/",
+        "excerpt": "ery brief on the AI wall $9 /month or $84 a year. Cancel anytime. Get Pro Questions What does the agent get? Reading rights. Search over sites and sections, any section at full size, and every design.md. It writes nothing to your account and never sees your password, only a token you can revoke from the dashboard. Which tools work with it? Anything that speaks remote MCP: Claude Cod"
+      }
+    ],
+    "capabilityFree": {
+      "mcp": false,
+      "api": false,
+      "markdown": true,
+      "skills": true
+    },
+    "additionalIntegrations": [
+      {
+        "kind": "skills",
+        "label": "Curated research skill",
+        "url": "https://curated.design/SKILL.md",
+        "sourceUrl": "https://curated.design/mcp/",
+        "requirements": "Skill instructions are public; library MCP/API tools require Pro.",
+        "freeAccess": true
+      }
+    ]
+  },
+  "unsection": {
+    "notes": [
+      "Unlimonday unlimited browsing banner is temporary. Actual /pricing plans now independently fetched."
+    ],
+    "requirements": {
+      "mcp": "Pro or Lifetime; MCP beta for Claude, ChatGPT and Cursor; setup endpoint not verified"
+    },
+    "pricing": {
+      "summary": "Free limited account; Pro promotional $5/month (future price $9), Lifetime $99 once.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "Unlimited homepage browsing",
+            "Unlimited folders"
+          ],
+          "limits": [
+            "30 sections/category",
+            "30 filter/search results",
+            "100 saves"
+          ],
+          "planType": "free"
+        },
+        {
+          "name": "Pro",
+          "price": "$5",
+          "billing": "monthly",
+          "included": [
+            "Unlimited sections/search/saves",
+            "Ad-free",
+            "MCP beta"
+          ],
+          "limits": [
+            "Promotional current price; page says rising to $9"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Lifetime",
+          "price": "$99",
+          "billing": "once",
+          "included": [
+            "Pro for life"
+          ],
+          "limits": [],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://www.unsection.com/pricing",
+      "paidPlansAvailable": true
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.unsection.com/",
+        "finalUrl": "https://www.unsection.com/",
+        "httpStatus": 200,
+        "title": "Section-First Website Design Inspiration | Unsection"
+      },
+      {
+        "sourceUrl": "https://www.unsection.com/category/pricing-section-design",
+        "finalUrl": "https://www.unsection.com/category/pricing-section-design",
+        "httpStatus": 200,
+        "title": "Pricing Section Design Examples | Unsection"
+      },
+      {
+        "sourceUrl": "https://www.unsection.com/section/glide-plan-comparison-pricing-section",
+        "finalUrl": "https://www.unsection.com/section/glide-plan-comparison-pricing-section",
+        "httpStatus": 200,
+        "title": "Glide Plan Comparison Pricing Section Pricing Design Inspiration | Unsection"
+      },
+      {
+        "sourceUrl": "https://www.unsection.com/section/glide-plan-tiers-pricing-section",
+        "finalUrl": "https://www.unsection.com/section/glide-plan-tiers-pricing-section",
+        "httpStatus": 200,
+        "title": "Glide Plan Tiers Pricing Section Pricing Design Inspiration | Unsection"
+      },
+      {
+        "sourceUrl": "https://www.unsection.com/section/vestris-custom-quote-pricing-section",
+        "finalUrl": "https://www.unsection.com/section/vestris-custom-quote-pricing-section",
+        "httpStatus": 200,
+        "title": "Vestris Custom Quote Pricing Section Pricing Design Inspiration | Unsection"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://www.unsection.com/pricing"
+      },
+      {
+        "platform": "ChatGPT",
+        "sourceUrl": "https://www.unsection.com/pricing"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://www.unsection.com/pricing"
+      }
+    ],
+    "additionalIntegrations": [
+      {
+        "kind": "mcp",
+        "label": "MCP beta (Pro or Lifetime)",
+        "url": "https://www.unsection.com/pricing",
+        "sourceUrl": "https://www.unsection.com/pricing",
+        "requirements": "Pro ($5/month current offer) or Lifetime ($99 once); documented beta for Claude, ChatGPT and Cursor. Setup endpoint not independently established.",
+        "freeAccess": false
+      }
+    ],
+    "capabilityFree": {
+      "mcp": false
+    }
+  },
+  "calltoinspiration": {
+    "notes": [
+      "/pricing is a collection of pricing UI inspiration, not a vendor pricing plan."
+    ],
+    "requirements": {},
+    "pricing": {
+      "summary": "Public UI-pattern gallery; plan pricing not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://calltoinspiration.com/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://calltoinspiration.com/",
+        "finalUrl": "https://calltoinspiration.com/",
+        "httpStatus": 200,
+        "title": "UI Design Inspiration & Web Design Patterns | CallToInspiration"
+      },
+      {
+        "sourceUrl": "https://calltoinspiration.com/pricing",
+        "finalUrl": "https://calltoinspiration.com/pricing",
+        "httpStatus": 200,
+        "title": "Pricing UI Design Inspiration | CallToInspiration"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "a1-gallery": {
+    "requirements": {
+      "mcp": "Free A1 account and OAuth;50/day free,2000/day Pro",
+      "browserExtension": "Official Chrome extension linked"
+    },
+    "notes": [
+      "Figma agent/Figma Make MCP client support is not an A1 Figma plugin.",
+      "Screenshots are references, not assets to ship; no bulk copying/reselling/training."
+    ],
+    "pricing": {
+      "summary": "Free browsing plus free MCP allowance; Pro $9/month or $72/year.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "Full gallery browsing",
+            "MCP"
+          ],
+          "limits": [
+            "30 saves",
+            "2 boards",
+            "50 MCP requests/day"
+          ],
+          "planType": "free"
+        },
+        {
+          "name": "Pro",
+          "price": "$9",
+          "billing": "monthly",
+          "included": [
+            "Unlimited saves and boards",
+            "Full-page screenshots",
+            "MCP"
+          ],
+          "limits": [
+            "2000 MCP requests/day"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Pro annual",
+          "price": "$72",
+          "billing": "yearly",
+          "included": [
+            "Pro"
+          ],
+          "limits": [
+            "$6/month equivalent"
+          ],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://www.a1.gallery/mcp",
+      "paidPlansAvailable": true
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.a1.gallery/",
+        "finalUrl": "https://www.a1.gallery/",
+        "httpStatus": 200,
+        "title": "Website design inspiration gallery \u00b7 A1"
+      },
+      {
+        "sourceUrl": "https://www.a1.gallery/pricing",
+        "finalUrl": "https://www.a1.gallery/pricing",
+        "httpStatus": 200,
+        "title": "Pricing \u00b7 A1"
+      },
+      {
+        "sourceUrl": "https://www.a1.gallery/mcp",
+        "finalUrl": "https://www.a1.gallery/mcp",
+        "httpStatus": 200,
+        "title": "A1 MCP server: curated design references for AI agents"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://www.a1.gallery/mcp",
+        "freeAccess": true
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://www.a1.gallery/mcp",
+        "freeAccess": true
+      },
+      {
+        "platform": "Windsurf",
+        "sourceUrl": "https://www.a1.gallery/mcp",
+        "freeAccess": true
+      },
+      {
+        "platform": "VS Code",
+        "sourceUrl": "https://www.a1.gallery/mcp",
+        "freeAccess": true
+      },
+      {
+        "platform": "Zed",
+        "sourceUrl": "https://www.a1.gallery/mcp",
+        "freeAccess": true
+      },
+      {
+        "platform": "Codex",
+        "sourceUrl": "https://www.a1.gallery/mcp",
+        "freeAccess": true
+      },
+      {
+        "platform": "Figma",
+        "sourceUrl": "https://www.a1.gallery/mcp"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://www.a1.gallery/mcp",
+        "excerpt": "shots or describing what you want. Does this cost anything? Free with an A1 account. The first time you connect you\u2019ll sign in \u2014 it\u2019s free \u2014 and then you get 50 requests a day. A1 Pro raises that to 2,000 a day with a faster per-minute allowance. Which AI tools support MCP? Claude Code, Cursor, Windsurf, VS Code (1.99+ with GitHub Copilot), Zed, OpenAI Codex, Claude Desktop, and Fig"
+      },
+      {
+        "sourceUrl": "https://www.a1.gallery/mcp",
+        "excerpt": "hing? Free with an A1 account. The first time you connect you\u2019ll sign in \u2014 it\u2019s free \u2014 and then you get 50 requests a day. A1 Pro raises that to 2,000 a day with a faster per-minute allowance. Which AI tools support MCP? Claude Code, Cursor, Windsurf, VS Code (1.99+ with GitHub Copilot), Zed, OpenAI Codex, Claude Desktop, and Figma (the Figma agent and Figma Make, on paid plans). An"
+      }
+    ],
+    "capabilityFree": {
+      "mcp": true
+    },
+    "integrationUrls": {
+      "browserExtension": "https://www.a1.gallery/chrome-extension"
+    }
+  },
+  "prettysites": {
+    "notes": [
+      "Rendered homepage includes free/premium designs and limited-time Lifetime $99 banner; confirm the /unlimited checkout terms and taxes before purchasing.",
+      "Prompts are meant to be copied into AI coding tools; this does not establish native MCP/API."
+    ],
+    "requirements": {},
+    "pricing": {
+      "summary": "Free and premium website prompts; homepage advertises Lifetime access for $99.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Unlimited Lifetime",
+          "price": "$99",
+          "billing": "one-time current homepage offer",
+          "planType": "paid",
+          "included": [
+            "Every prompt",
+            "New releases"
+          ],
+          "limits": [
+            "Current homepage offer; confirm /unlimited plan and checkout terms"
+          ]
+        }
+      ],
+      "sourceUrl": "https://prettysites.io/unlimited",
+      "paidPlansAvailable": true
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://prettysites.io/",
+        "finalUrl": "https://prettysites.io/",
+        "httpStatus": 200,
+        "title": "Website prompts for AI coding tools | PrettySites"
+      },
+      {
+        "sourceUrl": "https://prettysites.io/",
+        "httpStatus": 200,
+        "title": "Rendered source; .firecrawl/expansion-43/prettysites.json"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://prettysites.io/"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://prettysites.io/"
+      },
+      {
+        "platform": "Codex",
+        "sourceUrl": "https://prettysites.io/"
+      },
+      {
+        "platform": "Lovable",
+        "sourceUrl": "https://prettysites.io/"
+      },
+      {
+        "platform": "GitHub Copilot",
+        "sourceUrl": "https://prettysites.io/"
+      },
+      {
+        "platform": "Antigravity",
+        "sourceUrl": "https://prettysites.io/"
+      }
+    ]
+  },
+  "landing-love": {
+    "notes": [
+      "RSS feed and full-page video references are visible. External Webflow/Framer partner links are not native product integrations."
+    ],
+    "requirements": {},
+    "pricing": {
+      "summary": "Public gallery browsable; plans not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://www.landing.love/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.landing.love/",
+        "finalUrl": "https://www.landing.love/",
+        "httpStatus": 200,
+        "title": "landing.love \u2014 Best Landing Page Design Inspiration"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "oversight-supply-sections": {
+    "notes": [
+      "Template Starter $15/month, Monthly $39/month, Lifetime $499 once; video plans $9.99/month or$79.99/year are separate.",
+      "AI-ready prompts support Claude/Cursor/v0; available Webflow/Framer/Figma files vary by design. Not proof of MCP or Figma plugin."
+    ],
+    "requirements": {
+      "markdown": "Copy AI-ready prompts from supported sections; account required"
+    },
+    "pricing": {
+      "summary": "Sections stay free with account; template memberships and video skills are separate paid products.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Sections",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "Sections with an account"
+          ],
+          "limits": [
+            "Template unlocks separate"
+          ],
+          "planType": "free"
+        }
+      ],
+      "sourceUrl": "https://supply.madebyoversight.com/pricing",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [
+      "mcp",
+      "api",
+      "figmaPlugin"
+    ],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://supply.madebyoversight.com/sections",
+        "finalUrl": "https://supply.madebyoversight.com/sections",
+        "httpStatus": 200,
+        "title": "Website Sections \u2014 Oversight Supply"
+      },
+      {
+        "sourceUrl": "https://supply.madebyoversight.com/pricing",
+        "finalUrl": "https://supply.madebyoversight.com/pricing",
+        "httpStatus": 200,
+        "title": "Membership \u2014 Oversight Supply"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://supply.madebyoversight.com/pricing"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://supply.madebyoversight.com/pricing"
+      },
+      {
+        "platform": "v0",
+        "sourceUrl": "https://supply.madebyoversight.com/pricing"
+      },
+      {
+        "platform": "Webflow",
+        "sourceUrl": "https://supply.madebyoversight.com/pricing"
+      },
+      {
+        "platform": "Framer",
+        "sourceUrl": "https://supply.madebyoversight.com/pricing"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://supply.madebyoversight.com/pricing",
+        "excerpt": "tion of buying them one at a time. Sections stay free with an account. Trusted by developers and designers New \u00b7 Video skills Make explainer videos with Claude. All 3 premium video styles plus new ones as they launch. Separate from template plans. Monthly $ 9.99 per month - 33 % Yearly $ 79.99 $ 6.67 /mo, billed yearly See video plans Or try Rays free Prices in USD. You will always "
+      }
+    ]
+  },
+  "detail": {
+    "notes": [
+      "Design/interactivity/motion/copywriting/accessibility/Easter egg examples visible. No product integration established."
+    ],
+    "requirements": {},
+    "pricing": {
+      "summary": "Public detail gallery; paid plans not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://detail.design/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://detail.design/",
+        "finalUrl": "https://detail.design/",
+        "httpStatus": 200,
+        "title": "Detail \u00b7 Where craft lives"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "the-component-gallery": {
+    "notes": [
+      "60 component types and links to design-system examples; examples are external implementations, not an installable plugin."
+    ],
+    "requirements": {},
+    "pricing": {
+      "summary": "Public reference repository; paid plans not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://component.gallery/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://component.gallery/",
+        "finalUrl": "https://component.gallery/",
+        "httpStatus": 200,
+        "title": "The Component Gallery"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "design-systems-surf": {
+    "notes": [
+      "Figma files are not proof of a Figma plugin. AI files are not proof of native MCP."
+    ],
+    "requirements": {},
+    "pricing": {
+      "summary": "Public design-system directory with separate paid Pro resources from $19/month or $99/year.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Pro annual",
+          "price": "$99",
+          "billing": "yearly",
+          "included": [
+            "Product library",
+            "350+ guides,prompts and AI files",
+            "Figma files"
+          ],
+          "limits": [
+            "1 professional user"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Pro monthly",
+          "price": "$19",
+          "billing": "monthly",
+          "included": [
+            "Pro library"
+          ],
+          "limits": [
+            "1 professional user"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Team",
+          "price": "Contact",
+          "billing": "quote",
+          "included": [],
+          "limits": [],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://designsystems.surf/pricing",
+      "paidPlansAvailable": true
+    },
+    "rejectCapabilities": [
+      "figmaPlugin",
+      "mcp"
+    ],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://designsystems.surf/",
+        "finalUrl": "https://designsystems.surf/",
+        "httpStatus": 200,
+        "title": "Design System Resources and Tools"
+      },
+      {
+        "sourceUrl": "https://designsystems.surf/pricing",
+        "finalUrl": "https://designsystems.surf/pricing",
+        "httpStatus": 200,
+        "title": "Pricing"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "details-so": {
+    "requirements": {
+      "mcp": "Every paid plan; separate Inspo/Vault entitlements and monthly credits",
+      "markdown": "AI-ready prompts available with Vault/Max"
+    },
+    "notes": [
+      "Price toggle says Quarterly/Yearly; $9 is not month-to-month. Values parsed from overlapping toggle content should be visually verified. /mcp returns same product app shell, not standalone docs; paid requirement explicit in HTML settings."
+    ],
+    "pricing": {
+      "summary": "Starter limited previews; paid Pro/Max/Team with MCP; Lifetime $490 is marked sold out.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Pro",
+          "price": "$12/month quarterly or $9/month yearly",
+          "billing": "quarterly/yearly",
+          "included": [
+            "Full Inspo",
+            "MCP Inspo"
+          ],
+          "limits": [
+            "300 MCP credits/month",
+            "10 boards"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Max",
+          "price": "$25/month quarterly or $19/month yearly",
+          "billing": "quarterly/yearly",
+          "included": [
+            "Pro",
+            "Vault",
+            "Code and build prompts"
+          ],
+          "limits": [
+            "1000 MCP credits/month"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Team",
+          "price": "$28/seat/month quarterly or $22/seat/month yearly",
+          "billing": "quarterly/yearly",
+          "included": [
+            "Max per teammate",
+            "Shared workspace"
+          ],
+          "limits": [
+            "2000 MCP credits/teammate/month",
+            "2+ people"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Lifetime (sold out)",
+          "price": "$490",
+          "billing": "one-time; currently sold out",
+          "included": [
+            "Max",
+            "Future tools"
+          ],
+          "limits": [
+            "Sold out",
+            "2000 MCP credits/month"
+          ],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://www.details.so/pricing",
+      "paidPlansAvailable": true,
+      "display": {
+        "headline": "Free preview + paid plans",
+        "detail": "Pro from $9/month billed yearly; Max from $19/month billed yearly. MCP has plan-specific credits."
+      }
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.details.so/inspo",
+        "finalUrl": "https://www.details.so/inspo",
+        "httpStatus": 200,
+        "title": "Best Web Design Inspiration | Details.so"
+      },
+      {
+        "sourceUrl": "https://www.details.so/pricing",
+        "finalUrl": "https://www.details.so/pricing",
+        "httpStatus": 200,
+        "title": "Pricing \u2014 Pro, Max & Lifetime plans | Details.so"
+      },
+      {
+        "sourceUrl": "https://www.details.so/inspo/category/pricing",
+        "finalUrl": "https://www.details.so/inspo/category/pricing",
+        "httpStatus": 200,
+        "title": "Pricing Section Examples & Inspiration | Details.so"
+      },
+      {
+        "sourceUrl": "https://www.details.so/pricing?team=1",
+        "finalUrl": "https://www.details.so/pricing?team=1",
+        "httpStatus": 200,
+        "title": "Pricing \u2014 Pro, Max & Lifetime plans | Details.so"
+      },
+      {
+        "sourceUrl": "https://www.details.so/mcp",
+        "finalUrl": "https://www.details.so/inspo?mcp=1",
+        "httpStatus": 200,
+        "title": "Best Web Design Inspiration | Details.so"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://www.details.so/inspo"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://www.details.so/inspo"
+      },
+      {
+        "platform": "Codex",
+        "sourceUrl": "https://www.details.so/inspo"
+      },
+      {
+        "platform": "v0",
+        "sourceUrl": "https://www.details.so/inspo"
+      }
+    ],
+    "capabilityFree": {
+      "mcp": false
+    },
+    "integrationUrls": {
+      "mcp": "https://www.details.so/mcp"
+    }
+  },
+  "before-click": {
+    "notes": [
+      "Rendered source confirms App Store screenshots, iPhone/Mac onboarding, paywalls and icons, plus official ASO skill repository. Pricing is not established; public gallery access is not proof every feature is free."
+    ],
+    "requirements": {
+      "skills": "Official before-skills ASO skill repository; inspect instructions and license before installing."
+    },
+    "pricing": {
+      "summary": "Public app screenshot, onboarding and paywall gallery; current paid tiers not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://before.click/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://before.click/",
+        "finalUrl": "https://before.click/",
+        "httpStatus": 200,
+        "title": "App Store Screenshot Design Inspiration | before.click"
+      },
+      {
+        "sourceUrl": "https://before.click/",
+        "httpStatus": 200,
+        "title": "Rendered source; .firecrawl/expansion-43/before-click.json"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "capabilityFree": {
+      "skills": true
+    },
+    "additionalIntegrations": [
+      {
+        "kind": "skills",
+        "label": "ASO agent skill",
+        "url": "https://github.com/alexszczurek/before-skills",
+        "sourceUrl": "https://before.click/",
+        "requirements": "Officially linked ASO skill; npx skills add alexszczurek/before-skills. Review source and license first.",
+        "freeAccess": true
+      }
+    ]
+  },
+  "launch-videos-gallery": {
+    "notes": [
+      "Launch videos from X are third-party references. Prompt gallery is content; no native integration established."
+    ],
+    "requirements": {},
+    "pricing": {
+      "summary": "Public launch-video gallery; prices not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://launchvideos.gallery/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://launchvideos.gallery/",
+        "finalUrl": "https://launchvideos.gallery/",
+        "httpStatus": 200,
+        "title": "Launch Video Examples & Inspiration - Launch Videos Gallery"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "savee": {
+    "requirements": {
+      "mcp": "Every paid Savee plan; OAuth, subscription checked everyrequest",
+      "figmaPlugin": "Listed in Pro",
+      "browserExtension": "Official Chrome/Safari/Firefox/Edge extensions linked",
+      "api": "Every active paid Savee subscription. Personal access bearer token for own scripts; OAuth for products connecting other users. Tokens pause when subscription lapses."
+    },
+    "notes": [
+      "MCP can read private account libraries and create/rename boards or save items only with explicit write consent. Don't describe as noauth/free MCP."
+    ],
+    "pricing": {
+      "summary": "Free signup; paid Pro $9/month billed yearly, Portfolio $15/month billed yearly, Team $12/seat/month billed yearly (2 seats minimum).",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Pro",
+          "price": "$9/month",
+          "billing": "yearly",
+          "included": [
+            "Unlimited saves/boards",
+            "Private boards",
+            "Figma plugin"
+          ],
+          "limits": [],
+          "planType": "paid"
+        },
+        {
+          "name": "Portfolio",
+          "price": "$15/month",
+          "billing": "yearly",
+          "included": [
+            "Pro",
+            "Portfolio site/custom domain"
+          ],
+          "limits": [],
+          "planType": "paid"
+        },
+        {
+          "name": "Team",
+          "price": "$12/seat/month",
+          "billing": "yearly",
+          "included": [
+            "Pro",
+            "Admin roles"
+          ],
+          "limits": [
+            "2-seat minimum"
+          ],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://savee.com/upgrade/?source=home_pricing",
+      "paidPlansAvailable": true,
+      "display": {
+        "headline": "Free signup + paid plans",
+        "detail": "Pro $9/month billed yearly. MCP is included with every paid plan; free signup is separate."
+      }
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://savee.com/",
+        "finalUrl": "https://savee.com/",
+        "httpStatus": 200,
+        "title": "Savee"
+      },
+      {
+        "sourceUrl": "https://savee.com/upgrade/?source=home_pricing",
+        "finalUrl": "https://savee.com/upgrade/?source=home_pricing",
+        "httpStatus": 200,
+        "title": "Plans and pricing \u2013 Savee"
+      },
+      {
+        "sourceUrl": "https://savee.com/upgrade/?source=footer_pricing",
+        "finalUrl": "https://savee.com/upgrade/?source=footer_pricing",
+        "httpStatus": 200,
+        "title": "Plans and pricing \u2013 Savee"
+      },
+      {
+        "sourceUrl": "https://savee.com/upgrade/?source=nav_bar",
+        "finalUrl": "https://savee.com/upgrade/?source=nav_bar",
+        "httpStatus": 200,
+        "title": "Plans and pricing \u2013 Savee"
+      },
+      {
+        "sourceUrl": "https://savee.com/mcp/",
+        "finalUrl": "https://savee.com/mcp/",
+        "httpStatus": 200,
+        "title": "Savee MCP \u2014 Design Inspiration for AI Agents \u2013 Savee"
+      },
+      {
+        "sourceUrl": "https://docs.savee.com/api/quickstart",
+        "httpStatus": 200,
+        "title": "Quick start \u2013 Savee Developers"
+      },
+      {
+        "sourceUrl": "https://docs.savee.com/api/authentication",
+        "httpStatus": 200,
+        "title": "Authentication \u2013 Savee Developers"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://savee.com/mcp/"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://savee.com/mcp/"
+      },
+      {
+        "platform": "ChatGPT",
+        "sourceUrl": "https://savee.com/mcp/"
+      },
+      {
+        "platform": "Codex",
+        "sourceUrl": "https://savee.com/mcp/"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://savee.com/mcp/",
+        "excerpt": "SE can connect through mcp-remote. Do I need a paid Savee plan? Yes. MCP access is included with every paid Savee plan and checked on every request. If your subscription lapses, the connection pauses until billing is current again. Do I need an API key? No. You connect through your browser: your AI tool opens savee.com, you sign in and approve the consent screen, and you\u2019re done. Yo"
+      }
+    ],
+    "capabilityFree": {
+      "mcp": false,
+      "api": false,
+      "figmaPlugin": false
+    },
+    "integrationUrls": {
+      "mcp": "https://savee.com/mcp/",
+      "api": "https://docs.savee.com/api/quickstart",
+      "figmaPlugin": "https://www.figma.com/community/plugin/1481849845615383696",
+      "browserExtension": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc"
+    }
+  },
+  "what-ships": {
+    "notes": [
+      "MCP/plugin mentions are titles of third-party launch videos, not What Ships integrations."
+    ],
+    "requirements": {},
+    "pricing": {
+      "summary": "Public launch-video catalog; plans not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://whatships.com/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [
+      "mcp",
+      "api",
+      "browserExtension"
+    ],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://whatships.com/",
+        "finalUrl": "https://whatships.com/",
+        "httpStatus": 200,
+        "title": "Startup & Product Launch Videos from X \u2014 What Ships"
+      },
+      {
+        "sourceUrl": "https://whatships.com/videos/sunra-mcp/",
+        "finalUrl": "https://whatships.com/videos/sunra-mcp/",
+        "httpStatus": 200,
+        "title": "Sunra MCP \u2014 models in the assistant you use \u2014 Product launch video | What Ships"
+      },
+      {
+        "sourceUrl": "https://whatships.com/videos/offhand/",
+        "finalUrl": "https://whatships.com/videos/offhand/",
+        "httpStatus": 200,
+        "title": "Offhand MCP \u2014 hand work between agents \u2014 Product launch video | What Ships"
+      },
+      {
+        "sourceUrl": "https://whatships.com/videos/zoah-mcp/",
+        "finalUrl": "https://whatships.com/videos/zoah-mcp/",
+        "httpStatus": 200,
+        "title": "Zoah MCP \u2014 an agent on the design canvas \u2014 Product launch video | What Ships"
+      },
+      {
+        "sourceUrl": "https://whatships.com/videos/renoise/",
+        "finalUrl": "https://whatships.com/videos/renoise/",
+        "httpStatus": 200,
+        "title": "Renoise MCP \u2014 a video plugin for your agent \u2014 Product launch video | What Ships"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "appllama": {
+    "requirements": {
+      "mcp": "Pro/Team;1500 credits/month per seat",
+      "skills": "Official appllama-skills repository linked"
+    },
+    "notes": [
+      "Dynamic Pro USD numbers and regional Indian pricing render simultaneously. Avoid unsourced static 'from$10/mo' without exactbilling/promo context."
+    ],
+    "pricing": {
+      "summary": "Limited free library; Pro paid with 1,500 MCP credits/month; Team minimum 2 seats; Enterprise quote.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "Every app welcome screen",
+            "2 newest apps in full"
+          ],
+          "limits": [
+            "No MCP",
+            "Rotating2-app full access"
+          ],
+          "planType": "free"
+        },
+        {
+          "name": "Pro",
+          "price": "Check regional/cycle offer",
+          "billing": "paid",
+          "included": [
+            "Full library",
+            "1500 MCP credits/month",
+            "4K Studio"
+          ],
+          "limits": [
+            "Credits reset1st"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Team annual",
+          "price": "$16/seat/month",
+          "billing": "yearly",
+          "included": [
+            "Pro",
+            "Shared collections",
+            "Admin roles"
+          ],
+          "limits": [
+            "2-seat minimum"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Team monthly",
+          "price": "$20/seat/month",
+          "billing": "monthly",
+          "included": [
+            "Team"
+          ],
+          "limits": [
+            "2-seat minimum"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Contact",
+          "billing": "quote",
+          "included": [
+            "SSO/custom invoicing"
+          ],
+          "limits": [
+            "20+ seats"
+          ],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://appllama.io/pricing",
+      "paidPlansAvailable": true,
+      "display": {
+        "headline": "Free preview + paid plans",
+        "detail": "Every app welcome screen and two newest apps are free. Pro unlocks the full library and 1,500 MCP credits/month."
+      }
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://appllama.io/",
+        "finalUrl": "https://appllama.io/",
+        "httpStatus": 200,
+        "title": "Appllama - Discover winning app designs, then build your own"
+      },
+      {
+        "sourceUrl": "https://appllama.io/pricing",
+        "finalUrl": "https://appllama.io/pricing",
+        "httpStatus": 200,
+        "title": "Pricing | Appllama"
+      },
+      {
+        "sourceUrl": "https://appllama.io/mcp",
+        "finalUrl": "https://appllama.io/mcp",
+        "httpStatus": 200,
+        "title": "Try the MCP | Appllama"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://appllama.io/mcp"
+      },
+      {
+        "platform": "ChatGPT",
+        "sourceUrl": "https://appllama.io/mcp"
+      },
+      {
+        "platform": "Codex",
+        "sourceUrl": "https://appllama.io/mcp"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://appllama.io/mcp"
+      },
+      {
+        "platform": "VS Code",
+        "sourceUrl": "https://appllama.io/mcp"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://appllama.io/pricing",
+        "excerpt": " same account and Pro follows you. Can my AI agent use Appllama? Yes \u2014 Pro includes the Appllama MCP. Connect mcp.appllama.io to Claude, Cursor, Codex, or any MCP client and your agent can research apps, screens, flows, and UI elements with 1,500 credits every month \u2014 they reset on the 1st. How does the Team plan work? Seat-based, minimum two seats \u2014 $16 a seat per month billed year"
+      }
+    ],
+    "capabilityFree": {
+      "mcp": false,
+      "skills": true
+    },
+    "integrationUrls": {
+      "mcp": "https://appllama.io/mcp",
+      "skills": "https://github.com/appllama/appllama-skills"
+    }
+  },
+  "maxibestof": {
+    "requirements": {
+      "mcp": "MaxiBestOf account and browser OAuth; pricing not stated",
+      "api": "Developers & API documentation linked; authentication, plan and endpoint details not yet established."
+    },
+    "notes": [
+      "ChatGPT host requires Plus/Pro/Team, independent of vendor pricing. Adobe Fonts premium advertisement is not MaxiBestOf access pricing."
+    ],
+    "pricing": {
+      "summary": "Public gallery; MCP price not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://maxibestof.one/mcp",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://maxibestof.one/",
+        "finalUrl": "https://maxibestof.one/",
+        "httpStatus": 200,
+        "title": "Web Design Inspiration, Sections & Fonts | MaxiBestOf"
+      },
+      {
+        "sourceUrl": "https://maxibestof.one/mcp",
+        "finalUrl": "https://maxibestof.one/mcp",
+        "httpStatus": 200,
+        "title": "Web Design Inspiration MCP Server | MaxiBestOf"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://maxibestof.one/mcp"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://maxibestof.one/mcp"
+      },
+      {
+        "platform": "Lovable",
+        "sourceUrl": "https://maxibestof.one/mcp"
+      },
+      {
+        "platform": "ChatGPT",
+        "sourceUrl": "https://maxibestof.one/mcp"
+      },
+      {
+        "platform": "Codex",
+        "sourceUrl": "https://maxibestof.one/mcp"
+      },
+      {
+        "platform": "OpenCode",
+        "sourceUrl": "https://maxibestof.one/mcp"
+      },
+      {
+        "platform": "Windsurf",
+        "sourceUrl": "https://maxibestof.one/mcp"
+      },
+      {
+        "platform": "VS Code",
+        "sourceUrl": "https://maxibestof.one/mcp"
+      }
+    ],
+    "integrationUrls": {
+      "api": "https://maxibestof.one/developers"
+    }
+  },
+  "devault-design-md": {
+    "requirements": {
+      "markdown": "DESIGN.md library free noauth",
+      "mcp": "Pro; source says Claude Code/Cursor/any AI client",
+      "figmaPlugin": "Free-pool access free, full collection Pro"
+    },
+    "notes": [
+      "7-day Pro trial needs a card. Don't imply card-required trial for free DESIGN.md resource."
+    ],
+    "pricing": {
+      "summary": "DESIGN.md library free without account/card; wider library free pool and Pro $108/year; MCP Pro-only.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "DESIGN.md",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "2383 design systems"
+          ],
+          "limits": [
+            "No account/card required"
+          ],
+          "planType": "free"
+        },
+        {
+          "name": "Free",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "~1050-design pool",
+            "Figma plugin free pool"
+          ],
+          "limits": [
+            "Full library/MCP not included"
+          ],
+          "planType": "free"
+        },
+        {
+          "name": "Pro annual",
+          "price": "$108",
+          "billing": "yearly",
+          "included": [
+            "Complete library",
+            "Full Figma plugin",
+            "MCP"
+          ],
+          "limits": [
+            "$9/month equivalent"
+          ],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://devault.design/pricing",
+      "paidPlansAvailable": true
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://devault.design/design-md",
+        "finalUrl": "https://devault.design/design-md",
+        "httpStatus": 200,
+        "title": "DESIGN.md examples for AI agents \u2014 Devault"
+      },
+      {
+        "sourceUrl": "https://devault.design/pricing",
+        "finalUrl": "https://devault.design/pricing",
+        "httpStatus": 200,
+        "title": "Pricing \u2014 Devault"
+      },
+      {
+        "sourceUrl": "https://devault.design/design-md/pricing-comparison",
+        "finalUrl": "https://devault.design/design-md/pricing-comparison",
+        "httpStatus": 200,
+        "title": "Pricing & Comparison \u2014 DESIGN.md examples | Devault"
+      },
+      {
+        "sourceUrl": "https://devault.design/design-md/pricing-comparison/subcritical-light--fbb5743b",
+        "finalUrl": "https://devault.design/design-md/pricing-comparison/subcritical-light--fbb5743b",
+        "httpStatus": 200,
+        "title": "Subcritical Light \u2014 DESIGN.md & design tokens | Devault"
+      },
+      {
+        "sourceUrl": "https://devault.design/design-md/pricing-comparison/synaptic-clinical-matrix--db2b303a",
+        "finalUrl": "https://devault.design/design-md/pricing-comparison/synaptic-clinical-matrix--db2b303a",
+        "httpStatus": 200,
+        "title": "Synaptic Clinical Matrix \u2014 DESIGN.md & design tokens | Devault"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://devault.design/pricing"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://devault.design/pricing"
+      },
+      {
+        "platform": "Figma",
+        "sourceUrl": "https://devault.design/pricing"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://devault.design/pricing",
+        "excerpt": " Figma plugin over that same pool. The DESIGN.md library of 2,383 design systems is free for everyone to copy, with no account and no card. How does the 7-day free trial work? What do I unlock with Pro? Is the Figma plugin included? Does my plan include the MCP server? How often is new content added? Can I cancel my subscription anytime? Can I use the assets for client work? Do you "
+      },
+      {
+        "sourceUrl": "https://devault.design/pricing",
+        "excerpt": "lection Exclusive concepts & flows MCP server for Claude Code, Cursor & any AI client 1000+ weekly design updates HD downloads Boards & bookmarks UI evolution timelines Email template library Trusted by designers at Compare plans Choose your workspace plan according to your organisational plan Library access Real-world designs Exclusive concepts Flows UI Evolution Email templates Vi"
+      }
+    ],
+    "additionalIntegrations": [
+      {
+        "kind": "figmaPlugin",
+        "label": "Devault for Figma",
+        "url": "https://devault.design/#figma-plugin",
+        "sourceUrl": "https://devault.design/pricing",
+        "requirements": "Free plan plugin limited to free pool; full collection requires Pro. Plugin linked from official site.",
+        "freeAccess": true
+      }
+    ],
+    "capabilityFree": {
+      "mcp": false,
+      "markdown": true,
+      "figmaPlugin": true
+    },
+    "integrationUrls": {
+      "mcp": "https://devault.design/mcp"
+    }
+  },
+  "katagami": {
+    "requirements": {
+      "mcp": "Remote https://katagami.ai/mcp plus Google sign-in"
+    },
+    "notes": [
+      "Connection reads library and saves to private library. Documented clients include Claude,ChatGPT,Codex,Cursor,Perplexity and others; signup is required."
+    ],
+    "pricing": {
+      "summary": "Public library; paid pricing not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://katagami.ai/connect",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://katagami.ai/",
+        "finalUrl": "https://katagami.ai/",
+        "httpStatus": 200,
+        "title": "Katagami: ingredients for creativity"
+      },
+      {
+        "sourceUrl": "https://katagami.ai/connect",
+        "finalUrl": "https://katagami.ai/connect",
+        "httpStatus": 200,
+        "title": "MCP \u00b7 Katagami"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://katagami.ai/connect"
+      },
+      {
+        "platform": "ChatGPT",
+        "sourceUrl": "https://katagami.ai/connect"
+      },
+      {
+        "platform": "Codex",
+        "sourceUrl": "https://katagami.ai/connect"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://katagami.ai/connect"
+      },
+      {
+        "platform": "Grok",
+        "sourceUrl": "https://katagami.ai/connect"
+      },
+      {
+        "platform": "Perplexity",
+        "sourceUrl": "https://katagami.ai/connect"
+      }
+    ],
+    "integrationUrls": {
+      "mcp": "https://katagami.ai/connect"
+    }
+  },
+  "inspo-mcp": {
+    "requirements": {
+      "mcp": "Hosted noauth remote MCP, per-IP rate limits",
+      "markdown": "DESIGN.md per site"
+    },
+    "notes": [
+      "Do not equate third-party reference screenshots with MIT-licensed source assets; credit authors."
+    ],
+    "pricing": {
+      "summary": "Free hosted MCP, noauth, no tiers/paywall; open-source MIT.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "Screens",
+            "Components",
+            "DESIGN.md",
+            "MCP"
+          ],
+          "limits": [
+            "Per-IP rate limits",
+            "Read-only catalog"
+          ],
+          "planType": "free"
+        }
+      ],
+      "sourceUrl": "https://inspomcp.dev/mcp",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://inspomcp.dev/",
+        "finalUrl": "https://inspomcp.dev/",
+        "httpStatus": 200,
+        "title": "Inspo - Real websites worth studying."
+      },
+      {
+        "sourceUrl": "https://inspomcp.dev/mcp",
+        "finalUrl": "https://inspomcp.dev/mcp",
+        "httpStatus": 200,
+        "title": "MCP - Inspo"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://inspomcp.dev/mcp",
+        "freeAccess": true
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://inspomcp.dev/mcp",
+        "freeAccess": true
+      },
+      {
+        "platform": "Codex",
+        "sourceUrl": "https://inspomcp.dev/mcp",
+        "freeAccess": true
+      },
+      {
+        "platform": "VS Code",
+        "sourceUrl": "https://inspomcp.dev/mcp",
+        "freeAccess": true
+      },
+      {
+        "platform": "Windsurf",
+        "sourceUrl": "https://inspomcp.dev/mcp",
+        "freeAccess": true
+      },
+      {
+        "platform": "Zed",
+        "sourceUrl": "https://inspomcp.dev/mcp",
+        "freeAccess": true
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://inspomcp.dev/mcp",
+        "excerpt": "P About 912 \u2318K For coding agents \u00b7 free, hosted, no auth Your agent doesn\u2019t have taste. Lend it some. One install gives your agent 2,320 real screens across 832 curated sites , 68 reference components , and a DESIGN.md per site - palette roles, type ramp, spacing, already extracted. One command Ask your agent Claude Code Cursor Codex VS Code Windsurf Zed Endpoint Detects Claude Code"
+      },
+      {
+        "sourceUrl": "https://inspomcp.dev/mcp",
+        "excerpt": "y Together AI . Free for everyone. No tiers, no paywall. The catalogue is read-only. The hosted endpoint is free and unauthenticated but abuse-resistant: the one path that fetches an outside URL is SSRF-guarded, and every request is rate-limited per IP. About + self-host \u2192 Inspo A thousand websites worth studying. Typefaces Fraunces Inter Tight Built on Next.js Tailwind Postgres Tog"
+      }
+    ],
+    "capabilityFree": {
+      "mcp": true,
+      "markdown": true
+    },
+    "integrationUrls": {
+      "mcp": "https://inspomcp.dev/mcp"
+    }
+  },
+  "ui-skills": {
+    "requirements": {
+      "mcp": "Public documented endpoint/list_skills/get_skill",
+      "skills": "npx ui-skills or npx skills add verified owner repository",
+      "markdown": "Public skill pages"
+    },
+    "notes": [
+      "Skill code must be reviewed before install; no API product automatically inferred from MCP."
+    ],
+    "pricing": {
+      "summary": "Public CLI, skill Markdown and MCP docs; paid pricing not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://www.ui-skills.com/mcp/docs",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.ui-skills.com/",
+        "finalUrl": "https://www.ui-skills.com/",
+        "httpStatus": 200,
+        "title": "UI Skills for Design Engineers | UI Skills"
+      },
+      {
+        "sourceUrl": "https://www.ui-skills.com/mcp/docs",
+        "finalUrl": "https://www.ui-skills.com/mcp/docs",
+        "httpStatus": 200,
+        "title": "MCP | UI Skills"
+      },
+      {
+        "sourceUrl": "https://www.ui-skills.com/skills/ibelick/improve-ui",
+        "finalUrl": "https://www.ui-skills.com/skills/ibelick/improve-ui",
+        "httpStatus": 200,
+        "title": "improve-ui Skill - ibelick | UI Skills"
+      },
+      {
+        "sourceUrl": "https://www.ui-skills.com/skills/emilkowalski/improve-animations",
+        "finalUrl": "https://www.ui-skills.com/skills/emilkowalski/improve-animations",
+        "httpStatus": 200,
+        "title": "improve-animations Skill - emilkowalski | UI Skills"
+      },
+      {
+        "sourceUrl": "https://www.ui-skills.com/skills/millionco/improve-react",
+        "finalUrl": "https://www.ui-skills.com/skills/millionco/improve-react",
+        "httpStatus": 200,
+        "title": "improve-react Skill - millionco | UI Skills"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "capabilityFree": {
+      "skills": true,
+      "markdown": true
+    }
+  },
+  "skills-sh": {
+    "requirements": {
+      "skills": "npx skills add owner/repo; repository license/safety vary",
+      "markdown": "Skill content displayed publicly",
+      "api": "Native catalog REST API requires Vercel OIDC token, scoped to team/project;600requests/minute; publicwebsite/CLI separate"
+    },
+    "notes": [
+      "No MCP established from directory containing other MCP skills. CLI default anonymous install telemetry noted; do not promise no telemetry."
+    ],
+    "pricing": {
+      "summary": "Open-source skills ecosystem and CLI; paid prices not established.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://www.skills.sh/docs",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.skills.sh/",
+        "finalUrl": "https://www.skills.sh/",
+        "httpStatus": 200,
+        "title": "The Agent Skills Directory"
+      },
+      {
+        "sourceUrl": "https://www.skills.sh/obra/superpowers/writing-plans",
+        "finalUrl": "https://www.skills.sh/obra/superpowers/writing-plans",
+        "httpStatus": 200,
+        "title": "writing-plans \u2014 obra/superpowers"
+      },
+      {
+        "sourceUrl": "https://www.skills.sh/docs",
+        "finalUrl": "https://www.skills.sh/docs",
+        "httpStatus": 200,
+        "title": "Documentation | Skills"
+      },
+      {
+        "sourceUrl": "https://www.skills.sh/docs/cli",
+        "finalUrl": "https://www.skills.sh/docs/cli",
+        "httpStatus": 200,
+        "title": "CLI | Skills Documentation"
+      },
+      {
+        "sourceUrl": "https://www.skills.sh/docs/customize",
+        "finalUrl": "https://www.skills.sh/docs/customize",
+        "httpStatus": 200,
+        "title": "Customize repo pages | Skills Documentation"
+      },
+      {
+        "sourceUrl": "https://www.skills.sh/docs/api",
+        "httpStatus": 200,
+        "title": "API Reference | Skills Documentation"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://www.skills.sh/docs"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://www.skills.sh/docs"
+      },
+      {
+        "platform": "Codex",
+        "sourceUrl": "https://www.skills.sh/docs"
+      },
+      {
+        "platform": "GitHub Copilot",
+        "sourceUrl": "https://www.skills.sh/docs"
+      },
+      {
+        "platform": "Windsurf",
+        "sourceUrl": "https://www.skills.sh/docs"
+      },
+      {
+        "platform": "Gemini",
+        "sourceUrl": "https://www.skills.sh/docs"
+      },
+      {
+        "platform": "Cline",
+        "sourceUrl": "https://www.skills.sh/docs"
+      }
+    ],
+    "additionalIntegrations": [
+      {
+        "kind": "api",
+        "label": "Native catalog REST API",
+        "url": "https://www.skills.sh/docs/api",
+        "sourceUrl": "https://www.skills.sh/docs/api",
+        "requirements": "Vercel project OIDC token required; scoped to team/project, 600 requests/minute. Public website/CLI separate.",
+        "freeAccess": null
+      },
+      {
+        "kind": "skills",
+        "label": "Agent skills CLI",
+        "url": "https://www.skills.sh/docs/cli",
+        "sourceUrl": "https://www.skills.sh/docs",
+        "requirements": "npx skills add owner/repo; review each third-party skill and its license. Default anonymous installation telemetry.",
+        "freeAccess": true
+      },
+      {
+        "kind": "markdown",
+        "label": "Public skill instructions",
+        "url": "https://www.skills.sh/obra/superpowers/writing-plans",
+        "sourceUrl": "https://www.skills.sh/obra/superpowers/writing-plans",
+        "requirements": "Public skill Markdown; review repository license before reuse.",
+        "freeAccess": true
+      }
+    ],
+    "capabilityFree": {
+      "skills": true,
+      "markdown": true
+    }
+  },
+  "prompts-chat": {
+    "requirements": {
+      "mcp": "Public search mostfeatures noauth; API key for writes/private prompts",
+      "api": "Same MCP endpoint can be called via HTTP; API key scoped private/write features",
+      "markdown": "Public prompt content",
+      "skills": "Dedicated skill content visible"
+    },
+    "notes": [
+      "Listed clients VSCode,Windsurf,Cursor,Claude,Codex,Gemini. MCP includes save_prompt requiring auth; read-only promise must be scoped."
+    ],
+    "pricing": {
+      "summary": "Public prompts and MCP-first API; most API features need no authentication. API key required for saves and private prompts.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://prompts.chat/docs/api",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://prompts.chat/",
+        "finalUrl": "https://prompts.chat/",
+        "httpStatus": 200,
+        "title": "prompts.chat - AI Prompts Community"
+      },
+      {
+        "sourceUrl": "https://prompts.chat/docs/self-hosting",
+        "finalUrl": "https://prompts.chat/docs/self-hosting",
+        "httpStatus": 200,
+        "title": "Self-Hosting Guide - prompts.chat | prompts.chat"
+      },
+      {
+        "sourceUrl": "https://prompts.chat/docs/api",
+        "finalUrl": "https://prompts.chat/docs/api",
+        "httpStatus": 200,
+        "title": "API Documentation - prompts.chat | prompts.chat"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "VS Code",
+        "sourceUrl": "https://prompts.chat/docs/api"
+      },
+      {
+        "platform": "Windsurf",
+        "sourceUrl": "https://prompts.chat/docs/api"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://prompts.chat/docs/api"
+      },
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://prompts.chat/docs/api"
+      },
+      {
+        "platform": "Codex",
+        "sourceUrl": "https://prompts.chat/docs/api"
+      },
+      {
+        "platform": "Gemini",
+        "sourceUrl": "https://prompts.chat/docs/api"
+      }
+    ],
+    "capabilityFree": {
+      "mcp": true,
+      "api": true
+    }
+  },
+  "adpromptlab": {
+    "requirements": {},
+    "notes": [
+      "Browsable AI-generated ad examples and creative metadata. No MCP/API established."
+    ],
+    "pricing": {
+      "summary": "Open-source ad-creative gallery; prices not established.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://www.adpromptlab.com/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.adpromptlab.com/",
+        "finalUrl": "https://www.adpromptlab.com/",
+        "httpStatus": 200,
+        "title": "AdPromptLab - AI Ad Creative Gallery"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "brand-guidelines-brandguidelines-net": {
+    "requirements": {},
+    "notes": [
+      "All rights belong to authors/brand owners. References are not assets automatically licensed for reuse."
+    ],
+    "pricing": {
+      "summary": "Public brand guideline showcase; pricing not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://www.brandguidelines.net/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.brandguidelines.net/",
+        "finalUrl": "https://www.brandguidelines.net/",
+        "httpStatus": 200,
+        "title": "The Brand Styleguide Document Showcase"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "brand-new-underconsideration": {
+    "requirements": {},
+    "notes": [
+      "All individual posts beyond before/after header image paywalled; no trial. Individual and Team monthly/annual plans. Exact price not visible in public subscribe text. Hardship free subscription available by request.",
+      "Independent actual /subscribe page fetched successfully; see qa/extra-linked-source-review.json."
+    ],
+    "pricing": {
+      "summary": "Paid subscription for full posts/comments/podcast/RSS; Individual and Team monthly/annual options; no free trial. Exact current amounts not established.",
+      "freeAccess": false,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://www.underconsideration.com/brandnew/subscribe",
+      "paidPlansAvailable": true,
+      "display": {
+        "headline": "Paid subscription",
+        "detail": "Full posts require an Individual or Team subscription. Check the source for current amounts."
+      }
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.underconsideration.com/brandnew/",
+        "finalUrl": "https://www.underconsideration.com/brandnew/",
+        "httpStatus": 200,
+        "title": "Brand New"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "rebrand-gallery": {
+    "requirements": {
+      "mcp": "Pro/Rebrand MCP beta; docs/endpoint not yet verified"
+    },
+    "notes": [
+      "Text extraction places feature labels in both tier columns without true checkbox states. Use clearproentitlement or mark unknown; do not promise free MCP. \u20ac99 listing fee is submission placement, not browse subscription."
+    ],
+    "pricing": {
+      "summary": "Free limited account and paid Pro. Dynamic Pro amount not safely extractable.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "\u20ac0",
+          "billing": "free",
+          "included": [
+            "Every intro/bento",
+            "Brand colors/typefaces"
+          ],
+          "limits": [
+            "200 shots/day",
+            "1 collection",
+            "Limited search/filter/visual search"
+          ],
+          "planType": "free"
+        },
+        {
+          "name": "Pro",
+          "price": "Check current plans",
+          "billing": "monthly/yearly",
+          "included": [
+            "All14318 shots",
+            "Unlimitedsearch/collections",
+            "AI search",
+            "Rebrand MCP beta"
+          ],
+          "limits": [],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://www.rebrand.gallery/pricing",
+      "paidPlansAvailable": true,
+      "display": {
+        "headline": "Free preview + paid Pro",
+        "detail": "Free account: 200 shots/day and one collection. Pro opens the complete library; check current pricing."
+      }
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.rebrand.gallery/",
+        "finalUrl": "https://www.rebrand.gallery/",
+        "httpStatus": 200,
+        "title": "Rebrand Gallery \u2014 Best Rebrands & Brand Identity Inspiration"
+      },
+      {
+        "sourceUrl": "https://www.rebrand.gallery/pricing",
+        "finalUrl": "https://www.rebrand.gallery/pricing",
+        "httpStatus": 200,
+        "title": "Rebrand Pro \u2014 Pricing and plans"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "capabilityFree": {
+      "mcp": false
+    }
+  },
+  "adsee-ai": {
+    "requirements": {
+      "mcp": "Official mcp.adsee.ai/mcp; OAuth sign-in; exact tier entitlement not stated",
+      "api": "API access is listed under Custom plan. Contact sales for scope, authentication and usage terms."
+    },
+    "notes": [
+      "Displayed $65/month yearly Starter and $112/month yearly Pro (rounded equivalent). Free demo doesn't prove free full library/MCP. Ad spend estimates and competitorproduct prices are not vendor fees."
+    ],
+    "pricing": {
+      "summary": "Free start/demo plus paid Starter $780/year and Pro $1340/year; custom seats/volume.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Starter annual",
+          "price": "$780",
+          "billing": "yearly",
+          "included": [
+            "Ad search",
+            "Spend estimates",
+            "Landing pages"
+          ],
+          "limits": [
+            "20 AI tokens/month",
+            "Last90days"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Pro annual",
+          "price": "$1340",
+          "billing": "yearly",
+          "included": [
+            "Starter",
+            "Placement data",
+            "Fullhistory"
+          ],
+          "limits": [
+            "200 AI tokens/month"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Custom",
+          "price": "Contact",
+          "billing": "quote",
+          "included": [],
+          "limits": [],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://www.adsee.ai/",
+      "paidPlansAvailable": true,
+      "freeAccessType": "limited_preview",
+      "display": {
+        "headline": "Free demo + paid plans",
+        "detail": "Starter $780/year; Pro $1,340/year. Full access and MCP entitlement depend on your account."
+      }
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.adsee.ai/",
+        "finalUrl": "https://www.adsee.ai/",
+        "httpStatus": 200,
+        "title": "AdSee AI \u2014 YouTube Ad Intelligence Platform & Ad Examples"
+      },
+      {
+        "sourceUrl": "https://www.adsee.ai/cdn-cgi/l/email-protection",
+        "finalUrl": null,
+        "httpStatus": "unavailable",
+        "title": null
+      },
+      {
+        "sourceUrl": "https://www.adsee.ai/#mcp",
+        "finalUrl": "https://www.adsee.ai/#mcp",
+        "httpStatus": 200,
+        "title": "AdSee AI \u2014 YouTube Ad Intelligence Platform & Ad Examples"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://www.adsee.ai/#mcp"
+      },
+      {
+        "platform": "ChatGPT",
+        "sourceUrl": "https://www.adsee.ai/#mcp"
+      }
+    ],
+    "capabilityFree": {
+      "api": false
+    },
+    "integrationUrls": {
+      "mcp": "https://www.adsee.ai/#mcp"
+    }
+  },
+  "darkugc": {
+    "requirements": {},
+    "notes": [
+      "Google/X/email sign-in for cross-device saves. Embedded creator videos and research features not proof of MCP/API or licensed creative reuse."
+    ],
+    "pricing": {
+      "summary": "Public UGC library and account signup; pricing not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://darkugc.com/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://darkugc.com/",
+        "finalUrl": "https://darkugc.com/",
+        "httpStatus": 200,
+        "title": "UGC Video Examples for App Marketing | DarkUGC"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "the-artoo-swipe-file": {
+    "requirements": {},
+    "notes": [
+      "Source says email gives instant no-password access and agrees to Artoo marketing. Initial server HTML zeroads is loading/gate state, not proof empty library."
+    ],
+    "pricing": {
+      "summary": "Free email-gated static-ad library; signup also opts in to Artoo emails.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Free library",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "Allads after email entry"
+          ],
+          "limits": [
+            "Email marketing opt-in"
+          ],
+          "planType": "free"
+        }
+      ],
+      "sourceUrl": "https://swipe.artoodesign.com/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://swipe.artoodesign.com/",
+        "finalUrl": "https://swipe.artoodesign.com/",
+        "httpStatus": 200,
+        "title": "The Artoo Swipe File"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "sprites-ads-library": {
+    "requirements": {},
+    "notes": [
+      "Vendor MCP operates paid marketing accounts, not documented as free reference-gallery access. Parentplansfrom$66/month billedyearly,7-day trial$1; do not apply parent price togallery or callMCPfree."
+    ],
+    "pricing": {
+      "summary": "Free reference ads library; parent Sprites marketing product is paid and separate.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://www.sprites.ai/ads-library",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [
+      "mcp",
+      "api"
+    ],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.sprites.ai/ads-library",
+        "finalUrl": "https://www.sprites.ai/ads-library",
+        "httpStatus": 200,
+        "title": "Ads Library: Search Real Ads From 200 Companies, Free | Sprites"
+      },
+      {
+        "sourceUrl": "https://www.sprites.ai/pricing",
+        "finalUrl": "https://www.sprites.ai/pricing",
+        "httpStatus": 200,
+        "title": "Sprites Pricing: Plans for AI Ads and Marketing Agents"
+      },
+      {
+        "sourceUrl": "https://www.sprites.ai/mcp",
+        "finalUrl": "https://www.sprites.ai/mcp",
+        "httpStatus": 200,
+        "title": "Marketing MCP Server for Claude, ChatGPT & Cursor | Sprites"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://www.sprites.ai/ads-library",
+        "excerpt": "earch Real Ads From 200 Companies, Free | Sprites Sprites.ai Product Solutions Resources Customers Pricing Sign in Get a demo Start 7-day trial \u2192 \u2192 Start 7-day trial \u2192 \u2192 Sprites.ai Product Run ads Meta Ads Facebook and Instagram, scaled Google Ads Search, PMax and Shopping LinkedIn Ads B2B targeting and ABM TikTok Ads Short-form video that converts Reddit Ads Reach communities by in"
+      }
+    ]
+  },
+  "hookest": {
+    "requirements": {
+      "mcp": "Pro subscription",
+      "api": "Separate Builder/Growth/Scale API subscription; not included Pro"
+    },
+    "notes": [
+      "Comparison labels flatten disabled checkmarks into text, so dedicated feature docs override accidental Free-row MCP/API listing."
+    ],
+    "pricing": {
+      "summary": "Free hook library/trend radar; Pro $4.99/month adds MCP; Creator $19.99/month; public API separate paid product.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "Hook library",
+            "Trend radar"
+          ],
+          "limits": [
+            "No card"
+          ],
+          "planType": "free"
+        },
+        {
+          "name": "Pro",
+          "price": "$4.99",
+          "billing": "monthly",
+          "included": [
+            "MCP",
+            "Competitor listening",
+            "300AIvideo credits"
+          ],
+          "limits": [
+            "API not included"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Creator",
+          "price": "$19.99",
+          "billing": "monthly",
+          "included": [
+            "Pro",
+            "1000AIvideo credits"
+          ],
+          "limits": [],
+          "planType": "paid"
+        },
+        {
+          "name": "API Builder",
+          "price": "$29",
+          "billing": "monthly",
+          "included": [
+            "1000API credits",
+            "API keys/webhook"
+          ],
+          "limits": [],
+          "planType": "paid"
+        },
+        {
+          "name": "API Growth",
+          "price": "$99",
+          "billing": "monthly",
+          "included": [
+            "5000API credits"
+          ],
+          "limits": [],
+          "planType": "paid"
+        },
+        {
+          "name": "API Scale",
+          "price": "$299",
+          "billing": "monthly",
+          "included": [
+            "25000API credits"
+          ],
+          "limits": [],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://hookest.com/pricing",
+      "paidPlansAvailable": true
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://hookest.com/",
+        "finalUrl": "https://hookest.com/",
+        "httpStatus": 200,
+        "title": "Viral Hooks for Instagram, TikTok & YouTube Shorts | Hookest"
+      },
+      {
+        "sourceUrl": "https://hookest.com/pricing",
+        "finalUrl": "https://hookest.com/pricing",
+        "httpStatus": 200,
+        "title": "Pricing \u2014 Hookest"
+      },
+      {
+        "sourceUrl": "https://hookest.com/features/mcp-server",
+        "finalUrl": "https://hookest.com/features/mcp-server",
+        "httpStatus": 200,
+        "title": "Use Hookest in ChatGPT, Claude & Gemini via MCP"
+      },
+      {
+        "sourceUrl": "https://hookest.com/features/api",
+        "finalUrl": "https://hookest.com/features/api",
+        "httpStatus": 200,
+        "title": "Hook and Virality Prediction API | Hookest"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://hookest.com/features/mcp-server"
+      },
+      {
+        "platform": "ChatGPT",
+        "sourceUrl": "https://hookest.com/features/mcp-server"
+      },
+      {
+        "platform": "Gemini",
+        "sourceUrl": "https://hookest.com/features/mcp-server"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://hookest.com/features/api",
+        "excerpt": "ion: Bearer hk_live_...\" API plans The public API is a separate product. Pro does not include API keys or credits. Builder $29 /month 1,000 credits / month API keys and webhook Predict and hook library Get started Growth Recommended $99 /month 5,000 credits / month API keys and webhook Predict and hook library Get started Scale $299 /month 25,000 credits / month API keys and webhook"
+      },
+      {
+        "sourceUrl": "https://hookest.com/features/mcp-server",
+        "excerpt": " to Hookest to browse viral hooks. Do I need a paid plan to use MCP? Hookest MCP is part of Pro. Visit the pricing page to review current plan details and what\u2019s included. What can I ask Hookest through Claude or ChatGPT? Ask Hookest to find viral hooks in a niche, analyze why a hook works, surface trends on TikTok or Reels, or compare styles across categories. The AI assistant answ"
+      }
+    ],
+    "capabilityFree": {
+      "mcp": false,
+      "api": false
+    }
+  },
+  "trendtrack": {
+    "requirements": {
+      "mcp": "Paid plan/credit entitlement; OAuth; read-only",
+      "api": "REST API with account/plancredits; same data",
+      "browserExtension": "Official free Chrome extension; usage/feature limitsdependplan"
+    },
+    "notes": [
+      "Named pricing comparison provides readable yearly equivalents despite animated digit wheels. Confirm exactStarterMCP exclusion before claiming; mainAPIquota comparison not captured booleanicons."
+    ],
+    "pricing": {
+      "summary": "Paid Starter/Pro/Business and Enterprise; public tools offered separately. Yearly equivalents$34/$62/$111 per month.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Starter",
+          "price": "$34/month",
+          "billing": "yearly",
+          "included": [
+            "Shops/ad/email research"
+          ],
+          "limits": [
+            "1user",
+            "5lookups/week",
+            "2brandtrackers"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Pro",
+          "price": "$62/month",
+          "billing": "yearly",
+          "included": [
+            "Expandedresearch",
+            "API/MCP"
+          ],
+          "limits": [
+            "1user",
+            "30lookups/week",
+            "10brandtrackers"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Business",
+          "price": "$111/month",
+          "billing": "yearly",
+          "included": [
+            "Expandedresearch",
+            "API/MCP"
+          ],
+          "limits": [
+            "3users",
+            "20brandtrackers"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Contact",
+          "billing": "quote",
+          "included": [
+            "CustomAPI contract"
+          ],
+          "limits": [],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://www.trendtrack.io/pricing",
+      "paidPlansAvailable": true
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.trendtrack.io/",
+        "finalUrl": "https://www.trendtrack.io/",
+        "httpStatus": 200,
+        "title": "TrendTrack - Find What's Winning in Ecom with the Most Accurate Data"
+      },
+      {
+        "sourceUrl": "https://www.trendtrack.io/pricing",
+        "finalUrl": "https://www.trendtrack.io/pricing",
+        "httpStatus": 200,
+        "title": "Pricing Plans | TrendTrack Ecommerce Intelligence"
+      },
+      {
+        "sourceUrl": "https://www.trendtrack.io/features/mcp",
+        "finalUrl": "https://www.trendtrack.io/features/mcp",
+        "httpStatus": 200,
+        "title": "MCP: Connect TrendTrack's Ecommerce Data to Your AI | TrendTrack"
+      },
+      {
+        "sourceUrl": "https://www.trendtrack.io/tools/free-trendtrack-chrome-extension",
+        "finalUrl": "https://www.trendtrack.io/tools/free-trendtrack-chrome-extension",
+        "httpStatus": 200,
+        "title": "Free Trendtrack Chrome Extension | TrendTrack Free Tools"
+      },
+      {
+        "sourceUrl": "https://www.trendtrack.io/tools/best-shopify-subscription-calculator",
+        "finalUrl": "https://www.trendtrack.io/tools/best-shopify-subscription-calculator",
+        "httpStatus": 200,
+        "title": "Shopify Subscription Calculator | TrendTrack Free Tools"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "capabilityFree": {
+      "mcp": false,
+      "api": false
+    },
+    "integrationUrls": {
+      "mcp": "https://www.trendtrack.io/features/mcp",
+      "api": "https://www.trendtrack.io/features/mcp"
+    }
+  },
+  "gethookd": {
+    "requirements": {
+      "mcp": "Everyannualtier or Team/Agency monthly; OAuth account",
+      "api": "Everyannualtier or Team/Agency monthly; authenticated"
+    },
+    "notes": [
+      "Trial notpermanentfree. Allannualtiers rule explicitly in dedicatedMCPFAQ; homepage heroTeam+Agency wording incomplete."
+    ],
+    "pricing": {
+      "summary": "Seven-day $0 trial followed by paid plans. API and MCP are included on every annual tier, or Team and Agency monthly.",
+      "freeAccess": false,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Starter annual",
+          "price": "$19/month",
+          "billing": "yearly",
+          "included": [
+            "Ad library",
+            "API/MCP"
+          ],
+          "limits": [
+            "600credits/year",
+            "1seat"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Starter monthly",
+          "price": "$29",
+          "billing": "monthly",
+          "included": [
+            "Ad library"
+          ],
+          "limits": [
+            "50credits/month",
+            "NoAPI/MCP"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Pro annual",
+          "price": "$32/month",
+          "billing": "yearly",
+          "included": [
+            "Ad library",
+            "API/MCP"
+          ],
+          "limits": [
+            "1800credits/year",
+            "3seats"
+          ],
+          "planType": "paid"
+        },
+        {
+          "name": "Pro monthly",
+          "price": "$49",
+          "billing": "monthly",
+          "included": [
+            "Ad library"
+          ],
+          "limits": [
+            "150credits/month",
+            "NoAPI/MCP"
+          ],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://www.gethookd.ai/mcp",
+      "paidPlansAvailable": true,
+      "freeAccessType": "trial",
+      "trialAvailable": true,
+      "accessLabel": "7-day trial + paid plans",
+      "model": "paid",
+      "display": {
+        "headline": "7-day trial + paid plans",
+        "detail": "Starter $29/month or $19/month billed yearly. API/MCP depends on tier and billing cycle."
+      }
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.gethookd.ai/",
+        "finalUrl": "https://www.gethookd.ai/",
+        "httpStatus": 200,
+        "title": "GetHookd | Facebook Ads Library On Steroids"
+      },
+      {
+        "sourceUrl": "https://www.gethookd.ai/mcp",
+        "finalUrl": "https://www.gethookd.ai/mcp/",
+        "httpStatus": 200,
+        "title": "MCP Server | Connect GetHookd to Your AI Workflow"
+      },
+      {
+        "sourceUrl": "https://www.gethookd.ai/api",
+        "finalUrl": "https://www.gethookd.ai/api/",
+        "httpStatus": 200,
+        "title": "REST API | Build with GetHookd Ad Intelligence"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "platforms": [
+      {
+        "platform": "Claude",
+        "sourceUrl": "https://www.gethookd.ai/mcp"
+      },
+      {
+        "platform": "ChatGPT",
+        "sourceUrl": "https://www.gethookd.ai/mcp"
+      },
+      {
+        "platform": "Gemini",
+        "sourceUrl": "https://www.gethookd.ai/mcp"
+      },
+      {
+        "platform": "Cursor",
+        "sourceUrl": "https://www.gethookd.ai/mcp"
+      },
+      {
+        "platform": "Perplexity",
+        "sourceUrl": "https://www.gethookd.ai/mcp"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://www.gethookd.ai/mcp",
+        "excerpt": " scripts and automation workflows. Do I need a paid plan to use the MCP server? Yes. API & MCP access is included with every annual plan - Starter, Pro, Team, and Agency - and with the Team and Agency monthly plans. It is not part of the Starter or Pro monthly plans. Existing customers keep their current access. See our Pricing page for current plan details. Once your plan includes "
+      }
+    ],
+    "capabilityFree": {
+      "mcp": false,
+      "api": false
+    },
+    "integrationUrls": {
+      "api": "https://www.gethookd.ai/api",
+      "browserExtension": "https://chromewebstore.google.com/detail/GetHookd.AI%20Extension/amilibamfijadockdpehhkhkfmeeckdd"
+    }
+  },
+  "best-pitch-deck": {
+    "requirements": {},
+    "notes": [
+      "Dollar amounts are startup fundraising totals, not gallery subscription pricing. API/free/software mentions in company descriptions are third-party content."
+    ],
+    "pricing": {
+      "summary": "Public pitch-deck examples; templates linked separately. Exact paid tiers not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://bestpitchdeck.com/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [
+      "mcp",
+      "api"
+    ],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://bestpitchdeck.com/",
+        "finalUrl": "https://bestpitchdeck.com/",
+        "httpStatus": 200,
+        "title": "Best Pitch Deck Examples \u2014 Best Pitch\u2122"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "pttrns": {
+    "requirements": {},
+    "notes": [
+      "HistoricalpaidPttrns membership pricing is stale; freshhomepageexplicitlyfree."
+    ],
+    "pricing": {
+      "summary": "Completely free with an account; no card, trial or upgrade.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Free account",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "Full7k+patterns",
+            "Savefavorites"
+          ],
+          "limits": [
+            "Accountrequired"
+          ],
+          "planType": "free"
+        }
+      ],
+      "sourceUrl": "https://www.pttrns.com/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.pttrns.com/",
+        "finalUrl": "https://www.pttrns.com/",
+        "httpStatus": 200,
+        "title": "Pttrns Homepage - Pttrns"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://www.pttrns.com/",
+        "excerpt": "ecome a better interface designer. Pttrns is now completely free. Create an account and get full access to thousands of curated mobile design patterns, get online advice, and connect with other designers from all over the world. Sign up free Used daily by individuals, teams, and companies of all sizes What you get UX and UI Patterns Learn and follow industry best practices that can "
+      }
+    ]
+  },
+  "pricingsaas": {
+    "requirements": {},
+    "notes": [
+      "Price amounts/API/MCP references describe monitored companies, not PricingSaaS prices/integrations. Agentnav alone notnativeMCPproof."
+    ],
+    "pricing": {
+      "summary": "Public Pulse pricing-change reports; workspace and agent product prices not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://pricingsaas.com/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [
+      "mcp",
+      "api"
+    ],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://pricingsaas.com/",
+        "finalUrl": "https://pricingsaas.com/",
+        "httpStatus": 200,
+        "title": "204 pricing changes \u00b7 Week 43, 2026 \u2014 PricingSaaS Pulse"
+      },
+      {
+        "sourceUrl": "https://pricingsaas.com/companies/vercel/diffs/2026W43",
+        "finalUrl": "https://pricingsaas.com/companies/vercel/diffs/2026W43",
+        "httpStatus": 200,
+        "title": "Vercel adds Daemons with usage-based Active CPU and Memory pricing \u2014 Oct 19, 2026 \u00b7 PricingSaaS Pulse"
+      },
+      {
+        "sourceUrl": "https://pricingsaas.com/companies/pika/diffs/2026W43",
+        "finalUrl": "https://pricingsaas.com/companies/pika/diffs/2026W43",
+        "httpStatus": 200,
+        "title": "Pika opens MCP to credit pack top-ups, dropping its exclusion \u2014 Oct 19, 2026 \u00b7 PricingSaaS Pulse"
+      },
+      {
+        "sourceUrl": "https://pricingsaas.com/companies/mindsdb/diffs/2026W43",
+        "finalUrl": "https://pricingsaas.com/companies/mindsdb/diffs/2026W43",
+        "httpStatus": 200,
+        "title": "MindsDB adds Gemini 4 Argon and Meta Muse Wonder 1.0 token pricing \u2014 Oct 19, 2026 \u00b7 PricingSaaS Pulse"
+      },
+      {
+        "sourceUrl": "https://pricingsaas.com/companies/krea/diffs/2026W43",
+        "finalUrl": "https://pricingsaas.com/companies/krea/diffs/2026W43",
+        "httpStatus": 200,
+        "title": "Krea offers 14 days of unlimited Krea 3 with annual Pro or Max plans \u2014 Oct 19, 2026 \u00b7 PricingSaaS Pulse"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "saas-landing-page": {
+    "requirements": {},
+    "notes": [
+      "/pricing/ is collection of64pricing-page examples, not directorysubscription. Template stackfiltersareexternaltemplateformats, not nativeplugins."
+    ],
+    "pricing": {
+      "summary": "Public landing-page inspiration; vendorplans not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://saaslandingpage.com/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://saaslandingpage.com/",
+        "finalUrl": "https://saaslandingpage.com/",
+        "httpStatus": 200,
+        "title": "The Best Landing Page Examples For Design Inspiration - SaaS Landing Page"
+      },
+      {
+        "sourceUrl": "https://saaslandingpage.com/pricing/",
+        "finalUrl": "https://saaslandingpage.com/pricing/",
+        "httpStatus": 200,
+        "title": "64 Best Pricing Page Examples [Design Inspiration] - SaaS Landing Page"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "paywall-screens-superwall": {
+    "requirements": {},
+    "notes": [
+      "$30K/month figures describe referencedappsestimatedrevenue, not galleryfees. SuperwallSDK is separateparentproduct."
+    ],
+    "pricing": {
+      "summary": "Public Superwall paywall reference gallery; parent product fees do not establish gallery pricing.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://www.paywallscreens.com/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.paywallscreens.com/",
+        "finalUrl": "https://www.paywallscreens.com/",
+        "httpStatus": 200,
+        "title": "11128+ Paywall examples, designs & UX for mobile apps"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  },
+  "adapty-paywall-library": {
+    "requirements": {},
+    "notes": [
+      "AdaptySDK/WebAPI/Stripeandframework integrationsdocumentpaidinfrastructure, notprogrammaticgalleryaccess. Do notcallgallery1%revenueorSDKintegration. Screenshotsnotcurrentoffers; region/timevary."
+    ],
+    "pricing": {
+      "summary": "Public app-paywall reference gallery; Adapty subscription infrastructure pricing is separate.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://adapty.io/paywall-library/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [
+      "api",
+      "mcp"
+    ],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://adapty.io/paywall-library/",
+        "finalUrl": "https://adapty.io/paywall-library/",
+        "httpStatus": 200,
+        "title": "Mobile Paywall Library: Best Screens & Designs | Adapty"
+      },
+      {
+        "sourceUrl": "https://adapty.io/pricing/",
+        "finalUrl": "https://adapty.io/pricing/",
+        "httpStatus": 200,
+        "title": "Pricing: free until $5K/month, then 1% of revenue | Adapty"
+      },
+      {
+        "sourceUrl": "https://adapty.io/app-subscription-pricing-index/",
+        "finalUrl": "https://adapty.io/app-subscription-pricing-index/",
+        "httpStatus": 200,
+        "title": "App Pricing Index: Global Subscription Pricing Benchmarks"
+      },
+      {
+        "sourceUrl": "https://adapty.io/integrations/",
+        "finalUrl": "https://adapty.io/integrations/",
+        "httpStatus": 200,
+        "title": "Integrate Adapty with 3rd-party tools and services | Adapty"
+      },
+      {
+        "sourceUrl": "https://adapty.io/integrations/stripe/",
+        "finalUrl": "https://adapty.io/integrations/stripe/",
+        "httpStatus": 200,
+        "title": "Stripe integration: track web payments with Adapty | Adapty"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://adapty.io/paywall-library/",
+        "excerpt": "ithout shipping a new app version. Do these paywall examples show actual pricing and subscription tiers? They\u2019re real examples from live apps, but prices/tier names can vary by store, region, and time \u2013 treat screenshots as references, not current offers. Can I use the AI Paywall Generator to create similar designs? Yes \u2013 drop your app link to auto-generate on-brand paywall variants"
+      }
+    ]
+  },
+  "paywallpro": {
+    "requirements": {
+      "markdown": "OfficialGitHubpaywall-gallerystructuredopendataset; actualcontentlicensemustchecked"
+    },
+    "notes": [
+      "OfficialGitHubopenreferencegallerydistinctfromfullpaidSaaS. NoMCP/APIestablished."
+    ],
+    "pricing": {
+      "summary": "Limited free screenshots, basic filters and selected data; paid Pro and Team plans have monthly and yearly billing. Exact amounts not established.",
+      "freeAccess": true,
+      "scope": "resource",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "billing": "free",
+          "included": [
+            "Someappsscreenshots",
+            "Basicfilters",
+            "Limitedkeydata"
+          ],
+          "limits": [
+            "Notfullcatalog"
+          ],
+          "planType": "free"
+        },
+        {
+          "name": "Pro",
+          "price": "Checkplans",
+          "billing": "monthly/yearly",
+          "included": [],
+          "limits": [],
+          "planType": "paid"
+        },
+        {
+          "name": "Team",
+          "price": "Checkplans",
+          "billing": "monthly/yearly",
+          "included": [
+            "Multiusercollaboration"
+          ],
+          "limits": [],
+          "planType": "paid"
+        }
+      ],
+      "sourceUrl": "https://www.paywallpro.app/",
+      "paidPlansAvailable": true,
+      "display": {
+        "headline": "Free preview + paid plans",
+        "detail": "Limited screenshots and basic filters are free. Pro and Team pricing must be checked at source."
+      }
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "source_reviewed",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://www.paywallpro.app/",
+        "finalUrl": "https://www.paywallpro.app/",
+        "httpStatus": 200,
+        "title": "PaywallPro - The Ultimate Paywall Intelligence Platform"
+      },
+      {
+        "sourceUrl": "https://github.com/paywallpro/paywall-gallery",
+        "finalUrl": "https://github.com/paywallpro/paywall-gallery",
+        "httpStatus": 200,
+        "title": "GitHub - paywallpro/paywall-gallery: Top iOS app subscription paywall and onboarding gallery with screenshots, videos, pricing models, patterns, and monetization signals. \u00b7 GitHub"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://www.paywallpro.app/",
+        "excerpt": "offer a free version? Yes, you can use PaywallPro for free to browse some app paywall screenshots, use basic filters, and access a limited set of key data. 5.Why should I subscribe to PaywallPro? PaywallPro helps you gain deep insights into the monetization strategies of top-grossing subscription apps worldwide. By analyzing pricing models, paywall designs, and revenue trends, you c"
+      }
+    ],
+    "capabilityFree": {
+      "markdown": true
+    }
+  },
+  "sendfolio": {
+    "requirements": {},
+    "notes": [
+      "17,681SMSexamplesfromDTCbrands. Offerpricesand'FREE'inSMSexamplesnotdirectoryaccesspricing. NoMCP/APIestablished."
+    ],
+    "pricing": {
+      "summary": "Public SMS reference catalog; paid plan pricing not established.",
+      "freeAccess": null,
+      "scope": "resource",
+      "plans": [],
+      "sourceUrl": "https://sendfolio.com/",
+      "paidPlansAvailable": false
+    },
+    "rejectCapabilities": [],
+    "reviewStatus": "reviewed_with_limits",
+    "checkedAt": "2026-10-21",
+    "reviewedSources": [
+      {
+        "sourceUrl": "https://sendfolio.com/",
+        "finalUrl": "https://sendfolio.com/",
+        "httpStatus": 200,
+        "title": "Sendfolio | Real world SMS marketing examples for ecommerce"
+      }
+    ],
+    "limitations": [
+      "Public source review only. No signup, purchase, integration execution or vendor account functionality tested."
+    ]
+  }
+}

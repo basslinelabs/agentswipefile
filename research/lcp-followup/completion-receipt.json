@@ -1,0 +1,29 @@
+{
+  "productionDeploy": "6ad935e0347ffdaf4cfbe5d5",
+  "site": "https://agentswipefile.com/",
+  "mobile": {
+    "lcpSeconds": 2.3,
+    "performance": 96,
+    "seo": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "cls": 0,
+    "tbtMs": 0
+  },
+  "desktop": {
+    "performance": 100,
+    "lcpSeconds": 0.5
+  },
+  "googleReport": "https://pagespeed.web.dev/analysis/https-agentswipefile-com/zydy1wa5id?form_factor=mobile",
+  "searchConsole": {
+    "homepage": "URL is on Google; Page is indexed",
+    "sitemap": "Success",
+    "discoveredPages": 90,
+    "duplicateGzipSubmission": "removed; file retained"
+  },
+  "fieldData": "unavailable",
+  "resourcesPreserved": 66,
+  "skillZip": "unchanged SHA256",
+  "layout": "compact directory introduction; logo in navigation; first complete resource above fold at 390x844",
+  "githubSkillCtas": "direct repository links with utm_source=agentswipefile"
+}

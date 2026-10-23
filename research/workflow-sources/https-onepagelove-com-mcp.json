@@ -1,0 +1,30 @@
+{
+  "url": "https://onepagelove.com/mcp",
+  "kind": "integration",
+  "text": "MCP for AI assistants - One Page Love\nSkip to content\nInfo\nMCP for AI assistants\nSearch 9,000+ curated one-page websites and page-section examples directly inside\n\t\t\tClaude Code, Claude.ai, and any MCP-compatible AI assistant.\nFree. No API key. One config block.\nVisual references\nEvery result includes a screenshot, not just metadata.\nReal taxonomy\nFilter by genre, color, sections, platform, typeface, or any combination.\nHuman-curated\nHand-picked since 2008. Founded by Rob Hope, curated today by Piet Terheyden.\nInstall in 60 seconds\nPick your AI tool below and run the command (or paste the config). Restart your client and you\u2019re done.\nClaude Code (terminal)\nclaude mcp add onepagelove --transport http https://api.onepagelove.com/mcp\nThen start a new\nclaude\nsession. Try:\n\u201cShow me 3 dark portfolio sites\u201d\n.\nClaude.ai (web + desktop)\nOpen\nSettings \u2192 Connectors \u2192 Add custom connector\nand paste this URL:\nhttps://api.onepagelove.com/mcp\nToggle the connector on in any chat. Note: Claude.ai chat strips MCP image content blocks at the moment, so screenshots arrive via markdown image links \u2014 they still render inline.\nAny MCP-compatible client\nThis server speaks Streamable HTTP transport with no auth. Most clients accept a URL directly; for ones that want a JSON entry:\n{\n  \"mcpServers\": {\n    \"onepagelove\": {\n      \"url\": \"https://api.onepagelove.com/mcp\"\n    }\n  }\n}\nCursor, Windsurf, Cline, Codex CLI and others have all added MCP support \u2014 check your client's MCP docs for the exact install step. The endpoint above is the only piece you need from us.\nWhat you can ask\nThe MCP exposes a single\nsearch\ntool. Claude (or your assistant) picks structured filters from the conversation and returns screenshots inline.\nColor + genre\n\u2014\n\u201cShow me 3 dark portfolio sites.\u201d\nStyle + genre\n\u2014\n\u201c5 minimal landing pages on Framer.\u201d\nSection examples\n\u2014\n\u201c3 pricing-table examples\u201d\nor\n\u201ctestimonials sections.\u201d\nPlatform-specific\n\u2014\n\u201cShow me Webflow portfolios.\u201d\nTypeface in the wild\n\u2014\n\u201cWhat websites use Inter?\u201d\nEach result is a screenshot + the live URL + the One Page Love permalink. Use them as references, mood-boards, or starting points for your own design.\nWhy this exists\nGeneric AI assistants describe websites in words. You don\u2019t want words \u2014 you want to\nsee\nwhat\n\t\t\ta dark portfolio looks like before you build one. The MCP turns Claude (and friends) into a curated\n\t\t\tvisual reference tool, pulling from 18+ years of one-page design archive.\nBacked by the\nOne Page Love API\n(same dataset, same taxonomy).\n\t\t\tBoth are free during private beta.\nPrivacy & cost\nFree, no key.\nYour AI client makes anonymous HTTP requests to\nhttps://api.onepagelove.com/mcp\n.\nNo personal data.\nWe log the query, result count, and your IP \u2014 nothing about your conversation.\nRate-limited by IP.\nPlenty for individual use; we\u2019ll surface a paid tier if/when shared use cases need higher caps.\nBy\nOne Page Love\n\u00b7\nAPI docs\n\u00b7\n/mcp endpoint",
+  "links": [
+    {
+      "label": "Skip to content",
+      "url": "https://onepagelove.com/mcp#container"
+    },
+    {
+      "label": "One Page Love API",
+      "url": "https://onepagelove.com/api"
+    },
+    {
+      "label": "One Page Love",
+      "url": "https://onepagelove.com/about/"
+    },
+    {
+      "label": "API docs",
+      "url": "https://api.onepagelove.com/docs"
+    },
+    {
+      "label": "/mcp endpoint",
+      "url": "https://api.onepagelove.com/mcp"
+    }
+  ],
+  "finalUrl": "https://onepagelove.com/mcp",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "page": "home",
+    "device": "mobile",
+    "cls": "0.02",
+    "fcp": "2.0 s",
+    "fieldData": "not available",
+    "lcp": "3.3 s",
+    "report": "https://pagespeed.web.dev/analysis/https-agentswipefile-com/dmmac6cjkt?form_factor=mobile",
+    "scores": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "performance": 90,
+      "seo": 100
+    },
+    "tbt": "0 ms"
+  },
+  {
+    "page": "home",
+    "device": "desktop",
+    "cls": "0",
+    "fcp": "0.4 s",
+    "fieldData": "not available",
+    "lcp": "0.6 s",
+    "report": "https://pagespeed.web.dev/analysis/https-agentswipefile-com/dmmac6cjkt?form_factor=desktop",
+    "scores": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "performance": 100,
+      "seo": 100
+    },
+    "tbt": "0 ms"
+  },
+  {
+    "page": "category",
+    "device": "mobile",
+    "cls": "0.033",
+    "fcp": "1.4 s",
+    "fieldData": "not available",
+    "lcp": "2.0 s",
+    "report": "https://pagespeed.web.dev/analysis/https-agentswipefile-com-libraries-ads/myvwcwe0h9?form_factor=mobile",
+    "scores": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "performance": 99,
+      "seo": 100
+    },
+    "tbt": "0 ms"
+  },
+  {
+    "page": "category",
+    "device": "desktop",
+    "cls": "0",
+    "fcp": "0.4 s",
+    "fieldData": "not available",
+    "lcp": "0.5 s",
+    "report": "https://pagespeed.web.dev/analysis/https-agentswipefile-com-libraries-ads/myvwcwe0h9?form_factor=desktop",
+    "scores": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "performance": 100,
+      "seo": 100
+    },
+    "tbt": "0 ms"
+  },
+  {
+    "page": "resource",
+    "device": "mobile",
+    "cls": "0.004",
+    "fcp": "1.5 s",
+    "fieldData": "not available",
+    "lcp": "2.0 s",
+    "report": "https://pagespeed.web.dev/analysis/https-agentswipefile-com-resources-mobbin/rd81fsbz12?form_factor=mobile",
+    "scores": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "performance": 99,
+      "seo": 100
+    },
+    "tbt": "0 ms"
+  },
+  {
+    "page": "resource",
+    "device": "desktop",
+    "cls": "0.002",
+    "fcp": "0.2 s",
+    "fieldData": "not available",
+    "lcp": "0.3 s",
+    "report": "https://pagespeed.web.dev/analysis/https-agentswipefile-com-resources-mobbin/rd81fsbz12?form_factor=desktop",
+    "scores": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "performance": 100,
+      "seo": 100
+    },
+    "tbt": "0 ms"
+  }
+]

@@ -1,0 +1,889 @@
+{
+  "regions": [
+    {
+      "id": "category-rail",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 1024
+      },
+      "note": "Periwinkle navigation surface containing the asset taxonomy",
+      "container": true
+    },
+    {
+      "id": "wordmark",
+      "kind": "text",
+      "pixelBox": {
+        "x": 61,
+        "y": 28,
+        "w": 146,
+        "h": 21
+      },
+      "note": "Agent Swipe File wordmark set in Manrope semibold"
+    },
+    {
+      "id": "rail-tagline",
+      "kind": "text",
+      "pixelBox": {
+        "x": 22,
+        "y": 68,
+        "w": 180,
+        "h": 38
+      },
+      "note": "Good references and Better starting points in two lines"
+    },
+    {
+      "id": "rail-count",
+      "kind": "text",
+      "pixelBox": {
+        "x": 22,
+        "y": 120,
+        "w": 180,
+        "h": 18
+      },
+      "note": "66 curated resources count beneath the tagline"
+    },
+    {
+      "id": "nav-0",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 165,
+        "w": 211,
+        "h": 36
+      },
+      "note": "Category navigation link The collection",
+      "reviewGroup": "category-navigation"
+    },
+    {
+      "id": "nav-1",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 210,
+        "w": 211,
+        "h": 36
+      },
+      "note": "Category navigation link Ads",
+      "reviewGroup": "category-navigation"
+    },
+    {
+      "id": "nav-2",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 255,
+        "w": 211,
+        "h": 36
+      },
+      "note": "Category navigation link UGC",
+      "reviewGroup": "category-navigation"
+    },
+    {
+      "id": "nav-3",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 300,
+        "w": 211,
+        "h": 36
+      },
+      "note": "Category navigation link Emails",
+      "reviewGroup": "category-navigation"
+    },
+    {
+      "id": "nav-4",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 345,
+        "w": 211,
+        "h": 36
+      },
+      "note": "Category navigation link SMS",
+      "reviewGroup": "category-navigation"
+    },
+    {
+      "id": "nav-5",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 390,
+        "w": 211,
+        "h": 36
+      },
+      "note": "Category navigation link Websites",
+      "reviewGroup": "category-navigation"
+    },
+    {
+      "id": "nav-6",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 435,
+        "w": 211,
+        "h": 36
+      },
+      "note": "Category navigation link Apps",
+      "reviewGroup": "category-navigation"
+    },
+    {
+      "id": "nav-7",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 480,
+        "w": 211,
+        "h": 36
+      },
+      "note": "Category navigation link Social",
+      "reviewGroup": "category-navigation"
+    },
+    {
+      "id": "nav-8",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 525,
+        "w": 211,
+        "h": 36
+      },
+      "note": "Category navigation link Presentations",
+      "reviewGroup": "category-navigation"
+    },
+    {
+      "id": "nav-9",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 570,
+        "w": 211,
+        "h": 36
+      },
+      "note": "Category navigation link Agent context",
+      "reviewGroup": "category-navigation"
+    },
+    {
+      "id": "nav-10",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 615,
+        "w": 211,
+        "h": 36
+      },
+      "note": "Category navigation link Design assets",
+      "reviewGroup": "category-navigation"
+    },
+    {
+      "id": "rail-saved",
+      "kind": "control",
+      "pixelBox": {
+        "x": 12,
+        "y": 705,
+        "w": 211,
+        "h": 38
+      },
+      "note": "Saved resource navigation link with bookmark icon"
+    },
+    {
+      "id": "rail-skill",
+      "kind": "control",
+      "pixelBox": {
+        "x": 22,
+        "y": 944,
+        "w": 192,
+        "h": 36
+      },
+      "note": "Get the free skill link at the base of navigation"
+    },
+    {
+      "id": "search",
+      "kind": "control",
+      "pixelBox": {
+        "x": 262,
+        "y": 15,
+        "w": 577,
+        "h": 44
+      },
+      "note": "Search resources input with search icon and keyboard shortcut"
+    },
+    {
+      "id": "access-filter",
+      "kind": "control",
+      "pixelBox": {
+        "x": 860,
+        "y": 15,
+        "w": 142,
+        "h": 44
+      },
+      "note": "All access selection control above the catalog"
+    },
+    {
+      "id": "sort",
+      "kind": "control",
+      "pixelBox": {
+        "x": 1018,
+        "y": 15,
+        "w": 142,
+        "h": 44
+      },
+      "note": "Grid and sorting control above the catalog"
+    },
+    {
+      "id": "collection-title",
+      "kind": "text",
+      "pixelBox": {
+        "x": 264,
+        "y": 90,
+        "w": 350,
+        "h": 38
+      },
+      "note": "The collection large headline in Manrope bold"
+    },
+    {
+      "id": "result-count",
+      "kind": "text",
+      "pixelBox": {
+        "x": 264,
+        "y": 136,
+        "w": 300,
+        "h": 20
+      },
+      "note": "Resource count and browsing context"
+    },
+    {
+      "id": "preview-bassline",
+      "kind": "image",
+      "pixelBox": {
+        "x": 262,
+        "y": 172,
+        "w": 292,
+        "h": 198
+      },
+      "note": "Source-page preview for Bassline; use existing reviewed source screenshot, not generated mock content",
+      "bleed": true
+    },
+    {
+      "id": "card-title-bassline",
+      "kind": "text",
+      "pixelBox": {
+        "x": 270,
+        "y": 380,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Resource title Bassline",
+      "reviewGroup": "resource-title"
+    },
+    {
+      "id": "card-kind-bassline",
+      "kind": "text",
+      "pixelBox": {
+        "x": 270,
+        "y": 405,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Short resource purpose and access context",
+      "reviewGroup": "resource-kind"
+    },
+    {
+      "id": "card-access-bassline",
+      "kind": "control",
+      "pixelBox": {
+        "x": 270,
+        "y": 427,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Documented access badges and resource preview action",
+      "reviewGroup": "resource-access"
+    },
+    {
+      "id": "preview-posts-design",
+      "kind": "image",
+      "pixelBox": {
+        "x": 568,
+        "y": 172,
+        "w": 292,
+        "h": 198
+      },
+      "note": "Source-page preview for posts.design; use existing reviewed source screenshot, not generated mock content",
+      "bleed": true
+    },
+    {
+      "id": "card-title-posts-design",
+      "kind": "text",
+      "pixelBox": {
+        "x": 576,
+        "y": 380,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Resource title posts.design",
+      "reviewGroup": "resource-title"
+    },
+    {
+      "id": "card-kind-posts-design",
+      "kind": "text",
+      "pixelBox": {
+        "x": 576,
+        "y": 405,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Short resource purpose and access context",
+      "reviewGroup": "resource-kind"
+    },
+    {
+      "id": "card-access-posts-design",
+      "kind": "control",
+      "pixelBox": {
+        "x": 576,
+        "y": 427,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Documented access badges and resource preview action",
+      "reviewGroup": "resource-access"
+    },
+    {
+      "id": "preview-foreplay",
+      "kind": "image",
+      "pixelBox": {
+        "x": 874,
+        "y": 172,
+        "w": 292,
+        "h": 198
+      },
+      "note": "Source-page preview for Foreplay; use existing reviewed source screenshot, not generated mock content",
+      "bleed": true
+    },
+    {
+      "id": "card-title-foreplay",
+      "kind": "text",
+      "pixelBox": {
+        "x": 882,
+        "y": 380,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Resource title Foreplay",
+      "reviewGroup": "resource-title"
+    },
+    {
+      "id": "card-kind-foreplay",
+      "kind": "text",
+      "pixelBox": {
+        "x": 882,
+        "y": 405,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Short resource purpose and access context",
+      "reviewGroup": "resource-kind"
+    },
+    {
+      "id": "card-access-foreplay",
+      "kind": "control",
+      "pixelBox": {
+        "x": 882,
+        "y": 427,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Documented access badges and resource preview action",
+      "reviewGroup": "resource-access"
+    },
+    {
+      "id": "preview-really-good-emails",
+      "kind": "image",
+      "pixelBox": {
+        "x": 262,
+        "y": 478,
+        "w": 292,
+        "h": 198
+      },
+      "note": "Source-page preview for Really Good Emails; use existing reviewed source screenshot, not generated mock content",
+      "bleed": true
+    },
+    {
+      "id": "card-title-really-good-emails",
+      "kind": "text",
+      "pixelBox": {
+        "x": 270,
+        "y": 684,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Resource title Really Good Emails",
+      "reviewGroup": "resource-title"
+    },
+    {
+      "id": "card-kind-really-good-emails",
+      "kind": "text",
+      "pixelBox": {
+        "x": 270,
+        "y": 708,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Short resource purpose and access context",
+      "reviewGroup": "resource-kind"
+    },
+    {
+      "id": "card-access-really-good-emails",
+      "kind": "control",
+      "pixelBox": {
+        "x": 270,
+        "y": 728,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Documented access badges and resource preview action",
+      "reviewGroup": "resource-access"
+    },
+    {
+      "id": "preview-mobbin",
+      "kind": "image",
+      "pixelBox": {
+        "x": 568,
+        "y": 478,
+        "w": 292,
+        "h": 198
+      },
+      "note": "Source-page preview for Mobbin; use existing reviewed source screenshot, not generated mock content",
+      "bleed": true
+    },
+    {
+      "id": "card-title-mobbin",
+      "kind": "text",
+      "pixelBox": {
+        "x": 576,
+        "y": 684,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Resource title Mobbin",
+      "reviewGroup": "resource-title"
+    },
+    {
+      "id": "card-kind-mobbin",
+      "kind": "text",
+      "pixelBox": {
+        "x": 576,
+        "y": 708,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Short resource purpose and access context",
+      "reviewGroup": "resource-kind"
+    },
+    {
+      "id": "card-access-mobbin",
+      "kind": "control",
+      "pixelBox": {
+        "x": 576,
+        "y": 728,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Documented access badges and resource preview action",
+      "reviewGroup": "resource-access"
+    },
+    {
+      "id": "preview-email-love",
+      "kind": "image",
+      "pixelBox": {
+        "x": 874,
+        "y": 478,
+        "w": 292,
+        "h": 198
+      },
+      "note": "Source-page preview for Email Love; use existing reviewed source screenshot, not generated mock content",
+      "bleed": true
+    },
+    {
+      "id": "card-title-email-love",
+      "kind": "text",
+      "pixelBox": {
+        "x": 882,
+        "y": 684,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Resource title Email Love",
+      "reviewGroup": "resource-title"
+    },
+    {
+      "id": "card-kind-email-love",
+      "kind": "text",
+      "pixelBox": {
+        "x": 882,
+        "y": 708,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Short resource purpose and access context",
+      "reviewGroup": "resource-kind"
+    },
+    {
+      "id": "card-access-email-love",
+      "kind": "control",
+      "pixelBox": {
+        "x": 882,
+        "y": 728,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Documented access badges and resource preview action",
+      "reviewGroup": "resource-access"
+    },
+    {
+      "id": "preview-refero",
+      "kind": "image",
+      "pixelBox": {
+        "x": 262,
+        "y": 778,
+        "w": 292,
+        "h": 148
+      },
+      "note": "Source-page preview for Refero; use existing reviewed source screenshot, not generated mock content",
+      "bleed": true
+    },
+    {
+      "id": "card-title-refero",
+      "kind": "text",
+      "pixelBox": {
+        "x": 270,
+        "y": 932,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Resource title Refero",
+      "reviewGroup": "resource-title"
+    },
+    {
+      "id": "preview-deck-gallery",
+      "kind": "image",
+      "pixelBox": {
+        "x": 568,
+        "y": 778,
+        "w": 292,
+        "h": 148
+      },
+      "note": "Source-page preview for Deck.gallery; use existing reviewed source screenshot, not generated mock content",
+      "bleed": true
+    },
+    {
+      "id": "card-title-deck-gallery",
+      "kind": "text",
+      "pixelBox": {
+        "x": 576,
+        "y": 932,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Resource title Deck.gallery",
+      "reviewGroup": "resource-title"
+    },
+    {
+      "id": "preview-getdesign-ai",
+      "kind": "image",
+      "pixelBox": {
+        "x": 874,
+        "y": 778,
+        "w": 292,
+        "h": 148
+      },
+      "note": "Source-page preview for getdesign.ai; use existing reviewed source screenshot, not generated mock content",
+      "bleed": true
+    },
+    {
+      "id": "card-title-getdesign-ai",
+      "kind": "text",
+      "pixelBox": {
+        "x": 882,
+        "y": 932,
+        "w": 268,
+        "h": 26
+      },
+      "note": "Resource title getdesign.ai",
+      "reviewGroup": "resource-title"
+    },
+    {
+      "id": "inspector-title",
+      "kind": "text",
+      "pixelBox": {
+        "x": 1258,
+        "y": 28,
+        "w": 220,
+        "h": 30
+      },
+      "note": "Selected resource name Mobbin"
+    },
+    {
+      "id": "inspector-preview",
+      "kind": "image",
+      "pixelBox": {
+        "x": 1200,
+        "y": 80,
+        "w": 318,
+        "h": 268
+      },
+      "note": "Actual Mobbin source-page preview; preserve source truth rather than mocked app screens",
+      "bleed": true
+    },
+    {
+      "id": "inspector-kind",
+      "kind": "text",
+      "pixelBox": {
+        "x": 1203,
+        "y": 365,
+        "w": 310,
+        "h": 24
+      },
+      "note": "App screens and flows resource kind"
+    },
+    {
+      "id": "inspector-purpose",
+      "kind": "text",
+      "pixelBox": {
+        "x": 1203,
+        "y": 401,
+        "w": 310,
+        "h": 55
+      },
+      "note": "Selected resource original editorial description"
+    },
+    {
+      "id": "inspector-access",
+      "kind": "control",
+      "pixelBox": {
+        "x": 1200,
+        "y": 480,
+        "w": 318,
+        "h": 62
+      },
+      "note": "Documented MCP access",
+      "reviewGroup": "inspector-fact"
+    },
+    {
+      "id": "inspector-platforms",
+      "kind": "control",
+      "pixelBox": {
+        "x": 1200,
+        "y": 542,
+        "w": 318,
+        "h": 62
+      },
+      "note": "Documented supported clients",
+      "reviewGroup": "inspector-fact"
+    },
+    {
+      "id": "inspector-price",
+      "kind": "control",
+      "pixelBox": {
+        "x": 1200,
+        "y": 607,
+        "w": 318,
+        "h": 62
+      },
+      "note": "Pro pricing with annual billing qualifier",
+      "reviewGroup": "inspector-fact"
+    },
+    {
+      "id": "inspector-status",
+      "kind": "control",
+      "pixelBox": {
+        "x": 1200,
+        "y": 694,
+        "w": 318,
+        "h": 62
+      },
+      "note": "Connection not tested verification label",
+      "reviewGroup": "inspector-fact"
+    },
+    {
+      "id": "copy-brief",
+      "kind": "control",
+      "pixelBox": {
+        "x": 1203,
+        "y": 743,
+        "w": 311,
+        "h": 48
+      },
+      "note": "Primary cobalt Copy agent brief action"
+    },
+    {
+      "id": "visit-resource",
+      "kind": "control",
+      "pixelBox": {
+        "x": 1203,
+        "y": 802,
+        "w": 311,
+        "h": 48
+      },
+      "note": "Secondary Visit resource action"
+    },
+    {
+      "id": "card-surface-0-0",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 262,
+        "y": 172,
+        "w": 294,
+        "h": 292
+      },
+      "container": true,
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately."
+    },
+    {
+      "id": "card-surface-0-1",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 568,
+        "y": 172,
+        "w": 294,
+        "h": 292
+      },
+      "container": true,
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately."
+    },
+    {
+      "id": "card-surface-0-2",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 874,
+        "y": 172,
+        "w": 294,
+        "h": 292
+      },
+      "container": true,
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately."
+    },
+    {
+      "id": "card-surface-1-0",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 262,
+        "y": 478,
+        "w": 294,
+        "h": 289
+      },
+      "container": true,
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately."
+    },
+    {
+      "id": "card-surface-1-1",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 568,
+        "y": 478,
+        "w": 294,
+        "h": 289
+      },
+      "container": true,
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately."
+    },
+    {
+      "id": "card-surface-1-2",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 874,
+        "y": 478,
+        "w": 294,
+        "h": 289
+      },
+      "container": true,
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately."
+    },
+    {
+      "id": "card-surface-2-0",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 262,
+        "y": 778,
+        "w": 294,
+        "h": 230
+      },
+      "container": true,
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately."
+    },
+    {
+      "id": "card-surface-2-1",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 568,
+        "y": 778,
+        "w": 294,
+        "h": 230
+      },
+      "container": true,
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately."
+    },
+    {
+      "id": "card-surface-2-2",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 874,
+        "y": 778,
+        "w": 294,
+        "h": 230
+      },
+      "container": true,
+      "note": "White resource card surface, rounded frame and save control; named text and source preview children are inventoried separately."
+    },
+    {
+      "id": "inspector-icon",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 1200,
+        "y": 18,
+        "w": 48,
+        "h": 44
+      },
+      "container": true,
+      "note": "Selected resource logo"
+    },
+    {
+      "id": "inspector-rule",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 1194,
+        "y": 350,
+        "w": 331,
+        "h": 126
+      },
+      "container": true,
+      "note": "Resource purpose surface with dividing rule"
+    },
+    {
+      "id": "inspector-price-billing",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 1200,
+        "y": 663,
+        "w": 318,
+        "h": 27
+      },
+      "container": true,
+      "note": "Annual billing qualification"
+    },
+    {
+      "id": "grid-heading",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 262,
+        "y": 89,
+        "w": 898,
+        "h": 70
+      },
+      "container": true,
+      "note": "Collection heading and resource count surface"
+    }
+  ]
+}

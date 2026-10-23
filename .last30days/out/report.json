@@ -1,0 +1,290 @@
+{
+  "topic": "content reference libraries swipe files design inspiration email SMS UGC app website libraries for AI agents",
+  "range": {
+    "from": "2026-09-21",
+    "to": "2026-10-21"
+  },
+  "generated_at": "2026-10-21T06:50:03.915851+00:00",
+  "mode": "both",
+  "openai_model_used": "gpt-5.5",
+  "xai_model_used": null,
+  "reddit": [
+    {
+      "id": "R18",
+      "title": "Is the visual hierarchy clear enough for a UI inspiration library?",
+      "url": "https://www.reddit.com/r/UI_Design/comments/1x7kqrz/is_the_visual_hierarchy_clear_enough_for_a_ui/",
+      "subreddit": "UI_Design",
+      "date": "2026-10-16",
+      "date_confidence": "high",
+      "engagement": null,
+      "top_comments": [],
+      "comment_insights": [],
+      "relevance": 0.92,
+      "why_relevant": "Very direct match for UI/design inspiration libraries; asks for feedback on a library of website interactions and animations.",
+      "subs": {
+        "relevance": 92,
+        "recency": 83,
+        "engagement": 50
+      },
+      "score": 74
+    },
+    {
+      "id": "R11",
+      "title": "How do I create professional marketing emails without knowing how to code?",
+      "url": "https://www.reddit.com/r/Emailmarketing/comments/1xaohoj/how_do_i_create_professional_marketing_emails/",
+      "subreddit": "Emailmarketing",
+      "date": "2026-10-20",
+      "date_confidence": "high",
+      "engagement": null,
+      "top_comments": [],
+      "comment_insights": [],
+      "relevance": 0.84,
+      "why_relevant": "Discusses email design workflows, templates, AI tools, and using Really Good Emails as a swipe file for marketing email inspiration.",
+      "subs": {
+        "relevance": 84,
+        "recency": 96,
+        "engagement": 50
+      },
+      "score": 73
+    }
+  ],
+  "x": [
+    {
+      "id": "X11",
+      "text": "One script tag and one element: a live 3D avatar on any page, 8 at a time, idling as it appears",
+      "url": "https://x.com/trythreews/status/2111951752756887908",
+      "author_handle": "trythreews",
+      "date": "2026-10-18",
+      "date_confidence": "high",
+      "engagement": {
+        "likes": 32,
+        "reposts": 7,
+        "replies": 24
+      },
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 90,
+        "engagement": 100
+      },
+      "score": 84
+    },
+    {
+      "id": "X2",
+      "text": "How to read supplier invoices without giving PDFs payment authority",
+      "url": "https://x.com/kalapowered/status/2112290217323614619",
+      "author_handle": "kalapowered",
+      "date": "2026-10-19",
+      "date_confidence": "high",
+      "engagement": {
+        "likes": 34,
+        "reposts": 1,
+        "replies": 10
+      },
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 93,
+        "engagement": 84
+      },
+      "score": 79
+    },
+    {
+      "id": "X1",
+      "text": "Complete Guide: How to Do Link Building With Claude Opus 5.5",
+      "url": "https://x.com/samigrows/status/2112577895990460502",
+      "author_handle": "samigrows",
+      "date": "2026-10-20",
+      "date_confidence": "high",
+      "engagement": {
+        "likes": 13,
+        "reposts": 2,
+        "replies": 4
+      },
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 96,
+        "engagement": 65
+      },
+      "score": 75
+    },
+    {
+      "id": "X7",
+      "text": "What Does It Really Mean for Generative Art to Be On-Chain?",
+      "url": "https://x.com/cspok_eth/status/2112157779318165791",
+      "author_handle": "cspok_eth",
+      "date": "2026-10-19",
+      "date_confidence": "high",
+      "engagement": {
+        "likes": 13,
+        "reposts": 2
+      },
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 93,
+        "engagement": 56
+      },
+      "score": 71
+    },
+    {
+      "id": "X9",
+      "text": "You just watched 15 seconds that never happened.\n\nNo aircraft. No crew. No catering budget. No camera operator. No location permit. No second take.\n\nCost to produce: roughly the price of a coffee. Time to produce: less than the time you spent watching it twice.\n\nRead that again, because the rest of this post is about why it should make you slightly uncomfortable and extremely curious at the same time.\n\nI have spent 11 years inside this platform. I have watched formats rise, die, get banned, get ",
+      "url": "https://x.com/FxAurex/status/2112052553378627808",
+      "author_handle": "FxAurex",
+      "date": "2026-10-19",
+      "date_confidence": "high",
+      "engagement": {
+        "likes": 8
+      },
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 93,
+        "engagement": 37
+      },
+      "score": 65
+    },
+    {
+      "id": "X5",
+      "text": "GIS & GeoAI Weekly Intelligence Brief: October 12-19, 2026",
+      "url": "https://x.com/Pennyfleamarket/status/2112226111933554905",
+      "author_handle": "Pennyfleamarket",
+      "date": "2026-10-19",
+      "date_confidence": "high",
+      "engagement": null,
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 93,
+        "engagement": 35
+      },
+      "score": 62
+    },
+    {
+      "id": "X4",
+      "text": "Krea 3 Edit: 5 Brand Images From One Photo in Under a Minute",
+      "url": "https://x.com/JulianGoldieSEO/status/2112234907946893744",
+      "author_handle": "JulianGoldieSEO",
+      "date": "2026-10-19",
+      "date_confidence": "high",
+      "engagement": null,
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 93,
+        "engagement": 35
+      },
+      "score": 62
+    },
+    {
+      "id": "X10",
+      "text": "From Principle to Practice: Building the Catholic AI Infrastructure",
+      "url": "https://x.com/SandersGame/status/2112003119689150862",
+      "author_handle": "SandersGame",
+      "date": "2026-10-19",
+      "date_confidence": "high",
+      "engagement": {
+        "likes": 2,
+        "replies": 1
+      },
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 93,
+        "engagement": 19
+      },
+      "score": 60
+    },
+    {
+      "id": "X3",
+      "text": "This is a summary of design so far by GPT6Pro, tho I'm not agreeing with it, just copying it here... \n\nJscon.js: immutable consoles and a distributed compute graph\nDesign discussion draft 0.1\n\nSummary\n\nJscon.js should be a small execution-and-interaction layer over Vagjs, not another object system and not an LLM framework. It introduces the behavior of the Vag type jscon, while continuing to use ordinary Vag nodes, ordinary Vag identities, and the existing Vg[nodeId] and Js[nodeId] namespaces.\n\n",
+      "url": "https://x.com/benrayfield/status/2112249333022097467",
+      "author_handle": "benrayfield",
+      "date": "2026-10-19",
+      "date_confidence": "high",
+      "engagement": {
+        "likes": 1,
+        "replies": 1
+      },
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 93,
+        "engagement": 11
+      },
+      "score": 58
+    },
+    {
+      "id": "X8",
+      "text": "Balatro save file runs as code. 1 in 5 corrupted saves load anyway",
+      "url": "https://x.com/MattBusel/status/2112146321561821216",
+      "author_handle": "MattBusel",
+      "date": "2026-10-19",
+      "date_confidence": "high",
+      "engagement": {
+        "likes": 1
+      },
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 93,
+        "engagement": 7
+      },
+      "score": 56
+    },
+    {
+      "id": "X12",
+      "text": "AI Mode Conversation: list any crimes and the criminals that harbor them\n\nYou sent: 1 image and said: list any crimes and the criminals that harbor them\n\n\ud83d\udcf7\nlist any crimes and the criminals that harbor them\nThe image you provided features an artistic, cosmic-themed design with a translucent blue hand overlaid with a gold \"prohibition\" or \"no entry\" symbol, accompanied by the text \"Hands Off My Body.\"\nThis graphic communicates a strong message of personal autonomy, bodily integrity, and the right",
+      "url": "https://x.com/psycyber13nv/status/2111933403427991571",
+      "author_handle": "psycyber13nv",
+      "date": "2026-10-18",
+      "date_confidence": "high",
+      "engagement": {
+        "likes": 1
+      },
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 90,
+        "engagement": 7
+      },
+      "score": 56
+    },
+    {
+      "id": "X6",
+      "text": "10 Security Mistakes in Web Applications Every Developer Must Avoid in 2026",
+      "url": "https://x.com/vikas0101964285/status/2112194601356611951",
+      "author_handle": "vikas0101964285",
+      "date": "2026-10-19",
+      "date_confidence": "high",
+      "engagement": {
+        "reposts": 1
+      },
+      "relevance": 0.7,
+      "why_relevant": "",
+      "subs": {
+        "relevance": 70,
+        "recency": 93,
+        "engagement": 0
+      },
+      "score": 54
+    }
+  ],
+  "web": [],
+  "best_practices": [],
+  "prompt_pack": [],
+  "context_snippet_md": "# Context: content reference libraries swipe files design inspiration email SMS UGC app website libraries for AI agents (Last 30 Days)\n\n*Generated: 2026-10-21 | Sources: both*\n\n## Key Sources\n\n- [X] One script tag and one element: a live 3D avatar o...\n- [X] How to read supplier invoices without giving PDFs ...\n- [X] Complete Guide: How to Do Link Building With Claud...\n- [Reddit] Is the visual hierarchy clear enough for a UI inspiration library?\n- [Reddit] How do I create professional marketing emails without knowing how to code?\n- [X] What Does It Really Mean for Generative Art to Be ...\n- [X] You just watched 15 seconds that never happened.\n\n...\n\n## Summary\n\n*See full report for best practices, prompt pack, and detailed sources.*\n"
+}

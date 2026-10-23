@@ -1,0 +1,1193 @@
+{
+  "slug": "savee",
+  "discovery": {
+    "name": "Savee",
+    "url": "https://savee.com/",
+    "categories": "design,context",
+    "description": "Curated visual inspiration chosen by designers; save and organize references into boards.",
+    "pricing": "Free to join; Pro $9/mo billed yearly",
+    "mcp_api_plugin": "documented: https://savee.com/mcp/ (also Figma plugin and browser extensions)",
+    "x_source_url": "https://x.com/simoomdesign/status/2109609651386114108",
+    "fit_score": "5",
+    "url_status": "200 (https://savee.com/)"
+  },
+  "home": {
+    "url": "https://savee.com/",
+    "finalUrl": "https://savee.com/",
+    "status": 200,
+    "title": "Savee",
+    "text": "Savee\nFeatures\nTeams\nPricing\nLog in\nJoin for free\nThe\nbest\nplace\nto\nsave\nand\nshare\ninspiration\nReferences curated by designers, saved in one click and sorted into boards.\nJoin for free\nSee plans\nTrusted by designers at\nRare to see an idea executed with this much restraint. Finding inspiration used to mean ads, noise and bloat. Savee gave us back simplicity.\nAndre Souza\nProduct Designer at Apple\nFinding the right reference took hours.\nNow it\u2019s one search.\nEvery designer has a folder of screenshots nobody can find anything in. Savee turns it into a library you can search by word, by color, by image or\u00a0by\u00a0tag.\nphotography\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nSave\nGive your AI agents taste.\nSavee MCP connects Claude, Cursor and any MCP-compatible tool to your library and to 6M+ curated references, so what your agent makes starts from taste, not guesses.\nConnect MCP\nAvailable on Pro & Team plans\nMore than a place to save.\nTemplates to start from and a masterclass to sharpen your eye, made by the people who curate Savee.\nMarketplace\n150+ motion and design templates made by Savee, ready to drop into your own work.\nDesign Masterclass\nNine episodes on visual design and craft, taught through real projects. Included with Pro.\nTurn your saves into your portfolio.\nPick a template in Savee\u2019s easy-to-use portfolio editor, put your work next to the references that shaped it, and publish it on your own domain.\nCreate your site\nIncluded in Portfolio\nCrafted templates, an easy editor.\nStart from a template designed by the Savee team, arrange your work in an editor that stays out of your way, and publish on your own domain.\nGet hired as a designer on Savee.\nTurn on Available for work and the studios looking at your saves and your site can reach you from your profile, straight to your inbox.\nAndre do Amaral\nDesigner\nAvailable for work\nGet in touch\nOne library for the whole team.\nShared boards everyone saves to, comments where the reference is, and a space that stays the team\u2019s own.\nCreate a team\nStarts with 2 seats\nSound on\nShared boards\nEveryone saves into the team\u2019s boards, from the site, the extension or the app, and it\u2019s there for the whole team the moment it lands.\nComments on saves\nTalk about a reference where it sits: what works, which project it\u2019s for, what to try next.\nA team feed\nA feed curated by your own people: what the team is saving, next to your own library.\nSeats and roles\nStart with two seats and add one at a time. Admins invite members and manage roles; the team\u2019s name and logo are its own.\nGo Pro.\nSave without limits.\nUnlimited saves and boards, private collections, search by color or image, right-click saving from anywhere and MCP for your AI tools. Everything Savee does, from your first save.\nPro\nPopular\nFor individual creatives\n$9\n/\nmo\nBilled yearly\nUnlimited saves and boards\nPrivate saves and boards\nComments\nRight click save to desktop\nGet Pro\nPortfolio\nFor creatives who need a site\n$15\n/\nmo\nBilled yearly\nAll Pro features\nCreate your site in minutes\nMade for creatives\nExclusive templates\nGet Portfolio\nTeam\nFor studios & agencies\n$12\n/\nseat/mo\nBilled yearly\nStarts with 2 seats\n+$12 / month per extra seat\nAdmin roles\nTeam customization\nCreate team\nCompare all plans\nMade for visual minds\nAbout us\nHow it started\nFeatures\nPricing\nKeyboard Shortcuts\nStudents Discount\nBlog\nFAQ\nContact us\nDownloads\niOS App\nAndroid App\nFigma Plugin\nChrome Extension\nSafari Extension\nFirefox Extension\nEdge Extension\nFeatures\nCreate your site\nFor Teams\nMarketplace\nDesign Workshop\nSavee MCP\nSocial\nInstagram\nX\nThreads\nYouTube\nDownload Savee for iOS\nDownload Savee for Android\nGet the Chrome extension\nTerms\nPrivacy\nCopyright\nMade with love by Immigrants.\nGet the app\nScan with your phone.",
+    "links": [
+      {
+        "label": "",
+        "url": "https://savee.com/"
+      },
+      {
+        "label": "Features",
+        "url": "https://savee.com/features/"
+      },
+      {
+        "label": "Teams",
+        "url": "https://savee.com/team/"
+      },
+      {
+        "label": "Pricing",
+        "url": "https://savee.com/upgrade/?source=nav_bar"
+      },
+      {
+        "label": "",
+        "url": "https://instagram.com/letsavee"
+      },
+      {
+        "label": "",
+        "url": "https://x.com/letsavee"
+      },
+      {
+        "label": "Log in",
+        "url": "https://savee.com/login/"
+      },
+      {
+        "label": "Join for free",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Join for free",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "See plans",
+        "url": "https://savee.com/upgrade/?source=home_pricing"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Save",
+        "url": "https://savee.com/join/"
+      },
+      {
+        "label": "Connect MCP",
+        "url": "https://savee.com/mcp/"
+      },
+      {
+        "label": "Marketplace 150+ motion and design templates made by Savee, ready to drop into your own work.",
+        "url": "https://savee.com/marketplace/"
+      },
+      {
+        "label": "Design Masterclass Nine episodes on visual design and craft, taught through real projects. Included with Pro.",
+        "url": "https://savee.com/course/"
+      },
+      {
+        "label": "Create your site",
+        "url": "https://savee.com/site/"
+      },
+      {
+        "label": "Crafted templates, an easy editor. Start from a template designed by the Savee team, arrange your work in an editor that stays out of your way, and publish on your own domain.",
+        "url": "https://savee.com/site/"
+      },
+      {
+        "label": "Create a team",
+        "url": "https://savee.com/upgrade/?source=home_pricing"
+      },
+      {
+        "label": "Get Pro",
+        "url": "https://savee.com/upgrade/?source=home_pricing"
+      },
+      {
+        "label": "Get Portfolio",
+        "url": "https://savee.com/upgrade/?source=home_pricing"
+      },
+      {
+        "label": "Create team",
+        "url": "https://savee.com/upgrade/?source=home_pricing"
+      },
+      {
+        "label": "Compare all plans",
+        "url": "https://savee.com/upgrade/?source=home_pricing"
+      },
+      {
+        "label": "",
+        "url": "https://savee.com/"
+      },
+      {
+        "label": "How it started",
+        "url": "https://inspire.savee.com/the-story-behind-how-we-built-savee/"
+      },
+      {
+        "label": "Features",
+        "url": "https://savee.com/features/"
+      },
+      {
+        "label": "Pricing",
+        "url": "https://savee.com/upgrade/?source=footer_pricing"
+      },
+      {
+        "label": "Keyboard Shortcuts",
+        "url": "https://savee.com/shortcuts/"
+      },
+      {
+        "label": "Students Discount",
+        "url": "https://savee.com/students/"
+      },
+      {
+        "label": "Blog",
+        "url": "https://inspire.savee.com/"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://savee.com/faq/"
+      },
+      {
+        "label": "Contact us",
+        "url": "https://savee.com/contact/"
+      },
+      {
+        "label": "iOS App",
+        "url": "https://apps.apple.com/app/id1375238218"
+      },
+      {
+        "label": "Android App",
+        "url": "https://play.google.com/store/apps/details?id=it.savee.app"
+      },
+      {
+        "label": "Figma Plugin",
+        "url": "https://www.figma.com/community/plugin/1481849845615383696"
+      },
+      {
+        "label": "Chrome Extension",
+        "url": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc?utm_source=item-share-cb"
+      },
+      {
+        "label": "Safari Extension",
+        "url": "https://apps.apple.com/us/app/savee-for-safari/id1548320939?mt=12"
+      },
+      {
+        "label": "Firefox Extension",
+        "url": "https://addons.mozilla.org/en-US/firefox/addon/savee/"
+      },
+      {
+        "label": "Edge Extension",
+        "url": "https://microsoftedge.microsoft.com/addons/detail/savee/cieggpkfjghcpkknkenhpeaanadlpceg"
+      },
+      {
+        "label": "Create your site",
+        "url": "https://savee.com/site/create/"
+      },
+      {
+        "label": "For Teams",
+        "url": "https://savee.com/team/"
+      },
+      {
+        "label": "Marketplace",
+        "url": "https://savee.com/marketplace/"
+      },
+      {
+        "label": "Design Workshop",
+        "url": "https://savee.com/course/"
+      },
+      {
+        "label": "Savee MCP",
+        "url": "https://savee.com/mcp/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://instagram.com/letsavee"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/letsavee"
+      },
+      {
+        "label": "Threads",
+        "url": "https://www.threads.com/@letsavee"
+      },
+      {
+        "label": "YouTube",
+        "url": "https://youtube.com/@letsavee"
+      },
+      {
+        "label": "Download Savee for iOS",
+        "url": "https://apps.apple.com/app/id1375238218"
+      },
+      {
+        "label": "Download Savee for Android",
+        "url": "https://play.google.com/store/apps/details?id=it.savee.app"
+      },
+      {
+        "label": "Get the Chrome extension",
+        "url": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc?utm_source=item-share-cb"
+      },
+      {
+        "label": "Terms",
+        "url": "https://savee.com/terms/"
+      },
+      {
+        "label": "Privacy",
+        "url": "https://savee.com/privacy/"
+      },
+      {
+        "label": "Copyright",
+        "url": "https://savee.com/copyright-policy/"
+      },
+      {
+        "label": "Made with love by Immigrants.",
+        "url": "https://inspire.savee.com/the-story-behind-how-we-built-savee/"
+      }
+    ],
+    "icons": [
+      "https://st.savee-cdn.com/favicons/apple-icon-57x57.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-60x60.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-72x72.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-76x76.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-114x114.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-120x120.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-144x144.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-152x152.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-180x180.png",
+      "https://st.savee-cdn.com/favicons/favicon-32x32.png",
+      "https://st.savee-cdn.com/favicons/favicon-96x96.png",
+      "https://st.savee-cdn.com/favicons/favicon-16x16.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-57x57.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-60x60.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-72x72.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-76x76.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-114x114.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-120x120.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-144x144.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-152x152.png",
+      "https://st.savee-cdn.com/favicons/apple-icon-180x180.png",
+      "https://st.savee-cdn.com/favicons/favicon-32x32.png",
+      "https://st.savee-cdn.com/favicons/favicon-96x96.png",
+      "https://st.savee-cdn.com/favicons/favicon-16x16.png"
+    ],
+    "ogImage": "https://m.savee-cdn.com/img/new-home/og-image.jpg?1792626941998",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": [
+    {
+      "url": "https://savee.com/upgrade/?source=home_pricing",
+      "finalUrl": "https://savee.com/upgrade/?source=home_pricing",
+      "status": 200,
+      "title": "Plans and pricing \u2013 Savee",
+      "text": "Plans and pricing \u2013 Savee\nFeatures\nTeams\nPricing\nLog in\nJoin for free\nGo Pro.\nSave without limits.\nUnlimited saves and boards, private collections, search by color or image, right-click saving from anywhere and MCP for your AI tools. Portfolio adds a site built from your saves; Team gives a studio one library.\nYearly, save 25%\nMonthly\nPro\nPopular\nFor individual creatives\n$9\n/\nmo\nBilled yearly\nUnlimited saves and boards\nPrivate saves and boards\nComments\nRight click save to desktop\nFigma plugin access\nGet Pro\nPortfolio\nFor creatives who need a site\n$15\n/\nmo\nBilled yearly\nAll Pro features\nCreate your site in minutes\nMade for creatives\nExclusive templates\nConnect your own domain\nGet Portfolio\nTeam\nFor studios & agencies\n$12\n/\nseat/mo\nBilled yearly\nStarts with 2 seats\n+$12 / month per extra seat\nAdmin roles\nTeam customization\nAll Pro features\nCreate team\nTrusted by designers at\nRare to see an idea executed with this much restraint. Finding inspiration used to mean ads, noise and bloat. Savee gave us back simplicity.\nAndre Souza\nProduct Designer at Apple\nSound on\nWhy upgrade?\nJoin a community built and maintained by designers who love inspiration.\nNo ads. No algorithms. Your membership keeps it that way.\nEvery plan, side by side.\nBrowsing and saving\nPro\nPortfolio\nTeam\nSaves\nUnlimited\nUnlimited\nUnlimited\nBoards\nUnlimited\nUnlimited\nUnlimited\nPrivate saves and boards\nRight click save to desktop\nDropbox backup\nCollaboration\nPro\nPortfolio\nTeam\nComments\nCollaborative boards\nUp to 4 people\nUp to 4 people\nWhole team\nSeats\n1\n1\nFrom 2\nAdmin roles\n\u2014\n\u2014\nTeam customization\n\u2014\n\u2014\nSite and tools\nPro\nPortfolio\nTeam\nPortfolio site with your own domain\n\u2014\nFigma plugin\nAPI and MCP access\nDesign course\nFrequently asked questions\nWhat is Savee?\nSavee is a platform for designers and creative thinkers to save, organize, and share inspiration that helps you create your best work. Research ideas and collect images, videos, book references, sketches, and color palettes \u2014 all in one ad-free space built for visual minds.\nHow often does inspiration get updated?\nDaily. We're constantly adding new inspiration \u2014 fresh boards, user uploads, curated collections, and trending design styles. There's always something new to discover so your taste keeps evolving.\nDo you offer discounts for students or educators?\nYes. If you're a student, teacher, or working in an educational context, we have a special rate. Send us proof of eligibility and we'll get you set up \u2014\napply for the student discount\n.\nWhat forms of payment do you accept?\nAll payments are processed securely through Stripe, one of the top payment platforms in the world. We accept all major credit cards and international payment methods supported by Stripe. It's 100% secure and trusted by millions of companies worldwide.\nCan I cancel my subscription?\nYes. You can cancel at any time. Your plan will remain active until the end of your billing period, and you won't be charged again after that.\nHow do I switch my plan?\nClick on your profile and go to your Account \u2192 Billing \u2192 Change Plan. You can upgrade or downgrade anytime, and your new features will unlock instantly. Billing is prorated automatically.\nWhat's the difference between the Team plan and the Enterprise plan?\nThe Team plan is perfect for small design studios and agencies \u2014 shared boards, team collections, mentions, and centralized billing. The Enterprise plan includes everything in Team plus custom legal terms, advanced security, priority support, and single sign-on.\nWhat is your refund policy?\nWe do not offer refunds. If you cancel your plan before the next renewal cycle, you'll retain access to paid features until the end of your subscription period. When your subscription expires, you'll lose access to paid features and any data associated with them. If you have any questions about what you've been charged, please\ncontact us\n.\nStill have questions?\nContact us\n.\nYour library, without limits.\nEvery save stays yours, and you can change plans or cancel anytime.\nGet Pro\nMade for visual minds\nAbout us\nHow it started\nFeatures\nPricing\nKeyboard Shortcuts\nStudents Discount\nBlog\nFAQ\nContact us\nDownloads\niOS App\nAndroid App\nFigma Plugin\nChrome Extension\nSafari Extension\nFirefox Extension\nEdge Extension\nFeatures\nCreate your site\nFor Teams\nMarketplace\nDesign Workshop\nSavee MCP\nSocial\nInstagram\nX\nThreads\nYouTube\nDownload Savee for iOS\nDownload Savee for Android\nGet the Chrome extension\nTerms\nPrivacy\nCopyright\nMade with love by Immigrants.",
+      "links": [
+        {
+          "label": "",
+          "url": "https://savee.com/"
+        },
+        {
+          "label": "Features",
+          "url": "https://savee.com/features/"
+        },
+        {
+          "label": "Teams",
+          "url": "https://savee.com/team/"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://savee.com/upgrade/?source=nav_bar"
+        },
+        {
+          "label": "",
+          "url": "https://instagram.com/letsavee"
+        },
+        {
+          "label": "",
+          "url": "https://x.com/letsavee"
+        },
+        {
+          "label": "Log in",
+          "url": "https://savee.com/login/"
+        },
+        {
+          "label": "Join for free",
+          "url": "https://savee.com/join/"
+        },
+        {
+          "label": "API and MCP access",
+          "url": "https://savee.com/mcp/"
+        },
+        {
+          "label": "Design course",
+          "url": "https://savee.com/course/"
+        },
+        {
+          "label": "apply for the student discount",
+          "url": "https://savee.com/students/"
+        },
+        {
+          "label": "contact us",
+          "url": "https://savee.com/contact/"
+        },
+        {
+          "label": "Contact us",
+          "url": "https://savee.com/contact/"
+        },
+        {
+          "label": "",
+          "url": "https://savee.com/"
+        },
+        {
+          "label": "How it started",
+          "url": "https://inspire.savee.com/the-story-behind-how-we-built-savee/"
+        },
+        {
+          "label": "Features",
+          "url": "https://savee.com/features/"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://savee.com/upgrade/?source=footer_pricing"
+        },
+        {
+          "label": "Keyboard Shortcuts",
+          "url": "https://savee.com/shortcuts/"
+        },
+        {
+          "label": "Students Discount",
+          "url": "https://savee.com/students/"
+        },
+        {
+          "label": "Blog",
+          "url": "https://inspire.savee.com/"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://savee.com/faq/"
+        },
+        {
+          "label": "Contact us",
+          "url": "https://savee.com/contact/"
+        },
+        {
+          "label": "iOS App",
+          "url": "https://apps.apple.com/app/id1375238218"
+        },
+        {
+          "label": "Android App",
+          "url": "https://play.google.com/store/apps/details?id=it.savee.app"
+        },
+        {
+          "label": "Figma Plugin",
+          "url": "https://www.figma.com/community/plugin/1481849845615383696"
+        },
+        {
+          "label": "Chrome Extension",
+          "url": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc?utm_source=item-share-cb"
+        },
+        {
+          "label": "Safari Extension",
+          "url": "https://apps.apple.com/us/app/savee-for-safari/id1548320939?mt=12"
+        },
+        {
+          "label": "Firefox Extension",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/savee/"
+        },
+        {
+          "label": "Edge Extension",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/savee/cieggpkfjghcpkknkenhpeaanadlpceg"
+        },
+        {
+          "label": "Create your site",
+          "url": "https://savee.com/site/create/"
+        },
+        {
+          "label": "For Teams",
+          "url": "https://savee.com/team/"
+        },
+        {
+          "label": "Marketplace",
+          "url": "https://savee.com/marketplace/"
+        },
+        {
+          "label": "Design Workshop",
+          "url": "https://savee.com/course/"
+        },
+        {
+          "label": "Savee MCP",
+          "url": "https://savee.com/mcp/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://instagram.com/letsavee"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/letsavee"
+        },
+        {
+          "label": "Threads",
+          "url": "https://www.threads.com/@letsavee"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://youtube.com/@letsavee"
+        },
+        {
+          "label": "Download Savee for iOS",
+          "url": "https://apps.apple.com/app/id1375238218"
+        },
+        {
+          "label": "Download Savee for Android",
+          "url": "https://play.google.com/store/apps/details?id=it.savee.app"
+        },
+        {
+          "label": "Get the Chrome extension",
+          "url": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc?utm_source=item-share-cb"
+        },
+        {
+          "label": "Terms",
+          "url": "https://savee.com/terms/"
+        },
+        {
+          "label": "Privacy",
+          "url": "https://savee.com/privacy/"
+        },
+        {
+          "label": "Copyright",
+          "url": "https://savee.com/copyright-policy/"
+        },
+        {
+          "label": "Made with love by Immigrants.",
+          "url": "https://inspire.savee.com/the-story-behind-how-we-built-savee/"
+        }
+      ],
+      "icons": [
+        "https://st.savee-cdn.com/favicons/apple-icon-57x57.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-60x60.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-72x72.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-76x76.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-114x114.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-120x120.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-144x144.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-152x152.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-180x180.png",
+        "https://st.savee-cdn.com/favicons/favicon-32x32.png",
+        "https://st.savee-cdn.com/favicons/favicon-96x96.png",
+        "https://st.savee-cdn.com/favicons/favicon-16x16.png"
+      ],
+      "ogImage": "https://m.savee-cdn.com/img/new-home/og-image.jpg?1792626942580",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://savee.com/upgrade/?source=footer_pricing",
+      "finalUrl": "https://savee.com/upgrade/?source=footer_pricing",
+      "status": 200,
+      "title": "Plans and pricing \u2013 Savee",
+      "text": "Plans and pricing \u2013 Savee\nFeatures\nTeams\nPricing\nLog in\nJoin for free\nGo Pro.\nSave without limits.\nUnlimited saves and boards, private collections, search by color or image, right-click saving from anywhere and MCP for your AI tools. Portfolio adds a site built from your saves; Team gives a studio one library.\nYearly, save 25%\nMonthly\nPro\nPopular\nFor individual creatives\n$9\n/\nmo\nBilled yearly\nUnlimited saves and boards\nPrivate saves and boards\nComments\nRight click save to desktop\nFigma plugin access\nGet Pro\nPortfolio\nFor creatives who need a site\n$15\n/\nmo\nBilled yearly\nAll Pro features\nCreate your site in minutes\nMade for creatives\nExclusive templates\nConnect your own domain\nGet Portfolio\nTeam\nFor studios & agencies\n$12\n/\nseat/mo\nBilled yearly\nStarts with 2 seats\n+$12 / month per extra seat\nAdmin roles\nTeam customization\nAll Pro features\nCreate team\nTrusted by designers at\nRare to see an idea executed with this much restraint. Finding inspiration used to mean ads, noise and bloat. Savee gave us back simplicity.\nAndre Souza\nProduct Designer at Apple\nSound on\nWhy upgrade?\nJoin a community built and maintained by designers who love inspiration.\nNo ads. No algorithms. Your membership keeps it that way.\nEvery plan, side by side.\nBrowsing and saving\nPro\nPortfolio\nTeam\nSaves\nUnlimited\nUnlimited\nUnlimited\nBoards\nUnlimited\nUnlimited\nUnlimited\nPrivate saves and boards\nRight click save to desktop\nDropbox backup\nCollaboration\nPro\nPortfolio\nTeam\nComments\nCollaborative boards\nUp to 4 people\nUp to 4 people\nWhole team\nSeats\n1\n1\nFrom 2\nAdmin roles\n\u2014\n\u2014\nTeam customization\n\u2014\n\u2014\nSite and tools\nPro\nPortfolio\nTeam\nPortfolio site with your own domain\n\u2014\nFigma plugin\nAPI and MCP access\nDesign course\nFrequently asked questions\nWhat is Savee?\nSavee is a platform for designers and creative thinkers to save, organize, and share inspiration that helps you create your best work. Research ideas and collect images, videos, book references, sketches, and color palettes \u2014 all in one ad-free space built for visual minds.\nHow often does inspiration get updated?\nDaily. We're constantly adding new inspiration \u2014 fresh boards, user uploads, curated collections, and trending design styles. There's always something new to discover so your taste keeps evolving.\nDo you offer discounts for students or educators?\nYes. If you're a student, teacher, or working in an educational context, we have a special rate. Send us proof of eligibility and we'll get you set up \u2014\napply for the student discount\n.\nWhat forms of payment do you accept?\nAll payments are processed securely through Stripe, one of the top payment platforms in the world. We accept all major credit cards and international payment methods supported by Stripe. It's 100% secure and trusted by millions of companies worldwide.\nCan I cancel my subscription?\nYes. You can cancel at any time. Your plan will remain active until the end of your billing period, and you won't be charged again after that.\nHow do I switch my plan?\nClick on your profile and go to your Account \u2192 Billing \u2192 Change Plan. You can upgrade or downgrade anytime, and your new features will unlock instantly. Billing is prorated automatically.\nWhat's the difference between the Team plan and the Enterprise plan?\nThe Team plan is perfect for small design studios and agencies \u2014 shared boards, team collections, mentions, and centralized billing. The Enterprise plan includes everything in Team plus custom legal terms, advanced security, priority support, and single sign-on.\nWhat is your refund policy?\nWe do not offer refunds. If you cancel your plan before the next renewal cycle, you'll retain access to paid features until the end of your subscription period. When your subscription expires, you'll lose access to paid features and any data associated with them. If you have any questions about what you've been charged, please\ncontact us\n.\nStill have questions?\nContact us\n.\nYour library, without limits.\nEvery save stays yours, and you can change plans or cancel anytime.\nGet Pro\nMade for visual minds\nAbout us\nHow it started\nFeatures\nPricing\nKeyboard Shortcuts\nStudents Discount\nBlog\nFAQ\nContact us\nDownloads\niOS App\nAndroid App\nFigma Plugin\nChrome Extension\nSafari Extension\nFirefox Extension\nEdge Extension\nFeatures\nCreate your site\nFor Teams\nMarketplace\nDesign Workshop\nSavee MCP\nSocial\nInstagram\nX\nThreads\nYouTube\nDownload Savee for iOS\nDownload Savee for Android\nGet the Chrome extension\nTerms\nPrivacy\nCopyright\nMade with love by Immigrants.",
+      "links": [
+        {
+          "label": "",
+          "url": "https://savee.com/"
+        },
+        {
+          "label": "Features",
+          "url": "https://savee.com/features/"
+        },
+        {
+          "label": "Teams",
+          "url": "https://savee.com/team/"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://savee.com/upgrade/?source=nav_bar"
+        },
+        {
+          "label": "",
+          "url": "https://instagram.com/letsavee"
+        },
+        {
+          "label": "",
+          "url": "https://x.com/letsavee"
+        },
+        {
+          "label": "Log in",
+          "url": "https://savee.com/login/"
+        },
+        {
+          "label": "Join for free",
+          "url": "https://savee.com/join/"
+        },
+        {
+          "label": "API and MCP access",
+          "url": "https://savee.com/mcp/"
+        },
+        {
+          "label": "Design course",
+          "url": "https://savee.com/course/"
+        },
+        {
+          "label": "apply for the student discount",
+          "url": "https://savee.com/students/"
+        },
+        {
+          "label": "contact us",
+          "url": "https://savee.com/contact/"
+        },
+        {
+          "label": "Contact us",
+          "url": "https://savee.com/contact/"
+        },
+        {
+          "label": "",
+          "url": "https://savee.com/"
+        },
+        {
+          "label": "How it started",
+          "url": "https://inspire.savee.com/the-story-behind-how-we-built-savee/"
+        },
+        {
+          "label": "Features",
+          "url": "https://savee.com/features/"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://savee.com/upgrade/?source=footer_pricing"
+        },
+        {
+          "label": "Keyboard Shortcuts",
+          "url": "https://savee.com/shortcuts/"
+        },
+        {
+          "label": "Students Discount",
+          "url": "https://savee.com/students/"
+        },
+        {
+          "label": "Blog",
+          "url": "https://inspire.savee.com/"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://savee.com/faq/"
+        },
+        {
+          "label": "Contact us",
+          "url": "https://savee.com/contact/"
+        },
+        {
+          "label": "iOS App",
+          "url": "https://apps.apple.com/app/id1375238218"
+        },
+        {
+          "label": "Android App",
+          "url": "https://play.google.com/store/apps/details?id=it.savee.app"
+        },
+        {
+          "label": "Figma Plugin",
+          "url": "https://www.figma.com/community/plugin/1481849845615383696"
+        },
+        {
+          "label": "Chrome Extension",
+          "url": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc?utm_source=item-share-cb"
+        },
+        {
+          "label": "Safari Extension",
+          "url": "https://apps.apple.com/us/app/savee-for-safari/id1548320939?mt=12"
+        },
+        {
+          "label": "Firefox Extension",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/savee/"
+        },
+        {
+          "label": "Edge Extension",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/savee/cieggpkfjghcpkknkenhpeaanadlpceg"
+        },
+        {
+          "label": "Create your site",
+          "url": "https://savee.com/site/create/"
+        },
+        {
+          "label": "For Teams",
+          "url": "https://savee.com/team/"
+        },
+        {
+          "label": "Marketplace",
+          "url": "https://savee.com/marketplace/"
+        },
+        {
+          "label": "Design Workshop",
+          "url": "https://savee.com/course/"
+        },
+        {
+          "label": "Savee MCP",
+          "url": "https://savee.com/mcp/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://instagram.com/letsavee"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/letsavee"
+        },
+        {
+          "label": "Threads",
+          "url": "https://www.threads.com/@letsavee"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://youtube.com/@letsavee"
+        },
+        {
+          "label": "Download Savee for iOS",
+          "url": "https://apps.apple.com/app/id1375238218"
+        },
+        {
+          "label": "Download Savee for Android",
+          "url": "https://play.google.com/store/apps/details?id=it.savee.app"
+        },
+        {
+          "label": "Get the Chrome extension",
+          "url": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc?utm_source=item-share-cb"
+        },
+        {
+          "label": "Terms",
+          "url": "https://savee.com/terms/"
+        },
+        {
+          "label": "Privacy",
+          "url": "https://savee.com/privacy/"
+        },
+        {
+          "label": "Copyright",
+          "url": "https://savee.com/copyright-policy/"
+        },
+        {
+          "label": "Made with love by Immigrants.",
+          "url": "https://inspire.savee.com/the-story-behind-how-we-built-savee/"
+        }
+      ],
+      "icons": [
+        "https://st.savee-cdn.com/favicons/apple-icon-57x57.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-60x60.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-72x72.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-76x76.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-114x114.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-120x120.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-144x144.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-152x152.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-180x180.png",
+        "https://st.savee-cdn.com/favicons/favicon-32x32.png",
+        "https://st.savee-cdn.com/favicons/favicon-96x96.png",
+        "https://st.savee-cdn.com/favicons/favicon-16x16.png"
+      ],
+      "ogImage": "https://m.savee-cdn.com/img/new-home/og-image.jpg?1792626943204",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://savee.com/upgrade/?source=nav_bar",
+      "finalUrl": "https://savee.com/upgrade/?source=nav_bar",
+      "status": 200,
+      "title": "Plans and pricing \u2013 Savee",
+      "text": "Plans and pricing \u2013 Savee\nFeatures\nTeams\nPricing\nLog in\nJoin for free\nGo Pro.\nSave without limits.\nUnlimited saves and boards, private collections, search by color or image, right-click saving from anywhere and MCP for your AI tools. Portfolio adds a site built from your saves; Team gives a studio one library.\nYearly, save 25%\nMonthly\nPro\nPopular\nFor individual creatives\n$9\n/\nmo\nBilled yearly\nUnlimited saves and boards\nPrivate saves and boards\nComments\nRight click save to desktop\nFigma plugin access\nGet Pro\nPortfolio\nFor creatives who need a site\n$15\n/\nmo\nBilled yearly\nAll Pro features\nCreate your site in minutes\nMade for creatives\nExclusive templates\nConnect your own domain\nGet Portfolio\nTeam\nFor studios & agencies\n$12\n/\nseat/mo\nBilled yearly\nStarts with 2 seats\n+$12 / month per extra seat\nAdmin roles\nTeam customization\nAll Pro features\nCreate team\nTrusted by designers at\nRare to see an idea executed with this much restraint. Finding inspiration used to mean ads, noise and bloat. Savee gave us back simplicity.\nAndre Souza\nProduct Designer at Apple\nSound on\nWhy upgrade?\nJoin a community built and maintained by designers who love inspiration.\nNo ads. No algorithms. Your membership keeps it that way.\nEvery plan, side by side.\nBrowsing and saving\nPro\nPortfolio\nTeam\nSaves\nUnlimited\nUnlimited\nUnlimited\nBoards\nUnlimited\nUnlimited\nUnlimited\nPrivate saves and boards\nRight click save to desktop\nDropbox backup\nCollaboration\nPro\nPortfolio\nTeam\nComments\nCollaborative boards\nUp to 4 people\nUp to 4 people\nWhole team\nSeats\n1\n1\nFrom 2\nAdmin roles\n\u2014\n\u2014\nTeam customization\n\u2014\n\u2014\nSite and tools\nPro\nPortfolio\nTeam\nPortfolio site with your own domain\n\u2014\nFigma plugin\nAPI and MCP access\nDesign course\nFrequently asked questions\nWhat is Savee?\nSavee is a platform for designers and creative thinkers to save, organize, and share inspiration that helps you create your best work. Research ideas and collect images, videos, book references, sketches, and color palettes \u2014 all in one ad-free space built for visual minds.\nHow often does inspiration get updated?\nDaily. We're constantly adding new inspiration \u2014 fresh boards, user uploads, curated collections, and trending design styles. There's always something new to discover so your taste keeps evolving.\nDo you offer discounts for students or educators?\nYes. If you're a student, teacher, or working in an educational context, we have a special rate. Send us proof of eligibility and we'll get you set up \u2014\napply for the student discount\n.\nWhat forms of payment do you accept?\nAll payments are processed securely through Stripe, one of the top payment platforms in the world. We accept all major credit cards and international payment methods supported by Stripe. It's 100% secure and trusted by millions of companies worldwide.\nCan I cancel my subscription?\nYes. You can cancel at any time. Your plan will remain active until the end of your billing period, and you won't be charged again after that.\nHow do I switch my plan?\nClick on your profile and go to your Account \u2192 Billing \u2192 Change Plan. You can upgrade or downgrade anytime, and your new features will unlock instantly. Billing is prorated automatically.\nWhat's the difference between the Team plan and the Enterprise plan?\nThe Team plan is perfect for small design studios and agencies \u2014 shared boards, team collections, mentions, and centralized billing. The Enterprise plan includes everything in Team plus custom legal terms, advanced security, priority support, and single sign-on.\nWhat is your refund policy?\nWe do not offer refunds. If you cancel your plan before the next renewal cycle, you'll retain access to paid features until the end of your subscription period. When your subscription expires, you'll lose access to paid features and any data associated with them. If you have any questions about what you've been charged, please\ncontact us\n.\nStill have questions?\nContact us\n.\nYour library, without limits.\nEvery save stays yours, and you can change plans or cancel anytime.\nGet Pro\nMade for visual minds\nAbout us\nHow it started\nFeatures\nPricing\nKeyboard Shortcuts\nStudents Discount\nBlog\nFAQ\nContact us\nDownloads\niOS App\nAndroid App\nFigma Plugin\nChrome Extension\nSafari Extension\nFirefox Extension\nEdge Extension\nFeatures\nCreate your site\nFor Teams\nMarketplace\nDesign Workshop\nSavee MCP\nSocial\nInstagram\nX\nThreads\nYouTube\nDownload Savee for iOS\nDownload Savee for Android\nGet the Chrome extension\nTerms\nPrivacy\nCopyright\nMade with love by Immigrants.",
+      "links": [
+        {
+          "label": "",
+          "url": "https://savee.com/"
+        },
+        {
+          "label": "Features",
+          "url": "https://savee.com/features/"
+        },
+        {
+          "label": "Teams",
+          "url": "https://savee.com/team/"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://savee.com/upgrade/?source=nav_bar"
+        },
+        {
+          "label": "",
+          "url": "https://instagram.com/letsavee"
+        },
+        {
+          "label": "",
+          "url": "https://x.com/letsavee"
+        },
+        {
+          "label": "Log in",
+          "url": "https://savee.com/login/"
+        },
+        {
+          "label": "Join for free",
+          "url": "https://savee.com/join/"
+        },
+        {
+          "label": "API and MCP access",
+          "url": "https://savee.com/mcp/"
+        },
+        {
+          "label": "Design course",
+          "url": "https://savee.com/course/"
+        },
+        {
+          "label": "apply for the student discount",
+          "url": "https://savee.com/students/"
+        },
+        {
+          "label": "contact us",
+          "url": "https://savee.com/contact/"
+        },
+        {
+          "label": "Contact us",
+          "url": "https://savee.com/contact/"
+        },
+        {
+          "label": "",
+          "url": "https://savee.com/"
+        },
+        {
+          "label": "How it started",
+          "url": "https://inspire.savee.com/the-story-behind-how-we-built-savee/"
+        },
+        {
+          "label": "Features",
+          "url": "https://savee.com/features/"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://savee.com/upgrade/?source=footer_pricing"
+        },
+        {
+          "label": "Keyboard Shortcuts",
+          "url": "https://savee.com/shortcuts/"
+        },
+        {
+          "label": "Students Discount",
+          "url": "https://savee.com/students/"
+        },
+        {
+          "label": "Blog",
+          "url": "https://inspire.savee.com/"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://savee.com/faq/"
+        },
+        {
+          "label": "Contact us",
+          "url": "https://savee.com/contact/"
+        },
+        {
+          "label": "iOS App",
+          "url": "https://apps.apple.com/app/id1375238218"
+        },
+        {
+          "label": "Android App",
+          "url": "https://play.google.com/store/apps/details?id=it.savee.app"
+        },
+        {
+          "label": "Figma Plugin",
+          "url": "https://www.figma.com/community/plugin/1481849845615383696"
+        },
+        {
+          "label": "Chrome Extension",
+          "url": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc?utm_source=item-share-cb"
+        },
+        {
+          "label": "Safari Extension",
+          "url": "https://apps.apple.com/us/app/savee-for-safari/id1548320939?mt=12"
+        },
+        {
+          "label": "Firefox Extension",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/savee/"
+        },
+        {
+          "label": "Edge Extension",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/savee/cieggpkfjghcpkknkenhpeaanadlpceg"
+        },
+        {
+          "label": "Create your site",
+          "url": "https://savee.com/site/create/"
+        },
+        {
+          "label": "For Teams",
+          "url": "https://savee.com/team/"
+        },
+        {
+          "label": "Marketplace",
+          "url": "https://savee.com/marketplace/"
+        },
+        {
+          "label": "Design Workshop",
+          "url": "https://savee.com/course/"
+        },
+        {
+          "label": "Savee MCP",
+          "url": "https://savee.com/mcp/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://instagram.com/letsavee"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/letsavee"
+        },
+        {
+          "label": "Threads",
+          "url": "https://www.threads.com/@letsavee"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://youtube.com/@letsavee"
+        },
+        {
+          "label": "Download Savee for iOS",
+          "url": "https://apps.apple.com/app/id1375238218"
+        },
+        {
+          "label": "Download Savee for Android",
+          "url": "https://play.google.com/store/apps/details?id=it.savee.app"
+        },
+        {
+          "label": "Get the Chrome extension",
+          "url": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc?utm_source=item-share-cb"
+        },
+        {
+          "label": "Terms",
+          "url": "https://savee.com/terms/"
+        },
+        {
+          "label": "Privacy",
+          "url": "https://savee.com/privacy/"
+        },
+        {
+          "label": "Copyright",
+          "url": "https://savee.com/copyright-policy/"
+        },
+        {
+          "label": "Made with love by Immigrants.",
+          "url": "https://inspire.savee.com/the-story-behind-how-we-built-savee/"
+        }
+      ],
+      "icons": [
+        "https://st.savee-cdn.com/favicons/apple-icon-57x57.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-60x60.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-72x72.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-76x76.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-114x114.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-120x120.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-144x144.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-152x152.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-180x180.png",
+        "https://st.savee-cdn.com/favicons/favicon-32x32.png",
+        "https://st.savee-cdn.com/favicons/favicon-96x96.png",
+        "https://st.savee-cdn.com/favicons/favicon-16x16.png"
+      ],
+      "ogImage": "https://m.savee-cdn.com/img/new-home/og-image.jpg?1792626943774",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://savee.com/mcp/",
+      "finalUrl": "https://savee.com/mcp/",
+      "status": 200,
+      "title": "Savee MCP \u2014 Design Inspiration for AI Agents \u2013 Savee",
+      "text": "Savee MCP \u2014 Design Inspiration for AI Agents \u2013 Savee\nFeatures\nMarketplace\nMCP\nLog in\nJoin for free\nGet started\nGive your AI agents taste\nSavee MCP connects Claude, Cursor, and any MCP-compatible tool to your Savee library, and lets your agents search 6M+ curated design references. Everything they design starts from inspiration you actually saved, not guesses.\nInstall Savee MCP\nSee plans\nIncluded with every paid plan.\nTrusted by over 1.4M creatives worldwide\nConnect with over 6M design references.\nArt direction\nPoint your agent at a board and let it build to that reference: type, color, layout, mood. Real direction instead of generic defaults.\nPowerful search\nGive your agent the run of Savee\u2019s entire public library: 6M+ curated assets, searchable on demand, not just your own saves.\nYour feed\nAsk what the people you follow saved this week and fold it into the work while it\u2019s still fresh.\nWhat your agent can read\nget_current_user\nWhich Savee account is connected, and its plan.\nlist_saves\nYour saves, newest first, including private ones.\nget_save\nOne specific save, from a savee.com link you paste or its id.\nlist_feed\nYour home feed: saves from people you follow, plus curated content.\nlist_boards\nEvery board you can see, including team and collaborator boards.\nlist_board_saves\nThe saves on one specific board.\nsearch\nSearch Savee\u2019s entire public library, not just your own work.\nview_saves\nFetch the actual images for specific saves, so it can see them.\nEvery save includes its source link, dimensions, and dominant colors. With view_saves, agents can look at the images themselves. Search is metered to keep the library from being scraped.\nAnd what it can change, if you let it\ncreate_board\nMake a new board, or a sub board under one you already have.\nupdate_board\nRename a board, or change its description or privacy.\nsave_items\nSave items into your account, optionally onto a board.\nremove_save_from_board\nTake one save off a board, leaving it in your account.\nThese four appear only if you grant write access when you connect \u2014 decline and your agent never sees them, so it can\u2019t offer to do something it has no permission for. New boards are private unless you ask for otherwise. Nothing here deletes a save or a board, or uploads new images: removing a save takes it off a board and leaves it in your account.\nConnected in two minutes.\n1\nHave a paid plan\nMCP access is included with every paid Savee plan.\nSee plans \u2192\n2\nPick your AI tool\nClaude Code\nCursor\nChatGPT & Codex\nOther clients\n3\nRegister the Savee MCP server\nOpen a terminal and run this command:\nclaude mcp add --transport http --scope user savee https://mcp.savee.com/mcp\nCopy\nSavee is also in the\nClaude connector directory\n: in Claude (desktop or web), open Settings \u2192 Connectors, find\nSavee\n, and click Connect.\n4\nOpen the MCP menu\nStart a new Claude Code session and run the command below. Select\nsavee\nfrom the list of MCP servers, then hit\nAuthenticate\n.\n/mcp\nCopy\n3\nOpen MCP settings\nIn Cursor, go to Settings \u2192 MCP and click\nAdd new MCP server\n, choosing the HTTP type. Or install the\nSavee plugin\nfrom the Cursor marketplace and skip the config below.\n4\nAdd the server config\nPaste this into\n~/.cursor/mcp.json\n:\n{\n\t\"mcpServers\": {\n\t\t\"savee\": {\n\t\t\t\"url\": \"https://mcp.savee.com/mcp\"\n\t\t}\n\t}\n}\nCopy\n3\nCreate the connector in ChatGPT\nOur official listing in the OpenAI app store is under review; until it lands, connect manually. In ChatGPT, open Settings \u2192 Connectors, create a connector, and paste the server URL:\nhttps://mcp.savee.com/mcp\nCopy\n4\nOr connect Codex CLI\nAdd the server to\n~/.codex/config.toml\n, then run\ncodex mcp login savee\nto start the sign-in:\n[mcp_servers.savee]\nurl = \"https://mcp.savee.com/mcp\"\nCopy\n3\nAdd the server URL\nSavee MCP is a remote server over Streamable HTTP. Point any MCP-compatible client at:\nhttps://mcp.savee.com/mcp\nCopy\n4\nLet your client discover the sign-in\nYour client finds the OAuth flow on its own, no manual configuration needed. Older clients on the HTTP+SSE transport can connect through\nmcp-remote\n. Protocol details in\nthe docs\n.\n5\nAuthorize in your browser\nYour browser opens savee.com. The consent screen lists exactly what you\u2019re granting: read access to your profile, saves, and boards, with anything that can change your account marked separately. Approve it and you\u2019re connected. Revoke any app later from\nSettings \u2192 Developers\n.\n6\nStart prompting\nAsk your assistant about your saves, boards, and feed. It pulls from your library live. No exports, no syncing.\nThings to try\n\u201c\nWhat have I been saving lately? Group it by theme.\n\u201d\n\u201c\nLook at my Posters board and describe the visual style it\u2019s converging on.\n\u201d\n\u201c\nUse my \"Editorial\" board as the art direction for this landing page.\n\u201d\n\u201c\nFind my saves with a dominant blue and give me their source links.\n\u201d\n\u201c\nBuild a moodboard page from my last 30 saves.\n\u201d\n\u201c\nSearch Savee for brutalist poster references and show me the standouts.\n\u201d\n\u201c\nMake me a board of ceiling lamp inspiration and fill it with the best you find.\n\u201d\n\u201c\nSave these to my Posters board.\n\u201d\n\u201c\nRename my Textures board to Surfaces and make it private.\n\u201d\nFrequently asked questions\nWhat is an MCP server?\nMCP (Model Context Protocol) is an open standard that lets AI tools like Claude, ChatGPT, and Cursor connect to outside services. An MCP server is the bridge: Savee MCP gives your AI assistant a small set of tools to browse your saves, boards, and feed, to search Savee\u2019s public library, and \u2014 if you grant write access \u2014 to create boards and collect work into your account.\nWhich AI tools work with Savee MCP?\nAny MCP client that supports remote servers over Streamable HTTP: Claude Code, Claude, Cursor, ChatGPT, Codex, and more. Older clients that only speak HTTP+SSE can connect through mcp-remote.\nDo I need a paid Savee plan?\nYes. MCP access is included with every paid Savee plan and checked on every request. If your subscription lapses, the connection pauses until billing is current again.\nDo I need an API key?\nNo. You connect through your browser: your AI tool opens savee.com, you sign in and approve the consent screen, and you\u2019re done. You can revoke access for any app at any time from Settings \u2192 Developers.\nIs this the same library as savee.com?\nYes. Assistants read straight from your account, live: the same saves, boards, and feed you see when signed in, private ones included. The search tool goes further: it looks across Savee\u2019s entire public library, everyone\u2019s work, not just yours. Nothing is copied or synced anywhere else.\nCan assistants change or delete my saves?\nDelete, no \u2014 nothing here deletes a save or a board, and no such tool is built. Change, only if you grant write access when you connect: that lets an assistant create and rename boards and save items into your account, and take a save off a board without removing it from your account. Write access is marked separately on the consent screen and is never granted implicitly, so if you decline it every tool your assistant sees is read-only. You can revoke any app at any time from Settings \u2192 Developers.\nBuilding with the Savee API instead?\nRead the docs \u2192\nUsed by leading design studios and teams\nInspiration\nis\none\nclick\naway\nHigh-quality\nvisual\nreferences\ncurated\nto\nhelp\nyou\ncreate\nyour\nnext\nproject.\nJoin over 1.4M users\nMade for visual minds\nAbout us\nHow it started\nFeatures\nPricing\nKeyboard Shortcuts\nStudents Discount\nBlog\nFAQ\nContact us\nDownloads\niOS App\nAndroid App\nFigma Plugin\nChrome Extension\nSafari Extension\nFirefox Extension\nEdge Extension\nFeatures\nCreate your site\nFor Teams\nMarketplace\nDesign Workshop\nSavee MCP\nSocial\nInstagram\nX\nThreads\nYouTube\nDownload Savee for iOS\nDownload Savee for Android\nGet the Chrome extension\nTerms\nPrivacy\nCopyright\nMade with love by Immigrants.",
+      "links": [
+        {
+          "label": "",
+          "url": "https://savee.com/"
+        },
+        {
+          "label": "Features",
+          "url": "https://savee.com/features/"
+        },
+        {
+          "label": "Marketplace",
+          "url": "https://savee.com/marketplace/"
+        },
+        {
+          "label": "MCP",
+          "url": "https://savee.com/mcp/"
+        },
+        {
+          "label": "Log in",
+          "url": "https://savee.com/login/"
+        },
+        {
+          "label": "Join for free",
+          "url": "https://savee.com/join/"
+        },
+        {
+          "label": "Get started",
+          "url": "https://savee.com/login/"
+        },
+        {
+          "label": "Install Savee MCP",
+          "url": "https://savee.com/mcp/#setup"
+        },
+        {
+          "label": "See plans",
+          "url": "https://savee.com/upgrade/?source=mcp_page"
+        },
+        {
+          "label": "See plans \u2192",
+          "url": "https://savee.com/upgrade/?source=mcp_page"
+        },
+        {
+          "label": "Claude connector directory",
+          "url": "https://claude.ai/directory"
+        },
+        {
+          "label": "Savee plugin",
+          "url": "https://cursor.com/marketplace/savee"
+        },
+        {
+          "label": "mcp-remote",
+          "url": "https://www.npmjs.com/package/mcp-remote"
+        },
+        {
+          "label": "the docs",
+          "url": "https://docs.savee.com/mcp"
+        },
+        {
+          "label": "Settings \u2192 Developers",
+          "url": "https://savee.com/developers/"
+        },
+        {
+          "label": "Read the docs \u2192",
+          "url": "https://docs.savee.com/mcp"
+        },
+        {
+          "label": "",
+          "url": "https://savee.com/join/"
+        },
+        {
+          "label": "",
+          "url": "https://savee.com/"
+        },
+        {
+          "label": "How it started",
+          "url": "https://inspire.savee.com/the-story-behind-how-we-built-savee/"
+        },
+        {
+          "label": "Features",
+          "url": "https://savee.com/features/"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://savee.com/upgrade/?source=footer_pricing"
+        },
+        {
+          "label": "Keyboard Shortcuts",
+          "url": "https://savee.com/shortcuts/"
+        },
+        {
+          "label": "Students Discount",
+          "url": "https://savee.com/students/"
+        },
+        {
+          "label": "Blog",
+          "url": "https://inspire.savee.com/"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://savee.com/faq/"
+        },
+        {
+          "label": "Contact us",
+          "url": "https://savee.com/contact/"
+        },
+        {
+          "label": "iOS App",
+          "url": "https://apps.apple.com/app/id1375238218"
+        },
+        {
+          "label": "Android App",
+          "url": "https://play.google.com/store/apps/details?id=it.savee.app"
+        },
+        {
+          "label": "Figma Plugin",
+          "url": "https://www.figma.com/community/plugin/1481849845615383696"
+        },
+        {
+          "label": "Chrome Extension",
+          "url": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc?utm_source=item-share-cb"
+        },
+        {
+          "label": "Safari Extension",
+          "url": "https://apps.apple.com/us/app/savee-for-safari/id1548320939?mt=12"
+        },
+        {
+          "label": "Firefox Extension",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/savee/"
+        },
+        {
+          "label": "Edge Extension",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/savee/cieggpkfjghcpkknkenhpeaanadlpceg"
+        },
+        {
+          "label": "Create your site",
+          "url": "https://savee.com/site/create/"
+        },
+        {
+          "label": "For Teams",
+          "url": "https://savee.com/team/"
+        },
+        {
+          "label": "Marketplace",
+          "url": "https://savee.com/marketplace/"
+        },
+        {
+          "label": "Design Workshop",
+          "url": "https://savee.com/course/"
+        },
+        {
+          "label": "Savee MCP",
+          "url": "https://savee.com/mcp/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://instagram.com/letsavee"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/letsavee"
+        },
+        {
+          "label": "Threads",
+          "url": "https://www.threads.com/@letsavee"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://youtube.com/@letsavee"
+        },
+        {
+          "label": "Download Savee for iOS",
+          "url": "https://apps.apple.com/app/id1375238218"
+        },
+        {
+          "label": "Download Savee for Android",
+          "url": "https://play.google.com/store/apps/details?id=it.savee.app"
+        },
+        {
+          "label": "Get the Chrome extension",
+          "url": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc?utm_source=item-share-cb"
+        },
+        {
+          "label": "Terms",
+          "url": "https://savee.com/terms/"
+        },
+        {
+          "label": "Privacy",
+          "url": "https://savee.com/privacy/"
+        },
+        {
+          "label": "Copyright",
+          "url": "https://savee.com/copyright-policy/"
+        },
+        {
+          "label": "Made with love by Immigrants.",
+          "url": "https://inspire.savee.com/the-story-behind-how-we-built-savee/"
+        }
+      ],
+      "icons": [
+        "https://st.savee-cdn.com/favicons/apple-icon-57x57.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-60x60.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-72x72.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-76x76.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-114x114.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-120x120.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-144x144.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-152x152.png",
+        "https://st.savee-cdn.com/favicons/apple-icon-180x180.png",
+        "https://st.savee-cdn.com/favicons/favicon-32x32.png",
+        "https://st.savee-cdn.com/favicons/favicon-96x96.png",
+        "https://st.savee-cdn.com/favicons/favicon-16x16.png"
+      ],
+      "ogImage": "https://m.savee-cdn.com/img/mcp-og-image.png?1792626944310",
+      "checkedAt": "2026-10-21"
+    }
+  ]
+}

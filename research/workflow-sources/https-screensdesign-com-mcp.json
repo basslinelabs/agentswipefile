@@ -1,0 +1,54 @@
+{
+  "url": "https://screensdesign.com/mcp/",
+  "kind": "integration",
+  "text": "ScreensDesign MCP \u2014 let your AI study 2,805+ top-grossing apps\nAsk ScreensDesign\nGet app ideas\nLet your AI agent learn from\napps that make millions.\nConnect ChatGPT, Claude, Cursor or Codex to ScreensDesign over MCP. Your agent searches\n2,805+\ntop-grossing apps by meaning and answers with the real screens, full flows and revenue behind them.\nConnect your AI\nIncluded with Pro\nHosted server\napi.screensdesign.com/v1/mcp\nAbout 2 minutes to connect\nWorks with\nChatGPT\nClaude\nClaude Code\nCursor\nCodex\nOpenClaw\nSet up your client\n\u2026and any client that speaks standard MCP over streamable HTTP.\nThree steps. No new tab to learn.\n1\nConnect in about two minutes\nPick your client on the setup page. It writes the exact config and checks the connection live.\n2\nAsk in plain words\n\u201cHow do the top sleep apps run their paywalls?\u201d Your agent decides which tools to call.\n3\nGet the real screens back\nAnswers come with the actual screens, full flows in order, and the revenue behind each app.\nAsk in plain language, get the actual screens\nCopy a prompt into your agent once you're connected.\n\u201c\nHow do the top sleep apps run their paywalls? Show the actual screens.\n\u201d\nReal paywall screens with revenue next to each app\nCopy\n\u201c\nPull the full onboarding flow of the highest-grossing habit tracker.\n\u201d\nScreen-by-screen flow, in order, with deep links\nCopy\n\u201c\nWhich finance apps reframe an annual price as price per day?\n\u201d\nThe exact plan sheets that use the pattern\nCopy\n\u201c\nFind discount screens that use a spin-the-wheel mechanic.\n\u201d\nStore and in-app screens matched by meaning, not keywords\nCopy\n\u201c\nWhat do quiz-style onboardings convert into? Compare three examples.\n\u201d\nFlows plus the revenue signals behind them\nCopy\n\u201c\nShow how Duolingo keeps people on their streak, screen by screen.\n\u201d\nThe streak moments in order, from day one to the goal ladder\nCopy\nYour agent, before and after\nWithout ScreensDesign\nDescribes paywalls and onboardings from memory\nCan't show you a single real screen\nNo idea which designs actually make money\nWith ScreensDesign MCP\nSearches every tagged screen of the top apps\nShows the real screens and full flows, in order\nPuts the revenue next to every example\nWhat your agent can reach\nSearch\nFind apps, recorded screens, complete flows and App Store screenshots by meaning: it understands \u201chard paywall\u201d and \u201cstreak saver\u201d, not just keywords.\nEvidence\nOpen any app with its revenue and install signals, every screen of its recording, similar screens and apps, and App Store review analytics.\nCollections\nPull your saved research, and the screens inside it, straight into the conversation.\nQuestions, answered\nWhat is the ScreensDesign MCP server?\nIt is a hosted Model Context Protocol server at api.screensdesign.com/v1/mcp. MCP is the open standard AI assistants use to reach external tools, so once connected, your AI can search the ScreensDesign library \u2014 2,805+ top-grossing iOS apps, recorded screens, full UX flows, revenue signals, and App Store creatives \u2014 while it answers you.\nWhich AI tools work with it?\nClaude (Desktop and Claude Code), Cursor, ChatGPT, Codex, Windsurf, and any client that speaks standard MCP over streamable HTTP. Setup takes about two minutes per client.\nIs it included with a Pro subscription?\nYes. MCP access is part of ScreensDesign Pro \u2014 there is no separate plan. You authorize your client with your ScreensDesign account or a scoped API key.\nWhat can my agent actually do with it?\nFind apps and screens by meaning, open full flows in order, check revenue and install signals, read App Store review analytics, and pull your saved collections into the conversation.\nHow is access secured and rate limited?\nConnections authorize through OAuth or scoped API keys tied to your organization. Fair-use budgets bound request rates and data volume; normal research usage never touches them.\nHow do I connect?\nOpen the setup page, pick your client, and follow the two-minute walkthrough \u2014 it generates the exact config for Claude, Cursor, ChatGPT, or Codex and verifies the connection live.\nTwo minutes from now, your agent knows the library.\nConnect your AI",
+  "links": [
+    {
+      "label": "Ask ScreensDesign Get app ideas",
+      "url": "https://screensdesign.com/"
+    },
+    {
+      "label": "Connect your AI",
+      "url": "https://screensdesign.com/mcp/setup"
+    },
+    {
+      "label": "Included with Pro",
+      "url": "https://screensdesign.com/pricing/?source=mcp"
+    },
+    {
+      "label": "ChatGPT",
+      "url": "https://screensdesign.com/mcp/setup"
+    },
+    {
+      "label": "Claude",
+      "url": "https://screensdesign.com/mcp/setup"
+    },
+    {
+      "label": "Claude Code",
+      "url": "https://screensdesign.com/mcp/setup"
+    },
+    {
+      "label": "Cursor",
+      "url": "https://screensdesign.com/mcp/setup"
+    },
+    {
+      "label": "Codex",
+      "url": "https://screensdesign.com/mcp/setup"
+    },
+    {
+      "label": "OpenClaw",
+      "url": "https://screensdesign.com/mcp/setup"
+    },
+    {
+      "label": "Set up your client",
+      "url": "https://screensdesign.com/mcp/setup"
+    },
+    {
+      "label": "Connect your AI",
+      "url": "https://screensdesign.com/mcp/setup"
+    }
+  ],
+  "finalUrl": "https://screensdesign.com/mcp/",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

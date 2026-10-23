@@ -1,0 +1,26 @@
+{
+  "url": "https://supahero.io/pricing",
+  "kind": "pricing",
+  "text": "Pricing - Supahero\nsupahero is now part of\nscreensdesign\n\ud83c\udf89\nthe biggest UX app library in the world.\nCreate high converting apps in seconds.\nPricing\nReach designers, developers, and entrepreneurs. 40,000+ monthly page views. 40% newsletter open rate.\nFeatured Badge\n$79\n/\n30 days\n\u2713\nTop rows of Hero section\n\u2713\n20K-30K impressions\n\u2713\n500-800 clicks\n\u2713\nNewsletter feature\nGet Featured\nPremium Spot\n$149\n/\n30 days\n\u2713\nHomepage premium section (4 spots max)\n\u2713\n30K-40K impressions\n\u2713\n~1,000 clicks\n\u2713\nNewsletter feature\nGo Premium\nFeatured Spot\n$279\n/\n30 days\n\u2713\nAll pages (Home, Templates, Tools)\n\u2713\n40K-50K impressions\n\u2713\n1K-2K clicks\n\u2713\nTop newsletter placement\nGet Spotlight",
+  "links": [
+    {
+      "label": "screensdesign",
+      "url": "https://screensdesign.com?utm_source=supahero&utm_medium=banner&utm_campaign=screensdesign"
+    },
+    {
+      "label": "Get Featured",
+      "url": "https://supahero.io/cdn-cgi/l/email-protection#22434e475a6251415047474c514647514b454c0c414d4f"
+    },
+    {
+      "label": "Go Premium",
+      "url": "https://supahero.io/cdn-cgi/l/email-protection#9efff2fbe6deedfdecfbfbf0edfafbedf7f9f0b0fdf1f3"
+    },
+    {
+      "label": "Get Spotlight",
+      "url": "https://supahero.io/cdn-cgi/l/email-protection#bbdad7dec3fbc8d8c9deded5c8dfdec8d2dcd595d8d4d6"
+    }
+  ],
+  "finalUrl": "https://supahero.io/pricing",
+  "checkedAt": "2026-10-21",
+  "status": "reviewed"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "path": "sitemap.xml",
+    "status": 200,
+    "type": "application/xml",
+    "bytes": 9941,
+    "headers": {
+      "Accept-Ranges": "bytes",
+      "Age": "1",
+      "Cache-Control": "public,max-age=0,must-revalidate",
+      "Cache-Status": "\"Netlify Edge\"; fwd=stale; fwd-status=200; stored",
+      "Content-Length": "9941",
+      "Content-Type": "application/xml",
+      "Date": "Wed, 21 Oct 2026 21:15:40 GMT",
+      "Etag": "\"b1d5862ba1b41b8fd47519faae3e209e-ssl\"",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "Server": "Netlify",
+      "Strict-Transport-Security": "max-age=31536000",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "X-Nf-Request-Id": "01M5G53Q26F887GWSQAB06B26H",
+      "Connection": "close"
+    },
+    "urls": 90
+  },
+  {
+    "path": "robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=UTF-8",
+    "bytes": 71,
+    "headers": {
+      "Accept-Ranges": "bytes",
+      "Age": "0",
+      "Cache-Control": "public,max-age=0,must-revalidate",
+      "Cache-Status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+      "Content-Length": "71",
+      "Content-Type": "text/plain; charset=UTF-8",
+      "Date": "Wed, 21 Oct 2026 21:15:40 GMT",
+      "Etag": "\"219dd6f44cfe6dfaaa15c67763caf354-ssl\"",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "Server": "Netlify",
+      "Strict-Transport-Security": "max-age=31536000",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "X-Nf-Request-Id": "01M5G53Q9QJ3RH5TYBGTG70D4N",
+      "Connection": "close"
+    }
+  }
+]

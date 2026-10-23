@@ -1,0 +1,29 @@
+{
+  "slug": "prettysites",
+  "discovery": {
+    "name": "PrettySites",
+    "url": "https://prettysites.io/",
+    "categories": "websites,context",
+    "description": "Website designs with complete prompts, source files and media to adapt in AI coding tools.",
+    "pricing": "not visible",
+    "mcp_api_plugin": "none established",
+    "x_source_url": "https://x.com/_alphavault/status/2105372107064426499",
+    "fit_score": "4",
+    "url_status": "200 (https://prettysites.io/)"
+  },
+  "home": {
+    "url": "https://prettysites.io/",
+    "finalUrl": "https://prettysites.io/",
+    "status": 200,
+    "title": "Website prompts for AI coding tools | PrettySites",
+    "text": "Website prompts for AI coding tools | PrettySites",
+    "links": [],
+    "icons": [
+      "https://prettysites.io/brand/prettysites-mark.png",
+      "https://prettysites.io/brand/prettysites-mark.png"
+    ],
+    "ogImage": "https://prettysites.io/social/prettysites-social-v2.png",
+    "checkedAt": "2026-10-21"
+  },
+  "sources": []
+}

@@ -1,0 +1,1 @@
+{"cache_hit":false,"endpoint":"https://openrouter.ai/api/alpha/decisions","metadata":{"purpose":"workflow classification and exact source-span selection","resource":"kage"},"request_sha256":"292e5ac83e2f06c1ce2aa86e0c955cb1027074f0ea5597461092e31a13c3f29a","requested_model":"typesafe/jev-1.14","started_at_unix":1792568557.2848818,"status":"pending"}

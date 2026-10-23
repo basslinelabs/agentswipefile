@@ -1,0 +1,114 @@
+[
+  {
+    "url": "https://appllama.io/mcp",
+    "status": 200,
+    "finalUrl": "https://appllama.io/mcp",
+    "title": "Try the MCP | Appllama",
+    "notFound": false
+  },
+  {
+    "url": "https://chromewebstore.google.com/detail/GetHookd.AI%20Extension/amilibamfijadockdpehhkhkfmeeckdd",
+    "status": 200,
+    "finalUrl": "https://chromewebstore.google.com/detail/gethookdai-save-ads-from/amilibamfijadockdpehhkhkfmeeckdd",
+    "title": "GetHookd.AI - Save ads from various libraries - Generate Ads - Chrome Web Store",
+    "notFound": false
+  },
+  {
+    "url": "https://chromewebstore.google.com/detail/hhefhkepfnmcgalemmofagaioeegonbc",
+    "status": 200,
+    "finalUrl": "https://chromewebstore.google.com/detail/savee/hhefhkepfnmcgalemmofagaioeegonbc",
+    "title": "Savee - Chrome Web Store",
+    "notFound": false
+  },
+  {
+    "url": "https://devault.design/mcp",
+    "status": 200,
+    "finalUrl": "https://devault.design/mcp",
+    "title": "Devault MCP \u2014 the corpus, inside your AI editor",
+    "notFound": false
+  },
+  {
+    "url": "https://docs.savee.com/api/quickstart",
+    "status": 200,
+    "finalUrl": "https://docs.savee.com/api/quickstart",
+    "title": "Quick start \u2013 Savee Developers",
+    "notFound": false
+  },
+  {
+    "url": "https://github.com/appllama/appllama-skills",
+    "status": 200,
+    "finalUrl": "https://github.com/appllama/appllama-skills",
+    "title": "GitHub - Appllama/appllama-skills: A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens. \u00b7 GitHub",
+    "notFound": false
+  },
+  {
+    "url": "https://inspomcp.dev/mcp",
+    "status": 200,
+    "finalUrl": "https://inspomcp.dev/mcp",
+    "title": "MCP - Inspo",
+    "notFound": false
+  },
+  {
+    "url": "https://katagami.ai/connect",
+    "status": 200,
+    "finalUrl": "https://katagami.ai/connect",
+    "title": "MCP \u00b7 Katagami",
+    "notFound": false
+  },
+  {
+    "url": "https://maxibestof.one/developers",
+    "status": 403,
+    "finalUrl": "https://maxibestof.one/developers",
+    "title": "Just a moment...",
+    "notFound": false
+  },
+  {
+    "url": "https://savee.com/mcp/",
+    "status": 200,
+    "finalUrl": "https://savee.com/mcp/",
+    "title": "Savee MCP \u2014 Design Inspiration for AI Agents \u2013 Savee",
+    "notFound": false
+  },
+  {
+    "url": "https://www.a1.gallery/chrome-extension",
+    "status": 200,
+    "finalUrl": "https://www.a1.gallery/chrome-extension",
+    "title": "A1 for Chrome: design inspiration in every new tab",
+    "notFound": false
+  },
+  {
+    "url": "https://www.adsee.ai/#mcp",
+    "status": 200,
+    "finalUrl": "https://www.adsee.ai/#mcp",
+    "title": "AdSee AI \u2014 YouTube Ad Intelligence Platform & Ad Examples",
+    "notFound": false
+  },
+  {
+    "url": "https://www.details.so/mcp",
+    "status": 200,
+    "finalUrl": "https://www.details.so/inspo?mcp=1",
+    "title": "Best Web Design Inspiration | Details.so",
+    "notFound": false
+  },
+  {
+    "url": "https://www.figma.com/community/plugin/1481849845615383696",
+    "status": 403,
+    "finalUrl": "https://www.figma.com/community/plugin/1481849845615383696",
+    "title": "ERROR: The request could not be satisfied",
+    "notFound": false
+  },
+  {
+    "url": "https://www.gethookd.ai/api",
+    "status": 200,
+    "finalUrl": "https://www.gethookd.ai/api/",
+    "title": "REST API | Build with GetHookd Ad Intelligence",
+    "notFound": false
+  },
+  {
+    "url": "https://www.trendtrack.io/features/mcp",
+    "status": 200,
+    "finalUrl": "https://www.trendtrack.io/features/mcp",
+    "title": "MCP: Connect TrendTrack's Ecommerce Data to Your AI | TrendTrack",
+    "notFound": false
+  }
+]
