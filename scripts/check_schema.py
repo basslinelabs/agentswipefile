@@ -167,7 +167,8 @@ with Image.open(OUT/'images/publisher-mark-512.png') as publisher_logo:
 with Image.open(OUT/'images/brand-banner-transparent-v1.webp') as banner:
     assert banner.mode=='RGBA' and banner.getchannel('A').getextrema()==(0,255)
 home=BeautifulSoup((OUT/'index.html').read_text(),'html.parser')
-assert len(home.select('.studio-categories a[href^="/collections/"]'))==9
+collections=json.loads((ROOT/'data/collections.json').read_text())
+assert len(home.select('.studio-categories a[href^="/collections/"]'))==len(collections)
 assert home.select_one('.masthead-link')['href'].startswith('https://github.com/ramon-chanco/agentswipefile-skill')
 with zipfile.ZipFile(OUT/'downloads/agentswipefile-brand-kit.zip') as kit:
     assert kit.testzip() is None

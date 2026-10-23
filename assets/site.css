@@ -162,3 +162,5 @@ body{background:var(--paper) url('/images/beige-fine-grain-v2.webp') repeat;back
 .studio-card .asset-tag,.inspector-asset-tags .asset-tag{min-height:24px;padding:3px 6px}
 .studio-toolbar .sort-label select{padding-left:32px}
 @media(max-width:700px){.studio-collection-heading h1{font-size:27px;max-width:none}.studio-collection-heading .category-description{font-size:12px;line-height:1.6;margin-top:4px}.studio-collection-heading{padding:8px 0}.studio-collection-heading>div{margin-top:6px}.studio-collection-heading .breadcrumbs{margin-bottom:10px}.studio-card .access-tag{font-size:11px}}
+.access-tag.review-tag,.tag.review-tag{background:#f6e7cf;color:#6a4b16}
+.studio-card .access-tag.review-tag,.studio-inspector .access-tag.review-tag{background:#f6e7cf;color:#6a4b16}

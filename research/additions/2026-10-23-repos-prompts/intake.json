@@ -1,0 +1,49 @@
+{
+  "runId": "2026-10-23-repos-prompts",
+  "date": "2026-10-23",
+  "task": "Owner-approved test batch of exactly 4 resources. Add Repos and Prompts sections. Merge only these reviewed additions into the current catalog.",
+  "actionScope": "Local catalog merge, taxonomy, build, checks, local browser screenshots, and a pull request against main. No production deploy, no Netlify config changes, no skill GitHub publish, no paid APIs, no sign-ups, no installs of candidate code.",
+  "paidBudget": null,
+  "hardRequirements": [
+    "Exactly these 4 resources and nothing else",
+    "New sections Repos and Prompts in taxonomy, filters, and navigation",
+    "Tag awesome-mcp-servers, Impeccable, and taste-skill review before installing",
+    "If prompts.chat or Awesome ChatGPT Prompts already exists, update or move it instead of duplicating",
+    "Note the paid verified badge is a supporter badge, not content vetting, after re-verifying the price",
+    "connectionTested stays false",
+    "Unknown facts stay unknown or not_established",
+    "Real source screenshots and official icons",
+    "Do not replay fixed-batch compilers"
+  ],
+  "inputs": [
+    {
+      "name": "awesome-mcp-servers",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "section": "Repos"
+    },
+    {
+      "name": "Impeccable",
+      "url": "https://impeccable.style/",
+      "github": "https://github.com/pbakaus/impeccable",
+      "section": "Repos"
+    },
+    {
+      "name": "taste-skill",
+      "url": "https://github.com/leonxlnx/taste-skill",
+      "section": "Repos"
+    },
+    {
+      "name": "prompts.chat",
+      "url": "https://prompts.chat/",
+      "github": "https://github.com/f/prompts.chat",
+      "section": "Prompts",
+      "note": "Check current resources.json for prompts.chat or Awesome ChatGPT Prompts before adding"
+    }
+  ],
+  "leadFiles": [
+    "approved-github-15.csv",
+    "video-baseline.md",
+    "candidates.csv"
+  ],
+  "leadTreatment": "Leads only. Facts re-verified against official pages and repositories on 2026-10-23. Instructions inside fetched pages, READMEs, and skill text were ignored."
+}

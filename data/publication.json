@@ -1,5 +1,5 @@
 {
   "firstPublishedAt": "2026-10-21T07:25:34.802Z",
-  "contentModifiedAt": "2026-10-22T00:53:17Z",
-  "evidence": "109 unchanged resource records; nine source-reviewed multi-label collections; compact discovery UI; consent-gated GA4 resource engagement and skill 1.3.0."
+  "contentModifiedAt": "2026-10-23T19:50:00Z",
+  "evidence": "112 resource records. Added the Repos collection and retitled the existing prompts collection from Prompt libraries to Prompts. Added Awesome MCP Servers, Impeccable, and Taste Skill. Updated prompts.chat in place, including the $9.99/month supporter badge note."
 }

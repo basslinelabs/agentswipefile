@@ -1,0 +1,96 @@
+{
+  "icons": {
+    "awesome-mcp-servers": {
+      "icon": "/icons/awesome-mcp-servers-a48075e240.webp",
+      "sourceUrl": "https://avatars.githubusercontent.com/u/108313943?v=4",
+      "sourcePage": "https://github.com/punkpeye/awesome-mcp-servers",
+      "checkedAt": "2026-10-23T19:04:22Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "a48075e240d059c7339d5a6957f8bbfef80f860c6da244018e61c1cb475d21e8",
+      "bytes": 2078,
+      "note": "Repository root has no logo file. Icon is the GitHub owner avatar shown beside the repository, not a separate product mark."
+    },
+    "impeccable": {
+      "icon": "/icons/impeccable-03d6a52529.webp",
+      "sourceUrl": "https://impeccable.style/apple-touch-icon.png",
+      "sourcePage": "https://impeccable.style/",
+      "checkedAt": "2026-10-23T19:04:22Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "03d6a52529d8eea1f196ad1d877efc6e9be726ee756f1115aa9d88012dfb93b3",
+      "bytes": 706,
+      "note": "Official apple-touch icon from impeccable.style."
+    },
+    "taste-skill": {
+      "icon": "/icons/taste-skill-a8d70d9988.webp",
+      "sourceUrl": "https://www.tasteskill.dev/apple-touch-icon.webp",
+      "sourcePage": "https://www.tasteskill.dev/",
+      "checkedAt": "2026-10-23T19:04:22Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "a8d70d9988a8cd5e08c1ba7baef01cc3ac5b405ef0b68c7a605f18cdc1d79485",
+      "bytes": 1364,
+      "note": "Official apple-touch icon from www.tasteskill.dev."
+    },
+    "prompts-chat": {
+      "icon": "/icons/prompts-chat-8291a89aca.webp",
+      "sourceUrl": "https://prompts.chat/favicon/apple-touch-icon.png",
+      "sourcePage": "https://prompts.chat/",
+      "checkedAt": "2026-10-23T19:04:22Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "8291a89aca3610a21046f693bfd1bae19d5a4c246868ad4a39a4bbdaae764474",
+      "bytes": 828,
+      "note": "Official apple-touch icon from prompts.chat."
+    }
+  },
+  "screenshots": {
+    "awesome-mcp-servers": {
+      "image": "/images/awesome-mcp-servers.webp",
+      "sha256": "4150136bdb15fb750083e670ee0c4c01e80536c13c7c958d86586810ef854758",
+      "bytes": 74566,
+      "width": 1200,
+      "height": 850,
+      "kind": "source-page preview",
+      "viewport": "1200x850",
+      "method": "Chrome headless via Playwright for GitHub; Chrome headless screenshot for the other public pages",
+      "checkedAt": "2026-10-23"
+    },
+    "impeccable": {
+      "image": "/images/impeccable.webp",
+      "sha256": "5e3b194b2cabec185c0f1640de0e0f0c305720d8d7704f855fa476874f8dc89c",
+      "bytes": 45376,
+      "width": 1200,
+      "height": 850,
+      "kind": "source-page preview",
+      "viewport": "1200x850",
+      "method": "Chrome headless via Playwright for GitHub; Chrome headless screenshot for the other public pages",
+      "checkedAt": "2026-10-23"
+    },
+    "taste-skill": {
+      "image": "/images/taste-skill.webp",
+      "sha256": "4b13271567c4b6edc5b32709ff5d2959795575aca3c651d81a9df80b153cb617",
+      "bytes": 88226,
+      "width": 1200,
+      "height": 850,
+      "kind": "source-page preview",
+      "viewport": "1200x850",
+      "method": "Playwright with system Chrome, GitHub repository page, resized to 1200x850. Replaced the earlier product-website capture after the catalog URL changed.",
+      "checkedAt": "2026-10-23",
+      "sourceUrl": "https://github.com/leonxlnx/taste-skill"
+    },
+    "prompts-chat": {
+      "image": "/images/prompts-chat.webp",
+      "sha256": "5633b30d3a3c09528db40c7d870a0a312bcb0b5955b6c24cd3cb4d34db556b95",
+      "bytes": 66494,
+      "width": 1200,
+      "height": 850,
+      "kind": "source-page preview",
+      "viewport": "1200x850",
+      "method": "Chrome headless via Playwright for GitHub; Chrome headless screenshot for the other public pages",
+      "checkedAt": "2026-10-23"
+    }
+  },
+  "retrievedAt": "2026-10-23T19:04:22Z"
+}

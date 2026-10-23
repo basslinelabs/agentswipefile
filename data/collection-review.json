@@ -9,7 +9,8 @@
   "motion-interactions":["mobbin","landing-love","60fps-design","page-flows","ui-sources","detail","details-so","appllama","paywallpro"],
   "design-context":["getdesign-ai","getdesign-md","devault-design-md","katagami","curated","inspo-mcp"],
   "agent-skills":["marketing-skills","before-click","ui-skills","skills-sh","appllama","curated"],
-  "prompts":["jiro","kage","prettysites","katagami","prompts-chat","adpromptlab"]
+  "prompts":["jiro","kage","prettysites","katagami","prompts-chat","adpromptlab"],
+  "repos":["awesome-mcp-servers","impeccable","taste-skill"]
  },
  "sectionCoverage":{
   "getdesign-ai":["hero","pricing","footer","cta"],
@@ -38,6 +39,10 @@
   "before-click":"Rendered source establishes actual onboarding and paywalls as well as marketing screenshots and an official installable ASO skill.",
   "hookest":"Promotional hook videos are distinct from interface motion and interaction references. Existing UGC/Social and Hooks classifications remain.",
   "brand-identity":"Dedicated guideline, logo, rebrand and font offerings establish membership; merely showing a brand logo on a website does not.",
-  "sectionCoverage":"Section memberships were checked against actual category/index labels in cached vendor sources. Coverage is intentionally conservative; missing labels mean not established. No label was inferred from the vendor's own page layout or price table."
+  "sectionCoverage":"Section memberships were checked against actual category/index labels in cached vendor sources. Coverage is intentionally conservative; missing labels mean not established. No label was inferred from the vendor's own page layout or price table.",
+  "awesome-mcp-servers":"The GitHub README is a categorized list of MCP server repositories. That is a repo index, not an installable skill and not a security review.",
+  "impeccable":"impeccable.style and github.com/pbakaus/impeccable are the same project. The repository publishes an installable design skill, so it belongs in both Repos and Agent skills.",
+  "taste-skill":"Catalog URL is https://github.com/leonxlnx/taste-skill. The product website is not a catalog link. The repository publishes an installable design skill, so it belongs in both Repos and Agent skills.",
+  "prompts-chat":"Already listed. Kept the prompts-chat slug and moved no duplicate. The existing Prompts collection was labeled Prompt libraries; the label is now Prompts. The paid verified badge is a supporter perk, not a reason to create a second listing."
  }
 }

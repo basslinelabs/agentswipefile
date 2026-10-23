@@ -1,0 +1,110 @@
+[
+  {
+    "requestedUrl": "https://raw.githubusercontent.com/f/prompts.chat/main/LICENSE-MIT",
+    "finalUrl": "https://raw.githubusercontent.com/f/prompts.chat/main/LICENSE-MIT",
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "retrievedAt": "2026-10-23T18:43:56.732436+00:00",
+    "truncated": false,
+    "bytes": 1098,
+    "sha256": "ac6e7a00981f0ce529d30c96fca2583d7baaf7a08589920a2c28fb54725efcda",
+    "id": "prompts-license-mit",
+    "path": "sources/prompts-license-mit.txt"
+  },
+  {
+    "requestedUrl": "https://raw.githubusercontent.com/f/prompts.chat/main/LICENSE-CC0",
+    "finalUrl": "https://raw.githubusercontent.com/f/prompts.chat/main/LICENSE-CC0",
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "retrievedAt": "2026-10-23T18:43:56.860831+00:00",
+    "truncated": false,
+    "bytes": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "id": "prompts-license-cc0",
+    "path": "sources/prompts-license-cc0.txt"
+  },
+  {
+    "requestedUrl": "https://prompts.chat/docs/api",
+    "finalUrl": "https://prompts.chat/docs/api",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "retrievedAt": "2026-10-23T18:43:56.966975+00:00",
+    "truncated": false,
+    "bytes": 269856,
+    "sha256": "890483b53f61770995a76bdaa41daedc731fbdeabe4ae4219c8572ebe7acda97",
+    "id": "prompts-docs-api",
+    "path": "sources/prompts-docs-api.html"
+  },
+  {
+    "requestedUrl": "https://github.com/sponsors/f/sponsorships?sponsor=f&tier_id=558224&preview=false",
+    "finalUrl": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsponsors%2Ff%2Fsponsorships%3Fsponsor%3Df%26tier_id%3D558224%26preview%3Dfalse",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "retrievedAt": "2026-10-23T18:43:57.431952+00:00",
+    "truncated": false,
+    "bytes": 50932,
+    "sha256": "07f3b53ba9932a21f00f9342408efb9a68b09ba3d921a2e6715797e5659dc0a0",
+    "id": "prompts-sponsors",
+    "path": "sources/prompts-sponsors.html"
+  },
+  {
+    "requestedUrl": "https://tasteskill.dev/",
+    "finalUrl": "https://www.tasteskill.dev/",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "retrievedAt": "2026-10-23T18:43:58.851424+00:00",
+    "truncated": false,
+    "bytes": 219393,
+    "sha256": "061cdde22a18e8d7aaab27822d7bfc94ed803d22d0f852256fbd06afea712ca7",
+    "id": "taste-site",
+    "path": "sources/taste-site.html"
+  },
+  {
+    "requestedUrl": "https://impeccable.style/docs",
+    "finalUrl": "https://impeccable.style/docs/",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "retrievedAt": "2026-10-23T18:43:59.170738+00:00",
+    "truncated": false,
+    "bytes": 53355,
+    "sha256": "e0cac9707df3eeadc21b45cdbe16a155cca139e6627b55c10c3dd3702b1b38bf",
+    "id": "impeccable-docs",
+    "path": "sources/impeccable-docs.html"
+  },
+  {
+    "requestedUrl": "https://raw.githubusercontent.com/punkpeye/awesome-mcp-servers/main/LICENSE",
+    "finalUrl": "https://raw.githubusercontent.com/punkpeye/awesome-mcp-servers/main/LICENSE",
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "retrievedAt": "2026-10-23T18:43:59.356858+00:00",
+    "truncated": false,
+    "bytes": 1125,
+    "sha256": "8cb2c0a4c6590502ffb793005c0f1b440ca4db34dcc209bbe9cf34d3b52a7e07",
+    "id": "awesome-license",
+    "path": "sources/awesome-license.txt"
+  },
+  {
+    "requestedUrl": "https://raw.githubusercontent.com/pbakaus/impeccable/main/LICENSE",
+    "finalUrl": "https://raw.githubusercontent.com/pbakaus/impeccable/main/LICENSE",
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "retrievedAt": "2026-10-23T18:43:59.531531+00:00",
+    "truncated": false,
+    "bytes": 10766,
+    "sha256": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812",
+    "id": "impeccable-license",
+    "path": "sources/impeccable-license.txt"
+  },
+  {
+    "requestedUrl": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/LICENSE",
+    "finalUrl": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/LICENSE",
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "retrievedAt": "2026-10-23T18:43:59.676062+00:00",
+    "truncated": false,
+    "bytes": 1065,
+    "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+    "id": "taste-license",
+    "path": "sources/taste-license.txt"
+  }
+]

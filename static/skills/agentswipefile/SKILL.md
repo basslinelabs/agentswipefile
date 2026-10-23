@@ -2,7 +2,7 @@
 name: agentswipefile
 description: Find creative swipe-file libraries and agent context tools for ads, UGC, emails, SMS, websites, apps, social content, decks, and design. Match resources to the task, budget, and available integrations using Agent Swipe File's public catalog.
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
 ---
 
 # Agent Swipe File
@@ -27,7 +27,7 @@ Run the script from this skill folder or use its absolute path. It performs publ
 
 ## Browse by asset, collection and section
 
-Start with the nine purpose-specific collections in `taxonomy.collections`. Use `--collection landing-pages`, `website-sections`, `product-ui`, `design-systems`, `brand-identity`, `motion-interactions`, `design-context`, `agent-skills` or `prompts`. A resource may belong to several collections when each is evidenced. For section references, combine `--collection website-sections --section hero` (or `navigation`, `pricing`, `testimonials`, `forms`, `cta`, `footer`). Section labels describe actual reference coverage, not the vendor’s own marketing page or price table.
+Start with the purpose-specific collections in `taxonomy.collections`. Use `--collection landing-pages`, `website-sections`, `product-ui`, `design-systems`, `brand-identity`, `motion-interactions`, `design-context`, `agent-skills`, `repos` or `prompts`. A resource may belong to several collections when each is evidenced. Repos are public source repositories or repository indexes. Read the license and the files before installing; a listing is not a security review. The Prompts collection is labeled Prompts. For section references, combine `--collection website-sections --section hero` (or `navigation`, `pricing`, `testimonials`, `forms`, `cta`, `footer`). Section labels describe actual reference coverage, not the vendor’s own marketing page or price table.
 
 ```bash
 python3 scripts/find_resources.py --collection website-sections --section pricing

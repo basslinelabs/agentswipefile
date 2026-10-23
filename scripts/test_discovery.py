@@ -15,9 +15,24 @@ finder=importlib.util.module_from_spec(spec);spec.loader.exec_module(finder)
 
 class DiscoveryTests(unittest.TestCase):
  def test_existing_facts_are_unchanged(self):
-  self.assertEqual(len(RES),109)
-  for old,new in zip(BASE,RES):
+  additions=['awesome-mcp-servers','impeccable','taste-skill']
+  intentional={'prompts-chat'}
+  self.assertEqual(len(RES),len(BASE)+len(additions))
+  by={r['slug']:r for r in RES}
+  self.assertEqual([r['slug'] for r in BASE],[slug for slug in (r['slug'] for r in RES) if slug not in additions])
+  for old in BASE:
+   new=by[old['slug']]
+   if old['slug'] in intentional:
+    self.assertEqual(new['url'],old['url'])
+    self.assertEqual(new['slug'],old['slug'])
+    self.assertIn('prompts',new['collections'])
+    continue
    self.assertEqual(old,{k:v for k,v in new.items() if k not in ('collections','sectionTypes')})
+   self.assertFalse(new.get('reviewBeforeInstalling'))
+  for slug in additions:
+   self.assertIn(slug,by)
+   self.assertIn('repos',by[slug]['collections'])
+   self.assertTrue(by[slug]['reviewBeforeInstalling'])
 
  def test_reviewed_multi_membership_and_conservative_boundaries(self):
   self.assertGreater(sum(len(r['collections'])>1 for r in RES),20)
@@ -58,6 +73,27 @@ class DiscoveryTests(unittest.TestCase):
   self.assertEqual(len(results),4)
   self.assertTrue(all('website-sections' in r['collections'] and 'pricing' in r['sectionTypes'] for r in results))
   self.assertEqual(finder.shortlist({'resources':RES},collection='brand-identity',section='pricing'),[])
+
+ def test_repos_and_prompts_batch_is_visible(self):
+  by={r['slug']:r for r in RES}
+  for slug in ('awesome-mcp-servers','impeccable','taste-skill'):
+   page=(ROOT/f'dist/resources/{slug}/index.html').read_text()
+   self.assertIn('Review before installing',page)
+   record=by[slug]
+   for entry in record['workflow']['integrations']+record['workflow']['platforms']:
+    self.assertIs(entry['connectionTested'],False)
+  prompts=(ROOT/'dist/resources/prompts-chat/index.html').read_text()
+  self.assertIn('$9.99/month',prompts)
+  self.assertIn('not content vetting',prompts)
+  self.assertNotIn('Review before installing',prompts)
+  for entry in by['prompts-chat']['workflow']['integrations']+by['prompts-chat']['workflow']['platforms']:
+   self.assertIs(entry['connectionTested'],False)
+  repos=BeautifulSoup((ROOT/'dist/collections/repos/index.html').read_text(),'html.parser')
+  self.assertEqual([card['data-resource'] for card in repos.select('.studio-card')],['awesome-mcp-servers','impeccable','taste-skill'])
+  nav=BeautifulSoup((ROOT/'dist/index.html').read_text(),'html.parser')
+  labels=[a.get_text(' ',strip=True) for a in nav.select('.studio-categories a')]
+  self.assertTrue(any(label.startswith('Repos') for label in labels))
+  self.assertTrue(any(label.startswith('Prompts') for label in labels))
 
  def test_non_catalog_pages_do_not_ship_the_entire_search_index(self):
   for path,count in [('resources/mobbin/index.html',1),('about/index.html',0)]:
