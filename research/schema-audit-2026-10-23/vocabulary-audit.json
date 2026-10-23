@@ -1,0 +1,25 @@
+{
+  "htmlPages": 144,
+  "schemaVocabulary": "https://schema.org/version/latest/schemaorg-current-https.jsonld",
+  "unknownTypesOrProperties": {},
+  "typeCounts": {
+    "Organization": 144,
+    "ImageObject": 649,
+    "ContactPoint": 288,
+    "WebSite": 144,
+    "SearchAction": 144,
+    "EntryPoint": 144,
+    "ItemList": 21,
+    "ListItem": 793,
+    "CollectionPage": 21,
+    "WebPage": 119,
+    "BreadcrumbList": 141,
+    "ContactPage": 3,
+    "SoftwareSourceCode": 1,
+    "AboutPage": 1,
+    "DefinedTerm": 19,
+    "Article": 112,
+    "CreativeWork": 109
+  },
+  "scope": "Vocabulary names only; graph semantics, visible parity and chronology checked by scripts/check_schema.py"
+}

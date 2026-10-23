@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://agentswipefile.com/#publisher",
+      "name": "Agent Swipe File",
+      "url": "https://agentswipefile.com/",
+      "description": "A curated directory of creative reference libraries for people and AI agents.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://agentswipefile.com/images/publisher-mark-512.png",
+        "contentUrl": "https://agentswipefile.com/images/publisher-mark-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Agent Swipe File"
+      },
+      "publishingPrinciples": "https://agentswipefile.com/about/",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "Editorial corrections and removal",
+          "url": "https://agentswipefile.com/removal/"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "Sponsorship",
+          "url": "https://agentswipefile.com/sponsor/"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://agentswipefile.com/#website",
+      "name": "Agent Swipe File",
+      "url": "https://agentswipefile.com/",
+      "description": "A curated directory of creative reference libraries for people and AI agents.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://agentswipefile.com/#publisher"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://agentswipefile.com/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://agentswipefile.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "A few notes for the creative process."
+        }
+      ],
+      "@id": "https://agentswipefile.com/guides/#breadcrumbs"
+    },
+    {
+      "@type": "ItemList",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Where to find your next ad reference.",
+          "url": "https://agentswipefile.com/guides/choose-ad-inspiration/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Better email references start with the campaign.",
+          "url": "https://agentswipefile.com/guides/email-inspiration-by-campaign/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "From a UGC reference to an original brief.",
+          "url": "https://agentswipefile.com/guides/ugc-reference-to-brief/"
+        }
+      ],
+      "@id": "https://agentswipefile.com/guides/#resources"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://agentswipefile.com/guides/#webpage",
+      "url": "https://agentswipefile.com/guides/",
+      "name": "A few notes for the creative process.",
+      "description": "Short, practical guides to finding useful references and turning them into original work.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://agentswipefile.com/#website"
+      },
+      "publisher": {
+        "@id": "https://agentswipefile.com/#publisher"
+      },
+      "breadcrumb": {
+        "@id": "https://agentswipefile.com/guides/#breadcrumbs"
+      },
+      "mainEntity": {
+        "@id": "https://agentswipefile.com/guides/#resources"
+      }
+    }
+  ]
+}
