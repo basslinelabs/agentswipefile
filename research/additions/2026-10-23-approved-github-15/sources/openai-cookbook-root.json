@@ -1,0 +1,14 @@
+[
+  "dir:.codex",
+  "dir:.github",
+  "file:.gitignore",
+  "file:AGENTS.md",
+  "file:CONTRIBUTING.md",
+  "file:LICENSE",
+  "file:README.md",
+  "dir:articles",
+  "file:authors.yaml",
+  "dir:examples",
+  "dir:images",
+  "file:registry.yaml"
+]

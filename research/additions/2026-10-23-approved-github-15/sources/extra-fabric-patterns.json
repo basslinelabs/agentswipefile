@@ -1,0 +1,488 @@
+{
+  "name": "fabric-patterns",
+  "path": "repos/danielmiessler/Fabric/contents/data/patterns",
+  "retrievedAt": "2026-10-23T19:50:39Z",
+  "entries": [
+    {
+      "type": "dir",
+      "name": "agility_story"
+    },
+    {
+      "type": "dir",
+      "name": "ai"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_answers"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_bill"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_bill_short"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_candidates"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_cfp_submission"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_claims"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_comments"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_debate"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_discord_structure"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_email_headers"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_incident"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_interviewer_techniques"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_logs"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_malware"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_military_strategy"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_mistakes"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_monetization_opportunities"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_paper"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_paper_simple"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_patent"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_personality"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_presentation"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_product_feedback"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_proposition"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_prose"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_prose_json"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_prose_pinker"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_risk"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_sales_call"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_spiritual_text"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_tech_impact"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_terraform_plan"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_threat_report"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_threat_report_cmds"
+    },
+    {
+      "type": "dir",
+      "name": "analyze_threat_report_trends"
+    },
+    {
+      "type": "dir",
+      "name": "answer_interview_question"
+    },
+    {
+      "type": "dir",
+      "name": "apply_ul_tags"
+    },
+    {
+      "type": "dir",
+      "name": "ask_secure_by_design_questions"
+    },
+    {
+      "type": "dir",
+      "name": "ask_uncle_duke"
+    },
+    {
+      "type": "dir",
+      "name": "audit_consent"
+    },
+    {
+      "type": "dir",
+      "name": "audit_transparency"
+    },
+    {
+      "type": "dir",
+      "name": "capture_thinkers_work"
+    },
+    {
+      "type": "dir",
+      "name": "check_agreement"
+    },
+    {
+      "type": "dir",
+      "name": "check_falsifiability"
+    },
+    {
+      "type": "dir",
+      "name": "chinese_article_summary"
+    },
+    {
+      "type": "dir",
+      "name": "chinese_code_review"
+    },
+    {
+      "type": "dir",
+      "name": "chinese_contract_review"
+    },
+    {
+      "type": "dir",
+      "name": "chinese_news_translate"
+    },
+    {
+      "type": "dir",
+      "name": "chinese_poetry_analysis"
+    },
+    {
+      "type": "dir",
+      "name": "clean_text"
+    },
+    {
+      "type": "dir",
+      "name": "coding_master"
+    },
+    {
+      "type": "dir",
+      "name": "compare_and_contrast"
+    },
+    {
+      "type": "dir",
+      "name": "concall_summary"
+    },
+    {
+      "type": "dir",
+      "name": "convert_to_markdown"
+    },
+    {
+      "type": "dir",
+      "name": "create_5_sentence_summary"
+    },
+    {
+      "type": "dir",
+      "name": "create_academic_paper"
+    },
+    {
+      "type": "dir",
+      "name": "create_ai_jobs_analysis"
+    },
+    {
+      "type": "dir",
+      "name": "create_aphorisms"
+    },
+    {
+      "type": "dir",
+      "name": "create_art_prompt"
+    },
+    {
+      "type": "dir",
+      "name": "create_bd_issue"
+    },
+    {
+      "type": "dir",
+      "name": "create_better_frame"
+    },
+    {
+      "type": "dir",
+      "name": "create_coding_feature"
+    },
+    {
+      "type": "dir",
+      "name": "create_coding_project"
+    },
+    {
+      "type": "dir",
+      "name": "create_command"
+    },
+    {
+      "type": "dir",
+      "name": "create_conceptmap"
+    },
+    {
+      "type": "dir",
+      "name": "create_cyber_summary"
+    },
+    {
+      "type": "dir",
+      "name": "create_design_document"
+    },
+    {
+      "type": "dir",
+      "name": "create_design_system"
+    },
+    {
+      "type": "dir",
+      "name": "create_diy"
+    },
+    {
+      "type": "dir",
+      "name": "create_excalidraw_visualization"
+    },
+    {
+      "type": "dir",
+      "name": "create_flash_cards"
+    },
+    {
+      "type": "dir",
+      "name": "create_formal_email"
+    },
+    {
+      "type": "dir",
+      "name": "create_git_diff_commit"
+    },
+    {
+      "type": "dir",
+      "name": "create_golden_rules"
+    },
+    {
+      "type": "dir",
+      "name": "create_graph_from_input"
+    },
+    {
+      "type": "dir",
+      "name": "create_hormozi_offer"
+    },
+    {
+      "type": "dir",
+      "name": "create_idea_compass"
+    },
+    {
+      "type": "dir",
+      "name": "create_investigation_visualization"
+    },
+    {
+      "type": "dir",
+      "name": "create_keynote"
+    },
+    {
+      "type": "dir",
+      "name": "create_loe_document"
+    },
+    {
+      "type": "dir",
+      "name": "create_logo"
+    },
+    {
+      "type": "dir",
+      "name": "create_markmap_visualization"
+    },
+    {
+      "type": "dir",
+      "name": "create_mermaid_visualization"
+    },
+    {
+      "type": "dir",
+      "name": "create_mermaid_visualization_for_github"
+    },
+    {
+      "type": "dir",
+      "name": "create_micro_summary"
+    },
+    {
+      "type": "dir",
+      "name": "create_mnemonic_phrases"
+    },
+    {
+      "type": "dir",
+      "name": "create_network_threat_landscape"
+    },
+    {
+      "type": "dir",
+      "name": "create_newsletter_entry"
+    },
+    {
+      "type": "dir",
+      "name": "create_npc"
+    },
+    {
+      "type": "dir",
+      "name": "create_pattern"
+    },
+    {
+      "type": "dir",
+      "name": "create_prd"
+    },
+    {
+      "type": "dir",
+      "name": "create_prediction_block"
+    },
+    {
+      "type": "dir",
+      "name": "create_quiz"
+    },
+    {
+      "type": "dir",
+      "name": "create_reading_plan"
+    },
+    {
+      "type": "dir",
+      "name": "create_recursive_outline"
+    },
+    {
+      "type": "dir",
+      "name": "create_report_finding"
+    },
+    {
+      "type": "dir",
+      "name": "create_rpg_summary"
+    },
+    {
+      "type": "dir",
+      "name": "create_security_update"
+    },
+    {
+      "type": "dir",
+      "name": "create_show_intro"
+    },
+    {
+      "type": "dir",
+      "name": "create_sigma_rules"
+    },
+    {
+      "type": "dir",
+      "name": "create_slides"
+    },
+    {
+      "type": "dir",
+      "name": "create_story_about_people_interaction"
+    },
+    {
+      "type": "dir",
+      "name": "create_story_about_person"
+    },
+    {
+      "type": "dir",
+      "name": "create_story_explanation"
+    },
+    {
+      "type": "dir",
+      "name": "create_stride_threat_model"
+    },
+    {
+      "type": "dir",
+      "name": "create_summary"
+    },
+    {
+      "type": "dir",
+      "name": "create_tags"
+    },
+    {
+      "type": "dir",
+      "name": "create_threat_scenarios"
+    },
+    {
+      "type": "dir",
+      "name": "create_ttrc_graph"
+    },
+    {
+      "type": "dir",
+      "name": "create_ttrc_narrative"
+    },
+    {
+      "type": "dir",
+      "name": "create_upgrade_pack"
+    },
+    {
+      "type": "dir",
+      "name": "create_user_story"
+    },
+    {
+      "type": "dir",
+      "name": "create_video_chapters"
+    },
+    {
+      "type": "dir",
+      "name": "create_visualization"
+    },
+    {
+      "type": "dir",
+      "name": "detect_mind_virus"
+    },
+    {
+      "type": "dir",
+      "name": "detect_silent_victims"
+    },
+    {
+      "type": "dir",
+      "name": "dialog_with_socrates"
+    },
+    {
+      "type": "dir",
+      "name": "eisenhower_matrix"
+    }
+  ],
+  "count": 266
+}

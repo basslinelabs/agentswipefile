@@ -1,0 +1,8 @@
+{
+  "name": "fabric-patterns-commit",
+  "path": "repos/danielmiessler/Fabric/commits?path=data/patterns&per_page=1",
+  "retrievedAt": "2026-10-23T19:50:39Z",
+  "sha": "1f7d9177fa6cd78dd4682b500b1836a0320dc0d2",
+  "date": "2026-10-13T10:16:35Z",
+  "message": "fix: remove zero-width spaces and BOMs from write_nuclei_template_rule pattern"
+}

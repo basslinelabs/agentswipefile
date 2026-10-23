@@ -1,0 +1,36 @@
+{
+  "name": "mcp-src",
+  "path": "repos/modelcontextprotocol/servers/contents/src",
+  "retrievedAt": "2026-10-23T19:50:39Z",
+  "entries": [
+    {
+      "type": "dir",
+      "name": "everything"
+    },
+    {
+      "type": "dir",
+      "name": "fetch"
+    },
+    {
+      "type": "dir",
+      "name": "filesystem"
+    },
+    {
+      "type": "dir",
+      "name": "git"
+    },
+    {
+      "type": "dir",
+      "name": "memory"
+    },
+    {
+      "type": "dir",
+      "name": "sequentialthinking"
+    },
+    {
+      "type": "dir",
+      "name": "time"
+    }
+  ],
+  "count": 7
+}

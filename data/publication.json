@@ -1,5 +1,5 @@
 {
   "firstPublishedAt": "2026-10-21T07:25:34.802Z",
-  "contentModifiedAt": "2026-10-23T19:50:00Z",
-  "evidence": "112 resource records. Added the Repos collection and retitled the existing prompts collection from Prompt libraries to Prompts. Added Awesome MCP Servers, Impeccable, and Taste Skill. Updated prompts.chat in place, including the $9.99/month supporter badge note."
+  "contentModifiedAt": "2026-10-23T20:10:27Z",
+  "evidence": "127 resource records. Depends on the unmerged Repos and Prompts batch. Added 15 approved GitHub lists and prompt libraries after rechecking stars and commits on 2026-10-23. prompts.chat, Awesome MCP Servers, Impeccable, and Taste Skill were left unchanged."
 }

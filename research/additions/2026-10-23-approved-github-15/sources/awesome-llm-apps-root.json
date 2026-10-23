@@ -1,0 +1,18 @@
+[
+  "file:.gitattributes",
+  "dir:.github",
+  "file:.gitignore",
+  "file:LICENSE",
+  "file:README.md",
+  "dir:advanced_ai_agents",
+  "dir:advanced_llm_apps",
+  "dir:agent_skills",
+  "dir:ai_agent_framework_crash_course",
+  "dir:always_on_agents",
+  "dir:docs",
+  "dir:generative_ui_agents",
+  "dir:mcp_ai_agents",
+  "dir:rag_tutorials",
+  "dir:starter_ai_agents",
+  "dir:voice_ai_agents"
+]

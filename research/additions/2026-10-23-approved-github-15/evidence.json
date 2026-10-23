@@ -1,0 +1,26 @@
+{
+  "runId": "2026-10-23-approved-github-15",
+  "checkedAt": "2026-10-23",
+  "method": "Public GitHub REST via gh, public page fetches, and headless Chrome captures. No paid API. No install or execution of vendor code.",
+  "claims": [
+    {"id": "gate", "claim": "Every approved repository had at least 1,000 stars and a default-branch commit on or after 2026-09-23.", "source": "sources/github-gate.json"},
+    {"id": "dedupe", "claim": "None of the 15 catalog URLs or slugs matched the 112-record parent catalog.", "source": "baseline/resources.json"},
+    {"id": "parent-links", "claim": "Impeccable stays https://impeccable.style/. Taste Skill stays https://github.com/leonxlnx/taste-skill with no tasteskill.dev string in that record. prompts.chat and awesome-mcp-servers were not edited.", "source": "data/resources.json after merge"},
+    {"id": "license-awesome-claude-code", "claim": "The LICENSE file is CC BY-NC-ND 4.0. GitHub license API returned NOASSERTION.", "source": "sources/awesome-claude-code-license.txt"},
+    {"id": "skill-count", "claim": "officialskills.sh text said 660 official skills and 56 dev teams. The README badge said 1497+. Counts were not reconciled.", "source": "sources/site-officialskills-sh.txt and the README extract"},
+    {"id": "anthropic-license", "claim": "No root LICENSE file. README says many skills are Apache 2.0 and document skills are source-available.", "source": "anthropics/skills README extract"},
+    {"id": "public-apis-url", "claim": "The GitHub homepage field is an APILayer sponsor URL and was not used as the catalog URL. The README has an MCP install table.", "source": "sources/github-gate.json and public-apis README extract"},
+    {"id": "llm-apps-url", "claim": "theunwindai.com is a linked tutorial site, not the catalog URL.", "source": "awesome-llm-apps README extract"},
+    {"id": "openalternative-prices", "claim": "Advertise page text names Silver at $147/month and Gold at $297/month. Yearly amounts and the Platinum price were past the saved excerpt.", "source": "media.json probes.advertise"},
+    {"id": "openalternative-redirect", "claim": "piotrkulpinski/openalternative redirects to piotrkulpinski/open-source-alternatives.", "source": "sources/extra-oa-redirect.json"},
+    {"id": "subagents-url", "claim": "The GitHub homepage field getdesign.md is a different existing catalog resource and was not used.", "source": "sources/github-gate.json"},
+    {"id": "cookbook-redirect", "claim": "cookbook.openai.com and developers.openai.com/cookbook requests ended at https://developers.openai.com/cookbook.", "source": "sources/sites.json"},
+    {"id": "claude-cookbook-redirect", "claim": "anthropics/anthropic-cookbook redirects to anthropics/claude-cookbooks.", "source": "sources/sites.json"},
+    {"id": "fabric-license-line", "claim": "GitHub reports MIT. The LICENSE copyright line names Scott Chacon and others, 2012-2024, so that line was not treated as Daniel Miessler's copyright.", "source": "fabric LICENSE extract"},
+    {"id": "fabric-patterns-commit", "claim": "Latest commit touching data/patterns was 2026-10-13, sha 1f7d9177.", "source": "sources/extra-fabric-patterns-commit.json"},
+    {"id": "mcp-not-registry", "claim": "modelcontextprotocol/servers is the reference server repository. modelcontextprotocol.io is protocol docs. The registry is a different directory.", "source": "README extract and sources/sites.json"},
+    {"id": "raycast-scope", "claim": "The listing is https://ray.so/prompts only. raycast/ray-so also contains other ray.so tools.", "source": "ray.so/prompts capture and ray-so README"},
+    {"id": "free-for-dev-license", "claim": "No LICENSE file was found. The catalog does not invent one.", "source": "free-for-dev root listing"},
+    {"id": "media", "claim": "Each listing has a headless Chrome source-page screenshot and an official icon or repository avatar, recorded in media.json. connectionTested is false.", "source": "media.json"}
+  ]
+}

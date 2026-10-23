@@ -1,0 +1,554 @@
+{
+  "foreplay": {
+    "pricingSummary": "Basic is $59/month on monthly billing, or a displayed $49/month equivalent with annual savings. The page also lists Workflow and Agency tiers. API/MCP eligibility and any additional usage charges should be checked separately.",
+    "plans": [
+      {
+        "name": "Basic",
+        "price": "$59/month",
+        "billing": "Monthly; discounted annual option also listed",
+        "included": [
+          "One user",
+          "Saving, organizing and sharing ad references",
+          "Ad discovery and creative brief tools"
+        ],
+        "limits": "Seven-day trial; additional users are separately priced."
+      }
+    ]
+  },
+  "monroe": {
+    "pricingSummary": "The Library plan is $49/month, billed monthly. API and MCP access are listed in the separate Pro tier.",
+    "plans": [
+      {
+        "name": "Library",
+        "price": "$49/month",
+        "billing": "Monthly, USD",
+        "included": [
+          "Full brand, creator and post index",
+          "Searching the index"
+        ],
+        "limits": "API/MCP are shown under Pro, not this Library plan."
+      }
+    ]
+  },
+  "mobbin": {
+    "pricingSummary": "Pro is displayed at $10/month billed yearly for one member. Team is $16 per member/month billed yearly. Check the live billing toggle for monthly rates and current MCP limits.",
+    "plans": [
+      {
+        "name": "Pro",
+        "price": "$10/month equivalent",
+        "billing": "Billed yearly; one member",
+        "included": [
+          "App and website reference library",
+          "MCP access listed in the plan comparison"
+        ],
+        "limits": "MCP beta usage terms can change; API access is shown as forthcoming."
+      }
+    ],
+    "capabilityStatus": {
+      "api": "planned"
+    }
+  },
+  "email-love": {
+    "pricingSummary": "Browsing inspiration, the Email Love MCP and REST API are free with an account. The Figma plugin has a free tier; paid plugin plans and the Enterprise Builder are separate offers.",
+    "freeAccess": true,
+    "plans": [
+      {
+        "name": "Figma plugin Free",
+        "price": "$0",
+        "billing": "Free tier",
+        "included": [
+          "Five HTML exports per month",
+          "One AI Import per month",
+          "100+ prebuilt components and AI Copilot"
+        ],
+        "limits": "Export and AI Import limits apply."
+      },
+      {
+        "name": "Figma plugin Starter",
+        "price": "$19/user/month",
+        "billing": "Monthly, or $15.20/user/month billed yearly",
+        "included": [
+          "Ten HTML exports per month",
+          "One design system",
+          "Ten AI Imports per month"
+        ],
+        "limits": "Builder is a separately quoted Enterprise product."
+      }
+    ],
+    "scope": {
+      "api": "resource",
+      "figmaPlugin": "resource",
+      "platform_ChatGPT": "resource",
+      "platform_Claude": "resource",
+      "platform_Figma": "resource"
+    },
+    "capabilityFree": {
+      "mcp": true,
+      "api": true,
+      "figmaPlugin": true
+    },
+    "platformFree": {
+      "Claude": true,
+      "ChatGPT": true,
+      "Figma": true
+    }
+  },
+  "refero": {
+    "pricingSummary": "Free access is a limited preview of about 3% of the library. Pro is $17/month or $120/year ($10/month equivalent, billed annually). Team is $20/seat/month or $140/seat/year for 1–5 seats, with lower per-seat rates for larger teams. Lifetime is $250 once for one licensed user. Pro, Team and Lifetime include MCP; the free preview excludes MCP and the Figma plugin. Enterprise and customer-facing product integrations use separate quoted plans.",
+    "freeAccess": true,
+    "plans": [
+      {
+        "name": "Free preview",
+        "price": "$0",
+        "billing": "Free plan; no time-limited trial",
+        "planType": "free",
+        "billingCycle": "none",
+        "included": [
+          "Approximately 3% of the full library",
+          "Basic tag and company search",
+          "Research mode: 3 searches per day"
+        ],
+        "limits": "Limited search and downloads. MCP and the Figma plugin are not included.",
+        "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+        "checkedAt": "2026-10-21",
+        "status": "documented"
+      },
+      {
+        "name": "Pro monthly",
+        "price": "$17/month",
+        "billing": "Billed monthly; one licensed user",
+        "planType": "paid",
+        "billingCycle": "month",
+        "included": [
+          "Full Web and iOS reference library and user flows",
+          "Figma plugin",
+          "Refero MCP and Refero Skill"
+        ],
+        "limits": "Customer-facing product integrations require a separate business plan. Confirm current usage allowances and tax at checkout.",
+        "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+        "checkedAt": "2026-10-21",
+        "status": "documented"
+      },
+      {
+        "name": "Pro annual",
+        "price": "$120/year",
+        "billing": "$10/month equivalent, billed $120 annually; one licensed user",
+        "planType": "paid",
+        "billingCycle": "year",
+        "included": [
+          "Full Web and iOS reference library and user flows",
+          "Figma plugin",
+          "Refero MCP and Refero Skill"
+        ],
+        "limits": "Annual commitment. Customer-facing integrations require a separate business plan.",
+        "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+        "checkedAt": "2026-10-21",
+        "status": "documented"
+      },
+      {
+        "name": "Team monthly",
+        "price": "From $16/seat/month",
+        "billing": "$20/seat/month for 1–5 seats; $18 for 6–10; $16 for 11+",
+        "planType": "paid",
+        "billingCycle": "month",
+        "included": [
+          "All Pro features for each licensed seat",
+          "Collaborative bookmarks",
+          "Team member and billing management"
+        ],
+        "limits": "Each member needs a seat. The lowest per-seat amount requires at least 11 seats.",
+        "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+        "checkedAt": "2026-10-21",
+        "status": "documented"
+      },
+      {
+        "name": "Team annual",
+        "price": "From $120/seat/year",
+        "billing": "$140/seat/year for 1–5 seats; $130 for 6–10; $120 for 11+",
+        "planType": "paid",
+        "billingCycle": "year",
+        "included": [
+          "All Pro features for each licensed seat",
+          "Collaborative bookmarks",
+          "Team member and billing management"
+        ],
+        "limits": "Billed annually per seat. The lowest per-seat amount requires at least 11 seats. The vendor rounds the 1–5-seat monthly equivalent to $12; the annual charge is $140.",
+        "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+        "checkedAt": "2026-10-21",
+        "status": "documented"
+      },
+      {
+        "name": "Lifetime",
+        "price": "$250 once",
+        "billing": "One-time payment; one licensed user; no recurring renewal",
+        "planType": "paid",
+        "billingCycle": "one_time",
+        "included": [
+          "Individual Pro access",
+          "Refero MCP"
+        ],
+        "limits": "Not a customer-facing business integration license.",
+        "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+        "checkedAt": "2026-10-21",
+        "status": "documented"
+      },
+      {
+        "name": "Enterprise",
+        "price": "Contact sales",
+        "billing": "Custom terms and volume seats",
+        "planType": "custom",
+        "billingCycle": "custom",
+        "included": [
+          "SSO",
+          "Procurement support and custom contracts",
+          "Custom volume pricing"
+        ],
+        "limits": "Amounts and terms require a vendor quote.",
+        "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+        "checkedAt": "2026-10-21",
+        "status": "documented"
+      },
+      {
+        "name": "Product integrations",
+        "price": "Contact sales",
+        "billing": "Separate business plan for customer-facing MCP or API use",
+        "planType": "custom",
+        "billingCycle": "custom",
+        "included": [
+          "Design-aware product features through MCP or API"
+        ],
+        "limits": "Individual Pro, Team or Lifetime access does not grant the separate business integration license.",
+        "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=refero",
+        "checkedAt": "2026-10-21",
+        "status": "documented"
+      }
+    ],
+    "capabilityFree": {
+      "mcp": false,
+      "api": false,
+      "figmaPlugin": false
+    },
+    "pricingMetadata": {
+      "model": "freemium",
+      "freeAccessType": "limited_preview",
+      "paidPlansAvailable": true,
+      "display": {
+        "headline": "Free preview + paid plans",
+        "detail": "~3% free preview. Pro: $17/month or $120/year. Team: per-seat volume pricing. Lifetime: $250 once."
+      }
+    },
+    "integrationRequirements": {
+      "mcp": "Pro, Team and Lifetime include MCP for each licensed user. The free preview does not include MCP. Customer-facing product integrations require separate business terms.",
+      "figmaPlugin": "The pricing comparison excludes the Figma plugin from the free preview and includes it with Pro and Team. Check the vendor for current account and plan requirements.",
+      "api": "Customer-facing MCP or API product integrations require a separate business plan. Individual Pro, Team or Lifetime access does not establish this entitlement."
+    },
+    "extraLimitations": [
+      "Refero free access is a limited preview. MCP and Figma access require an eligible paid plan. Customer-facing integrations require separate business terms."
+    ]
+  },
+  "getdesign-ai": {
+    "pricingSummary": "The reviewed page displays $4.99/month billed yearly for an individual/freelancer plan. Check seat quantity and plan access before purchase.",
+    "plans": [
+      {
+        "name": "Individual access",
+        "price": "$4.99/month equivalent",
+        "billing": "Billed yearly",
+        "included": [
+          "Design context and reference access described on the source"
+        ],
+        "limits": "Confirm current seat and export allowances."
+      }
+    ]
+  },
+  "60fps-design": {
+    "pricingSummary": "MCP access is listed at $29/month or $69/quarter per seat. The ChatGPT connection requires the user's license key.",
+    "plans": [
+      {
+        "name": "MCP subscription",
+        "price": "$29/month or $69/quarter",
+        "billing": "Subscription per seat",
+        "included": [
+          "Agent access to the iOS interaction library",
+          "Documented client setup and related skills"
+        ],
+        "limits": "License-key sign-in is required for the documented ChatGPT connection."
+      }
+    ]
+  },
+  "backgrounds-supply-freebies": {
+    "pricingSummary": "This listing points to the freebies collection. The wider paid library is a separate $49 one-time purchase. Confirm licensing and which assets are included before use.",
+    "freeAccess": true,
+    "plans": [
+      {
+        "name": "Full library (separate offer)",
+        "price": "$49 once",
+        "billing": "One-time purchase",
+        "included": [
+          "The vendor's full background library"
+        ],
+        "limits": "The linked freebies collection is separate; check asset license and refund terms."
+      }
+    ]
+  },
+  "deck-gallery": {
+    "pricingSummary": "The reviewed annual option is $144/year. It includes full decks, slide browsing, search and filters; verify the active plan and monthly alternative.",
+    "plans": [
+      {
+        "name": "Annual access",
+        "price": "$144/year",
+        "billing": "Annual",
+        "included": [
+          "Full presentation decks",
+          "Slide browsing, search and filters"
+        ],
+        "limits": "Collection size and updates change over time."
+      }
+    ]
+  },
+  "messageduck": {
+    "pricingSummary": "The reviewed Pro offer is $19/month. It advertises access to the SMS archive and ongoing additions; confirm any promotional pricing and current usage limits.",
+    "plans": [
+      {
+        "name": "Pro",
+        "price": "$19/month",
+        "billing": "Monthly; promotional comparison displayed",
+        "included": [
+          "SMS reference archive and associated statistics",
+          "New messages added over time"
+        ],
+        "limits": "Verify the active checkout price and feature availability."
+      }
+    ]
+  },
+  "minea": {
+    "pricingSummary": "Starter is shown at $49/month, or $39/month with quarterly billing. Confirm which ad sources, product-research features and limits that tier includes.",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$49/month",
+        "billing": "Monthly; $39/month equivalent with quarterly payment",
+        "included": [
+          "Entry plan for the vendor's ad and product research workflow"
+        ],
+        "limits": "Platform coverage and quotas vary by plan."
+      }
+    ]
+  },
+  "saasframe": {
+    "pricingSummary": "The source lists $18/month billed monthly and a $180/year alternative. The paid offer covers screen/flow browsing and filtering. Figma downloads are advertised; a screenshot mentioning Webflow does not establish a Webflow integration.",
+    "plans": [
+      {
+        "name": "Monthly access",
+        "price": "$18/month",
+        "billing": "Monthly; $180/year option also listed",
+        "included": [
+          "Screens and flows",
+          "Filtering and search"
+        ],
+        "limits": "Check current download and account allowances."
+      }
+    ],
+    "reject": [
+      "platform_Webflow"
+    ]
+  },
+  "saasframe-email-flows": {
+    "pricingSummary": "The wider SaaSFrame subscription is shown at $18/month billed monthly, with a $180/year option. Confirm that the email-flow collection and any exports are included in the selected tier.",
+    "plans": [
+      {
+        "name": "SaaSFrame monthly",
+        "price": "$18/month",
+        "billing": "Monthly",
+        "included": [
+          "Wider screen and flow collection",
+          "Filtering and search"
+        ],
+        "limits": "Verify email-flow coverage and export allowances."
+      }
+    ]
+  },
+  "landingfolio": {
+    "pricingSummary": "The reviewed annual offer is $49/year, with continued access while subscribed. The pricing page also refers to a lifetime offer; confirm its current availability and exact entitlements.",
+    "plans": [
+      {
+        "name": "Annual access",
+        "price": "$49/year",
+        "billing": "Annual subscription",
+        "included": [
+          "The annual access offer described on the vendor page"
+        ],
+        "limits": "Lifetime and annual offers have different purchase terms."
+      }
+    ]
+  },
+  "really-good-emails": {
+    "pricingSummary": "The inspiration gallery and the broader email production Studio are different offers. The reviewed Studio Pro tier is $30/month; do not assume it is required to browse the gallery.",
+    "plans": [
+      {
+        "name": "Studio Pro (separate product)",
+        "price": "$30/month",
+        "billing": "Monthly",
+        "included": [
+          "Unlimited project folders and reusable content blocks",
+          "AI writing support and a second seat option described on the source"
+        ],
+        "limits": "Studio integrations are not established as access to the inspiration gallery."
+      }
+    ]
+  },
+  "page-flows": {
+    "pricingSummary": "The reviewed page displays $13 per user/month on quarterly billing and a lower annual equivalent. Check the active billing period and trial terms before purchasing.",
+    "plans": [
+      {
+        "name": "Quarterly subscription",
+        "price": "$13/user/month equivalent",
+        "billing": "Quarterly",
+        "included": [
+          "User-flow recordings",
+          "Email and screen references"
+        ],
+        "limits": "A three-day trial is advertised; confirm renewal and seat terms."
+      }
+    ]
+  },
+  "bigspy": {
+    "pricingSummary": "Starter is displayed at $49/month equivalent with $588 billed annually. The page also shows a different comparison rate. Check the selected billing period and ad-platform coverage.",
+    "plans": [
+      {
+        "name": "Starter annual",
+        "price": "$588/year",
+        "billing": "Annual; displayed as $49/month equivalent",
+        "included": [
+          "One seat",
+          "Facebook and Instagram creative research described in the tier"
+        ],
+        "limits": "Other platforms and advanced features may require another tier."
+      }
+    ]
+  },
+  "marketing-mcp": {
+    "pricingSummary": "The vendor advertises a limited early-user lifetime-free offer, followed by a founder offer. Availability depends on the remaining early-user allocation; verify current checkout rather than treating the promotion as universally free."
+  },
+  "motion-creative-strategy-library": {
+    "pricingSummary": "This is a creative-strategy reference library within a wider paid platform. The pricing route describes Motion/Runneth software plans; those prices do not establish a fee to browse this library."
+  },
+  "adcreative-ai-ad-library": {
+    "pricingSummary": "The vendor advertises paid creation software separately from the reference page. The reviewed creation offer starts at $39/month with a stated credit allowance; verify the library's own access and the chosen software tier."
+  },
+  "klaviyo-flow-library": {
+    "pricingSummary": "The flow reference library belongs to Klaviyo's broader marketing platform. Its free-plan sends, profiles and usage credits are platform allowances, not a standalone swipe-library price."
+  },
+  "supahero-io": {
+    "pricingSummary": "The page includes paid featured placements. A $279/30-day placement is an advertising offer, not a browsing subscription; it is excluded from reader pricing."
+  },
+  "attentive-texts-we-love": {
+    "pricingSummary": "The public reference gallery and Attentive's commercial messaging platform are separate. Platform pricing, Shopify integration and MCP access do not establish native access to this gallery.",
+    "reject": [
+      "platform_Shopify"
+    ],
+    "freeAccess": true
+  },
+  "mailcharts": {
+    "pricingSummary": "The reviewed pricing link redirects to a Litmus/Validity contact page. A current self-serve MailCharts price was not established.",
+    "extraLimitations": [
+      "Legacy resource: confirm current product availability and ownership before adding it to a workflow."
+    ]
+  },
+  "awwwards": {
+    "pricingSummary": "Awwwards offers professional memberships and learning products. The course-pass price is separate from browsing inspiration; confirm the membership relevant to your workflow."
+  },
+  "bassline": {
+    "pricingSummary": "The reviewed public site invites users to join the waitlist. Public prices, native MCP/API access and plugin compatibility were not established.",
+    "extraLimitations": [
+      "Waitlist access; do not assume immediate access or a public connector."
+    ]
+  },
+  "appshots": {
+    "pricingSummary": "The individual plan is shown at $12/month billed yearly, with mobile/web references, UX flows, search and collections. The vendor states that it does not offer a time-limited free trial.",
+    "plans": [
+      {
+        "name": "Individual annual",
+        "price": "$12/month equivalent",
+        "billing": "Billed yearly",
+        "included": [
+          "Mobile and web app references",
+          "UX flows, unlimited search results and collections"
+        ],
+        "limits": "Free and premium app coverage differ; verify the active plan."
+      }
+    ]
+  },
+  "ui-sources": {
+    "pricingSummary": "ScreensDesign Pro is displayed at $24.92/month equivalent, billed annually at $299. Confirm the current MCP and plan allowances before subscribing.",
+    "plans": [
+      {
+        "name": "Pro annual",
+        "price": "$299/year",
+        "billing": "Annual; displayed as $24.92/month equivalent",
+        "included": [
+          "The Pro reference access advertised by ScreensDesign"
+        ],
+        "limits": "Confirm library coverage and MCP usage terms."
+      }
+    ]
+  },
+  "jiro": {
+    "pricingSummary": "The pricing page lists $48 every three months, $99 for a year, and a currently promoted lifetime option. These offers include the Chrome extension; confirm promotion expiry and current entitlements.",
+    "plans": [
+      {
+        "name": "Quarterly",
+        "price": "$48/quarter",
+        "billing": "Every three months",
+        "included": [
+          "Premium resource access described by the vendor",
+          "Chrome extension",
+          "Personal and client-work usage described by the vendor"
+        ],
+        "limits": "Confirm licensing and any separate MCP requirements."
+      },
+      {
+        "name": "Annual",
+        "price": "$99/year",
+        "billing": "Annual",
+        "included": [
+          "Premium resources",
+          "Chrome extension and community features"
+        ],
+        "limits": "Check renewal and current feature coverage."
+      }
+    ],
+    "additionalIntegrations": [
+      {
+        "kind": "browserExtension",
+        "label": "Chrome extension",
+        "url": "https://chromewebstore.google.com/detail/jiro-components/emcafcjnofcmeokkallmoklpmglddjeg",
+        "sourceUrl": "https://jiro.build/pricing",
+        "evidenceSummary": "The vendor pricing page includes its Chrome extension in the listed paid plans."
+      }
+    ]
+  },
+  "marketing-skills": {
+    "pricingSummary": "The skill instructions are published in a public GitHub repository. Read its current license and the requirements of any tools the skills invoke.",
+    "freeAccess": true,
+    "additionalIntegrations": [
+      {
+        "kind": "skills",
+        "label": "Agent skills",
+        "url": "https://github.com/coreyhaines31/marketingskills",
+        "sourceUrl": "https://github.com/coreyhaines31/marketingskills",
+        "evidenceSummary": "The repository publishes installable marketing skill instructions.",
+        "requirements": "Use a compatible agent host. Some workflows may need separate services or paid tools."
+      }
+    ]
+  },
+  "one-page-love": {
+    "capabilityFree": {
+      "mcp": true
+    },
+    "platformFree": {
+      "Claude": true,
+      "Cursor": true
+    },
+    "freeAccess": true
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "ray-contents",
+  "path": "repos/raycast/ray-so/contents/",
+  "retrievedAt": "2026-10-23T19:50:39Z",
+  "entries": [
+    {
+      "type": "dir",
+      "name": ".github"
+    },
+    {
+      "type": "file",
+      "name": ".gitignore"
+    },
+    {
+      "type": "dir",
+      "name": ".husky"
+    },
+    {
+      "type": "file",
+      "name": ".lintstagedrc.js"
+    },
+    {
+      "type": "file",
+      "name": ".prettierignore"
+    },
+    {
+      "type": "file",
+      "name": ".prettierrc.json"
+    },
+    {
+      "type": "file",
+      "name": ".stylelintignore"
+    },
+    {
+      "type": "file",
+      "name": ".stylelintrc"
+    },
+    {
+      "type": "file",
+      "name": "LICENSE"
+    },
+    {
+      "type": "file",
+      "name": "README.md"
+    },
+    {
+      "type": "dir",
+      "name": "api"
+    },
+    {
+      "type": "dir",
+      "name": "app"
+    },
+    {
+      "type": "dir",
+      "name": "components"
+    },
+    {
+      "type": "file",
+      "name": "eslint.config.mjs"
+    },
+    {
+      "type": "file",
+      "name": "index.d.ts"
+    },
+    {
+      "type": "file",
+      "name": "next.config.js"
+    },
+    {
+      "type": "file",
+      "name": "package-lock.json"
+    },
+    {
+      "type": "file",
+      "name": "package.json"
+    },
+    {
+      "type": "file",
+      "name": "postcss.config.mjs"
+    },
+    {
+      "type": "dir",
+      "name": "public"
+    },
+    {
+      "type": "dir",
+      "name": "scripts"
+    },
+    {
+      "type": "file",
+      "name": "tailwind.config.ts"
+    },
+    {
+      "type": "file",
+      "name": "tsconfig.json"
+    },
+    {
+      "type": "dir",
+      "name": "utils"
+    }
+  ],
+  "count": 24
+}

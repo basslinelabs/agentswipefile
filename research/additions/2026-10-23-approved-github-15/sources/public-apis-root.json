@@ -1,0 +1,9 @@
+[
+  "file:.gitattributes",
+  "dir:.github",
+  "file:.gitignore",
+  "file:CONTRIBUTING.md",
+  "file:LICENSE",
+  "file:README.md",
+  "dir:scripts"
+]

@@ -1,0 +1,13 @@
+[
+  "dir:.claude-plugin",
+  "dir:.claude",
+  "dir:.github",
+  "file:.gitignore",
+  "file:CLAUDE.md",
+  "file:CONTRIBUTING.md",
+  "file:LICENSE",
+  "file:README.md",
+  "dir:categories",
+  "file:install-agents.sh",
+  "dir:tools"
+]

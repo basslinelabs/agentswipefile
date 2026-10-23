@@ -1,0 +1,9 @@
+[
+  "dir:.claude-plugin",
+  "file:.gitignore",
+  "file:README.md",
+  "file:THIRD_PARTY_NOTICES.md",
+  "dir:skills",
+  "dir:spec",
+  "dir:template"
+]
