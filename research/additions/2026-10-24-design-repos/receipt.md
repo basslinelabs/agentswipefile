@@ -51,7 +51,7 @@ Catalog count: 127 to 136. Featured order remains Bassline, Mobbin, Refero. Live
 
 Local preview at http://127.0.0.1:8765. Headless screenshots: Repos at 1280 and 390px (26 resources, rail and cards hold), Penpot (Review before installing, Professional $0, Unlimited $7, Enterprise $25, Private Server $50k), Remotion (free license for eligible teams plus Automators, Creators, and Enterprise), MCP for Blender (free addon and paid plans). Search and filter behavior was checked through the built-page tests. A GUI click-through of the search box was not driven.
 
-Netlify deploy preview failed. There is no preview URL. Deploy log: https://app.netlify.com/projects/agentswipefile/deploys/6add17474fa3fb286d2025b5. The log is behind the Netlify login, so the failure text was not readable here. PR #5's preview failed the same way (https://app.netlify.com/projects/agentswipefile/deploys/6adbd617678bb29646d66985), on the requirements.txt commit this branch includes.
+Netlify deploy preview: https://deploy-preview-6--agentswipefile.netlify.app. The first attempt failed (https://app.netlify.com/projects/agentswipefile/deploys/6add17474fa3fb286d2025b5). The following deploy succeeded (https://app.netlify.com/projects/agentswipefile/deploys/6add177a1852fc13c5e9bce3). The preview catalog has 136 records, including the nine new slugs, and the Repos, Penpot, Impeccable, and Remotion pages return 200. PR #5's own preview had failed earlier (https://app.netlify.com/projects/agentswipefile/deploys/6adbd617678bb29646d66985).
 
 ## Rollback
 
