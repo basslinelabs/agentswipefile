@@ -1,0 +1,1158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagram Design: editorial diagrams your designer won't hate</title>
+<meta name="description" content="An agent skill for Claude Code, Codex, Pi and other agent hosts that turns plain English into editorial-quality diagrams. 45 types, self-contained HTML + SVG, brand-matched to your site in ~60s. No Figma, no rounded-box slop.">
+<meta property="og:title" content="Diagram Design: editorial diagrams your designer won't hate">
+<meta property="og:description" content="45 editorial diagram types for Claude Code, Codex, Pi and other agent hosts. Self-contained HTML + SVG, brand-matched in ~60s.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://diagramdesign.dev">
+<meta property="og:image" content="https://diagramdesign.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Diagram Design: editorial diagrams your designer won't hate">
+<meta name="twitter:description" content="45 editorial diagram types for Claude Code, Codex, Pi and other agent hosts. Self-contained HTML + SVG, brand-matched in ~60s.">
+<meta name="twitter:image" content="https://diagramdesign.dev/og.png">
+<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f5f3" media="(prefers-color-scheme: light)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(){var m;try{m=localStorage.getItem("dd-mode");}catch(e){}if(m!=="light"&&m!=="dark"){m=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.setAttribute("data-mode",m);})();</script>
+<style>
+:root,[data-mode=dark]{
+  --bg:#0b0b0b; --panel:#121212; --well:#0e0e0e;
+  --ink:#ededed; --muted:#a3a3a3; --soft:#999999;
+  --line:rgba(255,255,255,.14); --line-soft:rgba(255,255,255,.08); --line-faint:rgba(255,255,255,.035);
+  --accent:#f08a59; --accent-2:#f4a37b; --on-accent:#0b0b0b; --accent-wash:rgba(240,138,89,.12);
+  --scrim:rgba(11,11,11,.80); --scrim-2:rgba(6,6,6,.92); --hover:rgba(255,255,255,.05);
+  --plate:#f5f5f5; --plate-ink:#111111;
+  --sky:radial-gradient(ellipse 70% 55% at 28% -10%, rgba(255,255,255,.09), transparent 62%), radial-gradient(ellipse 50% 40% at 96% 28%, rgba(255,255,255,.04), transparent 70%), linear-gradient(180deg,#141414 0%,#0b0b0b 38%,#070707 100%);
+  color-scheme:dark;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --sans:"Geist",system-ui,-apple-system,sans-serif;
+  --mono:"Geist Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --reg:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Cpath d='M4.5 0v9M0 4.5h9' stroke='%23999999' stroke-width='.7' opacity='.7'/%3E%3C/svg%3E");
+}
+[data-mode=light]{
+  --bg:#f5f5f3; --panel:#ffffff; --well:#f2f2f0;
+  --ink:#111111; --muted:#4f4f4f; --soft:#5f5f5f;
+  --line:rgba(0,0,0,.14); --line-soft:rgba(0,0,0,.08); --line-faint:rgba(0,0,0,.045);
+  --accent:#bf4520; --accent-2:#a63a1a; --on-accent:#ffffff; --accent-wash:rgba(191,69,32,.08);
+  --scrim:rgba(250,250,249,.82); --scrim-2:rgba(240,240,238,.94); --hover:rgba(0,0,0,.04);
+  --plate:#ffffff; --plate-ink:#111111;
+  --sky:radial-gradient(ellipse 70% 60% at 28% -10%, #ffffff 0%, transparent 65%), linear-gradient(180deg,#fafaf9 0%,#f5f5f3 50%,#f1f1ef 100%);
+  color-scheme:light;
+  --reg:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Cpath d='M4.5 0v9M0 4.5h9' stroke='%235f5f5f' stroke-width='.7' opacity='.7'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html{background-color:var(--bg);background-image:var(--sky);background-attachment:fixed}
+body{
+  font-family:var(--sans); color:var(--ink); background:transparent;
+  -webkit-font-smoothing:antialiased; line-height:1.55; overflow-x:hidden; position:relative;
+}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(var(--line-faint) 1px,transparent 1px),linear-gradient(90deg,var(--line-faint) 1px,transparent 1px);
+  background-size:32px 32px;
+  -webkit-mask-image:radial-gradient(ellipse 95% 75% at 50% 15%,#000 35%,transparent 85%);mask-image:radial-gradient(ellipse 95% 75% at 50% 15%,#000 35%,transparent 85%)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+::selection{background:var(--accent);color:var(--on-accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.mono{font-family:var(--mono)}
+
+/* ---------- registration ticks / plate frame ---------- */
+.plate{position:relative;border:1px solid var(--line)}
+.plate::before,.plate::after,.reg-b::before,.reg-b::after{content:"";position:absolute;width:9px;height:9px;background:var(--reg);background-repeat:no-repeat;pointer-events:none}
+.plate::before{top:-5px;left:-5px}
+.plate::after{bottom:-5px;right:-5px}
+.reg-b::before{top:-5px;right:-5px}
+.reg-b::after{bottom:-5px;left:-5px}
+
+/* ---------- dimension line ---------- */
+.dim{display:flex;align-items:center;gap:10px;color:var(--soft);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.dim::before,.dim::after{content:"";height:1px;background:var(--line);flex:1}
+.dim .cap-tick{position:relative}
+.dim.left::before{display:none}
+.dim.right::after{display:none}
+
+/* ---------- top bar ---------- */
+header.bar{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);
+  background:var(--scrim);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)}
+.bar-in{display:flex;align-items:center;gap:22px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:11px}
+.brand .glyph{width:26px;height:26px;flex:none;color:var(--soft)}
+.brand>span{display:flex;flex-direction:column;justify-content:center;line-height:1.02}
+.brand b{font-family:var(--serif);font-weight:400;font-size:22px;letter-spacing:.01em;line-height:1;white-space:nowrap}
+.brand .sub{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-top:3px}
+nav.top{display:flex;gap:26px;margin-left:auto}
+nav.top a{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);transition:color .2s}
+nav.top a:hover{color:var(--ink)}
+.stars{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);padding:6px 11px;font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.06em}
+.stars svg{width:13px;height:13px;fill:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:9px 15px;border:1px solid var(--accent);color:var(--on-accent);background:var(--accent);transition:background .2s,transform .2s}
+.btn:hover{background:var(--accent-2);transform:translateY(-1px)}
+.btn svg{width:15px;height:15px;fill:currentColor}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--muted);background:var(--hover)}
+
+/* ---------- hero ---------- */
+.hero{padding:64px 0 40px;position:relative}
+.titleblock{border:1px solid var(--line);display:inline-grid;grid-template-columns:auto auto auto;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:34px}
+.titleblock div{padding:7px 14px;border-right:1px solid var(--line)}
+.titleblock div:last-child{border-right:0}
+.titleblock b{display:block;color:var(--ink);font-size:11px;margin-top:3px;letter-spacing:.1em}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.7rem,6vw,5rem);line-height:.98;letter-spacing:-.01em;text-wrap:balance}
+h1 .em{color:var(--accent);font-style:italic}
+.lede{margin-top:22px;font-size:clamp(1.02rem,1.5vw,1.18rem);color:var(--muted);max-width:34ch}
+.lede b{color:var(--ink);font-weight:500}
+.hero-dim{margin:26px 0 4px;max-width:340px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.proof{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line-soft);font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--soft)}
+.proof .stamp{display:inline-flex;align-items:center;gap:8px;color:var(--muted)}
+.proof .dot{width:5px;height:5px;background:var(--accent);border-radius:50%;flex:none}
+
+/* video plate */
+.film{position:relative;background:var(--well);border:1px solid var(--line);padding:12px}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--well)}
+.film .cap{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);padding:0 2px 10px}
+.film-open{position:relative;display:block;width:100%;padding:0;border:0;background:var(--well);cursor:pointer;line-height:0}
+.film-open img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.film-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.18);transition:background .25s}
+.film-open:hover .film-play{background:rgba(0,0,0,.06)}
+.film-play svg{position:relative;z-index:1;width:30px;height:30px;fill:var(--accent);margin-left:3px}
+.film-play::before{content:"";position:absolute;width:78px;height:78px;border:1px solid var(--accent);border-radius:50%;background:var(--scrim);transition:transform .25s}
+.film-open:hover .film-play::before{transform:scale(1.08)}
+.modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:28px;background:var(--scrim-2);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.modal[hidden]{display:none}
+.modal-frame{position:relative;width:min(1120px,94vw);background:var(--well);border:1px solid var(--line);padding:12px}
+.modal-frame video{width:100%;aspect-ratio:16/9;display:block;background:#000}
+.modal-close{position:absolute;top:22px;right:26px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;background:var(--accent);border:0;cursor:pointer}
+.modal-close svg{width:18px;height:18px;stroke:var(--on-accent);fill:none;stroke-width:2}
+.modal-close:hover{background:var(--accent-2)}
+#imodal .modal-frame{width:min(1200px,94vw)}
+#imodal-img{width:100%;height:auto;max-height:82vh;object-fit:contain;display:block;background:var(--well)}
+.imodal-cap{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);padding:0 2px 10px}
+.imodal-cap .t{color:var(--muted)}
+
+
+/* ---------- mode toggle ---------- */
+.mode{display:inline-flex;border:1px solid var(--line);background:transparent;padding:0;cursor:pointer;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.mode span{padding:6px 9px}
+[data-mode=dark] .mode .d,[data-mode=light] .mode .l{background:var(--ink);color:var(--bg)}
+[data-mode=dark] .only-light,[data-mode=light] .only-dark{display:none!important}
+/* hero figure */
+.hero-fig{background:var(--panel);border:1px solid var(--line);padding:0}
+.hero-fig .cap{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.hero-fig svg{display:block;width:100%;height:auto;padding:8px 6px 0}
+@media (max-width:640px){.hero-fig svg text[data-role=name]{font-size:26px}.hero-fig svg .sub,.hero-fig svg .foot{display:none}.hero-fig .cap span:last-child{display:none}}
+
+/* ---------- section chrome ---------- */
+section{padding:78px 0;position:relative;border-top:1px solid var(--line-soft)}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,3.6vw,3rem);line-height:1;letter-spacing:-.01em}
+.sec-head .note{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);text-align:right;max-width:30ch}
+
+/* ---------- before / after ---------- */
+.ba{display:grid;grid-template-columns:1fr auto 1.25fr;gap:30px;align-items:center}
+.ba .fig{position:relative;cursor:pointer}
+.ba .fig:hover .plate{border-color:var(--accent)}
+.ba .fig:hover .lab .n{color:var(--accent)}
+.ba .lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-bottom:12px;display:flex;justify-content:space-between}
+.ba .lab .n{color:var(--muted)}
+.ba img{width:100%;height:auto;display:block;background:var(--plate)}
+.ba .fix .lab .n{color:var(--accent)}
+.ba .arrow{display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--accent);font-family:var(--mono);font-size:10px;letter-spacing:.14em}
+.ba .arrow svg{width:34px;height:34px;stroke:var(--accent);fill:none}
+.deltas{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line-soft)}
+.deltas li{font-size:.95rem;color:var(--muted);line-height:1.5}
+.deltas b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
+.quote{margin-top:44px;border-left:1px solid var(--accent);padding-left:26px;max-width:60ch}
+.quote p{font-family:var(--serif);font-style:italic;font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.3;color:var(--ink)}
+.quote cite{display:block;margin-top:14px;font-family:var(--mono);font-style:normal;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+
+/* ---------- legend (what it is) ---------- */
+.legend{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.spec{padding:22px 0;border-top:1px solid var(--line-soft)}
+.spec:nth-child(-n+2){border-top:0}
+.spec .g{width:34px;height:34px;flex:none;stroke:var(--muted);fill:none;stroke-width:1.2}
+.spec h3{font-family:var(--sans);font-weight:600;font-size:1.06rem;letter-spacing:-.005em}
+.spec p{color:var(--muted);font-size:.95rem;margin-top:5px;max-width:42ch}
+.spec .row{display:flex;gap:14px;align-items:center}
+
+/* ---------- gallery ---------- */
+.plates{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:22px}
+.pl{position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;background:var(--well);border:1px solid var(--line);padding:11px;cursor:pointer;transition:border-color .2s}
+.pl .top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);padding:0 2px 9px}
+.pl .top .t{color:var(--muted)}
+.pl img{width:100%;height:100%;object-fit:contain;background:var(--plate);display:block}
+.pl:hover{border-color:var(--accent)}
+.pl:hover .top .t{color:var(--accent)}
+.pl-img{position:relative;display:block;aspect-ratio:16/10}
+.pl .d{display:block;padding:10px 2px 1px;color:var(--muted);font-size:.86rem;line-height:1.45}
+.zoom{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s;pointer-events:none}
+.zoom em{display:inline-flex;align-items:center;gap:7px;font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:var(--scrim);border:1px solid var(--accent);padding:8px 13px}
+.zoom svg{width:13px;height:13px;stroke:var(--accent);fill:none;stroke-width:1.6}
+.pl:hover .zoom,.ba .fig:hover .zoom{opacity:1}
+
+/* ---------- axonometric feature ---------- */
+.axo{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.axo-item h3{font-family:var(--sans);font-weight:600;font-size:1.06rem;letter-spacing:-.005em;margin-top:16px}
+.axo-item p{color:var(--muted);font-size:.95rem;margin-top:6px;max-width:52ch}
+.axo-links{list-style:none;margin-top:12px;display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase}
+.axo-links a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+.axo-links a:hover{color:var(--accent);border-color:var(--accent)}
+.axo-links .live a{color:var(--accent);border-color:var(--accent)}
+
+/* ---------- install ---------- */
+.sheets{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.sheet{background:var(--panel);border:1px solid var(--line);min-width:0}
+.sheet.lead{border-color:var(--accent)}
+.sheet.lead .hd{color:var(--ink)}
+.sheet .hd{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.sheet .hd .n{margin-left:auto;color:var(--soft)}
+.sheet .hd .cp{margin-left:auto;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid var(--line);padding:5px 10px;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+.sheet .hd .cp:hover{border-color:var(--accent);color:var(--accent)}
+.sheet .hd .cp.done{border-color:var(--accent);color:var(--accent);background:var(--accent-wash)}
+.sheet .hd svg{width:16px;height:16px;stroke:var(--accent);fill:none;stroke-width:1.4}
+.sheet pre{margin:0;padding:16px;overflow-x:auto;cursor:pointer}
+.sheet code{font-family:var(--mono);font-size:12.5px;line-height:1.85;color:var(--ink);white-space:pre}
+.sheet code .c{color:var(--soft)}
+.sheet code .p{color:var(--accent)}
+.sheet .ft{padding:12px 16px;border-top:1px solid var(--line-soft);font-size:.82rem;color:var(--soft)}
+.install-note{margin-top:26px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--soft)}
+.install-note b{color:var(--muted)}
+
+/* ---------- use ---------- */
+.use-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
+.use-grid>*{min-width:0}
+.asks{list-style:none;display:flex;flex-direction:column;gap:16px}
+.asks li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;padding-bottom:16px;border-bottom:1px solid var(--line-soft)}
+.asks .q{font-family:var(--mono);font-size:12px;color:var(--accent);padding-top:3px}
+.asks span.t{font-size:1.02rem;color:var(--ink)}
+.asks span.t em{font-style:normal;color:var(--soft);font-family:var(--mono);font-size:.85em}
+.tmpl{margin-top:26px}
+.tmpl pre{background:var(--panel);border:1px solid var(--line);padding:14px 16px;overflow-x:auto}
+.tmpl code{font-family:var(--mono);font-size:12px;color:var(--ink)}
+.tmpl code .c{color:var(--soft)}
+.dogfood figcaption{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-bottom:12px}
+.term{background:var(--well);border:1px solid var(--line)}
+.term-bar{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.term-bar .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.term-body{margin:0;padding:16px 18px;overflow-x:auto}
+.term-body code{font-family:var(--mono);font-size:12.5px;line-height:1.95;color:var(--ink);white-space:pre}
+.term-body .p{color:var(--accent)}
+.term-body .c{color:var(--soft)}
+.term-body .ok{color:var(--accent)}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:52px 0 60px;position:relative}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer .by{font-family:var(--serif);font-size:1.5rem;line-height:1.3}
+footer .by a{color:var(--accent)}
+footer .m{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-top:8px}
+footer h4{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-bottom:16px}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+footer ul a{color:var(--muted);font-size:.95rem;transition:color .2s}
+footer ul a:hover{color:var(--ink)}
+.stamp-block{display:flex;justify-content:space-between;align-items:end;margin-top:44px;padding-top:22px;border-top:1px solid var(--line-soft);font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);flex-wrap:wrap;gap:14px}
+
+/* ---------- reveal (one authored moment) ---------- */
+.rise{opacity:1;transform:none}
+body.anim .hero .rise{opacity:0;transform:translateY(16px)}
+body.anim .hero .rise.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+body.anim .draw{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1s ease-out}
+body.anim .draw.in{stroke-dashoffset:0}
+
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:38px}
+  .use-grid{grid-template-columns:1fr;gap:40px}
+  .legend{grid-template-columns:1fr}
+  .spec:nth-child(2){border-top:1px solid var(--line-soft)}
+  .sheets{grid-template-columns:1fr}
+  .axo{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.top{display:none}
+}
+@media (max-width:640px){
+  .wrap{width:min(1180px,100% - 32px)}
+  .plates{grid-template-columns:minmax(0,1fr)}
+  .ba{grid-template-columns:1fr;gap:22px}
+  .deltas{grid-template-columns:1fr;gap:16px}
+  .ba .arrow{flex-direction:row;transform:rotate(90deg);margin:2px auto}
+  .titleblock{grid-template-columns:1fr 1fr}
+  .titleblock div:nth-child(2){border-right:0}
+  .foot-grid{grid-template-columns:1fr}
+  .stars{display:none}
+  .bar-in>.btn.ghost{display:none}
+  .mode{margin-left:auto}
+  .proof{gap:8px 14px}
+  .film .cap{flex-direction:column;align-items:flex-start;gap:3px}
+}
+
+/* ---------- mobile: one idea per screen ---------- */
+.m-more{display:none}
+@media (max-width:640px){
+  section{padding:52px 0}
+  .hero{padding:32px 0 28px}
+  .titleblock,.hero-dim{display:none}
+  .lede{font-size:1.05rem}
+  .proof{margin-top:24px;padding-top:16px}
+  .proof .stamp:nth-child(3){display:none}
+  .sec-head{margin-bottom:24px}
+  .sec-head .note{text-align:left;max-width:none}
+  .deltas li{font-size:0;line-height:0}
+  .deltas li b{font-size:1rem;line-height:1.4;margin:0}
+  .deltas{gap:10px;margin-top:22px}
+  .quote{margin-top:30px;padding-left:18px}
+  .quote cite{display:none}
+  .spec p{display:none}
+  .spec{padding:14px 0}
+  .legend .spec:nth-child(n+5){display:none}
+  .axo-item p,.axo-links{display:none}
+  .plates{grid-template-columns:1fr 1fr;gap:10px}
+  .pl{padding:6px}
+  .pl .d,.pl .zoom{display:none}
+  .pl .top{flex-direction:column;gap:2px;font-size:9px;letter-spacing:.08em}
+  .pl .top .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .plates:not(.open) .pl:nth-child(n+9){display:none}
+  .sheets:not(.open) .sheet:nth-child(n+3){display:none}
+  .sheet .ft{display:none}
+  .install-note{display:none}
+  .sheets.open~.install-note{display:block}
+  .tmpl,.asks li:nth-child(n+3){display:none}
+  .stamp-block{display:none}
+  .foot-grid{gap:26px}
+  .m-more{display:flex;align-items:center;justify-content:center;width:100%;margin-top:14px;padding:12px;border:1px solid var(--line);background:transparent;color:var(--ink);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+  .m-more[aria-expanded=true]{display:none}
+  .ba .arrow{transform:none;flex-direction:row;justify-content:center;gap:10px;margin:0}
+  .ba .arrow svg{transform:rotate(90deg);width:22px;height:22px}
+  .ba{gap:16px}
+  .dogfood{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  body.anim .hero .rise{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<!--
+  DIRECTION CONTRACT, diagramdesign.dev landing (Persuade)
+  THESIS: The page is a working drawing. The product's real diagrams sit as plates on a graphite (dark)
+    or drafting-paper (light) sheet; it refuses the purple-gradient AI-tool template.
+  OWN-WORLD: Two modes from one token set. Dark: #0b0b0b ground under a soft grey top light. Light: #f5f5f3
+    paper under a white top light. Grey hairlines, a faint 32px construction grid, dimension lines,
+    registration ticks, a title block. Instrument Serif display, Geist body, Geist Mono notation and code.
+    ONE tangerine focal: #f08a59 on dark, #bf4520 on light. No second hue.
+  STORY: A builder sees the skill draw itself, sees a real no-skill first pass beside the skill's redraw,
+    and installs.
+  FIRST VIEWPORT: title block; H1 "Editorial diagrams your designer won't hate." measured by a dimension
+    line; Fig. 01, the skill drawn by the skill as an exploded axonometric; one tangerine CTA.
+  FINISH: see DESIGN.md.
+-->
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top" aria-label="Diagram Design home">
+      <svg class="glyph" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="24" height="24" stroke="currentColor" stroke-width="1"/>
+        <rect x="5.5" y="5.5" width="7" height="5" stroke="currentColor" stroke-width="1"/>
+        <rect x="14.5" y="15" width="6" height="5" style="fill:var(--accent-wash);stroke:var(--accent)" stroke-width="1"/>
+        <path d="M12.5 8h4.5v7" stroke="currentColor" stroke-width="1"/>
+      </svg>
+      <span><b>Diagram Design</b><span class="sub">diagramdesign.dev</span></span>
+    </a>
+    <nav class="top" aria-label="Sections">
+      <a href="#what">What</a>
+      <a href="#install">Install</a>
+      <a href="#use">Use</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+    <button class="mode" id="mode" type="button" aria-label="Light mode"><span class="d">Dark</span><span class="l">Light</span></button>
+    <a class="stars" href="https://github.com/cathrynlavery/diagram-design" aria-label="GitHub stars">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .6l3.5 7 7.7 1.1-5.6 5.4 1.3 7.7L12 25.2 5.6 21.8l1.3-7.7L1.3 8.7 9 7.6z"/></svg>
+      <span id="starcount">17k+</span>
+    </a>
+    <a class="btn ghost" href="https://github.com/cathrynlavery/diagram-design">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.5-.3-5.2-1.3-5.2-5.6 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.3-2.7 5.3-5.2 5.6.4.3.8 1 .8 2.1v3.1c0 .3.2.6.8.5A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+      GitHub
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" style="border-top:0">
+  <div class="wrap">
+    <div class="titleblock rise">
+      <div>Drawing<b>Editorial diagrams</b></div>
+      <div>Runs on<b>Claude Code · Codex · Pi</b></div>
+      <div>Output<b>HTML + inline SVG</b></div>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1 class="rise">Editorial diagrams<br>your designer <span class="em">won't hate</span>.</h1>
+        <p class="lede rise"><b>45 diagram types</b>, drawn by your coding agent as self-contained HTML&nbsp;+&nbsp;SVG, then brand-matched to your own site in about a minute. No Figma. No rounded-box slop.</p>
+        <div class="hero-dim dim right rise" aria-hidden="true"><span>45 types · 6 agents · 0 build steps</span></div>
+        <div class="cta rise">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn ghost" href="https://github.com/cathrynlavery/diagram-design">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.5-.3-5.2-1.3-5.2-5.6 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.3-2.7 5.3-5.2 5.6.4.3.8 1 .8 2.1v3.1c0 .3.2.6.8.5A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+            View on GitHub
+          </a>
+        </div>
+        <div class="proof rise">
+          <span class="stamp"><span class="dot"></span>Hit #1 on GitHub Trending</span>
+          <span class="stamp"><svg viewBox="0 0 24 24" width="12" height="12" style="fill:var(--accent)" aria-hidden="true"><path d="M12 .6l3.5 7 7.7 1.1-5.6 5.4 1.3 7.7L12 25.2 5.6 21.8l1.3-7.7L1.3 8.7 9 7.6z"/></svg><span id="starcount2">17k+</span> stars</span>
+          <span class="stamp">Open source · MIT</span>
+        </div>
+      </div>
+      <figure class="hero-fig plate reg-b rise">
+        <figcaption class="cap"><span>Fig. 01 · the skill, drawn by the skill</span><span>exploded axonometric</span></figcaption>
+        <svg class="only-dark" viewBox="0 0 640 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-dark-title hero-dark-desc">
+        <title id="hero-dark-title">From a sentence to a finished diagram</title>
+        <desc id="hero-dark-desc">Exploded view of how the diagram-design skill works: your prompt at the base, then SKILL.md picking one of 45 types, the type reference with layout and density rules as the focal layer, your style tokens, and a single HTML and SVG file on top.</desc>
+        <g data-exploded data-origin="200 396" data-gap="80">
+          <line data-role="trace" x1="84.69" y1="444" x2="84.69" y2="90" stroke="rgba(237,237,237,0.30)" stroke-width="0.8" stroke-dasharray="4,3"/>
+          <line data-role="trace" x1="315.31" y1="444" x2="315.31" y2="90" stroke="rgba(237,237,237,0.30)" stroke-width="0.8" stroke-dasharray="4,3"/>
+
+          <!-- 1 · Your prompt -->
+          <g data-part="prompt" data-name="Your prompt" data-rect="0 0 120 120 8" data-z="0" data-t="12" data-level="0">
+            <path data-role="silhouette" d="M 84.69 444 A 11.31 5.66 0 0 1 88 440 L 192 388 A 11.31 5.66 0 0 1 208 388 L 312 440 A 11.31 5.66 0 0 1 315.31 444 L 315.31 456 A 11.31 5.66 0 0 1 312 460 L 208 512 A 11.31 5.66 0 0 1 192 512 L 88 460 A 11.31 5.66 0 0 1 84.69 456 Z" fill="#1c1c1c"/>
+            <path d="M 192 388 A 11.31 5.66 0 0 1 208 388 L 312 440 A 11.31 5.66 0 0 1 312 448 L 208 500 A 11.31 5.66 0 0 1 192 500 L 88 448 A 11.31 5.66 0 0 1 88 440 Z" fill="rgba(237,237,237,0.08)"/>
+            <path d="M 200 501.66 A 11.31 5.66 0 0 0 208 500 L 312 448 A 11.31 5.66 0 0 0 315.31 444 L 315.31 456 A 11.31 5.66 0 0 1 312 460 L 208 512 A 11.31 5.66 0 0 1 200 513.66 Z" fill="rgba(0,0,0,0.45)"/>
+            <path d="M 84.69 444 A 11.31 5.66 0 0 0 88 448 L 192 500 A 11.31 5.66 0 0 0 208 500 L 312 448 A 11.31 5.66 0 0 0 315.31 444" fill="none" stroke="rgba(237,237,237,0.45)" stroke-width="0.8"/>
+            <path d="M 84.69 444 A 11.31 5.66 0 0 1 88 440 L 192 388 A 11.31 5.66 0 0 1 208 388 L 312 440 A 11.31 5.66 0 0 1 315.31 444 L 315.31 456 A 11.31 5.66 0 0 1 312 460 L 208 512 A 11.31 5.66 0 0 1 192 512 L 88 460 A 11.31 5.66 0 0 1 84.69 456 Z" fill="none" stroke="#ededed" stroke-width="1.2" stroke-linejoin="round"/>
+            <g transform="matrix(1,0.5,-1,0.5,200,384)">
+              <rect x="12" y="36" width="96" height="64" rx="6" fill="rgba(237,237,237,0.04)" stroke="rgba(237,237,237,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="22" y="48" width="64" height="4" fill="rgba(237,237,237,0.30)"/>
+              <rect x="22" y="58" width="40" height="4" fill="rgba(237,237,237,0.30)"/>
+              <rect x="65" y="56" width="2" height="8" fill="#ededed"/>
+            </g>
+            <path d="M 208 460 L 224 468 L 224 472 L 208 480 L 192 472 L 192 468 Z" fill="#1c1c1c"/>
+            <path d="M 208 460 L 224 468 L 208 476 L 192 468 Z" fill="rgba(237,237,237,0.85)"/>
+            <path d="M 208 476 L 224 468 L 224 472 L 208 480 Z" fill="rgba(0,0,0,0.45)"/>
+            <path d="M 208 460 L 224 468 L 224 472 L 208 480 L 192 472 L 192 468 Z" fill="none" stroke="#ededed" stroke-width="0.8" stroke-linejoin="round"/>
+            <g data-role="label">
+              <line data-role="leader" x1="321.31" y1="450" x2="373" y2="450" stroke="rgba(237,237,237,0.40)" stroke-width="0.8"/>
+              <circle cx="315.31" cy="450" r="2" fill="#ededed"/>
+              <text data-role="name" x="385" y="449" fill="#ededed" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Your prompt</text>
+              <text class="sub" x="385" y="465" fill="#a3a3a3" font-size="10" font-family="'Geist Mono', monospace" letter-spacing="0.08em">“draw our deploy flow”</text>
+            </g>
+          </g>
+
+          <!-- 2 · SKILL.md -->
+          <g data-part="skill" data-name="SKILL.md" data-rect="0 0 120 120 8" data-z="92" data-t="10" data-level="1">
+            <path data-role="silhouette" d="M 84.69 354 A 11.31 5.66 0 0 1 88 350 L 192 298 A 11.31 5.66 0 0 1 208 298 L 312 350 A 11.31 5.66 0 0 1 315.31 354 L 315.31 364 A 11.31 5.66 0 0 1 312 368 L 208 420 A 11.31 5.66 0 0 1 192 420 L 88 368 A 11.31 5.66 0 0 1 84.69 364 Z" fill="#1c1c1c"/>
+            <path d="M 192 298 A 11.31 5.66 0 0 1 208 298 L 312 350 A 11.31 5.66 0 0 1 312 358 L 208 410 A 11.31 5.66 0 0 1 192 410 L 88 358 A 11.31 5.66 0 0 1 88 350 Z" fill="rgba(237,237,237,0.08)"/>
+            <path d="M 200 411.66 A 11.31 5.66 0 0 0 208 410 L 312 358 A 11.31 5.66 0 0 0 315.31 354 L 315.31 364 A 11.31 5.66 0 0 1 312 368 L 208 420 A 11.31 5.66 0 0 1 200 421.66 Z" fill="rgba(0,0,0,0.45)"/>
+            <path d="M 84.69 354 A 11.31 5.66 0 0 0 88 358 L 192 410 A 11.31 5.66 0 0 0 208 410 L 312 358 A 11.31 5.66 0 0 0 315.31 354" fill="none" stroke="rgba(237,237,237,0.45)" stroke-width="0.8"/>
+            <path d="M 84.69 354 A 11.31 5.66 0 0 1 88 350 L 192 298 A 11.31 5.66 0 0 1 208 298 L 312 350 A 11.31 5.66 0 0 1 315.31 354 L 315.31 364 A 11.31 5.66 0 0 1 312 368 L 208 420 A 11.31 5.66 0 0 1 192 420 L 88 368 A 11.31 5.66 0 0 1 84.69 364 Z" fill="none" stroke="#ededed" stroke-width="1.2" stroke-linejoin="round"/>
+            <g transform="matrix(1,0.5,-1,0.5,200,294)">
+              <path d="M55 13h10v10h-10Z M69 13h10v10h-10Z M83 13h10v10h-10Z M97 13h10v10h-10Z M41 27h10v10h-10Z M55 27h10v10h-10Z M69 27h10v10h-10Z M83 27h10v10h-10Z M97 27h10v10h-10Z M13 41h10v10h-10Z M27 41h10v10h-10Z M41 41h10v10h-10Z M55 41h10v10h-10Z M69 41h10v10h-10Z M83 41h10v10h-10Z M97 41h10v10h-10Z M13 55h10v10h-10Z M27 55h10v10h-10Z M41 55h10v10h-10Z M55 55h10v10h-10Z M69 55h10v10h-10Z M83 55h10v10h-10Z M97 55h10v10h-10Z M13 69h10v10h-10Z M27 69h10v10h-10Z M41 69h10v10h-10Z M55 69h10v10h-10Z M69 69h10v10h-10Z M83 69h10v10h-10Z M97 69h10v10h-10Z M13 83h10v10h-10Z M27 83h10v10h-10Z M41 83h10v10h-10Z M55 83h10v10h-10Z M83 83h10v10h-10Z M97 83h10v10h-10Z M13 97h10v10h-10Z M27 97h10v10h-10Z M41 97h10v10h-10Z M55 97h10v10h-10Z M69 97h10v10h-10Z M83 97h10v10h-10Z M97 97h10v10h-10Z" fill="rgba(237,237,237,0.14)"/>
+            </g>
+            <path d="M 186 365 L 196 370 L 196 375 L 186 380 L 176 375 L 176 370 Z" fill="#1c1c1c"/>
+            <path d="M 186 365 L 196 370 L 186 375 L 176 370 Z" fill="rgba(237,237,237,0.85)"/>
+            <path d="M 186 375 L 196 370 L 196 375 L 186 380 Z" fill="rgba(0,0,0,0.45)"/>
+            <path d="M 186 365 L 196 370 L 196 375 L 186 380 L 176 375 L 176 370 Z" fill="none" stroke="#ededed" stroke-width="0.8" stroke-linejoin="round"/>
+            <g data-role="label">
+              <line data-role="leader" x1="321.31" y1="359" x2="373" y2="359" stroke="rgba(237,237,237,0.40)" stroke-width="0.8"/>
+              <circle cx="315.31" cy="359" r="2" fill="#ededed"/>
+              <text data-role="name" x="385" y="358" fill="#ededed" font-size="16" font-weight="600" font-family="'Geist', sans-serif">SKILL.md</text>
+              <text class="sub" x="385" y="374" fill="#a3a3a3" font-size="10" font-family="'Geist Mono', monospace" letter-spacing="0.08em">picks 1 of 45 types</text>
+            </g>
+          </g>
+
+          <!-- 3 · Type reference (focal) -->
+          <g data-part="typeref" data-name="Type reference" data-rect="0 0 120 120 8" data-z="182" data-t="14" data-level="2" data-focal>
+            <path data-role="silhouette" d="M 84.69 260 A 11.31 5.66 0 0 1 88 256 L 192 204 A 11.31 5.66 0 0 1 208 204 L 312 256 A 11.31 5.66 0 0 1 315.31 260 L 315.31 274 A 11.31 5.66 0 0 1 312 278 L 208 330 A 11.31 5.66 0 0 1 192 330 L 88 278 A 11.31 5.66 0 0 1 84.69 274 Z" fill="#1c1c1c"/>
+            <path d="M 192 204 A 11.31 5.66 0 0 1 208 204 L 312 256 A 11.31 5.66 0 0 1 312 264 L 208 316 A 11.31 5.66 0 0 1 192 316 L 88 264 A 11.31 5.66 0 0 1 88 256 Z" fill="rgba(240,138,89,0.18)"/>
+            <path d="M 200 317.66 A 11.31 5.66 0 0 0 208 316 L 312 264 A 11.31 5.66 0 0 0 315.31 260 L 315.31 274 A 11.31 5.66 0 0 1 312 278 L 208 330 A 11.31 5.66 0 0 1 200 331.66 Z" fill="rgba(0,0,0,0.45)"/>
+            <path d="M 84.69 260 A 11.31 5.66 0 0 0 88 264 L 192 316 A 11.31 5.66 0 0 0 208 316 L 312 264 A 11.31 5.66 0 0 0 315.31 260" fill="none" stroke="rgba(240,138,89,0.70)" stroke-width="0.8"/>
+            <path d="M 84.69 260 A 11.31 5.66 0 0 1 88 256 L 192 204 A 11.31 5.66 0 0 1 208 204 L 312 256 A 11.31 5.66 0 0 1 315.31 260 L 315.31 274 A 11.31 5.66 0 0 1 312 278 L 208 330 A 11.31 5.66 0 0 1 192 330 L 88 278 A 11.31 5.66 0 0 1 84.69 274 Z" fill="none" stroke="#f08a59" stroke-width="1.2" stroke-linejoin="round"/>
+            <g transform="matrix(1,0.5,-1,0.5,200,200)">
+              <rect x="12" y="12" width="96" height="96" rx="4" fill="none" stroke="rgba(240,138,89,0.70)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <path d="M12 44H108 M12 76H108 M44 12V108 M76 12V108" fill="none" stroke="rgba(240,138,89,0.45)" stroke-width="0.6" stroke-dasharray="3,3" vector-effect="non-scaling-stroke"/>
+              <rect x="52" y="20" width="16" height="16" rx="2" fill="#1c1c1c" stroke="rgba(237,237,237,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="20" y="52" width="16" height="16" rx="2" fill="#1c1c1c" stroke="rgba(237,237,237,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="84" y="52" width="16" height="16" rx="2" fill="#1c1c1c" stroke="rgba(237,237,237,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="52" y="84" width="16" height="16" rx="2" fill="#1c1c1c" stroke="rgba(237,237,237,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+            </g>
+            <path d="M 200 248 L 216 256 L 216 260 L 200 268 L 184 260 L 184 256 Z" fill="#f08a59"/>
+            <path d="M 184 256 L 200 264 L 200 268 L 184 260 Z" fill="rgba(0,0,0,0.15)"/>
+            <path d="M 200 264 L 216 256 L 216 260 L 200 268 Z" fill="rgba(0,0,0,0.35)"/>
+            <path d="M 200 248 L 216 256 L 216 260 L 200 268 L 184 260 L 184 256 Z" fill="none" stroke="#f08a59" stroke-width="0.8" stroke-linejoin="round"/>
+            <g data-role="label">
+              <line data-role="leader" x1="321.31" y1="267" x2="373" y2="267" stroke="rgba(240,138,89,0.60)" stroke-width="0.8"/>
+              <circle cx="315.31" cy="267" r="2" fill="#f08a59"/>
+              <text data-role="name" x="385" y="266" fill="#ededed" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Type reference</text>
+              <text class="sub" x="385" y="282" fill="#f08a59" font-size="10" font-family="'Geist Mono', monospace" letter-spacing="0.08em">layout and density rules</text>
+            </g>
+          </g>
+
+          <!-- 4 · Style tokens -->
+          <g data-part="tokens" data-name="Style tokens" data-rect="0 0 120 120 8" data-z="276" data-t="10" data-level="3">
+            <path data-role="silhouette" d="M 84.69 170 A 11.31 5.66 0 0 1 88 166 L 192 114 A 11.31 5.66 0 0 1 208 114 L 312 166 A 11.31 5.66 0 0 1 315.31 170 L 315.31 180 A 11.31 5.66 0 0 1 312 184 L 208 236 A 11.31 5.66 0 0 1 192 236 L 88 184 A 11.31 5.66 0 0 1 84.69 180 Z" fill="#1c1c1c"/>
+            <path d="M 192 114 A 11.31 5.66 0 0 1 208 114 L 312 166 A 11.31 5.66 0 0 1 312 174 L 208 226 A 11.31 5.66 0 0 1 192 226 L 88 174 A 11.31 5.66 0 0 1 88 166 Z" fill="rgba(237,237,237,0.08)"/>
+            <path d="M 200 227.66 A 11.31 5.66 0 0 0 208 226 L 312 174 A 11.31 5.66 0 0 0 315.31 170 L 315.31 180 A 11.31 5.66 0 0 1 312 184 L 208 236 A 11.31 5.66 0 0 1 200 237.66 Z" fill="rgba(0,0,0,0.45)"/>
+            <path d="M 84.69 170 A 11.31 5.66 0 0 0 88 174 L 192 226 A 11.31 5.66 0 0 0 208 226 L 312 174 A 11.31 5.66 0 0 0 315.31 170" fill="none" stroke="rgba(237,237,237,0.45)" stroke-width="0.8"/>
+            <path d="M 84.69 170 A 11.31 5.66 0 0 1 88 166 L 192 114 A 11.31 5.66 0 0 1 208 114 L 312 166 A 11.31 5.66 0 0 1 315.31 170 L 315.31 180 A 11.31 5.66 0 0 1 312 184 L 208 236 A 11.31 5.66 0 0 1 192 236 L 88 184 A 11.31 5.66 0 0 1 84.69 180 Z" fill="none" stroke="#ededed" stroke-width="1.2" stroke-linejoin="round"/>
+            <g transform="matrix(1,0.5,-1,0.5,200,110)">
+              <rect x="22" y="88" width="48" height="6" fill="rgba(237,237,237,0.55)"/>
+              <rect x="22" y="98" width="66" height="3" fill="rgba(237,237,237,0.30)"/>
+              <rect x="22" y="105" width="58" height="2" fill="rgba(237,237,237,0.30)"/>
+            </g>
+            <!-- swatch pucks: ink, muted, soft, paper -->
+            <path d="M 150.69 154 A 11.31 5.66 0 0 1 173.31 154 L 173.31 159 A 11.31 5.66 0 0 1 150.69 159 Z" fill="#1c1c1c"/>
+            <ellipse cx="162" cy="154" rx="11.31" ry="5.66" fill="#ededed"/>
+            <path d="M 162 159.66 A 11.31 5.66 0 0 0 173.31 154 L 173.31 159 A 11.31 5.66 0 0 1 162 164.66 Z" fill="rgba(0,0,0,0.45)"/>
+            <path d="M 150.69 154 A 11.31 5.66 0 0 1 173.31 154 L 173.31 159 A 11.31 5.66 0 0 1 150.69 159 Z" fill="none" stroke="#ededed" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M 172.69 165 A 11.31 5.66 0 0 1 195.31 165 L 195.31 170 A 11.31 5.66 0 0 1 172.69 170 Z" fill="#1c1c1c"/>
+            <ellipse cx="184" cy="165" rx="11.31" ry="5.66" fill="rgba(237,237,237,0.62)"/>
+            <path d="M 184 170.66 A 11.31 5.66 0 0 0 195.31 165 L 195.31 170 A 11.31 5.66 0 0 1 184 175.66 Z" fill="rgba(0,0,0,0.45)"/>
+            <path d="M 172.69 165 A 11.31 5.66 0 0 1 195.31 165 L 195.31 170 A 11.31 5.66 0 0 1 172.69 170 Z" fill="none" stroke="#ededed" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M 194.69 176 A 11.31 5.66 0 0 1 217.31 176 L 217.31 181 A 11.31 5.66 0 0 1 194.69 181 Z" fill="#1c1c1c"/>
+            <ellipse cx="206" cy="176" rx="11.31" ry="5.66" fill="rgba(237,237,237,0.34)"/>
+            <path d="M 206 181.66 A 11.31 5.66 0 0 0 217.31 176 L 217.31 181 A 11.31 5.66 0 0 1 206 186.66 Z" fill="rgba(0,0,0,0.45)"/>
+            <path d="M 194.69 176 A 11.31 5.66 0 0 1 217.31 176 L 217.31 181 A 11.31 5.66 0 0 1 194.69 181 Z" fill="none" stroke="#ededed" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M 216.69 187 A 11.31 5.66 0 0 1 239.31 187 L 239.31 192 A 11.31 5.66 0 0 1 216.69 192 Z" fill="#1c1c1c"/>
+            <ellipse cx="228" cy="187" rx="11.31" ry="5.66" fill="rgba(237,237,237,0.08)"/>
+            <path d="M 228 192.66 A 11.31 5.66 0 0 0 239.31 187 L 239.31 192 A 11.31 5.66 0 0 1 228 197.66 Z" fill="rgba(0,0,0,0.45)"/>
+            <path d="M 216.69 187 A 11.31 5.66 0 0 0 228 192.66 A 11.31 5.66 0 0 0 239.31 187" fill="none" stroke="rgba(237,237,237,0.45)" stroke-width="0.5"/>
+            <path d="M 216.69 187 A 11.31 5.66 0 0 1 239.31 187 L 239.31 192 A 11.31 5.66 0 0 1 216.69 192 Z" fill="none" stroke="#ededed" stroke-width="0.8" stroke-linejoin="round"/>
+            <g data-role="label">
+              <line data-role="leader" x1="321.31" y1="175" x2="373" y2="175" stroke="rgba(237,237,237,0.40)" stroke-width="0.8"/>
+              <circle cx="315.31" cy="175" r="2" fill="#ededed"/>
+              <text data-role="name" x="385" y="174" fill="#ededed" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Style tokens</text>
+              <text class="sub" x="385" y="190" fill="#a3a3a3" font-size="10" font-family="'Geist Mono', monospace" letter-spacing="0.08em">your brand, one accent</text>
+            </g>
+          </g>
+
+          <!-- 5 · HTML + SVG -->
+          <g data-part="html" data-name="HTML + SVG" data-rect="0 0 120 120 8" data-z="366" data-t="10" data-level="4">
+            <path data-role="silhouette" d="M 84.69 80 A 11.31 5.66 0 0 1 88 76 L 192 24 A 11.31 5.66 0 0 1 208 24 L 312 76 A 11.31 5.66 0 0 1 315.31 80 L 315.31 90 A 11.31 5.66 0 0 1 312 94 L 208 146 A 11.31 5.66 0 0 1 192 146 L 88 94 A 11.31 5.66 0 0 1 84.69 90 Z" fill="#1c1c1c"/>
+            <path d="M 192 24 A 11.31 5.66 0 0 1 208 24 L 312 76 A 11.31 5.66 0 0 1 312 84 L 208 136 A 11.31 5.66 0 0 1 192 136 L 88 84 A 11.31 5.66 0 0 1 88 76 Z" fill="rgba(237,237,237,0.08)"/>
+            <path d="M 200 137.66 A 11.31 5.66 0 0 0 208 136 L 312 84 A 11.31 5.66 0 0 0 315.31 80 L 315.31 90 A 11.31 5.66 0 0 1 312 94 L 208 146 A 11.31 5.66 0 0 1 200 147.66 Z" fill="rgba(0,0,0,0.45)"/>
+            <path d="M 84.69 80 A 11.31 5.66 0 0 0 88 84 L 192 136 A 11.31 5.66 0 0 0 208 136 L 312 84 A 11.31 5.66 0 0 0 315.31 80" fill="none" stroke="rgba(237,237,237,0.45)" stroke-width="0.8"/>
+            <path d="M 84.69 80 A 11.31 5.66 0 0 1 88 76 L 192 24 A 11.31 5.66 0 0 1 208 24 L 312 76 A 11.31 5.66 0 0 1 315.31 80 L 315.31 90 A 11.31 5.66 0 0 1 312 94 L 208 146 A 11.31 5.66 0 0 1 192 146 L 88 94 A 11.31 5.66 0 0 1 84.69 90 Z" fill="none" stroke="#ededed" stroke-width="1.2" stroke-linejoin="round"/>
+            <g transform="matrix(1,0.5,-1,0.5,200,20)">
+              <path d="M10 24V14A4 4 0 0 1 14 10H106A4 4 0 0 1 110 14V24Z" fill="rgba(237,237,237,0.08)"/>
+              <path d="M10 24H110" fill="none" stroke="rgba(237,237,237,0.55)" stroke-width="0.6" vector-effect="non-scaling-stroke"/>
+              <rect x="10" y="10" width="100" height="100" rx="4" fill="none" stroke="rgba(237,237,237,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <circle cx="19" cy="17" r="2.2" fill="rgba(237,237,237,0.45)"/>
+              <circle cx="27" cy="17" r="2.2" fill="rgba(237,237,237,0.45)"/>
+              <circle cx="35" cy="17" r="2.2" fill="rgba(237,237,237,0.45)"/>
+              <path d="M36 56V81A8 8 0 0 0 44 89H66 M84 56V80" fill="none" stroke="rgba(237,237,237,0.45)" stroke-width="0.6" vector-effect="non-scaling-stroke"/>
+              <rect x="24" y="38" width="24" height="18" rx="3" fill="#1c1c1c" stroke="rgba(237,237,237,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="72" y="38" width="24" height="18" rx="3" fill="#1c1c1c" stroke="rgba(237,237,237,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="66" y="80" width="32" height="18" rx="3" fill="rgba(237,237,237,0.85)"/>
+            </g>
+            <g data-role="label">
+              <line data-role="leader" x1="321.31" y1="85" x2="373" y2="85" stroke="rgba(237,237,237,0.40)" stroke-width="0.8"/>
+              <circle cx="315.31" cy="85" r="2" fill="#ededed"/>
+              <text data-role="name" x="385" y="84" fill="#ededed" font-size="16" font-weight="600" font-family="'Geist', sans-serif">HTML + SVG</text>
+              <text class="sub" x="385" y="100" fill="#a3a3a3" font-size="10" font-family="'Geist Mono', monospace" letter-spacing="0.08em">one file, no build step</text>
+            </g>
+          </g>
+        </g>
+
+        <line x1="40" y1="532" x2="600" y2="532" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <text class="foot" x="40" y="550" fill="#a3a3a3" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.14em">FIG. 01 · EXPLODED AXONOMETRIC</text>
+        <text class="foot" x="600" y="550" text-anchor="end" fill="#a3a3a3" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.14em">5 LAYERS · 1 ACCENT</text>
+      </svg>
+        <svg class="only-light" viewBox="0 0 640 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-light-title hero-light-desc">
+        <title id="hero-light-title">From a sentence to a finished diagram</title>
+        <desc id="hero-light-desc">Exploded view of how the diagram-design skill works: your prompt at the base, then SKILL.md picking one of 45 types, the type reference with layout and density rules as the focal layer, your style tokens, and a single HTML and SVG file on top.</desc>
+        <g data-exploded data-origin="200 396" data-gap="80">
+          <line data-role="trace" x1="84.69" y1="444" x2="84.69" y2="90" stroke="rgba(17,17,17,0.30)" stroke-width="0.8" stroke-dasharray="4,3"/>
+          <line data-role="trace" x1="315.31" y1="444" x2="315.31" y2="90" stroke="rgba(17,17,17,0.30)" stroke-width="0.8" stroke-dasharray="4,3"/>
+
+          <!-- 1 · Your prompt -->
+          <g data-part="prompt" data-name="Your prompt" data-rect="0 0 120 120 8" data-z="0" data-t="12" data-level="0">
+            <path data-role="silhouette" d="M 84.69 444 A 11.31 5.66 0 0 1 88 440 L 192 388 A 11.31 5.66 0 0 1 208 388 L 312 440 A 11.31 5.66 0 0 1 315.31 444 L 315.31 456 A 11.31 5.66 0 0 1 312 460 L 208 512 A 11.31 5.66 0 0 1 192 512 L 88 460 A 11.31 5.66 0 0 1 84.69 456 Z" fill="#ffffff"/>
+            <path d="M 84.69 444 A 11.31 5.66 0 0 0 88 448 L 192 500 A 11.31 5.66 0 0 0 200 501.66 L 200 513.66 A 11.31 5.66 0 0 1 192 512 L 88 460 A 11.31 5.66 0 0 1 84.69 456 Z" fill="rgba(17,17,17,0.07)"/>
+            <path d="M 200 501.66 A 11.31 5.66 0 0 0 208 500 L 312 448 A 11.31 5.66 0 0 0 315.31 444 L 315.31 456 A 11.31 5.66 0 0 1 312 460 L 208 512 A 11.31 5.66 0 0 1 200 513.66 Z" fill="rgba(17,17,17,0.15)"/>
+            <path d="M 84.69 444 A 11.31 5.66 0 0 0 88 448 L 192 500 A 11.31 5.66 0 0 0 208 500 L 312 448 A 11.31 5.66 0 0 0 315.31 444" fill="none" stroke="rgba(17,17,17,0.55)" stroke-width="0.8"/>
+            <path d="M 84.69 444 A 11.31 5.66 0 0 1 88 440 L 192 388 A 11.31 5.66 0 0 1 208 388 L 312 440 A 11.31 5.66 0 0 1 315.31 444 L 315.31 456 A 11.31 5.66 0 0 1 312 460 L 208 512 A 11.31 5.66 0 0 1 192 512 L 88 460 A 11.31 5.66 0 0 1 84.69 456 Z" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round"/>
+            <g transform="matrix(1,0.5,-1,0.5,200,384)">
+              <rect x="12" y="36" width="96" height="64" rx="6" fill="rgba(17,17,17,0.04)" stroke="rgba(17,17,17,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="22" y="48" width="64" height="4" fill="rgba(17,17,17,0.30)"/>
+              <rect x="22" y="58" width="40" height="4" fill="rgba(17,17,17,0.30)"/>
+              <rect x="65" y="56" width="2" height="8" fill="#111111"/>
+            </g>
+            <path d="M 208 460 L 224 468 L 224 472 L 208 480 L 192 472 L 192 468 Z" fill="#ffffff"/>
+            <path d="M 208 460 L 224 468 L 208 476 L 192 468 Z" fill="rgba(17,17,17,0.85)"/>
+            <path d="M 192 468 L 208 476 L 208 480 L 192 472 Z" fill="rgba(17,17,17,0.07)"/>
+            <path d="M 208 476 L 224 468 L 224 472 L 208 480 Z" fill="rgba(17,17,17,0.15)"/>
+            <path d="M 208 460 L 224 468 L 224 472 L 208 480 L 192 472 L 192 468 Z" fill="none" stroke="#111111" stroke-width="0.8" stroke-linejoin="round"/>
+            <g data-role="label">
+              <line data-role="leader" x1="321.31" y1="450" x2="373" y2="450" stroke="rgba(17,17,17,0.40)" stroke-width="0.8"/>
+              <circle cx="315.31" cy="450" r="2" fill="#111111"/>
+              <text data-role="name" x="385" y="449" fill="#111111" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Your prompt</text>
+              <text class="sub" x="385" y="465" fill="#555555" font-size="10" font-family="'Geist Mono', monospace" letter-spacing="0.08em">“draw our deploy flow”</text>
+            </g>
+          </g>
+
+          <!-- 2 · SKILL.md -->
+          <g data-part="skill" data-name="SKILL.md" data-rect="0 0 120 120 8" data-z="92" data-t="10" data-level="1">
+            <path data-role="silhouette" d="M 84.69 354 A 11.31 5.66 0 0 1 88 350 L 192 298 A 11.31 5.66 0 0 1 208 298 L 312 350 A 11.31 5.66 0 0 1 315.31 354 L 315.31 364 A 11.31 5.66 0 0 1 312 368 L 208 420 A 11.31 5.66 0 0 1 192 420 L 88 368 A 11.31 5.66 0 0 1 84.69 364 Z" fill="#ffffff"/>
+            <path d="M 84.69 354 A 11.31 5.66 0 0 0 88 358 L 192 410 A 11.31 5.66 0 0 0 200 411.66 L 200 421.66 A 11.31 5.66 0 0 1 192 420 L 88 368 A 11.31 5.66 0 0 1 84.69 364 Z" fill="rgba(17,17,17,0.07)"/>
+            <path d="M 200 411.66 A 11.31 5.66 0 0 0 208 410 L 312 358 A 11.31 5.66 0 0 0 315.31 354 L 315.31 364 A 11.31 5.66 0 0 1 312 368 L 208 420 A 11.31 5.66 0 0 1 200 421.66 Z" fill="rgba(17,17,17,0.15)"/>
+            <path d="M 84.69 354 A 11.31 5.66 0 0 0 88 358 L 192 410 A 11.31 5.66 0 0 0 208 410 L 312 358 A 11.31 5.66 0 0 0 315.31 354" fill="none" stroke="rgba(17,17,17,0.55)" stroke-width="0.8"/>
+            <path d="M 84.69 354 A 11.31 5.66 0 0 1 88 350 L 192 298 A 11.31 5.66 0 0 1 208 298 L 312 350 A 11.31 5.66 0 0 1 315.31 354 L 315.31 364 A 11.31 5.66 0 0 1 312 368 L 208 420 A 11.31 5.66 0 0 1 192 420 L 88 368 A 11.31 5.66 0 0 1 84.69 364 Z" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round"/>
+            <g transform="matrix(1,0.5,-1,0.5,200,294)">
+              <path d="M55 13h10v10h-10Z M69 13h10v10h-10Z M83 13h10v10h-10Z M97 13h10v10h-10Z M41 27h10v10h-10Z M55 27h10v10h-10Z M69 27h10v10h-10Z M83 27h10v10h-10Z M97 27h10v10h-10Z M13 41h10v10h-10Z M27 41h10v10h-10Z M41 41h10v10h-10Z M55 41h10v10h-10Z M69 41h10v10h-10Z M83 41h10v10h-10Z M97 41h10v10h-10Z M13 55h10v10h-10Z M27 55h10v10h-10Z M41 55h10v10h-10Z M55 55h10v10h-10Z M69 55h10v10h-10Z M83 55h10v10h-10Z M97 55h10v10h-10Z M13 69h10v10h-10Z M27 69h10v10h-10Z M41 69h10v10h-10Z M55 69h10v10h-10Z M69 69h10v10h-10Z M83 69h10v10h-10Z M97 69h10v10h-10Z M13 83h10v10h-10Z M27 83h10v10h-10Z M41 83h10v10h-10Z M55 83h10v10h-10Z M83 83h10v10h-10Z M97 83h10v10h-10Z M13 97h10v10h-10Z M27 97h10v10h-10Z M41 97h10v10h-10Z M55 97h10v10h-10Z M69 97h10v10h-10Z M83 97h10v10h-10Z M97 97h10v10h-10Z" fill="rgba(17,17,17,0.14)"/>
+            </g>
+            <path d="M 186 365 L 196 370 L 196 375 L 186 380 L 176 375 L 176 370 Z" fill="#ffffff"/>
+            <path d="M 186 365 L 196 370 L 186 375 L 176 370 Z" fill="rgba(17,17,17,0.85)"/>
+            <path d="M 176 370 L 186 375 L 186 380 L 176 375 Z" fill="rgba(17,17,17,0.07)"/>
+            <path d="M 186 375 L 196 370 L 196 375 L 186 380 Z" fill="rgba(17,17,17,0.15)"/>
+            <path d="M 186 365 L 196 370 L 196 375 L 186 380 L 176 375 L 176 370 Z" fill="none" stroke="#111111" stroke-width="0.8" stroke-linejoin="round"/>
+            <g data-role="label">
+              <line data-role="leader" x1="321.31" y1="359" x2="373" y2="359" stroke="rgba(17,17,17,0.40)" stroke-width="0.8"/>
+              <circle cx="315.31" cy="359" r="2" fill="#111111"/>
+              <text data-role="name" x="385" y="358" fill="#111111" font-size="16" font-weight="600" font-family="'Geist', sans-serif">SKILL.md</text>
+              <text class="sub" x="385" y="374" fill="#555555" font-size="10" font-family="'Geist Mono', monospace" letter-spacing="0.08em">picks 1 of 45 types</text>
+            </g>
+          </g>
+
+          <!-- 3 · Type reference (focal) -->
+          <g data-part="typeref" data-name="Type reference" data-rect="0 0 120 120 8" data-z="182" data-t="14" data-level="2" data-focal>
+            <path data-role="silhouette" d="M 84.69 260 A 11.31 5.66 0 0 1 88 256 L 192 204 A 11.31 5.66 0 0 1 208 204 L 312 256 A 11.31 5.66 0 0 1 315.31 260 L 315.31 274 A 11.31 5.66 0 0 1 312 278 L 208 330 A 11.31 5.66 0 0 1 192 330 L 88 278 A 11.31 5.66 0 0 1 84.69 274 Z" fill="#ffffff"/>
+            <path d="M 192 204 A 11.31 5.66 0 0 1 208 204 L 312 256 A 11.31 5.66 0 0 1 312 264 L 208 316 A 11.31 5.66 0 0 1 192 316 L 88 264 A 11.31 5.66 0 0 1 88 256 Z" fill="rgba(191,69,32,0.10)"/>
+            <path d="M 84.69 260 A 11.31 5.66 0 0 0 88 264 L 192 316 A 11.31 5.66 0 0 0 200 317.66 L 200 331.66 A 11.31 5.66 0 0 1 192 330 L 88 278 A 11.31 5.66 0 0 1 84.69 274 Z" fill="rgba(191,69,32,0.20)"/>
+            <path d="M 200 317.66 A 11.31 5.66 0 0 0 208 316 L 312 264 A 11.31 5.66 0 0 0 315.31 260 L 315.31 274 A 11.31 5.66 0 0 1 312 278 L 208 330 A 11.31 5.66 0 0 1 200 331.66 Z" fill="rgba(191,69,32,0.32)"/>
+            <path d="M 84.69 260 A 11.31 5.66 0 0 0 88 264 L 192 316 A 11.31 5.66 0 0 0 208 316 L 312 264 A 11.31 5.66 0 0 0 315.31 260" fill="none" stroke="rgba(191,69,32,0.70)" stroke-width="0.8"/>
+            <path d="M 84.69 260 A 11.31 5.66 0 0 1 88 256 L 192 204 A 11.31 5.66 0 0 1 208 204 L 312 256 A 11.31 5.66 0 0 1 315.31 260 L 315.31 274 A 11.31 5.66 0 0 1 312 278 L 208 330 A 11.31 5.66 0 0 1 192 330 L 88 278 A 11.31 5.66 0 0 1 84.69 274 Z" fill="none" stroke="#bf4520" stroke-width="1.2" stroke-linejoin="round"/>
+            <g transform="matrix(1,0.5,-1,0.5,200,200)">
+              <rect x="12" y="12" width="96" height="96" rx="4" fill="none" stroke="rgba(191,69,32,0.70)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <path d="M12 44H108 M12 76H108 M44 12V108 M76 12V108" fill="none" stroke="rgba(191,69,32,0.45)" stroke-width="0.6" stroke-dasharray="3,3" vector-effect="non-scaling-stroke"/>
+              <rect x="52" y="20" width="16" height="16" rx="2" fill="#ffffff" stroke="rgba(17,17,17,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="20" y="52" width="16" height="16" rx="2" fill="#ffffff" stroke="rgba(17,17,17,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="84" y="52" width="16" height="16" rx="2" fill="#ffffff" stroke="rgba(17,17,17,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="52" y="84" width="16" height="16" rx="2" fill="#ffffff" stroke="rgba(17,17,17,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+            </g>
+            <path d="M 200 248 L 216 256 L 216 260 L 200 268 L 184 260 L 184 256 Z" fill="#bf4520"/>
+            <path d="M 184 256 L 200 264 L 200 268 L 184 260 Z" fill="rgba(17,17,17,0.12)"/>
+            <path d="M 200 264 L 216 256 L 216 260 L 200 268 Z" fill="rgba(17,17,17,0.28)"/>
+            <path d="M 200 248 L 216 256 L 216 260 L 200 268 L 184 260 L 184 256 Z" fill="none" stroke="#bf4520" stroke-width="0.8" stroke-linejoin="round"/>
+            <g data-role="label">
+              <line data-role="leader" x1="321.31" y1="267" x2="373" y2="267" stroke="rgba(191,69,32,0.60)" stroke-width="0.8"/>
+              <circle cx="315.31" cy="267" r="2" fill="#bf4520"/>
+              <text data-role="name" x="385" y="266" fill="#111111" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Type reference</text>
+              <text class="sub" x="385" y="282" fill="#bf4520" font-size="10" font-family="'Geist Mono', monospace" letter-spacing="0.08em">layout and density rules</text>
+            </g>
+          </g>
+
+          <!-- 4 · Style tokens -->
+          <g data-part="tokens" data-name="Style tokens" data-rect="0 0 120 120 8" data-z="276" data-t="10" data-level="3">
+            <path data-role="silhouette" d="M 84.69 170 A 11.31 5.66 0 0 1 88 166 L 192 114 A 11.31 5.66 0 0 1 208 114 L 312 166 A 11.31 5.66 0 0 1 315.31 170 L 315.31 180 A 11.31 5.66 0 0 1 312 184 L 208 236 A 11.31 5.66 0 0 1 192 236 L 88 184 A 11.31 5.66 0 0 1 84.69 180 Z" fill="#ffffff"/>
+            <path d="M 84.69 170 A 11.31 5.66 0 0 0 88 174 L 192 226 A 11.31 5.66 0 0 0 200 227.66 L 200 237.66 A 11.31 5.66 0 0 1 192 236 L 88 184 A 11.31 5.66 0 0 1 84.69 180 Z" fill="rgba(17,17,17,0.07)"/>
+            <path d="M 200 227.66 A 11.31 5.66 0 0 0 208 226 L 312 174 A 11.31 5.66 0 0 0 315.31 170 L 315.31 180 A 11.31 5.66 0 0 1 312 184 L 208 236 A 11.31 5.66 0 0 1 200 237.66 Z" fill="rgba(17,17,17,0.15)"/>
+            <path d="M 84.69 170 A 11.31 5.66 0 0 0 88 174 L 192 226 A 11.31 5.66 0 0 0 208 226 L 312 174 A 11.31 5.66 0 0 0 315.31 170" fill="none" stroke="rgba(17,17,17,0.55)" stroke-width="0.8"/>
+            <path d="M 84.69 170 A 11.31 5.66 0 0 1 88 166 L 192 114 A 11.31 5.66 0 0 1 208 114 L 312 166 A 11.31 5.66 0 0 1 315.31 170 L 315.31 180 A 11.31 5.66 0 0 1 312 184 L 208 236 A 11.31 5.66 0 0 1 192 236 L 88 184 A 11.31 5.66 0 0 1 84.69 180 Z" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round"/>
+            <g transform="matrix(1,0.5,-1,0.5,200,110)">
+              <rect x="22" y="88" width="48" height="6" fill="rgba(17,17,17,0.55)"/>
+              <rect x="22" y="98" width="66" height="3" fill="rgba(17,17,17,0.30)"/>
+              <rect x="22" y="105" width="58" height="2" fill="rgba(17,17,17,0.30)"/>
+            </g>
+            <!-- swatch pucks: ink, muted, soft, paper -->
+            <path d="M 150.69 154 A 11.31 5.66 0 0 1 173.31 154 L 173.31 159 A 11.31 5.66 0 0 1 150.69 159 Z" fill="#ffffff"/>
+            <ellipse cx="162" cy="154" rx="11.31" ry="5.66" fill="#111111"/>
+            <path d="M 150.69 154 A 11.31 5.66 0 0 0 162 159.66 L 162 164.66 A 11.31 5.66 0 0 1 150.69 159 Z" fill="rgba(17,17,17,0.07)"/>
+            <path d="M 162 159.66 A 11.31 5.66 0 0 0 173.31 154 L 173.31 159 A 11.31 5.66 0 0 1 162 164.66 Z" fill="rgba(17,17,17,0.15)"/>
+            <path d="M 150.69 154 A 11.31 5.66 0 0 1 173.31 154 L 173.31 159 A 11.31 5.66 0 0 1 150.69 159 Z" fill="none" stroke="#111111" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M 172.69 165 A 11.31 5.66 0 0 1 195.31 165 L 195.31 170 A 11.31 5.66 0 0 1 172.69 170 Z" fill="#ffffff"/>
+            <ellipse cx="184" cy="165" rx="11.31" ry="5.66" fill="rgba(17,17,17,0.62)"/>
+            <path d="M 172.69 165 A 11.31 5.66 0 0 0 184 170.66 L 184 175.66 A 11.31 5.66 0 0 1 172.69 170 Z" fill="rgba(17,17,17,0.07)"/>
+            <path d="M 184 170.66 A 11.31 5.66 0 0 0 195.31 165 L 195.31 170 A 11.31 5.66 0 0 1 184 175.66 Z" fill="rgba(17,17,17,0.15)"/>
+            <path d="M 172.69 165 A 11.31 5.66 0 0 1 195.31 165 L 195.31 170 A 11.31 5.66 0 0 1 172.69 170 Z" fill="none" stroke="#111111" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M 194.69 176 A 11.31 5.66 0 0 1 217.31 176 L 217.31 181 A 11.31 5.66 0 0 1 194.69 181 Z" fill="#ffffff"/>
+            <ellipse cx="206" cy="176" rx="11.31" ry="5.66" fill="rgba(17,17,17,0.34)"/>
+            <path d="M 194.69 176 A 11.31 5.66 0 0 0 206 181.66 L 206 186.66 A 11.31 5.66 0 0 1 194.69 181 Z" fill="rgba(17,17,17,0.07)"/>
+            <path d="M 206 181.66 A 11.31 5.66 0 0 0 217.31 176 L 217.31 181 A 11.31 5.66 0 0 1 206 186.66 Z" fill="rgba(17,17,17,0.15)"/>
+            <path d="M 194.69 176 A 11.31 5.66 0 0 1 217.31 176 L 217.31 181 A 11.31 5.66 0 0 1 194.69 181 Z" fill="none" stroke="#111111" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M 216.69 187 A 11.31 5.66 0 0 1 239.31 187 L 239.31 192 A 11.31 5.66 0 0 1 216.69 192 Z" fill="#ffffff"/>
+            <path d="M 216.69 187 A 11.31 5.66 0 0 0 228 192.66 L 228 197.66 A 11.31 5.66 0 0 1 216.69 192 Z" fill="rgba(17,17,17,0.07)"/>
+            <path d="M 228 192.66 A 11.31 5.66 0 0 0 239.31 187 L 239.31 192 A 11.31 5.66 0 0 1 228 197.66 Z" fill="rgba(17,17,17,0.15)"/>
+            <path d="M 216.69 187 A 11.31 5.66 0 0 0 228 192.66 A 11.31 5.66 0 0 0 239.31 187" fill="none" stroke="rgba(17,17,17,0.55)" stroke-width="0.5"/>
+            <path d="M 216.69 187 A 11.31 5.66 0 0 1 239.31 187 L 239.31 192 A 11.31 5.66 0 0 1 216.69 192 Z" fill="none" stroke="#111111" stroke-width="0.8" stroke-linejoin="round"/>
+            <g data-role="label">
+              <line data-role="leader" x1="321.31" y1="175" x2="373" y2="175" stroke="rgba(17,17,17,0.40)" stroke-width="0.8"/>
+              <circle cx="315.31" cy="175" r="2" fill="#111111"/>
+              <text data-role="name" x="385" y="174" fill="#111111" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Style tokens</text>
+              <text class="sub" x="385" y="190" fill="#555555" font-size="10" font-family="'Geist Mono', monospace" letter-spacing="0.08em">your brand, one accent</text>
+            </g>
+          </g>
+
+          <!-- 5 · HTML + SVG -->
+          <g data-part="html" data-name="HTML + SVG" data-rect="0 0 120 120 8" data-z="366" data-t="10" data-level="4">
+            <path data-role="silhouette" d="M 84.69 80 A 11.31 5.66 0 0 1 88 76 L 192 24 A 11.31 5.66 0 0 1 208 24 L 312 76 A 11.31 5.66 0 0 1 315.31 80 L 315.31 90 A 11.31 5.66 0 0 1 312 94 L 208 146 A 11.31 5.66 0 0 1 192 146 L 88 94 A 11.31 5.66 0 0 1 84.69 90 Z" fill="#ffffff"/>
+            <path d="M 84.69 80 A 11.31 5.66 0 0 0 88 84 L 192 136 A 11.31 5.66 0 0 0 200 137.66 L 200 147.66 A 11.31 5.66 0 0 1 192 146 L 88 94 A 11.31 5.66 0 0 1 84.69 90 Z" fill="rgba(17,17,17,0.07)"/>
+            <path d="M 200 137.66 A 11.31 5.66 0 0 0 208 136 L 312 84 A 11.31 5.66 0 0 0 315.31 80 L 315.31 90 A 11.31 5.66 0 0 1 312 94 L 208 146 A 11.31 5.66 0 0 1 200 147.66 Z" fill="rgba(17,17,17,0.15)"/>
+            <path d="M 84.69 80 A 11.31 5.66 0 0 0 88 84 L 192 136 A 11.31 5.66 0 0 0 208 136 L 312 84 A 11.31 5.66 0 0 0 315.31 80" fill="none" stroke="rgba(17,17,17,0.55)" stroke-width="0.8"/>
+            <path d="M 84.69 80 A 11.31 5.66 0 0 1 88 76 L 192 24 A 11.31 5.66 0 0 1 208 24 L 312 76 A 11.31 5.66 0 0 1 315.31 80 L 315.31 90 A 11.31 5.66 0 0 1 312 94 L 208 146 A 11.31 5.66 0 0 1 192 146 L 88 94 A 11.31 5.66 0 0 1 84.69 90 Z" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round"/>
+            <g transform="matrix(1,0.5,-1,0.5,200,20)">
+              <path d="M10 24V14A4 4 0 0 1 14 10H106A4 4 0 0 1 110 14V24Z" fill="rgba(17,17,17,0.08)"/>
+              <path d="M10 24H110" fill="none" stroke="rgba(17,17,17,0.55)" stroke-width="0.6" vector-effect="non-scaling-stroke"/>
+              <rect x="10" y="10" width="100" height="100" rx="4" fill="none" stroke="rgba(17,17,17,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <circle cx="19" cy="17" r="2.2" fill="rgba(17,17,17,0.45)"/>
+              <circle cx="27" cy="17" r="2.2" fill="rgba(17,17,17,0.45)"/>
+              <circle cx="35" cy="17" r="2.2" fill="rgba(17,17,17,0.45)"/>
+              <path d="M36 56V81A8 8 0 0 0 44 89H66 M84 56V80" fill="none" stroke="rgba(17,17,17,0.45)" stroke-width="0.6" vector-effect="non-scaling-stroke"/>
+              <rect x="24" y="38" width="24" height="18" rx="3" fill="#ffffff" stroke="rgba(17,17,17,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="72" y="38" width="24" height="18" rx="3" fill="#ffffff" stroke="rgba(17,17,17,0.55)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+              <rect x="66" y="80" width="32" height="18" rx="3" fill="rgba(17,17,17,0.85)"/>
+            </g>
+            <g data-role="label">
+              <line data-role="leader" x1="321.31" y1="85" x2="373" y2="85" stroke="rgba(17,17,17,0.40)" stroke-width="0.8"/>
+              <circle cx="315.31" cy="85" r="2" fill="#111111"/>
+              <text data-role="name" x="385" y="84" fill="#111111" font-size="16" font-weight="600" font-family="'Geist', sans-serif">HTML + SVG</text>
+              <text class="sub" x="385" y="100" fill="#555555" font-size="10" font-family="'Geist Mono', monospace" letter-spacing="0.08em">one file, no build step</text>
+            </g>
+          </g>
+        </g>
+
+        <line x1="40" y1="532" x2="600" y2="532" stroke="rgba(17,17,17,0.12)" stroke-width="1"/>
+        <text class="foot" x="40" y="550" fill="#555555" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.14em">FIG. 01 · EXPLODED AXONOMETRIC</text>
+        <text class="foot" x="600" y="550" text-anchor="end" fill="#555555" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.14em">5 LAYERS · 1 ACCENT</text>
+      </svg>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEMO ============ -->
+<section class="demo" style="border-top:0;padding-top:0">
+  <div class="wrap">
+    <figure class="film plate reg-b">
+      <figcaption class="cap"><span>Fig. 00 · the skill at work</span><span>17s · no sound</span></figcaption>
+      <video id="demo" muted loop playsinline preload="metadata" aria-label="Demo: a prompt typed in an agent session becomes an architecture diagram, then a before and after, then the 44 diagram types." width="1920" height="1080"></video>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ BEFORE / AFTER ============ -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="rise">The model had the content.<br>It was missing the taste.</h2>
+      <p class="note rise">Same content, two passes: Claude on its own, then Claude with the skill.</p>
+    </div>
+    <div class="ba">
+      <div class="fig rise" data-full="assets/before.png" role="button" tabindex="0" aria-label="View the first-pass diagram full size">
+        <div class="lab"><span>Fig. 02a</span><span class="n">First pass · no skill</span></div>
+        <picture class="plate">
+          <source srcset="assets/before.webp" type="image/webp">
+          <img src="assets/before.png" alt="A first-pass lifecycle diagram from Claude with no skill: six identical white cards in a row with blue number badges, and a dark bar underneath reading AI plus Governance plus Humans." width="1600" height="389" loading="lazy">
+        </picture>
+        <span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span>
+      </div>
+      <div class="arrow" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>REDRAWN</span>
+      </div>
+      <div class="fig fix rise" data-full="assets/after-dark.png" data-full-light="assets/after-light.png" role="button" tabindex="0" aria-label="View the redrawn diagram full size">
+        <div class="lab"><span>Fig. 02b</span><span class="n">Redrawn with the skill</span></div>
+        <picture class="plate reg-b only-dark">
+          <source srcset="assets/after-dark.webp" type="image/webp">
+          <img src="assets/after-dark.png" alt="The same lifecycle redrawn with the skill: six stages from Idea to Run and Change, each with an Intent, Guardrail and Outcome row, Triage as the one highlighted stage, and an operating model strip underneath." width="1600" height="915" loading="lazy">
+        </picture>
+        <picture class="plate reg-b only-light">
+          <source srcset="assets/after-light.webp" type="image/webp">
+          <img src="assets/after-light.png" alt="The same lifecycle redrawn with the skill: six stages from Idea to Run and Change, each with an Intent, Guardrail and Outcome row, Triage as the one highlighted stage, and an operating model strip underneath." width="1600" height="915" loading="lazy">
+        </picture>
+        <span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span>
+      </div>
+    </div>
+    <ul class="deltas rise">
+      <li><b>One accent, not six.</b> Color points at the single node that matters, nothing else.</li>
+      <li><b>Real hierarchy.</b> Type weight and grouping carry the meaning, not a rainbow of fills.</li>
+      <li><b>Structure you can read.</b> Every stage answers the same three questions: intent, guardrail, outcome. Read across a row and you see the whole system.</li>
+    </ul>
+    <blockquote class="quote rise">
+      <p>“The model already understood the content. What it was missing was taste, so I wrote the taste down.”</p>
+      <cite>Cathryn Lavery · a generic tool asks “where should this box go?” This one asks “does this box deserve to exist?”</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============ WHAT IT IS (legend) ============ -->
+<section id="what">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="rise">What you get</h2>
+      <p class="note rise">It runs inside the agent you already use. Nothing new to open, nothing to export.</p>
+    </div>
+    <div class="legend">
+      <div class="spec rise">
+        <div><div class="row"><svg class="g" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="4" width="10" height="7"/><rect x="19" y="4" width="10" height="7"/><rect x="3" y="21" width="10" height="7"/><rect x="19" y="21" width="10" height="7"/></svg><h3>45 visual types</h3></div>
+        <p>Architecture, Sankey, heatmap, exploded axonometric, database schema and more. Each is a real type with its own rules, not one box style restyled 45 ways.</p></div>
+      </div>
+      <div class="spec rise">
+        <div><div class="row"><svg class="g" viewBox="0 0 32 32" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16 16l11 11"/><path d="M8 11h6M11 8v6"/></svg><h3>Brand-matched in ~60s</h3></div>
+        <p>Point it at your site. It reads your colors and fonts and applies them to every diagram it draws.</p></div>
+      </div>
+      <div class="spec rise">
+        <div><div class="row"><svg class="g" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="24"/><path d="M9 10h14M9 15h14M9 20h9"/></svg><h3>Self-contained HTML + SVG</h3></div>
+        <p>One file. Opens double-clicked, offline. No build step, no dashboard, nothing to host.</p></div>
+      </div>
+      <div class="spec rise">
+        <div><div class="row"><svg class="g" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8h9l3 3h8v13H6z"/><path d="M12 18l4 4 5-6"/></svg><h3>Imports draw.io, Mermaid &amp; Excalidraw</h3></div>
+        <p>Point it at a source and it <em>redraws</em> (not converts) at the size, detail and audience your destination needs.</p></div>
+      </div>
+      <div class="spec rise">
+        <div><div class="row"><svg class="g" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16h6l3-8 6 16 3-8h6"/></svg><h3>Optional accessible motion</h3></div>
+        <p>Diagrams can animate when it helps the explanation. Static is the default.</p></div>
+      </div>
+      <div class="spec rise">
+        <div><div class="row"><svg class="g" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M16 9v7l5 3"/></svg><h3>Accessible by default</h3></div>
+        <p>Screen readers announce each diagram’s title and description, not a blank rectangle.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AXONOMETRIC ============ -->
+<section id="axonometric">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="rise">New: two axonometric types</h2>
+      <p class="note rise">One 2:1 projection, two jobs. Static by default, with animated examples.</p>
+    </div>
+    <div class="axo">
+      <div class="axo-item rise">
+        <button class="pl rise" type="button" data-full="assets/gallery/exploded.png" aria-label="View the Exploded axonometric diagram full size"><span class="top"><span class="t">Exploded axonometric</span><span>Fig. 04a</span></span><span class="pl-img"><picture><source srcset="assets/gallery/exploded.webp" type="image/webp"><img src="assets/gallery/exploded.png" alt="Exploded view of a three-layer app stack: data at the base, logic in the middle, interface on top, with logic as the focal layer." width="2400" height="1336" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span></button>
+        <h3>Exploded axonometric</h3>
+        <p>Parts of one object pulled apart along one axis: a teardown, an unboxing, assembly order. Every part sits at an equal gap, and every coordinate comes from one projection function.</p>
+        <ul class="axo-links">
+          <li><a href="examples/exploded.html">App stack</a></li>
+          <li><a href="examples/exploded-phone.html">Phone teardown</a></li>
+          <li><a href="examples/exploded-unboxing.html">Unboxing</a></li>
+          <li class="live"><a href="examples/exploded-phone-animated.html">Phone, animated</a></li>
+          <li class="live"><a href="examples/exploded-unboxing-animated.html">Unboxing, animated</a></li>
+        </ul>
+      </div>
+      <div class="axo-item rise">
+        <button class="pl rise" type="button" data-full="assets/gallery/axonometric-plan.png" aria-label="View the Axonometric plan diagram full size"><span class="top"><span class="t">Axonometric plan</span><span>Fig. 04b</span></span><span class="pl-img"><picture><source srcset="assets/gallery/axonometric-plan.webp" type="image/webp"><img src="assets/gallery/axonometric-plan.png" alt="Axonometric floor plan of an office level with an open office, meeting room, kitchen, lobby, and phone booth, with the meeting room as the focal room." width="2400" height="1078" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span></button>
+        <h3>Axonometric plan</h3>
+        <p>One floor or site seen from above at an angle: rooms with furniture, buildings by phase. Walls are cut at desk height so every room reads from a single view.</p>
+        <ul class="axo-links">
+          <li><a href="examples/axonometric-plan.html">Office floor</a></li>
+          <li><a href="examples/axonometric-plan-campus.html">Campus</a></li>
+          <li class="live"><a href="examples/axonometric-plan-campus-animated.html">Campus by phase, animated</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="rise">Forty-four diagrams, one system</h2>
+      <a class="note rise" href="https://cathrynlavery.github.io/diagram-design/" style="color:var(--accent)">Browse the live gallery →</a>
+    </div>
+    <div class="plates">
+      <button class="pl rise" type="button" data-full="assets/gallery/architecture.png" aria-label="View the Architecture diagram full size"><span class="top"><span class="t">Architecture</span><span>01 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/architecture.webp" type="image/webp"><img src="assets/gallery/architecture.png" alt="Architecture diagram showing reader requests moving through Cloudflare to an Astro origin, MDX bundle, and content CMS." width="2400" height="1154" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Components + connections in one system snapshot</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/architecture-delta.png" aria-label="View the Architecture delta diagram full size"><span class="top"><span class="t">Architecture delta</span><span>02 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/architecture-delta.webp" type="image/webp"><img src="assets/gallery/architecture-delta.png" alt="Architecture delta for order fulfilment: a durable order queue replaces the legacy dispatcher, Orders API moves from v1 to v2, and seven component and relationship changes are listed between the before and after snapshots." width="2400" height="1362" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Structural change between synchronized Before / After topologies, with a Changes ledger</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/it-state.png" aria-label="View the IT current-state diagram full size"><span class="top"><span class="t">IT current-state</span><span>03 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/it-state.webp" type="image/webp"><img src="assets/gallery/it-state.png" alt="Three zones show collection, processing, and dissemination through manual file handoffs." width="2400" height="1252" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Legacy IT landscape by phase or department; shows the before state</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/flowchart.png" aria-label="View the Flowchart diagram full size"><span class="top"><span class="t">Flowchart</span><span>04 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/flowchart.webp" type="image/webp"><img src="assets/gallery/flowchart.png" alt="Flowchart showing when a new workflow should stay manual, become a project note, or be written as a reusable skill." width="2400" height="1442" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Decision logic with branches</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/sequence.png" aria-label="View the Sequence diagram full size"><span class="top"><span class="t">Sequence</span><span>05 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/sequence.webp" type="image/webp"><img src="assets/gallery/sequence.png" alt="Sequence diagram showing a cold-cache article request moving from reader and browser through Cloudflare to an Astro origin and analytics beacon." width="2400" height="1402" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Time-ordered messages between actors</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/state.png" aria-label="View the State machine diagram full size"><span class="top"><span class="t">State machine</span><span>06 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/state.webp" type="image/webp"><img src="assets/gallery/state.png" alt="State machine showing an article moving from Draft through In Review and Published to Archived, including rejection and revision." width="2400" height="1106" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">States + transitions + guards</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/er.png" aria-label="View the ER / data model diagram full size"><span class="top"><span class="t">ER / data model</span><span>07 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/er.webp" type="image/webp"><img src="assets/gallery/er.png" alt="Entity-relationship diagram showing authors writing articles and articles connecting to tags and categories." width="2400" height="1154" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Entities + fields + relationships</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/timeline.png" aria-label="View the Timeline diagram full size"><span class="top"><span class="t">Timeline</span><span>08 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/timeline.webp" type="image/webp"><img src="assets/gallery/timeline.png" alt="Timeline showing product milestones from the first post in February 2025 through three design versions and the schematic skill in April 2026." width="2400" height="1010" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Events positioned in time</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/swimlane.png" aria-label="View the Swimlane diagram full size"><span class="top"><span class="t">Swimlane</span><span>09 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/swimlane.webp" type="image/webp"><img src="assets/gallery/swimlane.png" alt="Swimlane diagram showing an article moving from MDX draft through review, editing, approval, build, and Cloudflare Pages deployment." width="2400" height="1154" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Cross-functional process with handoffs</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/quadrant.png" aria-label="View the Quadrant diagram full size"><span class="top"><span class="t">Quadrant</span><span>10 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/quadrant.webp" type="image/webp"><img src="assets/gallery/quadrant.png" alt="Impact-effort matrix showing eight content projects across do first, major projects, quick wins, and avoid quadrants." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Two-axis positioning / prioritization</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/radar.png" aria-label="View the Radar / spider diagram full size"><span class="top"><span class="t">Radar / spider</span><span>11 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/radar.webp" type="image/webp"><img src="assets/gallery/radar.png" alt="Radar chart comparing MinIO, Amazon S3, Ceph, and Google Cloud Storage across five storage capabilities." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Multiple entities scored across 3 to 5 quantitative criteria</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/polar.png" aria-label="View the Polar chart diagram full size"><span class="top"><span class="t">Polar chart</span><span>12 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/polar.webp" type="image/webp"><img src="assets/gallery/polar.png" alt="Polar chart of request demand across eight UTC windows on a 0 to 100 percent scale, with 12:00 to 15:00 UTC as the peak." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">One quantitative series across cyclic categories; angle=category, radius=magnitude</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/loop.png" aria-label="View the Loop / flywheel diagram full size"><span class="top"><span class="t">Loop / flywheel</span><span>13 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/loop.webp" type="image/webp"><img src="assets/gallery/loop.png" alt="Six stations flow clockwise from Capture through Learn and back to Capture. Each station writes shared state into one central memory hub, with Decide highlighted as the human approval gate." width="2400" height="1570" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Reinforcing cycle; the last step feeds the first and a hub accumulates state</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/nested.png" aria-label="View the Nested diagram full size"><span class="top"><span class="t">Nested</span><span>14 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/nested.webp" type="image/webp"><img src="assets/gallery/nested.png" alt="Nested diagram showing how project guidance inherits broader scopes from the global, vault, business, and marketing levels." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Hierarchy through containment / scope</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/tree.png" aria-label="View the Tree diagram full size"><span class="top"><span class="t">Tree</span><span>15 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/tree.webp" type="image/webp"><img src="assets/gallery/tree.png" alt="Tree diagram showing a Skills root branching into Design, Engineering, and Research categories and their leaf skills." width="2400" height="1154" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Parent → children relationships</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/org-chart.png" aria-label="View the Org chart diagram full size"><span class="top"><span class="t">Org chart</span><span>16 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/org-chart.webp" type="image/webp"><img src="assets/gallery/org-chart.png" alt="Org chart showing a command center routing work to specialist agents and escalation owners." width="2360" height="1408" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Human/agent/team ownership, reporting, routing, escalation</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/layers.png" aria-label="View the Layer stack diagram full size"><span class="top"><span class="t">Layer stack</span><span>17 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/layers.webp" type="image/webp"><img src="assets/gallery/layers.png" alt="Layer stack showing model weights, SDK, prompts, agent harness, and UI surface, with the agent harness highlighted as the focal layer." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Stacked abstraction levels</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/exploded.png" aria-label="View the Exploded axonometric diagram full size"><span class="top"><span class="t">Exploded axonometric</span><span>18 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/exploded.webp" type="image/webp"><img src="assets/gallery/exploded.png" alt="Exploded view of a three-layer app stack: data at the base, logic in the middle, interface on top, with logic as the focal layer." width="2400" height="1336" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Parts of one object pulled apart along one axis: a teardown, an unboxing, assembly order</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/axonometric-plan.png" aria-label="View the Axonometric plan diagram full size"><span class="top"><span class="t">Axonometric plan</span><span>19 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/axonometric-plan.webp" type="image/webp"><img src="assets/gallery/axonometric-plan.png" alt="Axonometric floor plan of an office level with an open office, meeting room, kitchen, lobby, and phone booth, with the meeting room as the focal room." width="2400" height="1078" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">One floor or site seen from above at an angle: rooms with furniture, buildings by phase</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/venn.png" aria-label="View the Venn diagram full size"><span class="top"><span class="t">Venn</span><span>20 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/venn.webp" type="image/webp"><img src="assets/gallery/venn.png" alt="Venn diagram showing desirable, feasible, and viable product qualities intersecting at shippable." width="2400" height="1154" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Overlap between sets</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/pyramid.png" aria-label="View the Pyramid / funnel diagram full size"><span class="top"><span class="t">Pyramid / funnel</span><span>21 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/pyramid.webp" type="image/webp"><img src="assets/gallery/pyramid.png" alt="Content pyramid showing short posts, essays, long-form guides, and a flagship book ordered by shipping cadence and leverage." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Ranked hierarchy or conversion drop-off</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/bar.png" aria-label="View the Bar chart diagram full size"><span class="top"><span class="t">Bar chart</span><span>22 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/bar.webp" type="image/webp"><img src="assets/gallery/bar.png" alt="Bar chart showing story points delivered across sprints S1 through S8, with Sprint 5 as the record high." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Quantitative comparison across categories</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/waterfall.png" aria-label="View the Waterfall diagram full size"><span class="top"><span class="t">Waterfall</span><span>23 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/waterfall.webp" type="image/webp"><img src="assets/gallery/waterfall.png" alt="Waterfall chart bridging a 240 thousand dollar monthly cloud budget to a 236 thousand dollar plan through headcount growth, reserved-instance savings, new ML workloads, and storage tiering, the largest saving." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">A start total bridged to an end total by signed contributions (budget bridge, headcount deltas)</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/treemap.png" aria-label="View the Treemap diagram full size"><span class="top"><span class="t">Treemap</span><span>24 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/treemap.webp" type="image/webp"><img src="assets/gallery/treemap.png" alt="Treemap of world population by continent in mid-2023, where cell area is population; Asia holds about 59 percent of the world total and Oceania, at under one percent, is too small to label." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Part-of-whole where the relative sizes are the story</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/heatmap.png" aria-label="View the Heatmap diagram full size"><span class="top"><span class="t">Heatmap</span><span>25 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/heatmap.webp" type="image/webp"><img src="assets/gallery/heatmap.png" alt="Heatmap of CI failure rate by service and sprint. The payments service spikes to 47 percent in sprint 4 after a deploy regression and recovers to 4 percent by sprint 6." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Cross-tabulated data; fill encodes value per cell</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/line.png" aria-label="View the Line chart diagram full size"><span class="top"><span class="t">Line chart</span><span>26 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/line.webp" type="image/webp"><img src="assets/gallery/line.png" alt="Line chart showing weekly signups from organic, direct, and referral channels across weeks W1 through W8." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Continuous trends over time, change between exactly two states (slopegraph), one distribution per series (ridgeline), or rank movement across several snapshots (bump)</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/gantt.png" aria-label="View the Gantt diagram full size"><span class="top"><span class="t">Gantt</span><span>27 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/gantt.webp" type="image/webp"><img src="assets/gallery/gantt.png" alt="Gantt chart showing a twelve-week product launch from market research and interviews through design review, development, beta testing, and launch." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Tasks and phases on a timeline</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/scatter.png" aria-label="View the Scatter plot diagram full size"><span class="top"><span class="t">Scatter plot</span><span>28 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/scatter.webp" type="image/webp"><img src="assets/gallery/scatter.png" alt="Scatter plot showing twelve engineering teams by deploy frequency and lead time, with Platform in the best-performing quadrant." width="2400" height="1202" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Correlation or distribution of two variables; bubble (three variables) and beeswarm (one variable, dot per item) variants</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/high-level.png" aria-label="View the High-Level diagram full size"><span class="top"><span class="t">High-Level</span><span>29 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/high-level.webp" type="image/webp"><img src="assets/gallery/high-level.png" alt="Architecture diagram showing data sources moving through Apache NiFi and MinIO into Trino, data modeling, and Superset dashboards, with Airflow orchestration." width="2400" height="1298" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">End-to-end data stack on a container cluster</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/process.png" aria-label="View the Process diagram full size"><span class="top"><span class="t">Process</span><span>30 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/process.webp" type="image/webp"><img src="assets/gallery/process.png" alt="Process diagram showing an order moving through customer, support, warehouse, and finance ownership from placement to close." width="2240" height="920" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Multi-actor sequential process with data handoffs</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/medallion.png" aria-label="View the Medallion diagram full size"><span class="top"><span class="t">Medallion</span><span>31 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/medallion.webp" type="image/webp"><img src="assets/gallery/medallion.png" alt="Clickstream events and order records move from raw storage through anonymized, staging, and aggregated tiers before lifecycle archiving." width="2400" height="1266" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Multi-tier data storage with quality levels and access policies</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/data-flow.png" aria-label="View the Data flow diagram full size"><span class="top"><span class="t">Data flow</span><span>32 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/data-flow.webp" type="image/webp"><img src="assets/gallery/data-flow.png" alt="A Data Engineer ingests and stores commerce data, a Data Scientist transforms and analyzes it, and an Analyst publishes a dashboard." width="2400" height="1176" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Role-scoped data flow: who does what at each pipeline step</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/dp-integration.png" aria-label="View the DP integration diagram full size"><span class="top"><span class="t">DP integration</span><span>33 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/dp-integration.webp" type="image/webp"><img src="assets/gallery/dp-integration.png" alt="Integration topology showing CRM, POS exports, and an event stream landing in object storage for query, notebooks, dashboards, and a partner API." width="2400" height="1330" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Integration topology of a data platform: sources → core → consumers</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/dp-security-matrix.png" aria-label="View the DP security matrix diagram full size"><span class="top"><span class="t">DP security matrix</span><span>34 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/dp-security-matrix.webp" type="image/webp"><img src="assets/gallery/dp-security-matrix.png" alt="A five by five permission matrix for platform roles and components." width="2400" height="888" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Per-role / per-component access permissions matrix</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/sankey.png" aria-label="View the Sankey diagram full size"><span class="top"><span class="t">Sankey</span><span>35 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/sankey.webp" type="image/webp"><img src="assets/gallery/sankey.png" alt="Sankey diagram showing 12,000 monthly CI minutes splitting into unit test, E2E, build, and lint stages, then merging into passed, failed, and flaked outcomes, with the flaky-rerun path highlighted as the one accent flow." width="2400" height="1346" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">A quantity splitting and merging across stages, band width = amount</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/fishbone.png" aria-label="View the Fishbone diagram full size"><span class="top"><span class="t">Fishbone</span><span>36 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/fishbone.webp" type="image/webp"><img src="assets/gallery/fishbone.png" alt="Fishbone diagram tracing a checkout latency incident to five candidate cause categories, with a missing database index under Data confirmed as the root cause." width="2640" height="1072" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Causes of one observed effect, grouped by category (root-cause analysis)</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/wardley.png" aria-label="View the Wardley map diagram full size"><span class="top"><span class="t">Wardley map</span><span>37 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/wardley.webp" type="image/webp"><img src="assets/gallery/wardley.png" alt="Wardley map plotting an AI assistant product's value chain from the user-facing need down to raw infrastructure against genesis-to-commodity evolution, with agent orchestration commoditising toward the product band." width="2400" height="1106" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Value chain against evolution: what to build, buy, and what is moving</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/kanban.png" aria-label="View the Kanban diagram full size"><span class="top"><span class="t">Kanban</span><span>38 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/kanban.webp" type="image/webp"><img src="assets/gallery/kanban.png" alt="Kanban board showing a platform team's work-in-progress across backlog, in-progress, review, and done columns, with the in-progress column over its WIP limit and one blocked card awaiting a vendor maintenance window." width="2400" height="946" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Work-in-progress by state, with WIP limits and blocked items</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/journey.png" aria-label="View the User journey diagram full size"><span class="top"><span class="t">User journey</span><span>39 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/journey.webp" type="image/webp"><img src="assets/gallery/journey.png" alt="User journey map of a new trial user across five stages, showing actions, touchpoints, and a sentiment curve that dips at the usage-limit stage before recovering at upgrade." width="2560" height="1110" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">What a person does across stages of an experience, and how it feels</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/deployment.png" aria-label="View the Deployment diagram full size"><span class="top"><span class="t">Deployment</span><span>40 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/deployment.webp" type="image/webp"><img src="assets/gallery/deployment.png" alt="Deployment diagram placing the checkout service across an edge CDN zone, a production Kubernetes zone running ingress and API pods, and a data zone with a primary Postgres instance replicating to a standby." width="2400" height="962" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Where software runs: zones, hosts, artifacts, replicas, ports</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/dependency.png" aria-label="View the Dependency graph diagram full size"><span class="top"><span class="t">Dependency graph</span><span>41 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/dependency.webp" type="image/webp"><img src="assets/gallery/dependency.png" alt="Ranked dependency graph of a TypeScript monorepo showing shared-types as the highest fan-in package with four dependents, and one back-edge cycle from utils into shared-types." width="2400" height="1442" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">What depends on what, with fan-in and cycles a tree cannot express</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/uml-class.png" aria-label="View the UML class diagram full size"><span class="top"><span class="t">UML class</span><span>42 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/uml-class.webp" type="image/webp"><img src="assets/gallery/uml-class.png" alt="Class diagram showing Card and BankTransfer realizing a PaymentMethod interface, PaymentService depending on PaymentMethod, and Order composed of OrderLine while associated with Customer." width="2480" height="1682" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Classes with operations, inheritance, composition (other UML routes elsewhere)</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/story-map.png" aria-label="View the Story map diagram full size"><span class="top"><span class="t">Story map</span><span>43 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/story-map.webp" type="image/webp"><img src="assets/gallery/story-map.png" alt="User story map for a reporting tool's first release: four narrative activities from finding data to trusting it, walking-skeleton steps beneath each, and three release slices sliced by an MVP release-cut line, with the row-level-permissions story flagged as the riskiest bet in Release 2." width="2400" height="1258" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Narrative backbone sliced into releases, with the cut line</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/db-schema.png" aria-label="View the Database schema diagram full size"><span class="top"><span class="t">Database schema</span><span>44 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/db-schema.webp" type="image/webp"><img src="assets/gallery/db-schema.png" alt="Physical database schema diagram showing five commerce tables with column-level foreign keys, SQL types, and constraint chips, including a cascading delete from orders into order_items and a billing schema group." width="2480" height="1288" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">Physical tables: SQL types, constraints, indexes, column-level FKs</span></button>
+      <button class="pl rise" type="button" data-full="assets/gallery/service-blueprint.png" aria-label="View the Service blueprint diagram full size"><span class="top"><span class="t">Service blueprint</span><span>45 / 45</span></span><span class="pl-img"><picture><source srcset="assets/gallery/service-blueprint.webp" type="image/webp"><img src="assets/gallery/service-blueprint.png" alt="Service blueprint of a trial-to-paid path across five stages, with customer and frontstage actions above a line of visibility and a focal backstage dunning-job timeout under Hit the limit." width="2560" height="1442" loading="lazy"></picture><span class="zoom" aria-hidden="true"><em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Enlarge</em></span></span><span class="d">What the customer does vs what the service hides, across stages</span></button>
+    </div>
+    <button class="m-more" type="button" data-more=".plates" aria-expanded="false">Show all 45 types</button>
+  </div>
+</section>
+
+<!-- ============ INSTALL ============ -->
+<section id="install">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="rise">Install</h2>
+      <p class="note rise">Start with the first card. Click any card to copy.</p>
+    </div>
+    <div class="sheets">
+      <div class="sheet lead rise" data-copy="npx skills add cathrynlavery/diagram-design">
+        <div class="hd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 10l3 2-3 2M13 14h4"/></svg>Any agent · Cursor and more<button class="cp" type="button" aria-label="Copy the npx skills install command">Copy</button></div>
+        <pre role="button" tabindex="0" aria-label="Copy the npx skills install command"><code><span class="c"># one command, every skills host</span>
+<span class="p">npx</span> skills add cathrynlavery/diagram-design</code></pre>
+        <div class="ft">For Cursor, Cline, Gemini CLI, Windsurf and other skills hosts. Update with <b>npx skills update diagram-design</b>.</div>
+      </div>
+      <div class="sheet rise" data-copy="/plugin marketplace add cathrynlavery/diagram-design&#10;/plugin install diagram-design@diagram-design">
+        <div class="hd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 10l3 2-3 2M13 14h4"/></svg>Claude Code<button class="cp" type="button" aria-label="Copy Claude Code install commands">Copy</button></div>
+        <pre role="button" tabindex="0" aria-label="Copy Claude Code install commands"><code><span class="c"># add + install</span>
+<span class="p">/plugin</span> marketplace add cathrynlavery/diagram-design
+<span class="p">/plugin</span> install diagram-design@diagram-design</code></pre>
+        <div class="ft">Then enable auto-update once in <b>/plugin → Marketplaces</b>.</div>
+      </div>
+      <div class="sheet rise" data-copy="codex plugin marketplace add cathrynlavery/diagram-design&#10;codex plugin add diagram-design@diagram-design">
+        <div class="hd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 10l3 2-3 2M13 14h4"/></svg>Codex<button class="cp" type="button" aria-label="Copy Codex install commands">Copy</button></div>
+        <pre role="button" tabindex="0" aria-label="Copy Codex install commands"><code><span class="c"># add + install</span>
+<span class="p">codex</span> plugin marketplace add cathrynlavery/diagram-design
+<span class="p">codex</span> plugin add diagram-design@diagram-design</code></pre>
+        <div class="ft">Codex refreshes Git marketplaces at startup.</div>
+      </div>
+      <div class="sheet rise" data-copy="pi install https://github.com/cathrynlavery/diagram-design">
+        <div class="hd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 10l3 2-3 2M13 14h4"/></svg>Pi<button class="cp" type="button" aria-label="Copy Pi install command">Copy</button></div>
+        <pre role="button" tabindex="0" aria-label="Copy Pi install command"><code><span class="c"># install from GitHub</span>
+<span class="p">pi</span> install https://github.com/cathrynlavery/diagram-design</code></pre>
+        <div class="ft">Run <b>/reload</b> in an open Pi session.</div>
+      </div>
+      <div class="sheet rise" data-copy="copilot plugin marketplace add cathrynlavery/diagram-design&#10;copilot plugin install diagram-design@diagram-design">
+        <div class="hd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 10l3 2-3 2M13 14h4"/></svg>GitHub Copilot<button class="cp" type="button" aria-label="Copy GitHub Copilot install commands">Copy</button></div>
+        <pre role="button" tabindex="0" aria-label="Copy GitHub Copilot install commands"><code><span class="c"># add + install</span>
+<span class="p">copilot</span> plugin marketplace add cathrynlavery/diagram-design
+<span class="p">copilot</span> plugin install diagram-design@diagram-design</code></pre>
+        <div class="ft">Confirm with <b>copilot skill list</b>, then ask for a diagram.</div>
+      </div>
+      <div class="sheet rise" data-copy="droid plugin marketplace add https://github.com/cathrynlavery/diagram-design&#10;droid plugin install diagram-design@diagram-design --scope user">
+        <div class="hd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 10l3 2-3 2M13 14h4"/></svg>Factory Droid<button class="cp" type="button" aria-label="Copy Factory Droid install commands">Copy</button></div>
+        <pre role="button" tabindex="0" aria-label="Copy Factory Droid install commands"><code><span class="c"># add + install</span>
+<span class="p">droid</span> plugin marketplace add https://github.com/cathrynlavery/diagram-design
+<span class="p">droid</span> plugin install diagram-design@diagram-design --scope user</code></pre>
+        <div class="ft">Droid tracks updates by commit. Start a new session after updating.</div>
+      </div>
+      <div class="sheet rise" data-copy="git clone https://github.com/cathrynlavery/diagram-design.git&#10;qoder plugins install ./diagram-design">
+        <div class="hd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 10l3 2-3 2M13 14h4"/></svg>Qoder<button class="cp" type="button" aria-label="Copy Qoder install commands">Copy</button></div>
+        <pre role="button" tabindex="0" aria-label="Copy Qoder install commands"><code><span class="c"># clone + install</span>
+<span class="p">git</span> clone https://github.com/cathrynlavery/diagram-design.git
+<span class="p">qoder</span> plugins install ./diagram-design</code></pre>
+        <div class="ft">Start a new task after installing. Qoder IDE takes a ZIP upload, see the README.</div>
+      </div>
+    </div>
+    <button class="m-more" type="button" data-more=".sheets" aria-expanded="false">Codex, Pi, Copilot, Droid, Qoder</button>
+    <p class="install-note rise">Kiro and OpenCode take the <b>skills/diagram-design</b> folder directly, see the README. Editable install? <b>git clone</b> the repo and symlink <b>skills/diagram-design</b>. Saved profiles in <b>~/.diagram-design/profiles/</b> survive updates.</p>
+  </div>
+</section>
+
+<!-- ============ USE ============ -->
+<section id="use">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="rise">Then just ask</h2>
+      <p class="note rise">Describe what you want in a sentence. No syntax, no config.</p>
+    </div>
+    <div class="use-grid">
+      <div class="rise">
+        <ul class="asks">
+          <li><span class="q">&gt;_</span><span class="t">“Make me an <b>architecture diagram</b> of my app: frontend, backend, database, Redis cache.”</span></li>
+          <li><span class="q">&gt;_</span><span class="t">“I need a <b>quadrant</b> of Q2 projects by impact vs effort.”</span></li>
+          <li><span class="q">&gt;_</span><span class="t">“<b>onboard</b> diagram-design to <em>https://yoursite.com</em>”</span></li>
+          <li><span class="q">&gt;_</span><span class="t">“<b>redraw</b> this <em>.drawio</em> file for my deck.”</span></li>
+        </ul>
+        <div class="tmpl">
+          <div class="dim left" style="margin-bottom:12px" aria-hidden="true"><span>or start from a template</span></div>
+          <pre><code><span class="c"># copy a scaffold and edit</span>
+cp skills/diagram-design/assets/template.html my-diagram.html</code></pre>
+        </div>
+      </div>
+      <figure class="dogfood rise">
+        <figcaption>Fig. 03 · one turn<span>no syntax · one file</span></figcaption>
+        <div class="term plate reg-b">
+          <div class="term-bar">agent session<span class="dot" aria-hidden="true"></span></div>
+          <pre class="term-body"><code><span class="p">&gt;</span> make me an architecture diagram of my app
+<span class="c">  reads your brand · picks type: architecture</span>
+<span class="c">  states the plan, then draws</span>
+<span class="ok">wrote</span> architecture.html<span class="c">  one file, opens offline</span></code></pre>
+        </div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<div class="modal" id="imodal" role="dialog" aria-modal="true" aria-label="Diagram, full size" hidden>
+  <button class="modal-close" id="iclose" type="button" aria-label="Close image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <div class="modal-frame plate reg-b">
+    <div class="imodal-cap" id="imodal-cap"><span class="t"></span><span>Esc or click outside to close</span></div>
+    <img id="imodal-img" src="" alt="">
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="by">Made by <a href="https://littlemight.com?utm_source=diagramdesign.dev&utm_medium=site&utm_campaign=footer">Cathryn Lavery</a>.</p>
+        <p class="m">Editorial diagrams, written down as a skill.</p>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <ul>
+          <li><a href="https://github.com/cathrynlavery/diagram-design">GitHub repository</a></li>
+          <li><a href="https://cathrynlavery.github.io/diagram-design/">Live gallery</a></li>
+          <li><a href="https://github.com/cathrynlavery/diagram-design/blob/main/README.md">Documentation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="https://x.com/cathrynlavery">X / @cathrynlavery</a></li>
+          <li><a href="https://littlemight.com?utm_source=diagramdesign.dev&utm_medium=site&utm_campaign=footer">littlemight.com</a></li>
+          <li><a href="https://nontechnical.dev">nontechnical.dev</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="stamp-block">
+      <span>Diagram Design · diagramdesign.dev</span>
+      <span>MIT © 2025 Cathryn Lavery</span>
+      <span>Sheet 1 of 1</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- one authored moment: reveal on enter ---- */
+  if(!reduce && 'IntersectionObserver' in window){
+    document.body.classList.add('anim');
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:0.14, rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.hero .rise, .draw').forEach(function(el){ io.observe(el); });
+  }
+
+  /* ---- dark / light toggle ---- */
+  var modeBtn=document.getElementById('mode');
+  function syncMode(){ if(modeBtn) modeBtn.setAttribute('aria-pressed', document.documentElement.getAttribute('data-mode')==='light' ? 'true':'false'); }
+  if(modeBtn){ syncMode(); modeBtn.addEventListener('click', function(){ var m=document.documentElement.getAttribute('data-mode')==='light'?'dark':'light'; document.documentElement.setAttribute('data-mode',m); try{localStorage.setItem('dd-mode',m);}catch(e){} syncMode(); }); }
+
+  /* ---- mobile: expand gallery / other hosts ---- */
+  document.querySelectorAll('.m-more').forEach(function(b){ b.addEventListener('click', function(){ var t=b.parentNode.querySelector(b.getAttribute('data-more')); if(t){ t.classList.add('open'); } b.setAttribute('aria-expanded','true'); }); });
+
+  /* ---- demo video: one file per mode, no autoplay for reduced motion ---- */
+  var demo=document.getElementById('demo');
+  function setDemo(){ if(!demo) return; var m=document.documentElement.getAttribute('data-mode')==='light'?'light':'dark';
+    var src='assets/demo-'+m+'.mp4'; if(demo.getAttribute('src')===src) return;
+    demo.setAttribute('poster','assets/demo-'+m+'-poster.jpg'); demo.setAttribute('src',src);
+    if(reduce){ demo.controls=true; } else { var pr=demo.play(); if(pr&&pr.catch) pr.catch(function(){ demo.controls=true; }); } }
+  setDemo();
+  if(modeBtn) modeBtn.addEventListener('click', setDemo);
+
+  /* ---- modal focus management (shared) ---- */
+  var lastFocus = null;
+  function focusables(m){
+    return Array.prototype.slice.call(m.querySelectorAll('button,[href],video,[tabindex]:not([tabindex="-1"])'))
+      .filter(function(el){ return el.tagName==='VIDEO' || el.offsetParent!==null; });
+  }
+  function trap(m,e){
+    if(e.key!=='Tab') return;
+    var f=focusables(m); if(!f.length) return;
+    var first=f[0], last=f[f.length-1];
+    if(e.shiftKey && document.activeElement===first){ e.preventDefault(); last.focus(); }
+    else if(!e.shiftKey && document.activeElement===last){ e.preventDefault(); first.focus(); }
+  }
+  function showModal(m, focusEl){ lastFocus=document.activeElement; m.hidden=false; document.body.style.overflow='hidden'; if(focusEl) focusEl.focus(); }
+  function hideModal(m){ m.hidden=true; document.body.style.overflow=''; if(lastFocus && lastFocus.focus){ lastFocus.focus(); } lastFocus=null; }
+
+  /* ---- video: click the poster to open the full demo ---- */
+  var vopen=document.querySelector('.film-open'), vmodal=document.getElementById('vmodal'),
+      vvideo=document.getElementById('vmodal-video'), vclose=document.getElementById('vclose');
+  function openVideo(){ if(!vmodal) return; showModal(vmodal, vclose); try{ vvideo.currentTime=0; var pr=vvideo.play(); if(pr&&pr.catch) pr.catch(function(){}); }catch(e){} }
+  function closeVideo(){ if(!vmodal) return; try{ vvideo.pause(); }catch(e){} hideModal(vmodal); }
+  if(vopen) vopen.addEventListener('click', openVideo);
+  if(vclose) vclose.addEventListener('click', closeVideo);
+  if(vmodal){ vmodal.addEventListener('click', function(e){ if(e.target===vmodal) closeVideo(); }); vmodal.addEventListener('keydown', function(e){ trap(vmodal,e); }); }
+
+  /* ---- image lightbox: any [data-full] opens full size (gallery plates + before/after) ---- */
+  var imodal=document.getElementById('imodal'), iimg=document.getElementById('imodal-img'),
+      icap=document.querySelector('#imodal-cap .t'), iclose=document.getElementById('iclose');
+  function openImg(src,label){ if(!imodal||!src) return; iimg.src=src; iimg.alt=(label||'Diagram')+', full size';
+    if(icap) icap.textContent=label||''; imodal.setAttribute('aria-label',(label||'Diagram')+', full size'); showModal(imodal, iclose); }
+  function closeImg(){ if(!imodal) return; hideModal(imodal); iimg.removeAttribute('src'); }
+  document.querySelectorAll('[data-full]').forEach(function(el){
+    el.addEventListener('click', function(){ var t=el.querySelector('.t')||el.querySelector('.n'); var light=document.documentElement.getAttribute('data-mode')==='light'&&el.getAttribute('data-full-light'); openImg(light||el.getAttribute('data-full'), t?t.textContent:''); });
+    if(el.tagName!=='BUTTON'){ el.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }); }
+  });
+  if(iclose) iclose.addEventListener('click', closeImg);
+  if(imodal){ imodal.addEventListener('click', function(e){ if(e.target===imodal) closeImg(); }); imodal.addEventListener('keydown', function(e){ trap(imodal,e); }); }
+
+  /* ---- Escape closes whichever modal is open ---- */
+  document.addEventListener('keydown', function(e){
+    if(e.key!=='Escape') return;
+    if(vmodal && !vmodal.hidden) closeVideo();
+    else if(imodal && !imodal.hidden) closeImg();
+  });
+
+  /* ---- live star count, graceful fallback to the honest "17k+" baseline ---- */
+  function fmt(n){ return n>=1000 ? (n/1000).toFixed(n>=10000?0:1).replace('.0','')+'k' : String(n); }
+  try{
+    fetch('https://api.github.com/repos/cathrynlavery/diagram-design', {headers:{'Accept':'application/vnd.github+json'}})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){ if(d && d.stargazers_count){ var s=fmt(d.stargazers_count);
+        var a=document.getElementById('starcount'), b=document.getElementById('starcount2');
+        if(a)a.textContent=s; if(b)b.textContent=s+''; } })
+      .catch(function(){});
+  }catch(e){}
+
+  /* ---- click-to-copy install commands ---- */
+  document.querySelectorAll('.sheet').forEach(function(sheet){
+    var txt = sheet.getAttribute('data-copy') || '';
+    var btn = sheet.querySelector('.cp'), pre = sheet.querySelector('pre');
+    function flash(){ if(!btn) return; if(!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent); btn.textContent='Copied'; btn.classList.add('done'); setTimeout(function(){ btn.textContent=btn.getAttribute('data-label'); btn.classList.remove('done'); },1600); }
+    function fb(){ try{ var ta=document.createElement('textarea'); ta.value=txt; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.focus(); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); flash(); }catch(e){} }
+    function doCopy(){ if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(flash).catch(fb); } else { fb(); } }
+    if(btn) btn.addEventListener('click', doCopy);
+    if(pre){ pre.addEventListener('click', doCopy); pre.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); doCopy(); } }); }
+  });
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"237c530fc9b64f11a7438dd78b88e786","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

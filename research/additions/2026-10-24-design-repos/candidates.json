@@ -1,0 +1,258 @@
+{
+  "verifiedAt": "2026-10-24T20:29:36Z",
+  "method": "GitHub REST API via gh: repos/{owner}/{repo} and repos/{owner}/{repo}/commits/{default_branch}",
+  "gate": "stars >= 1000 AND latest default-branch commit date >= 2026-09-24 AND not archived",
+  "inputs": [
+    {
+      "input": "impeccable",
+      "canonical": "pbakaus/impeccable",
+      "slug": "impeccable",
+      "duplicateOf": "impeccable",
+      "outcome": "updated",
+      "reason": "Already listed. Catalog URL kept at https://impeccable.style/. Refreshed checkedAt, reviewedAt, and the latest-commit limitation, including the verified star count.",
+      "gate": {
+        "exists": true,
+        "archived": false,
+        "stars": 86257,
+        "latestDefaultBranchCommit": "2026-10-24",
+        "starsPass": true,
+        "recencyPass": true,
+        "pass": true,
+        "pushedAt": "2026-10-24T06:29:27Z",
+        "commitSha": "936867543ac2",
+        "commitMessage": "Release 4.7.1 (#1159)",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "input": "UI UX Pro Max",
+      "canonical": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "slug": "ui-ux-pro-max",
+      "duplicateOf": null,
+      "outcome": "added",
+      "reason": "No existing slug. Passed both gates.",
+      "gate": {
+        "exists": true,
+        "archived": false,
+        "stars": 139880,
+        "latestDefaultBranchCommit": "2026-10-23",
+        "starsPass": true,
+        "recencyPass": true,
+        "pass": true,
+        "pushedAt": "2026-10-23T10:06:31Z",
+        "commitSha": "d14efff8ed1f",
+        "commitMessage": "docs: replace disabled Discussion links and the 404 stack clone URL (#543)",
+        "license": "MIT"
+      }
+    },
+    {
+      "input": "MCP for Blender",
+      "submitted": "ahujasid/blender-mcp",
+      "canonical": "ahujasid/mcp-for-blender",
+      "slug": "mcp-for-blender",
+      "duplicateOf": null,
+      "outcome": "added",
+      "reason": "GitHub API follows the submitted URL to ahujasid/mcp-for-blender. No existing slug. Passed both gates.",
+      "gate": {
+        "exists": true,
+        "archived": false,
+        "stars": 32234,
+        "latestDefaultBranchCommit": "2026-10-24",
+        "starsPass": true,
+        "recencyPass": true,
+        "pass": true,
+        "pushedAt": "2026-10-24T04:50:20Z",
+        "commitSha": "febcd90ece59",
+        "commitMessage": "hygiene: version bump",
+        "license": "MIT"
+      }
+    },
+    {
+      "input": "img2threejs",
+      "canonical": "img2threejs/img2threejs",
+      "slug": "img2threejs",
+      "duplicateOf": null,
+      "outcome": "added",
+      "reason": "No rename. A Trendshift badge alt still says hoainho/img2threejs. GitHub full_name is img2threejs/img2threejs. Passed both gates.",
+      "gate": {
+        "exists": true,
+        "archived": false,
+        "stars": 19157,
+        "latestDefaultBranchCommit": "2026-10-21",
+        "starsPass": true,
+        "recencyPass": true,
+        "pass": true,
+        "pushedAt": "2026-10-21T08:27:20Z",
+        "commitSha": "954cd5845e90",
+        "commitMessage": "ci: generate README plugin and demo tables from their live sources (#174)",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "input": "video-shotcraft",
+      "canonical": "Vincentwei1021/video-shotcraft",
+      "slug": "video-shotcraft",
+      "duplicateOf": null,
+      "outcome": "added",
+      "reason": "No existing slug. Passed both gates.",
+      "gate": {
+        "exists": true,
+        "archived": false,
+        "stars": 13413,
+        "latestDefaultBranchCommit": "2026-10-17",
+        "starsPass": true,
+        "recencyPass": true,
+        "pass": true,
+        "pushedAt": "2026-10-17T17:50:53Z",
+        "commitSha": "43bd349a1366",
+        "commitMessage": "i18n(ru): refresh Russian workbench translations + add README_RU (#108)",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "input": "HyperFrames",
+      "canonical": "heygen-com/hyperframes",
+      "slug": "hyperframes",
+      "duplicateOf": null,
+      "outcome": "added",
+      "reason": "No existing slug. Passed both gates.",
+      "gate": {
+        "exists": true,
+        "archived": false,
+        "stars": 71396,
+        "latestDefaultBranchCommit": "2026-10-24",
+        "starsPass": true,
+        "recencyPass": true,
+        "pass": true,
+        "pushedAt": "2026-10-24T20:21:01Z",
+        "commitSha": "9aadc0b9b99d",
+        "commitMessage": "fix(producer): a busy composition no longer stalls the render waiting on probe-page reads (#6241)",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "input": "Penpot",
+      "canonical": "penpot/penpot",
+      "slug": "penpot",
+      "duplicateOf": null,
+      "outcome": "added",
+      "reason": "No existing Penpot listing. Default branch is develop. Passed both gates. Official MCP is documented on help.penpot.app and cited, not listed separately.",
+      "gate": {
+        "exists": true,
+        "archived": false,
+        "stars": 61614,
+        "latestDefaultBranchCommit": "2026-10-23",
+        "starsPass": true,
+        "recencyPass": true,
+        "pass": true,
+        "pushedAt": "2026-10-23T21:31:19Z",
+        "defaultBranch": "develop",
+        "commitSha": "74add0522668",
+        "commitMessage": "Merge remote-tracking branch 'origin/staging' into develop",
+        "license": "MPL-2.0"
+      }
+    },
+    {
+      "input": "Remotion",
+      "canonical": "remotion-dev/remotion",
+      "slug": "remotion",
+      "duplicateOf": null,
+      "outcome": "added",
+      "reason": "No existing Remotion listing. Official skills repo is cited inside this record.",
+      "gate": {
+        "exists": true,
+        "archived": false,
+        "stars": 67085,
+        "latestDefaultBranchCommit": "2026-10-24",
+        "starsPass": true,
+        "recencyPass": true,
+        "pass": true,
+        "pushedAt": "2026-10-24T18:02:55Z",
+        "commitSha": "a64a02770f89",
+        "commitMessage": "Merge pull request #12596 from remotion-dev/codex/cli-render-license-key",
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "input": "lemo-opuscar",
+      "canonical": "lemomo-ai/lemo-opuscar",
+      "slug": "lemo-opuscar",
+      "duplicateOf": null,
+      "outcome": "added",
+      "reason": "No existing slug. Passed both gates.",
+      "gate": {
+        "exists": true,
+        "archived": false,
+        "stars": 6591,
+        "latestDefaultBranchCommit": "2026-10-24",
+        "starsPass": true,
+        "recencyPass": true,
+        "pass": true,
+        "pushedAt": "2026-10-24T09:36:32Z",
+        "commitSha": "413a6bd6d78e",
+        "commitMessage": "Thank-you films: the 6,000-star cut of The Quilt replaces the 5,000-star one",
+        "license": "MIT"
+      }
+    },
+    {
+      "input": "diagram-design",
+      "canonical": "cathrynlavery/diagram-design",
+      "slug": "diagram-design",
+      "duplicateOf": null,
+      "outcome": "added",
+      "reason": "No existing slug. Passed both gates.",
+      "gate": {
+        "exists": true,
+        "archived": false,
+        "stars": 60689,
+        "latestDefaultBranchCommit": "2026-10-24",
+        "starsPass": true,
+        "recencyPass": true,
+        "pass": true,
+        "pushedAt": "2026-10-24T00:49:53Z",
+        "commitSha": "0b9b10cab3db",
+        "commitMessage": "chore(release): bump plugin manifests to 2.6.120",
+        "license": "MIT"
+      }
+    }
+  ],
+  "citations": [
+    {
+      "name": "penpot/penpot-mcp",
+      "role": "citation inside the Penpot listing, not an input and not a catalog slug",
+      "outcome": "not_added",
+      "reason": "Archived, 532 stars, last push 2026-03-19. Fails the star gate, the recency gate, and the archived gate. Current docs are https://help.penpot.app/mcp/.",
+      "gate": {
+        "exists": true,
+        "archived": true,
+        "stars": 532,
+        "latestDefaultBranchCommit": "2026-03-19",
+        "starsPass": false,
+        "recencyPass": false,
+        "pass": false,
+        "pushedAt": "2026-03-19T12:45:10Z",
+        "commitSha": "73e0cd21853d",
+        "license": "MPL-2.0"
+      }
+    },
+    {
+      "name": "remotion-dev/skills",
+      "role": "citation inside the Remotion listing, not a second slug",
+      "outcome": "cited_not_separately_listed",
+      "reason": "Official skills repository named by the Remotion docs. It would pass the star and recency gates, but the approved input is one Remotion product. No LICENSE file (GitHub returned 404).",
+      "gate": {
+        "exists": true,
+        "archived": false,
+        "stars": 5614,
+        "latestDefaultBranchCommit": "2026-10-22",
+        "starsPass": true,
+        "recencyPass": true,
+        "pass": true,
+        "pushedAt": "2026-10-22T15:31:18Z",
+        "commitSha": "6c67adcd9cdb",
+        "commitMessage": "Update template",
+        "license": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+Penpot: The open-source design platform for teams.
+Product
+Self-host
+AI Workflows
+Features
+Release notes
+Integration & API
+Business Cases
+Features
+Community
+Community Space
+Ambassador Program
+Wall of love
+Penpot Fest
+Blog
+Features
+Features
+Resources
+Learning Center
+Penpot UI Course
+Plugins
+Libraries & Templates
+Tutorials
+Dev Diaries
+Help Center
+Pricing
+Contact Sales
+Log In
+Sign up for free
+Contact Sales
+New
+Any agent can design in Penpot. Try our open MCP Server
+Think and build digital products. Together.
+Penpot is the open-source design platform for teams that need scalable collaboration.
+Sign up, it's free
+Self-host install
+BUILT FOR DESIGNERS, DEVELOPERS AND AI AGENTS
+Full-stack design for every future.
+UI Design
+Design responsive and rules-based interfaces with wireframes, interactive prototypes, and CSS Grid and Flex layouts.
+Explore UI Design
+Design Systems
+Unlock scalable and sophisticated visual frameworks with design components, native design tokens and shared libraries.
+Explore Design Systems
+AI Workflows
+Seamlessly integrate any agent, any LLM, and any AI tooling directly into Penpot’s core, all across code-to-design, design-to-code, and design-to-design workflows.
+Explore AI workflows
+Code
+Inspect and integrate code that actually matches design. Enjoy open standards like CSS, HTML, SVG and JSON as well as Penpot’s open file format.
+Explore Code
+POWERING DESIGN AT
+Full-stack Design
+Product
+Design
+MCP Server
+Code
+Collaboration
+Features
+Design Tool
+Penpot VS Figma
+Penpot VS Adobe XD
+Penpot VS Canva
+Penpot VS Sketch
+Company
+About
+Blog
+Wall of love
+Penpot Fest
+Careers Hiring!
+Media Kit
+Resources
+Penpot UI Design Course
+Plugins
+Libraries & templates
+Learning center
+Tutorials
+Community
+Release notes
+Help center
+For Businesses
+Security & Compliance
+Pricing
+Self-host
+Integration & API
+Why Penpot
+Penpot Enterprise
+Design Infrastructure
+Resources Penpot UI Design Course
+Plugins
+Libraries & templates
+Learning center
+Tutorials
+Community
+Dev diaries
+Help center
+For Business Security & Compliance
+Pricing
+Self-host
+Integration &API
+Why Penpot
+Penpot Enterprise
+Design Infrastructure
+Company About
+Blog
+Wall of love
+Penpot Fest
+Careers
+Media Kit
+Use Cases
+Wireframing
+Prototyping
+UX design
+AI Workflows
+Collaborative UI Design
+Key Features
+Design Tokens
+Design Systems
+CSS Grid and Flex Layouts
+Legal
+Terms & conditions
+Privacy policy
+Cookie policy
+Data processing agreement
+Whistleblowing
+Made with LOVE and Open Source KALEIDOS Subsidiary SL © 2026

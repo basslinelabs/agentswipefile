@@ -782,5 +782,95 @@
     "height": 80,
     "sha256": "306cff6d703b161382d411f0b7b8736cb1b29652f51a383c66d50fd55cab8cb6",
     "note": "GitHub organization avatar shown on the repository. No separate product mark was used."
+  },
+  "ui-ux-pro-max": {
+    "icon": "/icons/ui-ux-pro-max-6ceef5100c.webp",
+    "sourceUrl": "https://www.uupm.cc/icon.svg",
+    "sourcePage": "https://www.uupm.cc/",
+    "checkedAt": "2026-10-24T20:29:36Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "6ceef5100c2256286d293689bb01dd5fde837e3bce6628bec4bd34bdfa1501c5",
+    "note": "Official SVG icon linked from uupm.cc, rasterized locally with external references unused. The catalog link is the GitHub repository."
+  },
+  "mcp-for-blender": {
+    "icon": "/icons/mcp-for-blender-05f38401d6.webp",
+    "sourceUrl": "https://www.mcp-for-blender.com/favicons/apple-touch-icon.png",
+    "sourcePage": "https://www.mcp-for-blender.com/",
+    "checkedAt": "2026-10-24T20:29:36Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "05f38401d61a4a9bdc5e070877b68a3878042bc8711c2f1f7a58b4d72a9ac06a",
+    "note": "Official apple-touch icon from mcp-for-blender.com."
+  },
+  "img2threejs": {
+    "icon": "/icons/img2threejs-3918b6a9e9.webp",
+    "sourceUrl": "https://raw.githubusercontent.com/img2threejs/img2threejs/main/assets/logo.svg",
+    "sourcePage": "https://github.com/img2threejs/img2threejs",
+    "checkedAt": "2026-10-24T20:29:36Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "3918b6a9e94e0568111157d95482333cf58987bd846ec933a1ff09689ca00764",
+    "note": "Official logo.svg from the repository README, rasterized locally. The img2threejs.io gallery is WebGL and was not used as the icon source."
+  },
+  "video-shotcraft": {
+    "icon": "/icons/video-shotcraft-c2b78c3488.webp",
+    "sourceUrl": "https://vincentwei1021.github.io/video-shotcraft/logo-mark.svg",
+    "sourcePage": "https://vincentwei1021.github.io/video-shotcraft/",
+    "checkedAt": "2026-10-24T20:29:36Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "c2b78c34884b925b0a8603dc5bee73c15ed477684c50990e14c963c60c4f8c2e",
+    "note": "Official logo-mark.svg linked from the public gallery. The same mark is in the repository at assets/brand/logo-mark.svg."
+  },
+  "hyperframes": {
+    "icon": "/icons/hyperframes-1504ed0613.webp",
+    "sourceUrl": "https://hyperframes.heygen.com/mintlify-assets/_mintlify/favicons/hyperframes/QHbSdD0ZQMZYQE9R/_generated/favicon/apple-touch-icon.png",
+    "sourcePage": "https://hyperframes.heygen.com/introduction",
+    "checkedAt": "2026-10-24T20:29:36Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "1504ed061370d6eb112c31d69d7a3580ff9994e564925160339a58d9cb624798",
+    "note": "Official apple-touch icon from the HyperFrames documentation site."
+  },
+  "penpot": {
+    "icon": "/icons/penpot-6855fa4986.webp",
+    "sourceUrl": "https://help.penpot.app/img/favicon.png",
+    "sourcePage": "https://help.penpot.app/mcp/",
+    "checkedAt": "2026-10-24T20:29:36Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "6855fa4986a1d084ca78db18101c3db55c6a073d8c23c886d3a64d84ff24acb4",
+    "note": "Official favicon from the Penpot Help Center."
+  },
+  "remotion": {
+    "icon": "/icons/remotion-e84b894529.webp",
+    "sourceUrl": "https://www.remotion.dev/img/favicon.png",
+    "sourcePage": "https://www.remotion.dev/",
+    "checkedAt": "2026-10-24T20:29:36Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "e84b89452945623eb5b2b131de2c531cc35fec6eedca3ab5d26297d998450b1d",
+    "note": "Official favicon from remotion.dev. The wide wordmark was not used."
+  },
+  "lemo-opuscar": {
+    "icon": "/icons/lemo-opuscar-8b7429dab2.webp",
+    "sourceUrl": "https://avatars.githubusercontent.com/u/97503247?v=4",
+    "sourcePage": "https://github.com/lemomo-ai/lemo-opuscar",
+    "checkedAt": "2026-10-24T20:29:36Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "8b7429dab2e0d640c5c51fb9737995b1ee5b28050140b643099a2815365833f9",
+    "note": "GitHub owner avatar shown on the repository. The gallery page had no favicon link."
+  },
+  "diagram-design": {
+    "icon": "/icons/diagram-design-2baf0dad8e.webp",
+    "sourceUrl": "https://avatars.githubusercontent.com/u/50469282?v=4",
+    "sourcePage": "https://github.com/cathrynlavery/diagram-design",
+    "checkedAt": "2026-10-24T20:29:36Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "2baf0dad8e91b2781b62b1c2fa78b483eedecfb111947db884fca8f5a45feb2b",
+    "note": "GitHub account image shown on the repository. It is a personal photo, not a separate product mark. diagramdesign.dev had no icon link in the page reviewed."
   }
 }

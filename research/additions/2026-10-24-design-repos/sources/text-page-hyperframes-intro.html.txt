@@ -1,0 +1,106 @@
+What is HyperFrames? - HyperFrames
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+HyperFrames home page
+Search...
+⌘ K Ask Assistant ⌘ I
+heygen-com/hyperframes
+Playground
+Playground
+Search...
+Navigation
+Start here
+What is HyperFrames?
+Guides
+Studio
+Studio app
+Catalog
+Developers
+Start here
+What HyperFrames is
+Make your first video
+Go further
+Developers
+Explore
+Examples
+30 Days of HyperFrames
+Product updates
+Weekly updates
+Changelog
+Choose where to create
+Choose how to create
+Create through an AI chat
+Bring in a design
+Prompt Guide
+Prompt Guide
+Level 1 — Your first video
+Level 2 — Control
+Level 3 — Life
+Level 4 — Substance
+Level 5 — Voice and sound
+Level 6 — Scale
+Level 7 — Capstone
+Appendix
+Make a video
+Choose what to make
+Product or website
+Faceless explainer
+Pull request
+Captions and talking head
+Motion graphic
+Music video
+Presentation
+Custom video
+HyperFrames or Remotion?
+Build the project
+Project model
+Overview
+Images and video
+Avatar presenter
+Voice, sound, and captions
+Remove a background
+Color grading
+Media effects
+Finish and share
+Help
+Get unstuck
+Troubleshooting
+Share feedback
+On this page
+What can it make?
+Three things to know
+Make one
+Related topics
+Start here
+What is HyperFrames?
+Copy page Copy page
+See what an AI agent can make with ordinary web technology.
+Copy page Copy page
+HyperFrames is an open-source framework that turns HTML into video. You make the request; an AI agent builds an editable project; HyperFrames plays or renders it. ​
+What can it make?
+Every tile below is a finished HyperFrames film. Open one to watch it with sound. ​
+Three things to know
+Agent-built. You describe the video; the agent writes the HTML, CSS, and JavaScript. You do not need to write code for this path. Editable. The result is a project folder, not a flattened black box. An agent, Studio, and your own tools can work on the same files. Reliable render. HyperFrames asks the project for each exact frame instead of depending on live playback, so a slow machine does not drop moments from the finished video. ​
+Make one
+Make your first video
+Install the skills, make one short request, and choose how you want to continue.
+​
+Related topics
+Watch more finished HyperFrames work
+Go further with an existing project
+Build on HyperFrames as a developer
+Make your first video
+Next
+HyperFrames home page github x instagram
+Explore
+Introduction Make your first video Examples
+Build
+Studio Catalog Developers
+Resources
+Product updates Playground GitHub
+github x instagram
+Powered by This documentation is built and hosted on Mintlify, a developer documentation platform
+Assistant
+Responses are generated using AI and may contain mistakes.

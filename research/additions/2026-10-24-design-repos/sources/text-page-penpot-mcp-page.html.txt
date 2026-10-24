@@ -1,0 +1,165 @@
+Penpot MCP server
+Product
+Self-host
+AI Workflows
+Features
+Release notes
+Integration & API
+Business Cases
+Features
+Community
+Community Space
+Ambassador Program
+Wall of love
+Penpot Fest
+Blog
+Features
+Features
+Resources
+Learning Center
+Penpot UI Course
+Plugins
+Libraries & Templates
+Tutorials
+Dev Diaries
+Help Center
+Pricing
+Contact Sales
+Log In
+Sign up for free
+Contact Sales
+New
+Any agent can design in Penpot. Try our open MCP Server
+Penpot MCP Server
+Connect Penpot with any AI agent, any LLM. Penpot MCP server is agnostic and enables high-quality multi-directional AI workflows through our world-class open plugin API.
+Book a demo
+Try the MCP server
+Any AI Agent. Any LLM.
+Connect Penpot MCP Server to your trusted AI agent.
+Penpot MCP server is agnostic. Connect it to any AI agent or LLM you trust. Customize your models and design infrastructure however works best for your team.
+OpenAI Codex
+Cursor
+Visual Studio Code
+Claude
+Choose your agent, connect to Penpot MCP and prompt away!
+AI agents feel at home in Penpot
+In Penpot, design is expressed as code, so AI agents can easily read and interact with your design files creating high-fidelity artifacts. The canvas becomes a programmable space where teams can experiment, automate tasks, and build multi-directional workflows.
+Deploy Penpot MCP in your server
+Large teams and enterprises can benefit from the speed and efficiency of their trusted AI agents/LLMs without risking data exposure. The power of AI agents into your design infrastructure.
+Keep your data secure
+Deploy the MCP server in your own environment without relying on third-party clouds.
+Extend the possibilities
+The MCP server interacts directly with Penpot’s open API enabling your team to build plugins tailored to your organization’s workflows.
+No Vendor Lock-in
+You control the stack. Choose your client and any model you like to connect and customize the integration to your needs.
+No paywalls
+You can use any MCP client and LLM/AI agents without worrying about budget restrictions. Penpot's MCP server is free and open.
+How to set up Penpot MCP server
+You can use Penpot MCP server hosted by us and connect it in seconds or set it up in your own server for further control and security.
+You host it
+Local setup is is intended for advanced users who are comfortable using the terminal.
+We host it
+Remote setup is the best option for most users, simpler installation and fewer moving parts.
+Set up Penpot MCP
+How Penpot MCP server works
+Your AI Client (LLM)
+You use an MCP-compatible AI client (like Claude Desktop or others) and prompt about your design or code.
+The Penpot MCP Server
+This open-source translation layer acts as the bridge, interpreting your natural language requests into actions Penpot understands.
+Your Penpot Design File
+Through our world-class Plugins API, the server reads data, modifies elements, and creates new structures directly on your workspace.
+FAQ
+What is an MCP server?
+How is Penpot MCP different from AI generative design tools?
+Can I use Penpot MCP Server with Claude?
+Can I use my own AI agent/LLM with Penpot MCP?
+Can AI agents create real design systems in Penpot?
+What does “Design as Code” mean in Penpot?
+Is Penpot MCP server suitable for enterprise AI workflows?
+What type of workflows can be done with Penpot MCP server?
+Who can use MCP server?
+What is Penpot’s vision for AI?
+Stay in the loop
+Receive product and Community updates!
+Email
+I agree to receive this newsletter and I agree to the Penpot Privacy Policy
+Get your newsletter
+Email
+Checkbox
+Checkbox
+Checkbox
+Subscribe
+Full-stack Design
+Product
+Design
+MCP Server
+Code
+Collaboration
+Features
+Design Tool
+Penpot VS Figma
+Penpot VS Adobe XD
+Penpot VS Canva
+Penpot VS Sketch
+Company
+About
+Blog
+Wall of love
+Penpot Fest
+Careers Hiring!
+Media Kit
+Resources
+Penpot UI Design Course
+Plugins
+Libraries & templates
+Learning center
+Tutorials
+Community
+Release notes
+Help center
+For Businesses
+Security & Compliance
+Pricing
+Self-host
+Integration & API
+Why Penpot
+Penpot Enterprise
+Design Infrastructure
+Resources Penpot UI Design Course
+Plugins
+Libraries & templates
+Learning center
+Tutorials
+Community
+Dev diaries
+Help center
+For Business Security & Compliance
+Pricing
+Self-host
+Integration &API
+Why Penpot
+Penpot Enterprise
+Design Infrastructure
+Company About
+Blog
+Wall of love
+Penpot Fest
+Careers
+Media Kit
+Use Cases
+Wireframing
+Prototyping
+UX design
+AI Workflows
+Collaborative UI Design
+Key Features
+Design Tokens
+Design Systems
+CSS Grid and Flex Layouts
+Legal
+Terms & conditions
+Privacy policy
+Cookie policy
+Data processing agreement
+Whistleblowing
+Made with LOVE and Open Source KALEIDOS Subsidiary SL © 2026

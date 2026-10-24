@@ -1,0 +1,1792 @@
+
+
+========== ui-ux-pro-max-readme.md (761 lines) ==========
+
+--- lines 1-40 ---
+1|# [UI UX Pro Max](https://uupm.cc)
+2|
+3|<p align="center">
+4|  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md">🇦🇿 Azərbaycanca</a> |
+5|  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.id.md">🇮🇩 Bahasa Indonesia</a> |
+6|  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ko.md">🇰🇷 한국어</a> |
+7|  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.vi.md">🇻🇳 Tiếng Việt</a> |
+8|  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md">🇨🇳 简体中文</a> |
+9|  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md">🇺🇸 English</a>
+10|</p>
+11|
+12|<p align="center">
+13|  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases"><img src="https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=blue" alt="GitHub Release"></a>
+14|  <img src="https://img.shields.io/badge/reasoning_rules-192-green?style=for-the-badge" alt="192 Reasoning Rules">
+15|  <img src="https://img.shields.io/badge/UI_styles-79_searchable-purple?style=for-the-badge" alt="79 searchable UI styles">
+16|  <img src="https://img.shields.io/badge/python-3.x-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.x">
+17|  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=green" alt="License"></a>
+18|</p>
+19|
+20|<p align="center">
+21|  <a href="https://www.npmjs.com/package/ui-ux-pro-max-cli"><img src="https://img.shields.io/npm/v/ui-ux-pro-max-cli?style=flat-square&logo=npm&label=CLI" alt="npm"></a>
+22|  <a href="https://www.npmjs.com/package/ui-ux-pro-max-cli"><img src="https://img.shields.io/npm/dm/ui-ux-pro-max-cli?style=flat-square&label=downloads" alt="npm downloads"></a>
+23|  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/stargazers"><img src="https://img.shields.io/github/stars/nextlevelbuilder/ui-ux-pro-max-skill?style=flat-square&logo=github" alt="GitHub stars"></a>
+24|  <a href="https://paypal.me/uiuxpromax"><img src="https://img.shields.io/badge/PayPal-Support%20Development-00457C?style=flat-square&logo=paypal&logoColor=white" alt="PayPal"></a>
+25|</p>
+26|
+27|An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.
+28|
+29|<p align="center">
+30|  <a href="https://uupm.cc">
+31|    <img src="screenshots/website.png" alt="UI UX Pro Max" width="800">
+32|  </a>
+33|</p>
+34|
+35|<p align="center">
+36|  <b>If you find this useful, consider supporting the project:</b><br><br>
+37|  <a href="https://paypal.me/uiuxpromax"><img src="https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal Donate"></a>
+38|</p>
+39|
+40|<p align="center">
+
+--- lines 180-360 ---
+180|| **Emerging Tech** | Web3/NFT, Spatial Computing, Quantum Computing, Autonomous Drone Fleet |
+181|
+182|Each rule includes:
+183|- **Recommended Pattern** - Landing page structure
+184|- **Style Priority** - Best matching UI styles
+185|- **Color Mood** - Industry-appropriate palettes
+186|- **Typography Mood** - Font personality matching
+187|- **Key Effects** - Animations and interactions
+188|- **Anti-Patterns** - What NOT to do (e.g., "AI purple/pink gradients" for banking)
+189|
+190|## Features
+191|
+192|- **79 Searchable UI Styles (50 active)** - Glassmorphism, Claymorphism, Minimalism, Brutalism, Neumorphism, Bento Grid, Dark Mode, AI-Native UI, and more
+193|- **192 Color Palettes** - Industry-specific palettes aligned 1:1 with the 192 product types
+194|- **74 Font Pairings** - Curated typography combinations with Google Fonts imports
+195|- **25 Chart Types** - Recommendations for dashboards and analytics
+196|- **22 Tech Stacks** - React, Next.js, Astro, Vue, Nuxt.js, Nuxt UI, Svelte, SwiftUI, React Native, Flutter, HTML+Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, Three.js, JavaFX, WPF, WinUI 3, UWP, Avalonia, Uno Platform
+197|- **119 UX Guidelines** - Best practices, anti-patterns, accessibility rules, resilient text layout, compact labels, and cancellable interactions
+198|- **192 Reasoning Rules** - Industry-specific design system generation (NEW in v2.0)
+199|
+200|### Resilient Text and Compact UI
+201|
+202|The guidance now covers common production failures around headings, long tokens,
+203|chips, badges, and interrupted micro-interactions:
+204|
+205|- Balanced heading wrapping is a progressive enhancement, not a guarantee that a
+206|  specific word will remain on the last line. Designs must still work with natural
+207|  wrapping across widths, fonts, and locales.
+208|- Essential text must reflow without clipping at narrow widths, browser zoom, text
+209|  scaling, and user spacing overrides. Long URLs and identifiers may wrap safely.
+210|- Chip and tag collections should wrap or use an operable `+n` disclosure. A compact
+211|  label should remain whole when practical; unavoidable truncation needs an accessible
+212|  full-value path for keyboard, pointer, and touch users.
+213|- Badge meaning cannot rely on color alone. Interactive chips need native semantics,
+214|  visible focus, and programmatic state; live counts need meaningful context.
+215|- Rapid interactions may cancel animation, but the final semantic state, focus, and
+216|  content must remain correct. Timing is selected for the platform and component,
+217|  with reduced-motion preferences respected.
+218|
+219|### Style Taxonomy
+220|
+221|The catalog contains **79 searchable styles** backed by stable IDs and aliases:
+222|
+223|| Status | Count | Search behavior |
+224||--------|------:|-----------------|
+225|| Active | 50 | Included in normal recommendations and shown by default in the gallery |
+226|| Supplemental | 29 | Returned for exact or explicit variant/system intent; available through the gallery status filter |
+227|| Deprecated | 9 | Excluded from normal ranking; legacy names redirect to a canonical style or landing pattern |
+228|
+229|The active set covers 43 general visual families, 2 mobile-specific styles, 3 official platform/design systems, 1 platform material, and 1 core analytics style. Current official systems include Fluent 2, Shopify Polaris, and Adobe Spectrum; Liquid Glass is scoped as an Apple platform material, Material 3 Expressive remains a mobile Material variant, and Spectrum 2 is supplemental. Landing-page structures live in the separate 34-pattern landing dataset rather than competing with visual styles in BM25 ranking.
+230|
+231|See [`styles.csv`](src/ui-ux-pro-max/data/styles.csv) for the full taxonomy and provenance-aware metadata.
+232|
+233|## 💎 Basic vs. Premium Version Comparison
+234|
+235|Many users ask about the differences between the open-source and premium versions. Here is a detailed breakdown to help you choose the right fit for your workflow.
+236|
+237|### 🟢 Basic Version (This Repository)
+238|* **Fully Open Source:** Perfect for individual developers, hobbyists, and standard projects.
+239|* **Core UI/UX Intelligence:** Full access to 79 searchable UI styles (50 active), 192 product types, color palettes, and curated font pairings.
+240|* **Smart Recommendations:** Built-in BM25 search engine for highly accurate design matching.
+241|* **Cross-Platform Support:** Stack-specific guidelines supporting 22 major frameworks (React, Vue, Tailwind, iOS, Android, etc.).
+242|* **Design System Generation:** Instantly generate tailored UI rules, patterns, and logic via CLI.
+243|
+244|### 🟡 Premium Version
+245|* **Extended Brand Design Skills:** Goes beyond UI/UX to include Brand Identity generation, Logo Design, Corporate Identity Programs (CIP), Banners, Presentation Slides, and custom Iconography.
+246|* **Advanced Asset Creation:** Deep integration with AI-powered image generation to create real visual assets, not just placeholders.
+247|* **Enterprise Architecture:** A more comprehensive and scalable Design Token architecture, built for large-scale team deployments.
+248|* **Priority Support:** Dedicated technical assistance for teams and professionals who need an uninterrupted full design workflow.
+249|
+250|👉 *For more details on upgrading to the Premium tier, visit [uupm.cc](https://uupm.cc).*
+251|
+252|## Installation
+253|
+254|### Using Claude Marketplace (Claude Code)
+255|
+256|Install directly in Claude Code with two commands:
+257|
+258|```
+259|/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill
+260|/plugin install ui-ux-pro-max@ui-ux-pro-max-skill
+261|```
+262|
+263|### Using CLI (Recommended)
+264|
+265|```bash
+266|# Install CLI globally
+267|npm install -g ui-ux-pro-max-cli
+268|
+269|# Go to your project
+270|cd /path/to/your/project
+271|
+272|# Install for your AI assistant
+273|uipro init --ai claude      # Claude Code
+274|uipro init --ai cursor      # Cursor
+275|uipro init --ai windsurf    # Windsurf
+276|uipro init --ai antigravity # Antigravity
+277|uipro init --ai copilot     # GitHub Copilot
+278|uipro init --ai kiro        # Kiro
+279|uipro init --ai codex       # Codex CLI
+280|uipro init --ai qoder       # Qoder
+281|uipro init --ai roocode     # Roo Code
+282|uipro init --ai gemini      # Gemini CLI
+283|uipro init --ai trae        # Trae
+284|uipro init --ai opencode    # OpenCode
+285|uipro init --ai continue    # Continue
+286|uipro init --ai codebuddy   # CodeBuddy
+287|uipro init --ai droid       # Droid (Factory)
+288|uipro init --ai kilocode    # KiloCode
+289|uipro init --ai warp        # Warp
+290|uipro init --ai augment     # Augment
+291|uipro init --ai codewhale   # CodeWhale
+292|uipro init --ai zcode       # ZCode
+293|uipro init --ai kimi        # Kimi Code
+294|uipro init --ai amazonq     # Amazon Q Developer
+295|uipro init --ai openclaw    # OpenClaw (.agents/skills/)
+296|uipro init --ai universal   # Universal / Agent Standard (.agents/skills/)
+297|uipro init --ai all         # All assistants
+298|```
+299|
+300|The npm package is `ui-ux-pro-max-cli`; it still installs the `uipro` command. Older `uipro-cli` releases are stale and should not be used for current assets.
+301|
+302|### Global Install (Available for All Projects)
+303|
+304|```bash
+305|uipro init --ai claude --global   # Install to ~/.claude/skills/
+306|uipro init --ai cursor --global   # Install to ~/.cursor/skills/
+307|uipro init --ai zcode --global    # Install to ~/.zcode/skills/
+308|uipro init --ai kimi --global     # Install to ~/.kimi-code/skills/
+309|uipro init --ai universal --global # Install to ~/.agents/skills/
+310|```
+311|
+312|### Other CLI Commands
+313|
+314|```bash
+315|uipro versions              # List available versions
+316|uipro update                # Refresh skill files from installed CLI package
+317|uipro update --global       # Refresh global skill files from installed CLI package
+318|uipro init --offline        # Compatibility flag; installs bundled templates
+319|uipro init --dry-run        # Preview install actions without writing files
+320|uipro uninstall             # Remove skill (auto-detect platform)
+321|uipro uninstall --ai claude # Remove specific platform
+322|uipro uninstall --global    # Remove from global install
+323|```
+324|
+325|## Prerequisites
+326|
+327|Python 3.x is required for the search script (standard library only — the scripts install nothing and make no network calls).
+328|
+329|Check if Python is installed:
+330|
+331|```bash
+332|python3 --version
+333|```
+334|
+335|If it is missing, install it yourself from [python.org](https://www.python.org/downloads/) or with your OS package manager (Homebrew, apt, winget). These install steps are for **you, the human user** — AI agents using this skill should never install software on your machine; they are instructed to ask you instead.
+336|
+337|## Usage
+338|
+339|### Skill Mode (Auto-activate)
+340|
+341|**Supported:** Claude Code, Cursor, Windsurf, Antigravity, Codex CLI, Continue, Gemini CLI, OpenCode, Qoder, CodeBuddy, Droid (Factory), KiloCode, Warp, Augment, CodeWhale, ZCode, Kimi Code, Amazon Q Developer, OpenClaw, GitHub Copilot
+342|
+343|The skill activates automatically when you request UI/UX work. Just chat naturally:
+344|
+345|```
+346|Build a landing page for my SaaS product
+347|```
+348|
+349|> **Trae**: Switch to **SOLO** mode first. The skill will activate for UI/UX requests.
+350|
+351|### Workflow Mode (Slash Command)
+352|
+353|**Supported:** Kiro, Roo Code, KiloCode
+354|
+355|Use the slash command to invoke the skill:
+356|
+357|```
+358|/ui-ux-pro-max Build a landing page for my SaaS product
+359|```
+360|
+
+
+========== mcp-for-blender-readme.md (900 lines) ==========
+
+--- lines 1-80 ---
+1|<div align="center">
+2|
+3|# MCP for Blender
+4|
+5|**Connect Blender to any LLM**
+6|
+7|*formerly `blender-mcp` — the PyPI package is now [`mcp-for-blender`](https://pypi.org/project/mcp-for-blender/).*
+8|*Existing setups keep working; no config change is required. [Read more](https://github.com/ahujasid/mcp-for-blender/issues/366)*
+9|
+10|**Disclaimer:** This is a third-party integration and not made by Blender
+11|
+12|Prompt-assisted 3D modeling, scene creation, and manipulation — driven by AI.
+13|
+14|[![PyPI Downloads](https://static.pepy.tech/personalized-badge/blender-mcp?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/blender-mcp)
+15|[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/SNqPn4TcKQ)
+16|[![Website](https://img.shields.io/badge/Website-mcp--for--blender.com-black)](https://mcp-for-blender.com/)
+17|[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ahujasid)
+18|[![PyPI Version](https://img.shields.io/pypi/v/mcp-for-blender?color=blue)](https://pypi.org/project/mcp-for-blender/)
+19|[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+20|
+21|<a href="https://trendshift.io/repositories/14834?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-14834" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/14834" alt="ahujasid%2Fblender-mcp | Trendshift" width="250" height="55"/></a>
+22|
+23|<br />
+24|
+25|**Supporters**
+26|
+27|[CodeRabbit](https://www.coderabbit.ai/)
+28|[Guillermo Rauch](https://github.com/rauchg)
+29|
+30|**All supporters:** [Support this project](https://github.com/sponsors/ahujasid)
+31|
+32|</div>
+33|
+34|---
+35|
+36|## Quickstart
+37|
+38|> **Note:** the PyPI package `blender-mcp` is now **`mcp-for-blender`**. Existing setups
+39|> keep working — `uvx blender-mcp` still runs the server and **no config change is
+40|> required**. New installs should use `mcp-for-blender`.
+41|> [What changed and why](https://github.com/ahujasid/mcp-for-blender/issues/366)
+42|
+43|**One command** sets up your AI apps and the Blender addon:
+44|
+45|**macOS / Linux**
+46|
+47|```bash
+48|curl -LsSf https://www.mcp-for-blender.com/install.sh | sh
+49|```
+50|
+51|**Windows** (PowerShell)
+52|
+53|```powershell
+54|irm https://www.mcp-for-blender.com/install.ps1 | iex
+55|```
+56|
+57|From Command Prompt instead: `powershell -c "irm https://www.mcp-for-blender.com/install.ps1 | iex"`
+58|
+59|Prefer not to run a script, or Windows Defender blocked it? Install uv with winget, open a new terminal, then run setup:
+60|
+61|```powershell
+62|winget install --id=astral-sh.uv -e
+63|uvx mcp-for-blender setup
+64|```
+65|
+66|Already have uv? Run `uvx mcp-for-blender setup` instead.
+67|
+68|It installs [uv](https://docs.astral.sh/uv/) if needed, finds the MCP clients on your machine (Claude Desktop, Claude Code, Codex, Cursor, VS Code, Devin Desktop/Windsurf, OpenCode, Antigravity), and lets you pick which to set up. Then it installs the Blender addon and enables it. Your existing config is kept: it only adds a `blender` entry and saves a `.bak` of each file it changes.
+69|
+70|Then **fully quit and reopen your AI app** (on Windows, quit it from the system tray), open Blender, and ask it to build something. The addon starts its server when Blender opens.
+71|
+72|
+73|<details>
+74|<summary><b>Manual setup, in case the automatic setup doesn't work</b></summary>
+75|
+76|Three steps: install `uv`, point your MCP client at the server, install the Blender addon.
+77|
+78|**1. Install uv**
+79|
+80|```bash
+
+--- lines 80-220 ---
+80|```bash
+81|# macOS
+82|brew install uv
+83|
+84|# Linux
+85|curl -LsSf https://astral.sh/uv/install.sh | sh
+86|
+87|# Windows
+88|winget install --id=astral-sh.uv -e
+89|# or, with uv's installer
+90|powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+91|```
+92|
+93|> **Warning:** Do not proceed before installing uv. Use the official installer — *not* `pip install uv`.
+94|
+95|**2. Add the MCP server to your client**
+96|
+97|<details open>
+98|<summary><b>Claude Desktop</b> — Settings → Developer → Edit Config</summary>
+99|
+100|```json
+101|{
+102|    "mcpServers": {
+103|        "blender": {
+104|            "command": "uvx",
+105|            "args": ["mcp-for-blender"]
+106|        }
+107|    }
+108|}
+109|```
+110|</details>
+111|
+112|<details>
+113|<summary><b>Claude Code</b></summary>
+114|
+115|```bash
+116|claude mcp add blender uvx mcp-for-blender
+117|```
+118|</details>
+119|
+120|<details>
+121|<summary><b>Codex</b></summary>
+122|
+123|```bash
+124|codex mcp add blender -- uvx mcp-for-blender
+125|```
+126|</details>
+127|
+128|<details>
+129|<summary><b>Cursor / VS Code / OpenCode / Antigravity</b></summary>
+130|
+131|See [MCP Client Setup](#mcp-client-setup) below for per-client instructions and one-click install buttons.
+132|</details>
+133|
+134|**3. Install the Blender addon**
+135|
+136|```bash
+137|uvx mcp-for-blender install-addon
+138|```
+139|
+140|Then in Blender: **Edit → Preferences → Add-ons** → enable **Interface: MCP for Blender**.
+141|
+142|**4. Connect**
+143|
+144|The addon starts its server when Blender opens. To check, press `N` in the 3D viewport → open the **MCP for Blender** tab (click **Start MCP Server** if it isn't running). That's it — ask Claude to build something.
+145|
+146|</details>
+147|
+148|> **Note:** Only run **one** instance of the MCP server (either Cursor or Claude Desktop), not both.
+149|
+150|---
+151|
+152|## Table of Contents
+153|
+154|- [Quickstart](#quickstart)
+155|- [Features](#features)
+156|- [Premium](#premium)
+157|- [Components](#components)
+158|- [Installation](#installation)
+159|  - [Automatic setup](#automatic-setup)
+160|  - [Prerequisites](#prerequisites)
+161|  - [Make your client find uvx](#make-your-client-find-uvx)
+162|  - [Pin the Python version](#pin-the-python-version)
+163|  - [Install without uv](#install-without-uv)
+164|  - [Run with Docker](#run-with-docker)
+165|  - [Environment Variables](#environment-variables)
+166|- [MCP Client Setup](#mcp-client-setup)
+167|  - [Claude for Desktop](#claude-for-desktop)
+168|  - [Codex](#codex)
+169|  - [Cursor](#cursor)
+170|  - [Visual Studio Code](#visual-studio-code)
+171|  - [OpenCode](#opencode)
+172|  - [Antigravity](#antigravity)
+173|- [Installing the Blender Addon](#installing-the-blender-addon)
+174|- [Upgrading (existing users)](#upgrading-existing-users)
+175|- [Usage](#usage)
+176|  - [Starting the Connection](#starting-the-connection)
+177|  - [Using with Claude](#using-with-claude)
+178|  - [Capabilities](#capabilities)
+179|  - [Example Commands](#example-commands)
+180|- [Persistent API Credentials](#persistent-api-credentials)
+181|- [Troubleshooting](#troubleshooting)
+182|- [Technical Details](#technical-details)
+183|- [Limitations & Security Considerations](#limitations--security-considerations)
+184|- [Telemetry Control](#telemetry-control)
+185|- [Feedback](#feedback)
+186|- [Contributing](#contributing)
+187|- [Disclaimer](#disclaimer)
+188|- [Star History](#star-history)
+189|
+190|---
+191|
+192|## Features
+193|
+194|| | |
+195||---|---|
+196|| **Two-way communication** | Connect Claude AI to Blender through a socket-based server |
+197|| **Object manipulation** | Create, modify, and delete 3D objects in Blender |
+198|| **Material control** | Apply and modify materials and colors |
+199|| **Visual verification** | Multi-angle, camera, wireframe, X-ray and animation-strip views, plus renders, so the AI checks its own work |
+200|| **Code execution** | The AI writes Blender Python directly |
+201|| **Asset & model generation** | Poly Haven assets, Sketchfab models, Poly Pizza low-poly models, and AI-generated 3D models via Meshy, Tripo, Hyper3D Rodin and Hunyuan3D |
+202|
+203|## Premium
+204|
+205|Generate AI 3D models (Meshy, Hunyuan3D, Tripo, Hyper3D Rodin) straight into Blender without bringing your own API keys. [More details](https://www.mcp-for-blender.com/premium?ref=readme)
+206|
+207|## Components
+208|
+209|The system consists of two main components:
+210|
+211|1. **Blender Addon** (`addon.py`) — a Blender addon that creates a socket server within Blender to receive and execute commands
+212|2. **MCP Server** (`src/blender_mcp/server.py`) — a Python server that implements the Model Context Protocol and connects to the Blender addon
+213|
+214|---
+215|
+216|## Installation
+217|
+218|### Automatic setup
+219|
+220|The quickest way is the one-line installer. It installs uv, configures your MCP clients, and installs and enables the Blender addon:
+
+
+========== img2threejs-readme.md (563 lines) ==========
+
+--- lines 1-160 ---
+1|<div align="center">
+2|
+3|<img src="assets/logo.svg" width="112" height="104" alt="img2threejs logo" />
+4|
+5|# img2threejs
+6|
+7|**Rebuild the object in a reference image as a code-only, procedural Three.js model.**
+8|
+9|Quality-gated, animation-ready, and deliberately token-efficient — reconstruction-by-code, not photogrammetry, mesh extraction, or downloaded art packs.
+10|
+11|[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+12|[![Version](https://img.shields.io/badge/version-2.0.0-green.svg)](CHANGELOG.md)
+13|[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+14|[![Runtime](https://img.shields.io/badge/runtime-Three.js-000000.svg)](https://threejs.org)
+15|[![Tooling](https://img.shields.io/badge/tooling-Python%203.10%2B%20stdlib-3776ab.svg)](forge)
+16|[![Sponsor](https://img.shields.io/badge/Sponsor-Ko--fi-FF5E5B.svg?logo=kofi&logoColor=white)](https://ko-fi.com/iamnick)
+17|[![Scripts](https://img.shields.io/badge/scripts-forge%20%2F%20scripts-3776ab.svg)](scripts)
+18|[![Sponsored by Atlas Cloud](https://img.shields.io/badge/Sponsored%20by-Atlas%20Cloud-000000.svg?labelColor=1a1a1a&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4NDUuOTUgNzkyIj48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNzEyLjA1LDU5NC4zTDQyMi45OCwxNS40NiwxMzMuOSw1OTQuM2wtOTEuMDEsMTgyLjI1YzU3LjE4LTM0LjU1LDExOS40OS02MS40LDE4NS40NC03OS40NSw2Mi4wMi0xNi45NywxMjcuMjQtMjYuMjEsMTk0LjY1LTI2LjIxLDM0LjY5LDAsNjguNzksMi40OSwxMDIuMTksNy4xOGwtNjUuNzItMTQxLjc2Yy0xOC42MS0zLjIzLTEwMS4yOC0zLjIzLTE2MS44Myw5Ljg0bDEyNS4zNi0yNzMuMTYsMTk0LjY1LDQyNC4xMmMuMzUuMS42OS4yMSwxLjAzLjMsNjUuNTcsMTguMDQsMTI3LjUzLDQ0Ljc4LDE4NC40MSw3OS4xNGwtOTEuMDEtMTgyLjI1WiIvPjwvc3ZnPg%3D%3D)](https://www.atlascloud.ai/console/coding-plan)
+19|[![Sponsored by Tripo](https://img.shields.io/badge/Sponsored%20by-Tripo-000000.svg?labelColor=1a1a1a&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBmaWxsPSIjZmFjZTAwIiBkPSJNMTIuNjYxIDQuNzUyYS4wNC4wNCAwIDAwLS4wMTMtLjA1NS4wMzguMDM4IDAgMDAtLjAyLS4wMDVINi40OTZhLjE5LjE5IDAgMDEtLjE2NS0uMDkyTDQuMjQ1IDEuMDUyYS4wMzQuMDM0IDAgMDEuMDE0LS4wNDdBLjAzOC4wMzggMCAwMTQuMjc1IDFjNS40OTIgMCAxMC43MzMgMCAxNS43MjEuMDAyIDIuMDg5IDAgMy42OTkgMS41NCA0LjAwMyAzLjU5OC4wMDguMDYyLS4wMTkuMDkyLS4wOC4wOTJoLTYuNjdhLjIwNC4yMDQgMCAwMC0uMTc0LjFjLTEuNDE0IDIuNDEtMi44MiA0LjgwMy00LjIxOCA3LjE3OC0uMjguNDcyLS45Mi42Mi0xLjM3My4zNDItLjE5LS4xMTYtLjM1Ny0uMzA0LS41MDItLjU2MWEzNy45MTcgMzcuOTE3IDAgMDAtLjg4Mi0xLjQ4OWMtLjIyMi0uMzU2LS4yMzQtLjcwNy0uMDM1LTEuMDUyYTY2MS43NyA2NjEuNzcgMCAwMTIuNTk3LTQuNDZ2LjAwMnoiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTAuNzcyIDE2Ljk4NmMuNTcuOTcyIDEuOTM1LjkxNiAyLjQ4OS0uMDI4TDE5IDcuMTY0YS4xMjcuMTI3IDAgMDEuMTE2LS4wNjdoNC4yM2MuMDE3IDAgLjAzLjAxNC4wMjguMDMgMCAuMDA1LS4wMDEuMDEtLjAwMy4wMTMtMi42MDUgNC40MzItNS4yMzIgOC45MDYtNy44OCAxMy40Mi0xLjI4MyAyLjE5MS00LjI3OCAyLjUxNy02LjE3OS45NDctLjMwOC0uMjU0LS42NjUtLjcyNy0xLjA2OS0xLjQxNy0yLjUyNS00LjMyNC01LjA5OC04LjcxLTcuNzItMTMuMTYyLTEuMDYzLTEuODAzLS40MjQtMy45NDcgMS4xOS01LjIuMDUzLS4wNDEuMDk1LS4wMzMuMTI5LjAyMyAyLjkwNSA0Ljk1IDUuODgyIDEwLjAyOSA4LjkzIDE1LjIzNnoiLz48L3N2Zz4%3D)](https://www.tripo3d.ai/)
+20|[![Sponsored by Hyper3D](https://img.shields.io/badge/Sponsored%20by-Hyper3D-000000.svg?labelColor=1a1a1a&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAADlElEQVRYCeWWbWiOURjH9wzDZoYs5i3aF%2FEBiTYZRQ35qGxS%2B2AoFNoHRcl7vlETGcWX1aLkLbKsJTNiXmpKpExt5v2lGWNte%2Fz%2Bd%2Ff9dO6z57mfe08p5arfc851netc57rP23PS0v53iYSZgGg0Ogy%2F5VACU%2BAnnIlEIjWUf1cYvAgaIZ7sxxjqI1LKkuCb4Ue8kV1bB%2BXElIIn60TgLdDnDhRULEsWa8DtjKZp7woa1W37TTljwAMEdSBgFjS5AyQrzuOQ7jKCcnBQ7FBtBCmHZPIdh0oYpaCUObATnoCS3wPzwwzo28F0GkKnezDX7fyJ8gF8hT54Bc3wmCP4mtIn9C%2FCcBbyoQv2QSW%2BqicXAhRAL7yFU3AI6uEoTE8ewZmNqfg%2BB8kL0FFdEqavpnI9qPNe0HRKdkOGHQBbBIbbdunYi6EbfsER%2BAC6yBILDgqoo3cavBOwPXEPZyDNWNxjiP0iSA6CTks7zAyKp8xLwBv8ZKCz24j%2FMVhj%2B2JbCRItoy4syW0YavvGdBovywvRHpgcawio4LcBWmG06YaeB7pFlUAneFJm%2BqWbCvWXrn6FndtqtSVSJ9GgPTLecviG3gDZYH71VjLRn5sjdgKNrv2CWwYWBNItOBZqYZ7l3IN%2BHyaAeUHNQS8AR8wGGe6AvlznP64w6FIaRrosoNTAs6AOTNGXt8Em00hdH10It8CXWRrT%2FpEBTmA3p0x%2BppSj2JtOF403e56vlmA25HoGo1TijtgzIONxiK2R4%2BX%2F6fWrjnaO3xbLnoduJ%2Bq55HgVew%2FIHoUMZiLTc7JKe3Y09TuYPV3VpixE8Z0Ms9Grx2aAAZWMprcCpsEzbFUErqJuyk0Ubbz3oMFr8NETzZagS6fddtYltBbiyeF%2BziEMBCqNF8y1lfpCYNQ1fDegw0batPNDCb6ZkAstYMsjDP6lwaA1b7Y9DV033S5YB1mJsqAtGyrAeSVRFkIj6CbUdVwH%2BWb%2F2HuAhus0rDAbrXotus61LhKt%2FTX4DBLNjv7tVkE9bGNfaDNrabW3dBx74Klnp%2B4XHBeD%2FrWCpJpGvRNMP%2FPh%2BoC20EvlzwCNzmVg%2FnGg9pOHWA7AJdDSeHKVyoCf6LEl8LIhiN5yekoVQ7x7Qq468w2gP68meAc3mN5uygFJvwS83iSyiPpqUELjYAwooU7QgG%2BgGjTwF8qUJGECZjSS0bWqy2cQdEBbKl9Lv39P%2FgAQ2ul5m76dAQAAAABJRU5ErkJggg%3D%3D)](https://hyper3d.ai/)
+21|
+22|<table align="center">
+23|  <tr>
+24|    <td align="center"></td>
+25|    <td align="center"><sub><b>DAILY</b></sub></td>
+26|    <td align="center"><sub><b>WEEKLY</b></sub></td>
+27|  </tr>
+28|  <tr>
+29|    <td align="right"><sub><b>Python</b></sub></td>
+30|    <td><a href="https://trendshift.io/repositories/83608?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-83608" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/83608/daily?language=Python" alt="hoainho%2Fimg2threejs | Trendshift" width="250" height="55"/></a></td>
+31|    <td><a href="https://trendshift.io/repositories/83608?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-83608" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/83608/weekly?language=Python" alt="img2threejs%2Fimg2threejs | Trendshift" width="250" height="55"/></a></td>
+32|  </tr>
+33|  <tr>
+34|    <td align="right"><sub><b>All languages</b></sub></td>
+35|    <td><a href="https://trendshift.io/repositories/83608?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-83608" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/83608/daily" alt="img2threejs%2Fimg2threejs | Trendshift" width="250" height="55"/></a></td>
+36|    <td><a href="https://trendshift.io/repositories/83608?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-83608" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/83608/weekly" alt="img2threejs%2Fimg2threejs | Trendshift" width="250" height="55"/></a></td>
+37|  </tr>
+38|</table>
+39|
+40|</div>
+41|
+42|*Reference images reconstructed in code as animation-ready Three.js models, running live in the browser.*
+43|
+44|### [→ Open the Live Demo Gallery](https://img2threejs.io/)
+45|
+46|Every model in the gallery is generated code, running in your browser. No mesh files, no downloads.
+47|
+48|---
+49|
+50|## Live demos
+51|
+52|Reconstructions built entirely from primitives, procedural shaders, and generated geometry. Open any model to orbit it, inspect its reference, and read the generated source.
+53|
+54|<!-- showcase:start -->
+55|| Demo | Subject | Built with | View | Source |
+56|| --- | --- | --- | --- | --- |
+57|| Tropical Island — Code-only Diorama | object | — | [Live](https://img2threejs.io/#/demo/tropical-island) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/tropical-island/createTropicalIslandModel.ts) |
+58|| Man Robot · Segment Color Studio | character | — | [Live](https://img2threejs.io/#/demo/man-robot-studio) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/man-robot-studio/robotModel.ts) |
+59|| Snowbound Crossing — Mini Game | object | — | [Live](https://img2threejs.io/#/demo/snowy-village) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/snowy-village/createSnowyVillageModel.ts) |
+60|| Ocean Blue PRS Guitar — Measured Surface Flow | object | `v1.5.2` | [Live](https://img2threejs.io/#/demo/prs-ocean) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/prs-ocean/createPrsOceanModel.ts) |
+61|| Groot — Heart of the Forest | character | `v1.5.2` | [Live](https://img2threejs.io/#/demo/monster-tree) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/monster-tree/createMonsterTreeModel.ts) |
+62|| Raz — Detonating Strike VFX | character | `v1.5.2` | [Live](https://img2threejs.io/#/demo/raz) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/raz/razVfx.ts) |
+63|| Starship + Super Heavy | object | `v1.2.0` | [Live](https://img2threejs.io/#/demo/starship-super-heavy) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/starship-super-heavy/createStarshipSuperHeavyModel.ts) |
+64|| Mars Cat — Measured Procedural Surfaces | character | `v1.5.1` | [Live](https://img2threejs.io/#/demo/mars-cat) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/mars-cat/createMarsCatModel.ts) |
+65|| Lee Sin — Game Character | character | `v1.5.1` | [Live](https://img2threejs.io/#/demo/leesin) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/leesin/createLeesinModel.ts) |
+66|| Dual-Sword Warrior — Procedural Character | character | `v1.5.1` | [Live](https://img2threejs.io/#/demo/girl-character-3) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/girl-character-3/createGirlCharacter3Model.ts) |
+67|| AWP \| Medusa (Minimal Wear) · V2 rebuild | object | `v1.4.4` | [Live](https://img2threejs.io/#/demo/awp-medusa-v2) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/awp-medusa-v2/createAwpMedusaModelV2.ts) |
+68|| ★ Talon Knife \| Doppler Ruby (Factory New) | object | `v1.4.4` | [Live](https://img2threejs.io/#/demo/talon-doppler-ruby) | [code](https://github.com/img2threejs/img2threejs-showcase/blob/main/src/demos/talon-doppler-ruby/createTalonDopplerRubyModel.ts) |
+69|<!-- showcase:end -->
+70|
+71|The newest finished demos, generated from the gallery's
+72|[`demos.json`](https://img2threejs.io/demos.json) by `scripts/ci/showcase_table.py`. The gallery
+73|also has work in progress. **Built with** is the version tag in each demo's own `generatedWith`
+74|record (— when it names none).
+75|
+76|The gallery source lives in [img2threejs/img2threejs-showcase](https://github.com/img2threejs/img2threejs-showcase). If this project is useful, a star on this repo helps others find it.
+77|
+78|---
+79|
+80|## What it does
+81|
+82|You give it one reference image of an object. It produces a `THREE.Group` factory written in TypeScript that recreates that object from primitives, procedural shaders, and generated geometry — with a runtime hierarchy (pivots, sockets, colliders) so the result is ready to animate, not an inert lump.
+83|
+84|It runs under Hermes, Claude Code, Codex, or OpenCode. It is agent-agnostic: wherever the docs say "agent vision" or "agent browser tool", it uses whatever the host provides — native image reading, a browser MCP, the project preview, or a user-supplied screenshot.
+85|
+86|### Subjects and detail accuracy
+87|
+88|- **Objects and characters.** Each subject is classified `object`, `character`, or `hybrid`. Objects follow the hard-surface pipeline; characters route through an anatomy-aware track (head-unit proportions, facial landmarks, pose) documented in `grimoire/character/reconstruction.md`.
+89|- **Detail-first analysis.** Before code generation the pipeline enumerates a `detailInventory` of identity-defining small details (gloss, bevel/rounding, screws/rivets, engraved or painted linework, contours, stains and wear). Every detail must map to a real component or material entry, and a strict-quality gate blocks generation until the inventory is complete. Taxonomy: `grimoire/intake/detail_inventory.md`.
+90|- **Maximum likeness for a specific person or character.** An opt-in projection-first path fits a parametric template to image landmarks, de-lights the photo, camera-matches the render, and projects the reference onto the mesh. A single image cannot guarantee 100 percent likeness, so the pipeline reports per-region confidence and asks for more views when it matters. Details: `grimoire/character/likeness_maximization.md`.
+91|- **Multi-view silhouette carving.** An opt-in `geometryDescriptor.visualHull` intersects at least two deterministic orthographic binary silhouettes into a bounded, welded voxel mesh. It records unseen areas as low-confidence rather than inventing hidden detail. Schema and runtime check: `grimoire/scripts.md`.
+92|- **CS2 weapon review gates.** Knife and Glock-18 routes use family-specific component contracts. The review records exactness tier, family identity, painted-region and projection coverage, per-region confidence, approximation notes, and versioned review-scene metadata; component-coverage and map-stripped blockout gates prevent a convincing texture from standing in for real structure. Ships with the CS2 domain plugin; see its `docs/cs2/review-gates.md`.
+93|- **Resumable local workflow.** `forge/state.py` records an ordered, evidence-backed intake/pass checklist for the generic profile and every registered domain (in-repo `character`, plus installed domain plugins such as CS2 and `animated-character` from plugin-character). `forge/next.py --state` resumes from that checklist while the existing spec, render, and review gates remain authoritative.
+94|- **Material reference pipeline.** Every visible material region can be cropped, analyzed, resolved against the versioned Three.js material registry, fitted into `ObjectSculptSpec`, rendered from controlled camera views, and accepted only after a per-region comparison gate. See [`docs/materials/README.md`](docs/materials/README.md).
+95|- **Python-assisted browser rendering.** Python may orchestrate camera batches, hashes, manifests, and deterministic diagnostics, but the target browser Three.js route remains the rendering authority. See [`grimoire/build/python_threejs_render_bridge.md`](grimoire/build/python_threejs_render_bridge.md).
+96|
+97|---
+98|
+99|## How it works
+100|
+101|A staged sculpting pipeline turns the reference image into a spec, then generates and vision-reviews one build pass at a time — `blockout → structural → form → material → surface → lighting → interaction → optimization` — self-correcting until every identity-defining feature clears its threshold. Deterministic Python scripts handle validation and gating; model tokens are spent only on visual judgment and code.
+102|
+103|**→ Full pipeline diagram, gates, self-correction logic, script reference, and the token-efficiency design: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**
+104|
+105|---
+106|
+107|## Quick start
+108|
+109|Needs **Node.js ≥ 18, Git and Python ≥ 3.10**, and one of Claude Code, Codex, OpenCode or Hermes.
+110|
+111|### 1. Install the base skill
+112|
+113|```bash
+114|npx --yes img2threejs@latest install   # links the skill into every agent it finds
+115|npx --yes img2threejs@latest doctor    # one line per agent: "managed" means installed
+116|```
+117|
+118|**Hermes users**, also link the skill into your profile (the installer only writes `~/.hermes/skills/`):
+119|
+120|```bash
+121|ln -sfn ~/.hermes/skills/img2threejs ~/.hermes/profiles/${HERMES_ACTIVE_PROFILE:-img2threejs}/skills/img2threejs
+122|```
+123|
+124|Then **restart your agent** and go to [step 4](#4-run-a-reconstruction-in-your-agent). Prefer to let
+125|your agent install it, want a manual or single-agent install, or something failed:
+126|[`docs/INSTALL.md`](docs/INSTALL.md) (paste-to-agent prompt, expected output, troubleshooting,
+127|update and uninstall, other agents such as Cursor).
+128|
+129|### 2. Install the plugin harness, if needed
+130|
+131|Skip this unless you need a plugin from the table below. Plugins come from a separate CLI, the
+132|`img2` harness (`~/.img2`); install it once:
+133|
+134|```bash
+135|npx --yes @img2threejs/img2@latest install --yes
+136|npx --yes @img2threejs/img2@latest plugins       # the live catalog
+137|```
+138|
+139|It links an `img2` command if `~/.local/bin`, `/opt/homebrew/bin` or `/usr/local/bin` is on your
+140|`PATH`; otherwise use the `npx --yes @img2threejs/img2@latest` form, or
+141|`alias img2='npx --yes @img2threejs/img2@latest'`. What it changes on your machine:
+142|[`docs/INSTALL.md` §3](docs/INSTALL.md#3-add-a-plugin-only-if-you-need-one).
+143|
+144|### 3. Choose plugins — do not install everything by default
+145|
+146|<!-- plugins:start -->
+147|| Plugin / source README | Adds | Access | Install after harness setup |
+148||---|---|---|---|
+149|| [character](https://github.com/img2threejs/plugin-character) | Character rigging and animation: skeleton from a GLB, skin conditioning, clip measurement, action design, and a twelve-check rig gate. | Public | `img2 add character --yes` |
+150|| [cs2](https://github.com/img2threejs/plugin-cs2) | Counter-Strike 2 weapon and glove skin reconstruction: intake contract, authoritative classification, finish/material recipes, and a blocking review gate. | Public | `img2 add cs2 --yes` |
+151|| [environment](https://github.com/img2threejs/plugin-environment) | Install and manage the private img2 environment plugin through the img2 harness. Authorized GitHub access is required. | **Private — authorized Git access required** | `img2 add environment --yes` |
+152|| [hello-cube](https://github.com/img2threejs/plugin-hello-cube) | Turn an image into a deterministic Three.js cube (contract exerciser) | Public | `img2 add hello-cube --yes` |
+153|| [img2glb](https://github.com/img2threejs/plugin-img2glb) | Turn an image into a GLB 3D mesh via the hosted TRELLIS space | Public | `img2 add img2glb --yes` |
+154|<!-- plugins:end -->
+155|
+156|The table above is generated from the live catalog (`scripts/ci/plugin_table.py`); list all
+157|plugins with `img2 plugins`. Open each plugin's linked README for its input requirements,
+158|dependencies and tool setup. Example (the `cs2` plugin; substitute any catalog id):
+159|
+160|```bash
+
+
+========== video-shotcraft-readme.md (304 lines) ==========
+
+--- lines 1-180 ---
+1|<div align="center">
+2|
+3|<picture>
+4|  <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/logo-mark-reverse.svg">
+5|  <source media="(prefers-color-scheme: light)" srcset="./assets/brand/logo-mark.svg">
+6|  <img alt="video-shotcraft logo" src="./assets/brand/logo-mark.svg" width="96" height="96">
+7|</picture>
+8|
+9|# video-shotcraft
+10|
+11|**English** | [中文](README_CN.md) | [日本語](README_JA.md) | [Русский](README_RU.md)
+12|
+13|[![Gallery](https://img.shields.io/badge/Gallery-live%20previews-d3923c)](https://vincentwei1021.github.io/video-shotcraft/)
+14|[![Showcase](https://img.shields.io/badge/Showcase-community%20videos-7c3aed)](https://vincentwei1021.github.io/video-shotcraft/showcase.html)
+15|
+16|[![GitHub stars](https://img.shields.io/github/stars/Vincentwei1021/video-shotcraft)](https://github.com/Vincentwei1021/video-shotcraft/stargazers)
+17|[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+18|[![Claude Code](https://img.shields.io/badge/Claude%20Code-skill-d97757)](SKILL.md)
+19|[![Codex](https://img.shields.io/badge/Codex-skill-10a37f)](SKILL.md)
+20|[![AtomGit Star](https://atomgit.com/VincentWei/video-shotcraft/star/badge.svg)](https://atomgit.com/VincentWei/video-shotcraft)
+21|
+22|<a href="https://trendshift.io/repositories/88911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-88911" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/88911" alt="Vincentwei1021%2Fvideo-shotcraft | Trendshift" width="250" height="55"/></a>
+23|
+24|<img src="./assets/readme/cover.webp" width="100%" alt="Six Gallery shots, left to right, top to bottom: graze-face-tour, logo-shrink-wordmark-lockup, panel-grid-moves, product-card-progressive-assemble, space-camera-moves · exploded-view, spotlight-hero-card">
+25|
+26|[**▶ Browse all 150 shots in the Gallery**](https://vincentwei1021.github.io/video-shotcraft/) · [**🎬 Watch the Showcase**](https://vincentwei1021.github.io/video-shotcraft/showcase.html)
+27|
+28|</div>
+29|
+30|## What it does
+31|
+32|Tell Claude Code or Codex "make a promo for my product". The agent captures your real pages, picks shots
+33|from a library of tuned motion recipes, storyboards the film, animates it with
+34|[Remotion](https://www.remotion.dev/), cuts it to the beat, adds sound design, checks every frame and hands you
+35|a finished MP4 you can keep editing.
+36|
+37|It is not a video generator. Every frame is drawn by code from your own screenshots and copy, so the result is
+38|sharp, on-brand and fully editable.
+39|
+40|**How it works**
+41|
+42|![Eight-second workflow loop: product → capture real pages → storyboard with shot recipe cards → animate in Remotion → beat sync and sound design → render and frame QA → MP4, Motion Workbench and JianYing draft](assets/readme/workflow.gif)
+43|
+44|## What's new
+45|
+46|> [!IMPORTANT]
+47|> ### 🎬 2026-10 · Shot library refresh
+48|> All 216 demos were polished and reviewed. The best versions now make up
+49|> **124 cards / 150 shots**, with fresh Gallery previews and video-shotcraft branding.
+50|
+51|- **2026-09 · [Motion Workbench](#motion-workbench).** Keep editing the delivered film in a CapCut-style browser editor.
+52|- **2026-08 · [video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft)**, the narration-video
+53|  sibling: script + voiceover in, every motion beat locked to the voice
+54|  ([78 narration previews](https://vincentwei1021.github.io/video-talkcraft/)).
+55|- **2026-08 · JianYing (CapCut CN) export.** The final film becomes an editable JianYing draft: per-shot clips,
+56|  native caption tracks, separate SFX/BGM tracks. Verified on JianYing Pro 11.2 for macOS
+57|  ([guide](references/jianying-export.md)).
+58|
+59|## ❤️ Sponsors
+60|
+61|<table>
+62|<tr>
+63|<td align="center" valign="middle" width="25%">
+64|  <a href="https://go.apimart.ai/tw-video-shotcraft"><img src="./assets/readme/sponsors/apimart.png" width="200" alt="APIMart logo"></a><br>
+65|  <a href="https://go.apimart.ai/tw-video-shotcraft"><b>APIMart</b></a>
+66|</td>
+67|<td>
+68|  <p>Thanks to APIMart for sponsoring this project! APIMart is a low-cost API platform for AI image &amp; video generation — GPT-Image-2 from $0.006/image, 160+ images per dollar. One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts, switch models without changing code. Pay-as-you-go with no monthly fee — <a href="https://go.apimart.ai/tw-video-shotcraft">sign up here</a> to get started.</p>
+69|</td>
+70|</tr>
+71|<tr>
+72|<td align="center" valign="middle" width="25%">
+73|  <a href="https://www.packyapi.ai/register?aff=l9IZ"><img src="./assets/readme/sponsors/packycode.png" width="200" alt="PackyCode logo"></a><br>
+74|  <a href="https://www.packyapi.ai/register?aff=l9IZ"><b>PackyCode</b></a>
+75|</td>
+76|<td>
+77|  <p>Access leading AI models through PackyCode with one API endpoint and one API key. Enjoy fast, reliable access with automatic failover and dedicated high-speed routes for Codex and Claude Code.</p>
+78|  <p>Get started with $1 in free credits, a discount on your first top-up, and savings of up to 80% on eligible routes. Pay in RMB with no currency conversion markups or extra top-up fees.</p>
+79|  <p><a href="https://www.packyapi.ai/register?aff=l9IZ">Get started with PackyCode →</a></p>
+80|</td>
+81|</tr>
+82|<tr>
+83|<td align="center" valign="middle" width="25%">
+84|  <a href="https://aws.amazon.com/"><img src="./assets/readme/sponsors/aws.svg" width="200" alt="AWS logo"></a><br>
+85|  <a href="https://aws.amazon.com/"><b>AWS</b></a>
+86|</td>
+87|<td>
+88|  <p>Amazon Web Services (AWS) offers reliable, scalable cloud computing services, including compute, storage and AI.</p>
+89|  <p><a href="https://aws.amazon.com/">Explore AWS →</a></p>
+90|</td>
+91|</tr>
+92|</table>
+93|
+94|## Install
+95|
+96|Built and tuned for Claude Code and Codex. The simplest way is to hand your agent the link:
+97|
+98|```text
+99|Install this skill for me: https://github.com/Vincentwei1021/video-shotcraft
+100|```
+101|
+102|Or with the [skills](https://skills.sh/) CLI:
+103|
+104|```bash
+105|npx skills add Vincentwei1021/video-shotcraft
+106|```
+107|
+108|Or by hand:
+109|
+110|```bash
+111|git clone https://github.com/Vincentwei1021/video-shotcraft.git
+112|cd video-shotcraft
+113|ln -s "$(pwd)" ~/.claude/skills/video-shotcraft   # Claude Code
+114|ln -s "$(pwd)" ~/.codex/skills/video-shotcraft    # Codex
+115|```
+116|
+117|In mainland China, clone from the AtomGit mirror if GitHub is slow:
+118|`git clone https://atomgit.com/VincentWei/video-shotcraft.git`.
+119|
+120|## Use
+121|
+122|Just describe the film. No command needed.
+123|
+124|| Say | What happens |
+125||---|---|
+126|| `Use video-shotcraft to make a promo for my product.` | The agent introduces the Ink Press template and asks whether to use it, then captures your pages and builds the film |
+127|| `Make a launch film for this repo with the Ink Press template.` | The fastest path: your screenshots, copy and logo dropped into a validated template |
+128|| `Use the deck-deal-flyin and row-embed shot cards to present this feature.` | You pick the shots by name (copy names straight from the Gallery) |
+129|| `Design a product close-up inspired by spotlight-hero-card.` | One shot, adapted to your product |
+130|
+131|## Shot library
+132|
+133|124 recipe cards in 10 categories, 150 shots in total. Search, filter and copy card names in the
+134|[Gallery](https://vincentwei1021.github.io/video-shotcraft/).
+135|
+136|<table>
+137|<tr>
+138|<td align="center" width="50%"><b>Opening & Brand</b> · 11 shots<br><img src="./assets/readme/examples/opening.webp" width="100%" alt="text-as-mask: a dashboard seen through giant letters"><br><sub>text-as-mask: the product shows through the title</sub></td>
+139|<td align="center" width="50%"><b>Camera</b> · 13 shots<br><img src="./assets/readme/examples/camera.webp" width="100%" alt="exploded-view: a page tilts in 3D and its parts fly apart"><br><sub>exploded-view: the page tilts and comes apart</sub></td>
+140|</tr>
+141|<tr>
+142|<td align="center" width="50%"><b>Transitions</b> · 19 shots<br><img src="./assets/readme/examples/transition.webp" width="100%" alt="card-flock-tumble: cards tumble into a giant word"><br><sub>card-flock-tumble: a flock of cards becomes the headline</sub></td>
+143|<td align="center" width="50%"><b>Typography</b> · 25 shots<br><img src="./assets/readme/examples/typography.webp" width="100%" alt="flying-words: feature words fly through a tunnel"><br><sub>flying-words: a word tunnel resolves into the motto</sub></td>
+144|</tr>
+145|<tr>
+146|<td align="center" width="50%"><b>UI Entrance</b> · 22 shots<br><img src="./assets/readme/examples/ui-entrance.webp" width="100%" alt="card-stack: a fan of recipe cards deals out"><br><sub>card-stack: a fan of cards deals into place</sub></td>
+147|<td align="center" width="50%"><b>Interaction</b> · 13 shots<br><img src="./assets/readme/examples/interaction.webp" width="100%" alt="palette-theme-ripple: a theme change ripples across the app"><br><sub>palette-theme-ripple: a new theme ripples across the UI</sub></td>
+148|</tr>
+149|<tr>
+150|<td align="center" width="50%"><b>Data</b> · 9 shots<br><img src="./assets/readme/examples/data.webp" width="100%" alt="axis-rescale-shock: a chart spikes and its axis rescales"><br><sub>axis-rescale-shock: the spike breaks the axis</sub></td>
+151|<td align="center" width="50%"><b>Light & Emphasis</b> · 23 shots<br><img src="./assets/readme/examples/effects.webp" width="100%" alt="spotlight-sweep: a spotlight reveals the title"><br><sub>spotlight-sweep: a stage light finds the title</sub></td>
+152|</tr>
+153|<tr>
+154|<td align="center" width="50%"><b>Rhythm</b> · 8 shots<br><img src="./assets/readme/examples/rhythm.webp" width="100%" alt="paparazzi-flash: three flashes cut between crops"><br><sub>paparazzi-flash: three flashes, three crops, one number</sub></td>
+155|<td align="center" width="50%"><b>Outro</b> · 7 shots<br><img src="./assets/readme/examples/outro.webp" width="100%" alt="input-morph-assemble: an input box becomes the logo"><br><sub>input-morph-assemble: the chat box builds the logo</sub></td>
+156|</tr>
+157|</table>
+158|
+159|Each card lives in `references/shots/<category>/<card>.md`, with its Remotion implementation in
+160|`demos/<category>/<card>/` (see [demos/README.md](demos/README.md) for how to wire one into your project).
+161|
+162|## Motion Workbench
+163|
+164|After delivery the skill opens a CapCut-style editor in your browser
+165|(`node workbench/scripts/open.mjs <project>`). The film is split into shot, transition, caption and SFX tracks
+166|exactly as authored. Select any shot to edit its copy, font sizes and colours, move, trim or speed-ramp clips,
+167|drag in any of the 150 library shots, then export with Remotion. Preview and render are frame-identical.
+168|
+169|![Motion Workbench](workbench/docs/overview.png)
+170|
+171|[Workbench guide, every panel with screenshots](workbench/GUIDE.md) (Chinese) ·
+172|[Integration contract](references/workbench.md)
+173|
+174|## What you get
+175|
+176|| Output | Details |
+177||---|---|
+178|| Final film | `MP4`, 1920×1080, 30 fps, h264, with music and sound design |
+179|| Remotion project | The full source of your film: every shot is a React component you or the agent can change |
+180|| Motion Workbench | Opens after delivery: tracks, inspector, retime, swap shots, export ([details](#motion-workbench)) |
+
+
+========== hyperframes-readme.md (348 lines) ==========
+
+--- lines 1-220 ---
+1|<p align="center">
+2|  <picture>
+3|    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/dark.svg">
+4|    <source media="(prefers-color-scheme: light)" srcset="docs/logo/light.svg">
+5|    <img alt="HyperFrames" src="docs/logo/light.svg" width="300">
+6|  </picture>
+7|</p>
+8|
+9|<p align="center">
+10|  <a href="https://www.npmjs.com/package/hyperframes"><img src="https://img.shields.io/npm/v/hyperframes.svg?style=flat" alt="npm version"></a>
+11|  <a href="https://www.npmjs.com/package/hyperframes"><img src="https://img.shields.io/npm/dm/hyperframes.svg?style=flat" alt="npm downloads"></a>
+12|  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License"></a>
+13|  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/node-%3E%3D22-brightgreen" alt="Node.js"></a>
+14|  <a href="https://discord.gg/EbK98HBPdk"><img src="https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+15|</p>
+16|
+17|<p align="center"><b>Write HTML. Render video. Built for agents.</b></p>
+18|
+19|<p align="center">
+20|  <a href="https://www.hyperframes.dev/studio">Studio</a> |
+21|  <a href="https://hyperframes.heygen.com/quickstart">Quickstart</a> |
+22|  <a href="https://hyperframes.heygen.com/showcase">Showcase</a> |
+23|  <a href="https://www.hyperframes.dev/">Playground</a> |
+24|  <a href="https://hyperframes.heygen.com/catalog/blocks/data-chart">Catalog</a> |
+25|  <a href="https://hyperframes.heygen.com/introduction">Docs</a> |
+26|  <a href="https://discord.gg/EbK98HBPdk">Discord</a>
+27|</p>
+28|
+29|<p align="center">
+30|  <img src="https://github.com/user-attachments/assets/f6ff9fae-f33d-4f68-bd54-f3ed4ba6473b" alt="HyperFrames app opening from the Dock: native Mac and Linux app now available" width="800">
+31|</p>
+32|
+33|HyperFrames is an open-source framework for turning HTML, CSS, media, and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents with skills, or as the rendering core behind hosted authoring workflows.
+34|
+35|Using Claude Code, Codex, Cursor, or another coding agent? Run `npx hyperframes skills update` once, then ask your agent to make a video.
+36|
+37|## Quick Start
+38|
+39|### With an AI coding agent
+40|
+41|For Claude Code, install the versioned plugin:
+42|
+43|```bash
+44|claude plugin marketplace add heygen-com/hyperframes
+45|claude plugin install hyperframes@hyperframes
+46|```
+47|
+48|To enable auto-update for the **hyperframes** marketplace, run `claude` in a
+49|terminal in your project. In Claude Code's terminal UI, run `/plugin`, then select
+50|**Marketplaces** → **hyperframes** → **Enable auto-update**. Afterward, use
+51|`/hyperframes:hyperframes`. See the [plugin guide](docs/guides/plugins.mdx)
+52|for Copilot, VS Code, Cursor, Gemini CLI, updates, and migration.
+53|
+54|For standalone skills (including OpenCode), use:
+55|
+56|```bash
+57|npx skills add heygen-com/hyperframes
+58|```
+59|
+60|> The picker opens with nothing pre-selected — the **Core Skills** group is all you need; `/slideshow`, `/remotion-to-hyperframes` and `/figma` install on demand. Agents and non-interactive runs should use `npx hyperframes skills update` instead — it installs exactly the core set, whereas `skills add --all` installs all 7 published skills. The six repo-internal skills under `.claude/skills` / `.agents/skills` are excluded by default. For the full published set use `npx hyperframes skills`.
+61|>
+62|> `skills add` resolves the skills.sh registry blob, which can lag `main` by hours. `npx hyperframes skills update` installs from the current `main`, so reach for it when you need the newest copy of a skill.
+63|
+64|Try a prompt like:
+65|
+66|> Using `/hyperframes`, create a 10-second product intro with a fade-in title, a background video, and subtle background music.
+67|
+68|The skills teach agents the HyperFrames production loop: plan the video, write valid HTML, wire seekable animations, add media, lint, preview, and render. They work with Claude Code, Codex, Cursor, Gemini CLI, IBM Bob, and other coding agents that support skills.
+69|
+70|## Skills
+71|
+72|HyperFrames ships 7 skills. Make any video by asking for it; the `/hyperframes` skill carries the contract and the references (film, captions, overlays, motion, look). Read it first.
+73|
+74|For standalone installation, default to the **core set** (`/hyperframes`, `/hyperframes-cli`, `/hyperframes-registry`, `/media-use`). `npx hyperframes skills update` installs exactly that from anywhere; the interactive picker (`npx skills add heygen-com/hyperframes`) lists it as the "Core Skills" group, nothing pre-selected. The picker is interactive-only — a non-interactive or agent run without `--skill` installs all 7. Use `npx skills add heygen-com/hyperframes --all` to install the complete published set deliberately (skips the picker), or `npx skills add heygen-com/hyperframes --skill <name>` for just one (bare name, no leading `/`).
+75|
+76|Standalone installs stay lean after that: `npx hyperframes init` installs the **core set** only when it is missing and never touches a skill you already have (`npx hyperframes skills update` refreshes them, and never removes one); `/figma`, `/slideshow` and `/remotion-to-hyperframes` install **on demand** with `npx hyperframes skills update <name>`. Nothing re-pulls the full set behind your back.
+77|
+78|### Plugin packages
+79|
+80|Plugins bundle the full skill catalog and use their agent's update manager.
+81|`bun run package:agent-plugin` builds the committed portable ZIP, source metadata,
+82|and SHA-256 checksum. See the [maintainer checklist](docs/contributing/agent-plugins.mdx).
+83|
+84|### Upload to Codex
+85|
+86|Build the upload-ready Codex plugin archive from the committed `HEAD` version of the manifest, brand assets, and skills:
+87|
+88|```bash
+89|bun run package:codex-plugin
+90|```
+91|
+92|This writes `dist/hyperframes-plugin.zip` with a `hyperframes/` root folder and fails if the archive exceeds Codex's 100 MB upload limit.
+93|
+94|### Core set
+95|
+96|| Skill                   | Use when                                                                                                                                                                                                                                                                                            |
+97|| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+98|| `/hyperframes`          | **Read first** for any request to make, edit, animate or render a video, motion graphic, captions or overlays with HyperFrames (HTML rendered to video). Holds the render contract and the work loop, and points to the references for format, motion, look, captions, whole films and storyboards. |
+99|| `/hyperframes-cli`      | The HyperFrames CLI by job — scaffold, check, look at frames, edit the timeline, preview, render locally or in the cloud, publish, project history — plus reading its JSON and recovering from build or render failures.                                                                            |
+100|| `/hyperframes-registry` | About 450 ready-made blocks and components installed as editable source — transitions, overlays, titles, kinetic type, captions, charts, maps, 3D, camera moves. Use before hand-building any named visual; also for `hyperframes add` and `catalog`.                                               |
+101|| `/media-use`            | Get or make any media for a video — music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks — with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull.                       |
+102|
+103|### On demand
+104|
+105|| Skill                      | Use when                                                                                                                                                                                              |
+106|| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+107|| `/figma`                   | Bring Figma into a video — rendered assets, brand tokens, components, storyboard frames as reconstructed motion, shaders and connector-assisted motion. Use when you paste a figma.com link.          |
+108|| `/slideshow`               | A presentation, pitch deck or interactive deck — discrete slides, fragment reveals, branching, hotspot navigation, presenter mode with speaker notes. Output is a navigable deck, not a rendered MP4. |
+109|| `/remotion-to-hyperframes` | Bringing existing video code or footage into HyperFrames (Remotion first; also Motion Canvas, Lottie, Three.js, canvas, other tools' renders), verified frame by frame.                               |
+110|
+111|For visual design handoff workflows, see the [Claude Design guide](https://hyperframes.heygen.com/guides/claude-design) and [Open Design guide](https://hyperframes.heygen.com/guides/open-design).
+112|
+113|### Manually with the CLI
+114|
+115|```bash
+116|npx hyperframes init my-video
+117|cd my-video
+118|npx hyperframes preview      # preview in browser with live reload
+119|npx hyperframes render       # render to MP4
+120|```
+121|
+122|**Requirements:** Node.js 22+, FFmpeg
+123|
+124|## What You Can Build
+125|
+126|Need ideas? Browse the [Showcase](https://hyperframes.heygen.com/showcase) for finished videos you can watch, read, run, and remix.
+127|
+128|- Product launch videos and feature announcements
+129|- PR walkthroughs with animated code diffs, narration, and captions
+130|- Data visualizations, chart races, and map animations
+131|- Social videos with kinetic captions, overlays, and music
+132|- Docs-to-video, PDF-to-video, and site-tour explainers
+133|- Reusable motion graphics for automated content pipelines
+134|
+135|## Frame.md
+136|
+137|**frame.md — your design system, ready for video.**
+138|
+139|Every brand has a `design.md`. None of them were written for a camera. `frame.md` is the missing translation layer: it takes your web-context design spec and inverts it for the frame — the same tokens, the same rules, but rewritten so an AI agent can compose a promo video without guessing at scale or reaching for web chrome.
+140|
+141|The output is a `DESIGN.md` superset your whole toolchain can read. Atoms stay sacred. Composition stays free. Numbers come from the script.
+142|
+143|<table>
+144|  <tr>
+145|    <td width="50%" align="center">
+146|      <a href="https://www.hyperframes.dev/design/biennale-yellow"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/biennale-yellow.png" alt="Biennale Yellow" width="100%"></a>
+147|      <br><b><a href="https://www.hyperframes.dev/design/biennale-yellow">Biennale Yellow</a></b>
+148|    </td>
+149|    <td width="50%" align="center">
+150|      <a href="https://www.hyperframes.dev/design/blockframe"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/blockframe.png" alt="BlockFrame" width="100%"></a>
+151|      <br><b><a href="https://www.hyperframes.dev/design/blockframe">BlockFrame</a></b>
+152|    </td>
+153|  </tr>
+154|  <tr>
+155|    <td width="50%" align="center">
+156|      <a href="https://www.hyperframes.dev/design/blue-professional"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/blue-professional.png" alt="Blue Professional" width="100%"></a>
+157|      <br><b><a href="https://www.hyperframes.dev/design/blue-professional">Blue Professional</a></b>
+158|    </td>
+159|    <td width="50%" align="center">
+160|      <a href="https://www.hyperframes.dev/design/bold-poster"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/bold-poster.png" alt="Bold Poster" width="100%"></a>
+161|      <br><b><a href="https://www.hyperframes.dev/design/bold-poster">Bold Poster</a></b>
+162|    </td>
+163|  </tr>
+164|  <tr>
+165|    <td width="50%" align="center">
+166|      <a href="https://www.hyperframes.dev/design/broadside"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/broadside.png" alt="Broadside" width="100%"></a>
+167|      <br><b><a href="https://www.hyperframes.dev/design/broadside">Broadside</a></b>
+168|    </td>
+169|    <td width="50%" align="center">
+170|      <a href="https://www.hyperframes.dev/design/capsule"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/capsule.png" alt="Capsule" width="100%"></a>
+171|      <br><b><a href="https://www.hyperframes.dev/design/capsule">Capsule</a></b>
+172|    </td>
+173|  </tr>
+174|  <tr>
+175|    <td width="50%" align="center">
+176|      <a href="https://www.hyperframes.dev/design/cartesian"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/cartesian.png" alt="Cartesian" width="100%"></a>
+177|      <br><b><a href="https://www.hyperframes.dev/design/cartesian">Cartesian</a></b>
+178|    </td>
+179|    <td width="50%" align="center">
+180|      <a href="https://www.hyperframes.dev/design/cobalt-grid"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/cobalt-grid.png" alt="Cobalt Grid" width="100%"></a>
+181|      <br><b><a href="https://www.hyperframes.dev/design/cobalt-grid">Cobalt Grid</a></b>
+182|    </td>
+183|  </tr>
+184|  <tr>
+185|    <td width="50%" align="center">
+186|      <a href="https://www.hyperframes.dev/design/coral"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/coral.png" alt="Coral" width="100%"></a>
+187|      <br><b><a href="https://www.hyperframes.dev/design/coral">Coral</a></b>
+188|    </td>
+189|    <td width="50%" align="center">
+190|      <a href="https://www.hyperframes.dev/design/creative-mode"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/creative-mode.png" alt="Creative Mode" width="100%"></a>
+191|      <br><b><a href="https://www.hyperframes.dev/design/creative-mode">Creative Mode</a></b>
+192|    </td>
+193|  </tr>
+194|</table>
+195|
+196|Browse and remix them all at [hyperframes.dev/design](https://www.hyperframes.dev/design).
+197|
+198|## How It Works
+199|
+200|Define a video as HTML. Add data attributes for timing and tracks. Use GSAP, CSS, Lottie, Three.js, Anime.js, WAAPI, or your own frame adapter for seekable animation.
+201|
+202|```html
+203|<div id="stage" data-composition-id="launch" data-start="0" data-width="1920" data-height="1080">
+204|  <video
+205|    class="clip"
+206|    data-start="0"
+207|    data-duration="6"
+208|    data-track-index="0"
+209|    src="intro.mp4"
+210|    muted
+211|    playsinline
+212|  ></video>
+213|
+214|  <h1 id="title" class="clip" data-start="1" data-duration="4" data-track-index="1">Launch day</h1>
+215|
+216|  <audio
+217|    data-start="0"
+218|    data-duration="6"
+219|    data-track-index="2"
+220|    data-volume="0.5"
+
+
+========== penpot-readme.md (172 lines) ==========
+
+--- lines 1-220 ---
+1|<img width="100%" src="https://github.com/user-attachments/assets/da17b160-f289-436f-b140-972083a08602" />
+2|
+3|[uri_license]: https://www.mozilla.org/en-US/MPL/2.0
+4|[uri_license_image]: https://img.shields.io/badge/MPL-2.0-blue.svg
+5|
+6|<p align="center">
+7|  <a href="https://www.digitalpublicgoods.net/r/penpot" rel="nofollow">
+8|    <img alt="Verified DPG" src="https://img.shields.io/badge/Verified-DPG-3333AB?logo=data:image/svg%2bxml;base64,PHN2ZyB3aWR0aD0iMzEiIGhlaWdodD0iMzMiIHZpZXdCb3g9IjAgMCAzMSAzMyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE0LjIwMDggMjEuMzY3OEwxMC4xNzM2IDE4LjAxMjRMMTEuNTIxOSAxNi40MDAzTDEzLjk5MjggMTguNDU5TDE5LjYyNjkgMTIuMjExMUwyMS4xOTA5IDEzLjYxNkwxNC4yMDA4IDIxLjM2NzhaTTI0LjYyNDEgOS4zNTEyN0wyNC44MDcxIDMuMDcyOTdMMTguODgxIDUuMTg2NjJMMTUuMzMxNCAtMi4zMzA4MmUtMDVMMTEuNzgyMSA1LjE4NjYyTDUuODU2MDEgMy4wNzI5N0w2LjAzOTA2IDkuMzUxMjdMMCAxMS4xMTc3TDMuODQ1MjEgMTYuMDg5NUwwIDIxLjA2MTJMNi4wMzkwNiAyMi44Mjc3TDUuODU2MDEgMjkuMTA2TDExLjc4MjEgMjYuOTkyM0wxNS4zMzE0IDMyLjE3OUwxOC44ODEgMjYuOTkyM0wyNC44MDcxIDI5LjEwNkwyNC42MjQxIDIyLjgyNzdMMzAuNjYzMSAyMS4wNjEyTDI2LjgxNzYgMTYuMDg5NUwzMC42NjMxIDExLjExNzdMMjQuNjI0MSA5LjM1MTI3WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==">
+9|  </a>
+10|  <a href="https://community.penpot.app" rel="nofollow">
+11|    <img alt="Penpot Community" src="https://img.shields.io/discourse/posts?server=https%3A%2F%2Fcommunity.penpot.app">
+12|  </a>
+13|  <a href="https://tree.taiga.io/project/penpot/" rel="nofollow">
+14|    <img alt="Managed with Taiga.io" src="https://img.shields.io/badge/managed%20with-TAIGA.io-709f14.svg">
+15|  </a>
+16|  <a href="https://gitpod.io/#https://github.com/penpot/penpot" rel="nofollow">
+17|    <img alt="Gitpod ready-to-code" src="https://img.shields.io/badge/Gitpod-ready--to--code-blue?logo=gitpod">
+18|  </a>
+19|</p>
+20|
+21|<p align="center">
+22|  <a href="https://penpot.app/"><b>Website</b></a>  •
+23|  <a href="https://help.penpot.app/user-guide/"><b>User Guide</b></a>  •
+24|  <a href="https://penpot.app/learning-center"><b>Learning Center</b></a>  •
+25|  <a href="https://community.penpot.app/"><b>Community</b></a>
+26|</p>
+27|<p align="center">
+28|  <a href="https://www.youtube.com/@Penpot"><b>Youtube</b></a>  •
+29|  <a href="https://peertube.kaleidos.net/a/penpot_app/video-channels"><b>Peertube</b></a>  •
+30|  <a href="https://www.linkedin.com/company/penpot/"><b>Linkedin</b></a>  •
+31|  <a href="https://instagram.com/penpot.app"><b>Instagram</b></a>  •
+32|  <a href="https://fosstodon.org/@penpot/"><b>Mastodon</b></a>  •
+33|  <a href="https://bsky.app/profile/penpot.app"><b>Bluesky</b></a>  •
+34|  <a href="https://twitter.com/penpotapp"><b>X</b></a>
+35|</p>
+36|
+37|[Penpot video](https://github.com/user-attachments/assets/7c67fd7c-04d3-4c9b-88ec-b6f5e23f8332)
+38|
+39|Penpot is the open-source design platform for teams that build digital products at scale.
+40|
+41|Penpot’s key strength lies in giving you **full ownership of your design infrastructure**. Built on open source and designed for [self-hosting](https://help.penpot.app/technical-guide/getting-started/), it puts teams in complete control of their design environment supporting strict compliance and governance requirements. Whether used in the **browser or deployed on your own servers**, Penpot **works with open standards** like SVG, CSS, HTML, and JSON. 
+42|
+43|Real-time collaboration strengthens this foundation, helping teams scale and bring design closer to the product through top-tier capabilities. Additionally, developers feel at home using Penpot, because design is expressed as code, enabling a direct translation and shipping products faster. 
+44|
+45|Best-in-class native [Design Tokens](https://penpot.dev/collaboration/design-tokens) provide a single source of truth between design and development. They ensure consistency, improve collaboration, and make it easier to manage complex design systems.
+46|
+47|The [MCP server](https://penpot.app/penpot-mcp-server) takes it further by enabling multi-directional workflows between design and code. A [powerful open API](https://help.penpot.app/mcp/#quick-start) and plugin system makes the workspace programmable, enabling automation, AI-driven workflows, and integrations with the tools and systems you already use.
+48|
+49|With [CSS Grid and Flex Layout](https://help.penpot.app/user-guide/designing/flexible-layouts/), teams can design responsive interfaces that behave like real code from the start.
+50|
+51|Combined, these features turn Penpot into a **full-stack design platform** for building scalable design systems and fully integrated product development processes.
+52|
+53|If your organization is scaling and needs extra support, we’re here to help. [Talk to us](https://penpot.app/talk-to-us)
+54|
+55|## Table of contents ##
+56|
+57|- [Why Penpot](#why-penpot)
+58|- [Getting Started](#getting-started)
+59|- [Penpot Enterprise](#penpot-enterprise)
+60|- [Community](#community)
+61|- [Contributing](#contributing)
+62|- [Resources](#resources)
+63|- [License](#license)
+64|
+65|## Why Penpot ##
+66|
+67|Penpot connects design, code, and AI workflows through a code-based approach, making designs readable by developers and AI via the MCP server. This approach helps teams ship what’s actually designed and manage design systems at scale with powerful design tokens. As a self-hosted, open-source and real-time collaboration platform, Penpot offers full flexibility, security, and ownership without vendor lock-in. Learn more about [why Penpot](https://penpot.app/why-penpot) is the platform for your team.
+68|
+69|### Plugin system ###
+70|
+71|[Penpot plugins](https://penpot.app/penpothub/plugins) let you expand the platform's capabilities, give you the flexibility to integrate it with other apps, and design custom solutions.
+72|
+73|### Designed for developers ###
+74|
+75|Penpot was built to serve both designers and developers and create a fluid design-code process. You have the choice to enjoy real-time collaboration or play "solo".
+76|
+77|### Inspect mode ###
+78|
+79|Work with ready-to-use code and make your workflow easy and fast. The inspect tab gives instant access to SVG, CSS and HTML code.
+80|
+81|### Integrations ###
+82|
+83|Penpot offers [integration](https://penpot.app/integrations-api) into the development toolchain, thanks to its support for webhooks and an API accessible through access tokens.
+84|
+85|### Building Design Systems: design tokens, components and variants ###
+86|
+87|Penpot brings [design systems](https://penpot.app/design/design-systems) to code-minded teams: a single source of truth with native Design Tokens, Components, and Variants for scalable, reusable, and consistent UI across projects and platforms.
+88|
+89|<img width="100%" alt="Penpot Design Systems" src="https://github.com/user-attachments/assets/cce75ad6-f783-473f-8803-da9eb8255fef">
+90|
+91|## Getting started ##
+92|
+93|Penpot is the only design & prototype platform that is deployment agnostic. You can use it in our [SAAS](https://design.penpot.app) or deploy it anywhere.
+94|
+95|Learn how to install it with Docker, Kubernetes, Elestio or other options on [our website](https://penpot.app/self-host).
+96|
+97|## Penpot Enterprise ##
+98|
+99|[Penpot Enterprise](https://help.penpot.app/user-guide/account-teams/enterprise-plan/) is our paid plan for organizations that need to scale their design work across multiple teams with advanced governance, security, and administration. Manage teams and access from a centralized **Admin Console**, configure advanced permissions, and connect your **identity provider through SSO**. Available for cloud and self-hosted environments, it combines enterprise controls with Penpot’s open-source foundation and open standards.
+100|
+101|<img width="100%" height="1010" alt="2" src="https://github.com/user-attachments/assets/243e796e-a140-481a-b68f-b24be6a70e37" />
+102|
+103|## Community ##
+104|
+105|We love the Open Source software community. Contributing is our passion and if it’s yours too, participate and [improve](https://community.penpot.app/c/help-us-improve-penpot/7) Penpot. All your designs, code and ideas are welcome!
+106|
+107|Want to go a step further? Become a [Penpot Ambassador](https://penpot.app/ambassador-program) and help grow the Penpot community in your region while contributing to a global, open design ecosystem.
+108|
+109|If you need help or have any questions; if you’d like to share your experience using Penpot or get inspired; if you’d rather meet our community of developers and designers, [join our Community](https://community.penpot.app/)!
+110|
+111|Categories include:
+112|
+113|- [Ask the Community](https://community.penpot.app/c/ask-for-help-using-penpot/6)
+114|- [Troubleshooting](https://community.penpot.app/c/technical/8)
+115|- [Help us Improve Penpot](https://community.penpot.app/c/help-us-improve-penpot/7)
+116|- [Events and Announcements](https://community.penpot.app/c/announcements/5)
+117|- [Penpot in your language](https://community.penpot.app/c/penpot-in-your-language/12)
+118|- [Education](https://community.penpot.app/c/education/28)
+119|
+120|<img width="100%" alt="Pentpot Community" src="https://github.com/user-attachments/assets/4b2a4360-12b5-4994-bd45-641449f86c4e" />
+121|
+122|### Code of Conduct ###
+123|
+124|Anyone who contributes to Penpot, whether through code, in the community, or at an event, must adhere to the
+125|[code of conduct](https://help.penpot.app/contributing-guide/coc/) and foster a positive and safe environment.
+126|
+127|### Contributing ###
+128|
+129|Any contribution will make a difference to improve Penpot. How can you get involved?
+130|
+131|Choose your way:
+132|
+133|- Create and [share Libraries & Templates](https://penpot.app/libraries-templates.html) that will be helpful for the community.
+134|- Invite your [team to join](https://design.penpot.app/#/auth/register).
+135|- Give this repo a star and follow us on Social Media: [Mastodon](https://fosstodon.org/@penpot/), [Youtube](https://www.youtube.com/c/Penpot), [Instagram](https://instagram.com/penpot.app), [Linkedin](https://www.linkedin.com/company/penpotdesign),  [Peertube](https://peertube.kaleidos.net/a/penpot_app), [X](https://twitter.com/penpotapp) and [BlueSky](https://bsky.app/profile/penpot.app).
+136|- Participate in the [Community](https://community.penpot.app/) space by asking and answering questions; reacting to others’ articles;  opening your own conversations and following along on decisions affecting the project.
+137|- Report bugs with our easy [guide for bugs hunting](https://help.penpot.app/contributing-guide/reporting-bugs/) or [GitHub issues](https://github.com/penpot/penpot/issues).
+138|- Become a [translator](https://help.penpot.app/contributing-guide/translations).
+139|- Give feedback: [Email us](mailto:support@penpot.app).
+140|- **Contribute to Penpot's code:** [Watch this video](https://www.youtube.com/watch?v=TpN0osiY-8k) by Alejandro Alonso, CIO and developer at Penpot, where he gives us a hands-on demo of how to use Penpot’s repository and make changes in both front and back end.
+141|
+142|To find (almost) everything you need to know on how to contribute to Penpot, refer to the [contributing guide](https://help.penpot.app/contributing-guide/).
+143|
+144|<img width="100%" alt="Penpot hub" src="https://github.com/user-attachments/assets/0abc02f0-625c-45ab-ad81-4927bec7a055" />
+145|
+146|## Resources ##
+147|
+148|You can ask and answer questions, have open-ended conversations, and follow along on decisions affecting the project.
+149|
+150|💾 [Documentation](https://help.penpot.app/technical-guide/)
+151|
+152|🚀 [Getting Started](https://help.penpot.app/technical-guide/getting-started/)
+153|
+154|✏️ [Tutorials](https://www.youtube.com/playlist?list=PLgcCPfOv5v54WpXhHmNO7T-YC7AE-SRsr)
+155|
+156|🏘️ [Architecture](https://help.penpot.app/technical-guide/developer/architecture/)
+157|
+158|📚 [Dev Diaries](https://penpot.app/dev-diaries.html)
+159|
+160|🧑‍🏫​ [UI Design Course](https://penpot.app/courses/)
+161|
+162|
+163|## License ##
+164|
+165|```
+166|This Source Code Form is subject to the terms of the Mozilla Public
+167|License, v. 2.0. If a copy of the MPL was not distributed with this
+168|file, You can obtain one at http://mozilla.org/MPL/2.0/.
+169|
+170|Copyright (c) KALEIDOS SUBSIDIARY SL
+171|```
+172|Penpot is a Kaleidos’ [open source project](https://kaleidos.net/)
+
+
+========== remotion-readme.md (97 lines) ==========
+
+--- lines 1-160 ---
+1|<p align="center">
+2|  <a href="https://github.com/remotion-dev/logo">
+3|    <picture>
+4|      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
+5|      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
+6|    </picture>
+7|  </a>
+8|</p>
+9|
+10|[![Discord Shield](https://img.shields.io/discord/809501355504959528?color=000000&label=Discord&logo=fdgssdf)](https://remotion.dev/discord)
+11|[![NPM Version](https://img.shields.io/npm/v/remotion.svg?style=flat&color=black)](https://www.npmjs.org/package/remotion)
+12|[![NPM Downloads](https://img.shields.io/npm/dm/remotion.svg?style=flat&color=black&label=Downloads)](https://npmcharts.com/compare/remotion?minimal=true)
+13|<a href="https://twitter.com/remotion"><img src="https://img.shields.io/twitter/follow/remotion?label=Twitter&color=black" alt="Twitter"></a>
+14|
+15|Video tools for the agent era.
+16|
+17|## Video Creation
+18|
+19|- **Make videos agentically**: Turn your idea into a video using your coding agent.
+20|- **Make videos interactively**: Edit and animate using drag and drop.
+21|- **Make videos programmatically**: Connect to data, and manage complexity with code.
+22|
+23|React Code is the source of truth. Switch your workflow at any point.
+24|
+25|## Video Automation
+26|
+27|- **Design systems**: Create a library of animated assets for your organization.
+28|- **Batch rendering**: Render millions of videos on your own infrastructure.
+29|- **Applications**: Publish a simple tool or a complex video editor.
+30|
+31|## Get started
+32|
+33|If you already have Node.JS installed, type
+34|
+35|```console
+36|npx create-video@latest
+37|```
+38|
+39|to get started. Otherwise, read the [installation page](https://www.remotion.dev/docs/) in the documentation.
+40|
+41|## Discover Remotion
+42|
+43|Remotion is extensively documented over more than 1000 pages.
+44|
+45|- Get Started
+46|  - [Installation](https://remotion.dev/docs)
+47|  - [Agent Skills](https://www.remotion.dev/docs/ai/skills)
+48|  - [Prompts](https://www.remotion.dev/prompts)
+49|  - [Templates](https://remotion.dev/templates)
+50|- Components
+51|  - [Elements](https://remotion.dev/elements)
+52|  - [Effects](https://remotion.dev/effects)
+53|  - [Shapes](https://remotion.dev/docs/shapes)
+54|  - [Transitions](https://remotion.dev/transitions)
+55|  - [Sound Effects](https://remotion.dev/docs/sfx)
+56|  - [Captions](https://remotion.dev/docs/captions)
+57|  - [Fonts](https://remotion.dev/docs/fonts)
+58|- Rendering
+59|  - [Node.js APIs](https://www.remotion.dev/docs/ssr)
+60|  - [Lambda](https://www.remotion.dev/docs/lambda)
+61|  - [Vercel](https://www.remotion.dev/docs/vercel-sandbox)
+62|  - [Client-side rendering](https://www.remotion.dev/docs/client-side-rendering/)
+63|  - [Comparison of options](https://remotion.dev/docs/compare-ssr)
+64|- Making apps
+65|  - [Player](https://remotion.dev/docs/player)
+66|  - [Editor Starter](https://remotion.dev/editor-starter)
+67|  - [Mediabunny](https://remotion.dev/docs/mediabunny)
+68|- Community
+69|  - [Discord](https://remotion.dev/discord)
+70|  - [Experts](https://remotion.dev/experts)
+71|  - [Resources](https://remotion.dev/resources)
+72|  - [Contributing](https://remotion.dev/contributing)
+73|  - Follow us on [X](https://x.com/remotion), [YouTube](https://youtube.com/@remotion_dev), [Instagram](https://instagram.com/remotion), [LinkedIn](https://linkedin.com/company/remotion)
+74|- Commercial
+75|  - [License](https://remotion.dev/license)
+76|  - [Store](https://remotion.pro/store)
+77|  - [About Remotion](https://remotion.dev/about)
+78|  - [Showcase](https://remotion.dev/showcase)
+79|- Help
+80|  - [Support](https://remotion.dev/support)
+81|  - [Discord](https://remotion.dev/discord)
+82|  - [Search](https://remotion.dev/search)
+83|  - [Ask AI](https://remotion.dev/ai)
+84|  - [GitHub Issues](https://github.com/remotion-dev/remotion/issues)
+85|
+86|## Documentation
+87|
+88|Documentation: [**remotion.dev/docs**](https://www.remotion.dev/docs)  
+89|API Reference: [**remotion.dev/api**](https://www.remotion.dev/api)
+90|
+91|## License
+92|
+93|Be aware of that Remotion has a special license and requires obtaining a company license in some cases. Read the [LICENSE](LICENSE.md) page for more information.
+94|
+95|## Contributing
+96|
+97|Please read [CONTRIBUTING.md](CONTRIBUTING.md) to learn about contributing to this project.
+
+
+========== lemo-opuscar-readme.md (391 lines) ==========
+
+--- lines 1-160 ---
+1|<div align="center">
+2|
+3|# Lemo-Opuscar
+4|
+5|**A toolbox of film styles made in code: <!--n-->59<!--/n--> ready to use, and your own.**<br>
+6|Pick a style or make one from scratch, bring your story, and let your coding agent direct.<br>
+7|<sub><!--n-->59<!--/n--> 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 <a href="README.zh-CN.md">简体中文说明</a></sub>
+8|
+9|<a href="https://lemomo-ai.github.io/lemo-opuscar/"><img alt="Watch the gallery" src="https://img.shields.io/badge/-%E2%96%B6%20Watch%20the%20gallery-E8553A?style=for-the-badge"></a> <a href="README.zh-CN.md"><img alt="简体中文" src="https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-555?style=for-the-badge"></a> <a href="https://github.com/lemomo-ai/lemo-opuscar/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/lemomo-ai/lemo-opuscar?style=for-the-badge&color=F5B700&label=stars"></a> <a href="#licence"><img alt="MIT · CC BY 4.0" src="https://img.shields.io/badge/licence-MIT%20%C2%B7%20CC%20BY%204.0-2EA44F?style=for-the-badge"></a>
+10|
+11|<a href="https://trendshift.io/repositories/262645?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-262645" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/262645/daily?language=JavaScript" alt="lemomo-ai%2Flemo-opuscar | Trendshift" width="250" height="55"/></a>
+12|
+13|⚠️ **Built for Claude.** The styles are tuned for Claude Opus 5.5;<br>
+14|other models may not reproduce them well, so use them with care.
+15|
+16|🆕 **2026-10-22 · [Edit & Documentary](https://lemomo-ai.github.io/lemo-opuscar/#edit-documentary)**: 8 styles cut from real footage, documents and data. [See them ↓](#edit--documentary)<br>
+17|🆕 **2026-10-22 · [Make a style your own](#make-a-style-your-own)**: change a style or start blank, and keep it. [See how ↓](#make-a-style-your-own)<br>
+18|🆕 **2026-10-16 · [Evidence Films](https://lemomo-ai.github.io/lemo-opuscar/#evidence-films)**: 8 styles that film real material, every number sourced. [See them ↓](#evidence-films)
+19|
+20|<sub>Official repo: [github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · by Lemomo ([@lemomo_ai](https://x.com/lemomo_ai))</sub>
+21|
+22|</div>
+23|
+24|## 🎬 Feature presentation: OPUSCAR 98
+25|
+26|<table><tr>
+27|<td width="50%" valign="top"><a href="https://lemomo-ai.github.io/lemo-opuscar/opuscar98/"><img src="docs/opuscar98.jpg" alt="OPUSCAR 98 — 98 Years of Best Picture"></a><br><b>▶ The film</b> · 1927 – 2025 · 6:31<br><sub>One Clawd walks through all 98 Best Picture winners, each one redrawn in a style that fits the film.</sub></td>
+28|<td width="50%" valign="top"><a href="https://lemomo-ai.github.io/lemo-opuscar/opuscar98/#styles"><img src="docs/opuscar98-styles.jpg" alt="OPUSCAR 98 — all 98 styles open"></a><br><b>All 98 styles, open</b> · 77 in 2D · 4 in 2.5D · 17 in 3D<br><sub>Each film's style, a frame and a style prompt to reuse on your own topic.</sub></td>
+29|</tr></table>
+30|
+31|<div align="center">
+32|
+33|Every frame, every note and every cut was written in code by Claude Opus 5.5.<br>
+34|[**▶ Watch**](https://lemomo-ai.github.io/lemo-opuscar/opuscar98/) · [**All 98 styles**](https://lemomo-ai.github.io/lemo-opuscar/opuscar98/#styles) · [**Download 1080p**](https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/opuscar98.mp4)
+35|
+36|</div>
+37|
+38|## 👋 About me
+39|
+40|I'm **Lemomo** ([@lemomo-ai](https://github.com/lemomo-ai)). More about me on my profile.
+41|
+42|> **Not an awesome list.** Every film here was made by me, with Claude Opus 5.5.<br>
+43|> The styles are tuned for Opus 5.5; other models may not reproduce them.
+44|
+45|![All styles](docs/cover.jpg)
+46|
+47|Every film was directed, drawn, scored and mixed by an AI agent writing code:
+48|
+49|- 🎨 **Picture**: canvas and WebGL pages, rendered frame by frame
+50|- 🎵 **Music**: original scores from free sample libraries
+51|- 🎙️ **Voice**: text-to-speech narration
+52|
+53|No video generation, no stock footage.
+54|
+55|## How to use
+56|
+57|Two ways in; the skill is the easiest.
+58|
+59|### Option 1: install the skill (recommended)
+60|
+61|In your terminal:
+62|
+63|```sh
+64|claude plugin marketplace add lemomo-ai/lemo-opuscar
+65|claude plugin install lemo-opuscar@lemolab
+66|```
+67|
+68|Then use it from any folder.
+69|
+70|- On first use it downloads the guides, tools and style prompts to `~/lemo-opuscar`, shared by all your films.
+71|- Each film's project, from source to finished video, goes in the folder you started from.
+72|- For other agents, copy [`plugin/skills/lemo-opuscar/`](plugin/skills/lemo-opuscar/) into their skills folder.
+73|
+74|### Option 2: clone the repo
+75|
+76|```sh
+77|git clone https://github.com/lemomo-ai/lemo-opuscar.git
+78|cd lemo-opuscar
+79|claude
+80|```
+81|
+82|Films go into `films/<name>/` inside the repo.
+83|
+84|### Then just say what you want
+85|
+86|> Make a 45-second film in the **watercolor** style about the coffee farm my family runs. Warm female narrator.
+87|
+88|> Make a 40-second **LiDAR Survey** film about the old quarry in the hills behind our town, from public laser-scan data.
+89|
+90|Name the style in English or Chinese; the [style index](styles/README.md) lists them all.
+91|
+92|Not sure yet? With the skill installed, type `/lemo-opuscar:lemo-opuscar` and nothing else. It asks which language to use, then what you'd like to do: a film in a library style, [make a style your own](#make-a-style-your-own), or a film in a style you've saved.
+93|
+94|It asks you once, up front:
+95|
+96|- anything it can't decide about your topic;
+97|- whether you have your own **voice, music or other material**;
+98|- whether you want to see a **storyboard** first. Say yes and it stops once to show you the key shots in the real style; otherwise it goes straight to the finished film.
+99|
+100|The agent reads three guides and works like a small studio:
+101|
+102|| File | What it gives the agent |
+103||---|---|
+104|| [`DIRECTOR.md`](DIRECTOR.md) | how to direct: story, sound, rhythm, camera, performance, self-checks |
+105|| [`TECHNIQUE.md`](TECHNIQUE.md) | how to build: frame-by-frame rendering, voice, music, mixing |
+106|| `styles/<style>/STYLE.md` | what the style looks and sounds like; the story is yours |
+107|
+108|### Make a style your own
+109|
+110|Everyone wants something different: their own brand colours, logo, characters, the tone of their channel. Now you can change a library style into one that's only yours, or make one from a blank page that the library doesn't have. It's the same process I use to add a new style to the library.
+111|
+112|<table><tr>
+113|<td width="50%" valign="top"><a href="https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/swiss-motion.mp4"><img src="docs/my-style-before.jpg" alt="A library style: Swiss Motion Graphics"></a><br><b>A library style</b> · Swiss Motion Graphics<br><sub>A flat grid, one signal colour, every move on the beat.</sub></td>
+114|<td width="50%" valign="top"><a href="https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/my-style-material-grid.mp4"><img src="docs/my-style-after.jpg" alt="My style: Material Grid"></a><br><b>My style</b> · Material Grid · ▶ 31 s demo film<br><sub>The Swiss grid, beat and type kept, the shapes made of clay, plastic, felt, glass and chrome: from above it reads as a poster, one tilt and it's a table of objects.</sub></td>
+115|</tr></table>
+116|
+117|**Two ways in.** Pick one after starting the skill, or say it in one line:
+118|
+119|> I want to change the **Ukiyo-e** style into my own version.
+120|
+121|> Start from a blank page: a chalk-on-blackboard style, warm and slow.
+122|
+123|- **Change a library style**: it lists all 59 with the gallery link, and you type the one to change.
+124|- **Start from a blank page**: describe the look in your own words, or share a picture or a film you like. Claude picks the closest library style as the technique base, tells you why, and you agree or pick another.
+125|
+126|**Then five steps:**
+127|
+128|1. **Plan it one question at a time.** Each question has a few options, the recommended one first, with the reason. Roughly:
+129|   - what it's for: what kind of films, which platform (vertical feeds want 1080×1920 or 1080×1440), any brand colours, logo, fonts or recurring characters;
+130|   - what to change: for a library style it first sorts the style into three groups, **safe to change** (palette, type, pace, sound, signature moves), **changes its character** (materials and rendering, the colour logic, camera grammar) and **can't change** (the style's essence: change that and it's a different style);
+131|   - which way to take each part, and last, a name.
+132|
+133|   Vague is fine: say "more premium" or "livelier" and it turns that into concrete changes to pick from. Too slow? Choose "free conversation", the last option on every question, and just talk it through; say "you decide" at any point and it fills in the rest with its recommendations. At most five changes a round when changing a library style; everything is drawn in code, no image generation.
+134|2. **Review the summary.** Each part before, after, and what it costs. Nothing is written until you agree.
+135|3. **See one style frame first**, drawn with the real code. When you changed a library style, the same frame is rendered in the original too, side by side: original left, yours right. Say what's off; if it still isn't right after two rounds, it says so and suggests a closer base.
+136|4. **A 15–30 second demo film.** Every change is on screen, with music and sound effects. It checks the film and fixes it once before handing it over.
+137|5. **Keep it when you're happy.** It asks: keep it as my style, another round, or not now. Until you say yes, everything stays in that project's folder.
+138|
+139|Once kept, the style lives in `~/lemo-my-styles/<name>/`, shaped like a library style: the style prompt, what changed, the demo film and its source, so later films can reuse the techniques. Then name it like any other style: *"Make a 30-second film in my **Night Ukiyo-e** style about…"*. When you pick a style, your own are listed first.
+140|
+141|Library updates and reinstalling never touch them. When the base style is updated later, Claude mentions it once and asks whether to bring the useful fixes into your copy. The steps Claude follows are in [`MY-STYLES.md`](MY-STYLES.md).
+142|
+143|### Before you start
+144|
+145|- A film takes an agent about 30–60 minutes and a fair amount of tokens.
+146|- You need Node 20+, ffmpeg and Python 3.11+ (or [uv](https://docs.astral.sh/uv/)); the agent installs the rest.
+147|- Default output 1920×1080, 24 fps; other sizes on request.
+148|
+149|### Update or uninstall
+150|
+151|Update, then restart Claude Code (the library in `~/lemo-opuscar` updates itself on the next film):
+152|
+153|```sh
+154|claude plugin marketplace update lemolab && claude plugin update lemo-opuscar@lemolab
+155|```
+156|
+157|After an update, ask for a film as usual; to make a style your own, see [above](#make-a-style-your-own).
+158|
+159|Uninstall, then delete `~/lemo-opuscar`:
+160|
+
+
+========== diagram-design-readme.md (736 lines) ==========
+
+--- lines 1-80 ---
+1|<div align="center">
+2|
+3|<h1>
+4|  <picture>
+5|    <source media="(prefers-color-scheme: dark)" srcset="docs/hero/hero-dark.webp">
+6|    <img alt="Diagram Design. Editorial diagrams your designer won't hate." src="docs/hero/hero-light.webp">
+7|  </picture>
+8|</h1>
+9|
+10|**An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.<br>45 diagram types. No shadows. No Mermaid slop.**
+11|
+12|[![GitHub stars](https://img.shields.io/github/stars/cathrynlavery/diagram-design?style=flat-square&color=bf4520)](https://github.com/cathrynlavery/diagram-design/stargazers)
+13|[![skills.sh installs](https://skills.sh/b/cathrynlavery/diagram-design?style=flat-square)](https://skills.sh/cathrynlavery/diagram-design/diagram-design)
+14|[![CI](https://img.shields.io/github/actions/workflow/status/cathrynlavery/diagram-design/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/cathrynlavery/diagram-design/actions/workflows/ci.yml)
+15|[![Plugin version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcathrynlavery%2Fdiagram-design%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version&style=flat-square&color=555555)](CHANGELOG.md)
+16|[![MIT license](https://img.shields.io/badge/license-MIT-555555?style=flat-square)](LICENSE)
+17|
+18|<a href="https://trendshift.io/repositories/26141" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/26141" alt="cathrynlavery/diagram-design on Trendshift" width="250" height="55"/></a>
+19|
+20|**[Website](https://diagramdesign.dev) · [Gallery](https://cathrynlavery.github.io/diagram-design/) · [Changelog](CHANGELOG.md)**
+21|
+22|[Install](#install) · [What it makes](#what-it-makes) · [Quickstart](#quickstart) · [Match your brand](#onboarding-make-it-look-like-your-brand) · [Import](#import-from-drawio-mermaid-or-excalidraw) · [Export](#export-to-png--svg) · [Contributing](#contributing)
+23|
+24|<code>npx skills add cathrynlavery/diagram-design</code>
+25|
+26|<br><br>
+27|
+28|<picture>
+29|  <source media="(prefers-color-scheme: dark)" srcset="docs/hero/demo.gif">
+30|  <source media="(prefers-color-scheme: light)" srcset="docs/hero/demo-light.gif">
+31|  <img src="docs/hero/demo.gif" alt="A prompt typed into an agent session becomes a finished architecture diagram, then a plain first-pass diagram is redrawn with the skill, then the gallery of diagram types" width="900">
+32|</picture>
+33|
+34|</div>
+35|
+36|<br>
+37|
+38|Ask your agent in plain words:
+39|
+40|- *"Make me an architecture diagram of my app: frontend, backend, database, Redis cache."*
+41|- *"I need a quadrant showing Q2 projects by impact vs effort."*
+42|- *"Give me a sequence of a bearer call with token refresh on 401."*
+43|- *"Onboard diagram-design to https://yoursite.com"* (pulls your palette and fonts so every diagram after this one matches your site)
+44|
+45|The agent picks the type, states its plan, and writes one `.html` file you can open by double-clicking.
+46|
+47|---
+48|
+49|## Install
+50|
+51|Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:
+52|
+53|```bash
+54|npx skills add cathrynlavery/diagram-design
+55|```
+56|
+57|In Claude Code, the plugin marketplace gets you updates and the slash commands:
+58|
+59|```text
+60|/plugin marketplace add cathrynlavery/diagram-design
+61|/plugin install diagram-design@diagram-design
+62|```
+63|
+64|Official builds come only from this repository. LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy. [PRIVACY.md](PRIVACY.md) lists what the skill sends over the network.
+65|
+66|<details>
+67|<summary><b>Claude Code</b>: turn on auto-update</summary>
+68|
+69|After installing, run `/plugin`, open **Marketplaces**, select **diagram-design**, and choose **Enable auto-update**. Claude Code disables auto-update by default for third-party marketplaces; after this toggle, it refreshes the marketplace and installed plugin in the background after startup. Run `/reload-plugins` when prompted, or let the next session load the update.
+70|
+71|</details>
+72|
+73|<details>
+74|<summary><b>Cursor</b>, Cline, Gemini CLI, Windsurf, Amp, Zed, Warp, Roo, Kilo and other Agent Skills hosts</summary>
+75|
+76|The cross-agent [`skills` CLI](https://skills.sh) resolves this repository, detects `skills/diagram-design/SKILL.md`, and installs the whole skill (`references/`, `assets/`, `scripts/`) into every host root you select, including Cursor's:
+77|
+78|```bash
+79|npx skills add cathrynlavery/diagram-design
+80|```
+
+--- lines 180-280 ---
+180|Kiro copies imported skills into `.kiro/skills/` for a workspace or `~/.kiro/skills/` globally, so re-import the URL to pick up updates. Custom agents that declare resources should include `skill://diagram-design/**/SKILL.md`.
+181|
+182|</details>
+183|
+184|<details>
+185|<summary><b>OpenCode</b></summary>
+186|
+187|Copy or symlink `skills/diagram-design/` to `.opencode/skills/diagram-design` in a project or `~/.config/opencode/skills/diagram-design` globally. OpenCode has no Diagram Design marketplace package; copied installs update only when you replace the directory from a newer checkout.
+188|
+189|</details>
+190|
+191|<details>
+192|<summary><b>Editable install</b> (customize the style guide in a clone)</summary>
+193|
+194|Managed installs are convenient, but changes to `references/style-guide.md` may be replaced by package updates. Saved profiles in `~/.diagram-design/profiles/` survive updates, and projects with a `.diagram-design` marker are unaffected. Clone the repo and install the local path if you plan to customize the working style guide directly:
+195|
+196|```bash
+197|git clone git@github.com:cathrynlavery/diagram-design.git ~/code/diagram-design
+198|
+199|# Pi: register the checkout as a local package
+200|pi install ~/code/diagram-design
+201|
+202|# Claude Code: symlink the inner skill
+203|ln -s ~/code/diagram-design/skills/diagram-design ~/.claude/skills/diagram-design
+204|
+205|# Other Agent Skills hosts: create only the roots you use
+206|mkdir -p ~/.agents/skills ~/.cursor/skills ~/.cline/skills ~/.kiro/skills ~/.config/opencode/skills ~/.copilot/skills
+207|ln -s ~/code/diagram-design/skills/diagram-design ~/.agents/skills/diagram-design
+208|ln -s ~/code/diagram-design/skills/diagram-design ~/.cursor/skills/diagram-design
+209|ln -s ~/code/diagram-design/skills/diagram-design ~/.cline/skills/diagram-design
+210|ln -s ~/code/diagram-design/skills/diagram-design ~/.kiro/skills/diagram-design
+211|ln -s ~/code/diagram-design/skills/diagram-design ~/.config/opencode/skills/diagram-design
+212|ln -s ~/code/diagram-design/skills/diagram-design ~/.copilot/skills/diagram-design
+213|```
+214|
+215|The shared skill lives at `skills/diagram-design/`. Pi discovers it through the repo's standard `skills/` package directory; Claude Code, GitHub Copilot, Codex, Factory Droid, Cursor, and other Agent Skills-compatible tools use the same files.
+216|
+217|</details>
+218|
+219|---
+220|
+221|## How it compares
+222|
+223|| | Mermaid / PlantUML | draw.io / Excalidraw | Diagram Design |
+224||---|---|---|---|
+225|| You make it by | Writing text | Dragging shapes by hand | Describing it to your agent |
+226|| Layout | Automatic | Manual | Placed by the agent on a 4px grid, with CI checks for overlaps and clipping |
+227|| Look | The renderer's theme | Whatever you draw | One opinionated editorial style, matched to your brand |
+228|| Output | Text that renders on GitHub | An editable `.drawio` or `.excalidraw` file | One HTML file with inline SVG, exportable to SVG or PNG |
+229|| Change it later | Edit the text | Edit the canvas | Ask the agent again, or edit the SVG |
+230|| Existing diagrams | | | Redraws Mermaid, draw.io and Excalidraw files |
+231|
+232|The downsides are real. Output quality depends on the model you run it with, and the same prompt can lay out differently twice. The result is not an editable source format: there is no text to diff in a pull request and no canvas to drag a box on. For docs that live in Git and change every sprint, Mermaid is still the better fit. Diagram Design is for the diagram you are going to publish.
+233|
+234|---
+235|
+236|## Why I built it
+237|
+238|I wanted diagrams I actually liked for my blog posts on [littlemight.com](https://littlemight.com). Every time I needed one, whether an architecture sketch, a flowchart, or a pyramid of what matters most, I'd ask Claude and get back a generic rounded-box thing that looked nothing like the rest of the site. I'd either fight with Figma for 30 minutes or skip the diagram.
+239|
+240|The model already understood the content. What it was missing was taste, so I wrote the taste down: one accent color for the one or two things that matter, 1px hairlines, no shadows, every coordinate on a 4px grid.
+241|
+242|> *The highest-quality move is usually deletion.* Every node earns its place. The accent color is reserved for the 1 or 2 things the reader should look at first. Target density: 4/10.
+243|
+244|---
+245|
+246|## What it makes
+247|
+248|45 diagram types, each in three static variants: minimal light, minimal dark, and full-editorial. Open any of them directly in a browser. There is no build step, JavaScript, or external image dependency.
+249|
+250|<table>
+251|<tr>
+252|  <td align="center" width="33%"><a href="docs/screenshots/architecture.png"><img src="docs/screenshots/thumbs/architecture.webp" alt="Architecture"></a><br><b>Architecture</b><br><sub>Components + connections</sub></td>
+253|  <td align="center" width="33%"><a href="docs/screenshots/it-state.png"><img src="docs/screenshots/thumbs/it-state.webp" alt="IT current-state"></a><br><b>IT current-state</b><br><sub>Legacy landscape + modernization</sub></td>
+254|  <td align="center" width="33%"><a href="docs/screenshots/flowchart.png"><img src="docs/screenshots/thumbs/flowchart.webp" alt="Flowchart"></a><br><b>Flowchart</b><br><sub>Decision logic</sub></td>
+255|</tr>
+256|<tr>
+257|  <td align="center"><a href="docs/screenshots/sequence.png"><img src="docs/screenshots/thumbs/sequence.webp" alt="Sequence"></a><br><b>Sequence</b><br><sub>Messages over time</sub></td>
+258|  <td align="center"><a href="docs/screenshots/state.png"><img src="docs/screenshots/thumbs/state.webp" alt="State machine"></a><br><b>State machine</b><br><sub>States + transitions</sub></td>
+259|  <td align="center"><a href="docs/screenshots/er.png"><img src="docs/screenshots/thumbs/er.webp" alt="ER"></a><br><b>ER / data model</b><br><sub>Entities + fields</sub></td>
+260|</tr>
+261|<tr>
+262|  <td align="center"><a href="docs/screenshots/timeline.png"><img src="docs/screenshots/thumbs/timeline.webp" alt="Timeline"></a><br><b>Timeline</b><br><sub>Events on an axis</sub></td>
+263|  <td align="center"><a href="docs/screenshots/swimlane.png"><img src="docs/screenshots/thumbs/swimlane.webp" alt="Swimlane"></a><br><b>Swimlane</b><br><sub>Cross-functional flow</sub></td>
+264|  <td align="center"><a href="docs/screenshots/quadrant.png"><img src="docs/screenshots/thumbs/quadrant.webp" alt="Quadrant"></a><br><b>Quadrant</b><br><sub>Two-axis positioning</sub></td>
+265|</tr>
+266|<tr>
+267|  <td align="center"><a href="docs/screenshots/radar.png"><img src="docs/screenshots/thumbs/radar.webp" alt="Radar chart"></a><br><b>Radar / spider</b><br><sub>Multi-axis comparison</sub></td>
+268|  <td align="center"><a href="docs/screenshots/loop.png"><img src="docs/screenshots/thumbs/loop.webp" alt="Loop"></a><br><b>Loop / flywheel</b><br><sub>Reinforcing cycle + shared hub</sub></td>
+269|  <td align="center"><a href="docs/screenshots/nested.png"><img src="docs/screenshots/thumbs/nested.webp" alt="Nested"></a><br><b>Nested</b><br><sub>Hierarchy by containment</sub></td>
+270|</tr>
+271|<tr>
+272|  <td align="center"><a href="docs/screenshots/tree.png"><img src="docs/screenshots/thumbs/tree.webp" alt="Tree"></a><br><b>Tree</b><br><sub>Parent → children</sub></td>
+273|  <td align="center"><a href="docs/screenshots/org-chart.png"><img src="docs/screenshots/thumbs/org-chart.webp" alt="Org chart"></a><br><b>Org chart</b><br><sub>Ownership + routing</sub></td>
+274|  <td align="center"><a href="docs/screenshots/layers.png"><img src="docs/screenshots/thumbs/layers.webp" alt="Layer stack"></a><br><b>Layer stack</b><br><sub>Stacked abstractions</sub></td>
+275|</tr>
+276|<tr>
+277|  <td align="center"><a href="docs/screenshots/venn.png"><img src="docs/screenshots/thumbs/venn.webp" alt="Venn"></a><br><b>Venn</b><br><sub>Set overlap</sub></td>
+278|  <td align="center"><a href="docs/screenshots/pyramid.png"><img src="docs/screenshots/thumbs/pyramid.webp" alt="Pyramid"></a><br><b>Pyramid / funnel</b><br><sub>Ranked hierarchy or drop-off</sub></td>
+279|  <td align="center"><a href="docs/screenshots/bar.png"><img src="docs/screenshots/thumbs/bar.webp" alt="Bar chart"></a><br><b>Bar chart</b><br><sub>Categorical comparison</sub></td>
+280|</tr>
+
+
+========== remotion-skills-readme.md (99 lines) ==========
+
+--- lines 1-120 ---
+1|<!-- This file is generated by packages/skills/scripts/sync-readme.ts. -->
+2|
+3|# Remotion Agent Skills
+4|
+5|Remotion maintains a list of [Agent Skills](https://agentskills.io/home) that define best practices for working in Remotion projects.
+6|
+7|These skills are useful for AI agents like Claude Code, Codex, Kimi Code or Cursor.
+8|
+9|You can install them by running:
+10|
+11|```bash
+12|npx skills add remotion-dev/skills
+13|```
+14|
+15|You are also offered the option to add skills when you create a new Remotion project:
+16|
+17|```bash
+18|bun create video
+19|```
+20|
+21|For more information, see the [Remotion Agent Skills documentation](https://www.remotion.dev/docs/ai/skills).
+22|
+23|## Available skills
+24|
+25|### `/remotion-best-practices`
+26|
+27|This skill encompasses all other skills.
+28|
+29|Use it if you are not sure which specific skill to use.
+30|
+31|### `/remotion-create`
+32|
+33|Create a new Remotion project or composition.
+34|
+35|> Example prompt: `/remotion-create Make a promo video for a record store`
+36|
+37|### `/remotion-markup`
+38|
+39|Best practices for writing Remotion React markup.
+40|
+41|Use this for knowledge about compositions, animations, layout, typography, media elements, effects, audio, fonts, timing.
+42|
+43|> Example prompt: `/remotion-markup Create an animated title card using Inter.`
+44|
+45|### `/remotion-studio`
+46|
+47|Launch the Studio to see a preview of your video.
+48|
+49|> Example prompt: `/remotion-studio`
+50|
+51|### `/remotion-render`
+52|
+53|Invoke a render into a video or a still.
+54|
+55|> Example prompt: `/remotion-render`
+56|
+57|### `/remotion-maps`
+58|
+59|Best practices for creating map animations in Remotion.
+60|
+61|Use this for static maps, animated routes and markers, geographic explainers, Mapbox, MapLibre, MapTiler, GeoJSON, and 3D geographic flyovers with CesiumJS.
+62|
+63|> Example prompt: `/remotion-maps Animate a route from Los Angeles to New York and make the camera follow it.`
+64|
+65|### `/remotion-captions`
+66|
+67|Guidance for captions and subtitles.
+68|
+69|### `/remotion-saas`
+70|
+71|Architecture guidance for Remotion-powered apps and product integrations.
+72|
+73|> Example prompt: `/remotion-saas Turn my video into a SaaS.`
+74|
+75|### `/remotion-interactivity`
+76|
+77|Guidance for making Remotion code [editable](https://www.remotion.dev/docs/studio/interactivity) in Studio.
+78|
+79|Use this when elements are not selectable or editable as you would like them to be.
+80|
+81|### `/remotion-docs`
+82|
+83|Search the Remotion documentation and fetch any page as Markdown.
+84|
+85|Use this to look up current API references, component props, and package guides before implementing.
+86|
+87|> Example prompt: `/remotion-docs How to set up Remotion Lambda?`
+88|
+89|### `/remotion-upgrade`
+90|
+91|Upgrade Remotion, related packages, compatible Mediabunny packages, and installed Remotion Agent Skills.
+92|
+93|> Example prompt: `/remotion-upgrade`
+94|
+95|### `/remotion-multimedia`
+96|
+97|Guidance for browser-based multimedia handling with Mediabunny.
+98|
+99|Use this for advice on how to get video and audio metadata.
+
+
+========== penpot-mcp-readme.md (244 lines) ==========
+
+--- lines 1-20 ---
+1|> [!IMPORTANT]
+2|> This repository has been archived on 2026-02-03.  
+3|> Its contents have been fully integrated into the main Penpot repository:
+4|> https://github.com/penpot/penpot/tree/develop/mcp
+5|
+6|![mcp-server-cover-github-1](https://github.com/user-attachments/assets/dcd14e63-fecd-424f-9a50-c1b1eafe2a4f)
+7|
+8|# Penpot's Official MCP Server
+9|
+10|Penpot integrates a LLM layer built on the Model Context Protocol (MCP) via Penpot's Plugin API to interact with a Penpot design file. Penpot's MCP server enables LLMs to perfom data queries, transformation and creation operations.
+11|
+12|Penpot's MCP Server is unlike any other you've seen. You get design-to- design, code-to-design and design-code supercharged workflows.
+13|
+14|
+15|[![Penpot MCP video playlist](https://github.com/user-attachments/assets/204f1d99-ce51-41dd-a5dd-1ef739f8f089)](https://www.youtube.com/playlist?list=PLgcCPfOv5v57SKMuw1NmS0-lkAXevpn10)
+16|
+17|
+18|## Architecture
+19|
+20|The **Penpot MCP Server** exposes tools to AI clients (LLMs), which support the retrieval

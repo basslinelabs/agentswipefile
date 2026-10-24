@@ -1,0 +1,133 @@
+{
+  "checkedAt": "2026-10-24",
+  "method": "Public GitHub API, raw README and LICENSE text, and public HTML fetched without login. Repository and skill text was read as data and not executed.",
+  "claims": [
+    {
+      "id": "gate",
+      "claim": "Star, archive, pushed_at, and latest default-branch commit facts",
+      "source": "candidates.json",
+      "confidence": "high"
+    },
+    {
+      "id": "uupm-price",
+      "claim": "UI UX Pro Max premium is described and linked, but no premium price was on uupm.cc. README counts and homepage counts disagree.",
+      "sources": [
+        "sources/ui-ux-pro-max-readme.md",
+        "sources/text-page-uupm.html.txt"
+      ],
+      "status": "paidPlansAvailable true; price unknown",
+      "confidence": "medium"
+    },
+    {
+      "id": "blender-price",
+      "claim": "Free MIT addon. Hobby $10/mo or $99/year, Pro $20/$199, Studio $60/$599, Max $100/$999, Enterprise custom. USD.",
+      "sources": [
+        "sources/text-page-blender-premium.html.txt",
+        "sources/mcp-for-blender-license.txt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "img2-price",
+      "claim": "Apache-2.0. Ko-fi and named 3D sponsors are not a subscription.",
+      "sources": [
+        "sources/img2threejs-readme.md",
+        "sources/img2threejs-license.txt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "shotcraft-counts",
+      "claim": "Gallery header, README, and GitHub description disagree on shot counts. Not reconciled.",
+      "sources": [
+        "sources/page-shotcraft-gallery.html",
+        "sources/video-shotcraft-readme.md"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hyperframes-mcp",
+      "claim": "GitHub topic mcp is not an MCP server document in the README reviewed. Capability stays not_established. Studio price unknown.",
+      "sources": [
+        "sources/hyperframes-readme.md",
+        "sources/text-page-hyperframes-intro.html.txt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "penpot-mcp",
+      "claim": "Current MCP docs are help.penpot.app/mcp. penpot/penpot-mcp is archived. Remote URL contains a user token and was not copied.",
+      "sources": [
+        "sources/text-page-penpot-help-mcp.html.txt",
+        "sources/penpot-mcp-readme.md",
+        "sources/penpot-mcp-meta.txt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "penpot-price",
+      "claim": "Professional $0, Unlimited $7/editor/month capped at $175, Enterprise $25/member/month, Private Server $50k/year. Storage grid was not bound to plan names.",
+      "sources": [
+        "sources/text-penpot-pricing.txt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "remotion-license",
+      "claim": "Free for individuals, for-profits of up to 3 employees, non-profits, and unpaid evaluation. Automators $0.01/render with $100/month minimum. Creators $25/month per seat. Enterprise from $500/month.",
+      "sources": [
+        "sources/remotion-license.txt",
+        "sources/text-page-remotion-pro-license.html.txt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "remotion-mcp",
+      "claim": "Remotion MCP docs say the MCP is deprecated. Status needs_review, not documented.",
+      "sources": [
+        "sources/text-remotion-mcp.txt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "remotion-skills-license",
+      "claim": "remotion-dev/skills has no LICENSE file in the GitHub API response.",
+      "sources": [
+        "sources/skills-license.txt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "lemo-license",
+      "claim": "Code and docs MIT. Demo films and stills CC BY 4.0 with credit. Three named voice tracks excluded.",
+      "sources": [
+        "sources/lemo-opuscar-readme.md",
+        "sources/lemo-opuscar-license.txt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "diagram-privacy",
+      "claim": "MIT. PRIVACY.md effective 2026-10-01 says no LittleMight server or telemetry. Google Fonts load by default.",
+      "sources": [
+        "sources/diagram-design-readme.md",
+        "sources/diagram-design-license.txt"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "notEstablishedOrNeedsReview": [
+    "connectionTested is false on every new and updated integration and platform",
+    "HyperFrames MCP not_established",
+    "Remotion MCP needs_review (deprecated; not a documented badge)",
+    "Remotion skills repository license not established",
+    "UI UX Pro Max premium price unknown",
+    "Penpot storage and history figures were not bound to plan names",
+    "Penpot API depth was not page-audited",
+    "img2threejs sponsor prices unknown and not recorded as plans",
+    "video-shotcraft audio licenses and whether a company Remotion license applies were not decided",
+    "HyperFrames Studio, HeyGen media, and Lambda prices unknown",
+    "Diagram Design hosted-agent retention beyond the privacy note was not established",
+    "img2threejs.io WebGL gallery was not captured"
+  ]
+}

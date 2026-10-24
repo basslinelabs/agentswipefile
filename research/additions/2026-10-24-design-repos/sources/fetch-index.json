@@ -1,0 +1,1943 @@
+[
+  {
+    "slug": "ui-ux-pro-max",
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "retrievedAt": "2026-10-24T20:03:20Z",
+    "readme_status": 0,
+    "readme": {
+      "path": "research/additions/2026-10-24-design-repos/sources/ui-ux-pro-max-readme.md",
+      "bytes": 39932,
+      "sha256": "44f4cd60bdadc4aa271cde9154a1e65fde174e7e92141414b9cc75996fbbd298"
+    },
+    "readme_truncated": false,
+    "headings": [
+      "# [UI UX Pro Max](https://uupm.cc)",
+      "## What's New in v2.0",
+      "### Intelligent Design System Generation",
+      "### How Design System Generation Works",
+      "### 192 Industry-Specific Reasoning Rules",
+      "## Features",
+      "### Resilient Text and Compact UI",
+      "### Style Taxonomy",
+      "## \ud83d\udc8e Basic vs. Premium Version Comparison",
+      "### \ud83d\udfe2 Basic Version (This Repository)",
+      "### \ud83d\udfe1 Premium Version",
+      "## Installation",
+      "### Using Claude Marketplace (Claude Code)",
+      "### Using CLI (Recommended)",
+      "# Install CLI globally",
+      "# Go to your project",
+      "# Install for your AI assistant",
+      "### Global Install (Available for All Projects)",
+      "### Other CLI Commands",
+      "## Prerequisites",
+      "## Usage",
+      "### Skill Mode (Auto-activate)",
+      "### Workflow Mode (Slash Command)",
+      "### Example Prompts",
+      "### Apply a theme to an existing app",
+      "### How It Works",
+      "### Supported Stacks",
+      "## Examples",
+      "### Before/after: ops dashboard",
+      "## Design System Command (Advanced)",
+      "# Generate design system with ASCII output",
+      "# Generate with Markdown output",
+      "# Domain-specific search",
+      "# Stack-specific guidelines",
+      "### Persist Design System (Master + Overrides Pattern)",
+      "# Generate and persist to design-system/myapp/MASTER.md",
+      "# Also create a page-specific override file",
+      "## Architecture & Contributing",
+      "### For Users",
+      "### For Contributors",
+      "# 1. Clone the repository",
+      "# 2. Understand the structure",
+      "# 3. Make changes in src/ui-ux-pro-max/",
+      "# - data/*.csv              \u2192 Database files",
+      "# - scripts/*.py            \u2192 Search engine & design system",
+      "# - templates/              \u2192 Platform-specific templates",
+      "# 4. Sync to CLI and test locally",
+      "# 5. Build and test CLI",
+      "# `npm run build` uses Bun when available and falls back to TypeScript compiler output after `npm ci`.",
+      "# 6. Create PR (never push directly to main)",
+      "### Catalog provenance and refresh",
+      "# Or check only the generated catalog summary:",
+      "## Automated Releases",
+      "## Troubleshooting",
+      "### Claude Code reports `response exceeded the ... output token maximum`",
+      "# macOS, Linux, or WSL",
+      "# Windows PowerShell",
+      "### `uipro: unknown command 'uninstall'` or `unknown command 'update'`",
+      "### `uipro uninstall` says \"No installed AI skill directories detected\"",
+      "# Option A \u2014 run from the project root where you originally installed it",
+      "# Option B \u2014 remove the global install",
+      "# Option C \u2014 remove manually",
+      "### Claude.ai's \"Upload a skill\" dialog says \"Zip contains too many files (maximum 200)\"",
+      "### Claude Marketplace install fails with \"Zip file contains a symbolic link\"",
+      "### `npm install -g ui-ux-pro-max-cli` fails with permission error",
+      "# npx without installing globally",
+      "### Python not found when running design system commands",
+      "### Design system output is cut off / fields truncated",
+      "## Star History",
+      "## License",
+      "## Compatible Agents"
+    ],
+    "windows": [
+      {
+        "key": "license",
+        "excerpt": "\">   <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE\"><img src=\"https://img.shields.io/github/license/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=green\" alt=\"License\"></a> </p>  <p align=\"center\">   <a href=\"https://www.npmjs.com/package/ui-ux-pr"
+      },
+      {
+        "key": "skill",
+        "excerpt": "<p align=\"center\">   <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md\">\ud83c\udde6\ud83c\uddff Az\u0259rbaycanca</a> |   <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.id.md\">\ud83c\uddee\ud83c\udde9 Bahasa Indonesia</a> |   <a href=\"https://github.com/nextlevelbuilder/ui-u"
+      },
+      {
+        "key": "install",
+        "excerpt": "etails on upgrading to the Premium tier, visit [uupm.cc](https://uupm.cc).*  ## Installation  ### Using Claude Marketplace (Claude Code)  Install directly in Claude Code with two commands:  ``` /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill /plugin install ui-ux-pro-max@ui-ux-pro-max-s"
+      },
+      {
+        "key": "claude",
+        "excerpt": "he Premium tier, visit [uupm.cc](https://uupm.cc).*  ## Installation  ### Using Claude Marketplace (Claude Code)  Install directly in Claude Code with two commands:  ``` /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill /plugin install ui-ux-pro-max@ui-ux-pro-max-skill ```  ### Using CLI "
+      },
+      {
+        "key": "cursor",
+        "excerpt": "s icons (use SVG: Heroicons/Lucide)                                 | |     [ ] cursor-pointer on all clickable elements                                       | |     [ ] Interaction timing follows the platform, component, and user preference        | |     [ ] Light mode: text contrast 4.5:1 minimu"
+      },
+      {
+        "key": "npx",
+        "excerpt": "stall ui-ux-pro-max@ui-ux-pro-max-skill ```  Or use the CLI installer:  ```bash npx ui-ux-pro-max-cli init --ai claude ```  ### Claude Marketplace install fails with \"Zip file contains a symbolic link\"  This is a known issue with versions prior to v2.5.1. The repository used symlinks internally whic"
+      }
+    ],
+    "license_spdx": "MIT",
+    "license_name": "MIT License",
+    "license": {
+      "path": "research/additions/2026-10-24-design-repos/sources/ui-ux-pro-max-license.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "license_head": "",
+    "root": [
+      {
+        "name": ".claude-plugin",
+        "type": "dir"
+      },
+      {
+        "name": ".claude",
+        "type": "dir"
+      },
+      {
+        "name": ".gitattributes",
+        "type": "file"
+      },
+      {
+        "name": ".github",
+        "type": "dir"
+      },
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": ".releaserc.json",
+        "type": "file"
+      },
+      {
+        "name": "CLAUDE.md",
+        "type": "file"
+      },
+      {
+        "name": "CODE_OF_CONDUCT.md",
+        "type": "file"
+      },
+      {
+        "name": "CONTRIBUTING.md",
+        "type": "file"
+      },
+      {
+        "name": "LICENSE",
+        "type": "file"
+      },
+      {
+        "name": "README.az.md",
+        "type": "file"
+      },
+      {
+        "name": "README.id.md",
+        "type": "file"
+      },
+      {
+        "name": "README.ko.md",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "README.vi.md",
+        "type": "file"
+      },
+      {
+        "name": "README.zh.md",
+        "type": "file"
+      },
+      {
+        "name": "SECURITY.md",
+        "type": "file"
+      },
+      {
+        "name": "cli",
+        "type": "dir"
+      },
+      {
+        "name": "docs",
+        "type": "dir"
+      },
+      {
+        "name": "gallery",
+        "type": "dir"
+      },
+      {
+        "name": "preview",
+        "type": "dir"
+      },
+      {
+        "name": "projects",
+        "type": "dir"
+      },
+      {
+        "name": "screenshots",
+        "type": "dir"
+      },
+      {
+        "name": "scripts",
+        "type": "dir"
+      },
+      {
+        "name": "skill.json",
+        "type": "file"
+      },
+      {
+        "name": "src",
+        "type": "dir"
+      },
+      {
+        "name": "stack",
+        "type": "dir"
+      }
+    ]
+  },
+  {
+    "slug": "mcp-for-blender",
+    "repo": "ahujasid/mcp-for-blender",
+    "retrievedAt": "2026-10-24T20:03:20Z",
+    "readme_status": 0,
+    "readme": {
+      "path": "research/additions/2026-10-24-design-repos/sources/mcp-for-blender-readme.md",
+      "bytes": 36497,
+      "sha256": "830ab551160234b92ab1a81796d96540f4839db6abc82615be546d6184fa7226"
+    },
+    "readme_truncated": false,
+    "headings": [
+      "# MCP for Blender",
+      "## Quickstart",
+      "# macOS",
+      "# Linux",
+      "# Windows",
+      "# or, with uv's installer",
+      "## Table of Contents",
+      "## Features",
+      "## Premium",
+      "## Components",
+      "## Installation",
+      "### Automatic setup",
+      "# macOS / Linux",
+      "# Windows (PowerShell)",
+      "### Prerequisites",
+      "### Make your client find uvx",
+      "### Pin the Python version",
+      "### Install without uv",
+      "### Run with Docker",
+      "### Environment Variables",
+      "## MCP Client Setup",
+      "### Claude for Desktop",
+      "### Codex",
+      "### Cursor",
+      "### Visual Studio Code",
+      "### OpenCode",
+      "### Antigravity",
+      "## Installing the Blender Addon",
+      "## Upgrading (existing users)",
+      "## Usage",
+      "### Starting the Connection",
+      "### Using with Claude",
+      "### Capabilities",
+      "### Example Commands",
+      "## Persistent API Credentials",
+      "## Troubleshooting",
+      "## Technical Details",
+      "### Communication Protocol",
+      "## Limitations & Security Considerations",
+      "## Telemetry Control",
+      "## Feedback",
+      "### Join the Community",
+      "## Contributing",
+      "## Disclaimer",
+      "## Star History"
+    ],
+    "windows": [
+      {
+        "key": "license",
+        "excerpt": "pi/v/mcp-for-blender?color=blue)](https://pypi.org/project/mcp-for-blender/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)  <a href=\"https://trendshift.io/repositories/14834?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-14834\" ta"
+      },
+      {
+        "key": "mcp",
+        "excerpt": "<div align=\"center\">  # MCP for Blender  **Connect Blender to any LLM**  *formerly `blender-mcp` \u2014 the PyPI package is now [`mcp-for-blender`](https://pypi.org/project/mcp-for-blender/).* *Existing setups keep working; no config change is requi"
+      },
+      {
+        "key": "install",
+        "excerpt": " blender-mcp` still runs the server and **no config change is > required**. New installs should use `mcp-for-blender`. > [What changed and why](https://github.com/ahujasid/mcp-for-blender/issues/366)  **One command** sets up your AI apps and the Blender addon:  **macOS / Linux**  ```bash curl -LsSf "
+      },
+      {
+        "key": "free",
+        "excerpt": "/polyhaven.com/) publishes around 2,400 HDRIs, textures and models, all CC0 and free, funded by donations rather than by selling the assets. There is no API key, no account and no rate limit worth worrying about.  In the 3D View sidebar, tick **Poly Haven**. That is the whole setup.  Worked example:"
+      },
+      {
+        "key": "claude",
+        "excerpt": "](https://docs.astral.sh/uv/) if needed, finds the MCP clients on your machine (Claude Desktop, Claude Code, Codex, Cursor, VS Code, Devin Desktop/Windsurf, OpenCode, Antigravity), and lets you pick which to set up. Then it installs the Blender addon and enables it. Your existing config is kept: it "
+      },
+      {
+        "key": "cursor",
+        "excerpt": "ded, finds the MCP clients on your machine (Claude Desktop, Claude Code, Codex, Cursor, VS Code, Devin Desktop/Windsurf, OpenCode, Antigravity), and lets you pick which to set up. Then it installs the Blender addon and enables it. Your existing config is kept: it only adds a `blender` entry and save"
+      }
+    ],
+    "license_spdx": "MIT",
+    "license_name": "MIT License",
+    "license": {
+      "path": "research/additions/2026-10-24-design-repos/sources/mcp-for-blender-license.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "license_head": "",
+    "root": [
+      {
+        "name": ".dockerignore",
+        "type": "file"
+      },
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": ".python-version",
+        "type": "file"
+      },
+      {
+        "name": "Dockerfile",
+        "type": "file"
+      },
+      {
+        "name": "LICENSE",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "TERMS_AND_CONDITIONS.md",
+        "type": "file"
+      },
+      {
+        "name": "addon.py",
+        "type": "file"
+      },
+      {
+        "name": "assets",
+        "type": "dir"
+      },
+      {
+        "name": "install.ps1",
+        "type": "file"
+      },
+      {
+        "name": "install.sh",
+        "type": "file"
+      },
+      {
+        "name": "integrations",
+        "type": "dir"
+      },
+      {
+        "name": "main.py",
+        "type": "file"
+      },
+      {
+        "name": "pyproject.toml",
+        "type": "file"
+      },
+      {
+        "name": "src",
+        "type": "dir"
+      },
+      {
+        "name": "tests",
+        "type": "dir"
+      },
+      {
+        "name": "uv.lock",
+        "type": "file"
+      }
+    ]
+  },
+  {
+    "slug": "img2threejs",
+    "repo": "img2threejs/img2threejs",
+    "retrievedAt": "2026-10-24T20:03:20Z",
+    "readme_status": 0,
+    "readme": {
+      "path": "research/additions/2026-10-24-design-repos/sources/img2threejs-readme.md",
+      "bytes": 44486,
+      "sha256": "0468a056e4fe479d9358003f5a198e6753ef4dc0c0202067aebc12d1d0f4cf11"
+    },
+    "readme_truncated": false,
+    "headings": [
+      "# img2threejs",
+      "### [\u2192 Open the Live Demo Gallery](https://img2threejs.io/)",
+      "## Live demos",
+      "## What it does",
+      "### Subjects and detail accuracy",
+      "## How it works",
+      "## Quick start",
+      "### 1. Install the base skill",
+      "### 2. Install the plugin harness, if needed",
+      "### 3. Choose plugins \u2014 do not install everything by default",
+      "### 4. Run a reconstruction in your agent",
+      "### 5. Audit and maintain the installation",
+      "### Driving it harder",
+      "### Copy-paste prompts for the GLB-reference route",
+      "## Why it is token-efficient",
+      "## Scripts",
+      "### Optional reference-fidelity tooling",
+      "### Optional GLB-baseline character pipeline",
+      "## What you get",
+      "## Roadmap",
+      "## Honesty about limits",
+      "## Star history",
+      "## Support the project",
+      "## Sponsors",
+      "### Atlas Cloud",
+      "### Tripo",
+      "### Hyper3D",
+      "## Contributing",
+      "## License"
+    ],
+    "windows": [
+      {
+        "key": "license",
+        "excerpt": "tion-by-code, not photogrammetry, mesh extraction, or downloaded art packs.  [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![Version](https://img.shields.io/badge/version-2.0.0-green.svg)](CHANGELOG.md) [![PRs welcome](https://img.shields.io/badge/PRs-w"
+      },
+      {
+        "key": "mcp",
+        "excerpt": "AyQrzuOQ7jKCcnBQ7FBtBCmHZPIdh0oYpaCUObATnoCS3wPzwwzo28F0GkKnezDX7fyJ8gF8hT54Bc3wmCP4mtIn9C%2FCcBbyoQv2QSW%2BqicXAhRAL7yFU3AI6uEoTE8ewZmNqfg%2BB8kL0FFdEqavpnI9qPNe0HRKdkOGHQBbBIbbdunYi6EbfsER%2BAC6yBILDgqoo3cavBOwPXEPZyDNWNxjiP0iSA6CTks7zAyKp8xLwBv8ZKCz24j%2FMVhj%2B2JbCRItoy4syW0YavvGdBovywvRHpgcawio"
+      },
+      {
+        "key": "skill",
+        "excerpt": "**, and one of Claude Code, Codex, OpenCode or Hermes.  ### 1. Install the base skill  ```bash npx --yes img2threejs@latest install   # links the skill into every agent it finds npx --yes img2threejs@latest doctor    # one line per agent: \"managed\" means installed ```  **Hermes users**, also link th"
+      },
+      {
+        "key": "install",
+        "excerpt": " for the generic profile and every registered domain (in-repo `character`, plus installed domain plugins such as CS2 and `animated-character` from plugin-character). `forge/next.py --state` resumes from that checklist while the existing spec, render, and review gates remain authoritative. - **Materi"
+      },
+      {
+        "key": "free",
+        "excerpt": "own `pyproject.toml`/`uv.lock` so the stdlib-only `forge` core stays dependency-free, and operates on a companion showcase checkout via `IMG2THREEJS_SHOWCASE_ROOT`.  It applies **only** when a build has a GLB to measure \u2014 skip it entirely otherwise, and use the core image-driven pipeline instead. Re"
+      },
+      {
+        "key": "claude",
+        "excerpt": "s) so the result is ready to animate, not an inert lump.  It runs under Hermes, Claude Code, Codex, or OpenCode. It is agent-agnostic: wherever the docs say \"agent vision\" or \"agent browser tool\", it uses whatever the host provides \u2014 native image reading, a browser MCP, the project preview, or a use"
+      },
+      {
+        "key": "cursor",
+        "excerpt": "t, expected output, troubleshooting, update and uninstall, other agents such as Cursor).  ### 2. Install the plugin harness, if needed  Skip this unless you need a plugin from the table below. Plugins come from a separate CLI, the `img2` harness (`~/.img2`); install it once:  ```bash npx --yes @img2"
+      },
+      {
+        "key": "npx",
+        "excerpt": "Claude Code, Codex, OpenCode or Hermes.  ### 1. Install the base skill  ```bash npx --yes img2threejs@latest install   # links the skill into every agent it finds npx --yes img2threejs@latest doctor    # one line per agent: \"managed\" means installed ```  **Hermes users**, also link the skill into yo"
+      }
+    ],
+    "license_spdx": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "license": {
+      "path": "research/additions/2026-10-24-design-repos/sources/img2threejs-license.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "license_head": "",
+    "root": [
+      {
+        "name": ".github",
+        "type": "dir"
+      },
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "type": "file"
+      },
+      {
+        "name": "CLAUDE.md",
+        "type": "file"
+      },
+      {
+        "name": "CONTRIBUTING.md",
+        "type": "file"
+      },
+      {
+        "name": "LAB-FINDINGS.md",
+        "type": "file"
+      },
+      {
+        "name": "LICENSE",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "ROADMAP.md",
+        "type": "file"
+      },
+      {
+        "name": "SKILL.md",
+        "type": "file"
+      },
+      {
+        "name": "assets",
+        "type": "dir"
+      },
+      {
+        "name": "bin",
+        "type": "dir"
+      },
+      {
+        "name": "docs",
+        "type": "dir"
+      },
+      {
+        "name": "forge",
+        "type": "dir"
+      },
+      {
+        "name": "grimoire",
+        "type": "dir"
+      },
+      {
+        "name": "integrations",
+        "type": "dir"
+      },
+      {
+        "name": "package.json",
+        "type": "file"
+      },
+      {
+        "name": "scripts",
+        "type": "dir"
+      },
+      {
+        "name": "skills",
+        "type": "dir"
+      }
+    ]
+  },
+  {
+    "slug": "video-shotcraft",
+    "repo": "Vincentwei1021/video-shotcraft",
+    "retrievedAt": "2026-10-24T20:03:20Z",
+    "readme_status": 0,
+    "readme": {
+      "path": "research/additions/2026-10-24-design-repos/sources/video-shotcraft-readme.md",
+      "bytes": 18893,
+      "sha256": "fa2bdc818346354b617fd3749d89e1ec36da8c9c8e807c94167b4b70b93d5c31"
+    },
+    "readme_truncated": false,
+    "headings": [
+      "# video-shotcraft",
+      "## What it does",
+      "## What's new",
+      "## \u2764\ufe0f Sponsors",
+      "## Install",
+      "## Use",
+      "## Shot library",
+      "## Motion Workbench",
+      "## What you get",
+      "## Showcase",
+      "## Requirements",
+      "## Audio and assets",
+      "## License",
+      "## Acknowledgements",
+      "## Follow me",
+      "## Star history"
+    ],
+    "windows": [
+      {
+        "key": "license",
+        "excerpt": "eo-shotcraft)](https://github.com/Vincentwei1021/video-shotcraft/stargazers) [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE) [![Claude Code](https://img.shields.io/badge/Claude%20Code-skill-d97757)](SKILL.md) [![Codex](https://img.shields.io/badge/Codex-skill-10a37f)](SK"
+      },
+      {
+        "key": "skill",
+        "excerpt": "-2.0-blue)](LICENSE) [![Claude Code](https://img.shields.io/badge/Claude%20Code-skill-d97757)](SKILL.md) [![Codex](https://img.shields.io/badge/Codex-skill-10a37f)](SKILL.md) [![AtomGit Star](https://atomgit.com/VincentWei/video-shotcraft/star/badge.svg)](https://atomgit.com/VincentWei/video-shotcra"
+      },
+      {
+        "key": "install",
+        "excerpt": "a href=\"https://aws.amazon.com/\">Explore AWS \u2192</a></p> </td> </tr> </table>  ## Install  Built and tuned for Claude Code and Codex. The simplest way is to hand your agent the link:  ```text Install this skill for me: https://github.com/Vincentwei1021/video-shotcraft ```  Or with the [skills](https:/"
+      },
+      {
+        "key": "free",
+        "excerpt": "ed high-speed routes for Codex and Claude Code.</p>   <p>Get started with $1 in free credits, a discount on your first top-up, and savings of up to 80% on eligible routes. Pay in RMB with no currency conversion markups or extra top-up fees.</p>   <p><a href=\"https://www.packyapi.ai/register?aff=l9IZ"
+      },
+      {
+        "key": "claude",
+        "excerpt": "[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE) [![Claude Code](https://img.shields.io/badge/Claude%20Code-skill-d97757)](SKILL.md) [![Codex](https://img.shields.io/badge/Codex-skill-10a37f)](SKILL.md) [![AtomGit Star](https://atomgit.com/VincentWei/video-shotcraft/star/"
+      },
+      {
+        "key": "npx",
+        "excerpt": "021/video-shotcraft ```  Or with the [skills](https://skills.sh/) CLI:  ```bash npx skills add Vincentwei1021/video-shotcraft ```  Or by hand:  ```bash git clone https://github.com/Vincentwei1021/video-shotcraft.git cd video-shotcraft ln -s \"$(pwd)\" ~/.claude/skills/video-shotcraft   # Claude Code l"
+      }
+    ],
+    "license_spdx": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "license": {
+      "path": "research/additions/2026-10-24-design-repos/sources/video-shotcraft-license.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "license_head": "",
+    "root": [
+      {
+        "name": ".claude-plugin",
+        "type": "dir"
+      },
+      {
+        "name": ".github",
+        "type": "dir"
+      },
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": "LICENSE",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "README_CN.md",
+        "type": "file"
+      },
+      {
+        "name": "README_JA.md",
+        "type": "file"
+      },
+      {
+        "name": "README_RU.md",
+        "type": "file"
+      },
+      {
+        "name": "SKILL.md",
+        "type": "file"
+      },
+      {
+        "name": "agents",
+        "type": "dir"
+      },
+      {
+        "name": "assets",
+        "type": "dir"
+      },
+      {
+        "name": "demos",
+        "type": "dir"
+      },
+      {
+        "name": "gallery",
+        "type": "dir"
+      },
+      {
+        "name": "jianying-export",
+        "type": "dir"
+      },
+      {
+        "name": "package-lock.json",
+        "type": "file"
+      },
+      {
+        "name": "package.json",
+        "type": "file"
+      },
+      {
+        "name": "publish",
+        "type": "dir"
+      },
+      {
+        "name": "references",
+        "type": "dir"
+      },
+      {
+        "name": "shot-polish",
+        "type": "dir"
+      },
+      {
+        "name": "template",
+        "type": "dir"
+      },
+      {
+        "name": "videos",
+        "type": "dir"
+      },
+      {
+        "name": "workbench",
+        "type": "dir"
+      }
+    ]
+  },
+  {
+    "slug": "hyperframes",
+    "repo": "heygen-com/hyperframes",
+    "retrievedAt": "2026-10-24T20:03:20Z",
+    "readme_status": 0,
+    "readme": {
+      "path": "research/additions/2026-10-24-design-repos/sources/hyperframes-readme.md",
+      "bytes": 22651,
+      "sha256": "ba09f2238bdf6919dccd44527f1cbdb1c06518233bc99ea3562ece7470f55c2d"
+    },
+    "readme_truncated": false,
+    "headings": [
+      "## Quick Start",
+      "### With an AI coding agent",
+      "## Skills",
+      "### Plugin packages",
+      "### Upload to Codex",
+      "### Core set",
+      "### On demand",
+      "### Manually with the CLI",
+      "## What You Can Build",
+      "## Frame.md",
+      "## How It Works",
+      "## HyperFrames Stack",
+      "## Catalog",
+      "## Why HyperFrames?",
+      "## HyperFrames vs Remotion",
+      "## Documentation",
+      "## Packages",
+      "## Community",
+      "## Development Note",
+      "# macOS",
+      "# Ubuntu / Debian",
+      "# Windows",
+      "# Then, once per machine",
+      "## License"
+    ],
+    "windows": [
+      {
+        "key": "license",
+        "excerpt": "ields.io/npm/dm/hyperframes.svg?style=flat\" alt=\"npm downloads\"></a>   <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-Apache%202.0-blue.svg\" alt=\"License\"></a>   <a href=\"https://nodejs.org\"><img src=\"https://img.shields.io/badge/node-%3E%3D22-brightgreen\" alt=\"Node.js\"></a>   <a h"
+      },
+      {
+        "key": "skill",
+        "excerpt": "terministic MP4 videos. Use it locally with the CLI, from AI coding agents with skills, or as the rendering core behind hosted authoring workflows.  Using Claude Code, Codex, Cursor, or another coding agent? Run `npx hyperframes skills update` once, then ask your agent to make a video.  ## Quick Sta"
+      },
+      {
+        "key": "install",
+        "excerpt": "to make a video.  ## Quick Start  ### With an AI coding agent  For Claude Code, install the versioned plugin:  ```bash claude plugin marketplace add heygen-com/hyperframes claude plugin install hyperframes@hyperframes ```  To enable auto-update for the **hyperframes** marketplace, run `claude` in a "
+      },
+      {
+        "key": "free",
+        "excerpt": "generated video, transcripts, cutouts, colour grades and looks \u2014 with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull.                       |  ### On demand  | Skill                      | Use when                                                     "
+      },
+      {
+        "key": "claude",
+        "excerpt": "with skills, or as the rendering core behind hosted authoring workflows.  Using Claude Code, Codex, Cursor, or another coding agent? Run `npx hyperframes skills update` once, then ask your agent to make a video.  ## Quick Start  ### With an AI coding agent  For Claude Code, install the versioned plu"
+      },
+      {
+        "key": "cursor",
+        "excerpt": "he rendering core behind hosted authoring workflows.  Using Claude Code, Codex, Cursor, or another coding agent? Run `npx hyperframes skills update` once, then ask your agent to make a video.  ## Quick Start  ### With an AI coding agent  For Claude Code, install the versioned plugin:  ```bash claude"
+      },
+      {
+        "key": "npx",
+        "excerpt": "ing workflows.  Using Claude Code, Codex, Cursor, or another coding agent? Run `npx hyperframes skills update` once, then ask your agent to make a video.  ## Quick Start  ### With an AI coding agent  For Claude Code, install the versioned plugin:  ```bash claude plugin marketplace add heygen-com/hyp"
+      }
+    ],
+    "license_spdx": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "license": {
+      "path": "research/additions/2026-10-24-design-repos/sources/hyperframes-license.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "license_head": "",
+    "root": [
+      {
+        "name": ".agents",
+        "type": "dir"
+      },
+      {
+        "name": ".claude-plugin",
+        "type": "dir"
+      },
+      {
+        "name": ".claude",
+        "type": "dir"
+      },
+      {
+        "name": ".codex-plugin",
+        "type": "dir"
+      },
+      {
+        "name": ".codex",
+        "type": "dir"
+      },
+      {
+        "name": ".cursor-plugin",
+        "type": "dir"
+      },
+      {
+        "name": ".editorconfig",
+        "type": "file"
+      },
+      {
+        "name": ".env.example",
+        "type": "file"
+      },
+      {
+        "name": ".fallowrc.jsonc",
+        "type": "file"
+      },
+      {
+        "name": ".gitattributes",
+        "type": "file"
+      },
+      {
+        "name": ".github",
+        "type": "dir"
+      },
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": ".oxfmtrc.json",
+        "type": "file"
+      },
+      {
+        "name": ".oxlintrc.json",
+        "type": "file"
+      },
+      {
+        "name": ".prettierignore",
+        "type": "file"
+      },
+      {
+        "name": "ADOPTERS.md",
+        "type": "file"
+      },
+      {
+        "name": "AGENTS.md",
+        "type": "file"
+      },
+      {
+        "name": "CLAUDE.md",
+        "type": "file"
+      },
+      {
+        "name": "CODE_OF_CONDUCT.md",
+        "type": "file"
+      },
+      {
+        "name": "CONTRIBUTING.md",
+        "type": "file"
+      },
+      {
+        "name": "CREDITS.md",
+        "type": "file"
+      },
+      {
+        "name": "DESIGN.md",
+        "type": "file"
+      },
+      {
+        "name": "DOCS_GUIDELINES.md",
+        "type": "file"
+      },
+      {
+        "name": "Dockerfile.test",
+        "type": "file"
+      },
+      {
+        "name": "LICENSE",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "SECURITY.md",
+        "type": "file"
+      },
+      {
+        "name": "TRIAGE.md",
+        "type": "file"
+      },
+      {
+        "name": "assets",
+        "type": "dir"
+      },
+      {
+        "name": "bun.lock",
+        "type": "file"
+      },
+      {
+        "name": "commitlint.config.js",
+        "type": "file"
+      },
+      {
+        "name": "context7.json",
+        "type": "file"
+      },
+      {
+        "name": "docs",
+        "type": "dir"
+      },
+      {
+        "name": "examples",
+        "type": "dir"
+      },
+      {
+        "name": "gemini-extension.json",
+        "type": "file"
+      },
+      {
+        "name": "knip.config.ts",
+        "type": "file"
+      },
+      {
+        "name": "lefthook.yml",
+        "type": "file"
+      },
+      {
+        "name": "package.json",
+        "type": "file"
+      },
+      {
+        "name": "packages",
+        "type": "dir"
+      },
+      {
+        "name": "plans",
+        "type": "dir"
+      },
+      {
+        "name": "plugin.json",
+        "type": "file"
+      },
+      {
+        "name": "registry",
+        "type": "dir"
+      },
+      {
+        "name": "releases",
+        "type": "dir"
+      },
+      {
+        "name": "scripts",
+        "type": "dir"
+      },
+      {
+        "name": "skills-manifest.json",
+        "type": "file"
+      },
+      {
+        "name": "skills",
+        "type": "dir"
+      },
+      {
+        "name": "themes",
+        "type": "dir"
+      },
+      {
+        "name": "updates",
+        "type": "dir"
+      }
+    ]
+  },
+  {
+    "slug": "penpot",
+    "repo": "penpot/penpot",
+    "retrievedAt": "2026-10-24T20:03:20Z",
+    "readme_status": 0,
+    "readme": {
+      "path": "research/additions/2026-10-24-design-repos/sources/penpot-readme.md",
+      "bytes": 11834,
+      "sha256": "8c79712fea5fb2d98462817e65f5eba37ef66f652611da23bc64275ac008ad53"
+    },
+    "readme_truncated": false,
+    "headings": [
+      "## Table of contents ##",
+      "## Why Penpot ##",
+      "### Plugin system ###",
+      "### Designed for developers ###",
+      "### Inspect mode ###",
+      "### Integrations ###",
+      "### Building Design Systems: design tokens, components and variants ###",
+      "## Getting started ##",
+      "## Penpot Enterprise ##",
+      "## Community ##",
+      "### Code of Conduct ###",
+      "### Contributing ###",
+      "## Resources ##",
+      "## License ##"
+    ],
+    "windows": [
+      {
+        "key": "license",
+        "excerpt": "thub.com/user-attachments/assets/da17b160-f289-436f-b140-972083a08602\" />  [uri_license]: https://www.mozilla.org/en-US/MPL/2.0 [uri_license_image]: https://img.shields.io/badge/MPL-2.0-blue.svg  <p align=\"center\">   <a href=\"https://www.digitalpublicgoods.net/r/penpot\" rel=\"nofollow\">     <img alt="
+      },
+      {
+        "key": "mcp",
+        "excerpt": "prove collaboration, and make it easier to manage complex design systems.  The [MCP server](https://penpot.app/penpot-mcp-server) takes it further by enabling multi-directional workflows between design and code. A [powerful open API](https://help.penpot.app/mcp/#quick-start) and plugin system makes "
+      },
+      {
+        "key": "install",
+        "excerpt": "t in our [SAAS](https://design.penpot.app) or deploy it anywhere.  Learn how to install it with Docker, Kubernetes, Elestio or other options on [our website](https://penpot.app/self-host).  ## Penpot Enterprise ##  [Penpot Enterprise](https://help.penpot.app/user-guide/account-teams/enterprise-plan/"
+      }
+    ],
+    "license_spdx": "MPL-2.0",
+    "license_name": "Mozilla Public License 2.0",
+    "license": {
+      "path": "research/additions/2026-10-24-design-repos/sources/penpot-license.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "license_head": "",
+    "root": [
+      {
+        "name": ".agents",
+        "type": "dir"
+      },
+      {
+        "name": ".clj-kondo",
+        "type": "dir"
+      },
+      {
+        "name": ".cljfmt.edn",
+        "type": "file"
+      },
+      {
+        "name": ".devenv",
+        "type": "dir"
+      },
+      {
+        "name": ".editorconfig",
+        "type": "file"
+      },
+      {
+        "name": ".env.example",
+        "type": "file"
+      },
+      {
+        "name": ".gitattributes",
+        "type": "file"
+      },
+      {
+        "name": ".github",
+        "type": "dir"
+      },
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": ".nvmrc",
+        "type": "file"
+      },
+      {
+        "name": ".opencode",
+        "type": "dir"
+      },
+      {
+        "name": ".serena",
+        "type": "dir"
+      },
+      {
+        "name": "AGENTS.md",
+        "type": "file"
+      },
+      {
+        "name": "CHANGES.md",
+        "type": "file"
+      },
+      {
+        "name": "CODE_OF_CONDUCT.md",
+        "type": "file"
+      },
+      {
+        "name": "CONTRIBUTING.md",
+        "type": "file"
+      },
+      {
+        "name": "LICENSE",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "SECURITY.md",
+        "type": "file"
+      },
+      {
+        "name": "THANKYOU.md",
+        "type": "file"
+      },
+      {
+        "name": "backend",
+        "type": "dir"
+      },
+      {
+        "name": "common",
+        "type": "dir"
+      },
+      {
+        "name": "deps.edn",
+        "type": "file"
+      },
+      {
+        "name": "docker",
+        "type": "dir"
+      },
+      {
+        "name": "docs",
+        "type": "dir"
+      },
+      {
+        "name": "experiments",
+        "type": "dir"
+      },
+      {
+        "name": "exporter",
+        "type": "dir"
+      },
+      {
+        "name": "frontend",
+        "type": "dir"
+      },
+      {
+        "name": "library",
+        "type": "dir"
+      },
+      {
+        "name": "manage.sh",
+        "type": "file"
+      },
+      {
+        "name": "mcp",
+        "type": "dir"
+      },
+      {
+        "name": "media-processor",
+        "type": "dir"
+      },
+      {
+        "name": "package.json",
+        "type": "file"
+      },
+      {
+        "name": "plugins",
+        "type": "dir"
+      },
+      {
+        "name": "pnpm-lock.yaml",
+        "type": "file"
+      },
+      {
+        "name": "pnpm-workspace.yaml",
+        "type": "file"
+      },
+      {
+        "name": "render-wasm",
+        "type": "dir"
+      },
+      {
+        "name": "renovate.json",
+        "type": "file"
+      },
+      {
+        "name": "sample_media",
+        "type": "dir"
+      },
+      {
+        "name": "scripts",
+        "type": "dir"
+      },
+      {
+        "name": "tracebitmap.txt",
+        "type": "file"
+      }
+    ]
+  },
+  {
+    "slug": "remotion",
+    "repo": "remotion-dev/remotion",
+    "retrievedAt": "2026-10-24T20:03:20Z",
+    "readme_status": 0,
+    "readme": {
+      "path": "research/additions/2026-10-24-design-repos/sources/remotion-readme.md",
+      "bytes": 4178,
+      "sha256": "867c11b80c8ba7a56b3fdaff4501cf8871529c9bb9cf50f2ee87cae9f4d6a505"
+    },
+    "readme_truncated": false,
+    "headings": [
+      "## Video Creation",
+      "## Video Automation",
+      "## Get started",
+      "## Discover Remotion",
+      "## Documentation",
+      "## License",
+      "## Contributing"
+    ],
+    "windows": [
+      {
+        "key": "license",
+        "excerpt": "/remotion), [LinkedIn](https://linkedin.com/company/remotion) - Commercial   - [License](https://remotion.dev/license)   - [Store](https://remotion.pro/store)   - [About Remotion](https://remotion.dev/about)   - [Showcase](https://remotion.dev/showcase) - Help   - [Support](https://remotion.dev/supp"
+      },
+      {
+        "key": "skill",
+        "excerpt": " pages.  - Get Started   - [Installation](https://remotion.dev/docs)   - [Agent Skills](https://www.remotion.dev/docs/ai/skills)   - [Prompts](https://www.remotion.dev/prompts)   - [Templates](https://remotion.dev/templates) - Components   - [Elements](https://remotion.dev/elements)   - [Effects](ht"
+      },
+      {
+        "key": "install",
+        "excerpt": "le tool or a complex video editor.  ## Get started  If you already have Node.JS installed, type  ```console npx create-video@latest ```  to get started. Otherwise, read the [installation page](https://www.remotion.dev/docs/) in the documentation.  ## Discover Remotion  Remotion is extensively docume"
+      },
+      {
+        "key": "npx",
+        "excerpt": "ditor.  ## Get started  If you already have Node.JS installed, type  ```console npx create-video@latest ```  to get started. Otherwise, read the [installation page](https://www.remotion.dev/docs/) in the documentation.  ## Discover Remotion  Remotion is extensively documented over more than 1000 pag"
+      }
+    ],
+    "license_spdx": "NOASSERTION",
+    "license_name": "Other",
+    "license": {
+      "path": "research/additions/2026-10-24-design-repos/sources/remotion-license.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "license_head": "",
+    "root": [
+      {
+        "name": ".agents",
+        "type": "dir"
+      },
+      {
+        "name": ".claude",
+        "type": "dir"
+      },
+      {
+        "name": ".codex",
+        "type": "dir"
+      },
+      {
+        "name": ".cursorignore",
+        "type": "file"
+      },
+      {
+        "name": ".dockerignore",
+        "type": "file"
+      },
+      {
+        "name": ".gitattributes",
+        "type": "file"
+      },
+      {
+        "name": ".githooks",
+        "type": "dir"
+      },
+      {
+        "name": ".github",
+        "type": "dir"
+      },
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": ".oxfmtrc.json",
+        "type": "file"
+      },
+      {
+        "name": ".pi",
+        "type": "dir"
+      },
+      {
+        "name": ".prettierrc.js",
+        "type": "file"
+      },
+      {
+        "name": ".vscode",
+        "type": "dir"
+      },
+      {
+        "name": ".zed",
+        "type": "dir"
+      },
+      {
+        "name": "AGENTS.md",
+        "type": "file"
+      },
+      {
+        "name": "CODE-OF-CONDUCT.md",
+        "type": "file"
+      },
+      {
+        "name": "CONTRIBUTING.md",
+        "type": "file"
+      },
+      {
+        "name": "DESIGN.md",
+        "type": "file"
+      },
+      {
+        "name": "FUNDING.yml",
+        "type": "file"
+      },
+      {
+        "name": "LICENSE.md",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "bun.lock",
+        "type": "file"
+      },
+      {
+        "name": "bunfig.toml",
+        "type": "file"
+      },
+      {
+        "name": "go.work",
+        "type": "file"
+      },
+      {
+        "name": "go.work.sum",
+        "type": "file"
+      },
+      {
+        "name": "new",
+        "type": "file"
+      },
+      {
+        "name": "package.json",
+        "type": "file"
+      },
+      {
+        "name": "packages",
+        "type": "dir"
+      },
+      {
+        "name": "patches",
+        "type": "dir"
+      },
+      {
+        "name": "pre-commit.ts",
+        "type": "file"
+      },
+      {
+        "name": "publish.ts",
+        "type": "file"
+      },
+      {
+        "name": "repros",
+        "type": "dir"
+      },
+      {
+        "name": "scripts",
+        "type": "dir"
+      },
+      {
+        "name": "set-version.ts",
+        "type": "file"
+      },
+      {
+        "name": "tsconfig.json",
+        "type": "file"
+      },
+      {
+        "name": "turbo.json",
+        "type": "file"
+      }
+    ]
+  },
+  {
+    "slug": "lemo-opuscar",
+    "repo": "lemomo-ai/lemo-opuscar",
+    "retrievedAt": "2026-10-24T20:03:20Z",
+    "readme_status": 0,
+    "readme": {
+      "path": "research/additions/2026-10-24-design-repos/sources/lemo-opuscar-readme.md",
+      "bytes": 34017,
+      "sha256": "91455f9a23166e09118de57ed6141ad0c4934a261043abb1d808e2a9c5d2ba0b"
+    },
+    "readme_truncated": false,
+    "headings": [
+      "# Lemo-Opuscar",
+      "## \ud83c\udfac Feature presentation: OPUSCAR 98",
+      "## \ud83d\udc4b About me",
+      "## How to use",
+      "### Option 1: install the skill (recommended)",
+      "### Option 2: clone the repo",
+      "### Then just say what you want",
+      "### Make a style your own",
+      "### Before you start",
+      "### Update or uninstall",
+      "## The styles",
+      "### Edit & Documentary",
+      "### Evidence Films",
+      "### Hand-drawn & Painting",
+      "### East Asian Traditions",
+      "### Print & Printmaking",
+      "### Graphic & Type",
+      "### Information & Keynote",
+      "### Cartoon & Anime",
+      "### Games",
+      "### Cinema & Eras",
+      "### Materials & 3D",
+      "## Star history",
+      "### Thank you for every star",
+      "## Licence",
+      "## More from LemoLab"
+    ],
+    "windows": [
+      {
+        "key": "license",
+        "excerpt": "tyles/`, the gallery and the Releases): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share, adapt and use them commercially; credit **LemoLab** with a link to this repository, and say if you changed them. - **Films you make with the library**: yours, no credit needed. - **Third"
+      },
+      {
+        "key": "skill",
+        "excerpt": "ration  No video generation, no stock footage.  ## How to use  Two ways in; the skill is the easiest.  ### Option 1: install the skill (recommended)  In your terminal:  ```sh claude plugin marketplace add lemomo-ai/lemo-opuscar claude plugin install lemo-opuscar@lemolab ```  Then use it from any fol"
+      },
+      {
+        "key": "install",
+        "excerpt": " footage.  ## How to use  Two ways in; the skill is the easiest.  ### Option 1: install the skill (recommended)  In your terminal:  ```sh claude plugin marketplace add lemomo-ai/lemo-opuscar claude plugin install lemo-opuscar@lemolab ```  Then use it from any folder.  - On first use it downloads the"
+      },
+      {
+        "key": "free",
+        "excerpt": "as and WebGL pages, rendered frame by frame - \ud83c\udfb5 **Music**: original scores from free sample libraries - \ud83c\udf99\ufe0f **Voice**: text-to-speech narration  No video generation, no stock footage.  ## How to use  Two ways in; the skill is the easiest.  ### Option 1: install the skill (recommended)  In your termin"
+      },
+      {
+        "key": "claude",
+        "excerpt": "o-ai%2Flemo-opuscar | Trendshift\" width=\"250\" height=\"55\"/></a>  \u26a0\ufe0f **Built for Claude.** The styles are tuned for Claude Opus 5.5;<br> other models may not reproduce them well, so use them with care.  \ud83c\udd95 **2026-10-22 \u00b7 [Edit & Documentary](https://lemomo-ai.github.io/lemo-opuscar/#edit-documentary)*"
+      },
+      {
+        "key": "cursor",
+        "excerpt": "><i>Room to Think</i><br><sub>Launch film for Tidy, a fictional app: one buried cursor snaps hundreds of windows back into place.</sub></td> </tr> <tr> <td width=\"33%\" valign=\"top\"><a href=\"styles/living-screencast/STYLE.md\"><img src=\"docs/frames/living-screencast.jpg\" alt=\"Living Screencast\"></a><b"
+      }
+    ],
+    "license_spdx": "MIT",
+    "license_name": "MIT License",
+    "license": {
+      "path": "research/additions/2026-10-24-design-repos/sources/lemo-opuscar-license.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "license_head": "",
+    "root": [
+      {
+        "name": ".claude-plugin",
+        "type": "dir"
+      },
+      {
+        "name": ".github",
+        "type": "dir"
+      },
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": "AGENTS.md",
+        "type": "file"
+      },
+      {
+        "name": "CLAUDE.md",
+        "type": "file"
+      },
+      {
+        "name": "DIRECTOR.md",
+        "type": "file"
+      },
+      {
+        "name": "LICENSE",
+        "type": "file"
+      },
+      {
+        "name": "MAINTAINING.md",
+        "type": "file"
+      },
+      {
+        "name": "MY-STYLES.md",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "README.zh-CN.md",
+        "type": "file"
+      },
+      {
+        "name": "TECHNIQUE.md",
+        "type": "file"
+      },
+      {
+        "name": "core",
+        "type": "dir"
+      },
+      {
+        "name": "docs",
+        "type": "dir"
+      },
+      {
+        "name": "package-lock.json",
+        "type": "file"
+      },
+      {
+        "name": "package.json",
+        "type": "file"
+      },
+      {
+        "name": "plugin",
+        "type": "dir"
+      },
+      {
+        "name": "requirements-dev.txt",
+        "type": "file"
+      },
+      {
+        "name": "requirements-music.txt",
+        "type": "file"
+      },
+      {
+        "name": "requirements-voice.txt",
+        "type": "file"
+      },
+      {
+        "name": "requirements.txt",
+        "type": "file"
+      },
+      {
+        "name": "styleboard",
+        "type": "dir"
+      },
+      {
+        "name": "styles",
+        "type": "dir"
+      },
+      {
+        "name": "tools",
+        "type": "dir"
+      }
+    ]
+  },
+  {
+    "slug": "diagram-design",
+    "repo": "cathrynlavery/diagram-design",
+    "retrievedAt": "2026-10-24T20:03:20Z",
+    "readme_status": 0,
+    "readme": {
+      "path": "research/additions/2026-10-24-design-repos/sources/diagram-design-readme.md",
+      "bytes": 53859,
+      "sha256": "ed4387185f372db0ebd2acce3ded96efff030bbd5a06b88d4030cf37921df484"
+    },
+    "readme_truncated": false,
+    "headings": [
+      "## Install",
+      "# Pi: register the checkout as a local package",
+      "# Claude Code: symlink the inner skill",
+      "# Other Agent Skills hosts: create only the roots you use",
+      "## How it compares",
+      "## Why I built it",
+      "## What it makes",
+      "## Onboarding: make it look like *your* brand",
+      "### The flow",
+      "### What gets extracted",
+      "### Contrast checks happen automatically",
+      "### Accessible by default",
+      "### Offline fonts",
+      "### Manual override",
+      "### First-run gate",
+      "### Working with multiple clients",
+      "## Quickstart",
+      "# From a cloned checkout, open the gallery to see every diagram",
+      "### Semantic patterns and optional motion",
+      "## Import from draw.io, Mermaid, or Excalidraw",
+      "### The four dials",
+      "## Export to PNG / SVG",
+      "## Architecture",
+      "### What loads when",
+      "## It's working if\u2026",
+      "## The design system (in one paragraph)",
+      "## Primitives",
+      "## When *not* to use this skill",
+      "## Contributing",
+      "## About"
+    ],
+    "windows": [
+      {
+        "key": "license",
+        "excerpt": "%24.version&label=version&style=flat-square&color=555555)](CHANGELOG.md) [![MIT license](https://img.shields.io/badge/license-MIT-555555?style=flat-square)](LICENSE)  <a href=\"https://trendshift.io/repositories/26141\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badg"
+      },
+      {
+        "key": "skill",
+        "excerpt": "er won't hate.\" src=\"docs/hero/hero-light.webp\">   </picture> </h1>  **An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.<br>45 diagram types. No shadows. No Mermaid slop.**  [![GitHub stars](https://img.shields.io/github/stars/cathrynlavery/diagram-design?style"
+      },
+      {
+        "key": "install",
+        "excerpt": "4520)](https://github.com/cathrynlavery/diagram-design/stargazers) [![skills.sh installs](https://skills.sh/b/cathrynlavery/diagram-design?style=flat-square)](https://skills.sh/cathrynlavery/diagram-design/diagram-design) [![CI](https://img.shields.io/github/actions/workflow/status/cathrynlavery/dia"
+      },
+      {
+        "key": "free",
+        "excerpt": " are rejected. The default is `none`: ordinary output remains static and script-free. [`example-policy-trace-animated.html`](skills/diagram-design/assets/example-policy-trace-animated.html) is the self-contained interactive example.  ---  ## Import from draw.io, Mermaid, or Excalidraw  Already have "
+      },
+      {
+        "key": "claude",
+        "excerpt": "ps%3A%2F%2Fraw.githubusercontent.com%2Fcathrynlavery%2Fdiagram-design%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version&style=flat-square&color=555555)](CHANGELOG.md) [![MIT license](https://img.shields.io/badge/license-MIT-555555?style=flat-square)](LICENSE)  <a href=\"https://tr"
+      },
+      {
+        "key": "cursor",
+        "excerpt": "cking.  ---  ## Install  Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:  ```bash npx skills add cathrynlavery/diagram-design ```  In Claude Code, the plugin marketplace gets you updates and the slash comm"
+      },
+      {
+        "key": "npx",
+        "excerpt": "alidraw) \u00b7 [Export](#export-to-png--svg) \u00b7 [Contributing](#contributing)  <code>npx skills add cathrynlavery/diagram-design</code>  <br><br>  <picture>   <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/hero/demo.gif\">   <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/hero/demo-l"
+      }
+    ],
+    "license_spdx": "MIT",
+    "license_name": "MIT License",
+    "license": {
+      "path": "research/additions/2026-10-24-design-repos/sources/diagram-design-license.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "license_head": "",
+    "root": [
+      {
+        "name": ".agents",
+        "type": "dir"
+      },
+      {
+        "name": ".claude-plugin",
+        "type": "dir"
+      },
+      {
+        "name": ".codex-plugin",
+        "type": "dir"
+      },
+      {
+        "name": ".factory-plugin",
+        "type": "dir"
+      },
+      {
+        "name": ".gitattributes",
+        "type": "file"
+      },
+      {
+        "name": ".github",
+        "type": "dir"
+      },
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": ".maintainer-policy.json",
+        "type": "file"
+      },
+      {
+        "name": ".qoder-plugin",
+        "type": "dir"
+      },
+      {
+        "name": "AGENTS.md",
+        "type": "file"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "type": "file"
+      },
+      {
+        "name": "CLAUDE.md",
+        "type": "file"
+      },
+      {
+        "name": "CODE_OF_CONDUCT.md",
+        "type": "file"
+      },
+      {
+        "name": "CONTRIBUTING.md",
+        "type": "file"
+      },
+      {
+        "name": "LICENSE",
+        "type": "file"
+      },
+      {
+        "name": "PRIVACY.md",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "SECURITY.md",
+        "type": "file"
+      },
+      {
+        "name": "THIRD_PARTY_LICENSES.md",
+        "type": "file"
+      },
+      {
+        "name": "assets",
+        "type": "dir"
+      },
+      {
+        "name": "commands",
+        "type": "dir"
+      },
+      {
+        "name": "docs",
+        "type": "dir"
+      },
+      {
+        "name": "prompts",
+        "type": "dir"
+      },
+      {
+        "name": "scripts",
+        "type": "dir"
+      },
+      {
+        "name": "skills",
+        "type": "dir"
+      }
+    ]
+  },
+  {
+    "slug": "remotion-skills",
+    "repo": "remotion-dev/skills",
+    "retrievedAt": "2026-10-24T20:03:20Z",
+    "readme_status": 0,
+    "readme": {
+      "path": "research/additions/2026-10-24-design-repos/sources/remotion-skills-readme.md",
+      "bytes": 2805,
+      "sha256": "6e0e9a0bf53e2c7f14b3f35a5ad6195cc07ac20c5a0bb1fd8ffe3198408cf50d"
+    },
+    "readme_truncated": false,
+    "headings": [
+      "# Remotion Agent Skills",
+      "## Available skills",
+      "### `/remotion-best-practices`",
+      "### `/remotion-create`",
+      "### `/remotion-markup`",
+      "### `/remotion-studio`",
+      "### `/remotion-render`",
+      "### `/remotion-maps`",
+      "### `/remotion-captions`",
+      "### `/remotion-saas`",
+      "### `/remotion-interactivity`",
+      "### `/remotion-docs`",
+      "### `/remotion-upgrade`",
+      "### `/remotion-multimedia`"
+    ],
+    "windows": [
+      {
+        "key": "skill",
+        "excerpt": "<!-- This file is generated by packages/skills/scripts/sync-readme.ts. -->  # Remotion Agent Skills  Remotion maintains a list of [Agent Skills](https://agentskills.io/home) that define best practices for working in Remotion projects.  These skills are useful "
+      },
+      {
+        "key": "install",
+        "excerpt": "are useful for AI agents like Claude Code, Codex, Kimi Code or Cursor.  You can install them by running:  ```bash npx skills add remotion-dev/skills ```  You are also offered the option to add skills when you create a new Remotion project:  ```bash bun create video ```  For more information, see the"
+      },
+      {
+        "key": "claude",
+        "excerpt": "s for working in Remotion projects.  These skills are useful for AI agents like Claude Code, Codex, Kimi Code or Cursor.  You can install them by running:  ```bash npx skills add remotion-dev/skills ```  You are also offered the option to add skills when you create a new Remotion project:  ```bash b"
+      },
+      {
+        "key": "cursor",
+        "excerpt": "s.  These skills are useful for AI agents like Claude Code, Codex, Kimi Code or Cursor.  You can install them by running:  ```bash npx skills add remotion-dev/skills ```  You are also offered the option to add skills when you create a new Remotion project:  ```bash bun create video ```  For more inf"
+      },
+      {
+        "key": "npx",
+        "excerpt": "de Code, Codex, Kimi Code or Cursor.  You can install them by running:  ```bash npx skills add remotion-dev/skills ```  You are also offered the option to add skills when you create a new Remotion project:  ```bash bun create video ```  For more information, see the [Remotion Agent Skills documentat"
+      }
+    ],
+    "license_error": "gh: Not Found (HTTP 404)\n",
+    "root": [
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "package.json",
+        "type": "file"
+      },
+      {
+        "name": "scripts",
+        "type": "dir"
+      },
+      {
+        "name": "skills",
+        "type": "dir"
+      },
+      {
+        "name": "tsconfig.json",
+        "type": "file"
+      }
+    ]
+  },
+  {
+    "slug": "penpot-mcp",
+    "repo": "penpot/penpot-mcp",
+    "retrievedAt": "2026-10-24T20:03:20Z",
+    "readme_status": 0,
+    "readme": {
+      "path": "research/additions/2026-10-24-design-repos/sources/penpot-mcp-readme.md",
+      "bytes": 11015,
+      "sha256": "d8819b7f9feecb8ec863539191c71d4675854b31961f62b26af85191b2895727"
+    },
+    "readme_truncated": false,
+    "headings": [
+      "# Penpot's Official MCP Server",
+      "## Architecture",
+      "## Demonstration",
+      "## Usage",
+      "### Prerequisites",
+      "### 1. Build & Launch the MCP Server and the Plugin Server",
+      "### 2. Load the Plugin in Penpot and Establish the Connection",
+      "### 3. Connect an MCP Client",
+      "## Repository Structure",
+      "## Configuration",
+      "### Server Configuration",
+      "### Logging Configuration",
+      "### Plugin Server Configuration",
+      "## Beyond Local Execution"
+    ],
+    "windows": [
+      {
+        "key": "mcp",
+        "excerpt": "nto the main Penpot repository: > https://github.com/penpot/penpot/tree/develop/mcp  ![mcp-server-cover-github-1](https://github.com/user-attachments/assets/dcd14e63-fecd-424f-9a50-c1b1eafe2a4f)  # Penpot's Official MCP Server  Penpot integrates a LLM layer built on the Model Context Protocol (MCP) "
+      },
+      {
+        "key": "install",
+        "excerpt": "roject requires [Node.js](https://nodejs.org/) (tested with v22). Following the installation of Node.js, the tools `npm` and `npx` should be  available in your terminal.  ### 1. Build & Launch the MCP Server and the Plugin Server  If it's your first execution, install the required dependencies: ```s"
+      },
+      {
+        "key": "free",
+        "excerpt": "design file by  executing code that leverages the Penpot Plugin API. The LLM is free to write and execute arbitrary code snippets within the Penpot Plugin environment to accomplish its tasks.  ![Architecture](resources/architecture.png)  This repository thus contains not only the MCP server implemen"
+      },
+      {
+        "key": "claude",
+        "excerpt": "        npx -y mcp-remote http://localhost:4401/sse --allow-http  #### Example: Claude Desktop  For Windows and macOS, there is the official [Claude Desktop app](https://claude.ai/download), which you can use as an MCP client. For Linux, there is an [unofficial community version](https://github.com/"
+      },
+      {
+        "key": "npx",
+        "excerpt": " (tested with v22). Following the installation of Node.js, the tools `npm` and `npx` should be  available in your terminal.  ### 1. Build & Launch the MCP Server and the Plugin Server  If it's your first execution, install the required dependencies: ```shell npm install ```  Then build all component"
+      }
+    ],
+    "license_spdx": "MPL-2.0",
+    "license_name": "Mozilla Public License 2.0",
+    "license": {
+      "path": "research/additions/2026-10-24-design-repos/sources/penpot-mcp-license.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "license_head": "",
+    "root": [
+      {
+        "name": ".github",
+        "type": "dir"
+      },
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": ".prettierignore",
+        "type": "file"
+      },
+      {
+        "name": ".prettierrc",
+        "type": "file"
+      },
+      {
+        "name": ".serena",
+        "type": "dir"
+      },
+      {
+        "name": "CONTRIBUTING.md",
+        "type": "file"
+      },
+      {
+        "name": "LICENSE",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "common",
+        "type": "dir"
+      },
+      {
+        "name": "docs",
+        "type": "dir"
+      },
+      {
+        "name": "mcp-server",
+        "type": "dir"
+      },
+      {
+        "name": "package-lock.json",
+        "type": "file"
+      },
+      {
+        "name": "package.json",
+        "type": "file"
+      },
+      {
+        "name": "penpot-plugin",
+        "type": "dir"
+      },
+      {
+        "name": "python-scripts",
+        "type": "dir"
+      },
+      {
+        "name": "resources",
+        "type": "dir"
+      }
+    ]
+  }
+]

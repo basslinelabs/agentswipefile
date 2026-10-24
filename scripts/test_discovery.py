@@ -17,7 +17,8 @@ class DiscoveryTests(unittest.TestCase):
  def test_existing_facts_are_unchanged(self):
   prior=['awesome-mcp-servers','impeccable','taste-skill']
   batch=['awesome-claude-code','awesome-agent-skills','anthropic-skills','awesome-selfhosted','free-for-dev','public-apis','awesome-llm-apps','openalternative','awesome-copilot','mcp-reference-servers','awesome-claude-code-subagents','openai-cookbook','claude-cookbooks','fabric-patterns','raycast-prompt-explorer']
-  additions=prior+batch
+  design=['ui-ux-pro-max','mcp-for-blender','img2threejs','video-shotcraft','hyperframes','penpot','remotion','lemo-opuscar','diagram-design']
+  additions=prior+batch+design
   intentional={'prompts-chat'}
   self.assertEqual(len(RES),len(BASE)+len(additions))
   by={r['slug']:r for r in RES}
@@ -98,7 +99,7 @@ class DiscoveryTests(unittest.TestCase):
   repos=BeautifulSoup((ROOT/'dist/collections/repos/index.html').read_text(),'html.parser')
   repo_cards=[card['data-resource'] for card in repos.select('.studio-card')]
   self.assertEqual(repo_cards[:3],['awesome-mcp-servers','impeccable','taste-skill'])
-  self.assertEqual(repo_cards,['awesome-mcp-servers','impeccable','taste-skill','awesome-claude-code','awesome-agent-skills','anthropic-skills','awesome-selfhosted','free-for-dev','public-apis','awesome-llm-apps','openalternative','awesome-copilot','mcp-reference-servers','awesome-claude-code-subagents','openai-cookbook','claude-cookbooks','fabric-patterns'])
+  self.assertEqual(repo_cards,['awesome-mcp-servers','impeccable','taste-skill','awesome-claude-code','awesome-agent-skills','anthropic-skills','awesome-selfhosted','free-for-dev','public-apis','awesome-llm-apps','openalternative','awesome-copilot','mcp-reference-servers','awesome-claude-code-subagents','openai-cookbook','claude-cookbooks','fabric-patterns','ui-ux-pro-max','mcp-for-blender','img2threejs','video-shotcraft','hyperframes','penpot','remotion','lemo-opuscar','diagram-design'])
   nav=BeautifulSoup((ROOT/'dist/index.html').read_text(),'html.parser')
   labels=[a.get_text(' ',strip=True) for a in nav.select('.studio-categories a')]
   self.assertTrue(any(label.startswith('Repos') for label in labels))
@@ -130,6 +131,43 @@ class DiscoveryTests(unittest.TestCase):
   self.assertEqual(by['openai-cookbook']['url'],'https://developers.openai.com/cookbook')
   self.assertEqual(by['fabric-patterns']['url'],'https://github.com/danielmiessler/Fabric/tree/main/data/patterns')
   self.assertNotIn('getdesign.md',by['awesome-claude-code-subagents']['url'])
+
+ def test_design_repos_batch_keeps_its_boundaries(self):
+  by={r['slug']:r for r in RES}
+  added=['ui-ux-pro-max','mcp-for-blender','img2threejs','video-shotcraft','hyperframes','penpot','remotion','lemo-opuscar','diagram-design']
+  self.assertEqual(by['impeccable']['url'],'https://impeccable.style/')
+  self.assertEqual(by['impeccable']['checkedAt'],'2026-10-24')
+  self.assertIn('86,257',json.dumps(by['impeccable']['workflow']['limitations']))
+  for slug in added:
+   record=by[slug]
+   self.assertTrue(record['reviewBeforeInstalling'])
+   self.assertFalse(record['featured'])
+   self.assertEqual(record['sectionTypes'],[])
+   self.assertIn('design',record['categories'])
+   self.assertIn('repos',record['collections'])
+   for entry in record['workflow']['integrations']+record['workflow']['platforms']:
+    self.assertIs(entry['connectionTested'],False)
+   self.assertTrue((ROOT/'static'/record['image'].lstrip('/')).is_file())
+   self.assertTrue((ROOT/'static'/record['icon'].lstrip('/')).is_file())
+  self.assertNotIn('agent-skills',by['mcp-for-blender']['collections'])
+  self.assertNotIn('agent-skills',by['penpot']['collections'])
+  self.assertEqual(by['mcp-for-blender']['workflow']['capabilities']['mcp']['status'],'documented')
+  self.assertEqual(by['penpot']['workflow']['capabilities']['mcp']['status'],'documented')
+  self.assertEqual(by['remotion']['workflow']['capabilities']['mcp']['status'],'needs_review')
+  self.assertEqual(by['hyperframes']['workflow']['capabilities']['mcp']['status'],'not_established')
+  self.assertEqual(by['ui-ux-pro-max']['url'],'https://github.com/nextlevelbuilder/ui-ux-pro-max-skill')
+  self.assertEqual(by['mcp-for-blender']['url'],'https://github.com/ahujasid/mcp-for-blender')
+  self.assertEqual(by['mcp-for-blender']['discoveryUrl'],'https://github.com/ahujasid/blender-mcp')
+  self.assertEqual(by['img2threejs']['url'],'https://github.com/img2threejs/img2threejs')
+  self.assertEqual(by['video-shotcraft']['url'],'https://vincentwei1021.github.io/video-shotcraft/')
+  self.assertEqual(by['hyperframes']['url'],'https://github.com/heygen-com/hyperframes')
+  self.assertEqual(by['penpot']['url'],'https://penpot.app/')
+  self.assertEqual(by['remotion']['url'],'https://www.remotion.dev/')
+  self.assertEqual(by['lemo-opuscar']['url'],'https://lemomo-ai.github.io/lemo-opuscar/')
+  self.assertEqual(by['diagram-design']['url'],'https://diagramdesign.dev/')
+  penpot=json.dumps(by['penpot'])
+  self.assertNotIn('userToken=',penpot)
+  self.assertNotRegex(penpot,r'https://[^"\\]*[?&](?:token|userToken)=')
 
  def test_non_catalog_pages_do_not_ship_the_entire_search_index(self):
   for path,count in [('resources/mobbin/index.html',1),('about/index.html',0)]:

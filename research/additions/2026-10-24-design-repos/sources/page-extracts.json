@@ -1,0 +1,401 @@
+{
+  "page-blender-home.html": {
+    "title": "MCP for Blender",
+    "icons": [
+      "favicons/favicon.ico",
+      "favicons/favicon-32x32.png",
+      "favicons/favicon-16x16.png",
+      "favicons/apple-touch-icon.png"
+    ],
+    "text_len": 393,
+    "price_lines": [
+      "Get Premium"
+    ],
+    "head": "MCP for Blender\nLoading...\nMCP for Blender\nOpen source plugin to control Blender 3D with any LLM of your choice\nGitHub\n26,617\nDocs\nJoin Discord\nGet Premium\nOne-line install\nmacOS / Linux\nWindows\ncurl -LsSf https://www.mcp-for-blender.com/install.sh | sh\nAs seen on:\nUsed by over 4.5M people who work at:\nIndependent third-party addon. Not affiliated with or endorsed by the Blender Foundation.",
+    "pricing_links": [
+      "/premium"
+    ]
+  },
+  "page-blender-premium.html": {
+    "title": "Premium \u2014 MCP for Blender",
+    "icons": [
+      "/favicons/favicon.ico",
+      "/favicons/favicon-32x32.png",
+      "/favicons/favicon-16x16.png",
+      "/favicons/apple-touch-icon.png"
+    ],
+    "text_len": 5893,
+    "price_lines": [
+      "Premium \u2014 MCP for Blender",
+      "Premium",
+      "Premium",
+      "Meshy, Hunyuan3D, Tripo and Hyper3D Rodin with one license key. No API keys or accounts to set up, and generations included every month.",
+      "2 months free",
+      "Free",
+      "$10",
+      "/ month",
+      "Included in your plan",
+      "Everything in Free",
+      "standard generations / month",
+      "$20",
+      "/ month",
+      "Included in your plan",
+      "Everything in Free",
+      "standard generations / month",
+      "high-quality generations / month",
+      "$60",
+      "/ month",
+      "Included in your plan",
+      "Everything in Free",
+      "standard generations / month",
+      "high-quality generations / month",
+      "$100",
+      "/ month",
+      "Included in your plan",
+      "Everything in Free",
+      "standard generations / month",
+      "high-quality generations / month",
+      "Enterprise",
+      "For studios and teams generating at scale. Get custom generation limits, more computers per license and a single bill for your whole team. Email",
+      "and we'll put together a plan that fits.",
+      "Paid plans cover the 3D generation cost, so you don't need your own API keys. One allowance covers every model, in any mix. Allowances reset monthly. Cancel anytime. Prices in USD; tax calculated at checkout.",
+      "One license key, activated in Blender",
+      "After checkout you'll get a license key, shown on screen and emailed to you. Paste it into the MCP for Blender addon preferences and click Activate to start generating. One key works on up to 3 computers.",
+      "How Premium works",
+      "Pick a plan. Your license key appears after checkout and is emailed to you.",
+      "Edit \u203a Preferences \u203a Add-ons \u203a MCP for Blender \u203a Premium",
+      "What's the difference between Free and the paid plans?",
+      "The addon itself is free and open source, and every feature works on Free. The only difference is 3D generation. On Free, you sign up with Tencent Cloud, Hyper3D or fal.ai, paste your own API keys into Blender and pay those providers directly.",
+      "Hobby, Pro, Studio and Max include generation in the price. You activate one license key, then ask your LLM for a model. There are no provider accounts or API keys to set up, and you also get Tripo, which isn't available with your own keys.",
+      "Every month, on the day of the month your subscription started. This applies to annual plans too. Unused generations don't roll over.",
+      "Three per license key. To free a slot, deactivate the key from Blender Preferences on the computer you no longer use.",
+      "Can I switch plans or cancel?",
+      "Yes. Upgrading (for example, from Hobby to Pro or Pro to Max) applies immediately, and this month's usage carries over. Downgrading takes effect at your next billing date.",
+      "in the addon's Premium preferences, or see",
+      "You need Claude (or another MCP client) connected to the addon. Premium only covers 3D generation, not the AI assistant itself.",
+      "in the addon's Premium preferences, or see"
+    ],
+    "head": "Premium \u2014 MCP for Blender\nMCP for Blender\nDocs\nCreations\nPremium\nAccount\n27K\nPremium\nGenerate 3D models in Blender with any LLM\nMeshy, Hunyuan3D, Tripo and Hyper3D Rodin with one license key. No API keys or accounts to set up, and generations included every month.\nUsed by over 4.5M people who work at:\nMonthly\nAnnual\n2 months free\nFree\n\u00b7\nThe open-source addon\nIncludes scene editing, Poly Haven, Sketchfab and Poly Pizza. For 3D generation, use your own Meshy, Hunyuan3D or Hyper3D Rodin API keys and pay the provider directly.\nGet started\nHobby\nFor trying AI generation regularly.\n$10\n/ month\n3D generation\nIncluded in your plan\nEverything in Free\n25\nstandard generations / month\nMeshy, Hunyuan3D v3.1 Rapid or Tripo\nNo high-quality generations\nUse on up to\n3\ncomputers\nFailed generations are never counted\nGet Hobby\nPro\nAdds the high-quality models.\n$20\n/ month\n3D generation\nIncluded in your plan\nEverything in Free\n25\nstandard generations / month\nMeshy, Hunyuan3D v3.1 Rapid or Tripo\n8\nhigh-quality generations / month\nMeshy, Hunyuan3D v3.1 Pro, Tripo HD textures or Hyper3D Rodin\nTripo P2 + Meshy 7.1\nNew\nThe latest models from Tripo and Meshy, for the highest-quality, production-ready assets\n",
+    "pricing_links": [
+      "/premium",
+      "/docs/premium"
+    ]
+  },
+  "page-diagram-home.html": {
+    "title": "Diagram Design: editorial diagrams your designer won't hateFrom a sentence to a finished diagramFrom a sentence to a finished diagram",
+    "icons": [],
+    "text_len": 10572,
+    "price_lines": [
+      "Diagrams can animate when it helps the explanation. Static is the default.",
+      "Axonometric plan",
+      "Axonometric plan",
+      "Axonometric plan",
+      "states the plan, then draws"
+    ],
+    "head": "Diagram Design: editorial diagrams your designer won't hate\nDiagram Design\ndiagramdesign.dev\nWhat\nInstall\nUse\nGallery\nDark\nLight\n17k+\nGitHub\nDrawing\nEditorial diagrams\nRuns on\nClaude Code \u00b7 Codex \u00b7 Pi\nOutput\nHTML + inline SVG\nEditorial diagrams\nyour designer\nwon't hate\n.\n45 diagram types\n, drawn by your coding agent as self-contained HTML + SVG, then brand-matched to your own site in about a minute. No Figma. No rounded-box slop.\n45 types \u00b7 6 agents \u00b7 0 build steps\nInstall the skill\nView on GitHub\nHit #1 on GitHub Trending\n17k+\nstars\nOpen source \u00b7 MIT\nFig. 01 \u00b7 the skill, drawn by the skill\nexploded axonometric\nFrom a sentence to a finished diagram\nExploded view of how the diagram-design skill works: your prompt at the base, then SKILL.md picking one of 45 types, the type reference with layout and density rules as the focal layer, your style tokens, and a single HTML and SVG file on top.\nYour prompt\n\u201cdraw our deploy flow\u201d\nSKILL.md\npicks 1 of 45 types\nType reference\nlayout and density rules\nStyle tokens\nyour brand, one accent\nHTML + SVG\none file, no build step\nFIG. 01 \u00b7 EXPLODED AXONOMETRIC\n5 LAYERS \u00b7 1 ACCENT\nFrom a sentence to a finished diagram\nExploded view of how the diagram-de",
+    "pricing_links": [
+      "examples/axonometric-plan.html",
+      "examples/axonometric-plan-campus.html",
+      "examples/axonometric-plan-campus-animated.html"
+    ]
+  },
+  "page-hyperframes-home.html": {
+    "title": "HyperFrames Studio \u2014 HyperFrames",
+    "icons": [
+      "/favicon-dark.svg",
+      "/favicon-light.svg",
+      "/favicon-dark.svg",
+      "/favicon-32.png",
+      "/apple-touch-icon.png"
+    ],
+    "text_len": 56,
+    "price_lines": [],
+    "head": "HyperFrames Studio \u2014 HyperFrames\nCommunity\nDocs\nLoading\u2026",
+    "pricing_links": []
+  },
+  "page-hyperframes-intro.html": {
+    "title": "What is HyperFrames? - HyperFrames",
+    "icons": [
+      "/mintlify-assets/_mintlify/favicons/hyperframes/QHbSdD0ZQMZYQE9R/_generated/favicon/android-chrome-192x192.png",
+      "/mintlify-assets/_mintlify/favicons/hyperframes/QHbSdD0ZQMZYQE9R/_generated/favicon/apple-touch-icon.png",
+      "/mintlify-assets/_mintlify/favicons/hyperframes/QHbSdD0ZQMZYQE9R/_generated/favicon/favicon-16x16.png",
+      "/mintlify-assets/_mintlify/favicons/hyperframes/QHbSdD0ZQMZYQE9R/_generated/favicon/favicon-32x32.png",
+      "/mintlify-assets/_mintlify/favicons/hyperframes/QHbSdD0ZQMZYQE9R/_generated/favicon/favicon.ico",
+      "/mintlify-assets/_mintlify/favicons/hyperframes/QHbSdD0ZQMZYQE9R/_generated/favicon-dark/android-chrome-192x192.png"
+    ],
+    "text_len": 2772,
+    "price_lines": [],
+    "head": "What is HyperFrames? - HyperFrames\nDocumentation Index\nFetch the complete documentation index at:\n/llms.txt\nUse this file to discover all available pages before exploring further.\nSkip to main content\nHyperFrames\nhome page\nSearch...\n\u2318\nK\nAsk Assistant\n\u2318\nI\nheygen-com/hyperframes\nPlayground\nPlayground\nSearch...\nNavigation\nStart here\nWhat is HyperFrames?\nGuides\nStudio\nStudio app\nCatalog\nDevelopers\nStart here\nWhat HyperFrames is\nMake your first video\nGo further\nDevelopers\nExplore\nExamples\n30 Days of HyperFrames\nProduct updates\nWeekly updates\nChangelog\nChoose where to create\nChoose how to create\nCreate through an AI chat\nBring in a design\nPrompt Guide\nPrompt Guide\nLevel 1 \u2014 Your first video\nLevel 2 \u2014 Control\nLevel 3 \u2014 Life\nLevel 4 \u2014 Substance\nLevel 5 \u2014 Voice and sound\nLevel 6 \u2014 Scale\nLevel 7 \u2014 Capstone\nAppendix\nMake a video\nChoose what to make\nProduct or website\nFaceless explainer\nPull request\nCaptions and talking head\nMotion graphic\nMusic video\nPresentation\nCustom video\nHyperFrames or Remotion?\nBuild the project\nProject model\nOverview\nImages and video\nAvatar presenter\nVoice, sound, and captions\nRemove a background\nColor grading\nMedia effects\nFinish and share\nHelp\nGet unstuck\nTroubleshoo",
+    "pricing_links": []
+  },
+  "page-img2-home.html": {
+    "title": "img2threejs \u2014 Live Three.js Model Showcases",
+    "icons": [
+      "/favicon.svg"
+    ],
+    "text_len": 557,
+    "price_lines": [],
+    "head": "img2threejs \u2014 Live Three.js Model Showcases\nimg2threejs\nINITIALIZING LIVE SCENE\nimg\n2\nthreejs\nView the Open-Source Project\nOpen-source image-to-3D studies\nProcedural Three.js models rebuilt from one reference image.\nExplore live objects and characters written in TypeScript. Inspect their geometry, separate named parts, play available animations and read the source behind each model.\nAWP Medusa procedural model\nRigged mouse warrior character\nDual-sword procedural character\nProcedural BMX bicycle\nSony WF-1000XM3 reconstruction\nProcedural isometric house",
+    "pricing_links": []
+  },
+  "page-lemo-gallery.html": {
+    "title": "Lemo-Opuscar \u00b7 59 film styles for Claude Code, made in code",
+    "icons": [],
+    "text_len": 16862,
+    "price_lines": [
+      "Freeze Frame",
+      "Four AI stories from one week in a full on-air package: rundown, headline strap, price board, spec card.",
+      "Urban planning",
+      "Twelve years of wind and solar stacked as real plates, spiralling round a walnut dial until solar overtakes.",
+      "A moon-base AI wakes after forty years to a signal from Earth, and replies by drawing \u201chome\u201d in characters.",
+      "A hundred years of summer temperatures, where the chart itself tells the story.",
+      "A coffee's journey from the plantation to your hands, across one isometric world.",
+      "Clawd hops out of the terminal into the Claude app and acts out plan mode and self-checks in one take."
+    ],
+    "head": "Lemo-Opuscar \u00b7 59 film styles for Claude Code, made in code\nLemoLab \u00d7 Claude Opus 5.5 present\nLemo\nOpuscar\nThe Nominees for Best Style \u00b7 2026\nEvery style is a reusable prompt, and a short film directed, drawn and scored entirely in code.\n\u6bcf\u4e2a\u98ce\u683c\u662f\u4e00\u4efd\u53ef\u590d\u7528\u7684\u63d0\u793a\u8bcd\uff0c\u5916\u52a0\u4e00\u652f\u5b8c\u5168\u7528\u4ee3\u7801\u5bfc\u6f14\u3001\u4f5c\u753b\u3001\u914d\u4e50\u7684\u77ed\u7247\u3002\nGet the styles on GitHub\n\u2605\n59\nNominees\n11\nCategories\n56\nMinutes of film\nFeature \u00b7 Opuscar 98\n\u7279\u522b\u653e\u6620\nAll Categories\n\u5168\u90e8\nEdit & Documentary\n\u526a\u8f91\u4e0e\u7eaa\u5b9e\nEvidence Films\n\u5b9e\u8bc1\u5f71\u50cf\nHand-drawn & Painting\n\u624b\u7ed8\u4e0e\u7ed8\u753b\nEast Asian Traditions\n\u4e1c\u65b9\u4f20\u7edf\nPrint & Printmaking\n\u5370\u5237\u4e0e\u7248\u753b\nGraphic & Type\n\u56fe\u5f62\u4e0e\u6392\u7248\nInformation & Keynote\n\u4fe1\u606f\u4e0e\u53d1\u5e03\nCartoon & Anime\n\u5361\u901a\u4e0e\u52a8\u753b\nGames\n\u6e38\u620f\nCinema & Eras\n\u7535\u5f71\u4e0e\u65f6\u4ee3\nMaterials & 3D\n\u6750\u8d28\u4e0e 3D\nFeature Presentation\n\u7279\u522b\u653e\u6620\nOpuscar 98\n98 Years of Best Picture \u00b7 1927 \u2013 2025\n6:31\nOne Clawd walks through all 98 Best Picture winners, each one redrawn in a style that fits the film. Every frame, every note and every cut was written in code by Claude Opus 5.5.\n\u4e00\u4e2a Clawd \u8d70\u8fc7 98 \u90e8\u6700\u4f73\u5f71\u7247\uff0c\u6bcf\u4e00\u90e8\u90fd\u6362\u6210\u8d34\u5408\u90a3\u90e8\u7535\u5f71\u7684\u753b\u98ce\u3002\u6bcf\u4e00\u5e27\u753b\u9762\u3001\u6bcf\u4e00\u4e2a\u97f3\u7b26\u3001\u6bcf\u4e00\u5200\u526a\u8f91\uff0c\u90fd\u662f Claude Opus 5.5 \u5199\u4ee3\u7801\u505a\u51fa\u6765\u7684\u3002\nWatch the film\nFilm page\nThe 98 styles \u00b7 \u98ce\u683c\u5927\u516c\u5f00\nDownload \u00b7 1080p\nCategory 01\nEdit & Documentary\n\u526a\u8f91\u4e0e\u7eaa\u5b9e \u00b7 8 nominees\n1:00\nCaption News\n\u5b57\u5e55\u65b0\u95fb\nfor\nThe Bee Ledger\nAmerica lost 1.3 million bee colonies, yet the count rose 6 %:",
+    "pricing_links": []
+  },
+  "page-penpot-enterprise.html": {
+    "title": "Enterprise plan",
+    "icons": [
+      "/img/favicon.png"
+    ],
+    "text_len": 3063,
+    "price_lines": [
+      "Enterprise plan",
+      "Enterprise plan",
+      "What is Penpot Enterprise?",
+      "Subscribing to Enterprise",
+      "Enterprise plan",
+      "Penpot Enterprise gives organizations the tools to govern how design work happens across their teams: from creating a structured org and managing members, to applying fine-grained permissions and configuration through the Admin Console.",
+      "What is Penpot Enterprise?",
+      "Penpot Enterprise is the plan that unlocks organizational governance features. While Penpot remains free and unlimited as an open-source platform, Enterprise adds a layer of control on top: the ability to create Organizations, manage teams under it, and apply configuration settings that define what members can and cannot do.",
+      "Subscribing to Enterprise",
+      "Enterprise plan",
+      "Yes. You can create more than one organization under a single Enterprise subscription and manage them from the Admin Console.",
+      "What happens if I cancel my Enterprise subscription?",
+      "Penpot Enterprise"
+    ],
+    "head": "Enterprise plan\nTry Penpot - It's free\nHelp center\nHome\nUser Guide\nContribute\nTechnical Guide\nPlugins\nMCP Server\nFAQs\nSearch\nNo results found.\nUser guide\nUser guide\nFirst Steps\nDesigning\nDesign Systems\nPrototyping & testing\nDev tools\nPlugins & Integrations\nExport & Import\nAccount & teams\nYour account\nEnterprise plan\nWhat is Penpot Enterprise?\nSubscribing to Enterprise\nFrequently asked questions\nOrganizations\nTeams\nProjects and Files\nComments\nEnterprise plan\nPenpot Enterprise gives organizations the tools to govern how design work happens across their teams: from creating a structured org and managing members, to applying fine-grained permissions and configuration through the Admin Console.\nWhat is Penpot Enterprise?\nPenpot Enterprise is the plan that unlocks organizational governance features. While Penpot remains free and unlimited as an open-source platform, Enterprise adds a layer of control on top: the ability to create Organizations, manage teams under it, and apply configuration settings that define what members can and cannot do.\nThe organization owner is the user who creates the organization. They have exclusive access to the Admin Console and are responsible for configurin",
+    "pricing_links": [
+      "/user-guide/account-teams/enterprise-plan/",
+      "https://penpot.app/pricing",
+      "https://github.com/penpot/penpot/blob/main/docs/./user-guide/account-teams/enterprise-plan.njk",
+      "https://penpot.app/pricing"
+    ]
+  },
+  "page-penpot-help-mcp.html": {
+    "title": "Penpot MCP server",
+    "icons": [
+      "/img/favicon.png"
+    ],
+    "text_len": 17696,
+    "price_lines": [
+      "Penpot Enterprise"
+    ],
+    "head": "Penpot MCP server\nTry Penpot - It's free\nHelp center\nHome\nUser Guide\nContribute\nTechnical Guide\nPlugins\nMCP Server\nFAQs\nSearch\nNo results found.\nPenpot MCP server\nPenpot MCP server\nWhat you can do with Penpot MCP server\nCommon use cases\nHow Penpot MCP works\nArchitecture and data flow\nBasic concepts\nTools and capabilities\nAgents can edit designs\nQuick start\nRemote MCP in 5 steps\nKeep the Penpot tab active\nFirst prompts to try\nModel quality advice\nRemote vs local MCP\nConnect your MCP client\nFinal check\nRemote MCP server\nInstall and activate\nConnect\nSetup videos\nUse\nLocal MCP server\nInstall and activate\nSetup video\nConnect\nUse\nHelp & Guides\nTroubleshooting\nPenpot MCP server\n#\nInstalling and using the Penpot MCP server with any AI agent or LLM you trust.\nWhat you can do with Penpot MCP server\n#\nPenpot MCP server connects an MCP-compatible AI client to your Penpot files. Once connected, an AI agent can interact with the design in natural language and help with both design and development tasks.\nPenpot MCP enables\nmulti-directional workflows\nbetween design and code. Because your agent can read and modify your Penpot file structure (components, styles, tokens, pages, layers, etc.), you ca",
+    "pricing_links": [
+      "https://penpot.app/pricing"
+    ]
+  },
+  "page-penpot-home.html": {
+    "title": "Penpot: The open-source design platform for teams.",
+    "icons": [],
+    "text_len": 2481,
+    "price_lines": [
+      "Penpot Enterprise",
+      "Penpot Enterprise"
+    ],
+    "head": "Penpot: The open-source design platform for teams.\nProduct\nSelf-host\nAI Workflows\nFeatures\nRelease notes\nIntegration & API\nBusiness Cases\nFeatures\nCommunity\nCommunity Space\nAmbassador Program\nWall of love\nPenpot Fest\nBlog\nFeatures\nFeatures\nResources\nLearning Center\nPenpot UI Course\nPlugins\nLibraries & Templates\nTutorials\nDev Diaries\nHelp Center\nPricing\nContact Sales\nLog In\nSign up for free\nContact Sales\nNew\nAny agent can design in Penpot.\nTry our open MCP Server\nThink and build digital products.\nTogether.\nPenpot is the\nopen-source\ndesign platform for teams that need scalable collaboration.\nSign up, it's free\nSelf-host install\nBUILT FOR DESIGNERS, DEVELOPERS AND AI AGENTS\nFull-stack design\nfor every future.\nUI Design\nDesign responsive and rules-based interfaces with wireframes, interactive prototypes, and CSS Grid and Flex layouts.\nExplore UI Design\nDesign Systems\nUnlock scalable and sophisticated visual frameworks with design components, native design tokens and shared libraries.\nExplore Design Systems\nAI Workflows\nSeamlessly integrate any agent, any LLM, and any AI tooling directly into Penpot\u2019s core, all across code-to-design, design-to-code, and design-to-design workflows.\nExplo",
+    "pricing_links": [
+      "/pricing",
+      "/pricing",
+      "/pricing"
+    ]
+  },
+  "page-penpot-mcp-page.html": {
+    "title": "Penpot MCP server",
+    "icons": [],
+    "text_len": 4636,
+    "price_lines": [
+      "Penpot Enterprise",
+      "Penpot Enterprise"
+    ],
+    "head": "Penpot MCP server\nProduct\nSelf-host\nAI Workflows\nFeatures\nRelease notes\nIntegration & API\nBusiness Cases\nFeatures\nCommunity\nCommunity Space\nAmbassador Program\nWall of love\nPenpot Fest\nBlog\nFeatures\nFeatures\nResources\nLearning Center\nPenpot UI Course\nPlugins\nLibraries & Templates\nTutorials\nDev Diaries\nHelp Center\nPricing\nContact Sales\nLog In\nSign up for free\nContact Sales\nNew\nAny agent can design in Penpot.\nTry our open MCP Server\nPenpot MCP Server\nConnect Penpot with any AI agent, any LLM. Penpot MCP server is agnostic and enables high-quality multi-directional\nAI workflows\nthrough our world-class open plugin API.\nBook a demo\nTry the MCP server\nAny AI Agent. Any LLM.\nConnect Penpot MCP Server to your trusted AI agent.\nPenpot MCP server is agnostic. Connect it to any AI agent or LLM you trust. Customize your models and design infrastructure however works best for your team.\nOpenAI Codex\nCursor\nVisual Studio Code\nClaude\nChoose your agent,\nconnect to Penpot MCP\nand\nprompt away!\nAI agents\nfeel at home in Penpot\nIn Penpot, design is expressed as code, so AI agents can easily read and interact with your design files creating\nhigh-fidelity artifacts.\nThe canvas becomes a programmable spac",
+    "pricing_links": [
+      "/pricing",
+      "/pricing",
+      "/pricing"
+    ]
+  },
+  "page-remotion-home.html": {
+    "title": "Remotion | Make videos programmatically",
+    "icons": [
+      "/img/favicon.png"
+    ],
+    "text_len": 4142,
+    "price_lines": [
+      "License + Pricing",
+      "$",
+      "Free License",
+      "Required if you do not qualify for the Free License",
+      "Company License",
+      "$250",
+      "$0.01 per render, $100/mo minimum",
+      "$",
+      "$25/mo per seat",
+      "$",
+      "$100",
+      "/month",
+      "At this spend, you are eligible for the Enterprise License.",
+      "You can select it when setting up your license, or",
+      "Enterprise License",
+      "Everything in Company License",
+      "Starting at $500 per month",
+      "License FAQ",
+      "License questions?",
+      "installs per month",
+      "License & Pricing"
+    ],
+    "head": "Remotion | Make videos programmatically\nSkip to main content\nBrand design system\nDownload brand assets (.zip)\nDocs\nAPI\nProducts\nPlugins\nPlayer\nLambda\nEditor Starter\nTimeline\nRecorder\nConvert\nResources\nElements\nTemplates\nPrompts\nLearn\nResources\nTest media\nBlog\nShowcase\nSupport\nCommercial\nLicense + Pricing\nStore\nSuccess Stories\nExperts\nAbout us\nInvestors\nContact us\nSearch\nMake videos programmatically.\nCreate videos and motion graphics with React.\nUse coding agents\n, render in bulk and build apps.\n$\nnpx create-video@latest\nDocs\nDiscord\nGitHub\n66k\nMake videos\nagentically\nTurn your idea into a video using your coding agent.\nAgent Skills\nPlugins\nMake videos\ninteractively\nEdit and animate using drag and drop and save back to code.\nStudio\nElements\nMake videos\nprogrammatically\nConnect data and manage complexity with code.\nAPI Docs\nResources\nSwitch workflows at any time. Code is always the source of truth.\nParameterization\nOrganize your assets and connect your data.\nParameterization\nMotion design systems\nBatch rendering\nRender millions of videos on your own infrastructure.\nServer-side rendering\nClient-side rendering\nApplications\nPublish a simple tool or a complex video editor.\nPlayer\nEditor ",
+    "pricing_links": [
+      "/docs/license/pricing",
+      "/docs/license/faq",
+      "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md",
+      "/docs/license/faq",
+      "/docs/license/pricing"
+    ]
+  },
+  "page-remotion-license-page.html": {
+    "title": "remotion/LICENSE.md at main \u00b7 remotion-dev/remotion \u00b7 GitHub",
+    "icons": [
+      "https://github.com/fluidicon.png",
+      "https://github.githubassets.com/assets/pinned-octocat-093da3e6fa40.svg",
+      "https://github.githubassets.com/favicons/favicon.png",
+      "https://github.githubassets.com/favicons/favicon.svg"
+    ],
+    "text_len": 5257,
+    "price_lines": [
+      "Enterprises",
+      "Enterprise",
+      "Enterprise platform",
+      "Enterprise-grade security features",
+      "Enterprise-grade AI features",
+      "Premium Support",
+      "Enterprise-grade 24/7 support",
+      "Remotion License",
+      "In Remotion 5.0, the license will slightly change.",
+      "Depending on the type of your legal entity, you are granted permission to use Remotion for your project. Individuals and small companies are allowed to use Remotion to create videos for free (even commercial), while a company license is required for for-profit organizations of a certain size. This two-tier system was designed to ensure funding for this project while still allowing the source code to be available and the program to be free for most. Read below for the exact terms of use.",
+      "Free License",
+      "Company License",
+      "Free License",
+      "a for-profit organization with up to 3 employees",
+      "Permission is hereby granted, free of charge, to any person eligible for the \"Free License\", to use the software non-commercially or commercially for the purpose of creating videos and images and to modify the software to their own liking, for the purpose of fulfilling their custom use case or to contribute bug fixes or improvements back to Remotion.",
+      "Company License",
+      "You are required to obtain a Company License to use Remotion if you are not within the group of entities eligible for a Free License. This license will enable you to use Remotion for the allowed use cases specified in the Free License, and give you access to prioritized support (read the",
+      "for pricing and to buy a license.",
+      "Are you not sure whether you need a Company License because of an edge case? Here are some"
+    ],
+    "head": "remotion/LICENSE.md at main \u00b7 remotion-dev/remotion \u00b7 GitHub\nSkip to content\nNavigation Menu\nSign in\nAppearance settings\nPlatform\nAI CODE CREATION\nGitHub Copilot\nWrite better code with AI\nGitHub Copilot app\nDirect agents from issue to merge\nMCP Registry\nIntegrate external tools\nDEVELOPER WORKFLOWS\nActions\nAutomate any workflow\nCodespaces\nInstant dev environments\nIssues\nPlan and track work\nCode Review\nManage code changes\nCode Quality\nEnforce quality at merge\nAPPLICATION SECURITY\nGitHub Advanced Security\nFind and fix vulnerabilities\nCode security\nSecure your code as you build\nSecret protection\nStop leaks before they start\nEXPLORE\nWhy GitHub\nDocumentation\nBlog\nChangelog\nMarketplace\nView all features\nSolutions\nBY COMPANY SIZE\nEnterprises\nSmall and medium teams\nStartups\nNonprofits\nBY USE CASE\nApp Modernization\nDevSecOps\nDevOps\nCI/CD\nView all use cases\nBY INDUSTRY\nHealthcare\nFinancial services\nManufacturing\nGovernment\nSee all industries\nView all solutions\nResources\nEXPLORE BY TOPIC\nAI\nSoftware Development\nDevOps\nSecurity\nView all topics\nEXPLORE BY TYPE\nCustomer stories\nEvents & webinars\nEbooks & reports\nBusiness insights\nGitHub Skills\nSUPPORT & SERVICES\nDocumentation\nCustomer support\nCom",
+    "pricing_links": [
+      "/login?return_to=https%3A%2F%2Fgithub.com%2Fremotion-dev%2Fremotion%2Fblob%2Fmain%2FLICENSE.md",
+      "https://github.com/enterprise/premium-support",
+      "https://github.com/pricing",
+      "/login?return_to=https%3A%2F%2Fgithub.com%2Fremotion-dev%2Fremotion%2Fblob%2Fmain%2FLICENSE.md",
+      "/remotion-dev/remotion/commits/main/LICENSE.md",
+      "/remotion-dev/remotion/commits/main/LICENSE.md",
+      "https://github.com/remotion-dev/remotion/raw/refs/heads/main/LICENSE.md",
+      "#remotion-license",
+      "#free-license",
+      "#company-license",
+      "#free-license",
+      "#company-license",
+      "https://www.remotion.pro/license"
+    ]
+  },
+  "page-remotion-pro-license.html": {
+    "title": "Licensing | Remotion",
+    "icons": [],
+    "text_len": 2259,
+    "price_lines": [
+      "Get a Company License for",
+      "Remember - Remotion is free to use for individuals and companies up to three people. Obtaining a Company License is required only for entities ineligible for the Free License. See the",
+      "Buy Company License",
+      "Free License",
+      "Company License",
+      "$250",
+      "$0.01 per render, $100/mo minimum",
+      "$",
+      "$25/mo per seat",
+      "$",
+      "$100",
+      "/month",
+      "At this spend, you are eligible for the Enterprise License.",
+      "You can select it when setting up your license, or",
+      "Enterprise License",
+      "Everything in Company License",
+      "Starting at $500 per month",
+      "License FAQ"
+    ],
+    "head": "Licensing | Remotion\nSkip to main content\nLicensing\nStore\nBack to docs\nSign up / Login\nRemotion Company Licensing\nGet a Company License for\nRemotion\nand leverage our tools for creating videos in React and rendering them programmatically. Use parametrization to create personalized videos for your customers - or build a business on the foundation of Remotion.\nRemember - Remotion is free to use for individuals and companies up to three people. Obtaining a Company License is required only for entities ineligible for the Free License. See the\nLICENSE.md\nfile on the Remotion repository for more details.\nBuy Company License\nFor individuals and companies of up to 3 people\nFree License\nCreate and automate\nAll features included\nUnlimited commercial use\nTerms\napply\nMust upgrade when your organization grows\nNo sign up needed - get started\nRequired for collaborations and companies of 4+ people\nCompany License\nCreate and automate\nCommercial use allowed\nPay according to usage\nPrioritized Support\n$250\nMux\ncredits (for new Mux customers)\nRemotion for Automators\nBuild video creation tools\n-\n$0.01 per render, $100/mo minimum\nFor batch rendering and automated video products, such as video editors, pro",
+    "pricing_links": [
+      "/license",
+      "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md",
+      "/docs/license/terms",
+      "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md",
+      "https://www.remotion.dev/docs/license/faq",
+      "/docs/license/terms",
+      "https://www.remotion.dev/docs/license/terms",
+      "https://www.remotion.dev/docs/license/privacy",
+      "https://www.remotion.dev/docs/license/faq",
+      "https://www.remotion.dev/docs/license/dpa",
+      "https://www.remotion.dev/docs/license/dpia",
+      "https://www.remotion.dev/docs/license/accessibility-statement-remotion-pro"
+    ]
+  },
+  "page-remotion-skills-docs.html": {
+    "title": "Agent Skills | Remotion",
+    "icons": [
+      "/img/favicon.png"
+    ],
+    "text_len": 4203,
+    "price_lines": [
+      "License + Pricing",
+      "License and terms",
+      "License & Pricing"
+    ],
+    "head": "Agent Skills | Remotion\nSkip to main content\nBrand design system\nDownload brand assets (.zip)\nDocs\nAPI\nProducts\nPlugins\nPlayer\nLambda\nEditor Starter\nTimeline\nRecorder\nConvert\nResources\nElements\nTemplates\nPrompts\nLearn\nResources\nTest media\nBlog\nShowcase\nSupport\nCommercial\nLicense + Pricing\nStore\nSuccess Stories\nExperts\nAbout us\nInvestors\nContact us\nSearch\nGetting started\nDesigning visuals\nCreate videos with code\nAdding video\nAdding audio\nParameterized videos\nCaptions\nRendering\nServer-side rendering\nClient-side rendering\nLambda\nStudio\nPlayer\nBuilding apps\nMediabunny\nAI\nCoding Agents\nSkills\nPlugins\nWebMCP\nBolt.new\nChatbot\nCode Generation\nJust-in-time compilation\nPrompt to Motion Graphics SaaS\nMCP (deprecated)\nTooling\nElements\nAPI Reference\nTemplates\nSnippets\nFAQ\nTerminology\nMiscellaneous\nList of resources\nTroubleshooting\nGet help\nUpgrading\nContributing\nLicense and terms\nLegal\nAccessibility\nEditor Starter\nTimeline\nRecorder\nCanvas Capture\nCloud Run\nMedia Parser\nWebCodecs\nAI\nSkills\nCopy page\nOn this page\nAgent Skills\nRemotion maintains a list of\nAgent Skills\nthat define best practices for working in Remotion projects.\nThese skills are useful for AI agents like Claude Code, Codex, Kimi Co",
+    "pricing_links": [
+      "/docs/license/pricing",
+      "/docs/license",
+      "/docs/license/pricing"
+    ]
+  },
+  "page-shotcraft-gallery.html": {
+    "title": "video-shotcraft \u2014 AI Video Skill for Claude Code & Codex | Cinematic Product Videos with Remotion",
+    "icons": [
+      "./logo-mark.svg"
+    ],
+    "text_len": 605,
+    "price_lines": [],
+    "head": "video-shotcraft \u2014 AI Video Skill for Claude Code & Codex | Cinematic Product Videos with Remotion\nVIDEO SHOTCRAFT\nShowcase\n\u4e2d\u6587\nAn agent skill for Claude Code & Codex\n124 cinematic shot recipes.\nOne prompt\nto a finished promo.\nEvery motion you see behind this page is a tuned, ready-to-use shot recipe card \u2014 your agent picks the shots, animates real product screenshots with Remotion, syncs the beats, and delivers the film.\nBrowse all motions\nStar on GitHub\n\u2605\n124\nrecipe cards\n150\nstyles\n150\nmotion previews\n36.2s\nready template\nApache-2.0 \u00b7 Built with Remotion \u00b7\ngithub.com/Vincentwei1021/video-shotcraft",
+    "pricing_links": []
+  },
+  "page-uupm.html": {
+    "title": "UI/UX Pro Max - AI-Powered Design Intelligence",
+    "icons": [
+      "/icon.svg",
+      "/icon.svg"
+    ],
+    "text_len": 5160,
+    "price_lines": [
+      "$",
+      "$",
+      "The Secure, Scalable AI Agent Platform for Enterprise",
+      "Agent Runtime Platform for Enterprises",
+      "Your Enterprise Data Hub, AI-Ready"
+    ],
+    "head": "UI/UX Pro Max - AI-Powered Design Intelligence\nUI UX Pro Max\nFeatures\nStacks\nStyles\nToggle theme\n...\nClaude Code\nCursor\nWindsurf\nAntigravity\nGitHub Copilot\nKiro\nCodex\nQoder\nUI UX Pro Max\nDesign Intelligence\nSearchable database of UI styles, color palettes, font pairings, chart types, and UX guidelines. Build beautiful interfaces with AI-powered design recommendations.\n$\n\u258b\nHow it Works\nView Demos\n57\nUI Styles\n95\nColor Palettes\n56\nFont Pairings\n8\nTech Stacks\n24\nChart Types\n29\nLanding Patterns\nEverything You Need for\nBeautiful UI\nComprehensive design intelligence at your fingertips. Search, discover, and implement stunning interfaces with AI-powered recommendations.\nDesign Styles\nGlassmorphism, Neumorphism, Minimalism, Brutalism, Aurora UI, and 45+ more styles with colors, effects, and framework compatibility.\nGlassmorphism\nDark Mode\nMotion-Driven\nColor Palettes\nProduct-specific color systems for SaaS, E-commerce, Healthcare, Fintech, and more. Includes Primary, Secondary, CTA, Background, Text, and Border.\nSaaS\nHealthcare\nE-commerce\nTypography\n50+ font pairings with Google Fonts integration, Tailwind configs, and mood-based recommendations.\nSpace Grotesk\nInter\nPlayfair\nChart Types\nDa",
+    "pricing_links": []
+  }
+}

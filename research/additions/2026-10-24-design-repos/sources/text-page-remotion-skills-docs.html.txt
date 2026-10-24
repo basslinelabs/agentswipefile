@@ -1,0 +1,109 @@
+Agent Skills | Remotion Skip to main content
+Brand design system Download brand assets (.zip)
+Docs API Products Plugins Player Lambda Editor Starter Timeline Recorder Convert
+Resources Elements Templates Prompts Learn Resources Test media Blog Showcase Support
+Commercial License + Pricing Store Success Stories Experts About us Investors Contact us
+Search
+Getting started
+Designing visuals
+Create videos with code
+Adding video
+Adding audio
+Parameterized videos
+Captions
+Rendering
+Server-side rendering
+Client-side rendering
+Lambda
+Studio
+Player
+Building apps
+Mediabunny
+AI
+Coding Agents Skills Plugins
+WebMCP Bolt.new Chatbot Code Generation Just-in-time compilation Prompt to Motion Graphics SaaS MCP (deprecated) Tooling
+Elements
+API Reference Templates Snippets
+FAQ
+Terminology
+Miscellaneous
+List of resources Troubleshooting
+Get help
+Upgrading
+Contributing
+License and terms
+Legal
+Accessibility
+Editor Starter Timeline Recorder Canvas Capture Cloud Run
+Media Parser
+WebCodecs
+AI Skills Copy page
+On this page
+Agent Skills
+Remotion maintains a list of Agent Skills that define best practices for working in Remotion projects.
+These skills are useful for AI agents like Claude Code, Codex, Kimi Code or Cursor.
+You can install them by running:
+npx skills add remotion-dev/skills Copy
+Or install them with the GitHub CLI:
+gh skill install remotion-dev/skills Copy
+You are also offered the option to add skills when you create a new Remotion project:
+bun create video Copy
+The skills are also available on GitHub here .
+Available skills ​
+/remotion-best-practices ​
+This skill encompasses all other skills. Use it if you are not sure which specific skill to use.
+/remotion-create ​
+Create a new Remotion project or composition.
+/remotion-create Make a promo video for a record store
+/remotion-markup ​
+Best practices for writing Remotion React markup.
+Use this for knowledge about compositions, animations, layout, typography, media elements, effects, audio, fonts, timing.
+/remotion-markup Create an animated title card using Inter.
+/remotion-studio ​
+Launch the Studio to see a preview of your video.
+/remotion-studio
+/remotion-render ​
+Invoke a render into a video or a still.
+/remotion-render
+/remotion-maps ​
+Best practices for creating map animations in Remotion.
+Use this for static maps, animated routes and markers, geographic explainers, Mapbox, MapLibre, MapTiler, GeoJSON, and 3D geographic flyovers with CesiumJS.
+/remotion-maps Animate a route from Los Angeles to New York and make the camera follow it.
+/remotion-captions ​
+Guidance for captions and subtitles.
+/remotion-saas ​
+Architecture guidance for Remotion-powered apps and product integrations.
+/remotion-saas Turn my video into a SaaS.
+/remotion-interactivity ​
+Guidance for making Remotion code editable in Studio.
+Use this when elements are not selectable or editable as you would like them to be.
+/remotion-docs ​
+Search the Remotion documentation and fetch any page as Markdown.
+Use this to look up current API references, component props, and package guides before implementing.
+/remotion-docs How to set up Remotion Lambda?
+/remotion-upgrade ​
+Upgrade Remotion, related packages, compatible Mediabunny packages, and installed Remotion Agent Skills.
+/remotion-upgrade
+/remotion-multimedia ​
+Guidance for browser-based multimedia handling with Mediabunny.
+Use this for advice on how to get video and audio metadata.
+Improve this page
+Ask on Discord
+Get help
+Last updated on Oct 23, 2026
+Previous
+Coding Agents
+Next
+Plugins
+Available skills /remotion-best-practices /remotion-create /remotion-markup /remotion-studio /remotion-render /remotion-maps /remotion-captions /remotion-saas /remotion-interactivity /remotion-docs /remotion-upgrade /remotion-multimedia
+© Copyright 2026 Remotion AG. Website created with Docusaurus.
+Remotion
+Getting started Elements Templates API Reference Player Lambda Convert a video Store GitHub Changelog License & Pricing
+Community
+Prompt Showcase Showcase Success Stories Experts Discord X YouTube LinkedIn Instagram TikTok
+Company
+About Us Contact Us Investors Brand
+Legal & Trust
+Terms and Conditions Privacy Policy DPA Statement DPIA Statement Acknowledgments
+More
+Blog Support Accessibility
