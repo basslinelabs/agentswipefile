@@ -1,0 +1,121 @@
+Remotion | Make videos programmatically Skip to main content
+Brand design system Download brand assets (.zip)
+Docs API Products Plugins Player Lambda Editor Starter Timeline Recorder Convert
+Resources Elements Templates Prompts Learn Resources Test media Blog Showcase Support
+Commercial License + Pricing Store Success Stories Experts About us Investors Contact us
+Search
+Make videos programmatically.
+Create videos and motion graphics with React. Use coding agents , render in bulk and build apps.
+$ npx create-video@latest
+Docs
+Discord
+GitHub 66k
+Make videos agentically
+Turn your idea into a video using your coding agent.
+Agent Skills Plugins
+Make videos interactively
+Edit and animate using drag and drop and save back to code.
+Studio Elements
+Make videos programmatically
+Connect data and manage complexity with code.
+API Docs Resources
+Switch workflows at any time. Code is always the source of truth.
+Parameterization
+Organize your assets and connect your data.
+Parameterization Motion design systems
+Batch rendering
+Render millions of videos on your own infrastructure.
+Server-side rendering Client-side rendering
+Applications
+Publish a simple tool or a complex video editor.
+Player Editor Starter
+Interactive demo
+Drag and drop the cards to reorder them.
+Switch to dark mode and see the video adjust!
+0:00
+Export the video!
+Built with Remotion
+Music visualization Captions Screencast Year in review
+Banger.Show
+The all-in-one 3D visual creation tool for ambitious artists. Seamlessly craft visuals that match your sound and propel your brand forward.
+Banger.Show website
+For more examples of products and workflows, see our Showcase page .
+Pricing
+For individuals and companies of up to 3 people
+Free License
+Create and automate
+All features included
+Unlimited commercial use
+Terms apply
+Check eligibility
+Required if you do not qualify for the Free License
+Company License
+Create and automate
+Commercial use allowed
+Pay according to usage
+Prioritized Support
+$250 Mux credits (for new Mux customers)
+Remotion for Automators
+Build video creation tools - $0.01 per render, $100/mo minimum
+For batch rendering and automated video products, such as video editors, prompt-to-video apps, and embedding the Remotion Player. Developers working on automation projects do not need a Seat.
+10,000 Renders
+$ 100
+Remotion for Creators
+Create videos for our organization - $25/mo per seat
+Not selected
+For low volume manual video creations, and building motion design systems in a local environment (including using AI agents and Remotion Studio). Get 1 Seat per user.
+3 Seats
+$ 75
+Total
+$100 /month
+At this spend, you are eligible for the Enterprise License. You can select it when setting up your license, or contact us .
+Buy now
+For advanced needs
+Enterprise License
+Everything in Company License
+Private Slack, Discord, or Teams
+Monthly consulting session
+Custom terms, billing and pricing
+Compliance forms
+Prioritized feature requests
+Editor Starter included
+Contact us
+Starting at $500 per month
+See our LICENSE.md , License FAQ , and Terms and Conditions for more details.
+In good company
+Over 800 customers put their trust into Remotion.
+Showcase Success Stories
+License questions?
+Book a 20 minute evaluation call or write us an email.
+Schedule a call Write an email
+Get help from humans
+Chat with us and our community or contact our experts for paid work.
+Discord Experts
+Never build alone
+Join a thriving community of developers.
+5M+
+installs per month
+1000
+pages of docs
+35
+templates & examples
+66K
+GitHub stars
+10K+
+Discord members
+300+
+contributors
+Newsletter
+Read about new features and noteworthy updates we have made on Remotion once in a while.
+© Copyright 2026 Remotion AG. Website created with Docusaurus.
+Remotion
+Getting started Elements Templates API Reference Player Lambda Convert a video Store GitHub Changelog License & Pricing
+Community
+Prompt Showcase Showcase Success Stories Experts Discord X YouTube LinkedIn Instagram TikTok
+Company
+About Us Contact Us Investors Brand
+Legal & Trust
+Terms and Conditions Privacy Policy DPA Statement DPIA Statement Acknowledgments
+More
+Blog Support Accessibility
+Choose an emoji

@@ -1,0 +1,114 @@
+Penpot Pricing | From Professional to Enterprise Plans
+Product
+Self-host
+AI Workflows
+Features
+Release notes
+Integration & API
+Business Cases
+Features
+Community
+Community Space
+Ambassador Program
+Wall of love
+Penpot Fest
+Blog
+Features
+Features
+Resources
+Learning Center
+Penpot UI Course
+Plugins
+Libraries & Templates
+Tutorials
+Dev Diaries
+Help Center
+Pricing
+Contact Sales
+Log In
+Sign up for free
+Contact Sales
+Transparent
+pricing
+Design without limits and govern your teams and workflows as you scale.
+Cloud
+(We host)
+Self-host
+(You host)
+Professional
+$0
+user/​month
+Sign up for free
+Free and fully featured. No limits, no missing tools. Design and collaborate like a pro.
+Talk to us
+Unlimited
+$7
+editor/​month
+Capped at $175 per month, no matter your team size.
+Sign up for free
+Support Penpot and unlock more. Extra space, extended history, and early features. A little extra goes a long way.
+Try it free for 14 days
+Talk to us
+Enterprise
+$25
+member/​month
+Sign up for free
+For organizations that need advanced governance, centralized administration, team permissions, and secure collaboration.
+Try it free for 14 days
+Talk to us
+Private Server
+$50k
+year
+Sign up for free
+For organizations that need dedicated infrastructure. Custom hosting, advanced security, and enterprise-grade support.
+Talk to us
+All these prices are in USD.
+Non-profit, education and open-source discounts are available -
+Apply here
+The same core features are
+included
+with every plan
+From Professional to Enterprise, you get all the essential fundamentals built in.
+No file limits
+Create as many as you need within your storage capacity.
+Unlimited Teams
+Collaborate freely with unlimited teams.
+Open Source
+No vendor lock-in. You own your designs and code.
+Create as many as you need within your storage capacity.
+Professional
+Unlimited
+Enterprise
+Private Server
+Unlimited team size
+Up to 8 team members, and unlimited viewers
+Unlimited storage
+Up to 10GB of storage (typical file size: 10–100MB)
+Up to 25GB of storage (typical file size: 10–100MB)
+90 days of autosaved versions
+7 days
+30 days
+90 days file recovery
+7 days
+30 days
+Early access to features
+50% discount on Penpot events
+50% discount on Penpot events
+50% discount on Penpot events
+Single sign-on (SSO)
+Choice of hosting region (EU, US, etc)
+IP whitelisting
+Penpot Pricing
+FAQs
+Capabilities
+How long does it take to learn Penpot coming from Figma or Adobe XD?
+Do you offer migration services from Figma or Adobe XD?
+How does Penpot handle design systems?
+Can developers work directly in Penpot?
+Technical & deployment
+What's required to selfhost Penpot?
+How do updates work for self hosted?
+What security certifications do you support?
+Business & pricing
+What's included in Enterprise vs Professional?
+Trust & continuity

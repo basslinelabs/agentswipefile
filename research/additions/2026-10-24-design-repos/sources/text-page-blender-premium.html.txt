@@ -1,0 +1,82 @@
+Premium — MCP for Blender MCP for Blender Docs Creations Premium Account 27K Premium Generate 3D models in Blender with any LLM
+Meshy, Hunyuan3D, Tripo and Hyper3D Rodin with one license key. No API keys or accounts to set up, and generations included every month.
+Used by over 4.5M people who work at:
+Monthly Annual 2 months free
+Free · The open-source addon
+Includes scene editing, Poly Haven, Sketchfab and Poly Pizza. For 3D generation, use your own Meshy, Hunyuan3D or Hyper3D Rodin API keys and pay the provider directly.
+Get started
+Hobby
+For trying AI generation regularly.
+$10 / month
+3D generation Included in your plan
+Everything in Free
+25 standard generations / month Meshy, Hunyuan3D v3.1 Rapid or Tripo
+No high-quality generations
+Use on up to 3 computers
+Failed generations are never counted
+Get Hobby Pro
+Adds the high-quality models.
+$20 / month
+3D generation Included in your plan
+Everything in Free
+25 standard generations / month Meshy, Hunyuan3D v3.1 Rapid or Tripo
+8 high-quality generations / month Meshy, Hunyuan3D v3.1 Pro, Tripo HD textures or Hyper3D Rodin
+Tripo P2 + Meshy 7.1 New The latest models from Tripo and Meshy, for the highest-quality, production-ready assets
+Use on up to 3 computers
+Failed generations are never counted
+Get Pro Studio
+For regular production work.
+$60 / month
+3D generation Included in your plan
+Everything in Free
+60 standard generations / month Meshy, Hunyuan3D v3.1 Rapid or Tripo
+30 high-quality generations / month Meshy, Hunyuan3D v3.1 Pro, Tripo HD textures or Hyper3D Rodin
+Tripo P2 + Meshy 7.1 New The latest models from Tripo and Meshy, for the highest-quality, production-ready assets
+Run 3 generations at once
+Use on up to 3 computers
+Failed generations are never counted
+Get Studio Max
+For generating at volume.
+$100 / month
+3D generation Included in your plan
+Everything in Free
+100 standard generations / month Meshy, Hunyuan3D v3.1 Rapid or Tripo
+50 high-quality generations / month Meshy, Hunyuan3D v3.1 Pro, Tripo HD textures or Hyper3D Rodin
+Tripo P2 + Meshy 7.1 New The latest models from Tripo and Meshy, for the highest-quality, production-ready assets
+Run 3 generations at once
+Use on up to 3 computers
+Failed generations are never counted
+Get Max
+Enterprise
+For studios and teams generating at scale. Get custom generation limits, more computers per license and a single bill for your whole team. Email ahujasid@gmail.com and we'll put together a plan that fits.
+Contact us
+Paid plans cover the 3D generation cost, so you don't need your own API keys. One allowance covers every model, in any mix. Allowances reset monthly. Cancel anytime. Prices in USD; tax calculated at checkout.
+Wall of love Made with MCP for Blender
+Games, rooms, products and animations people built by describing them to an LLM.
+See people's creations
+One license key, activated in Blender
+After checkout you'll get a license key, shown on screen and emailed to you. Paste it into the MCP for Blender addon preferences and click Activate to start generating. One key works on up to 3 computers.
+How Premium works
+How it works
+Subscribe
+Pick a plan. Your license key appears after checkout and is emailed to you.
+Paste your key in Blender
+Edit › Preferences › Add-ons › MCP for Blender › Premium , then Activate.
+Ask your LLM for a model
+“Make a low-poly fox and put it on the rock.” It generates the model and places it in your scene.
+Frequently Asked Questions
+What's the difference between Free and the paid plans? The addon itself is free and open source, and every feature works on Free. The only difference is 3D generation. On Free, you sign up with Tencent Cloud, Hyper3D or fal.ai, paste your own API keys into Blender and pay those providers directly.
+Hobby, Pro, Studio and Max include generation in the price. You activate one license key, then ask your LLM for a model. There are no provider accounts or API keys to set up, and you also get Tripo, which isn't available with your own keys.
+What counts as a generation? One 3D model created from a text prompt or image. Standard generations use Hunyuan3D v3.1 Rapid or Tripo with standard textures. High-quality generations use Hunyuan3D v3.1 Pro, Tripo with HD textures or Hyper3D Rodin. Every Rodin generation counts as high quality.
+One allowance covers all models, so you can spend it on any mix. For example, Pro's 25 standard generations can be any combination of Hunyuan3D and Tripo.
+What if a generation fails? It isn't counted. Only generations that return a model come out of your allowance.
+When does my allowance reset? Every month, on the day of the month your subscription started. This applies to annual plans too. Unused generations don't roll over.
+How many computers can I use? Three per license key. To free a slot, deactivate the key from Blender Preferences on the computer you no longer use.
+Can I switch plans or cancel? Yes. Upgrading (for example, from Hobby to Pro or Pro to Max) applies immediately, and this month's usage carries over. Downgrading takes effect at your next billing date.
+You can cancel anytime; access continues until the end of the period you've paid for. Manage all of this from Manage account in the addon's Premium preferences, or see your account page .
+Do I need a Claude subscription? You need Claude (or another MCP client) connected to the addon. Premium only covers 3D generation, not the AI assistant itself.
+Is this an official Blender product? No. MCP for Blender is an independent, third-party addon. It isn't made, endorsed or supported by Blender or the Blender Foundation.
+Can I get a refund? No, but you can cancel anytime; access continues until the end of the period you've paid for.
+You can manage all of this from Manage account in the addon's Premium preferences, or see your account page .
+Email ahujasid@gmail.com for any issues.
+Payments handled by Dodo Payments. Manage subscription Terms Privacy Support

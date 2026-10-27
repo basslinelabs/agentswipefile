@@ -1,0 +1,176 @@
+UI/UX Pro Max - AI-Powered Design Intelligence
+UI UX Pro Max Features Stacks Styles
+Toggle theme ...
+Claude Code
+Cursor
+Windsurf
+Antigravity
+GitHub Copilot
+Kiro
+Codex
+Qoder
+UI UX Pro Max Design Intelligence
+Searchable database of UI styles, color palettes, font pairings, chart types, and UX guidelines. Build beautiful interfaces with AI-powered design recommendations.
+$ ▋
+How it Works View Demos
+57
+UI Styles
+95
+Color Palettes
+56
+Font Pairings
+8
+Tech Stacks
+24
+Chart Types
+29
+Landing Patterns
+Everything You Need for Beautiful UI
+Comprehensive design intelligence at your fingertips. Search, discover, and implement stunning interfaces with AI-powered recommendations.
+Design Styles
+Glassmorphism, Neumorphism, Minimalism, Brutalism, Aurora UI, and 45+ more styles with colors, effects, and framework compatibility.
+Glassmorphism Dark Mode Motion-Driven
+Color Palettes
+Product-specific color systems for SaaS, E-commerce, Healthcare, Fintech, and more. Includes Primary, Secondary, CTA, Background, Text, and Border.
+SaaS Healthcare E-commerce
+Typography
+50+ font pairings with Google Fonts integration, Tailwind configs, and mood-based recommendations.
+Space Grotesk Inter Playfair
+Chart Types
+Data visualization recommendations with library suggestions (Chart.js, Recharts, D3.js) and accessibility notes.
+Line Bar Pie Heatmap
+Landing Patterns
+14 conversion-optimized page structures with CTA placement strategies and color recommendations.
+Hero + Features Video-First Pricing
+UX Guidelines
+Best practices and anti-patterns for animation, accessibility, z-index, loading states, and more.
+Animation A11y Performance
+8 Tech Stacks Supported
+Framework-specific best practices, patterns, and code examples. Get guidelines tailored to your technology stack.
+React
+State, hooks, performance patterns
+Next.js
+SSR, routing, API routes
+Vue
+Composition API, Pinia, Vue Router
+Svelte
+Runes, stores, SvelteKit
+SwiftUI
+Views, State, Navigation
+React Native
+Components, Navigation, Lists
+Flutter
+Widgets, State, Theming
+Tailwind
+Utilities, responsive, a11y
+How It Works
+From prompt to production-ready UI in 6 intelligent steps
+1
+Your Prompt
+$ Build a landing page for a pet grooming service. Playful and friendly style, with booking CTA.
+2
+AI Reasoning
+Product : pet-service Style : playful, friendly Page : landing CTA : booking
+→ Searching: product, style, typography, color, landing, ux domains...
+3
+Search Design Database
+PRODUCT
+Pet Tech App
+STYLE
+Micro-interactions
+TYPOGRAPHY
+Fredoka + Nunito
+LANDING
+Hero + Features + CTA
+UX RULE
+Use animations for loading only
+COLORS
+Primary : #3B82F6
+Secondary : #60A5FA
+CTA : #F97316
+Background : #F8FAFC
+Text : #1E293B
+4
+Generate Code
+<!-- Pet Grooming Landing -->
+<section class = "bg-[#F8FAFC]" >
+<h1 class = "font-['Fredoka'] text-[#1E293B]" >
+Happy Pets, Happy Life
+</h1>
+<button class = "bg-[#F97316] hover:bg-[#EA580C]" >
+Book Grooming
+</button>
+</section>
+5
+Quality Checklist
+SVG icons (no emoji)
+Hover feedback
+Dark mode contrast
+Responsive layout
+6
+Final Result
+View Live Demo
+🚀 From Our Team
+Other Products
+Explore more tools and platforms built by our team to supercharge your workflow.
+GoClaw
+The Secure, Scalable AI Agent Platform for Enterprise
+Visit GoClaw →
+TOSE
+The Outstanding Shipping Experience
+Visit TOSE →
+Dewee
+Agent Runtime Platform for Enterprises
+Visit Dewee →
+AgentBrain
+Your Enterprise Data Hub, AI-Ready
+Visit AgentBrain →
+AgentWiki
+One Knowledge Base for Humans & AI Agents
+Visit AgentWiki →
+AgentKit
+Production-ready Toolkits for Your AI Agents
+Visit AgentKit →
+NextLevelBuilder Ecosystem
+Build with Us
+Discover human-verified software launches, transparent organic leaderboards, and autonomous agent toolkits from the Next Level Builders community of 500+ micro-SaaS founders.
+High-Trust Verification
+Get your products verified by real builders. Gain trust scores and transparent organic visibility without paying for placement.
+Verified Launch Directory
+Multi-Channel Publishing
+Ship to the catalog in minutes via interactive Web Studio, CLI package, MCP server for AI IDEs, or direct REST APIs.
+Web • CLI • MCP • API
+500+ Solo Builders Network
+Connect with active indie hackers and engineers shipping production agent toolkits, sharing playbooks, and growing together.
+Community & Distribution
+Open for Launches
+Ready to showcase your product to real builders?
+Submit your project, get featured on the catalog, and access early-bird publishing tools on NextLevelBuilder.
+Explore Build with Us
+🚀
+Ready to Build Beautiful Interfaces?
+Get started with UI UX Pro Max skill for Claude Code. Design intelligence at your fingertips.
+Get on GitHub Learn More
+✓ Open Source
+✓ Claude Code Compatible
+✓ Production Ready
+UI UX Pro Max
+Design intelligence skill for Claude Code. Searchable database of UI styles, color palettes, font pairings, and UX guidelines.
+Resources Features
+Tech Stacks
+Style Gallery
+Database 57 UI Styles
+95 Color Palettes
+56 Font Pairings
+24 Chart Types
+8 Tech Stacks
+Ecosystem NextLevelBuilder
+Dewee
+GoClaw.sh
+GitHub
+Discord
+Legal Terms of Use
+Privacy Policy
+Refund Policy
+Built with Next.js + Tailwind CSS (by UI UX Pro Max )
+A nano project from NextLevelBuilder Core Team

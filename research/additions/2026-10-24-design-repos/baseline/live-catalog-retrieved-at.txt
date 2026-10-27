@@ -1,0 +1,5 @@
+retrievedAt: 2026-10-24T20:30:30Z
+source: https://agentswipefile.com/catalog.json
+resourceCount: 109
+localResourceCountAtMerge: 136
+note: Live catalog is behind the local catalog. Local was not replaced with the public export.

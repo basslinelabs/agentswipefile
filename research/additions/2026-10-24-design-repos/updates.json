@@ -1,0 +1,32 @@
+{
+  "impeccable": {
+    "action": "narrow factual update",
+    "urlUnchanged": "https://impeccable.style/",
+    "fields": [
+      {
+        "path": "checkedAt",
+        "from": "2026-10-23",
+        "to": "2026-10-24"
+      },
+      {
+        "path": "workflow.reviewedAt",
+        "from": "2026-10-23",
+        "to": "2026-10-24"
+      },
+      {
+        "path": "workflow.limitations[3]",
+        "from": "Latest commit on main at review was 2026-10-23 by github-actions[bot], message \u201cSync generated provider output.\u201d Owner is pbakaus.",
+        "to": "Latest commit on main at review was 2026-10-24, message \u201cRelease 4.7.1 (#1159).\u201d GitHub reported 86,257 stars on 2026-10-24. The 2026-10-23 review recorded 85,415 stars. Owner is pbakaus."
+      }
+    ],
+    "unchanged": [
+      "url",
+      "slug",
+      "collections",
+      "reviewBeforeInstalling",
+      "platforms",
+      "capabilities",
+      "pricing"
+    ]
+  }
+}

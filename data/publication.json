@@ -1,5 +1,5 @@
 {
   "firstPublishedAt": "2026-10-21T07:25:34.802Z",
-  "contentModifiedAt": "2026-10-23T20:10:27Z",
-  "evidence": "127 resource records. Depends on the unmerged Repos and Prompts batch. Added 15 approved GitHub lists and prompt libraries after rechecking stars and commits on 2026-10-23. prompts.chat, Awesome MCP Servers, Impeccable, and Taste Skill were left unchanged."
+  "contentModifiedAt": "2026-10-24T20:29:36Z",
+  "evidence": "136 resource records. Depends on unmerged PR #5 for the Netlify Python requirements file, and on the earlier Repos and Prompts batches. Added 9 design, motion, video, and 3D repositories that passed a 1,000-star and last-month commit gate on 2026-10-24. Updated Impeccable's latest-commit note and star count. The Impeccable catalog URL remains https://impeccable.style/."
 }

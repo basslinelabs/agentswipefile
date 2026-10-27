@@ -1,0 +1,180 @@
+Remotion's Model Context Protocol (deprecated) | Remotion
+Skip to main content
+Brand design system
+Download brand assets (.zip)
+Docs
+API
+Products
+Plugins
+Player
+Lambda
+Editor Starter
+Timeline
+Recorder
+Convert
+Resources
+Elements
+Templates
+Prompts
+Learn
+Resources
+Test media
+Blog
+Showcase
+Support
+Commercial
+License + Pricing
+Store
+Success Stories
+Experts
+About us
+Investors
+Contact us
+Search
+Getting started
+Designing visuals
+Create videos with code
+Adding video
+Adding audio
+Parameterized videos
+Captions
+Rendering
+Server-side rendering
+Client-side rendering
+Lambda
+Studio
+Player
+Building apps
+Mediabunny
+AI
+Coding Agents
+Skills
+Plugins
+WebMCP
+Bolt.new
+Chatbot
+Code Generation
+Just-in-time compilation
+Prompt to Motion Graphics SaaS
+MCP (deprecated)
+Tooling
+Elements
+API Reference
+Templates
+Snippets
+FAQ
+Terminology
+Miscellaneous
+List of resources
+Troubleshooting
+Get help
+Upgrading
+Contributing
+License and terms
+Legal
+Accessibility
+Editor Starter
+Timeline
+Recorder
+Canvas Capture
+Cloud Run
+Media Parser
+WebCodecs
+AI
+MCP (deprecated)
+Copy page
+On this page
+Remotion's Model Context Protocol (deprecated)
+Deprecated
+The Remotion MCP is deprecated. Install
+Remotion Agent Skills
+and use
+/remotion-docs
+instead.
+The hosted MCP will shut down no earlier than August 31, 2026. New installations are not recommended.
+Follow
+GitHub issue #9055
+for shutdown updates.
+Why is the MCP being shut down?
+​
+Its data can be less current than the Remotion documentation.
+Remotion pays the token costs for MCP requests.
+Installing MCP servers is difficult, and agents do not invoke them reliably.
+It duplicates the
+/remotion-docs
+skill.
+Migrate to
+/remotion-docs
+​
+1
+Remove
+remotion-documentation
+from the MCP configuration in your editor.
+2
+Install the Remotion Agent Skills from your Remotion project:
+Terminal
+npx
+remotion
+skills
+add
+Copy
+3
+Ask your coding agent to use
+/remotion-docs
+when it needs current Remotion documentation.
+Restart the coding agent if it does not detect the newly installed skills.
+Improve this page
+Ask on Discord
+Get help
+Last updated
+on
+Oct 23, 2026
+Previous
+Prompt to Motion Graphics SaaS
+Next
+TailwindCSS
+Why is the MCP being shut down?
+Migrate to
+/remotion-docs
+© Copyright
+2026
+Remotion AG.
+Website created with Docusaurus.
+Remotion
+Getting started
+Elements
+Templates
+API Reference
+Player
+Lambda
+Convert a video
+Store
+GitHub
+Changelog
+License & Pricing
+Community
+Prompt Showcase
+Showcase
+Success Stories
+Experts
+Discord
+X
+YouTube
+LinkedIn
+Instagram
+TikTok
+Company
+About Us
+Contact Us
+Investors
+Brand
+Legal & Trust
+Terms and Conditions
+Privacy Policy
+DPA Statement
+DPIA Statement
+Acknowledgments
+More
+Blog
+Support
+Accessibility

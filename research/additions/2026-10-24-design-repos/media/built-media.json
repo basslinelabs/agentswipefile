@@ -1,0 +1,132 @@
+{
+  "icons": {
+    "ui-ux-pro-max": {
+      "icon": "/icons/ui-ux-pro-max-6ceef5100c.webp",
+      "sha256": "6ceef5100c2256286d293689bb01dd5fde837e3bce6628bec4bd34bdfa1501c5",
+      "width": 80,
+      "height": 80,
+      "bytes": 2616
+    },
+    "mcp-for-blender": {
+      "icon": "/icons/mcp-for-blender-05f38401d6.webp",
+      "sha256": "05f38401d61a4a9bdc5e070877b68a3878042bc8711c2f1f7a58b4d72a9ac06a",
+      "width": 80,
+      "height": 80,
+      "bytes": 1770
+    },
+    "img2threejs": {
+      "icon": "/icons/img2threejs-3918b6a9e9.webp",
+      "sha256": "3918b6a9e94e0568111157d95482333cf58987bd846ec933a1ff09689ca00764",
+      "width": 80,
+      "height": 80,
+      "bytes": 1642
+    },
+    "video-shotcraft": {
+      "icon": "/icons/video-shotcraft-c2b78c3488.webp",
+      "sha256": "c2b78c34884b925b0a8603dc5bee73c15ed477684c50990e14c963c60c4f8c2e",
+      "width": 80,
+      "height": 80,
+      "bytes": 766
+    },
+    "hyperframes": {
+      "icon": "/icons/hyperframes-1504ed0613.webp",
+      "sha256": "1504ed061370d6eb112c31d69d7a3580ff9994e564925160339a58d9cb624798",
+      "width": 80,
+      "height": 80,
+      "bytes": 1728
+    },
+    "penpot": {
+      "icon": "/icons/penpot-6855fa4986.webp",
+      "sha256": "6855fa4986a1d084ca78db18101c3db55c6a073d8c23c886d3a64d84ff24acb4",
+      "width": 80,
+      "height": 80,
+      "bytes": 1346
+    },
+    "remotion": {
+      "icon": "/icons/remotion-e84b894529.webp",
+      "sha256": "e84b89452945623eb5b2b131de2c531cc35fec6eedca3ab5d26297d998450b1d",
+      "width": 80,
+      "height": 80,
+      "bytes": 1206
+    },
+    "lemo-opuscar": {
+      "icon": "/icons/lemo-opuscar-8b7429dab2.webp",
+      "sha256": "8b7429dab2e0d640c5c51fb9737995b1ee5b28050140b643099a2815365833f9",
+      "width": 80,
+      "height": 80,
+      "bytes": 2966
+    },
+    "diagram-design": {
+      "icon": "/icons/diagram-design-2baf0dad8e.webp",
+      "sha256": "2baf0dad8e91b2781b62b1c2fa78b483eedecfb111947db884fca8f5a45feb2b",
+      "width": 80,
+      "height": 80,
+      "bytes": 1694
+    }
+  },
+  "shots": {
+    "ui-ux-pro-max": {
+      "image": "/images/ui-ux-pro-max.webp",
+      "sha256": "8e488cdfc27541e5eef9229d2c05c18ce7af0dd7e789393f2ae1def2c93b98b0",
+      "bytes": 80318,
+      "width": 1200,
+      "height": 850
+    },
+    "mcp-for-blender": {
+      "image": "/images/mcp-for-blender.webp",
+      "sha256": "824aee47e4c9993b09abdda190df0c83a25e8fb839606e1fdd4e5cdaefee15b9",
+      "bytes": 73706,
+      "width": 1200,
+      "height": 850
+    },
+    "img2threejs": {
+      "image": "/images/img2threejs.webp",
+      "sha256": "0c9585b1c4072a5caf475b16a876480de48491e7126456346153accb1a5d50f4",
+      "bytes": 80488,
+      "width": 1200,
+      "height": 850
+    },
+    "video-shotcraft": {
+      "image": "/images/video-shotcraft.webp",
+      "sha256": "995687cdb838c5adb6f2b286be724af42ca5b6b302f209bf9760aafea01c95ba",
+      "bytes": 61730,
+      "width": 1200,
+      "height": 850
+    },
+    "hyperframes": {
+      "image": "/images/hyperframes.webp",
+      "sha256": "dad0ab6671f07b5bfcc12eddc0f55f28fcfc6bea08b8cca9ab7be4b4bdcce885",
+      "bytes": 76510,
+      "width": 1200,
+      "height": 850
+    },
+    "penpot": {
+      "image": "/images/penpot.webp",
+      "sha256": "7c44f8fc18796d80587cda1f4ee909ef688a7cc013dbf320c455a83edf0704e4",
+      "bytes": 45216,
+      "width": 1200,
+      "height": 850
+    },
+    "remotion": {
+      "image": "/images/remotion.webp",
+      "sha256": "4b7dc8b3621ee5ae7bedf974d314060a64086b1ff8be2744710c8ae7b25ecf00",
+      "bytes": 34058,
+      "width": 1200,
+      "height": 850
+    },
+    "lemo-opuscar": {
+      "image": "/images/lemo-opuscar.webp",
+      "sha256": "c4ddb54c0bd4635e4cb4740a05fe096f01ac7b4e3855dea00df5c019622ab350",
+      "bytes": 47336,
+      "width": 1200,
+      "height": 850
+    },
+    "diagram-design": {
+      "image": "/images/diagram-design.webp",
+      "sha256": "dc4b484e8cb1b7a41bb8d132680179c59a9be6c61d7d7271a49ae3509a3e30a2",
+      "bytes": 51808,
+      "width": 1200,
+      "height": 850
+    }
+  }
+}

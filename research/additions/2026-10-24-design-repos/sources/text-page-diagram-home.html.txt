@@ -1,0 +1,92 @@
+Diagram Design: editorial diagrams your designer won't hate Diagram Design diagramdesign.dev What Install Use Gallery Dark Light 17k+ GitHub
+Drawing Editorial diagrams
+Runs on Claude Code · Codex · Pi
+Output HTML + inline SVG
+Editorial diagrams your designer won't hate .
+45 diagram types , drawn by your coding agent as self-contained HTML + SVG, then brand-matched to your own site in about a minute. No Figma. No rounded-box slop.
+45 types · 6 agents · 0 build steps
+Install the skill View on GitHub
+Hit #1 on GitHub Trending 17k+ stars Open source · MIT
+Fig. 01 · the skill, drawn by the skill exploded axonometric From a sentence to a finished diagram Exploded view of how the diagram-design skill works: your prompt at the base, then SKILL.md picking one of 45 types, the type reference with layout and density rules as the focal layer, your style tokens, and a single HTML and SVG file on top. Your prompt “draw our deploy flow” SKILL.md picks 1 of 45 types Type reference layout and density rules Style tokens your brand, one accent HTML + SVG one file, no build step FIG. 01 · EXPLODED AXONOMETRIC 5 LAYERS · 1 ACCENT From a sentence to a finished diagram Exploded view of how the diagram-design skill works: your prompt at the base, then SKILL.md picking one of 45 types, the type reference with layout and density rules as the focal layer, your style tokens, and a single HTML and SVG file on top. Your prompt “draw our deploy flow” SKILL.md picks 1 of 45 types Type reference layout and density rules Style tokens your brand, one accent HTML + SVG one file, no build step FIG. 01 · EXPLODED AXONOMETRIC 5 LAYERS · 1 ACCENT
+Fig. 00 · the skill at work 17s · no sound
+The model had the content. It was missing the taste.
+Same content, two passes: Claude on its own, then Claude with the skill.
+Fig. 02a First pass · no skill
+Enlarge
+REDRAWN
+Fig. 02b Redrawn with the skill
+Enlarge
+One accent, not six. Color points at the single node that matters, nothing else.
+Real hierarchy. Type weight and grouping carry the meaning, not a rainbow of fills.
+Structure you can read. Every stage answers the same three questions: intent, guardrail, outcome. Read across a row and you see the whole system.
+“The model already understood the content. What it was missing was taste, so I wrote the taste down.”
+Cathryn Lavery · a generic tool asks “where should this box go?” This one asks “does this box deserve to exist?”
+What you get
+It runs inside the agent you already use. Nothing new to open, nothing to export.
+45 visual types
+Architecture, Sankey, heatmap, exploded axonometric, database schema and more. Each is a real type with its own rules, not one box style restyled 45 ways.
+Brand-matched in ~60s
+Point it at your site. It reads your colors and fonts and applies them to every diagram it draws.
+Self-contained HTML + SVG
+One file. Opens double-clicked, offline. No build step, no dashboard, nothing to host.
+Imports draw.io, Mermaid & Excalidraw
+Point it at a source and it redraws (not converts) at the size, detail and audience your destination needs.
+Optional accessible motion
+Diagrams can animate when it helps the explanation. Static is the default.
+Accessible by default
+Screen readers announce each diagram’s title and description, not a blank rectangle.
+New: two axonometric types
+One 2:1 projection, two jobs. Static by default, with animated examples.
+Exploded axonometric Fig. 04a Enlarge Exploded axonometric
+Parts of one object pulled apart along one axis: a teardown, an unboxing, assembly order. Every part sits at an equal gap, and every coordinate comes from one projection function.
+App stack
+Phone teardown
+Unboxing
+Phone, animated
+Unboxing, animated
+Axonometric plan Fig. 04b Enlarge Axonometric plan
+One floor or site seen from above at an angle: rooms with furniture, buildings by phase. Walls are cut at desk height so every room reads from a single view.
+Office floor
+Campus
+Campus by phase, animated
+Forty-four diagrams, one system
+Browse the live gallery →
+Architecture 01 / 45 Enlarge Components + connections in one system snapshot Architecture delta 02 / 45 Enlarge Structural change between synchronized Before / After topologies, with a Changes ledger IT current-state 03 / 45 Enlarge Legacy IT landscape by phase or department; shows the before state Flowchart 04 / 45 Enlarge Decision logic with branches Sequence 05 / 45 Enlarge Time-ordered messages between actors State machine 06 / 45 Enlarge States + transitions + guards ER / data model 07 / 45 Enlarge Entities + fields + relationships Timeline 08 / 45 Enlarge Events positioned in time Swimlane 09 / 45 Enlarge Cross-functional process with handoffs Quadrant 10 / 45 Enlarge Two-axis positioning / prioritization Radar / spider 11 / 45 Enlarge Multiple entities scored across 3 to 5 quantitative criteria Polar chart 12 / 45 Enlarge One quantitative series across cyclic categories; angle=category, radius=magnitude Loop / flywheel 13 / 45 Enlarge Reinforcing cycle; the last step feeds the first and a hub accumulates state Nested 14 / 45 Enlarge Hierarchy through containment / scope Tree 15 / 45 Enlarge Parent → children relationships Org chart 16 / 45 Enlarge Human/agent/team ownership, reporting, routing, escalation Layer stack 17 / 45 Enlarge Stacked abstraction levels Exploded axonometric 18 / 45 Enlarge Parts of one object pulled apart along one axis: a teardown, an unboxing, assembly order Axonometric plan 19 / 45 Enlarge One floor or site seen from above at an angle: rooms with furniture, buildings by phase Venn 20 / 45 Enlarge Overlap between sets Pyramid / funnel 21 / 45 Enlarge Ranked hierarchy or conversion drop-off Bar chart 22 / 45 Enlarge Quantitative comparison across categories Waterfall 23 / 45 Enlarge A start total bridged to an end total by signed contributions (budget bridge, headcount deltas) Treemap 24 / 45 Enlarge Part-of-whole where the relative sizes are the story Heatmap 25 / 45 Enlarge Cross-tabulated data; fill encodes value per cell Line chart 26 / 45 Enlarge Continuous trends over time, change between exactly two states (slopegraph), one distribution per series (ridgeline), or rank movement across several snapshots (bump) Gantt 27 / 45 Enlarge Tasks and phases on a timeline Scatter plot 28 / 45 Enlarge Correlation or distribution of two variables; bubble (three variables) and beeswarm (one variable, dot per item) variants High-Level 29 / 45 Enlarge End-to-end data stack on a container cluster Process 30 / 45 Enlarge Multi-actor sequential process with data handoffs Medallion 31 / 45 Enlarge Multi-tier data storage with quality levels and access policies Data flow 32 / 45 Enlarge Role-scoped data flow: who does what at each pipeline step DP integration 33 / 45 Enlarge Integration topology of a data platform: sources → core → consumers DP security matrix 34 / 45 Enlarge Per-role / per-component access permissions matrix Sankey 35 / 45 Enlarge A quantity splitting and merging across stages, band width = amount Fishbone 36 / 45 Enlarge Causes of one observed effect, grouped by category (root-cause analysis) Wardley map 37 / 45 Enlarge Value chain against evolution: what to build, buy, and what is moving Kanban 38 / 45 Enlarge Work-in-progress by state, with WIP limits and blocked items User journey 39 / 45 Enlarge What a person does across stages of an experience, and how it feels Deployment 40 / 45 Enlarge Where software runs: zones, hosts, artifacts, replicas, ports Dependency graph 41 / 45 Enlarge What depends on what, with fan-in and cycles a tree cannot express UML class 42 / 45 Enlarge Classes with operations, inheritance, composition (other UML routes elsewhere) Story map 43 / 45 Enlarge Narrative backbone sliced into releases, with the cut line Database schema 44 / 45 Enlarge Physical tables: SQL types, constraints, indexes, column-level FKs Service blueprint 45 / 45 Enlarge What the customer does vs what the service hides, across stages
+Show all 45 types
+Install
+Start with the first card. Click any card to copy.
+Any agent · Cursor and more Copy
+# one command, every skills host npx skills add cathrynlavery/diagram-design For Cursor, Cline, Gemini CLI, Windsurf and other skills hosts. Update with npx skills update diagram-design .
+Claude Code Copy
+# add + install /plugin marketplace add cathrynlavery/diagram-design /plugin install diagram-design@diagram-design Then enable auto-update once in /plugin → Marketplaces .
+Codex Copy
+# add + install codex plugin marketplace add cathrynlavery/diagram-design codex plugin add diagram-design@diagram-design Codex refreshes Git marketplaces at startup.
+Pi Copy
+# install from GitHub pi install https://github.com/cathrynlavery/diagram-design Run /reload in an open Pi session.
+GitHub Copilot Copy
+# add + install copilot plugin marketplace add cathrynlavery/diagram-design copilot plugin install diagram-design@diagram-design Confirm with copilot skill list , then ask for a diagram.
+Factory Droid Copy
+# add + install droid plugin marketplace add https://github.com/cathrynlavery/diagram-design droid plugin install diagram-design@diagram-design --scope user Droid tracks updates by commit. Start a new session after updating.
+Qoder Copy
+# clone + install git clone https://github.com/cathrynlavery/diagram-design.git qoder plugins install ./diagram-design Start a new task after installing. Qoder IDE takes a ZIP upload, see the README.
+Codex, Pi, Copilot, Droid, Qoder Kiro and OpenCode take the skills/diagram-design folder directly, see the README. Editable install? git clone the repo and symlink skills/diagram-design . Saved profiles in ~/.diagram-design/profiles/ survive updates.
+Then just ask
+Describe what you want in a sentence. No syntax, no config.
+>_ “Make me an architecture diagram of my app: frontend, backend, database, Redis cache.”
+>_ “I need a quadrant of Q2 projects by impact vs effort.”
+>_ “ onboard diagram-design to https://yoursite.com ”
+>_ “ redraw this .drawio file for my deck.”
+or start from a template
+# copy a scaffold and edit cp skills/diagram-design/assets/template.html my-diagram.html
+Fig. 03 · one turn no syntax · one file agent session
+> make me an architecture diagram of my app reads your brand · picks type: architecture states the plan, then draws wrote architecture.html one file, opens offline
+Esc or click outside to close
+Made by Cathryn Lavery .
+Editorial diagrams, written down as a skill.
+Project GitHub repository
+Live gallery
+Documentation
+Elsewhere X / @cathrynlavery
+littlemight.com
+nontechnical.dev
+Diagram Design · diagramdesign.dev MIT © 2025 Cathryn Lavery Sheet 1 of 1

@@ -1,0 +1,73 @@
+{
+  "runId": "2026-10-24-design-repos",
+  "date": "2026-10-24",
+  "task": "Add owner-approved GitHub repositories that pass a 1,000-star and last-month commit gate. Update Impeccable in place. Do not add a second Impeccable record.",
+  "owner": "Ramon",
+  "baseBranch": "cursor/netlify-python-requirements-b0b5",
+  "workingBranch": "cursor/design-repos-batch-d732",
+  "pullRequestBase": "main",
+  "stackedOn": "PR #5 must merge first. This branch contains that branch's requirements.txt commit.",
+  "paidBudget": null,
+  "hardRequirements": [
+    "Each input repo must have at least 1,000 GitHub stars and a default-branch commit on or after 2026-09-24.",
+    "Reject missing, archived, or failing repos. Do not add them.",
+    "Impeccable stays at https://impeccable.style/.",
+    "Place passing repos in the Repos collection with existing design, motion, video, and 3D tags.",
+    "Tag skill, MCP, and subagent collections reviewBeforeInstalling.",
+    "connectionTested stays false. Unknown stays unknown.",
+    "Do not install, clone-and-run, or execute third-party code.",
+    "Do not replay historical compilers.",
+    "Real screenshots and official icons only."
+  ],
+  "inputs": [
+    {
+      "name": "impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "note": "Already in the catalog."
+    },
+    {
+      "name": "UI UX Pro Max",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "name": "MCP for Blender",
+      "url": "https://github.com/ahujasid/blender-mcp"
+    },
+    {
+      "name": "img2threejs",
+      "url": "https://github.com/img2threejs/img2threejs"
+    },
+    {
+      "name": "video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "name": "HyperFrames",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "name": "Penpot",
+      "url": "https://github.com/penpot/penpot"
+    },
+    {
+      "name": "Remotion",
+      "url": "https://github.com/remotion-dev/remotion"
+    },
+    {
+      "name": "lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar"
+    },
+    {
+      "name": "diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design"
+    }
+  ],
+  "liveCatalog": {
+    "url": "https://agentswipefile.com/catalog.json",
+    "retrievedAt": "2026-10-24T20:30:30Z",
+    "resourceCount": 109,
+    "updatedAt": "2026-10-22",
+    "localCountBeforeMerge": 127,
+    "decision": "Live is a subset of local. Local catalog was not replaced with the public export."
+  }
+}

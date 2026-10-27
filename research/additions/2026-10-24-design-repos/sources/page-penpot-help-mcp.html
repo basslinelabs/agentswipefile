@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/index.css">
+    <link rel="stylesheet" href="/css/prism.css">
+    <link rel="shortcut icon" href="/img/favicon.png">
+    <link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="Help center">
+    <link rel="alternate" href="/feed/feed.json" type="application/json" title="Help center">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penpot MCP server</title>
+<meta name="title" content="Penpot MCP server">
+<meta name="description" content="Installing and using the Penpot MCP server with any AI agent or LLM you trust.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://help.penpot.app/mcp/">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Penpot MCP server">
+<meta property="og:description" content="Installing and using the Penpot MCP server with any AI agent or LLM you trust.">
+<meta property="og:image" content="https://help.penpot.app/img/thumb-help-center.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:url" content="https://help.penpot.app/mcp/">
+<meta name="twitter:title" content="Penpot MCP server">
+<meta name="twitter:description" content="Installing and using the Penpot MCP server with any AI agent or LLM you trust.">
+<meta name="twitter:image" content="https://help.penpot.app/img/thumb-help-center.jpg">
+<link rel="canonical" href="https://help.penpot.app/mcp/">
+    <script src="/js/elasticlunr.min.js"></script>
+    <script src="/js/search.js"></script>
+    <script src="/js/toc.js"></script>
+    <script src="/js/github-star.js"></script>
+    <!-- Penpot cookie consent banner -->
+    <script async defer src="https://penpot.app/scripts/cookie-consent.js?gtm=GTM-KVPFPMP7"></script>
+  </head>
+  <body>
+    <div class="preheader">
+      <div class="header-inner">
+        <a class="home" target="_blank" href="https://penpot.app">
+          <svg width="1192.237" height="369.004" viewBox="0 0 1117.722 345.941">
+            <defs></defs>
+            <path d="M68.318 0L31.941 51.237v28.961L.286 95.255 0 95.121v188.952l123.419 58.309 7.542 3.56 7.542-3.56 123.418-58.309V95.121l-.232.11-31.665-15.062V51.237l-1.107-1.559L193.645 0l-36.38 51.237v.05l-26.47-37.281L104.528 51l-.939-1.322L68.318 0zm6.437 29.762l14.07 19.816H47.811L61.72 29.995l13.036-.233zm125.324 0l14.072 19.816h-41.012l13.903-19.583 13.037-.233zM137.23 43.77l14.07 19.813h-41.008L124.195 44l13.035-.23zM43.923 59.564h19.452v65.497l-19.452-9.19V59.564zm29.438 0h19.354v79.356l-19.354-9.142V59.564zm95.89 0h19.45v70.146l-19.45 9.188V59.564zm29.435 0h19.352v56.285l-19.352 9.142V59.564zM106.4 73.57h19.451v81.004l-19.451-9.19V73.57zm29.438 0h19.352v71.971l-19.352 9.145V73.57zm924.624 7.15l-.096 36.464-19.553-.134v14.857h19.61v78.333c0 5.705.445 10.996 1.348 15.873l.009.042.007.044c1.107 4.982 2.979 9.326 5.65 12.95 2.692 3.654 6.295 6.463 10.645 8.36 4.437 2.11 9.836 3.096 16.17 3.096 2.887 0 6.193-.47 9.981-1.373a90.691 90.691 0 0011.285-3.492l2.202-.84-4.751-14.248-2.492 1.15c-4.84 2.098-9.583 3.667-14.656 3.695-4.087 0-7.299-.587-9.651-1.6-2.245-1.215-3.98-2.738-5.298-4.629-1.375-2.15-2.385-4.622-3.025-7.463-.491-3.143-.748-6.645-.748-10.518v-79.38h36.342v-14.844H1077.1V80.72h-16.637zM230.02 95.096l17.126 7.002-17.126 8.09V95.095zm-198.08.025v15.09l-17.122-8.09 17.122-7zm802.504 18.8l.001.002v.002c-8.243 0-16.244 2.03-23.884 6.031l-.01.007-.012.006c-6.172 3.312-11.324 6.77-16.74 10.856l-.096-13.762H777.61v187.141h16.414V237.31c5.379 3.67 10.692 6.85 15.895 9.163l.026.01.027.014c6.529 2.72 12.96 4.108 19.247 4.108 7.652 0 14.986-1.557 21.917-4.658l.013-.005.015-.008c7.106-3.28 13.324-7.946 18.592-13.941l-.005.002c5.456-6.184 9.708-13.62 12.762-22.242 3.073-8.675 4.585-18.459 4.585-29.319 0-19.865-4.26-35.933-13.01-47.97l-.003-.006c-8.818-12.304-22.34-18.537-39.64-18.537zm-397.499.002v.002c-8.243 0-16.244 2.03-23.884 6.031l-.01.007-.012.006c-6.172 3.312-11.324 6.772-16.74 10.858l-.096-13.764H380.11v187.143h16.414v-66.894c5.379 3.67 10.692 6.848 15.895 9.16l.026.014.028.012c6.528 2.72 12.958 4.11 19.246 4.11 7.652 0 14.986-1.558 21.917-4.659l.013-.007.015-.006c7.106-3.28 13.324-7.946 18.592-13.941l-.005.001c5.456-6.183 9.708-13.618 12.762-22.241 3.073-8.675 4.585-18.459 4.585-29.32 0-19.864-4.26-35.933-13.01-47.97l-.003-.005c-8.817-12.304-22.338-18.537-39.639-18.537zm267.246 0v.002c-9.113 0-17.375 2.306-24.569 6.91-5.873 3.616-11.564 8.222-17.142 13.445l.115-17.217h-15.765v130.406h16.417v-94.62c7.284-7.373 13.843-14.357 19.506-17.917l.02-.014.02-.013c5.715-3.756 11.989-5.61 19.046-5.61 9.77 0 16.07 2.884 19.925 8.59l.022.032.024.033c4.045 5.6 6.332 14.962 6.332 28.107v81.412h16.415v-82.984c0-16.688-3.059-29.35-9.668-37.847-6.622-8.515-17.134-12.715-30.698-12.715zm-134.972.002c-7.331 0-14.503 1.659-21.42 4.93l-.01.006c-6.764 3.11-12.876 7.682-18.298 13.647l-.002.002c-5.287 5.833-9.533 12.995-12.76 21.425l-.01.022-.007.022c-3.075 8.501-4.593 18.028-4.593 28.548s1.518 20.049 4.593 28.55l.009.029.013.03c3.233 8.263 7.572 15.42 13.018 21.412l.015.012.011.015c5.453 5.817 11.854 10.299 19.133 13.392l.009.004.01.004c7.447 3.087 15.367 4.63 23.687 4.63 9.459 0 17.36-1.32 23.714-4.118l.013-.007c6.178-2.648 11.843-5.48 16.994-8.5l2.03-1.188-7.144-13.493L605.93 225c-4.517 3.346-8.972 5.427-14.335 7.44-5.093 1.803-11.373 2.728-17.93 2.728-6.832 0-12.9-.649-18.294-3.095-5.45-2.645-10.123-6.175-14.083-10.62-3.792-4.625-6.783-10.087-8.96-16.446l-.001-.006c-1.93-5.795-2.945-12.072-3.3-18.708h90.5c0-2.558.246-5.015.255-7.163v-4.706c0-18.854-4.374-33.79-13.39-44.463-8.998-10.65-21.63-16.035-37.171-16.035v-.001zm397.808 0c-7.818 0-15.318 1.554-22.418 4.649-7.104 3.096-13.407 7.576-18.85 13.383l-.014.014-.016.015c-5.295 5.843-9.541 13.1-12.768 21.704l-.005.012-.006.015c-3.077 8.506-4.59 18.12-4.59 28.81 0 10.69 1.513 20.305 4.59 28.811l.011.03.013.03c3.23 8.254 7.475 15.324 12.753 21.148l.015.013.014.016c5.444 5.807 11.746 10.285 18.85 13.381 7.1 3.096 14.602 4.65 22.42 4.65 7.819 0 15.32-1.554 22.42-4.65 7.27-3.093 13.585-7.575 18.863-13.396 5.465-5.832 9.724-12.922 12.783-21.196 3.258-8.514 4.863-18.14 4.863-28.837 0-10.692-1.604-20.315-4.86-28.826-3.054-8.614-7.31-15.885-12.787-21.731-5.279-5.82-11.592-10.303-18.862-13.396-7.1-3.095-14.6-4.65-22.418-4.65h-.001zm-951.946 5.004l108.337 51.178v155.59L15.082 274.519v-155.59zm231.755 0v155.59l-108.334 51.178v-155.59l108.334-51.178zm322.641 9.842h.002c10.75 0 18.852 3.647 25.038 11.134l.005.011.008.011c5.748 6.807 8.88 17.511 9.22 32.04h-74.538c.78-6.15 2.074-11.798 4.1-16.723 2.515-5.69 5.586-10.488 9.203-14.438 3.8-3.96 7.955-6.882 12.506-8.833l.033-.016.033-.015c4.566-2.12 9.33-3.171 14.39-3.171zm-134.36.26v.002c6.826 0 12.488 1.325 17.114 3.878l.03.014.029.017c4.685 2.423 8.428 5.844 11.349 10.387l.012.019.011.016c2.936 4.404 5.096 9.763 6.438 16.137l.006.031.009.03c1.52 6.416 2.287 13.372 2.287 20.874 0 8.323-1.104 15.91-3.285 22.787l-.007.019-.006.018c-2.02 6.733-4.856 12.468-8.492 17.261-3.63 4.786-7.952 8.447-13.028 11.067-5.06 2.611-10.479 3.91-16.39 3.91-4.471 0-9.768-1.132-15.842-3.494-5.688-2.212-12.01-7.647-18.827-13.056v-69.463c7.23-6.16 13.974-12.007 20.127-15.245l.009-.004.011-.007c6.52-3.51 12.647-5.198 18.444-5.198zm397.497 0l.002.002c6.827 0 12.489 1.325 17.115 3.878l.03.014.029.017c4.685 2.423 8.428 5.844 11.348 10.387l.013.019.011.016c2.936 4.404 5.096 9.763 6.438 16.137l.006.031.009.03c1.52 6.416 2.287 13.372 2.287 20.874 0 8.323-1.104 15.91-3.285 22.787l-.01.019-.005.018c-2.02 6.733-4.856 12.468-8.492 17.261-3.63 4.786-7.952 8.447-13.028 11.067-5.059 2.611-10.479 3.91-16.39 3.91-4.47 0-9.768-1.132-15.842-3.494-5.687-2.212-12.01-7.647-18.827-13.056v-69.463c7.23-6.16 13.974-12.007 20.127-15.245l.01-.005.01-.006c6.52-3.51 12.647-5.198 18.444-5.198zm134.414 0v.002c5.911 0 11.331 1.3 16.39 3.91l.044.02.04.021c5.223 2.448 9.595 6.004 13.206 10.765l.027.038.03.035c3.798 4.624 6.797 10.183 8.981 16.736 2.17 6.51 3.272 13.824 3.272 21.969 0 7.965-1.1 15.19-3.272 21.707-2.184 6.553-5.183 12.11-8.981 16.734l-.017.022-.014.022c-3.614 4.6-8.012 8.182-13.272 10.814-5.064 2.448-10.505 3.671-16.434 3.671-5.921 0-11.358-1.221-16.417-3.664-5.087-2.63-9.503-6.226-13.304-10.849-3.629-4.624-6.548-10.191-8.734-16.75-2.173-6.517-3.274-13.742-3.274-21.707 0-8.145 1.103-15.458 3.274-21.97 2.188-6.565 5.11-12.138 8.745-16.766l.003-.004.004-.007c3.801-4.79 8.2-8.364 13.255-10.81l.03-.015.027-.013c5.059-2.611 10.48-3.911 16.391-3.911z"></path>
+          </svg>
+        </a>
+        <a class="button" target="_blank" href="https://penpot.app">
+          Try Penpot - It's free
+        </a>
+      </div>
+    </div>
+    <header>
+      <div class="header-inner">
+        <a class="header-title" href="/">
+          Help center
+        </a>
+        <ul class="nav">
+          <li class="nav-item"><a href="/">Home</a></li>
+          <li class="nav-item"><a href="/user-guide/">User Guide</a></li>
+          <li class="nav-item"><a href="/contributing-guide/">Contribute</a></li>
+          <li class="nav-item"><a href="/technical-guide/">Technical Guide</a></li>
+          <li class="nav-item"><a href="/plugins/">Plugins</a></li>
+          <li class="nav-item nav-item-active"><a href="/mcp/">MCP Server</a></li>
+          <li class="nav-item"><a href="https://community.penpot.app/c/faq/17">FAQs</a></li>
+        </ul>
+        <div class="search">
+          <label for="search-field">Search</label>
+          <input type="search" placeholder="Search..." autocomplete="off" id="search-field" />
+          <svg class="search-icon" width="16" height="16"><svg viewBox="0 0 500 500" id="icon-search" xmlns="http://www.w3.org/2000/svg"><path d="M200.297.021C144.665-.372 89.88 24.82 52.877 66.217 16.314 105.07-2.705 158.997.183 211.9c1.816 58.323 31.707 114.573 77.723 150.338 39.986 31.74 92.607 47.064 143.314 41.902 38.843-2.625 75.512-19.165 106.853-41.765 7.172-1.539 9.722 7.504 14.788 10.589 42.043 41.33 82.675 84.173 126.055 124.092 12.008 7.944 30.517-1.148 31.075-15.753 1.434-13.042-11.154-20.602-18.49-29.222-39.7-41.19-80.7-81.098-120.926-121.767 26.622-35.232 44.3-78.168 44.257-122.564 1.15-33.56-5.924-67.447-21.637-97.183C352.774 50.687 291.074 6.97 223.808.972a214.335 214.335 0 00-23.51-.95zm6.24 42.088c60.286.056 117.641 38.956 142.078 93.732 18.004 38.765 19.296 84.991 3.701 124.755-20.951 53.688-72.149 94.799-129.723 101.239-24.877 2.8-50.527.98-74.015-8.15C87.423 332.873 42.78 271.564 42.129 206.92c-2.204-50.495 22.176-100.727 62.106-131.413 28.308-22.108 64.224-34.815 100.286-33.386.672 0 1.344-.012 2.016-.012z"></path></svg></svg>
+          <ul id="search-results" style="display: none"></ul>
+          <div id="no-results-found" style="display: none">
+            <p>No results found.</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="tmpl-mcp">
+      <div class="main-container with-sidebar">
+  <aside id="stickySidebar" class="sidebar"><div id="toc">
+      <div class="header mobile" id="toc-title">Penpot MCP server</div>
+      <a class="header" href="/mcp/">Penpot MCP server</a><nav class="toc">
+                <ul>
+                    
+                    <li><a href="#what-you-can-do-with-penpot-mcp-server">What you can do with Penpot MCP server</a>
+            
+                <ul>
+                    
+                    <li><a href="#common-use-cases">Common use cases</a>
+            		</li>
+                </ul>
+            		</li>
+
+                    <li><a href="#how-penpot-mcp-works">How Penpot MCP works</a>
+            
+                <ul>
+                    
+                    <li><a href="#architecture-and-data-flow">Architecture and data flow</a>
+            		</li>
+
+                    <li><a href="#basic-concepts">Basic concepts</a>
+            		</li>
+
+                    <li><a href="#tools-and-capabilities">Tools and capabilities</a>
+            		</li>
+
+                    <li><a href="#agents-can-edit-designs">Agents can edit designs</a>
+            		</li>
+                </ul>
+            		</li>
+
+                    <li><a href="#quick-start">Quick start</a>
+            
+                <ul>
+                    
+                    <li><a href="#remote-mcp-in-5-steps">Remote MCP in 5 steps</a>
+            		</li>
+
+                    <li><a href="#keep-the-penpot-tab-active">Keep the Penpot tab active</a>
+            		</li>
+
+                    <li><a href="#first-prompts-to-try">First prompts to try</a>
+            		</li>
+
+                    <li><a href="#model-quality-advice">Model quality advice</a>
+            		</li>
+
+                    <li><a href="#remote-vs-local-mcp">Remote vs local MCP</a>
+            		</li>
+                </ul>
+            		</li>
+
+                    <li><a href="#connect-your-mcp-client">Connect your MCP client</a>
+            
+                <ul>
+                    
+                    <li><a href="#final-check">Final check</a>
+            		</li>
+                </ul>
+            		</li>
+
+                    <li><a href="#remote-mcp-server">Remote MCP server</a>
+            
+                <ul>
+                    
+                    <li><a href="#install-and-activate">Install and activate</a>
+            		</li>
+
+                    <li><a href="#connect">Connect</a>
+            		</li>
+
+                    <li><a href="#setup-videos">Setup videos</a>
+            		</li>
+
+                    <li><a href="#use">Use</a>
+            		</li>
+                </ul>
+            		</li>
+
+                    <li><a href="#local-mcp-server">Local MCP server</a>
+            
+                <ul>
+                    
+                    <li><a href="#install-and-activate-1">Install and activate</a>
+            		</li>
+
+                    <li><a href="#setup-video">Setup video</a>
+            		</li>
+
+                    <li><a href="#connect-1">Connect</a>
+            		</li>
+
+                    <li><a href="#use-1">Use</a>
+            		</li>
+                </ul>
+            		</li>
+
+                    <li><a href="#help-%26-guides">Help & Guides</a>
+            		</li>
+
+                    <li><a href="#troubleshooting">Troubleshooting</a>
+            		</li>
+                </ul>
+            </nav></div>
+  </aside>
+
+  <content class="main-content">
+    <div class="main-illus">
+  <img src="/img/home-mcp-server.webp" alt="Penpot MCP server" border="0">
+</div>
+<h1 id="penpot-mcp-server" tabindex="-1">Penpot MCP server <a class="direct-link" href="#penpot-mcp-server">#</a></h1>
+<p>Installing and using the Penpot MCP server with any AI agent or LLM you trust.</p>
+<h2 id="what-you-can-do-with-penpot-mcp-server" tabindex="-1">What you can do with Penpot MCP server <a class="direct-link" href="#what-you-can-do-with-penpot-mcp-server">#</a></h2>
+<p>Penpot MCP server connects an MCP-compatible AI client to your Penpot files. Once connected, an AI agent can interact with the design in natural language and help with both design and development tasks.</p>
+<p>Penpot MCP enables <strong>multi-directional workflows</strong> between design and code. Because your agent can read and modify your Penpot file structure (components, styles, tokens, pages, layers, etc.), you can automate both creative and “maintenance” work.</p>
+<iframe
+  title="Quick demo: Penpot MCP server in action"
+  width="100%"
+  height="480"
+  src="https://www.youtube.com/embed/7V01SKVG6PQ?rel=0"
+  loading="lazy"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
+<h3 id="common-use-cases" tabindex="-1">Common use cases <a class="direct-link" href="#common-use-cases">#</a></h3>
+<h4 id="design-tasks" tabindex="-1">Design tasks <a class="direct-link" href="#design-tasks">#</a></h4>
+<ul>
+<li><strong>Create spacing/typography/color tokens</strong> and apply them consistently.</li>
+<li><strong>Generate variants</strong> (and keep component sets tidy as they grow).</li>
+<li><strong>Rename layers</strong> to match a naming scheme (or audit naming consistency).</li>
+<li><strong>Organize components</strong> and file structure (pages, groups, libraries).</li>
+<li><strong>Audit a design system</strong> for consistency/redundancy (styles, components, usage).</li>
+<li><strong>Apply broad visual changes</strong> (for example, palette updates) across a file.</li>
+<li><strong>Create new screens</strong> based on an existing design system (design-to-design).</li>
+</ul>
+<h4 id="developer-tasks" tabindex="-1">Developer tasks <a class="direct-link" href="#developer-tasks">#</a></h4>
+<ul>
+<li><strong>Extract layout structure</strong> and key UI metadata from a page.</li>
+<li><strong>Generate HTML/CSS</strong> (semantic and modular) from a design (design-to-code).</li>
+<li><strong>Inspect tokens</strong> and styles to translate them into code variables.</li>
+<li><strong>Export assets</strong> (for example, only icons used in a file).</li>
+<li><strong>Map components to code</strong> by aligning names/identifiers and documenting rules.</li>
+<li><strong>Update frontend styles</strong> based on design changes (and sync back when needed).</li>
+<li><strong>Prototype interactions</strong> and validate design-to-code translation quality.</li>
+</ul>
+<p>Watch more applications in the <strong><a href="https://www.youtube.com/watch?v=CfvcgMQEmLk&amp;list=PLgcCPfOv5v57SKMuw1NmS0-lkAXevpn10">Penpot MCP video playlist</a></strong>.</p>
+<h2 id="how-penpot-mcp-works" tabindex="-1">How Penpot MCP works <a class="direct-link" href="#how-penpot-mcp-works">#</a></h2>
+<h3 id="architecture-and-data-flow" tabindex="-1">Architecture and data flow <a class="direct-link" href="#architecture-and-data-flow">#</a></h3>
+<p>There are three key pieces:</p>
+<ul>
+<li><strong>MCP server</strong>: a service that exposes tools to your AI client. It receives requests from the client and forwards them to Penpot.</li>
+<li><strong>MCP plugin in Penpot</strong>: a plugin that runs inside Penpot and connects your open file to the MCP server. It is what allows the server to access the currently focused page.</li>
+<li><strong>MCP client</strong>: the tool where you write prompts (Cursor, Claude Code, Copilot-style tools, etc.). It connects to the MCP server using a server URL and an MCP key (or your active Penpot session in the current local setup).</li>
+</ul>
+<p><img src="/img/mcp/mcp-flow.webp" alt="How the AI client, Penpot MCP server, plugin, and design file connect"></p>
+<h3 id="basic-concepts" tabindex="-1">Basic concepts <a class="direct-link" href="#basic-concepts">#</a></h3>
+<p>Some important concepts for users:</p>
+<ul>
+<li><strong>Integrations page</strong>: MCP is configured under <strong>Your account → Integrations → MCP Server</strong>. Here you enable or disable MCP, get the server URL and manage the MCP key.</li>
+<li><strong>MCP key</strong>: a personal, non-recoverable token that authenticates your AI client with the MCP server. Only one key can exist per user at a time. This is used by the remote MCP setup.</li>
+<li><strong>Currently focused page</strong>: MCP always operates on the page you have in focus in Penpot. If you change the focused page (even in another browser window), the MCP context follows that page.</li>
+<li><strong>Active MCP tab</strong>: MCP can only be active in one browser tab at a time. If you have Penpot open in several tabs, you choose explicitly which one owns MCP before running agents.</li>
+</ul>
+<h3 id="tools-and-capabilities" tabindex="-1">Tools and capabilities <a class="direct-link" href="#tools-and-capabilities">#</a></h3>
+<p>The Penpot MCP server exposes tools for reading and writing to design files. For the most part you won't need to use them directly—your AI agent will handle the tool calls based on your prompts.</p>
+<p>Current tools in <strong>local MCP</strong>:</p>
+<ul>
+<li><code>execute_code</code></li>
+<li><code>high_level_overview</code></li>
+<li><code>penpot_api_info</code></li>
+<li><code>export_shape</code></li>
+<li><code>import_image</code></li>
+</ul>
+<p>Because <strong>remote MCP</strong> does not expose local file-system access:</p>
+<ul>
+<li><code>import_image</code> from local paths is not available.</li>
+<li><code>export_shape</code> is available, but limited compared to local mode (for example, no direct export to local file paths).</li>
+</ul>
+<div class="advice">
+<h3 id="agents-can-edit-designs" tabindex="-1">Agents can edit designs <a class="direct-link" href="#agents-can-edit-designs">#</a></h3>
+<p><strong>Be mindful:</strong> when MCP is connected, your AI client can run <strong>write operations</strong> that change the currently focused Penpot page (create, rename, move, delete, restyle, etc.). To stay safe:</p>
+<ul>
+<li>Start with <strong>read-only</strong> actions (inspect, list, export) to verify your setup.</li>
+<li>Ask the agent to <strong>describe the intended changes</strong> before applying them.</li>
+<li>Prefer <strong>small, reversible steps</strong> over large “refactor everything” requests.</li>
+</ul>
+</div>
+<hr>
+<h2 id="quick-start" tabindex="-1">Quick start <a class="direct-link" href="#quick-start">#</a></h2>
+<p>If you just want to try Penpot AI workflows quickly through the MCP, follow this path for the <strong>hosted (remote) MCP server</strong>.</p>
+<h3 id="remote-mcp-in-5-steps" tabindex="-1">Remote MCP in 5 steps <a class="direct-link" href="#remote-mcp-in-5-steps">#</a></h3>
+<ol>
+<li>
+<h4 id="enable-mcp-in-penpot" tabindex="-1">Enable MCP in Penpot <a class="direct-link" href="#enable-mcp-in-penpot">#</a></h4>
+<p>Go to <strong>Your account → Integrations → MCP Server</strong> and enable the feature.</p>
+<p><img src="/img/mcp/mcp-enable.webp" alt="MCP Server in Penpot Integrations, enable"></p>
+</li>
+<li>
+<h4 id="generate-your-mcp-key" tabindex="-1">Generate your MCP key <a class="direct-link" href="#generate-your-mcp-key">#</a></h4>
+<p>If you do not have one yet, create it. The key is shown only once—store it safely.</p>
+<p><img src="/img/mcp/mcp-generate-key.webp" alt="MCP Server in Penpot Integrations, generate key"></p>
+</li>
+<li>
+<h4 id="copy-the-server-url" tabindex="-1">Copy the server URL <a class="direct-link" href="#copy-the-server-url">#</a></h4>
+<p>In the same Integrations section, copy the <strong>server URL</strong> that already includes your MCP key as <code>userToken</code>.</p>
+<p><img src="/img/mcp/mcp-server-url.webp" alt="MCP Server in Penpot Integrations, copy server url"></p>
+</li>
+<li>
+<h4 id="add-the-server-to-your-mcp-client" tabindex="-1">Add the server to your MCP client <a class="direct-link" href="#add-the-server-to-your-mcp-client">#</a></h4>
+<p>We recommend using the <a href="https://github.com/neon-solutions/add-mcp">add-mcp</a> project for connecting your MCP client to the Penpot MCP server.
+With <code>npx</code> available, call</p>
+<pre class="language-shell"><code class="language-shell">npx <span class="token parameter variable">-y</span> add-mcp <span class="token parameter variable">-g</span> <span class="token parameter variable">-n</span> penpot <span class="token operator">&lt;</span>URL<span class="token operator">></span></code></pre>
+<p>and follow the interactive setup. Alternatively, follow your client's instructions for connecting
+to a remote MCP server. For Claude Desktop, we recommend adding the Penpot MCP Server as a
+custom <a href="http://claude.ai/customize/connectors">connector</a>.
+See the section <strong>Connect your MCP client</strong> for more details on how to connect.</p>
+</li>
+<li>
+<h4 id="open-a-penpot-file-and-connect-mcp" tabindex="-1">Open a Penpot file and connect MCP <a class="direct-link" href="#open-a-penpot-file-and-connect-mcp">#</a></h4>
+<p>In Penpot, open a design file and use <strong>File → MCP Server → Connect</strong> to connect the plugin to your current file.</p>
+</li>
+</ol>
+<p><img src="/img/mcp/mcp-manage.webp" alt="Managing MCP Server from Penpot Integrations"></p>
+<p>Once all five steps are done, your AI client should list Penpot tools.</p>
+<h3 id="keep-the-penpot-tab-active" tabindex="-1">Keep the Penpot tab active <a class="direct-link" href="#keep-the-penpot-tab-active">#</a></h3>
+<p>The MCP plugin runs inside your Penpot browser tab. If the browser puts that tab to sleep, freezes it, or unloads it to save memory, the MCP server cannot run tasks in Penpot until the tab wakes up again.</p>
+<p>When this happens, MCP fails fast instead of waiting for a long task timeout:</p>
+<ul>
+<li>In Chrome and Chromium-based browsers, the plugin can report when the tab is being frozen.</li>
+<li>In Firefox, Safari, and other browsers that do not expose the same freeze event, MCP uses plugin heartbeats. If the browser stops running the plugin JavaScript, the heartbeat becomes stale and the MCP server reports that the Penpot tab appears to be suspended.</li>
+<li>If the browser unloads the tab completely, the plugin disconnects and MCP reports that no Penpot plugin instance is connected.</li>
+</ul>
+<p>To recover, open or focus the Penpot tab again, wait until MCP reconnects, and retry the prompt.</p>
+<p>To reduce the chances of the browser putting Penpot to sleep during long MCP sessions:</p>
+<table>
+<thead>
+<tr>
+<th>Browser</th>
+<th>Recommended setting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chrome</td>
+<td>Go to <strong>Settings → Performance → Always keep these sites active</strong> and add your Penpot site. Pinning the Penpot tab also helps prevent Chrome tab deactivation.</td>
+</tr>
+<tr>
+<td>Edge</td>
+<td>Go to <strong>Settings → System and performance</strong> and add your Penpot site to the list of sites that should never be put to sleep, if that option is available in your Edge version.</td>
+</tr>
+<tr>
+<td>Firefox</td>
+<td>Firefox does not provide the same per-site keep-awake control. If tab unloading is a problem, advanced users can disable tab unloading with <code>browser.tabs.unloadOnLowMemory=false</code> in <code>about:config</code>, but this can increase memory use.</td>
+</tr>
+<tr>
+<td>Safari</td>
+<td>Safari does not provide a comparable per-site keep-awake setting. Keep the Penpot tab open and active during long MCP sessions.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="first-prompts-to-try" tabindex="-1">First prompts to try <a class="direct-link" href="#first-prompts-to-try">#</a></h3>
+<p>After connecting, start with <strong>read-only prompts</strong> to confirm everything works and to understand what the agent can see:</p>
+<ul>
+<li>&quot;List pages in this file.&quot;</li>
+<li>&quot;Show all components on this page.&quot;</li>
+<li>&quot;Analyze the structure of this design and summarize it.&quot;</li>
+<li>&quot;List the color styles and explain how they are used.&quot;</li>
+</ul>
+<p>When you are comfortable with the responses, you can move on to <strong>light write operations</strong>, for example:</p>
+<ul>
+<li>&quot;Create a color token set for primary colors based on this page.&quot;</li>
+<li>&quot;Rename layers on this page to follow a consistent naming scheme. Describe what you will change before applying it.&quot;</li>
+</ul>
+<div class="advice">
+<h3 id="model-quality-advice" tabindex="-1">Model quality advice <a class="direct-link" href="#model-quality-advice">#</a></h3>
+<p>For best results, use a strong model and a high-quality inference setup.</p>
+<p>Using a vision-language model (VLM) is required to enable image understanding; most commercially provided LLMs are VLMs.</p>
+<p>In any case, we recommend always using <strong>frontier models</strong>. The more complex the task is, the more the model will highly influence the quality of the results.</p>
+</div>
+<h3 id="remote-vs-local-mcp" tabindex="-1">Remote vs local MCP <a class="direct-link" href="#remote-vs-local-mcp">#</a></h3>
+<p>You can use Penpot MCP server in two main ways:</p>
+<ul>
+<li><strong>Remote MCP server</strong>
+<ul>
+<li>Hosted for you (no need to run anything on your machine).</li>
+<li>Best option for most users, simpler installation and fewer moving parts.</li>
+<li>Does <strong>not</strong> have privileged access to your local file system, it can only work with what Penpot exposes (design files, libraries, tokens, etc.).</li>
+<li>The <strong>server URL</strong> is provided in <strong>Your account → Integrations → MCP Server</strong> and looks like:
+<ul>
+<li><code>https://&lt;your-penpot-domain&gt;/mcp/stream?userToken=YOUR_MCP_KEY</code></li>
+<li>The domain depends on the Penpot installation. In the official SaaS it will be <code>design.penpot.app</code>.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Local MCP server</strong>
+<ul>
+<li>Runs on your own machine.</li>
+<li>Intended for advanced users who are comfortable using the terminal.</li>
+<li>Can offer extra capabilities such as controlled access to the local file system (for example, reading or writing asset files), depending on configuration.</li>
+<li>You can start it locally via an npm package without cloning the full Penpot repository.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="connect-your-mcp-client" tabindex="-1">Connect your MCP client <a class="direct-link" href="#connect-your-mcp-client">#</a></h2>
+<ul>
+<li><strong>Remote MCP</strong>
+<ul>
+<li>URL (copy from your Penpot account overview): <code>https://&lt;your-penpot-domain&gt;/mcp/stream?userToken=YOUR_MCP_KEY</code></li>
+<li>Configure your MCP client with <code>npx -y add-mcp -g -n penpot &lt;URL&gt;</code> or by following your client's instructions for connecting to a remote MCP server.
+For Claude Desktop, the server can be added as a custom <a href="http://claude.ai/customize/connectors">connector</a>.</li>
+</ul>
+</li>
+<li><strong>Local MCP</strong>
+<ul>
+<li>Configure your MCP client with <code>npx -y add-mcp -g -n penpot http://localhost:4401/mcp</code> (adjust the port if you changed <code>PENPOT_MCP_SERVER_PORT</code>) or by following your client's instructions for connecting to an HTTP MCP server.</li>
+</ul>
+</li>
+</ul>
+<p>Note: For clients that do not support HTTP servers directly (like Claude Desktop), the local MCP server can be connected via <a href="https://github.com/geelen/mcp-remote">mcp-remote</a> as follows:</p>
+<pre class="language-json"><code class="language-json"><span class="token punctuation">{</span>
+  <span class="token property">"mcpServers"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"penpot"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+      <span class="token property">"command"</span><span class="token operator">:</span> <span class="token string">"npx"</span><span class="token punctuation">,</span>
+      <span class="token property">"args"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"-y"</span><span class="token punctuation">,</span> <span class="token string">"mcp-remote"</span><span class="token punctuation">,</span> <span class="token string">"&lt;URL>"</span><span class="token punctuation">,</span> <span class="token string">"--allow-http"</span><span class="token punctuation">]</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span></code></pre>
+<h3 id="final-check" tabindex="-1">Final check <a class="direct-link" href="#final-check">#</a></h3>
+<p>In Penpot, open a file and connect the plugin from <strong>File → MCP Server → Connect</strong>, then run a read-only prompt first.</p>
+<hr>
+<h2 id="remote-mcp-server" tabindex="-1">Remote MCP server <a class="direct-link" href="#remote-mcp-server">#</a></h2>
+<p>Remote MCP is the easiest way to start using AI agents with Penpot. It's hosted for you, so you don't need to install or run anything on your machine.</p>
+<p><a id="install-and-activate-remote"></a></p>
+<h3 id="install-and-activate" tabindex="-1">Install and activate <a class="direct-link" href="#install-and-activate">#</a></h3>
+<ol>
+<li>Open <strong>Your account → Integrations</strong>.</li>
+<li>In the <strong>MCP Server</strong> section, read the short description to confirm that feature is available for your account.</li>
+<li>Use the <strong>Status</strong> toggle to enable MCP Server. Penpot remembers this state per user across sessions.</li>
+<li>If this is your first time, Penpot will ask you to <strong>generate an MCP key</strong>. The key is shown only once, store it safely.
+<ul>
+<li>Treat the MCP key like a password/token: do not share it in screenshots, logs, or code samples.</li>
+</ul>
+</li>
+<li>Once enabled, you will see:
+<ul>
+<li>The <strong>server URL</strong> (used later in your MCP client).</li>
+<li>An action to <strong>copy</strong> the URL to the clipboard.</li>
+<li>A link to <strong>How to configure MCP clients</strong> (this Help Center content).</li>
+</ul>
+</li>
+</ol>
+<p><a id="connect-remote"></a></p>
+<h3 id="connect" tabindex="-1">Connect <a class="direct-link" href="#connect">#</a></h3>
+<p>For remote mode, use the URL shown in <strong>Your account → Integrations → MCP Server</strong>, which includes your <code>userToken</code>.
+See the section <strong>Connect your MCP client</strong> for details on how to connect.</p>
+<h3 id="setup-videos" tabindex="-1">Setup videos <a class="direct-link" href="#setup-videos">#</a></h3>
+<figure>
+  <iframe
+    width="672px"
+    height="378px"
+    src="https://www.youtube.com/embed/hBn1iutWSq4?rel=0"
+    title="Penpot MCP Server: Remote Setup in 5 Min | OpenCode + OpenRouter"
+    frameborder="0"
+    loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+  <figcaption>Penpot MCP Server – Remote setup with OpenCode and OpenRouter</figcaption>
+</figure>
+<figure>
+  <iframe
+    width="672px"
+    height="378px"
+    src="https://www.youtube.com/embed/QeSFO0h7GGY?rel=0"
+    title="Penpot MCP Server Remote Setup in 1 Minute | Cursor"
+    frameborder="0"
+    loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+  <figcaption>Penpot MCP Server – Remote setup with Cursor</figcaption>
+</figure>
+<p><a id="use-remote"></a></p>
+<h3 id="use" tabindex="-1">Use <a class="direct-link" href="#use">#</a></h3>
+<p>Once everything is configured, day-to-day use of Penpot MCP follows a simple pattern.</p>
+<h4 id="run" tabindex="-1">Run <a class="direct-link" href="#run">#</a></h4>
+<ol>
+<li><strong>Enable MCP</strong>
+<ul>
+<li>Go to <strong>Your account → Integrations → MCP Server</strong> and set <strong>Status</strong> to <strong>Enabled</strong>.</li>
+</ul>
+</li>
+<li><strong>Connect plugin</strong>:
+<ul>
+<li>Open a design file and use <strong>File → MCP Server → Connect</strong>.</li>
+</ul>
+</li>
+<li><strong>Run prompts</strong>:
+<ul>
+<li>Open your MCP client and start with read-only prompts first (<code>list</code>, <code>inspect</code>, <code>analyze</code>), then continue with write actions.</li>
+</ul>
+</li>
+</ol>
+<p>MCP always acts on the <strong>currently focused page</strong> in the active Penpot tab.</p>
+<h4 id="manage" tabindex="-1">Manage <a class="direct-link" href="#manage">#</a></h4>
+<p>Most management happens in <strong>Your account → Integrations → MCP Server</strong>.</p>
+<p><strong>Enable or disable MCP Server</strong></p>
+<p>Use the <strong>Status</strong> toggle to enable or disable MCP Server. When disabling, Penpot shows a confirmation message (for example, <code>MCP server successfully disabled</code>).</p>
+<p><strong>View and copy the server URL</strong></p>
+<p>The information block explains what the URL is for and lets you <strong>Copy link</strong>. Copying the URL shows a confirmation toast (for example, <code>Link copied to clipboard</code>).</p>
+<p><strong>Create MCP key</strong></p>
+<p>If no key exists and you enable MCP, a modal guides you through creating one. The modal explains that the key is required for configuring clients and is shown only once. After creating the key, Penpot displays the MCP key itself (copy it safely, it won't be shown again), the expiration date for the key, and a ready-to-use configuration snippet in JSON format that you can copy directly into your MCP client configuration file. The configuration includes the server URL with your MCP key embedded as the <code>userToken</code> parameter.</p>
+<p><strong>Regenerate MCP key</strong></p>
+<p>The <strong>Regenerate MCP key</strong> action immediately revokes the current key. A warning explains that any client using the old key will stop working until you update its configuration. After regenerating, Penpot shows the new key and an updated configuration snippet with the new <code>userToken</code> that you need to copy into your MCP client configuration.</p>
+<p><strong>Expired key state</strong></p>
+<p>If your key is expired, an error block explains that the connection cannot be established until you regenerate the key. Regenerating the key clears the error state.</p>
+<p>Security recommendations to highlight in the Help Center:</p>
+<ul>
+<li>Treat your MCP key like a password or access token, do not share it in screenshots or code samples.</li>
+<li>Regenerate the key if you suspect it may have leaked.</li>
+<li>Remember that disabling MCP Server or disconnecting the plugin stops agents from modifying your files, even if a client is still configured.</li>
+</ul>
+<hr>
+<h2 id="local-mcp-server" tabindex="-1">Local MCP server <a class="direct-link" href="#local-mcp-server">#</a></h2>
+<p>Local MCP is for users who want more control or need access to local resources. It runs on your own machine and requires some technical setup.</p>
+<p><a id="install-and-activate-local"></a></p>
+<h3 id="install-and-activate-1" tabindex="-1">Install and activate <a class="direct-link" href="#install-and-activate-1">#</a></h3>
+<p>Use npm as the recommended setup path.</p>
+<p>At a high level:</p>
+<ol>
+<li>Make sure you have Node.js installed (tested with <code>v22</code>; <code>v20</code> should also work).</li>
+<li>Start the MCP server and plugin server from your terminal:</li>
+</ol>
+<pre class="language-json"><code class="language-json">npx @penpot/mcp@stable</code></pre>
+<p>Leave this terminal running while you use MCP.</p>
+<ol start="3">
+<li>
+<p>Open <code>https://design.penpot.app</code> and any design file.</p>
+</li>
+<li>
+<p>Go to <strong>Plugins → Load from URL</strong> and use: <code>http://localhost:4400/manifest.json</code>.</p>
+</li>
+<li>
+<p>Run the plugin and click <strong>Connect to MCP server</strong>.</p>
+</li>
+<li>
+<p>Make sure the plugin shows <strong>Connected</strong> and keep the plugin window open while working with AI agents.</p>
+</li>
+</ol>
+<blockquote>
+<p>Some Chromium-based browsers may block the connection from <code>https://design.penpot.app</code> to <code>http://localhost</code>. If that happens, explicitly allow local network access or use a browser like Firefox.</p>
+</blockquote>
+<p>For advanced or repository-based workflows, see the <a href="https://github.com/penpot/penpot/blob/main/mcp/README.md">MCP README</a> in the Penpot repository.</p>
+<h3 id="setup-video" tabindex="-1">Setup video <a class="direct-link" href="#setup-video">#</a></h3>
+<figure>
+  <iframe
+    width="672px"
+    height="378px"
+    src="https://www.youtube.com/embed/xfgf0kKGOoc?rel=0"
+    title="Penpot MCP Server Local Setup"
+    frameborder="0"
+    loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+  <figcaption>Penpot MCP Server – Local setup</figcaption>
+</figure>
+<p><a id="connect-local"></a></p>
+<h3 id="connect-1" tabindex="-1">Connect <a class="direct-link" href="#connect-1">#</a></h3>
+<p>See the section <strong>Connect your MCP client</strong> for details on how to connect.</p>
+<p><a id="use-local"></a></p>
+<h3 id="use-1" tabindex="-1">Use <a class="direct-link" href="#use-1">#</a></h3>
+<p>Once everything is configured, day-to-day use of Penpot MCP follows a simple pattern.</p>
+<h4 id="run-1" tabindex="-1">Run <a class="direct-link" href="#run-1">#</a></h4>
+<ol>
+<li>
+<p><strong>Start MCP</strong></p>
+<p>Run <code>npx -y @penpot/mcp@stable</code> (production), and keep that terminal running.</p>
+</li>
+<li>
+<p><strong>Connect plugin</strong></p>
+<p>In Penpot, load <code>http://localhost:4400/manifest.json</code>, run the plugin, and click <strong>Connect to MCP server</strong>.</p>
+</li>
+<li>
+<p><strong>Run prompts</strong></p>
+<p>Open your MCP client and start with read-only prompts first (<code>list</code>, <code>inspect</code>, <code>analyze</code>), then continue with write actions.</p>
+</li>
+</ol>
+<p>MCP always acts on the <strong>currently focused page</strong> in the active Penpot tab.</p>
+<h4 id="manage-1" tabindex="-1">Manage <a class="direct-link" href="#manage-1">#</a></h4>
+<p>For local MCP setups, management is simpler.</p>
+<p><strong>Start or stop the MCP server</strong></p>
+<p>Use the start command from the <strong>Run</strong> section above. To stop the server, press <code>Ctrl+C</code> in the terminal where it is running. If the process does not stop cleanly, close the remaining Node.js process from your system process manager (or terminate it by killing the processes in the terminal).</p>
+<p><strong>Restart the plugin connection</strong></p>
+<p>If the plugin disconnects, reload it from <code>http://localhost:4400/manifest.json</code> in Penpot and click <strong>Connect to MCP server</strong> again.</p>
+<hr>
+<h2 id="help-%26-guides" tabindex="-1">Help &amp; Guides <a class="direct-link" href="#help-%26-guides">#</a></h2>
+<p>These resources complement the MCP server documentation:</p>
+<ul>
+<li><a href="/mcp/good-prompting-practices-design/" target="_blank" rel="noopener">Good prompting practices (design)</a></li>
+<li><a href="/mcp/prompting-token-aware/" target="_blank" rel="noopener">Prompting in a token-aware way</a></li>
+<li><a href="/mcp/design-file-structure-best-practices/" target="_blank" rel="noopener">Design file structure and best practices</a></li>
+<li><a href="https://www.youtube.com/watch?v=CfvcgMQEmLk&list=PLgcCPfOv5v57SKMuw1NmS0-lkAXevpn10" target="_blank" rel="noopener">Penpot MCP video playlist</a></li>
+</ul>
+<hr>
+<h2 id="troubleshooting" tabindex="-1">Troubleshooting <a class="direct-link" href="#troubleshooting">#</a></h2>
+<p><strong>If connections fail</strong>, try this checklist:</p>
+<ul>
+<li>Restart the MCP server process.</li>
+<li>Restart the plugin connection in Penpot.</li>
+<li>Restart your MCP client (Cursor, Claude Code, etc.), or trigger an MCP server reconnection from the client if available.</li>
+<li>Keep the plugin window open in Penpot while using MCP.</li>
+</ul>
+<p><strong>Found an issue</strong> or something you think could be improved? You have several options:</p>
+<ul>
+<li>Open an issue <a href="https://github.com/penpot/penpot/issues/new/choose">on GitHub</a></li>
+<li>Open a thread at <a href="https://community.penpot.app/">the Penpot Community</a></li>
+<li>Write us at <a href="/cdn-cgi/l/email-protection#4f3c3a3f3f203d3b0f3f2a213f203b612e3f3f"><span class="__cf_email__" data-cfemail="83f0f6f3f3ecf1f7c3f3e6edf3ecf7ade2f3f3">[email&#160;protected]</span></a></li>
+</ul>
+
+  </content>
+
+</div>
+
+    </main>
+
+    <div class="pre-footer">
+      <div>Found an issue or want to improve this page?<br><br>
+        <a href="https://github.com/penpot/penpot/blob/main/docs/./mcp/index.md">Edit this page on GitHub</a> 
+        &nbsp; · &nbsp;
+        <a href="https://github.com/penpot/penpot/issues/new/choose" target="_blank">Open an issue</a>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="footer-inside">
+        <div class="footer-logo">
+          <a class="main-logo" href="/">
+            <svg width="1192.237" height="369.004" viewBox="0 0 1117.722 345.941">
+              <defs></defs>
+              <path d="M68.318 0L31.941 51.237v28.961L.286 95.255 0 95.121v188.952l123.419 58.309 7.542 3.56 7.542-3.56 123.418-58.309V95.121l-.232.11-31.665-15.062V51.237l-1.107-1.559L193.645 0l-36.38 51.237v.05l-26.47-37.281L104.528 51l-.939-1.322L68.318 0zm6.437 29.762l14.07 19.816H47.811L61.72 29.995l13.036-.233zm125.324 0l14.072 19.816h-41.012l13.903-19.583 13.037-.233zM137.23 43.77l14.07 19.813h-41.008L124.195 44l13.035-.23zM43.923 59.564h19.452v65.497l-19.452-9.19V59.564zm29.438 0h19.354v79.356l-19.354-9.142V59.564zm95.89 0h19.45v70.146l-19.45 9.188V59.564zm29.435 0h19.352v56.285l-19.352 9.142V59.564zM106.4 73.57h19.451v81.004l-19.451-9.19V73.57zm29.438 0h19.352v71.971l-19.352 9.145V73.57zm924.624 7.15l-.096 36.464-19.553-.134v14.857h19.61v78.333c0 5.705.445 10.996 1.348 15.873l.009.042.007.044c1.107 4.982 2.979 9.326 5.65 12.95 2.692 3.654 6.295 6.463 10.645 8.36 4.437 2.11 9.836 3.096 16.17 3.096 2.887 0 6.193-.47 9.981-1.373a90.691 90.691 0 0011.285-3.492l2.202-.84-4.751-14.248-2.492 1.15c-4.84 2.098-9.583 3.667-14.656 3.695-4.087 0-7.299-.587-9.651-1.6-2.245-1.215-3.98-2.738-5.298-4.629-1.375-2.15-2.385-4.622-3.025-7.463-.491-3.143-.748-6.645-.748-10.518v-79.38h36.342v-14.844H1077.1V80.72h-16.637zM230.02 95.096l17.126 7.002-17.126 8.09V95.095zm-198.08.025v15.09l-17.122-8.09 17.122-7zm802.504 18.8l.001.002v.002c-8.243 0-16.244 2.03-23.884 6.031l-.01.007-.012.006c-6.172 3.312-11.324 6.77-16.74 10.856l-.096-13.762H777.61v187.141h16.414V237.31c5.379 3.67 10.692 6.85 15.895 9.163l.026.01.027.014c6.529 2.72 12.96 4.108 19.247 4.108 7.652 0 14.986-1.557 21.917-4.658l.013-.005.015-.008c7.106-3.28 13.324-7.946 18.592-13.941l-.005.002c5.456-6.184 9.708-13.62 12.762-22.242 3.073-8.675 4.585-18.459 4.585-29.319 0-19.865-4.26-35.933-13.01-47.97l-.003-.006c-8.818-12.304-22.34-18.537-39.64-18.537zm-397.499.002v.002c-8.243 0-16.244 2.03-23.884 6.031l-.01.007-.012.006c-6.172 3.312-11.324 6.772-16.74 10.858l-.096-13.764H380.11v187.143h16.414v-66.894c5.379 3.67 10.692 6.848 15.895 9.16l.026.014.028.012c6.528 2.72 12.958 4.11 19.246 4.11 7.652 0 14.986-1.558 21.917-4.659l.013-.007.015-.006c7.106-3.28 13.324-7.946 18.592-13.941l-.005.001c5.456-6.183 9.708-13.618 12.762-22.241 3.073-8.675 4.585-18.459 4.585-29.32 0-19.864-4.26-35.933-13.01-47.97l-.003-.005c-8.817-12.304-22.338-18.537-39.639-18.537zm267.246 0v.002c-9.113 0-17.375 2.306-24.569 6.91-5.873 3.616-11.564 8.222-17.142 13.445l.115-17.217h-15.765v130.406h16.417v-94.62c7.284-7.373 13.843-14.357 19.506-17.917l.02-.014.02-.013c5.715-3.756 11.989-5.61 19.046-5.61 9.77 0 16.07 2.884 19.925 8.59l.022.032.024.033c4.045 5.6 6.332 14.962 6.332 28.107v81.412h16.415v-82.984c0-16.688-3.059-29.35-9.668-37.847-6.622-8.515-17.134-12.715-30.698-12.715zm-134.972.002c-7.331 0-14.503 1.659-21.42 4.93l-.01.006c-6.764 3.11-12.876 7.682-18.298 13.647l-.002.002c-5.287 5.833-9.533 12.995-12.76 21.425l-.01.022-.007.022c-3.075 8.501-4.593 18.028-4.593 28.548s1.518 20.049 4.593 28.55l.009.029.013.03c3.233 8.263 7.572 15.42 13.018 21.412l.015.012.011.015c5.453 5.817 11.854 10.299 19.133 13.392l.009.004.01.004c7.447 3.087 15.367 4.63 23.687 4.63 9.459 0 17.36-1.32 23.714-4.118l.013-.007c6.178-2.648 11.843-5.48 16.994-8.5l2.03-1.188-7.144-13.493L605.93 225c-4.517 3.346-8.972 5.427-14.335 7.44-5.093 1.803-11.373 2.728-17.93 2.728-6.832 0-12.9-.649-18.294-3.095-5.45-2.645-10.123-6.175-14.083-10.62-3.792-4.625-6.783-10.087-8.96-16.446l-.001-.006c-1.93-5.795-2.945-12.072-3.3-18.708h90.5c0-2.558.246-5.015.255-7.163v-4.706c0-18.854-4.374-33.79-13.39-44.463-8.998-10.65-21.63-16.035-37.171-16.035v-.001zm397.808 0c-7.818 0-15.318 1.554-22.418 4.649-7.104 3.096-13.407 7.576-18.85 13.383l-.014.014-.016.015c-5.295 5.843-9.541 13.1-12.768 21.704l-.005.012-.006.015c-3.077 8.506-4.59 18.12-4.59 28.81 0 10.69 1.513 20.305 4.59 28.811l.011.03.013.03c3.23 8.254 7.475 15.324 12.753 21.148l.015.013.014.016c5.444 5.807 11.746 10.285 18.85 13.381 7.1 3.096 14.602 4.65 22.42 4.65 7.819 0 15.32-1.554 22.42-4.65 7.27-3.093 13.585-7.575 18.863-13.396 5.465-5.832 9.724-12.922 12.783-21.196 3.258-8.514 4.863-18.14 4.863-28.837 0-10.692-1.604-20.315-4.86-28.826-3.054-8.614-7.31-15.885-12.787-21.731-5.279-5.82-11.592-10.303-18.862-13.396-7.1-3.095-14.6-4.65-22.418-4.65h-.001zm-951.946 5.004l108.337 51.178v155.59L15.082 274.519v-155.59zm231.755 0v155.59l-108.334 51.178v-155.59l108.334-51.178zm322.641 9.842h.002c10.75 0 18.852 3.647 25.038 11.134l.005.011.008.011c5.748 6.807 8.88 17.511 9.22 32.04h-74.538c.78-6.15 2.074-11.798 4.1-16.723 2.515-5.69 5.586-10.488 9.203-14.438 3.8-3.96 7.955-6.882 12.506-8.833l.033-.016.033-.015c4.566-2.12 9.33-3.171 14.39-3.171zm-134.36.26v.002c6.826 0 12.488 1.325 17.114 3.878l.03.014.029.017c4.685 2.423 8.428 5.844 11.349 10.387l.012.019.011.016c2.936 4.404 5.096 9.763 6.438 16.137l.006.031.009.03c1.52 6.416 2.287 13.372 2.287 20.874 0 8.323-1.104 15.91-3.285 22.787l-.007.019-.006.018c-2.02 6.733-4.856 12.468-8.492 17.261-3.63 4.786-7.952 8.447-13.028 11.067-5.06 2.611-10.479 3.91-16.39 3.91-4.471 0-9.768-1.132-15.842-3.494-5.688-2.212-12.01-7.647-18.827-13.056v-69.463c7.23-6.16 13.974-12.007 20.127-15.245l.009-.004.011-.007c6.52-3.51 12.647-5.198 18.444-5.198zm397.497 0l.002.002c6.827 0 12.489 1.325 17.115 3.878l.03.014.029.017c4.685 2.423 8.428 5.844 11.348 10.387l.013.019.011.016c2.936 4.404 5.096 9.763 6.438 16.137l.006.031.009.03c1.52 6.416 2.287 13.372 2.287 20.874 0 8.323-1.104 15.91-3.285 22.787l-.01.019-.005.018c-2.02 6.733-4.856 12.468-8.492 17.261-3.63 4.786-7.952 8.447-13.028 11.067-5.059 2.611-10.479 3.91-16.39 3.91-4.47 0-9.768-1.132-15.842-3.494-5.687-2.212-12.01-7.647-18.827-13.056v-69.463c7.23-6.16 13.974-12.007 20.127-15.245l.01-.005.01-.006c6.52-3.51 12.647-5.198 18.444-5.198zm134.414 0v.002c5.911 0 11.331 1.3 16.39 3.91l.044.02.04.021c5.223 2.448 9.595 6.004 13.206 10.765l.027.038.03.035c3.798 4.624 6.797 10.183 8.981 16.736 2.17 6.51 3.272 13.824 3.272 21.969 0 7.965-1.1 15.19-3.272 21.707-2.184 6.553-5.183 12.11-8.981 16.734l-.017.022-.014.022c-3.614 4.6-8.012 8.182-13.272 10.814-5.064 2.448-10.505 3.671-16.434 3.671-5.921 0-11.358-1.221-16.417-3.664-5.087-2.63-9.503-6.226-13.304-10.849-3.629-4.624-6.548-10.191-8.734-16.75-2.173-6.517-3.274-13.742-3.274-21.707 0-8.145 1.103-15.458 3.274-21.97 2.188-6.565 5.11-12.138 8.745-16.766l.003-.004.004-.007c3.801-4.79 8.2-8.364 13.255-10.81l.03-.015.027-.013c5.059-2.611 10.48-3.911 16.391-3.911z"></path>
+            </svg>
+          </a>
+          <span>Full-Stack Design</span>
+        </div>
+        <ul class="footer-block">
+          <li class="footer-block--title">Product</li>
+          <li><a href="https://penpot.app/design">Design</a></li>
+          <li><a href="https://penpot.app/ai/mcp-server">MCP Server</a></li>
+          <li><a href="https://penpot.app/code">Code</a></li>
+          <li><a href="https://penpot.app/collaboration">Collaboration</a></li>
+          <li><a href="https://penpot.app/features">Features</a></li>
+          <li><a href="https://penpot.app/design/design-tool">Design Tool</a></li>
+          <li><a href="https://penpot.app/penpot-vs-figma">Penpot vs Figma</a></li>
+          <li><a href="https://penpot.app/penpot-vs-adobexd">Penpot vs Adobe XD</a></li>
+          <li><a href="https://penpot.app/penpot-vs-canva">Penpot vs Canva</a></li>
+          <li><a href="https://penpot.app/penpot-vs-sketch">Penpot vs Sketch</a></li>
+        </ul>
+        <ul class="footer-block">
+          <li class="footer-block--title">Resources</li>
+          <li><a href="https://penpot.app/courses/">Penpot UI Design Course</a></li>
+          <li><a href="https://penpot.app/penpothub/plugins">Plugins</a></li>
+          <li><a href="https://penpot.app/penpothub/libraries-templates">Libraries & templates</a></li>
+          <li><a href="https://penpot.app/learning-center">Learning center</a></li>
+          <li><a href="https://www.youtube.com/@Penpot" target="_blank">Tutorials</a></li>
+          <li><a href="https://community.penpot.app/" target="_blank">Community</a></li>
+          <li><a href="https://penpot.app/release-notes">Release notes</a></li>
+          <li><a href="/">Help center</a></li>
+        </ul>
+        <ul class="footer-block">
+          <li class="footer-block--title">For Businesses</li>
+          <li><a href="https://penpot.app/security-and-compliance">Security & Compliance</a></li>
+          <li><a href="https://penpot.app/pricing">Pricing</a></li>
+          <li><a href="https://penpot.app/self-host">Self-host</a></li>
+          <li><a href="https://penpot.app/integrations-api">Integration & API</a></li>
+          <li><a href="https://penpot.app/why-penpot">Why Penpot</a></li>
+          <li><a href="https://penpot.app/penpot-enterprise">Penpot Enterprise</a></li>
+          <li><a href="https://penpot.app/open-design-infrastructure">Design Infrastructure</a></li>
+        </ul>
+        <ul class="footer-block">
+          <li class="footer-block--title">Company</li>
+          <li><a href="https://penpot.app/about">About</a></li>
+          <li><a href="https://penpot.app/blog/">Blog</a></li>
+          <li><a href="https://penpot.app/wall-of-love">Wall of love</a></li>
+          <li><a href="https://penpot.app/penpotfest">Penpot Fest</a></li>
+          <li><a href="https://penpot.app/careers">Careers</a></li>
+          <li><a href="https://penpot.app/media-kit">Media Kit</a></li>
+        </ul>
+        <ul class="footer-block">
+          <li class="footer-block--title">Use Cases</li>
+          <li><a href="https://penpot.app/design/wireframing">Wireframing</a></li>
+          <li><a href="https://penpot.app/design/prototyping">Prototyping</a></li>
+          <li><a href="https://penpot.app/design/ux-design">UX design</a></li>
+          <li><a href="https://penpot.app/ai/ai-workflows">AI Workflows</a></li>
+          <li><a href="https://penpot.app/design/collaborative-UI-design-software">Collaborative UI Design</a></li>
+        </ul>
+        <ul class="footer-block">
+          <li class="footer-block--title">Key Features</li>
+          <li><a href="https://penpot.app/collaboration/design-tokens">Design Tokens</a></li>
+          <li><a href="https://penpot.app/design/design-systems">Design Systems</a></li>
+          <li><a href="https://penpot.app/design/layout">CSS Grid and Flex Layouts</a></li>
+        </ul>
+        <ul class="footer-block">
+          <li class="footer-block--title">Legal</li>
+          <li><a href="https://penpot.app/terms">Terms & conditions</a></li>
+          <li><a href="https://penpot.app/privacy-policy">Privacy policy</a></li>
+          <li><a href="https://penpot.app/cookie">Cookie policy</a></li>
+          <li><a href="https://penpot.app/dpa">Data processing agreement</a></li>
+          <li><a href="https://penpot.app/whistleblowing">Whistleblowing</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-text"><span>Kaleidos © 2026  |  Made with LOVE and Open Source</span></div>
+        <div class="github-widget">
+            <a class="github-link" href="https://github.com/penpot/penpot" rel="noopener" target="_blank" aria-label="Star penpot/penpot on GitHub">
+             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58.208 58.208" version="1.1">
+  <path d="M17.778 56.751c-6.62-2.802-12.402-8.488-15.267-15.014-3.564-8.114-3.324-17.287.655-25.081 2.998-5.872 8.225-10.832 14.17-13.45 11.384-5.01 24.396-2.374 33 6.684 3.807 4.009 6.163 8.505 7.441 14.207.575 2.563.575 8.986 0 11.549-1.655 7.379-5.508 13.368-11.45 17.795-3.755 2.797-8.631 4.764-9.428 3.802-.189-.228-.325-2.322-.385-5.938-.09-5.23-.133-5.664-.703-6.823-.334-.68-.731-1.313-.881-1.406-.15-.092.916-.435 2.369-.761 7.18-1.61 10.53-5.944 10.521-13.613 0-3.156-.512-4.929-2.015-7.022-.786-1.093-.883-1.379-.665-1.952.39-1.027.304-4.277-.154-5.821l-.41-1.38-1.326.157c-1.319.156-4.503 1.508-5.906 2.507-.719.511-.78.513-2.513.083-2.28-.567-8.793-.577-11.229-.017l-1.658.381-1.72-1.009c-1.757-1.031-4.536-2.035-5.634-2.035-.782 0-1.07.557-1.457 2.816-.24 1.406-.242 2.196-.01 3.465.301 1.622.295 1.658-.46 2.71-1.235 1.721-1.872 3.64-2.017 6.078-.496 8.331 3.47 13.51 11.39 14.867l1.784.306-.515.548c-.284.302-.73 1.182-.994 1.957-.445 1.309-.56 1.433-1.625 1.754-1.353.409-3.49.265-4.601-.31-.433-.223-1.235-.953-1.783-1.62-2.71-3.301-4.242-4.31-5.91-3.891-.998.25-.828.742.71 2.056 1.016.869 1.716 1.81 2.65 3.57 1.852 3.487 3.312 4.275 7.613 4.108l2.384-.092v3c0 1.988-.106 3.107-.312 3.313-.495.495-1.756.33-3.664-.477z" fill="#24292f"/>
+</svg>
+             &nbsp;
+              <span>Star</span>
+            </a>
+            <a class="social-count" href="https://github.com/penpot/penpot/stargazers" rel="noopener" target="_blank" aria-label="32532 stargazers on GitHub">
+              <span id="repo-stars"></span>
+            </a>
+          </div>
+        <ul class="footer-icon-list">
+          <li><a href="https://github.com/penpot" target="_blank" title="GitHub"><img src="/img/github.svg" alt="GitHub"/></a></li>
+          <li><a href="https://fosstodon.org/@penpot/" target="_blank" title="Mastodon"><img src="/img/mastodon.svg" alt="Mastodon"/></a></li>
+          <li><a href="https://bsky.app/profile/penpot.app" target="_blank" title="Bluesky"><img src="/img/bluesky.svg" alt="Bluesky"/></a></li>
+          <li><a href="https://www.youtube.com/@Penpot" target="_blank" title="YouTube"><img src="/img/youtube.svg" alt="YouTube"/></a></li>
+          <li><a href="https://peertube.kaleidos.net/" target="_blank" title="PeerTube"><img src="/img/peertube.svg" alt="PeerTube"/></a></li>
+          <li><a href="https://www.reddit.com/r/Penpot/" target="_blank" title="Reddit"><img src="/img/reddit.svg" alt="Reddit"/></a></li>
+          <li><a href="https://twitter.com/penpotapp" target="_blank" title="X"><img src="/img/x.svg" alt="X"/></a></li>
+          <li><a href="https://instagram.com/penpot.app" target="_blank" title="Instagram"><img src="/img/instagram.svg" alt="Instagram"/></a></li>
+          <li><a href="https://www.linkedin.com/company/penpot/" target="_blank" title="LinkedIn"><img src="/img/linkedin.svg" alt="LinkedIn"/></a></li>
+          <li class="footer-dpg"><a href="https://www.digitalpublicgoods.net/r/penpot" target="_blank" title="Digital Public Good"><img src="/img/digital-public-good.png" alt="Digital Public Good"/></a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- Current page: /mcp/ -->
+
+    <!-- Matomo -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">
+      var _paq = window._paq = window._paq || [];
+      /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+      _paq.push(['trackPageView']);
+      _paq.push(['enableLinkTracking']);
+      (function() {
+        var u="https://matomo.kaleidos.net/";
+        _paq.push(['setTrackerUrl', u+'matomo.php']);
+        _paq.push(['setSiteId', '21']);
+        var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+        g.type='text/javascript'; g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+      })();
+    </script>
+    <!-- End Matomo Code -->
+  </body>
+</html>

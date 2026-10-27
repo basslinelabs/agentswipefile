@@ -1,0 +1,94 @@
+Enterprise plan Try Penpot - It's free
+Help center Home
+User Guide
+Contribute
+Technical Guide
+Plugins
+MCP Server
+FAQs
+Search No results found.
+User guide
+User guide First Steps
+Designing
+Design Systems
+Prototyping & testing
+Dev tools
+Plugins & Integrations
+Export & Import
+Account & teams Your account
+Enterprise plan What is Penpot Enterprise?
+Subscribing to Enterprise
+Frequently asked questions
+Organizations
+Teams
+Projects and Files
+Comments
+Enterprise plan
+Penpot Enterprise gives organizations the tools to govern how design work happens across their teams: from creating a structured org and managing members, to applying fine-grained permissions and configuration through the Admin Console.
+What is Penpot Enterprise?
+Penpot Enterprise is the plan that unlocks organizational governance features. While Penpot remains free and unlimited as an open-source platform, Enterprise adds a layer of control on top: the ability to create Organizations, manage teams under it, and apply configuration settings that define what members can and cannot do.
+The organization owner is the user who creates the organization. They have exclusive access to the Admin Console and are responsible for configuring Modules.
+The key concepts you'll work with:
+Organization : the top-level structure that groups one or more Teams under a shared governance layer.
+Admin Console : the back-office interface where the org owner manages settings, teams and members.
+Modules : the paid, configurable capabilities applied to an organization. Each Module consists of individual Controls (specific settings or restrictions).
+Subscribing to Enterprise #
+To create an organization, you first need to upgrade to the Enterprise plan . Click "Create Organization" to begin. Once the subscription process is complete, you'll be redirected to the Admin Console to finish creating your organization.
+Frequently asked questions #
+Can I have multiple organizations? Yes. You can create more than one organization under a single Enterprise subscription and manage them from the Admin Console.
+What happens if I cancel my Enterprise subscription? Your organizations are deleted but not their teams. Governance settings no longer apply to any of them.
+Found an issue or want to improve this page? Edit this page on GitHub · Open an issue
+Full-Stack Design
+Product
+Design
+MCP Server
+Code
+Collaboration
+Features
+Design Tool
+Penpot vs Figma
+Penpot vs Adobe XD
+Penpot vs Canva
+Penpot vs Sketch
+Resources
+Penpot UI Design Course
+Plugins
+Libraries & templates
+Learning center
+Tutorials
+Community
+Release notes
+Help center
+For Businesses
+Security & Compliance
+Pricing
+Self-host
+Integration & API
+Why Penpot
+Penpot Enterprise
+Design Infrastructure
+Company
+About
+Blog
+Wall of love
+Penpot Fest
+Careers
+Media Kit
+Use Cases
+Wireframing
+Prototyping
+UX design
+AI Workflows
+Collaborative UI Design
+Key Features
+Design Tokens
+Design Systems
+CSS Grid and Flex Layouts
+Legal
+Terms & conditions
+Privacy policy
+Cookie policy
+Data processing agreement
+Whistleblowing
+Kaleidos © 2026 | Made with LOVE and Open Source
+Star

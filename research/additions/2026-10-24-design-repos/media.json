@@ -1,0 +1,190 @@
+{
+  "capturedAt": "2026-10-24",
+  "method": "Chrome headless screenshot, window 1200x850, then local WebP. Chrome was wrapped in timeout because it does not exit after writing the PNG.",
+  "kind": "source-page preview",
+  "img2threejsLimitation": "https://img2threejs.io/ did not produce a screenshot (WebGL ReadPixels stall). The saved preview is the public GitHub repository page.",
+  "screenshots": [
+    {
+      "slug": "ui-ux-pro-max",
+      "sourcePage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "image": "/images/ui-ux-pro-max.webp",
+      "width": 1200,
+      "height": 850,
+      "sha256": "8e488cdfc27541e5eef9229d2c05c18ce7af0dd7e789393f2ae1def2c93b98b0",
+      "kind": "source-page preview"
+    },
+    {
+      "slug": "mcp-for-blender",
+      "sourcePage": "https://github.com/ahujasid/mcp-for-blender",
+      "image": "/images/mcp-for-blender.webp",
+      "width": 1200,
+      "height": 850,
+      "sha256": "824aee47e4c9993b09abdda190df0c83a25e8fb839606e1fdd4e5cdaefee15b9",
+      "kind": "source-page preview"
+    },
+    {
+      "slug": "img2threejs",
+      "sourcePage": "https://github.com/img2threejs/img2threejs",
+      "image": "/images/img2threejs.webp",
+      "width": 1200,
+      "height": 850,
+      "sha256": "0c9585b1c4072a5caf475b16a876480de48491e7126456346153accb1a5d50f4",
+      "kind": "source-page preview"
+    },
+    {
+      "slug": "video-shotcraft",
+      "sourcePage": "https://vincentwei1021.github.io/video-shotcraft/",
+      "image": "/images/video-shotcraft.webp",
+      "width": 1200,
+      "height": 850,
+      "sha256": "995687cdb838c5adb6f2b286be724af42ca5b6b302f209bf9760aafea01c95ba",
+      "kind": "source-page preview"
+    },
+    {
+      "slug": "hyperframes",
+      "sourcePage": "https://github.com/heygen-com/hyperframes",
+      "image": "/images/hyperframes.webp",
+      "width": 1200,
+      "height": 850,
+      "sha256": "dad0ab6671f07b5bfcc12eddc0f55f28fcfc6bea08b8cca9ab7be4b4bdcce885",
+      "kind": "source-page preview"
+    },
+    {
+      "slug": "penpot",
+      "sourcePage": "https://penpot.app/",
+      "image": "/images/penpot.webp",
+      "width": 1200,
+      "height": 850,
+      "sha256": "7c44f8fc18796d80587cda1f4ee909ef688a7cc013dbf320c455a83edf0704e4",
+      "kind": "source-page preview"
+    },
+    {
+      "slug": "remotion",
+      "sourcePage": "https://www.remotion.dev/",
+      "image": "/images/remotion.webp",
+      "width": 1200,
+      "height": 850,
+      "sha256": "4b7dc8b3621ee5ae7bedf974d314060a64086b1ff8be2744710c8ae7b25ecf00",
+      "kind": "source-page preview"
+    },
+    {
+      "slug": "lemo-opuscar",
+      "sourcePage": "https://lemomo-ai.github.io/lemo-opuscar/",
+      "image": "/images/lemo-opuscar.webp",
+      "width": 1200,
+      "height": 850,
+      "sha256": "c4ddb54c0bd4635e4cb4740a05fe096f01ac7b4e3855dea00df5c019622ab350",
+      "kind": "source-page preview"
+    },
+    {
+      "slug": "diagram-design",
+      "sourcePage": "https://diagramdesign.dev/",
+      "image": "/images/diagram-design.webp",
+      "width": 1200,
+      "height": 850,
+      "sha256": "dc4b484e8cb1b7a41bb8d132680179c59a9be6c61d7d7271a49ae3509a3e30a2",
+      "kind": "source-page preview"
+    }
+  ],
+  "icons": [
+    {
+      "slug": "ui-ux-pro-max",
+      "icon": "/icons/ui-ux-pro-max-6ceef5100c.webp",
+      "sourceUrl": "https://www.uupm.cc/icon.svg",
+      "sourcePage": "https://www.uupm.cc/",
+      "checkedAt": "2026-10-24T20:29:36Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "6ceef5100c2256286d293689bb01dd5fde837e3bce6628bec4bd34bdfa1501c5",
+      "note": "Official SVG icon linked from uupm.cc, rasterized locally with external references unused. The catalog link is the GitHub repository."
+    },
+    {
+      "slug": "mcp-for-blender",
+      "icon": "/icons/mcp-for-blender-05f38401d6.webp",
+      "sourceUrl": "https://www.mcp-for-blender.com/favicons/apple-touch-icon.png",
+      "sourcePage": "https://www.mcp-for-blender.com/",
+      "checkedAt": "2026-10-24T20:29:36Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "05f38401d61a4a9bdc5e070877b68a3878042bc8711c2f1f7a58b4d72a9ac06a",
+      "note": "Official apple-touch icon from mcp-for-blender.com."
+    },
+    {
+      "slug": "img2threejs",
+      "icon": "/icons/img2threejs-3918b6a9e9.webp",
+      "sourceUrl": "https://raw.githubusercontent.com/img2threejs/img2threejs/main/assets/logo.svg",
+      "sourcePage": "https://github.com/img2threejs/img2threejs",
+      "checkedAt": "2026-10-24T20:29:36Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "3918b6a9e94e0568111157d95482333cf58987bd846ec933a1ff09689ca00764",
+      "note": "Official logo.svg from the repository README, rasterized locally. The img2threejs.io gallery is WebGL and was not used as the icon source."
+    },
+    {
+      "slug": "video-shotcraft",
+      "icon": "/icons/video-shotcraft-c2b78c3488.webp",
+      "sourceUrl": "https://vincentwei1021.github.io/video-shotcraft/logo-mark.svg",
+      "sourcePage": "https://vincentwei1021.github.io/video-shotcraft/",
+      "checkedAt": "2026-10-24T20:29:36Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "c2b78c34884b925b0a8603dc5bee73c15ed477684c50990e14c963c60c4f8c2e",
+      "note": "Official logo-mark.svg linked from the public gallery. The same mark is in the repository at assets/brand/logo-mark.svg."
+    },
+    {
+      "slug": "hyperframes",
+      "icon": "/icons/hyperframes-1504ed0613.webp",
+      "sourceUrl": "https://hyperframes.heygen.com/mintlify-assets/_mintlify/favicons/hyperframes/QHbSdD0ZQMZYQE9R/_generated/favicon/apple-touch-icon.png",
+      "sourcePage": "https://hyperframes.heygen.com/introduction",
+      "checkedAt": "2026-10-24T20:29:36Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "1504ed061370d6eb112c31d69d7a3580ff9994e564925160339a58d9cb624798",
+      "note": "Official apple-touch icon from the HyperFrames documentation site."
+    },
+    {
+      "slug": "penpot",
+      "icon": "/icons/penpot-6855fa4986.webp",
+      "sourceUrl": "https://help.penpot.app/img/favicon.png",
+      "sourcePage": "https://help.penpot.app/mcp/",
+      "checkedAt": "2026-10-24T20:29:36Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "6855fa4986a1d084ca78db18101c3db55c6a073d8c23c886d3a64d84ff24acb4",
+      "note": "Official favicon from the Penpot Help Center."
+    },
+    {
+      "slug": "remotion",
+      "icon": "/icons/remotion-e84b894529.webp",
+      "sourceUrl": "https://www.remotion.dev/img/favicon.png",
+      "sourcePage": "https://www.remotion.dev/",
+      "checkedAt": "2026-10-24T20:29:36Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "e84b89452945623eb5b2b131de2c531cc35fec6eedca3ab5d26297d998450b1d",
+      "note": "Official favicon from remotion.dev. The wide wordmark was not used."
+    },
+    {
+      "slug": "lemo-opuscar",
+      "icon": "/icons/lemo-opuscar-8b7429dab2.webp",
+      "sourceUrl": "https://avatars.githubusercontent.com/u/97503247?v=4",
+      "sourcePage": "https://github.com/lemomo-ai/lemo-opuscar",
+      "checkedAt": "2026-10-24T20:29:36Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "8b7429dab2e0d640c5c51fb9737995b1ee5b28050140b643099a2815365833f9",
+      "note": "GitHub owner avatar shown on the repository. The gallery page had no favicon link."
+    },
+    {
+      "slug": "diagram-design",
+      "icon": "/icons/diagram-design-2baf0dad8e.webp",
+      "sourceUrl": "https://avatars.githubusercontent.com/u/50469282?v=4",
+      "sourcePage": "https://github.com/cathrynlavery/diagram-design",
+      "checkedAt": "2026-10-24T20:29:36Z",
+      "width": 80,
+      "height": 80,
+      "sha256": "2baf0dad8e91b2781b62b1c2fa78b483eedecfb111947db884fca8f5a45feb2b",
+      "note": "GitHub account image shown on the repository. It is a personal photo, not a separate product mark. diagramdesign.dev had no icon link in the page reviewed."
+    }
+  ]
+}
