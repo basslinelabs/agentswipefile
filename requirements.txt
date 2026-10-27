@@ -1,0 +1,2 @@
+# Netlify installs Python packages only from a root requirements.txt.
+-r requirements-build.txt
