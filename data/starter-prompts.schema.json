@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agentswipefile.com/schemas/starter-prompts.schema.json",
+  "title": "Agent Swipe File starter prompts",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "resources"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "resources": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {"$ref": "#/$defs/entry"}
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["directAnswer", "intro", "prompts"],
+      "properties": {
+        "directAnswer": {"type": "string", "minLength": 40},
+        "intro": {"type": "string", "minLength": 40},
+        "prompts": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {"$ref": "#/$defs/prompt"}
+        }
+      }
+    },
+    "prompt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "prompt", "howToUse", "bestFor"],
+      "properties": {
+        "title": {"type": "string", "minLength": 8, "maxLength": 42},
+        "prompt": {"type": "string", "minLength": 80},
+        "howToUse": {"type": "string", "minLength": 40, "maxLength": 400},
+        "bestFor": {"type": "string", "minLength": 12, "maxLength": 240}
+      }
+    }
+  }
+}
