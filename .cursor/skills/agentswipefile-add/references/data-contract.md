@@ -44,7 +44,8 @@ Verified against the local project on 2026-10-23. Public catalog schema was `2.0
 - `pricing`: structured pricing evidence, below.
 - `limitations`: array of concrete access, verification and usage boundaries. Say documentation-only review when appropriate; if a connector was actually tested, state the precise tested scope separately.
 - `reviewedAt`: actual review date.
-- `screenshot`: `{url, kind, checkedAt}`; matches `image`, accurately labels source-page preview versus vendor social preview.
+- `screenshot`: `{url, kind, checkedAt}`; matches `image`, accurately labels source-page preview versus vendor social preview. A browser capture may also record `thumbnail`, `sourceUrl` (the official `url`, without referral parameters), `capturedAt`, `viewport`, and `method`. Those extras do not replace `url`, `kind`, or `checkedAt`.
+- `reviewBeforeInstalling`: internal boolean for records whose install needs a closer read. Keep it on the source record. Do not render it as a badge, filter, visible label, Markdown sentence, or JSON-LD text, and do not prefix `editorialNote`, `limitations`, or `agentPrompt` with "Review before installing." State the specific check in the sentence itself.
 
 ### Evidence states and scope
 

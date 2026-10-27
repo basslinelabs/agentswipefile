@@ -31,9 +31,17 @@ class DiscoveryTests(unittest.TestCase):
     self.assertEqual(new['slug'],old['slug'])
     self.assertIn('prompts',new['collections'])
     continue
-   compare=new
+   compare=copy.deepcopy(new)
+   shot=compare['workflow']['screenshot']
+   extra=set(shot)-{'url','kind','checkedAt'}
+   self.assertTrue(extra<= {'thumbnail','sourceUrl','capturedAt','viewport','method'})
+   if extra:
+    self.assertEqual(shot['sourceUrl'],new['url'])
+    self.assertEqual(shot['viewport'],'1280x800')
+    self.assertEqual(shot['kind'],'source-page preview')
+    self.assertTrue((ROOT/'static'/shot['thumbnail'].lstrip('/')).is_file())
+   compare['workflow']['screenshot']={k:shot[k] for k in ('url','kind','checkedAt')}
    if old['slug']=='refero':
-    compare=copy.deepcopy(new)
     compare['workflow']['capabilities'].pop('skills')
     compare['workflow']['integrations']=[i for i in compare['workflow']['integrations'] if i.get('kind')!='skills']
     compare['workflow']['limitations']=[x for x in compare['workflow']['limitations'] if 'Refero Skill' not in x]
@@ -94,9 +102,17 @@ class DiscoveryTests(unittest.TestCase):
 
  def test_repos_and_prompts_batch_is_visible(self):
   by={r['slug']:r for r in RES}
-  for slug in ('awesome-mcp-servers','impeccable','taste-skill'):
+  notes={
+   'awesome-mcp-servers':'This is a community list, not a security audit.',
+   'impeccable':'impeccable.style and github.com/pbakaus/impeccable are the same project',
+   'taste-skill':'The catalog link is the public repository',
+  }
+  for slug,note in notes.items():
    page=(ROOT/f'dist/resources/{slug}/index.html').read_text()
-   self.assertIn('Review before installing',page)
+   self.assertNotIn('Review before installing',page)
+   self.assertNotIn('review-tag',page)
+   self.assertIn(note,page)
+   self.assertTrue(by[slug]['reviewBeforeInstalling'])
    record=by[slug]
    for entry in record['workflow']['integrations']+record['workflow']['platforms']:
     self.assertIs(entry['connectionTested'],False)

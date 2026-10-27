@@ -60,8 +60,22 @@ class LandingTests(unittest.TestCase):
             self.assertIsNone(re.search(r'search volume|DataForSEO|\bCPC\b|searches/mo', text))
             self.assertNotIn('Bassline', text)
             linked = {a['href'].strip('/').split('/')[-1] for a in soup.select('a[href^="/resources/"]')}
-            flagged = any(BY[slug].get('reviewBeforeInstalling') for slug in linked if slug in BY)
-            self.assertEqual(flagged, 'Review before installing' in text)
+            self.assertNotIn('Review before installing', text)
+            self.assertIsNone(soup.select_one('.review-tag'))
+            self.assertTrue(soup.select_one('.quick-pick'))
+            self.assertTrue(soup.select_one('.page-toc'))
+            self.assertTrue(soup.select_one('.direct-answer.tldr'))
+            import landing_pages
+            landing_pages.RES = BY
+            for slug in linked:
+                record = BY.get(slug)
+                if not record or not record.get('reviewBeforeInstalling'):
+                    continue
+                self.assertIn(record['name'], text)
+                if soup.select_one(f'h3[id="{slug}"]'):
+                    note = landing_pages.clean(record['editorialNote'])
+                    self.assertGreater(len(note), 40)
+                    self.assertIn(note[:48], text)
             for amount in re.findall(r'\$\d[\d,]*(?:\.\d+)?', text):
                 self.assertIn(amount, catalog, (path, amount))
         penpot = (OUT / 'guides/design-inspiration-mcp/index.html').read_text()

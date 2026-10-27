@@ -1,3 +1,4 @@
+@import url("/assets/compact.css");
 @font-face{font-family:Manrope;src:url('/fonts/manrope-400-latin.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:Manrope;src:url('/fonts/manrope-600-latin.woff2') format('woff2');font-weight:600;font-display:swap}
 @font-face{font-family:Manrope;src:url('/fonts/manrope-700-latin.woff2') format('woff2');font-weight:700;font-display:swap}

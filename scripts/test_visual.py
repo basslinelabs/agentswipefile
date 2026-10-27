@@ -1,0 +1,62 @@
+"""Structure checks for the denser catalog and scannable notes."""
+from pathlib import Path
+import json
+import unittest
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parents[1]
+DIST = ROOT / 'dist'
+RES = json.loads((ROOT / 'data/resources.json').read_text())
+
+class VisualTests(unittest.TestCase):
+    def test_install_label_stays_in_the_catalog_and_off_the_page(self):
+        catalog = json.loads((DIST / 'catalog.json').read_text())
+        flagged = [r for r in catalog['resources'] if r.get('reviewBeforeInstalling') is not None]
+        self.assertEqual(flagged, [])
+        source_flags = [r for r in RES if r.get('reviewBeforeInstalling')]
+        self.assertGreater(len(source_flags), 0)
+        self.assertTrue(any(r['editorialNote'].startswith('Review before installing.') for r in source_flags))
+        for path in DIST.rglob('*.md'):
+            text = path.read_text(errors='ignore')
+            self.assertNotIn('Review before installing', text, path)
+            self.assertNotIn('review-tag', text, path)
+        for path in DIST.rglob('*.html'):
+            soup = BeautifulSoup(path.read_text(), 'html.parser')
+            self.assertIsNone(soup.select_one('.review-tag'), path)
+            for script in soup.select('script[type="application/ld+json"]'):
+                self.assertNotIn('Review before installing', script.string or '', path)
+            for tag in soup.select('style, script'):
+                tag.decompose()
+            self.assertNotIn('Review before installing', soup.get_text(' ', strip=True), path)
+
+    def test_catalog_search_leads_and_cards_carry_facts(self):
+        soup = BeautifulSoup((DIST / 'index.html').read_text(), 'html.parser')
+        main = soup.select_one('#collection')
+        toolbar = main.select_one('.studio-toolbar.finder')
+        mast = main.select_one('.archive-masthead')
+        order = list(main.descendants)
+        self.assertLess(order.index(toolbar), order.index(mast))
+        card = soup.select_one('.studio-card')
+        image = card.select_one('.card-preview img')
+        self.assertTrue(image['width'] and image['height'] and image['alt'].startswith('Preview of '))
+        self.assertEqual(image['loading'], 'eager')
+        self.assertTrue(card.select_one('.vendor-icon'))
+        self.assertTrue(card.select_one('.fact-chip'))
+        self.assertTrue(card.select_one('.card-kind'))
+        self.assertIsNone(card.select_one('.review-tag'))
+        later = soup.select('.studio-card .card-preview img')[3]
+        self.assertEqual(later['loading'], 'lazy')
+
+    def test_guides_open_with_picks_and_a_table(self):
+        for path in ['guides/ad-swipe-file/index.html', 'compare/remotion-vs-hyperframes/index.html', 'guides/choose-ad-inspiration/index.html']:
+            soup = BeautifulSoup((DIST / path).read_text(), 'html.parser')
+            self.assertTrue(soup.select_one('.tldr'), path)
+            self.assertTrue(soup.select_one('.quick-pick img[width][height]'), path)
+            self.assertTrue(soup.select_one('.page-toc a[href^="#"]'), path)
+        ads = BeautifulSoup((DIST / 'guides/ad-swipe-file/index.html').read_text(), 'html.parser')
+        self.assertTrue(ads.select_one('.compare-table .name-cell .vendor-icon'))
+        self.assertTrue(ads.select_one('.mark-yes'))
+        self.assertTrue(ads.select_one('.mark-no'))
+
+if __name__ == '__main__':
+    unittest.main()

@@ -1,0 +1,766 @@
+{
+  "capturedAt": "2026-10-27",
+  "viewport": "1280x800",
+  "method": "headless Chrome",
+  "captured": [
+    {
+      "slug": "foreplay",
+      "sourceUrl": "https://www.foreplay.co/",
+      "finalUrl": "https://www.foreplay.co/",
+      "status": 200,
+      "title": "Foreplay | The Complete Winning Ad Workflow - Save ads from Ad Libraries"
+    },
+    {
+      "slug": "bassline",
+      "sourceUrl": "https://usebassline.com/",
+      "finalUrl": "https://usebassline.com/",
+      "status": 200,
+      "title": "Turn saved ads into creative recipes | Bassline"
+    },
+    {
+      "slug": "posts-design",
+      "sourceUrl": "https://posts.design",
+      "finalUrl": "https://posts.design/",
+      "status": 200,
+      "title": "Social media post design inspiration \u2014 posts.design"
+    },
+    {
+      "slug": "monroe",
+      "sourceUrl": "https://monroe.app/",
+      "finalUrl": "https://monroe.app/",
+      "status": 200,
+      "title": "Monroe: The UGC Ad Library"
+    },
+    {
+      "slug": "really-good-emails",
+      "sourceUrl": "https://reallygoodemails.com/",
+      "finalUrl": "https://reallygoodemails.com/",
+      "status": 200,
+      "title": "Really Good Emails"
+    },
+    {
+      "slug": "mobbin",
+      "sourceUrl": "https://mobbin.com/",
+      "finalUrl": "https://mobbin.com/",
+      "status": 200,
+      "title": "Mobbin \u2014 UI & UX design inspiration for mobile & web apps"
+    },
+    {
+      "slug": "recart-campaign-library",
+      "sourceUrl": "https://recart.com/campaign-library",
+      "finalUrl": "https://recart.com/campaign-library",
+      "status": 200,
+      "title": "What are the top DTC brands\u00a0texting?"
+    },
+    {
+      "slug": "deck-gallery",
+      "sourceUrl": "https://deck.gallery/",
+      "finalUrl": "https://www.deck.gallery/",
+      "status": 200,
+      "title": "Deck.gallery - Beautifully designed decks, curated"
+    },
+    {
+      "slug": "refero",
+      "sourceUrl": "https://refero.design/",
+      "finalUrl": "https://refero.design/",
+      "status": 200,
+      "title": "Refero \u2014 UI/UX Design Inspiration for Your Next Project"
+    },
+    {
+      "slug": "getdesign-ai",
+      "sourceUrl": "https://getdesign.ai/",
+      "finalUrl": "https://getdesign.ai/",
+      "status": 200,
+      "title": "getdesign.ai \u2014 The Best Design Inspiration for AI"
+    },
+    {
+      "slug": "motion-creative-strategy-library",
+      "sourceUrl": "https://motionapp.com/library/",
+      "finalUrl": "https://runneth.com/library/",
+      "status": 200,
+      "title": "Motion Creative Strategy Library | Motion"
+    },
+    {
+      "slug": "email-love",
+      "sourceUrl": "https://emaillove.com/",
+      "finalUrl": "https://emaillove.com/",
+      "status": 200,
+      "title": "Email Love \u2014 Email Design Inspiration & Examples from 8,600+ Brands"
+    },
+    {
+      "slug": "adcreative-ai-ad-library",
+      "sourceUrl": "https://www.adcreative.ai/ad-library",
+      "finalUrl": "https://www.adcreative.ai/ad-library",
+      "status": 200,
+      "title": "Ad Library - World\u2019s Best Ad Inspiration Gallery"
+    },
+    {
+      "slug": "60fps-design",
+      "sourceUrl": "https://60fps.design",
+      "finalUrl": "https://60fps.design/",
+      "status": 200,
+      "title": "60fps - UI/UX animation inspiration for mobile & web apps"
+    },
+    {
+      "slug": "appshots",
+      "sourceUrl": "https://appshots.design/",
+      "finalUrl": "https://appshots.design/",
+      "status": 200,
+      "title": "Discover UX Research : Browse Must-Have Apps on Appshots"
+    },
+    {
+      "slug": "appkittie",
+      "sourceUrl": "https://appkittie.com/",
+      "finalUrl": "https://www.appkittie.com/",
+      "status": 200,
+      "title": "appkittie - Find what\u2019s winning in mobile apps"
+    },
+    {
+      "slug": "aspire-content-hub",
+      "sourceUrl": "https://www.aspire.io/platform/content-management",
+      "finalUrl": "https://www.aspire.io/platform/content-management",
+      "status": 200,
+      "title": "Turn Creator Content into High-Performing Ads with Aspire"
+    },
+    {
+      "slug": "attentive-texts-we-love",
+      "sourceUrl": "https://www.attentive.com/texts-we-love",
+      "finalUrl": "https://www.attentive.com/texts-we-love",
+      "status": 200,
+      "title": "SMS Marketing Examples We Love | Attentive"
+    },
+    {
+      "slug": "bigspy",
+      "sourceUrl": "https://bigspy.com/",
+      "finalUrl": "https://bigspy.com/",
+      "status": 200,
+      "title": "BigSpy - #1 Free AdSpy Tool"
+    },
+    {
+      "slug": "backgrounds-supply-freebies",
+      "sourceUrl": "https://backgrounds.supply/freebies",
+      "finalUrl": "https://backgrounds.supply/freebies",
+      "status": 200,
+      "title": "Free Aesthetic Backgrounds & Wallpapers | Backgrounds Supply"
+    },
+    {
+      "slug": "billo-creative-insider",
+      "sourceUrl": "https://billo.app/creative-insider/",
+      "finalUrl": "https://billo.app/creative-insider/",
+      "status": 200,
+      "title": "Creative Insider - benchmarks, playbooks, and top-performing creator ads"
+    },
+    {
+      "slug": "collect-ui",
+      "sourceUrl": "https://collectui.com",
+      "finalUrl": "https://collectui.com/",
+      "status": 200,
+      "title": "CollectUI - Daily Design Inspiration"
+    },
+    {
+      "slug": "cta-gallery",
+      "sourceUrl": "https://www.cta.gallery/",
+      "finalUrl": "https://www.cta.gallery/",
+      "status": 200,
+      "title": "CTA.gallery | The Best Call-to-Action Inspiration for Designers"
+    },
+    {
+      "slug": "email-inspire",
+      "sourceUrl": "https://www.emailinspire.com/",
+      "finalUrl": "https://www.emailinspire.com/",
+      "status": 200,
+      "title": "Email Inspire: Email Marketing Inspiration & Intelligence"
+    },
+    {
+      "slug": "getdesign-md",
+      "sourceUrl": "https://getdesign.md/",
+      "finalUrl": "https://getdesign.md/",
+      "status": 200,
+      "title": "getdesign.md \u2014 DESIGN.md collection for AI coding agents"
+    },
+    {
+      "slug": "insense",
+      "sourceUrl": "https://insense.pro/",
+      "finalUrl": "https://insense.pro/",
+      "status": 200,
+      "title": "#1 Influencer Marketing Platform for UGC & Creator Ads, Insense"
+    },
+    {
+      "slug": "inboox-ai",
+      "sourceUrl": "https://app.inboox.ai",
+      "finalUrl": "https://app.inboox.ai/login",
+      "status": 200,
+      "title": "Inboox.ai"
+    },
+    {
+      "slug": "inspora-design",
+      "sourceUrl": "https://inspora.design/",
+      "finalUrl": "https://www.inspora.design/",
+      "status": 200,
+      "title": "Inspora"
+    },
+    {
+      "slug": "jiro",
+      "sourceUrl": "https://jiro.build/",
+      "finalUrl": "https://jiro.build/",
+      "status": 200,
+      "title": "Jiro \u2014 The Design Prompt Library to Vibe Code Better Websites"
+    },
+    {
+      "slug": "land-book",
+      "sourceUrl": "https://land-book.com/",
+      "finalUrl": "https://land-book.com/",
+      "status": 200,
+      "title": "Landbook - website design inspiration gallery"
+    },
+    {
+      "slug": "kage",
+      "sourceUrl": "https://kage.design/",
+      "finalUrl": "https://kage.design/",
+      "status": 200,
+      "title": "Design inspiration, ready to build \u00b7 Kage"
+    },
+    {
+      "slug": "landingfolio",
+      "sourceUrl": "https://www.landingfolio.com/",
+      "finalUrl": "https://www.landingfolio.com/",
+      "status": 200,
+      "title": "The Best Landing Page Design Inspiration, Templates and More | Landingfolio"
+    },
+    {
+      "slug": "marketing-mcp",
+      "sourceUrl": "https://marketingmcp.io/",
+      "finalUrl": "https://marketingmcp.io/",
+      "status": 200,
+      "title": "Marketing MCP"
+    },
+    {
+      "slug": "mailcharts",
+      "sourceUrl": "https://www.mailcharts.com/",
+      "finalUrl": "https://www.mailcharts.com/",
+      "status": 200,
+      "title": "Email campaign planning for teams by MailCharts"
+    },
+    {
+      "slug": "loadmo-re",
+      "sourceUrl": "https://loadmo.re/",
+      "finalUrl": "https://loadmo.re/",
+      "status": 200,
+      "title": "loadmo.re \u2014 Mobile Web Design Archive by Kim Boutin"
+    },
+    {
+      "slug": "klaviyo-flow-library",
+      "sourceUrl": "https://www.klaviyo.com/features/flows",
+      "finalUrl": "https://www.klaviyo.com/features/flows",
+      "status": 200,
+      "title": "Klaviyo Flows: Email & Marketing Automation Workflows - Klaviyo"
+    },
+    {
+      "slug": "messageduck",
+      "sourceUrl": "https://www.messageduck.com/",
+      "finalUrl": "https://www.messageduck.com/",
+      "status": 200,
+      "title": "Supercharge Your SMS Text Campaign With Thousands Of SMS Messages From Top Brands"
+    },
+    {
+      "slug": "marketing-skills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills",
+      "finalUrl": "https://github.com/coreyhaines31/marketingskills",
+      "status": 200,
+      "title": "GitHub - coreyhaines31/marketingskills: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. \u00b7 GitHub"
+    },
+    {
+      "slug": "minea",
+      "sourceUrl": "https://www.minea.com/adspy",
+      "finalUrl": "https://www.minea.com/adspy",
+      "status": 200,
+      "title": "Ad Spy Tool: Search Facebook & TikTok Ads Free"
+    },
+    {
+      "slug": "navbar-gallery",
+      "sourceUrl": "https://www.navbar.gallery/",
+      "finalUrl": "https://www.navbar.gallery/",
+      "status": 200,
+      "title": "Navbar Gallery \u2013 Navigation Design Inspiration"
+    },
+    {
+      "slug": "one-page-love",
+      "sourceUrl": "https://onepagelove.com/",
+      "finalUrl": "https://onepagelove.com/",
+      "status": 200,
+      "title": "One Page Love \u2014 One Page Website Inspiration and Templates"
+    },
+    {
+      "slug": "og-folio",
+      "sourceUrl": "https://ogfolio.com",
+      "finalUrl": "https://www.ogfolio.com/",
+      "status": 200,
+      "title": "OGFolio | Curated Library of Open Graph Images"
+    },
+    {
+      "slug": "page-flows",
+      "sourceUrl": "https://pageflows.com/",
+      "finalUrl": "https://pageflows.com/",
+      "status": 200,
+      "title": "UI/UX Design Inspiration & User Flows from Top Apps \u2014 Page Flows"
+    },
+    {
+      "slug": "panoramata-sms",
+      "sourceUrl": "https://www.panoramata.co/track/sms",
+      "finalUrl": "https://www.panoramata.co/track/sms",
+      "status": 200,
+      "title": "Track and Monitor Your Competitors' SMS automatically, with benchmarks"
+    },
+    {
+      "slug": "panoramata",
+      "sourceUrl": "https://www.panoramata.co/platform",
+      "finalUrl": "https://www.panoramata.co/platform",
+      "status": 200,
+      "title": "Monitor your Competitors - Growth Marketing Intelligence Benchmark Platform"
+    },
+    {
+      "slug": "pitch-deck-hunt",
+      "sourceUrl": "https://www.pitchdeckhunt.com/",
+      "finalUrl": "https://www.pitchdeckhunt.com/",
+      "status": 200,
+      "title": "The Best Pitch Deck Examples | Pitch Deck Hunt"
+    },
+    {
+      "slug": "pipiads",
+      "sourceUrl": "https://www.pipiads.com/ad-library",
+      "finalUrl": "https://www.pipiads.com/ad-library",
+      "status": 200,
+      "title": "All-in-one Facebook & TikTok Ad Library - Pipiads"
+    },
+    {
+      "slug": "postscript-flow-templates",
+      "sourceUrl": "https://help.postscript.io/en/articles/13564037-automation-flow-templates",
+      "finalUrl": "https://help.postscript.io/en/articles/13564037-automation-flow-templates",
+      "status": 200,
+      "title": "Automation Flow Templates | Postscript Help Center"
+    },
+    {
+      "slug": "nicelydone",
+      "sourceUrl": "https://nicelydone.club/",
+      "finalUrl": "https://nicelydone.club/",
+      "status": 200,
+      "title": "Nicelydone \u2014 Web apps design inspiration (UX & UI)"
+    },
+    {
+      "slug": "saasframe",
+      "sourceUrl": "https://www.saasframe.io/",
+      "finalUrl": "https://www.saasframe.io/",
+      "status": 200,
+      "title": "SaaSFrame \u2014 UX & UI Design Examples Library for SaaS Websites and Interfaces"
+    },
+    {
+      "slug": "recent-design",
+      "sourceUrl": "https://recent.design/",
+      "finalUrl": "https://recent.design/",
+      "status": 200,
+      "title": "Recent \u2014 Design Inspiration"
+    },
+    {
+      "slug": "ui-sources",
+      "sourceUrl": "https://screensdesign.com/",
+      "finalUrl": "https://screensdesign.com/",
+      "status": 200,
+      "title": "ScreensDesign: App Design Library & AI Screen Generator"
+    },
+    {
+      "slug": "seesaw",
+      "sourceUrl": "https://seesaw.website",
+      "finalUrl": "https://www.seesaw.website/",
+      "status": 200,
+      "title": "SEESAW \u2726 Design Inspiration"
+    },
+    {
+      "slug": "swipe-worthy",
+      "sourceUrl": "https://swiped.co/",
+      "finalUrl": "https://swiped.co/",
+      "status": 200,
+      "title": "Swipe-Worthy \u00bb Swipe File Archive \u00bb Marketing & Copywriting Examples"
+    },
+    {
+      "slug": "supahero-io",
+      "sourceUrl": "https://supahero.io/",
+      "finalUrl": "https://supahero.io/",
+      "status": 200,
+      "title": "Supahero - Website hero section library"
+    },
+    {
+      "slug": "saasframe-email-flows",
+      "sourceUrl": "https://www.saasframe.io/email/flows",
+      "finalUrl": "https://www.saasframe.io/email/flows",
+      "status": 200,
+      "title": "SaaS Email Flows"
+    },
+    {
+      "slug": "swipekit",
+      "sourceUrl": "https://swipekit.app/",
+      "finalUrl": "https://swipekit.app/",
+      "status": 200,
+      "title": "Swipekit: Facebook Ad Library Downloader & Ad Research Tool"
+    },
+    {
+      "slug": "tiktok-creative-center-top-ads",
+      "sourceUrl": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+      "finalUrl": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pad/en",
+      "status": 200,
+      "title": "Top Ads: high-performing auction ads"
+    },
+    {
+      "slug": "tiny-texts",
+      "sourceUrl": "https://tinytexts.co/",
+      "finalUrl": "https://tinytexts.co/",
+      "status": 200,
+      "title": "Tiny Texts \u2013 The World\u2019s #1 SMS Search Engine & Promo Finder"
+    },
+    {
+      "slug": "tiktok-commercial-content-library",
+      "sourceUrl": "https://library.tiktok.com/ads",
+      "finalUrl": "https://library.tiktok.com/ads",
+      "status": 200,
+      "title": "Ad Library"
+    },
+    {
+      "slug": "curated",
+      "sourceUrl": "https://curated.design/",
+      "finalUrl": "https://curated.design/",
+      "status": 200,
+      "title": "Web design inspiration from real, live websites \u2014 Curated"
+    },
+    {
+      "slug": "godly",
+      "sourceUrl": "https://godly.design/",
+      "finalUrl": "https://godly.design/",
+      "status": 200,
+      "title": "Godly \u2014 Design Inspiration"
+    },
+    {
+      "slug": "tiktok-one-content-suite",
+      "sourceUrl": "https://ads.tiktok.com/business/en-US/blog/content-suite-creator-ugc-library",
+      "finalUrl": "https://ads.tiktok.com/business/en-US/blog/content-suite-creator-ugc-library",
+      "status": 200,
+      "title": "TikTok One Content Suite: Find & Amplify The Best UGC | TikTok For Business Blog"
+    },
+    {
+      "slug": "unsection",
+      "sourceUrl": "https://www.unsection.com/",
+      "finalUrl": "https://www.unsection.com/",
+      "status": 200,
+      "title": "Section-First Website Design Inspiration | Unsection"
+    },
+    {
+      "slug": "a1-gallery",
+      "sourceUrl": "https://www.a1.gallery/",
+      "finalUrl": "https://www.a1.gallery/",
+      "status": 200,
+      "title": "Website design inspiration gallery \u00b7 A1"
+    },
+    {
+      "slug": "prettysites",
+      "sourceUrl": "https://prettysites.io/",
+      "finalUrl": "https://prettysites.io/",
+      "status": 200,
+      "title": "Website prompts for AI coding tools | PrettySites"
+    },
+    {
+      "slug": "the-component-gallery",
+      "sourceUrl": "https://component.gallery/",
+      "finalUrl": "https://component.gallery/",
+      "status": 200,
+      "title": "The Component Gallery"
+    },
+    {
+      "slug": "oversight-supply-sections",
+      "sourceUrl": "https://supply.madebyoversight.com/sections",
+      "finalUrl": "https://supply.madebyoversight.com/sections",
+      "status": 200,
+      "title": "Website Sections \u2014 Oversight Supply"
+    },
+    {
+      "slug": "detail",
+      "sourceUrl": "https://detail.design/",
+      "finalUrl": "https://detail.design/",
+      "status": 200,
+      "title": "Detail \u00b7 Where craft lives"
+    },
+    {
+      "slug": "before-click",
+      "sourceUrl": "https://before.click/",
+      "finalUrl": "https://before.click/",
+      "status": 200,
+      "title": "App Store Screenshot Design Inspiration | before.click"
+    },
+    {
+      "slug": "design-systems-surf",
+      "sourceUrl": "https://designsystems.surf/",
+      "finalUrl": "https://designsystems.surf/",
+      "status": 200,
+      "title": "Design System Resources and Tools"
+    },
+    {
+      "slug": "calltoinspiration",
+      "sourceUrl": "https://calltoinspiration.com/",
+      "finalUrl": "https://calltoinspiration.com/",
+      "status": 200,
+      "title": "UI Design Inspiration & Web Design Patterns | CallToInspiration"
+    },
+    {
+      "slug": "details-so",
+      "sourceUrl": "https://www.details.so/inspo",
+      "finalUrl": "https://www.details.so/inspo",
+      "status": 200,
+      "title": "Best Web Design Inspiration | Details.so"
+    },
+    {
+      "slug": "appllama",
+      "sourceUrl": "https://appllama.io/",
+      "finalUrl": "https://appllama.io/",
+      "status": 200,
+      "title": "Appllama - Discover winning app designs, then build your own"
+    },
+    {
+      "slug": "savee",
+      "sourceUrl": "https://savee.com/",
+      "finalUrl": "https://savee.com/",
+      "status": 200,
+      "title": "Savee"
+    },
+    {
+      "slug": "what-ships",
+      "sourceUrl": "https://whatships.com/",
+      "finalUrl": "https://whatships.com/",
+      "status": 200,
+      "title": "Startup & Product Launch Videos from X \u2014 What Ships"
+    },
+    {
+      "slug": "launch-videos-gallery",
+      "sourceUrl": "https://launchvideos.gallery/",
+      "finalUrl": "https://launchvideos.gallery/",
+      "status": 200,
+      "title": "Launch Video Examples & Inspiration - Launch Videos Gallery"
+    },
+    {
+      "slug": "katagami",
+      "sourceUrl": "https://katagami.ai/",
+      "finalUrl": "https://katagami.ai/",
+      "status": 200,
+      "title": "Katagami: ingredients for creativity"
+    },
+    {
+      "slug": "ui-skills",
+      "sourceUrl": "https://www.ui-skills.com/",
+      "finalUrl": "https://www.ui-skills.com/",
+      "status": 200,
+      "title": "UI Skills for Design Engineers | UI Skills"
+    },
+    {
+      "slug": "inspo-mcp",
+      "sourceUrl": "https://inspomcp.dev/",
+      "finalUrl": "https://inspomcp.dev/",
+      "status": 200,
+      "title": "Inspo - Real websites worth studying."
+    },
+    {
+      "slug": "skills-sh",
+      "sourceUrl": "https://www.skills.sh/",
+      "finalUrl": "https://www.skills.sh/",
+      "status": 200,
+      "title": "The Agent Skills Directory"
+    },
+    {
+      "slug": "adpromptlab",
+      "sourceUrl": "https://www.adpromptlab.com/",
+      "finalUrl": "https://www.adpromptlab.com/",
+      "status": 200,
+      "title": "AdPromptLab - AI Ad Creative Gallery"
+    },
+    {
+      "slug": "brand-guidelines-brandguidelines-net",
+      "sourceUrl": "https://www.brandguidelines.net/",
+      "finalUrl": "https://www.brandguidelines.net/",
+      "status": 200,
+      "title": "The Brand Styleguide Document Showcase"
+    },
+    {
+      "slug": "rebrand-gallery",
+      "sourceUrl": "https://www.rebrand.gallery/",
+      "finalUrl": "https://www.rebrand.gallery/",
+      "status": 200,
+      "title": "Rebrand Gallery \u2014 Best Rebrands & Brand Identity Inspiration"
+    },
+    {
+      "slug": "brand-new-underconsideration",
+      "sourceUrl": "https://www.underconsideration.com/brandnew/",
+      "finalUrl": "https://www.underconsideration.com/brandnew/",
+      "status": 200,
+      "title": "Brand New"
+    },
+    {
+      "slug": "darkugc",
+      "sourceUrl": "https://darkugc.com/",
+      "finalUrl": "https://darkugc.com/",
+      "status": 200,
+      "title": "UGC Video Examples for App Marketing | DarkUGC"
+    },
+    {
+      "slug": "the-artoo-swipe-file",
+      "sourceUrl": "https://swipe.artoodesign.com/",
+      "finalUrl": "https://swipe.artoodesign.com/",
+      "status": 200,
+      "title": "The Artoo Swipe File"
+    },
+    {
+      "slug": "adsee-ai",
+      "sourceUrl": "https://www.adsee.ai/",
+      "finalUrl": "https://www.adsee.ai/",
+      "status": 200,
+      "title": "AdSee AI \u2014 YouTube Ad Intelligence Platform & Ad Examples"
+    },
+    {
+      "slug": "sprites-ads-library",
+      "sourceUrl": "https://www.sprites.ai/ads-library",
+      "finalUrl": "https://www.sprites.ai/ads-library",
+      "status": 200,
+      "title": "Ads Library: Search Real Ads From 200 Companies, Free | Sprites"
+    },
+    {
+      "slug": "gethookd",
+      "sourceUrl": "https://www.gethookd.ai/",
+      "finalUrl": "https://www.gethookd.ai/",
+      "status": 200,
+      "title": "GetHookd | Facebook Ads Library On Steroids"
+    },
+    {
+      "slug": "trendtrack",
+      "sourceUrl": "https://www.trendtrack.io/",
+      "finalUrl": "https://www.trendtrack.io/",
+      "status": 200,
+      "title": "TrendTrack - Find What's Winning in Ecom with the Most Accurate Data"
+    },
+    {
+      "slug": "hookest",
+      "sourceUrl": "https://hookest.com/",
+      "finalUrl": "https://hookest.com/",
+      "status": 200,
+      "title": "Viral Hooks for Instagram, TikTok & YouTube Shorts | Hookest"
+    },
+    {
+      "slug": "pricingsaas",
+      "sourceUrl": "https://pricingsaas.com/",
+      "finalUrl": "https://pricingsaas.com/",
+      "status": 200,
+      "title": "47 pricing changes \u00b7 Week 44, 2026 \u2014 PricingSaaS Pulse"
+    },
+    {
+      "slug": "best-pitch-deck",
+      "sourceUrl": "https://bestpitchdeck.com/",
+      "finalUrl": "https://bestpitchdeck.com/",
+      "status": 200,
+      "title": "Best Pitch Deck Examples \u2014 Best Pitch\u2122"
+    },
+    {
+      "slug": "pttrns",
+      "sourceUrl": "https://www.pttrns.com/",
+      "finalUrl": "https://www.pttrns.com/",
+      "status": 200,
+      "title": "Pttrns Homepage - Pttrns"
+    },
+    {
+      "slug": "saas-landing-page",
+      "sourceUrl": "https://saaslandingpage.com/",
+      "finalUrl": "https://saaslandingpage.com/",
+      "status": 200,
+      "title": "The Best Landing Page Examples For Design Inspiration - SaaS Landing Page"
+    },
+    {
+      "slug": "adapty-paywall-library",
+      "sourceUrl": "https://adapty.io/paywall-library/",
+      "finalUrl": "https://adapty.io/paywall-library/?rsid=6320941d-8043-46a3-8e79-5778372445f3",
+      "status": 200,
+      "title": "Mobile Paywall Library: Best Screens & Designs | Adapty"
+    },
+    {
+      "slug": "paywall-screens-superwall",
+      "sourceUrl": "https://www.paywallscreens.com/",
+      "finalUrl": "https://www.paywallscreens.com/",
+      "status": 200,
+      "title": "11409+ Paywall examples, designs & UX for mobile apps"
+    },
+    {
+      "slug": "sendfolio",
+      "sourceUrl": "https://sendfolio.com/",
+      "finalUrl": "https://sendfolio.com/",
+      "status": 200,
+      "title": "Sendfolio | Real world SMS marketing examples for ecommerce"
+    },
+    {
+      "slug": "paywallpro",
+      "sourceUrl": "https://www.paywallpro.app/",
+      "finalUrl": "https://www.paywallpro.app/",
+      "status": 200,
+      "title": "PaywallPro - The Ultimate Paywall Intelligence Platform"
+    }
+  ],
+  "skipped": [
+    {
+      "slug": "awwwards",
+      "url": "https://www.awwwards.com/",
+      "status": 403,
+      "title": "",
+      "reason": "http-error"
+    },
+    {
+      "slug": "cohley",
+      "url": "https://www.cohley.com/ugc",
+      "status": 403,
+      "title": "Just a moment...",
+      "reason": "http-error"
+    },
+    {
+      "slug": "lapa-ninja",
+      "url": "https://www.lapa.ninja/",
+      "status": 403,
+      "title": "Just a moment...",
+      "reason": "http-error"
+    },
+    {
+      "slug": "meta-ad-library",
+      "url": "https://www.facebook.com/ads/library/",
+      "status": 403,
+      "title": "Ad Library",
+      "reason": "http-error"
+    },
+    {
+      "slug": "milled",
+      "url": "https://milled.com/",
+      "status": 403,
+      "title": "We paused this request \u2014 Milled",
+      "reason": "http-error"
+    },
+    {
+      "slug": "landing-love",
+      "url": "https://www.landing.love/",
+      "status": 403,
+      "title": "Just a moment...",
+      "reason": "http-error"
+    },
+    {
+      "slug": "maxibestof",
+      "url": "https://maxibestof.one/",
+      "status": 403,
+      "title": "Just a moment...",
+      "reason": "http-error"
+    },
+    {
+      "slug": "devault-design-md",
+      "url": "https://devault.design/design-md",
+      "status": 403,
+      "title": "Attention Required! | Cloudflare",
+      "reason": "http-error"
+    }
+  ],
+  "errors": []
+}

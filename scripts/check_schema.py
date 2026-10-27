@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 import os
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
+from display import public_text
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=Path(os.environ.get('BUILD_DIR',str(ROOT/'dist')))
@@ -81,7 +82,7 @@ for file in OUT.rglob('*.html'):
             assert item.get('description')==('Featured resource' if resource['featured'] else None)
             assert item['image']['caption']==resource['name']+' logo'
             template=soup.select_one(f'template[data-inspector-template="{card["data-resource"]}"]')
-            assert template and str(template.select_one('.inspector-brief').string)==source[card['data-resource']]['agentPrompt']
+            assert template and str(template.select_one('.inspector-brief').string)==public_text(source[card['data-resource']]['agentPrompt'])
         counts['collections']+=1
         if '/libraries/' in canonical or '/collections/' in canonical:
             topic=lookup[page['about']['@id']]
@@ -91,7 +92,7 @@ for file in OUT.rglob('*.html'):
         slug=urlparse(canonical).path.strip('/').split('/')[-1]
         resource=source[slug]
         assert resource['description'] in soup.get_text(' ',strip=True)
-        assert resource['agentPrompt'] in soup.select_one('.prompt-copy').get_text()
+        assert public_text(resource['agentPrompt']) in soup.select_one('.prompt-copy').get_text()
         assert soup.select_one('link[rel=alternate][type="text/markdown"]')['href']==SITE+'/resources/'+slug+'.md'
         for plan in resource['workflow']['pricing']['plans']:
             assert plan['price'] in soup.get_text(' ',strip=True) and plan['billing'] in soup.get_text(' ',strip=True)
@@ -153,7 +154,7 @@ for file in OUT.rglob('*.html'):
 for r in catalog['resources']:
     assert all(r[k]==source[r['slug']][k] for k in r),r['slug']
     md=(OUT/'resources'/f'{r["slug"]}.md').read_text()
-    assert r['agentPrompt'] in md and r['workflow']['pricing']['summary'] in md
+    assert public_text(r['agentPrompt']) in md and r['workflow']['pricing']['summary'] in md
 assert len(source)==len(catalog['resources'])==catalog['resourceCount']
 sitemap=ET.parse(OUT/'sitemap.xml')
 locations={node.text for node in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
