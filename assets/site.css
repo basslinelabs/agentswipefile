@@ -164,3 +164,13 @@ body{background:var(--paper) url('/images/beige-fine-grain-v2.webp') repeat;back
 @media(max-width:700px){.studio-collection-heading h1{font-size:27px;max-width:none}.studio-collection-heading .category-description{font-size:12px;line-height:1.6;margin-top:4px}.studio-collection-heading{padding:8px 0}.studio-collection-heading>div{margin-top:6px}.studio-collection-heading .breadcrumbs{margin-bottom:10px}.studio-card .access-tag{font-size:11px}}
 .access-tag.review-tag,.tag.review-tag{background:#f6e7cf;color:#6a4b16}
 .studio-card .access-tag.review-tag,.studio-inspector .access-tag.review-tag{background:#f6e7cf;color:#6a4b16}
+
+.direct-answer{color:var(--ink);font-size:17px;line-height:1.7;max-width:68ch}
+.checked-line{font-size:13px;color:#49546b;margin-top:14px}
+.prose>section.compare-section,.prose>section:has(.compare-wrap){max-width:none}
+.compare-wrap{overflow-x:auto;margin:0 0 22px}
+.compare-table{border-collapse:collapse;width:100%;min-width:720px;background:#fffefa;font-size:13px;line-height:1.55}
+.compare-table th,.compare-table td{border:1px solid #e1ddd4;padding:8px 10px;text-align:left;vertical-align:top}
+.compare-table th{background:#eee8da;font-size:12px}
+.faq-item{margin:0 0 18px}
+.resource-brief{margin-top:8px}
