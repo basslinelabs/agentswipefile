@@ -46,6 +46,13 @@ for page in pages:
         if url.scheme in ['https','http'] and 'agentswipefile.' not in url.netloc:
             check(parse_qs(url.query).get('utm_source')==['agentswipefile'],f'outbound link missing source attribution {a["href"]}')
     for form in soup.find_all('form'):
+        if form.get('data-newsletter')=='beehiiv':
+            check(str(form.get('action','')).startswith('https://'),'newsletter form action must be an https URL')
+            check(str(form.get('method','')).lower()=='post','newsletter form must post')
+            check(bool(form.select_one('input[type="email"][name="email"][required]')),'newsletter form missing required email')
+            check(form.get('data-netlify') is None,'newsletter form must stay off the Netlify form handler')
+            check('beehiiv.com/embed.js' not in str(form),'newsletter form must not load a tracker script')
+            continue
         check(form.get('data-netlify')=='true','form not registered with Netlify')
         check(bool(form.select_one('input[name="form-name"]')),'form missing form-name')
         check(bool(form.select_one('input[type="email"][required]')),'form missing required reply email')
