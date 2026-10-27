@@ -1,6 +1,7 @@
 """Verify additive classification, useful facets and source-faithful agent matching."""
 from pathlib import Path
 import json
+import copy
 import importlib.util
 import unittest
 from bs4 import BeautifulSoup
@@ -30,8 +31,17 @@ class DiscoveryTests(unittest.TestCase):
     self.assertEqual(new['slug'],old['slug'])
     self.assertIn('prompts',new['collections'])
     continue
-   self.assertEqual(old,{k:v for k,v in new.items() if k not in ('collections','sectionTypes')})
-   self.assertFalse(new.get('reviewBeforeInstalling'))
+   compare=new
+   if old['slug']=='refero':
+    compare=copy.deepcopy(new)
+    compare['workflow']['capabilities'].pop('skills')
+    compare['workflow']['integrations']=[i for i in compare['workflow']['integrations'] if i.get('kind')!='skills']
+    compare['workflow']['limitations']=[x for x in compare['workflow']['limitations'] if 'Refero Skill' not in x]
+    compare['access']=[a for a in compare['access'] if a.get('label')!='Refero Skill']
+    self.assertEqual(new['workflow']['capabilities']['skills'],{'status':'documented','freeAccess':False,'checkedAt':'2026-10-27'})
+    self.assertEqual(new['workflow']['pricing']['checkedAt'],old['workflow']['pricing']['checkedAt'])
+   self.assertEqual(old,{k:v for k,v in compare.items() if k not in ('collections','sectionTypes')})
+   self.assertFalse(compare.get('reviewBeforeInstalling'))
   for slug in prior:
    self.assertIn(slug,by)
    self.assertIn('repos',by[slug]['collections'])

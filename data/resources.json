@@ -1252,6 +1252,11 @@
         "label": "Figma plugin",
         "url": "https://www.figma.com/community/plugin/1583968086662940972?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero",
         "status": "Vendor documented; connection not tested"
+      },
+      {
+        "label": "Refero Skill",
+        "url": "https://doc.refero.design/skill/overview?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero",
+        "status": "Vendor documented; connection not tested"
       }
     ],
     "agentPrompt": "I am making [asset and goal] for [brand, audience, and product]. Use Refero (https://refero.design/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=refero) as a reference source, within the access available to me. Focus on interface pattern research, web and mobile flows. Find three relevant references and return their original source URLs. For each, explain the opening message, structure, visual or narrative choices, and call to action. Say why it fits our task and identify anything you could not access. Then propose three original directions grounded in our brand voice and actual product facts. Use references to understand patterns; do not copy another brand's wording, claims, identity, or footage.",
@@ -1290,6 +1295,11 @@
           "status": "not_established",
           "freeAccess": null,
           "checkedAt": "2026-10-21"
+        },
+        "skills": {
+          "status": "documented",
+          "freeAccess": false,
+          "checkedAt": "2026-10-27"
         }
       },
       "integrations": [
@@ -1328,6 +1338,18 @@
           "checkedAt": "2026-10-21",
           "evidenceSummary": "Figma plugin is described on the linked vendor page.",
           "requirements": "The pricing comparison excludes the Figma plugin from the free preview and includes it with Pro and Team. Check the vendor for current account and plan requirements."
+        },
+        {
+          "kind": "skills",
+          "label": "Refero Skill",
+          "url": "https://doc.refero.design/skill/overview?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero",
+          "sourceUrl": "https://refero.design/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=refero",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "checkedAt": "2026-10-27",
+          "evidenceSummary": "On 2026-10-27 the public pricing JavaScript named Refero Skill as a design methodology that installs into an agent, and the Pro included list already names Refero Skill. The skill was not installed.",
+          "requirements": "Named on the Pro plan and in the public pricing interface. Not part of the free preview. This directory did not install it."
         }
       ],
       "platforms": [
@@ -1518,7 +1540,8 @@
       "limitations": [
         "Public vendor documentation reviewed; no authenticated integration test.",
         "A screenshot is a preview of the source page, not proof of access to its private library.",
-        "Refero free access is a limited preview. MCP and Figma access require an eligible paid plan. Customer-facing integrations require separate business terms."
+        "Refero free access is a limited preview. MCP and Figma access require an eligible paid plan. Customer-facing integrations require separate business terms.",
+        "On 2026-10-27 the pricing HTML shell had no plan text. The public JavaScript named Refero Skill, and the Pro included list already says Refero MCP and Refero Skill. The skill was not installed. Pricing amounts were not re-checked that day."
       ],
       "reviewedAt": "2026-10-21",
       "screenshot": {

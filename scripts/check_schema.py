@@ -49,7 +49,14 @@ for file in OUT.rglob('*.html'):
     for node in walk(graph):
         if set(node)=={'@id'} and node['@id'].startswith(SITE+'/' ):
             assert node['@id'] in lookup,f'Dangling reference {node} in {file}'
-        assert node.get('@type') not in ['Product','AggregateRating','Review','FAQPage'],file
+        if node.get('@type')=='FAQPage':
+            assert '/guides/' in canonical or '/compare/' in canonical, file
+            for question in node.get('mainEntity',[]):
+                assert question.get('@type')=='Question', file
+                assert question['name'] in soup.get_text(), file
+                assert question['acceptedAnswer']['text'] in soup.get_text(), file
+        else:
+            assert node.get('@type') not in ['Product','AggregateRating','Review'],file
     crumb=lookup.get(canonical+'#breadcrumbs')
     if crumb:
         items=crumb['itemListElement']
