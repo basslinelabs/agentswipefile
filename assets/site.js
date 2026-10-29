@@ -206,7 +206,7 @@
     if (!text) return;
     try {
       await navigator.clipboard.writeText(text);
-      track('agent_brief_copy',{resource_id:button.dataset.copyTarget === 'shortlist-brief' ? 'shortlist' : inspector?.contains(button) ? inspector.dataset.selected : location.pathname.split('/')[2] || 'example'});
+      if (button.dataset.copyKind !== 'snippet') track('agent_brief_copy',{resource_id:button.dataset.copyTarget === 'shortlist-brief' ? 'shortlist' : inspector?.contains(button) ? inspector.dataset.selected : location.pathname.split('/')[2] || 'example'});
       let label = button.querySelector('[data-copy-label]');
       if (!label) {
         label = document.createElement('span');
@@ -222,7 +222,7 @@
       label.textContent = 'Copied';
       copyTimers.set(button, setTimeout(() => { label.textContent = original; }, 3200));
       button.parentElement.querySelector('.copy-fallback')?.remove();
-      notify(button.dataset.copyTarget === 'shortlist-brief' ? 'Shortlist copied. Add your task, brand and goal.' : 'Agent brief copied. Add your brand and goal.');
+      notify(button.dataset.copyKind === 'snippet' ? 'Snippet copied.' : button.dataset.copyTarget === 'shortlist-brief' ? 'Shortlist copied. Add your task, brand and goal.' : 'Agent brief copied. Add your brand and goal.');
     }
     catch {
       clearTimeout(copyTimers.get(button));

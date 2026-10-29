@@ -38,6 +38,28 @@ npm run check
 npm run dev
 ```
 
+## Agent catalog and read-only MCP
+
+The build writes these from `data/resources.json`:
+
+- `/llms.txt` and `/llms-full.txt`
+- `/api/resources.json` and `/api/categories.json`
+- `/feed.xml`
+- `/agents/`, `/badges/`, `/packs/dtc-ugc-ad-stack/`
+- `netlify/functions/catalog.json`, which the MCP function imports
+
+`netlify.toml` sets the functions directory to `netlify/functions`. `/mcp` is a rewrite to that function, added in the generated `_redirects` file. The server is read-only Streamable HTTP, with no auth and no outbound requests. Tool `limit` values above 25 are capped at 25.
+
+Set `BEEHIIV_EMBED_URL` to the publication’s https subscribe-form action before building if the weekly email form should appear. Leave it unset to show the RSS link instead. A rebuild is required after changing it.
+
+Test the MCP server locally after a build:
+
+```sh
+node scripts/mcp-local.mjs
+```
+
+That listens at `http://127.0.0.1:4174/mcp`. `npm run dev` serves the static site only. Client configs for Claude Code, Cursor, and Claude Desktop are on `/agents/`. `server.json` is registry-style metadata and is not published to a registry.
+
 Python 3 is required for building. The checker uses BeautifulSoup; enrichment and social artwork use Pillow. The deployed site has no runtime package dependencies.
 
 For a clean local release outside a synced Documents folder:

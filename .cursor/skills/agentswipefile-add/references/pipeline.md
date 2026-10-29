@@ -92,6 +92,8 @@ If model assistance is authorized, give it only the extracted evidence and enume
 
 Write a concise factual description, specific `kind`, useful `bestFor` tasks, practical editorial note and limitations. Avoid vendor superlatives and claims of improved conversions or results without evidence. Build an actionable `agentPrompt` naming the source, task, original-reference URLs, accessible plan boundary, evidence analysis and original adaptation. Use placeholders only for the eventual visitor's brand/task, never for unfinished catalog facts.
 
+Also write exactly three compact starter prompts for the slug in `data/starter-prompts.json`. Follow the Starter prompts section of [data-contract.md](data-contract.md). The prompts are separate from `agentPrompt` and from `data/resources.json`. Ground them only in the reviewed record. Each one needs a short title and a one-line how-to-use note. A future add or update is incomplete until `python3 scripts/test_starter_prompts.py` passes.
+
 Capture the actual public library/product page using an available screenshot tool. Save its URL, capture date, viewport, method, source/render receipt, local path, dimensions, byte hash and preview kind. `reviewBeforeInstalling` stays an internal flag and must not be rendered. A browser capture is valid when Firecrawl fails. Use a vendor OG image only as an honestly labeled `vendor social preview`; current source-preview acceptance should normally wait for a real screenshot. No invented UI or authenticated screenshots without permission.
 
 Find official favicon/apple-touch icon/logo from the vendor page or documented brand source; resolve relative paths against final page URL. Prefer direct official media; record any cache fallback and limitation. Preserve alpha, visually inspect identity and reject generic/loading/challenge icons. Normalize to 80×80 WebP in `static/icons/<slug>-<hash-prefix>.webp`, screenshot WebP in `static/images/<slug>.webp` (the old fetcher bounded previews to 1200×850). Rasterize SVG safely to inert pixels with resource limits and external references disabled. Record source URL, source page, checkedAt, dimensions and SHA-256. Add new icon provenance to `data/resource-icons.json`; do not assume its existing 66 records cover all 109 resources, since expansion icons also have a separate historical manifest.
@@ -104,7 +106,8 @@ Current build input is **`data/resources.json`**. There is no verified general-p
 
 | File/script | Actual role and hazard |
 | --- | --- |
-| `data/resources.json` | Current assembled catalog; merge here by stable slug after review |
+| `data/resources.json` | Current assembled catalog; merge here by stable slug after review. Do not store starter prompts in this file |
+| `data/starter-prompts.json` | Three personalized starter prompts per slug. Required for every add or update. Schema: `data/starter-prompts.schema.json` |
 | `data/editorial.json` | Historical editorial source keyed by name; old base enricher reads this. Preserve and add corresponding notes when useful, but this alone does not add a listing |
 | `data/workflow-review.json` | Historical workflow overrides; old compiler relies on complete historical evidence too. Keep relevant corrections aligned; it is not a universal loader |
 | `data/collection-review.json` | Reviewed memberships/section coverage/decisions; update memberships and evidence rationale for changed slugs |
@@ -138,10 +141,11 @@ python3 scripts/optimize_assets.py
 npm run build
 npm run check
 python3 scripts/test_expansion.py
+python3 scripts/test_starter_prompts.py
 python3 -m http.server 4173 --directory dist
 ```
 
-Run the server as a separate managed process, then inspect the local site. `npm run check` currently includes site/link/privacy, semantic schema, public-skill matching, pricing, discovery, search, analytics and clipboard checks. Review the current package script rather than relying forever on this list.
+Run the server as a separate managed process, then inspect the local site. `npm run check` currently includes starter prompts, site/link/privacy, semantic schema, public-skill matching, pricing, discovery, landing pages, search, analytics and clipboard checks. Review the current package script rather than relying forever on this list. `test_starter_prompts.py` is also listed above so a catalog edit is not accepted when someone runs the checks individually and skips `npm run check`.
 
 **Known test maintenance:** `test_discovery.py` asserts exactly 109 and zips its baseline against the whole catalog; `test_expansion.py` asserts historical 43/109 counts; discovery tests and some browser helpers hardcode `dist`. Before expecting a larger catalog to pass, update the legitimate count and preservation assertions to validate baseline slugs unchanged plus the run's expected additions/intentional updates. Derive counts from the run/source, not an arbitrary new constant. Keep the original semantic regressions and evidence checks. Do not delete tests, rewrite old baseline artifacts to hide differences, or waive failures. Add meaningful coverage for new behavior/facts; ordinary editorial additions do not require redundant test suites.
 

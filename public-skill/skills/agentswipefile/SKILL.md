@@ -2,7 +2,7 @@
 name: agentswipefile
 description: Find creative swipe-file libraries and agent context tools for ads, UGC, emails, SMS, websites, apps, social content, decks, and design. Match resources to the task, budget, and available integrations using Agent Swipe File's public catalog.
 metadata:
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Agent Swipe File
@@ -49,7 +49,7 @@ Topics describe content, not integration availability. Intersect every stated re
 
 ## Assess fit and access
 
-Compare the user's job with the resource description, best-fit tasks, workflow notes, source evidence, screenshots, pricing details, integrations, and limitations. Read **https://agentswipefile.com/resources/{slug}.md** for the shortlisted resources and follow their official documentation when current price or compatibility matters. [references/catalog.md](references/catalog.md) explains the fields and uncertainty states.
+Compare the user's job with the resource description, best-fit tasks, workflow notes, source evidence, screenshots, pricing details, integrations, and limitations. Read **https://agentswipefile.com/resources/{slug}.md** for the shortlisted resources and follow their official documentation when current price or compatibility matters. [references/catalog.md](references/catalog.md) explains the fields and uncertainty states. `starterPrompts` on a catalog record are three short visitor prompts for applying that resource to the user's own brand. Use them as starting copy. They do not add features, prices, or tested connections. The same prompts are grouped at https://agentswipefile.com/prompts/.
 
 - Require explicit documentation for an MCP, API, named client, platform integration, or installable plugin. A content category or a screenshot mentioning a platform does not establish an integration.
 - Distinguish **documented**, **connection tested**, and **not established**. A missing field does not establish that the vendor lacks a capability.

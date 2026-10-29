@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.agentswipefile/catalog",
+  "title": "Agent Swipe File",
+  "description": "Read-only search of the Agent Swipe File creative-resource catalog.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agentswipefile.com/agents/",
+  "repository": {
+    "url": "https://github.com/basslinelabs/agentswipefile",
+    "source": "github",
+    "subfolder": "netlify/functions"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentswipefile.com/mcp"
+    }
+  ]
+}
