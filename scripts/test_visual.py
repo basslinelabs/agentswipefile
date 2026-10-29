@@ -41,9 +41,16 @@ class VisualTests(unittest.TestCase):
         self.assertTrue(image['width'] and image['height'] and image['alt'].startswith('Preview of '))
         self.assertEqual(image['loading'], 'eager')
         self.assertTrue(card.select_one('.vendor-icon'))
-        self.assertTrue(card.select_one('.fact-chip'))
         self.assertTrue(card.select_one('.card-kind'))
+        self.assertTrue(card.select_one('.save-button'))
+        self.assertEqual(card.select_one('a.card-open')['data-inspect'], card['data-resource'])
+        self.assertIsNone(card.select_one('.fact-chip'))
+        self.assertIsNone(card.select_one('.asset-tag'))
+        self.assertIsNone(card.select_one('.inspect-button'))
         self.assertIsNone(card.select_one('.review-tag'))
+        tile = card.get_text(' ', strip=True)
+        self.assertNotIn('Checked', tile)
+        self.assertNotIn('Quick look', tile)
         later = soup.select('.studio-card .card-preview img')[3]
         self.assertEqual(later['loading'], 'lazy')
 

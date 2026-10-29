@@ -175,3 +175,22 @@ body{background:var(--paper) url('/images/beige-fine-grain-v2.webp') repeat;back
 .compare-table th{background:#eee8da;font-size:12px}
 .faq-item{margin:0 0 18px}
 .resource-brief{margin-top:8px}
+
+/* Quiet tiles: thumbnail, icon, name, one line, save. */
+.studio-grid,.resource-grid.related-grid{align-items:stretch;gap:28px 22px}
+.resource-card{position:relative;display:flex;flex-direction:column;height:100%;padding:0;overflow:hidden;border-radius:18px}
+.card-open{display:flex;flex-direction:column;flex:1;min-width:0;height:100%;color:inherit;text-decoration:none}
+.card-open:hover{color:inherit}
+.resource-card .card-preview,.studio-card .card-preview{display:block;margin:0;border-radius:0;aspect-ratio:16/10;flex-shrink:0}
+.resource-card .card-body,.studio-card .card-body{display:flex;flex-direction:row;align-items:center;gap:12px;flex:1;padding:16px 54px 18px 16px;min-height:76px}
+.resource-card .card-identity{flex-shrink:0}
+.resource-card .card-labels{min-width:0;flex:1}
+.resource-card .card-title h2,.resource-card .card-title h3,.studio-card .card-title h2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal;font-size:16px;line-height:1.3;min-height:2.6em}
+.resource-card .card-kind,.resource-card .card-line,.studio-card .card-kind{display:block;margin:4px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.4em;line-height:1.4}
+.resource-card .save-button,.studio-card .save-button{position:absolute;right:10px;bottom:18px;z-index:2;width:36px;height:36px}
+@media(max-width:700px){
+.studio-grid{gap:22px 16px}
+.resource-card .card-body,.studio-card .card-body{padding:14px 50px 16px 14px}
+.studio-card .card-kind,.resource-card .card-line{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.studio-card .card-title h2{font-size:16px}
+}

@@ -235,11 +235,6 @@
     }
   }
   document.addEventListener('click', event => {
-    const trigger = event.target.closest('[data-inspect]');
-    if (trigger && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && (event.button == null || event.button === 0)) {
-      event.preventDefault(); inspect(trigger.dataset.inspect, trigger, event.detail === 0); return;
-    }
-    if (event.target.closest('.inspector-close')) { closeInspector(); return; }
     const save = event.target.closest('[data-save]');
     if (save) {
       const next = new Set(saved); const id = save.dataset.save; const existed = next.has(id);
@@ -248,6 +243,11 @@
       catch { notify('Saving is unavailable in this browser.'); return; }
       track(existed ? 'resource_unsave' : 'resource_save',{resource_id:id}); syncSaved(); applyFilters(); notify(existed ? 'Removed from saved resources.' : 'Saved in this browser.'); return;
     }
+    const trigger = event.target.closest('[data-inspect]');
+    if (trigger && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && (event.button == null || event.button === 0)) {
+      event.preventDefault(); inspect(trigger.dataset.inspect, trigger, event.detail === 0); return;
+    }
+    if (event.target.closest('.inspector-close')) { closeInspector(); return; }
     const copy = event.target.closest('[data-copy-target], [data-copy-inspector]');
     if (copy) copyBrief(copy.hasAttribute('data-copy-inspector') ? inspector.querySelector('.inspector-brief') : document.getElementById(copy.dataset.copyTarget), copy);
     const savedNav = event.target.closest('[data-saved-nav]');

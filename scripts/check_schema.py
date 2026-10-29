@@ -72,11 +72,12 @@ for file in OUT.rglob('*.html'):
         assert listing['numberOfItems']==len(cards)
         assert names==[item['name'] for item in listing['itemListElement']],file
         for card in cards:
-            categories=source[card['data-resource']]['categories']
-            tags=card.select('.card-asset-tags .asset-tag')
-            assert [tag['href'] for tag in tags]==['/libraries/'+category+'/' for category in categories],f'Asset tags disagree with reviewed categories: {file}'
+            assert not card.select('.asset-tag'),f'Category pills should stay off resource tiles: {file}'
+            assert not card.select('.fact-chip'),file
+            tile=card.get_text(' ',strip=True)
+            assert 'Checked' not in tile and 'Quick look' not in tile,file
         for i,(item,card) in enumerate(zip(listing['itemListElement'],cards),1):
-            assert item['position']==i and item['url']==SITE+card.select_one('.card-title')['href']
+            assert item['position']==i and item['url']==SITE+card.select_one('a.card-open')['href']
             resource=source[card['data-resource']]
             assert item['image']['url']==SITE+card.select_one('.vendor-icon')['src']==SITE+resource['icon']
             assert item.get('description')==('Featured resource' if resource['featured'] else None)
