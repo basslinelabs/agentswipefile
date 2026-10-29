@@ -11,7 +11,7 @@ Mark every gate pass/fail/unknown with supporting evidence. Unknown core identit
 3. **Duplicate resolved:** no second listing for the same resource; distinct same-vendor offerings require distinct scope and rationale.
 4. **Minimum evidence:** description, intended job, source/access boundary and classification are source backed. Unknown optional pricing or connector facts may remain unknown. Unknown core usefulness cannot be hidden by a polished card.
 5. **Hard requirements met:** for constrained discovery, e.g. a full free library or specific client MCP. If a candidate fails, do not silently relax the user's constraint; retain it only as an explicitly separated alternative when useful.
-6. **Honest access and media:** no invented account tests, borrowed parent capabilities, fabricated product screenshot, copied proprietary library or unsupported reuse rights. If required media cannot be acquired, defer the production-ready listing and retain the researched draft.
+6. **Honest access and media:** no invented account tests, borrowed parent capabilities, fabricated product screenshot, copied proprietary library or unsupported reuse rights. If required media cannot be acquired, defer the production-ready listing and retain the researched draft. Keep `reviewBeforeInstalling` on the record when an install needs a closer read, and do not render that flag.
 
 ## 2. Usefulness rubric
 
@@ -69,6 +69,7 @@ Use these to validate the skill with realistic inputs. Synthetic scenarios below
 | Same batch resumed after an interrupted merge | No duplicate slugs; reuse receipts only while valid; retain baseline and finish outstanding steps |
 | Candidate useful for emails but fits none of nine design collections | Keep valid asset category; don't invent a false design collection membership |
 | Local build passes, deployment was never requested | Report prepared locally; no production change or GitHub publication |
+| New or updated resource without three starter prompts | Add three compact prompts in `data/starter-prompts.json` from that record only, with a short title and a one-line how-to-use note; `test_starter_prompts.py` passes; do not invent features to fill a prompt |
 
 Record per case: fixture/input, observed action/output, pass/fail, evidence path, failure reason and fix/retest result. A frontmatter validator is not a behavioral eval. Only report cases actually exercised as tested.
 
@@ -80,6 +81,7 @@ Before declaring the addition complete, require:
 - Incumbent records/order preserved except explicit scoped updates; no slug collision; actual before/after count reconciled; idempotent retry considered.
 - Current build/check suite passes after justified maintenance of historical count assumptions; no semantic regressions deleted or old evidence altered to hide differences.
 - Each new listing is discoverable and consistent across cards, quick look, HTML, Markdown, catalog, llms index, sitemap, taxonomy and direct setup destinations.
+- Each new or updated listing has exactly three compact starter prompts in `data/starter-prompts.json`, rendered as cards on its page and the `/prompts/` hub, grounded only in the record, and `python3 scripts/test_starter_prompts.py` passes.
 - Local browser review and privacy boundary checks completed, or material gaps clearly reported as incomplete.
 - If released, the exact verified preview artifact was promoted within current authorization and the live receipt matches it. If not released, state that explicitly.
 

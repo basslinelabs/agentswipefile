@@ -88,7 +88,12 @@
       "screenshot": {
         "url": "/images/bassline.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/bassline.webp",
+        "sourceUrl": "https://usebassline.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -217,7 +222,12 @@
       "screenshot": {
         "url": "/images/posts-design.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/posts-design.webp",
+        "sourceUrl": "https://posts.design",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -394,7 +404,12 @@
       "screenshot": {
         "url": "/images/foreplay.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/foreplay.webp",
+        "sourceUrl": "https://www.foreplay.co/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -534,7 +549,12 @@
       "screenshot": {
         "url": "/images/monroe.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/monroe.webp",
+        "sourceUrl": "https://monroe.app/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -683,7 +703,12 @@
       "screenshot": {
         "url": "/images/really-good-emails.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/really-good-emails.webp",
+        "sourceUrl": "https://reallygoodemails.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -855,7 +880,12 @@
       "screenshot": {
         "url": "/images/mobbin.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/mobbin.webp",
+        "sourceUrl": "https://mobbin.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -982,7 +1012,12 @@
       "screenshot": {
         "url": "/images/getdesign-ai.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/getdesign-ai.webp",
+        "sourceUrl": "https://getdesign.ai/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -1098,7 +1133,12 @@
       "screenshot": {
         "url": "/images/recart-campaign-library.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/recart-campaign-library.webp",
+        "sourceUrl": "https://recart.com/campaign-library",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -1203,7 +1243,12 @@
       "screenshot": {
         "url": "/images/deck-gallery.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/deck-gallery.webp",
+        "sourceUrl": "https://deck.gallery/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -1547,7 +1592,12 @@
       "screenshot": {
         "url": "/images/refero.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/refero.webp",
+        "sourceUrl": "https://refero.design/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -1646,7 +1696,12 @@
       "screenshot": {
         "url": "/images/motion-creative-strategy-library.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/motion-creative-strategy-library.webp",
+        "sourceUrl": "https://motionapp.com/library/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -1861,7 +1916,12 @@
       "screenshot": {
         "url": "/images/email-love.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/email-love.webp",
+        "sourceUrl": "https://emaillove.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -2013,7 +2073,12 @@
       "screenshot": {
         "url": "/images/60fps-design.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/60fps-design.webp",
+        "sourceUrl": "https://60fps.design",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -2111,7 +2176,12 @@
       "screenshot": {
         "url": "/images/adcreative-ai-ad-library.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/adcreative-ai-ad-library.webp",
+        "sourceUrl": "https://www.adcreative.ai/ad-library",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -2225,7 +2295,12 @@
       "screenshot": {
         "url": "/images/appkittie.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/appkittie.webp",
+        "sourceUrl": "https://appkittie.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -2332,7 +2407,12 @@
       "screenshot": {
         "url": "/images/appshots.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/appshots.webp",
+        "sourceUrl": "https://appshots.design/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -2431,7 +2511,12 @@
       "screenshot": {
         "url": "/images/aspire-content-hub.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/aspire-content-hub.webp",
+        "sourceUrl": "https://www.aspire.io/platform/content-management",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -2539,7 +2624,12 @@
       "screenshot": {
         "url": "/images/attentive-texts-we-love.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/attentive-texts-we-love.webp",
+        "sourceUrl": "https://www.attentive.com/texts-we-love",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -2744,7 +2834,12 @@
       "screenshot": {
         "url": "/images/backgrounds-supply-freebies.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/backgrounds-supply-freebies.webp",
+        "sourceUrl": "https://backgrounds.supply/freebies",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -2849,7 +2944,12 @@
       "screenshot": {
         "url": "/images/bigspy.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/bigspy.webp",
+        "sourceUrl": "https://bigspy.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -2944,7 +3044,12 @@
       "screenshot": {
         "url": "/images/billo-creative-insider.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/billo-creative-insider.webp",
+        "sourceUrl": "https://billo.app/creative-insider/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -3136,7 +3241,12 @@
       "screenshot": {
         "url": "/images/collect-ui.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/collect-ui.webp",
+        "sourceUrl": "https://collectui.com",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -3240,7 +3350,12 @@
       "screenshot": {
         "url": "/images/cta-gallery.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/cta-gallery.webp",
+        "sourceUrl": "https://www.cta.gallery/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -3340,7 +3455,12 @@
       "screenshot": {
         "url": "/images/email-inspire.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/email-inspire.webp",
+        "sourceUrl": "https://www.emailinspire.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -3452,7 +3572,12 @@
       "screenshot": {
         "url": "/images/getdesign-md.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/getdesign-md.webp",
+        "sourceUrl": "https://getdesign.md/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -3551,7 +3676,12 @@
       "screenshot": {
         "url": "/images/inboox-ai.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/inboox-ai.webp",
+        "sourceUrl": "https://app.inboox.ai",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -3655,7 +3785,12 @@
       "screenshot": {
         "url": "/images/insense.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/insense.webp",
+        "sourceUrl": "https://insense.pro/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -3750,7 +3885,12 @@
       "screenshot": {
         "url": "/images/inspora-design.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/inspora-design.webp",
+        "sourceUrl": "https://inspora.design/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -3928,7 +4068,12 @@
       "screenshot": {
         "url": "/images/jiro.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/jiro.webp",
+        "sourceUrl": "https://jiro.build/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -4046,7 +4191,12 @@
       "screenshot": {
         "url": "/images/kage.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/kage.webp",
+        "sourceUrl": "https://kage.design/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -4147,7 +4297,12 @@
       "screenshot": {
         "url": "/images/klaviyo-flow-library.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/klaviyo-flow-library.webp",
+        "sourceUrl": "https://www.klaviyo.com/features/flows",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -4241,7 +4396,12 @@
       "screenshot": {
         "url": "/images/land-book.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/land-book.webp",
+        "sourceUrl": "https://land-book.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -4401,7 +4561,12 @@
       "screenshot": {
         "url": "/images/landingfolio.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/landingfolio.webp",
+        "sourceUrl": "https://www.landingfolio.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -4603,7 +4768,12 @@
       "screenshot": {
         "url": "/images/loadmo-re.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/loadmo-re.webp",
+        "sourceUrl": "https://loadmo.re/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -4701,7 +4871,12 @@
       "screenshot": {
         "url": "/images/mailcharts.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/mailcharts.webp",
+        "sourceUrl": "https://www.mailcharts.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -4814,7 +4989,12 @@
       "screenshot": {
         "url": "/images/marketing-mcp.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/marketing-mcp.webp",
+        "sourceUrl": "https://marketingmcp.io/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -4931,7 +5111,12 @@
       "screenshot": {
         "url": "/images/marketing-skills.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/marketing-skills.webp",
+        "sourceUrl": "https://github.com/coreyhaines31/marketingskills",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -5040,7 +5225,12 @@
       "screenshot": {
         "url": "/images/messageduck.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/messageduck.webp",
+        "sourceUrl": "https://www.messageduck.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -5351,7 +5541,12 @@
       "screenshot": {
         "url": "/images/minea.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/minea.webp",
+        "sourceUrl": "https://www.minea.com/adspy",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -5446,7 +5641,12 @@
       "screenshot": {
         "url": "/images/navbar-gallery.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/navbar-gallery.webp",
+        "sourceUrl": "https://www.navbar.gallery/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -5592,7 +5792,12 @@
       "screenshot": {
         "url": "/images/nicelydone.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/nicelydone.webp",
+        "sourceUrl": "https://nicelydone.club/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -5691,7 +5896,12 @@
       "screenshot": {
         "url": "/images/og-folio.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/og-folio.webp",
+        "sourceUrl": "https://ogfolio.com",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -5838,7 +6048,12 @@
       "screenshot": {
         "url": "/images/one-page-love.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/one-page-love.webp",
+        "sourceUrl": "https://onepagelove.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -5956,7 +6171,12 @@
       "screenshot": {
         "url": "/images/page-flows.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/page-flows.webp",
+        "sourceUrl": "https://pageflows.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -6111,7 +6331,12 @@
       "screenshot": {
         "url": "/images/panoramata.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/panoramata.webp",
+        "sourceUrl": "https://www.panoramata.co/platform",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -6238,7 +6463,12 @@
       "screenshot": {
         "url": "/images/panoramata-sms.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/panoramata-sms.webp",
+        "sourceUrl": "https://www.panoramata.co/track/sms",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -6333,7 +6563,12 @@
       "screenshot": {
         "url": "/images/pipiads.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/pipiads.webp",
+        "sourceUrl": "https://www.pipiads.com/ad-library",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -6427,7 +6662,12 @@
       "screenshot": {
         "url": "/images/pitch-deck-hunt.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/pitch-deck-hunt.webp",
+        "sourceUrl": "https://www.pitchdeckhunt.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -6521,7 +6761,12 @@
       "screenshot": {
         "url": "/images/postscript-flow-templates.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/postscript-flow-templates.webp",
+        "sourceUrl": "https://help.postscript.io/en/articles/13564037-automation-flow-templates",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -6616,7 +6861,12 @@
       "screenshot": {
         "url": "/images/recent-design.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/recent-design.webp",
+        "sourceUrl": "https://recent.design/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -6735,7 +6985,12 @@
       "screenshot": {
         "url": "/images/saasframe.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/saasframe.webp",
+        "sourceUrl": "https://www.saasframe.io/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -6850,7 +7105,12 @@
       "screenshot": {
         "url": "/images/saasframe-email-flows.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/saasframe-email-flows.webp",
+        "sourceUrl": "https://www.saasframe.io/email/flows",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -7018,7 +7278,12 @@
       "screenshot": {
         "url": "/images/ui-sources.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/ui-sources.webp",
+        "sourceUrl": "https://screensdesign.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -7117,7 +7382,12 @@
       "screenshot": {
         "url": "/images/seesaw.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/seesaw.webp",
+        "sourceUrl": "https://seesaw.website",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -7213,7 +7483,12 @@
       "screenshot": {
         "url": "/images/supahero-io.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/supahero-io.webp",
+        "sourceUrl": "https://supahero.io/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -7314,7 +7589,12 @@
       "screenshot": {
         "url": "/images/swipe-worthy.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/swipe-worthy.webp",
+        "sourceUrl": "https://swiped.co/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -7443,7 +7723,12 @@
       "screenshot": {
         "url": "/images/swipekit.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/swipekit.webp",
+        "sourceUrl": "https://swipekit.app/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -7555,7 +7840,12 @@
       "screenshot": {
         "url": "/images/tiktok-commercial-content-library.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/tiktok-commercial-content-library.webp",
+        "sourceUrl": "https://library.tiktok.com/ads",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -7650,7 +7940,12 @@
       "screenshot": {
         "url": "/images/tiktok-creative-center-top-ads.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/tiktok-creative-center-top-ads.webp",
+        "sourceUrl": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [
@@ -7747,7 +8042,12 @@
       "screenshot": {
         "url": "/images/tiktok-one-content-suite.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/tiktok-one-content-suite.webp",
+        "sourceUrl": "https://ads.tiktok.com/business/en-US/blog/content-suite-creator-ugc-library",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -7877,7 +8177,12 @@
       "screenshot": {
         "url": "/images/tiny-texts.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/tiny-texts.webp",
+        "sourceUrl": "https://tinytexts.co/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "subcategories": [],
@@ -8026,7 +8331,12 @@
       "screenshot": {
         "url": "/images/godly.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/godly.webp",
+        "sourceUrl": "https://godly.design/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -8277,7 +8587,12 @@
       "screenshot": {
         "url": "/images/curated.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/curated.webp",
+        "sourceUrl": "https://curated.design/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -8492,7 +8807,12 @@
       "screenshot": {
         "url": "/images/unsection.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/unsection.webp",
+        "sourceUrl": "https://www.unsection.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -8610,7 +8930,12 @@
       "screenshot": {
         "url": "/images/calltoinspiration.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/calltoinspiration.webp",
+        "sourceUrl": "https://calltoinspiration.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -8854,7 +9179,12 @@
       "screenshot": {
         "url": "/images/a1-gallery.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/a1-gallery.webp",
+        "sourceUrl": "https://www.a1.gallery/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -9044,7 +9374,12 @@
       "screenshot": {
         "url": "/images/prettysites.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/prettysites.webp",
+        "sourceUrl": "https://prettysites.io/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -9317,7 +9652,12 @@
       "screenshot": {
         "url": "/images/oversight-supply-sections.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/oversight-supply-sections.webp",
+        "sourceUrl": "https://supply.madebyoversight.com/sections",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -9424,7 +9764,12 @@
       "screenshot": {
         "url": "/images/detail.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/detail.webp",
+        "sourceUrl": "https://detail.design/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -9533,7 +9878,12 @@
       "screenshot": {
         "url": "/images/the-component-gallery.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/the-component-gallery.webp",
+        "sourceUrl": "https://component.gallery/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -9685,7 +10035,12 @@
       "screenshot": {
         "url": "/images/design-systems-surf.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/design-systems-surf.webp",
+        "sourceUrl": "https://designsystems.surf/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -9906,7 +10261,12 @@
       "screenshot": {
         "url": "/images/details-so.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/details-so.webp",
+        "sourceUrl": "https://www.details.so/inspo",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -10038,7 +10398,12 @@
       "screenshot": {
         "url": "/images/before-click.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/before-click.webp",
+        "sourceUrl": "https://before.click/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -10151,7 +10516,12 @@
       "screenshot": {
         "url": "/images/launch-videos-gallery.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/launch-videos-gallery.webp",
+        "sourceUrl": "https://launchvideos.gallery/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -10390,7 +10760,12 @@
       "screenshot": {
         "url": "/images/savee.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/savee.webp",
+        "sourceUrl": "https://savee.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -10515,7 +10890,12 @@
       "screenshot": {
         "url": "/images/what-ships.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/what-ships.webp",
+        "sourceUrl": "https://whatships.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -10767,7 +11147,12 @@
       "screenshot": {
         "url": "/images/appllama.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/appllama.webp",
+        "sourceUrl": "https://appllama.io/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -11415,7 +11800,12 @@
       "screenshot": {
         "url": "/images/katagami.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/katagami.webp",
+        "sourceUrl": "https://katagami.ai/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -11631,7 +12021,12 @@
       "screenshot": {
         "url": "/images/inspo-mcp.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/inspo-mcp.webp",
+        "sourceUrl": "https://inspomcp.dev/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -11787,7 +12182,12 @@
       "screenshot": {
         "url": "/images/ui-skills.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/ui-skills.webp",
+        "sourceUrl": "https://www.ui-skills.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -12008,7 +12408,12 @@
       "screenshot": {
         "url": "/images/skills-sh.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/skills-sh.webp",
+        "sourceUrl": "https://www.skills.sh/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -12395,7 +12800,12 @@
       "screenshot": {
         "url": "/images/adpromptlab.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/adpromptlab.webp",
+        "sourceUrl": "https://www.adpromptlab.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -12501,7 +12911,12 @@
       "screenshot": {
         "url": "/images/brand-guidelines-brandguidelines-net.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/brand-guidelines-brandguidelines-net.webp",
+        "sourceUrl": "https://www.brandguidelines.net/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -12610,7 +13025,12 @@
       "screenshot": {
         "url": "/images/brand-new-underconsideration.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/brand-new-underconsideration.webp",
+        "sourceUrl": "https://www.underconsideration.com/brandnew/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -12766,7 +13186,12 @@
       "screenshot": {
         "url": "/images/rebrand-gallery.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/rebrand-gallery.webp",
+        "sourceUrl": "https://www.rebrand.gallery/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -12969,7 +13394,12 @@
       "screenshot": {
         "url": "/images/adsee-ai.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/adsee-ai.webp",
+        "sourceUrl": "https://www.adsee.ai/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -13084,7 +13514,12 @@
       "screenshot": {
         "url": "/images/darkugc.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/darkugc.webp",
+        "sourceUrl": "https://darkugc.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -13199,7 +13634,12 @@
       "screenshot": {
         "url": "/images/the-artoo-swipe-file.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/the-artoo-swipe-file.webp",
+        "sourceUrl": "https://swipe.artoodesign.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -13302,7 +13742,12 @@
       "screenshot": {
         "url": "/images/sprites-ads-library.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/sprites-ads-library.webp",
+        "sourceUrl": "https://www.sprites.ai/ads-library",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -13546,7 +13991,12 @@
       "screenshot": {
         "url": "/images/hookest.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/hookest.webp",
+        "sourceUrl": "https://hookest.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -13752,7 +14202,12 @@
       "screenshot": {
         "url": "/images/trendtrack.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/trendtrack.webp",
+        "sourceUrl": "https://www.trendtrack.io/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -14016,7 +14471,12 @@
       "screenshot": {
         "url": "/images/gethookd.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/gethookd.webp",
+        "sourceUrl": "https://www.gethookd.ai/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -14132,7 +14592,12 @@
       "screenshot": {
         "url": "/images/best-pitch-deck.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/best-pitch-deck.webp",
+        "sourceUrl": "https://bestpitchdeck.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -14250,7 +14715,12 @@
       "screenshot": {
         "url": "/images/pttrns.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/pttrns.webp",
+        "sourceUrl": "https://www.pttrns.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -14356,7 +14826,12 @@
       "screenshot": {
         "url": "/images/pricingsaas.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/pricingsaas.webp",
+        "sourceUrl": "https://pricingsaas.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -14460,7 +14935,12 @@
       "screenshot": {
         "url": "/images/saas-landing-page.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/saas-landing-page.webp",
+        "sourceUrl": "https://saaslandingpage.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -14566,7 +15046,12 @@
       "screenshot": {
         "url": "/images/paywall-screens-superwall.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/paywall-screens-superwall.webp",
+        "sourceUrl": "https://www.paywallscreens.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -14671,7 +15156,12 @@
       "screenshot": {
         "url": "/images/adapty-paywall-library.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/adapty-paywall-library.webp",
+        "sourceUrl": "https://adapty.io/paywall-library/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -14835,7 +15325,12 @@
       "screenshot": {
         "url": "/images/paywallpro.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/paywallpro.webp",
+        "sourceUrl": "https://www.paywallpro.app/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [
@@ -14944,7 +15439,12 @@
       "screenshot": {
         "url": "/images/sendfolio.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21"
+        "checkedAt": "2026-10-21",
+        "thumbnail": "/images/thumbs/sendfolio.webp",
+        "sourceUrl": "https://sendfolio.com/",
+        "capturedAt": "2026-10-27",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
       }
     },
     "access": [

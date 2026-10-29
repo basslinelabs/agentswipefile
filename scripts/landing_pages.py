@@ -3,6 +3,7 @@ from pathlib import Path
 import html
 import re
 import json
+from display import public_text, mark
 
 ROOT = Path(__file__).resolve().parents[1]
 CHECKED = '2026-10-27'
@@ -41,6 +42,7 @@ def words(text):
     return re.findall(r"[A-Za-z0-9][A-Za-z0-9'’.-]*", text)
 
 def clean(text):
+    text = public_text(text)
     text = re.sub(r'GitHub stars\s+\d[\d,]*;?\s*', '', text)
     text = re.sub(r'\(\s*\d[\d,]*\s+stars[^)]*\)', '', text, flags=re.I)
     text = re.sub(r',?\s*has\s+\d[\d,]*\s+stars', '', text, flags=re.I)
@@ -135,7 +137,6 @@ def limits(slug):
 
 def resource_block(slug):
     r = resource(slug)
-    review = '<p><span class="access-tag review-tag">Review before installing</span></p>' if r.get('reviewBeforeInstalling') else ''
     caps = []
     for key, fact in r['workflow']['capabilities'].items():
         if fact.get('status') == 'not_established': continue
@@ -147,7 +148,8 @@ def resource_block(slug):
         if item.get('scope') == 'resource' and item.get('status') == 'documented':
             ints.append(f"<li>{E(item['label'])}: {E(clean(item.get('requirements') or ''))}</li>")
     price = r['workflow']['pricing']
-    body = f'''<h3 id="{E(slug)}">{E(r["name"])}</h3>{review}
+    icon = f'<img class="vendor-icon" src="{E(r["icon"])}" width="27" height="27" alt="">' if r.get('icon') else ''
+    body = f'''<h3 id="{E(slug)}">{icon}{E(r["name"])}</h3>
 <p>{E(clean(r["description"]))}</p>
 <p>{E(clean(r["editorialNote"]))}</p>
 <p>Pricing summary, as listed on {E(r["checkedAt"])}. Scope: {E(price.get("scope") or "not established")}. {E(clean(price["summary"]))}</p>
@@ -162,20 +164,22 @@ def resource_block(slug):
 
 def cell(slug, column):
     if column == 'name':
-        return f'<a href="/resources/{slug}/">{E(resource(slug)["name"])}</a>'
+        r = resource(slug)
+        icon = f'<img class="vendor-icon" src="{E(r["icon"])}" width="27" height="27" alt="">' if r.get('icon') else ''
+        return f'<span class="name-cell">{icon}<a href="/resources/{slug}/">{E(r["name"])}</a></span>'
     if column == 'kind': return E(resource(slug)['kind'])
     if column == 'job': return E('; '.join(resource(slug)['bestFor']))
-    if column == 'skill': return E(cap_phrase(slug, 'skills'))
-    if column == 'mcp': return E(cap_phrase(slug, 'mcp'))
-    if column == 'api': return E(cap_phrase(slug, 'api'))
+    if column == 'skill': return mark(E(cap_phrase(slug, 'skills')))
+    if column == 'mcp': return mark(E(cap_phrase(slug, 'mcp')))
+    if column == 'api': return mark(E(cap_phrase(slug, 'api')))
     if column == 'clients': return E(clients(slug))
     if column == 'price': return E(clean(resource(slug)['workflow']['pricing']['summary']) + f" As listed on {resource(slug)['checkedAt']}.")
     if column == 'checked': return E(resource(slug)['checkedAt'])
-    if column == 'save': return 'Described on the record' if saves_own(slug) else 'Not established'
-    if column == 'spec': return 'Not stated'
+    if column == 'save': return mark('Described on the record' if saves_own(slug) else 'Not established')
+    if column == 'spec': return mark('Not stated')
     if column == 'free':
         value = resource(slug)['workflow']['pricing'].get('freeAccess')
-        return {True: 'Free access documented', False: 'Free access not included', None: 'Not established'}[value]
+        return mark({True: 'Free access documented', False: 'Free access not included', None: 'Not established'}[value])
     raise SystemExit(column)
 
 HEADINGS = {
@@ -211,12 +215,32 @@ def article(B, h1, answer):
 def related_html(links):
     return '<section><h2>Related on this site</h2><ul>' + ''.join(f'<li><a href="{E(href)}">{E(label)}</a></li>' for href, label in links) + '</ul></section>'
 
+def with_toc(body):
+    titles = []
+    def repl(match):
+        titles.append(plain(match.group(1)))
+        return f'<h2 id="s{len(titles)}">{match.group(1)}</h2>'
+    body = re.sub(r'<h2>(.*?)</h2>', repl, body)
+    if len(titles) < 2:
+        return body
+    nav = '<nav class="page-toc" aria-label="On this page">' + ''.join(f'<a href="#s{i}">{E(title)}</a>' for i, title in enumerate(titles, 1)) + '</nav>'
+    return nav + body
+
+def quick_picks(B, path):
+    slugs = GROUPS.get(path, [])
+    if not slugs:
+        return ''
+    cards = []
+    for slug in slugs:
+        r = resource(slug)
+        icon = f'<img class="vendor-icon" src="{E(r["icon"])}" width="27" height="27" alt="">' if r.get('icon') else ''
+        cards.append(f'<a class="quick-pick" href="/resources/{slug}/">{B.image(r, "quick-pick-shot", thumb=True)}<span class="quick-pick-meta">{icon}<strong>{E(r["name"])}</strong><em>{E(clean(r["description"]))}</em></span></a>')
+    return '<section class="quick-picks"><h2>Quick picks</h2><div class="quick-pick-row">' + ''.join(cards) + '</div></section>'
+
 def page_shell(B, page, body, schemas, md):
     path = page['path']
     crumb = [('Home', '/'), ('Field notes', '/guides/'), (page['nav'], None)] if path.startswith('/guides/') else [('Home', '/'), ('Compare', '/compare/'), (page['nav'], None)]
-    answer_class = 'direct-answer tldr' if page.get('tldr') else 'direct-answer'
-    kicker = '<p class="tldr-kicker">TL;DR</p>' if page.get('tldr') else ''
-    hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width"><h1>{E(page["h1"])}</h1>{kicker}<p class="{answer_class}">{E(page["answer"])}</p><p class="checked-line">Last checked {CHECKED}.</p><p>{E(page["method"])}</p>{B.editorial_byline()}</section><div class="prose page-width">{body}{related_html(page["related"])}</div>'''
+    hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p><p class="checked-line">Last checked {CHECKED}.</p><p class="callout">{E(page["method"])}</p>{B.editorial_byline()}</section><div class="prose page-width">{with_toc(quick_picks(B, path) + body)}{related_html(page["related"])}</div>'''
     B.write(path + 'index.html', B.layout(page['h1'], page['meta'], hero, path, [B.crumb_schema(crumb), article(B, page['h1'], page['answer']), *schemas], document_title=page['title']))
     md_path = path.rstrip('/') + '.md'
     B.write(md_path, f'# {page["h1"]}\n\n{page["answer"]}\n\nLast checked {CHECKED}.\n\n{page["method"]}\n\n{md}\n')
@@ -240,7 +264,7 @@ def claude(B):
 <p>Anthropic Skills is the official examples repository in the catalog. Awesome Agent Skills and skills.sh are directories. Marketing Skills is a public GitHub collection whose summary says to read the current license.</p></section>'''
     setup = '''<section><h2>A simple DTC setup</h2>
 <p>For copy, start with Marketing Skills and keep the claims your own. For paid social, use an ad record that documents an MCP, such as Foreplay, GetHookd, or TrendTrack, and read the plan limits on that record. For app screenshots and paywalls, before.click documents a skill and a public gallery. Paid tiers for before.click are not established.</p>
-<p>Before you install, read the source, the license, and what the skill can run. Records that say so carry a review-before-installing tag. The free <a href="/skill/">Agent Swipe File skill</a> only shortlists this directory. It does not install these tools.</p></section>'''
+<p>Before you install, read the source, the license, and what the skill can run. Records that flag an install say to read the source first. The free <a href="/skill/">Agent Swipe File skill</a> only shortlists this directory. It does not install these tools.</p></section>'''
     blocks = []
     md = ['## Shortlist', '']
     for slug in slugs:
@@ -252,12 +276,12 @@ def claude(B):
     entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in slugs]
     faqs = [
         ('What are the best Claude skills for marketing?', 'This page does not rank skills. {{marketing-skills.link}} is a public collection for copy and content work. {{anthropic-skills.link}} is the official examples repository, and its summary says many skills are Apache 2.0 while document skills are source-available. Pair a skill with an ad record that documents an MCP, such as {{foreplay.link}}.'),
-        ('How do I add a marketing skill to Claude Code?', 'This directory did not run an installer, and the records do not share one command. {{anthropic-skills.link}} names Claude Code as a documented client. Read that README and the skill folder, and use the review tag where the record has one.'),
+        ('How do I add a marketing skill to Claude Code?', 'This directory did not run an installer, and the records do not share one command. {{anthropic-skills.link}} names Claude Code as a documented client. Read that README and the skill folder, and read the source where the record says an install needs a closer look.'),
         ('What is the difference between a Claude skill and an MCP server?', 'A skill is instructions the agent reads. An MCP server is a connector the vendor documents. {{marketing-skills.link}} documents a skill and does not document an MCP. {{foreplay.link}} documents an MCP and does not document a skill.'),
         ('Are there free Claude skills for marketing on GitHub?', '{{marketing-skills.link}} publishes instructions in a public GitHub repository, and the summary says to read the current license. {{awesome-agent-skills.link}} is a public MIT list. Free to read is not a license for every tool a list links to.'),
         ('Can Claude skills help with Meta ads or ad creative?', 'No record in this shortlist is only a Meta ads skill. {{gethookd.link}} documents ad references, and its pricing display says API and MCP depend on tier and billing cycle. {{meta-ad-library.link}} is the official library. An active ad is not proof that it performed.'),
         ('Do Claude skills work in Codex, Cursor, or other agents?', '{{anthropic-skills.link}} names Claude Code and Claude. {{skills-sh.link}} names Claude, Cursor, Codex, GitHub Copilot, Windsurf, Gemini, and Cline. A client list is what the record documents. This directory did not test those hosts.'),
-        ('Is it safe to install a Claude skill from GitHub?', 'Read the files and the license first. {{anthropic-skills.link}} and {{awesome-agent-skills.link}} are marked review before installing. This directory did not install them. Keep your own product claims and brand assets.'),
+        ('Is it safe to install a Claude skill from GitHub?', 'Read the files and the license first. {{anthropic-skills.link}} and {{awesome-agent-skills.link}} say to read the files before an install. This directory did not install them. Keep your own product claims and brand assets.'),
     ]
     faqs = [(q, fill(a)) for q, a in faqs]
     return body, [item_list('Claude skills for marketing shortlist', entries), faq_schema(faqs)], '\n'.join(md), faq_html(faqs)
@@ -378,7 +402,7 @@ def impeccable(B):
     body = intro + '<section class="compare-section"><h2>Side by side</h2>' + versus('impeccable', 'ui-ux-pro-max', rows) + '</section><section><h2>Other cataloged skills</h2>' + ''.join(blocks) + '</section>'
     faqs = [
         ('What is the difference between the Impeccable skill and UI UX Pro Max?', 'The {{impeccable.link}} skill gives shared design rules, a detector, and project setup, under Apache-2.0, with no subscription price on the record. {{ui-ux-pro-max.link}} is MIT and searches a style database. It can write MASTER.md. Its premium tier has no public price on the record.'),
-        ('Which design skill is best for Claude Code?', 'This page does not pick a best skill. Impeccable, UI UX Pro Max, and {{taste-skill.link}} all name Claude Code. Taste Skill names Claude Code and Codex only. Read the review tag and the license before installing.'),
+        ('Which design skill is best for Claude Code?', 'This page does not pick a best skill. Impeccable, UI UX Pro Max, and {{taste-skill.link}} all name Claude Code. Taste Skill names Claude Code and Codex only. Read the source and the license before installing.'),
         ('Is UI UX Pro Max free?', 'The repository is MIT, and the record says the Basic tier is the repository. A premium tier is described and no premium price was found. Treat the price as unknown.'),
         ('Does the Impeccable skill work with Cursor or Codex?', 'The Impeccable record names Cursor and Codex CLI among 17 clients. It also says install adds a hook on Cursor, Claude Code, Codex, GitHub Copilot, and Grok Build. The installer was not run.'),
         ('What are good alternatives to UI UX Pro Max?', 'Cataloged alternatives here are {{taste-skill.link}}, {{ui-skills.link}}, {{anthropic-skills.link}}, and {{curated.link}}. Taste Skill is MIT. UI Skills documents an MCP, and its paid price is not established. This is not a rank.'),
@@ -506,19 +530,20 @@ PAGES = [
     {'path': '/guides/mobbin-alternatives/', 'nav': 'Mobbin alternatives', 'title': 'Mobbin Alternatives: 7 UI Libraries, Free and With MCP', 'h1': 'Mobbin alternatives: 7 UI reference libraries compared', 'meta': 'Refero, ScreensDesign, Nicelydone, Page Flows, Appshots, Pttrns, and Appllama compared with Mobbin on price, free access, flows, and MCP.', 'answer': 'These Mobbin alternatives are other cataloged UI libraries, with Mobbin kept as the baseline row. Refero, ScreensDesign, Nicelydone, and Appllama document an MCP. Pttrns is free with an account. Page Flows and Appshots do not document a connector. Prices come from each record. We did not sign in or test a connection.', 'method': 'Facts come from each resource record. Mobbin is the baseline row, not a rank. We did not sign in or test a connector.', 'related': [('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison')], 'build': mobbin_alts, 'deck': 'Seven cataloged UI libraries compared with Mobbin as the baseline.'},
 ]
 
+GROUPS = {
+    '/guides/claude-skills-for-marketing/': ['marketing-skills', 'before-click', 'anthropic-skills', 'awesome-agent-skills', 'skills-sh', 'marketing-mcp', 'hookest', 'foreplay', 'gethookd', 'trendtrack', 'adpromptlab', 'meta-ad-library'],
+    '/guides/ad-swipe-file/': ['the-artoo-swipe-file', 'sprites-ads-library', 'swipe-worthy', 'motion-creative-strategy-library', 'meta-ad-library', 'tiktok-creative-center-top-ads', 'billo-creative-insider', 'foreplay', 'swipekit', 'gethookd', 'trendtrack'],
+    '/guides/design-inspiration-mcp/': ['mobbin', 'inspo-mcp', 'a1-gallery', 'curated', 'details-so', 'one-page-love', 'landingfolio', 'refero', 'savee', 'devault-design-md', 'penpot', 'mcp-for-blender', 'mcp-reference-servers'],
+    '/compare/remotion-vs-hyperframes/': ['remotion', 'hyperframes', 'video-shotcraft', 'lemo-opuscar', 'img2threejs'],
+    '/compare/impeccable-vs-ui-ux-pro-max/': ['impeccable', 'ui-ux-pro-max', 'taste-skill', 'ui-skills', 'anthropic-skills', 'curated'],
+    '/guides/design-md/': ['getdesign-md', 'getdesign-ai', 'devault-design-md', 'inspo-mcp', 'curated', 'katagami', 'ui-ux-pro-max'],
+    '/guides/frontend-design-skill/': ['anthropic-skills', 'impeccable', 'ui-ux-pro-max', 'taste-skill', 'ui-skills', 'curated', 'skills-sh', 'awesome-agent-skills'],
+    '/guides/mobbin-alternatives/': ['mobbin', 'refero', 'ui-sources', 'nicelydone', 'page-flows', 'appshots', 'pttrns', 'appllama', 'saasframe', '60fps-design', 'detail', 'adapty-paywall-library', 'paywall-screens-superwall', 'paywallpro', 'before-click'],
+}
+
 def mentions():
     found = {}
-    # Slug lists live in the builders. Record the known sets here so resource pages can link back.
-    groups = {
-        '/guides/claude-skills-for-marketing/': ['marketing-skills', 'before-click', 'anthropic-skills', 'awesome-agent-skills', 'skills-sh', 'marketing-mcp', 'hookest', 'foreplay', 'gethookd', 'trendtrack', 'adpromptlab', 'meta-ad-library'],
-        '/guides/ad-swipe-file/': ['the-artoo-swipe-file', 'sprites-ads-library', 'swipe-worthy', 'motion-creative-strategy-library', 'meta-ad-library', 'tiktok-creative-center-top-ads', 'billo-creative-insider', 'foreplay', 'swipekit', 'gethookd', 'trendtrack'],
-        '/guides/design-inspiration-mcp/': ['mobbin', 'inspo-mcp', 'a1-gallery', 'curated', 'details-so', 'one-page-love', 'landingfolio', 'refero', 'savee', 'devault-design-md', 'penpot', 'mcp-for-blender', 'mcp-reference-servers'],
-        '/compare/remotion-vs-hyperframes/': ['remotion', 'hyperframes', 'video-shotcraft', 'lemo-opuscar', 'img2threejs'],
-        '/compare/impeccable-vs-ui-ux-pro-max/': ['impeccable', 'ui-ux-pro-max', 'taste-skill', 'ui-skills', 'anthropic-skills', 'curated'],
-        '/guides/design-md/': ['getdesign-md', 'getdesign-ai', 'devault-design-md', 'inspo-mcp', 'curated', 'katagami', 'ui-ux-pro-max'],
-        '/guides/frontend-design-skill/': ['anthropic-skills', 'impeccable', 'ui-ux-pro-max', 'taste-skill', 'ui-skills', 'curated', 'skills-sh', 'awesome-agent-skills'],
-        '/guides/mobbin-alternatives/': ['mobbin', 'refero', 'ui-sources', 'nicelydone', 'page-flows', 'appshots', 'pttrns', 'appllama', 'saasframe', '60fps-design', 'detail', 'adapty-paywall-library', 'paywall-screens-superwall', 'paywallpro', 'before-click'],
-    }
+    groups = GROUPS
     for path, slugs in groups.items():
         label = next(p['nav'] for p in PAGES if p['path'] == path)
         for slug in slugs:
@@ -571,19 +596,14 @@ def publish(B):
     # Compare index is a WebPage. Its ItemList is not a collection of resource cards.
     items = ''.join(f'<a class="guide-card" href="{E(p["path"])}"><h2>{E(p["nav"])}</h2><p>{E(p["deck"])}</p><span class="text-link">Read the comparison</span></a>' for p in compare)
     listing = item_list('Comparisons', [(p['nav'], B.SITE + p['path']) for p in compare])
-    body = f'<div class="page-width">{B.breadcrumbs([("Home","/"),("Compare",None)])}</div><section class="text-hero page-width"><h1>Compare cataloged tools</h1><p>Side-by-side notes from resource records. They do not name a winner.</p></section><div class="prose page-width"><div class="guide-grid">{items}</div></div>'
+    body = f'<div class="page-width">{B.breadcrumbs([("Home","/"),("Compare",None)])}</div><section class="text-hero page-width"><h1>Compare cataloged tools</h1><p class="tldr">Side-by-side notes from resource records. They do not name a winner.</p></section><div class="prose page-width"><div class="guide-grid">{items}</div></div>'
     B.write('/compare/index.html', B.layout('Compare', 'Side-by-side notes on cataloged creative tools.', body, '/compare/', [B.crumb_schema([('Home', '/'), ('Compare', None)]), listing], document_title='Compare Creative Tools'))
     lines.insert(0, f'- [Compare]({B.SITE}/compare/): Side-by-side notes on cataloged creative tools.')
     LLMS = '\n## Guides and comparisons\n\n' + '\n'.join(lines) + '\n'
     return cards
 
 # Registered after PAGES so this guide stays an appended entry.
+# GROUPS feeds the shared quick picks and the resource-page backlinks.
 from agent_skills_directory import PAGE as AGENT_SKILLS_PAGE, SLUGS as AGENT_SKILLS_SLUGS
 PAGES.append(AGENT_SKILLS_PAGE)
-_base_mentions = mentions
-
-def mentions():
-    found = _base_mentions()
-    for slug in AGENT_SKILLS_SLUGS:
-        found.setdefault(slug, []).append((AGENT_SKILLS_PAGE['path'], AGENT_SKILLS_PAGE['nav']))
-    return found
+GROUPS[AGENT_SKILLS_PAGE['path']] = list(AGENT_SKILLS_SLUGS)

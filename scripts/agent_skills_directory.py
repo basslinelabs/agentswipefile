@@ -77,23 +77,6 @@ def icon_table(B):
     )
 
 
-def quick_picks(B):
-    L = _lp()
-    cards = []
-    for slug, job in PICKS:
-        record = L.resource(slug)
-        cards.append(
-            f'<a class="quick-pick" href="/resources/{slug}/">{B.image(record, "quick-pick-shot")}'
-            f'<span class="quick-pick-meta">{B.vendor_icon(record)}<strong>{L.E(record["name"])}</strong>'
-            f'<em>{L.E(job)}</em></span></a>'
-        )
-    return (
-        '<section class="quick-picks"><h2>Quick picks</h2>'
-        '<p>Each card opens a catalog record. The strip follows the same job order as the table.</p>'
-        f'<div class="quick-pick-row">{"".join(cards)}</div></section>'
-    )
-
-
 def build(B):
     L = _lp()
     claude_note = L.E(note_text('awesome-claude-code'))
@@ -115,8 +98,9 @@ def build(B):
 <p>{{{{marketing-skills.link}}}} is the marketing record. {{{{marketing-skills.description}}}}</p>
 <p>The design skill records are {{{{ui-skills.link}}}}, {{{{impeccable.link}}}}, {{{{taste-skill.link}}}}, and {{{{ui-ux-pro-max.link}}}}.</p>
 <p>Use those records when the job is copy, content, or interface direction. This page did not install a skill or connect a server.</p></section>'''
+    # The shared guide shell adds the short answer, quick picks, and contents row.
     # Doubled braces keep catalog placeholders intact until fill().
-    body = quick_picks(B) + L.fill(intro.replace('{{{{', '{{').replace('}}}}', '}}'))
+    body = L.fill(intro.replace('{{{{', '{{').replace('}}}}', '}}'))
     if WARNING.search(body):
         raise SystemExit('agent skills directory rendered the install warning')
     entries = [(L.resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in SLUGS]
@@ -159,5 +143,4 @@ PAGE = {
     ],
     'build': build,
     'deck': 'A reading order of cataloged skill directories, design packs, Claude Code lists, and MCP lists.',
-    'tldr': True,
 }

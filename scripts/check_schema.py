@@ -9,6 +9,8 @@ from datetime import datetime, timezone
 import os
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
+from display import public_text
+import starter_prompts
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=Path(os.environ.get('BUILD_DIR',str(ROOT/'dist')))
@@ -71,17 +73,18 @@ for file in OUT.rglob('*.html'):
         assert listing['numberOfItems']==len(cards)
         assert names==[item['name'] for item in listing['itemListElement']],file
         for card in cards:
-            categories=source[card['data-resource']]['categories']
-            tags=card.select('.card-asset-tags .asset-tag')
-            assert [tag['href'] for tag in tags]==['/libraries/'+category+'/' for category in categories],f'Asset tags disagree with reviewed categories: {file}'
+            assert not card.select('.asset-tag'),f'Category pills should stay off resource tiles: {file}'
+            assert not card.select('.fact-chip'),file
+            tile=card.get_text(' ',strip=True)
+            assert 'Checked' not in tile and 'Quick look' not in tile,file
         for i,(item,card) in enumerate(zip(listing['itemListElement'],cards),1):
-            assert item['position']==i and item['url']==SITE+card.select_one('.card-title')['href']
+            assert item['position']==i and item['url']==SITE+card.select_one('a.card-open')['href']
             resource=source[card['data-resource']]
             assert item['image']['url']==SITE+card.select_one('.vendor-icon')['src']==SITE+resource['icon']
             assert item.get('description')==('Featured resource' if resource['featured'] else None)
             assert item['image']['caption']==resource['name']+' logo'
             template=soup.select_one(f'template[data-inspector-template="{card["data-resource"]}"]')
-            assert template and str(template.select_one('.inspector-brief').string)==source[card['data-resource']]['agentPrompt']
+            assert template and str(template.select_one('.inspector-brief').string)==public_text(source[card['data-resource']]['agentPrompt'])
         counts['collections']+=1
         if '/libraries/' in canonical or '/collections/' in canonical:
             topic=lookup[page['about']['@id']]
@@ -91,7 +94,7 @@ for file in OUT.rglob('*.html'):
         slug=urlparse(canonical).path.strip('/').split('/')[-1]
         resource=source[slug]
         assert resource['description'] in soup.get_text(' ',strip=True)
-        assert resource['agentPrompt'] in soup.select_one('.prompt-copy').get_text()
+        assert public_text(resource['agentPrompt']) in soup.select_one('.prompt-copy').get_text()
         assert soup.select_one('link[rel=alternate][type="text/markdown"]')['href']==SITE+'/resources/'+slug+'.md'
         for plan in resource['workflow']['pricing']['plans']:
             assert plan['price'] in soup.get_text(' ',strip=True) and plan['billing'] in soup.get_text(' ',strip=True)
@@ -108,6 +111,23 @@ for file in OUT.rglob('*.html'):
         assert soup.select_one('meta[property="og:image"]')['content']==article['image']
         assert article['citation'] and article['articleSection']
         assert 'isAccessibleForFree' not in page['about'],f'Vendor access should stay in qualified pricing context, not trigger content-paywall markup: {file}'
+        howto=next(node for node in graph if node.get('@type')=='HowTo')
+        assert page['hasPart']['@id']==howto['@id']==canonical+'#howto'
+        assert page['mainEntity']['@id']==canonical+'#article'
+        assert howto['name']==f'How to use {resource["name"]} for your brand'
+        assert howto['description']==starter_prompts.public_entry(slug)['directAnswer']
+        assert len(howto['step'])==3
+        section=soup.select_one('#make-it-yours')
+        assert section and section.select_one('.starter-answer').get_text(strip=True)==howto['description']
+        assert not section.select('.prompt-copy')
+        buttons=section.select('button[data-copy-target]')
+        assert len(buttons)==3
+        visible=section.get_text()
+        for step,button in zip(howto['step'],buttons):
+            assert step['name'] in visible and step['text'] in visible
+            target=section.select_one('#'+button['data-copy-target'])
+            assert target and target['class']==['starter-prompt-copy'] and step['text'] in target.get_text()
+        assert not any(node.get('@type')=='FAQPage' for node in graph)
         counts['resources']+=1
     if canonical==SITE+'/guides/':
         assert page['@type']=='CollectionPage'
@@ -119,6 +139,16 @@ for file in OUT.rglob('*.html'):
         assert [item['url'] for item in entries]==[SITE+card['href'] for card in cards]
         assert [item['name'] for item in entries]==[card.h2.get_text(strip=True) for card in cards]
         counts['collections']+=1
+    if canonical==SITE+'/prompts/':
+        assert soup.h1.get_text(strip=True)=='AI marketing prompts'
+        assert soup.select_one('#ai-marketing-prompts')
+        listing=next(node for node in graph if node.get('@type')=='ItemList')
+        assert listing['numberOfItems']==len(listing['itemListElement'])==10
+        assert page.get('mainEntity',{}).get('@id')!=canonical+'#article'
+        for item in listing['itemListElement']:
+            anchor=item['url'].split('#',1)[1]
+            assert soup.select_one('#'+anchor)
+        assert len(soup.select('#make-it-yours, .prompt-hub-resource button[data-copy-target]'))==len(source)*3
     if canonical==SITE+'/about/':
         assert page['@type']=='AboutPage'
         assert page['about']==page['mainEntity']=={'@id':SITE+'/#publisher'}
@@ -151,9 +181,15 @@ for file in OUT.rglob('*.html'):
 
 # Public machine-readable facts must remain lossless after the visual redesign.
 for r in catalog['resources']:
-    assert all(r[k]==source[r['slug']][k] for k in r),r['slug']
+    assert r['starterPrompts']==starter_prompts.public_entry(r['slug'])
+    facts={k:v for k,v in r.items() if k!='starterPrompts'}
+    assert all(facts[k]==source[r['slug']][k] for k in facts),r['slug']
+    assert 'starterPrompts' not in source[r['slug']]
     md=(OUT/'resources'/f'{r["slug"]}.md').read_text()
-    assert r['agentPrompt'] in md and r['workflow']['pricing']['summary'] in md
+    assert public_text(r['agentPrompt']) in md and r['workflow']['pricing']['summary'] in md
+    assert r['starterPrompts']['directAnswer'] in md
+    for prompt in r['starterPrompts']['prompts']:
+        assert prompt['prompt'] in md and prompt['title'] in md
 assert len(source)==len(catalog['resources'])==catalog['resourceCount']
 sitemap=ET.parse(OUT/'sitemap.xml')
 locations={node.text for node in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
@@ -162,7 +198,15 @@ assert f'Sitemap: {SITE}/sitemap.xml' in (OUT/'robots.txt').read_text()
 import gzip
 assert gzip.decompress((OUT/'sitemap.xml.gz').read_bytes())==(OUT/'sitemap.xml').read_bytes()
 assert 'Disallow: /assets' not in (OUT/'robots.txt').read_text()
-assert SITE+'/catalog.json' in (OUT/'llms.txt').read_text()
+llms=(OUT/'llms.txt').read_text()
+assert SITE+'/catalog.json' in llms and SITE+'/prompts/' in llms
+assert SITE+'/prompts/' in locations
+home=BeautifulSoup((OUT/'index.html').read_text(),'html.parser')
+about=BeautifulSoup((OUT/'about/index.html').read_text(),'html.parser')
+assert about.select_one('nav.top-nav a[href="/prompts/"]')
+assert about.select_one('footer.site-footer a[href="/prompts/"]')
+assert home.select_one('nav[aria-label=More] a[href="/prompts/"]')
+assert home.select_one('footer.studio-footer a[href="/prompts/"]')
 publication=json.loads((ROOT/'data/publication.json').read_text())
 assert {node.text for node in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod')}=={publication['contentModifiedAt']}
 

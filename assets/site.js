@@ -206,7 +206,7 @@
     if (!text) return;
     try {
       await navigator.clipboard.writeText(text);
-      track('agent_brief_copy',{resource_id:button.dataset.copyTarget === 'shortlist-brief' ? 'shortlist' : inspector?.contains(button) ? inspector.dataset.selected : location.pathname.split('/')[2] || 'example'});
+      if (button.dataset.copyKind !== 'snippet') track('agent_brief_copy',{resource_id:button.dataset.copyTarget === 'shortlist-brief' ? 'shortlist' : inspector?.contains(button) ? inspector.dataset.selected : location.pathname.split('/')[2] || 'example'});
       let label = button.querySelector('[data-copy-label]');
       if (!label) {
         label = document.createElement('span');
@@ -222,7 +222,7 @@
       label.textContent = 'Copied';
       copyTimers.set(button, setTimeout(() => { label.textContent = original; }, 3200));
       button.parentElement.querySelector('.copy-fallback')?.remove();
-      notify(button.dataset.copyTarget === 'shortlist-brief' ? 'Shortlist copied. Add your task, brand and goal.' : 'Agent brief copied. Add your brand and goal.');
+      notify(button.dataset.copyKind === 'snippet' ? 'Snippet copied.' : button.dataset.copyTarget === 'shortlist-brief' ? 'Shortlist copied. Add your task, brand and goal.' : 'Agent brief copied. Add your brand and goal.');
     }
     catch {
       clearTimeout(copyTimers.get(button));
@@ -235,11 +235,6 @@
     }
   }
   document.addEventListener('click', event => {
-    const trigger = event.target.closest('[data-inspect]');
-    if (trigger && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && (event.button == null || event.button === 0)) {
-      event.preventDefault(); inspect(trigger.dataset.inspect, trigger, event.detail === 0); return;
-    }
-    if (event.target.closest('.inspector-close')) { closeInspector(); return; }
     const save = event.target.closest('[data-save]');
     if (save) {
       const next = new Set(saved); const id = save.dataset.save; const existed = next.has(id);
@@ -248,6 +243,11 @@
       catch { notify('Saving is unavailable in this browser.'); return; }
       track(existed ? 'resource_unsave' : 'resource_save',{resource_id:id}); syncSaved(); applyFilters(); notify(existed ? 'Removed from saved resources.' : 'Saved in this browser.'); return;
     }
+    const trigger = event.target.closest('[data-inspect]');
+    if (trigger && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && (event.button == null || event.button === 0)) {
+      event.preventDefault(); inspect(trigger.dataset.inspect, trigger, event.detail === 0); return;
+    }
+    if (event.target.closest('.inspector-close')) { closeInspector(); return; }
     const copy = event.target.closest('[data-copy-target], [data-copy-inspector]');
     if (copy) copyBrief(copy.hasAttribute('data-copy-inspector') ? inspector.querySelector('.inspector-brief') : document.getElementById(copy.dataset.copyTarget), copy);
     const savedNav = event.target.closest('[data-saved-nav]');

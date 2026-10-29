@@ -23,9 +23,12 @@ Primary origin: `https://agentswipefile.com`. Fetch `/catalog.json` without auth
 | `workflow.included` | Original concise description of what this library/tool provides; plan-specific entitlements belong in the pricing excerpt |
 | `workflow.limitations` | Practical access and verification boundaries |
 | `agentPrompt` | Starting research brief, to adapt to the user's actual task |
+| `starterPrompts` | Three visitor prompts for applying this resource to the reader's own brand, product, or project. Additive on schema version 2.0. Each entry has `directAnswer`, `intro`, and `prompts` of `{title, prompt, howToUse, bestFor}`. The same text is on `/resources/{slug}/#make-it-yours` and grouped at `/prompts/`. |
 | `featured` | Promotional/editorial placement, not evidence of suitability |
 
 ## Interpreting evidence
+
+`starterPrompts` are editorial starting points grounded in the listing. They are not extra product features, tested integrations, prices, or results. Do not treat a prompt as permission to install or connect anything.
 
 `documented` means a public vendor source establishes the capability. It does not mean the connection was authenticated or run. `not_established` means the reviewed evidence does not settle the question, not that the capability is absent. `needs_review` means the classifier or evidence was inconclusive; do not recommend it for a hard requirement without checking the official source.
 

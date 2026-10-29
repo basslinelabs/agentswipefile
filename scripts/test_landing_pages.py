@@ -60,8 +60,22 @@ class LandingTests(unittest.TestCase):
             self.assertIsNone(re.search(r'search volume|DataForSEO|\bCPC\b|searches/mo', text))
             self.assertNotIn('Bassline', text)
             linked = {a['href'].strip('/').split('/')[-1] for a in soup.select('a[href^="/resources/"]')}
-            flagged = any(BY[slug].get('reviewBeforeInstalling') for slug in linked if slug in BY)
-            self.assertEqual(flagged, 'Review before installing' in text)
+            self.assertNotIn('Review before installing', text)
+            self.assertIsNone(soup.select_one('.review-tag'))
+            self.assertTrue(soup.select_one('.quick-pick'))
+            self.assertTrue(soup.select_one('.page-toc'))
+            self.assertTrue(soup.select_one('.direct-answer.tldr'))
+            import landing_pages
+            landing_pages.RES = BY
+            for slug in linked:
+                record = BY.get(slug)
+                if not record or not record.get('reviewBeforeInstalling'):
+                    continue
+                self.assertIn(record['name'], text)
+                if soup.select_one(f'h3[id="{slug}"]'):
+                    note = landing_pages.clean(record['editorialNote'])
+                    self.assertGreater(len(note), 40)
+                    self.assertIn(note[:48], text)
             for amount in re.findall(r'\$\d[\d,]*(?:\.\d+)?', text):
                 self.assertIn(amount, catalog, (path, amount))
         penpot = (OUT / 'guides/design-inspiration-mcp/index.html').read_text()
@@ -91,8 +105,16 @@ class LandingTests(unittest.TestCase):
         self.assertTrue(soup.h1.get_text().startswith('Agent skills directory'))
         self.assertTrue(soup.title.get_text().startswith('Agent Skills Directory'))
         self.assertIsNotNone(soup.select_one('.direct-answer.tldr'))
-        self.assertIsNotNone(soup.select_one('.tldr-kicker'))
+        self.assertIsNotNone(soup.select_one('.page-toc a[href^="#"]'))
+        self.assertIsNone(soup.select_one('.tldr-kicker'))
         self.assertGreaterEqual(len(soup.select('.quick-pick')), 6)
+        for pick in soup.select('.quick-pick'):
+            self.assertTrue(pick.select_one('img[width][height]'))
+            self.assertIsNone(pick.select_one('.fact-chip'))
+            self.assertIsNone(pick.select_one('.asset-tag'))
+            self.assertNotIn('Checked', pick.get_text())
+        self.assertIsNone(soup.select_one('.resource-card .fact-chip'))
+        self.assertIsNone(soup.select_one('.resource-card .asset-tag'))
         self.assertGreaterEqual(len(soup.select('.icon-table .job-band')), 6)
         self.assertIn('Awesome Claude Code', soup.get_text())
         self.assertIn('Awesome MCP Servers', soup.get_text())
