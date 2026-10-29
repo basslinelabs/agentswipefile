@@ -96,5 +96,62 @@ class LandingTests(unittest.TestCase):
         self.assertTrue(40 <= len(words(blender.select_one('.direct-answer').get_text())) <= 60)
         self.assertIn("not a Blender Foundation product", blender.get_text())
 
+    def test_agent_skills_directory_builds_from_catalog(self):
+        path = '/guides/agent-skills-directory/'
+        page = OUT / 'guides/agent-skills-directory/index.html'
+        self.assertTrue(page.is_file(), path)
+        soup = BeautifulSoup(page.read_text(), 'html.parser')
+        self.assertEqual(len(soup.find_all('h1')), 1)
+        self.assertTrue(soup.h1.get_text().startswith('Agent skills directory'))
+        self.assertTrue(soup.title.get_text().startswith('Agent Skills Directory'))
+        self.assertIsNotNone(soup.select_one('.direct-answer.tldr'))
+        self.assertIsNotNone(soup.select_one('.page-toc a[href^="#"]'))
+        self.assertIsNone(soup.select_one('.tldr-kicker'))
+        self.assertGreaterEqual(len(soup.select('.quick-pick')), 6)
+        for pick in soup.select('.quick-pick'):
+            self.assertTrue(pick.select_one('img[width][height]'))
+            self.assertIsNone(pick.select_one('.fact-chip'))
+            self.assertIsNone(pick.select_one('.asset-tag'))
+            self.assertNotIn('Checked', pick.get_text())
+        self.assertIsNone(soup.select_one('.resource-card .fact-chip'))
+        self.assertIsNone(soup.select_one('.resource-card .asset-tag'))
+        self.assertGreaterEqual(len(soup.select('.icon-table .job-band')), 6)
+        self.assertIn('Awesome Claude Code', soup.get_text())
+        self.assertIn('Awesome MCP Servers', soup.get_text())
+        text = soup.get_text(' ', strip=True)
+        self.assertNotIn('Review before installing', text)
+        self.assertIsNone(soup.select_one('.review-tag'))
+        self.assertIsNone(re.search(r'\bstars?\b', text))
+        self.assertIsNone(re.search(r'search volume|DataForSEO|\bCPC\b|searches/mo', text))
+        linked = []
+        for anchor in soup.select('a[href^="/resources/"]'):
+            slug = anchor['href'].strip('/').split('/')[-1]
+            self.assertIn(slug, BY, slug)
+            linked.append(slug)
+        expected = {
+            'skills-sh', 'awesome-agent-skills', 'anthropic-skills', 'marketing-skills', 'ui-skills',
+            'impeccable', 'taste-skill', 'ui-ux-pro-max', 'awesome-claude-code', 'awesome-claude-code-subagents',
+            'awesome-mcp-servers', 'awesome-copilot', 'claude-cookbooks', 'inspo-mcp',
+        }
+        self.assertTrue(expected <= set(linked))
+        graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+        article = next(node for node in graph if node.get('@type') == 'Article')
+        self.assertEqual(article['headline'], soup.h1.get_text())
+        self.assertEqual(article['description'], soup.select_one('.direct-answer').get_text(' ', strip=True))
+        self.assertTrue(any(node.get('@type') == 'FAQPage' for node in graph))
+        sitemap = (OUT / 'sitemap.xml').read_text()
+        self.assertIn(SITE + path, sitemap)
+        self.assertIn(path.rstrip('/'), (OUT / 'llms.txt').read_text())
+        index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(index.select_one(f'a[href="{path}"]'))
+        for guide in ('claude-skills-for-marketing', 'design-inspiration-mcp', 'frontend-design-skill'):
+            other = BeautifulSoup((OUT / 'guides' / guide / 'index.html').read_text(), 'html.parser')
+            self.assertIsNotNone(other.select_one(f'a[href="{path}"]'), guide)
+        skills = BeautifulSoup((OUT / 'collections/agent-skills/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(skills.select_one(f'a[href="{path}"]'))
+        for slug in expected:
+            resource = BeautifulSoup((OUT / 'resources' / slug / 'index.html').read_text(), 'html.parser')
+            self.assertIsNotNone(resource.select_one(f'a[href="{path}"]'), slug)
+
 if __name__ == '__main__':
     unittest.main()
