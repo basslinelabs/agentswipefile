@@ -3,7 +3,7 @@
   "name": "Agent Swipe File",
   "url": "https://agentswipefile.com",
   "generatedFrom": "data/resources.json",
-  "updatedAt": "2026-10-24",
+  "updatedAt": "2026-10-27",
   "resourceCount": 136,
   "maxLimit": 25,
   "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",

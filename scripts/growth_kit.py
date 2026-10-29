@@ -110,6 +110,8 @@ def llms_txt(resources,categories,collections,guides):
   '',
   f'- [Home]({SITE}/): browse the collection.',
   f'- [For agents]({SITE}/for-agents/): briefs, Markdown, and the difference between browser access and documented agent access.',
+  f'- [Starter prompts]({SITE}/prompts/): starter prompts for applying a resource to your own brand.',
+  f'- [Compare]({SITE}/compare/): side-by-side notes from catalog records.',
   f'- [Agent catalog]({SITE}/agents/): how to read the feeds and connect the read-only MCP server.',
   f'- [Full resource index]({SITE}/llms-full.txt): one compact entry per resource.',
   f'- [JSON catalog]({SITE}/catalog.json): public catalog schema 2.0.',
@@ -314,12 +316,15 @@ Sitemap: {SITE}/sitemap.xml
 # {SITE}/mcp
 '''
 
-def write_machine_files(write,root,resources,categories,subcategories,collections,updated_at,guides):
+def write_machine_files(write,root,resources,categories,subcategories,collections,updated_at,guides,supplement=''):
  document=catalog_document(resources,categories,subcategories,collections,updated_at)
  payload=json.dumps(document,indent=2,ensure_ascii=False)+'\n'
  write('/api/resources.json',payload)
  write('/api/categories.json',json.dumps(categories_document(document),indent=2,ensure_ascii=False)+'\n')
- write('/llms.txt',llms_txt(resources,categories,collections,guides))
+ index=llms_txt(resources,categories,collections,guides).rstrip()+'\n'
+ if supplement.strip():
+  index+=supplement.strip()+'\n'
+ write('/llms.txt',index)
  write('/llms-full.txt',llms_full_txt(document['resources']))
  write('/feed.xml',feed_xml(document['resources'],updated_at))
  write('/badges/featured.svg',badge_svg(False))

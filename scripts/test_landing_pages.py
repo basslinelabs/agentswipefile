@@ -1,0 +1,86 @@
+"""Build checks for the guide and comparison pages."""
+from pathlib import Path
+import json
+import os
+import re
+import unittest
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = Path(os.environ.get('BUILD_DIR', str(ROOT / 'dist')))
+SITE = 'https://agentswipefile.com'
+RES = json.loads((ROOT / 'data/resources.json').read_text())
+BY = {r['slug']: r for r in RES}
+PATHS = [
+    '/guides/claude-skills-for-marketing/',
+    '/guides/ad-swipe-file/',
+    '/guides/design-inspiration-mcp/',
+    '/compare/remotion-vs-hyperframes/',
+    '/compare/impeccable-vs-ui-ux-pro-max/',
+    '/guides/design-md/',
+    '/guides/frontend-design-skill/',
+    '/guides/mobbin-alternatives/',
+]
+DEFERRED = ['Revideo', 'Motion Canvas', 'adswipefile.com', 'Atria', 'designtaste', 'inspoai', 'Banani', 'Screenlane', 'designmd.co', 'designmd.sh', 'md-design.io']
+
+def words(text):
+    return re.findall(r"[A-Za-z0-9][A-Za-z0-9'’.-]*", text)
+
+class LandingTests(unittest.TestCase):
+    def test_pages_have_valid_jsonld_and_catalog_prices(self):
+        catalog = json.dumps(RES)
+        for path in PATHS:
+            soup = BeautifulSoup((OUT / path.strip('/') / 'index.html').read_text(), 'html.parser')
+            self.assertEqual(len(soup.find_all('h1')), 1, path)
+            scripts = soup.select('script[type="application/ld+json"]')
+            self.assertEqual(len(scripts), 1, path)
+            graph = json.loads(scripts[0].string)['@graph']
+            ids = [node['@id'] for node in graph]
+            self.assertEqual(len(ids), len(set(ids)), path)
+            article = next(node for node in graph if node.get('@type') == 'Article')
+            self.assertEqual(article['headline'], soup.h1.get_text())
+            self.assertTrue(article['dateModified'].startswith('2026-10-27'))
+            answer = soup.select_one('.direct-answer').get_text(' ', strip=True)
+            self.assertEqual(article['description'], answer)
+            self.assertTrue(40 <= len(words(answer)) <= 60, (path, len(words(answer))))
+            self.assertIn('Last checked 2026-10-27', soup.get_text(' ', strip=True))
+            faq = next(node for node in graph if node.get('@type') == 'FAQPage')
+            visible = soup.get_text()
+            for question in faq['mainEntity']:
+                self.assertIn(question['name'], visible)
+                self.assertIn(question['acceptedAnswer']['text'], visible)
+            for listing in [node for node in graph if node.get('@type') == 'ItemList']:
+                self.assertEqual(listing['numberOfItems'], len(listing['itemListElement']))
+                for item in listing['itemListElement']:
+                    self.assertTrue(item['url'].startswith('https://'))
+            text = soup.get_text(' ', strip=True)
+            for name in DEFERRED:
+                self.assertNotIn(name.lower(), text.lower())
+            self.assertIsNone(re.search(r'\bstars?\b', text))
+            self.assertIsNone(re.search(r'search volume|DataForSEO|\bCPC\b|searches/mo', text))
+            self.assertNotIn('Bassline', text)
+            linked = {a['href'].strip('/').split('/')[-1] for a in soup.select('a[href^="/resources/"]')}
+            flagged = any(BY[slug].get('reviewBeforeInstalling') for slug in linked if slug in BY)
+            self.assertEqual(flagged, 'Review before installing' in text)
+            for amount in re.findall(r'\$\d[\d,]*(?:\.\d+)?', text):
+                self.assertIn(amount, catalog, (path, amount))
+        penpot = (OUT / 'guides/design-inspiration-mcp/index.html').read_text()
+        self.assertIn('penpot-mcp', penpot)
+        self.assertIn('2026-02-03', penpot)
+        self.assertIn('help.penpot.app/mcp/', penpot)
+        self.assertIsNone(re.search(r'Penpot MCP(?: server)? is archived|the MCP is archived|MCP is archived', penpot))
+        design = (OUT / 'guides/design-md/index.html').read_text()
+        self.assertIn('github.com/google-labs-code/design.md', design)
+        self.assertIn('utm_source=agentswipefile', design)
+        self.assertNotIn('Stitch', design)
+        front = (OUT / 'guides/frontend-design-skill/index.html').read_text()
+        self.assertIn('skills/frontend-design/SKILL.md', front)
+        front_text = BeautifulSoup(front, 'html.parser').get_text()
+        self.assertIn("don't read as templated defaults", front_text)
+        blender = BeautifulSoup((OUT / 'resources/mcp-for-blender/index.html').read_text(), 'html.parser')
+        self.assertIn('Blender MCP:', blender.title.get_text())
+        self.assertTrue(40 <= len(words(blender.select_one('.direct-answer').get_text())) <= 60)
+        self.assertIn("not a Blender Foundation product", blender.get_text())
+
+if __name__ == '__main__':
+    unittest.main()
