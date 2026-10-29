@@ -1,0 +1,3194 @@
+{
+  "schemaVersion": "1.0",
+  "name": "Agent Swipe File",
+  "url": "https://agentswipefile.com",
+  "generatedFrom": "data/resources.json",
+  "updatedAt": "2026-10-27",
+  "resourceCount": 136,
+  "maxLimit": 25,
+  "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
+  "categories": [
+    {
+      "id": "ads",
+      "label": "Ads",
+      "url": "https://agentswipefile.com/libraries/ads/",
+      "count": 25
+    },
+    {
+      "id": "ugc",
+      "label": "UGC",
+      "url": "https://agentswipefile.com/libraries/ugc/",
+      "count": 17
+    },
+    {
+      "id": "emails",
+      "label": "Emails",
+      "url": "https://agentswipefile.com/libraries/emails/",
+      "count": 14
+    },
+    {
+      "id": "sms",
+      "label": "SMS",
+      "url": "https://agentswipefile.com/libraries/sms/",
+      "count": 10
+    },
+    {
+      "id": "websites",
+      "label": "Websites",
+      "url": "https://agentswipefile.com/libraries/websites/",
+      "count": 42
+    },
+    {
+      "id": "apps",
+      "label": "Apps",
+      "url": "https://agentswipefile.com/libraries/apps/",
+      "count": 21
+    },
+    {
+      "id": "social",
+      "label": "Social",
+      "url": "https://agentswipefile.com/libraries/social/",
+      "count": 11
+    },
+    {
+      "id": "presentations",
+      "label": "Presentations",
+      "url": "https://agentswipefile.com/libraries/presentations/",
+      "count": 4
+    },
+    {
+      "id": "context",
+      "label": "Agent context",
+      "url": "https://agentswipefile.com/libraries/context/",
+      "count": 46
+    },
+    {
+      "id": "design",
+      "label": "Design assets",
+      "url": "https://agentswipefile.com/libraries/design/",
+      "count": 26
+    }
+  ],
+  "tags": [
+    {
+      "id": "design-context",
+      "label": "Design context / DESIGN.md",
+      "kinds": [
+        "subcategory",
+        "collection"
+      ],
+      "count": 10,
+      "url": "https://agentswipefile.com/collections/design-context/"
+    },
+    {
+      "id": "agent-skills",
+      "label": "Agent skills",
+      "kinds": [
+        "subcategory",
+        "collection"
+      ],
+      "count": 23,
+      "url": "https://agentswipefile.com/collections/agent-skills/"
+    },
+    {
+      "id": "prompts",
+      "label": "Prompts",
+      "kinds": [
+        "subcategory",
+        "collection"
+      ],
+      "count": 11,
+      "url": "https://agentswipefile.com/collections/prompts/"
+    },
+    {
+      "id": "video-motion",
+      "label": "Video & motion",
+      "kinds": [
+        "subcategory"
+      ],
+      "count": 17
+    },
+    {
+      "id": "hooks",
+      "label": "Hooks",
+      "kinds": [
+        "subcategory"
+      ],
+      "count": 10
+    },
+    {
+      "id": "branding-type",
+      "label": "Branding & typography",
+      "kinds": [
+        "subcategory"
+      ],
+      "count": 9
+    },
+    {
+      "id": "sections-components",
+      "label": "Sections & components",
+      "kinds": [
+        "subcategory"
+      ],
+      "count": 20
+    },
+    {
+      "id": "product-flows",
+      "label": "Paywalls, onboarding & pricing",
+      "kinds": [
+        "subcategory"
+      ],
+      "count": 16
+    },
+    {
+      "id": "landing-pages",
+      "label": "Landing pages & websites",
+      "kinds": [
+        "collection"
+      ],
+      "count": 18,
+      "url": "https://agentswipefile.com/collections/landing-pages/"
+    },
+    {
+      "id": "website-sections",
+      "label": "Website sections",
+      "kinds": [
+        "collection"
+      ],
+      "count": 23,
+      "url": "https://agentswipefile.com/collections/website-sections/"
+    },
+    {
+      "id": "product-ui",
+      "label": "Product UI & user flows",
+      "kinds": [
+        "collection"
+      ],
+      "count": 16,
+      "url": "https://agentswipefile.com/collections/product-ui/"
+    },
+    {
+      "id": "design-systems",
+      "label": "Design systems & tokens",
+      "kinds": [
+        "collection"
+      ],
+      "count": 9,
+      "url": "https://agentswipefile.com/collections/design-systems/"
+    },
+    {
+      "id": "brand-identity",
+      "label": "Brand identity & typography",
+      "kinds": [
+        "collection"
+      ],
+      "count": 7,
+      "url": "https://agentswipefile.com/collections/brand-identity/"
+    },
+    {
+      "id": "motion-interactions",
+      "label": "Motion & interactions",
+      "kinds": [
+        "collection"
+      ],
+      "count": 9,
+      "url": "https://agentswipefile.com/collections/motion-interactions/"
+    },
+    {
+      "id": "repos",
+      "label": "Repos",
+      "kinds": [
+        "collection"
+      ],
+      "count": 26,
+      "url": "https://agentswipefile.com/collections/repos/"
+    }
+  ],
+  "resources": [
+    {
+      "id": "mobbin",
+      "name": "Mobbin",
+      "url": "https://agentswipefile.com/resources/mobbin/",
+      "officialUrl": "https://mobbin.com/",
+      "description": "Explore real app screens, site patterns, and user journeys, with documented MCP access for agents.",
+      "kind": "UI and UX library",
+      "bestFor": [
+        "Mobile onboarding research",
+        "Screen and flow comparisons",
+        "Agent-assisted interface research"
+      ],
+      "categories": [
+        "apps",
+        "websites"
+      ],
+      "tags": [
+        "product-flows",
+        "product-ui",
+        "motion-interactions"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "bassline",
+      "name": "Bassline",
+      "url": "https://agentswipefile.com/resources/bassline/",
+      "officialUrl": "https://usebassline.com/",
+      "description": "Turn saved ad references and brand context into reusable creative briefs for your AI workflow.",
+      "kind": "Creative context tool",
+      "bestFor": [
+        "Brand-aware creative briefs",
+        "Reusable ad directions",
+        "Turning saved inspiration into a starting point"
+      ],
+      "categories": [
+        "ads",
+        "context"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "refero",
+      "name": "Refero",
+      "url": "https://agentswipefile.com/resources/refero/",
+      "officialUrl": "https://refero.design/",
+      "description": "Research real product interfaces and user flows across web and iOS.",
+      "kind": "Product-reference library",
+      "bestFor": [
+        "Interface pattern research",
+        "Web and mobile flows",
+        "Giving an agent visual product context"
+      ],
+      "categories": [
+        "websites",
+        "apps"
+      ],
+      "tags": [
+        "product-flows",
+        "product-ui"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "posts-design",
+      "name": "posts.design",
+      "url": "https://agentswipefile.com/resources/posts-design/",
+      "officialUrl": "https://posts.design",
+      "description": "Explore real social posts, launch graphics, headers, and share images, with a public agent guide.",
+      "kind": "Social design library",
+      "bestFor": [
+        "SaaS launch references",
+        "Social graphic inspiration",
+        "Agent-readable social research"
+      ],
+      "categories": [
+        "social",
+        "context"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "foreplay",
+      "name": "Foreplay",
+      "url": "https://agentswipefile.com/resources/foreplay/",
+      "officialUrl": "https://www.foreplay.co/",
+      "description": "Keep ad inspiration, competitor research, and creative briefs in one organized workflow.",
+      "kind": "Ad research platform",
+      "bestFor": [
+        "Saving paid-social references",
+        "Competitor creative research",
+        "Building an ad research board"
+      ],
+      "categories": [
+        "ads",
+        "ugc"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "really-good-emails",
+      "name": "Really Good Emails",
+      "url": "https://agentswipefile.com/resources/really-good-emails/",
+      "officialUrl": "https://reallygoodemails.com/",
+      "description": "Find email design inspiration organized around welcome messages, launches, newsletters, and lifecycle moments.",
+      "kind": "Email inspiration library",
+      "bestFor": [
+        "Campaign-specific email examples",
+        "Email hierarchy and layout",
+        "Lifecycle message inspiration"
+      ],
+      "categories": [
+        "emails"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "email-love",
+      "name": "Email Love",
+      "url": "https://agentswipefile.com/resources/email-love/",
+      "officialUrl": "https://emaillove.com/",
+      "description": "Study brand emails, campaign journeys, and email design references across ecommerce and other industries.",
+      "kind": "Email research library",
+      "bestFor": [
+        "Email campaign research",
+        "Customer-journey references",
+        "Email design and structure"
+      ],
+      "categories": [
+        "emails"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "deck-gallery",
+      "name": "Deck.gallery",
+      "url": "https://agentswipefile.com/resources/deck-gallery/",
+      "officialUrl": "https://deck.gallery/",
+      "description": "Explore presentation decks and individual slides across pitches, guidelines, reports, and sales material.",
+      "kind": "Presentation library",
+      "bestFor": [
+        "Presentation visual direction",
+        "Slide hierarchy references",
+        "Pitch and report structure"
+      ],
+      "categories": [
+        "presentations"
+      ],
+      "tags": [
+        "branding-type",
+        "brand-identity"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "getdesign-ai",
+      "name": "getdesign.ai",
+      "url": "https://agentswipefile.com/resources/getdesign-ai/",
+      "officialUrl": "https://getdesign.ai/",
+      "description": "Bring a website's design language into your AI workflow through a readable DESIGN.md reference.",
+      "kind": "Design-context library",
+      "bestFor": [
+        "Giving an agent visual direction",
+        "Documenting typography and spacing",
+        "Keeping an interface visually consistent"
+      ],
+      "categories": [
+        "context",
+        "websites"
+      ],
+      "tags": [
+        "design-context",
+        "website-sections",
+        "design-systems"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "monroe",
+      "name": "Monroe",
+      "url": "https://agentswipefile.com/resources/monroe/",
+      "officialUrl": "https://monroe.app/",
+      "description": "Find creator posts connected to brands and compare short-form content by platform and format.",
+      "kind": "Creator-reference library",
+      "bestFor": [
+        "Brand-to-creator research",
+        "UGC concept references",
+        "Studying short-form execution"
+      ],
+      "categories": [
+        "ugc",
+        "social"
+      ],
+      "tags": [
+        "video-motion"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "recart-campaign-library",
+      "name": "Recart Campaign Library",
+      "url": "https://agentswipefile.com/resources/recart-campaign-library/",
+      "officialUrl": "https://recart.com/campaign-library",
+      "description": "Browse real ecommerce text campaigns and study their offer, timing, and call to action.",
+      "kind": "SMS reference library",
+      "bestFor": [
+        "DTC SMS inspiration",
+        "Campaign offer research",
+        "Short-form message structure"
+      ],
+      "categories": [
+        "sms"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "motion-creative-strategy-library",
+      "name": "Motion Creative Strategy Library",
+      "url": "https://agentswipefile.com/resources/motion-creative-strategy-library/",
+      "officialUrl": "https://motionapp.com/library/",
+      "description": "Study ad formats, brand creative strategies, and audience perspectives before writing your next brief.",
+      "kind": "Creative strategy library",
+      "bestFor": [
+        "Understanding visual ad formats",
+        "Researching a brand's creative approach",
+        "Connecting an audience to a creative angle"
+      ],
+      "categories": [
+        "ads",
+        "ugc"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "60fps-design",
+      "name": "60fps.design",
+      "url": "https://agentswipefile.com/resources/60fps-design/",
+      "officialUrl": "https://60fps.design",
+      "description": "Study motion and interaction references to describe how an interface should behave over time.",
+      "kind": "Motion-reference library",
+      "bestFor": [
+        "Motion direction",
+        "Transition and interaction research",
+        "Communicating timing in a brief"
+      ],
+      "categories": [
+        "apps",
+        "websites",
+        "social"
+      ],
+      "tags": [
+        "video-motion",
+        "motion-interactions"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "adcreative-ai-ad-library",
+      "name": "AdCreative.ai Ad Library",
+      "url": "https://agentswipefile.com/resources/adcreative-ai-ad-library/",
+      "officialUrl": "https://www.adcreative.ai/ad-library",
+      "description": "Explore the vendor's ad-reference offering alongside its broader creative-production tools.",
+      "kind": "Ad-reference tool",
+      "bestFor": [
+        "Ad-format discovery",
+        "Researching creative approaches",
+        "Comparing reference and generation tools"
+      ],
+      "categories": [
+        "ads"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "appkittie",
+      "name": "AppKittie",
+      "url": "https://agentswipefile.com/resources/appkittie/",
+      "officialUrl": "https://appkittie.com/",
+      "description": "Research mobile apps and their market-facing experiences to inform product and creative decisions.",
+      "kind": "App research platform",
+      "bestFor": [
+        "Mobile app research",
+        "Onboarding reference discovery",
+        "App-market creative research"
+      ],
+      "categories": [
+        "apps",
+        "ads"
+      ],
+      "tags": [
+        "product-ui"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "appshots",
+      "name": "Appshots",
+      "url": "https://agentswipefile.com/resources/appshots/",
+      "officialUrl": "https://appshots.design/",
+      "description": "Explore real mobile app screens and flows to compare familiar product tasks and interface patterns.",
+      "kind": "App-screen library",
+      "bestFor": [
+        "Mobile UI research",
+        "Onboarding references",
+        "Screen-pattern comparisons"
+      ],
+      "categories": [
+        "apps"
+      ],
+      "tags": [
+        "product-flows",
+        "product-ui"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "aspire-content-hub",
+      "name": "Aspire Content Hub",
+      "url": "https://agentswipefile.com/resources/aspire-content-hub/",
+      "officialUrl": "https://www.aspire.io/platform/content-management",
+      "description": "Explore a creator-content management workflow for keeping campaign assets organized around a brand.",
+      "kind": "Creator-content management",
+      "bestFor": [
+        "Creator asset organization",
+        "Influencer campaign references",
+        "Content-management planning"
+      ],
+      "categories": [
+        "ugc",
+        "social"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "attentive-texts-we-love",
+      "name": "Attentive Texts We Love",
+      "url": "https://agentswipefile.com/resources/attentive-texts-we-love/",
+      "officialUrl": "https://www.attentive.com/texts-we-love",
+      "description": "A curated collection of brand text campaigns organized by vertical and marketing moment.",
+      "kind": "SMS example collection",
+      "bestFor": [
+        "Seasonal SMS research",
+        "Campaign messaging ideas",
+        "Brand-specific text examples"
+      ],
+      "categories": [
+        "sms"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "awwwards",
+      "name": "Awwwards",
+      "url": "https://agentswipefile.com/resources/awwwards/",
+      "officialUrl": "https://www.awwwards.com/",
+      "description": "Discover recognized websites and creative collections to study art direction, typography, and interaction.",
+      "kind": "Website awards and gallery",
+      "bestFor": [
+        "High-craft website references",
+        "Creative direction research",
+        "Exploring visual trends"
+      ],
+      "categories": [
+        "websites",
+        "design"
+      ],
+      "tags": [
+        "branding-type",
+        "landing-pages"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "backgrounds-supply-freebies",
+      "name": "Backgrounds.supply freebies",
+      "url": "https://agentswipefile.com/resources/backgrounds-supply-freebies/",
+      "officialUrl": "https://backgrounds.supply/freebies",
+      "description": "Find downloadable background resources for exploring composition, texture, and visual atmosphere.",
+      "kind": "Design asset collection",
+      "bestFor": [
+        "Background treatments",
+        "Creative moodboards",
+        "Texture and composition experiments"
+      ],
+      "categories": [
+        "design",
+        "ads",
+        "websites"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "bigspy",
+      "name": "BigSpy",
+      "url": "https://agentswipefile.com/resources/bigspy/",
+      "officialUrl": "https://bigspy.com/",
+      "description": "Search advertising references across platforms to study messages, formats, and creative variations.",
+      "kind": "Ad research tool",
+      "bestFor": [
+        "Cross-platform ad research",
+        "Campaign messaging comparisons",
+        "Building ad-reference shortlists"
+      ],
+      "categories": [
+        "ads"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "billo-creative-insider",
+      "name": "Billo Creative Insider",
+      "url": "https://agentswipefile.com/resources/billo-creative-insider/",
+      "officialUrl": "https://billo.app/creative-insider/",
+      "description": "Explore creator-ad ideas and UGC examples to plan hooks, demonstrations, and production briefs.",
+      "kind": "UGC creative resource",
+      "bestFor": [
+        "UGC script inspiration",
+        "Creator brief planning",
+        "Product demonstration ideas"
+      ],
+      "categories": [
+        "ugc",
+        "ads"
+      ],
+      "tags": [
+        "hooks",
+        "video-motion"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "cohley",
+      "name": "Cohley",
+      "url": "https://agentswipefile.com/resources/cohley/",
+      "officialUrl": "https://www.cohley.com/ugc",
+      "description": "Research a content-production platform built around creator assets, customer content, and brand workflows.",
+      "kind": "Content-production platform",
+      "bestFor": [
+        "Brand-owned content programs",
+        "UGC asset planning",
+        "Creator-content operations"
+      ],
+      "categories": [
+        "ugc"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "collect-ui",
+      "name": "Collect UI",
+      "url": "https://agentswipefile.com/resources/collect-ui/",
+      "officialUrl": "https://collectui.com",
+      "description": "Browse interface-design ideas by pattern to explore how familiar UI problems can be presented.",
+      "kind": "UI inspiration gallery",
+      "bestFor": [
+        "UI component inspiration",
+        "Exploring alternative screen layouts",
+        "Pattern-specific visual research"
+      ],
+      "categories": [
+        "apps",
+        "websites"
+      ],
+      "tags": [
+        "sections-components",
+        "landing-pages",
+        "website-sections"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "cta-gallery",
+      "name": "cta.gallery",
+      "url": "https://agentswipefile.com/resources/cta-gallery/",
+      "officialUrl": "https://www.cta.gallery/",
+      "description": "Research call-to-action sections and the visual structures that support a clear next step.",
+      "kind": "CTA design gallery",
+      "bestFor": [
+        "CTA-section inspiration",
+        "Action hierarchy",
+        "End-of-page conversion sections"
+      ],
+      "categories": [
+        "websites"
+      ],
+      "tags": [
+        "sections-components",
+        "website-sections"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "email-inspire",
+      "name": "Email Inspire",
+      "url": "https://agentswipefile.com/resources/email-inspire/",
+      "officialUrl": "https://www.emailinspire.com/",
+      "description": "Explore brand email campaigns and design references to plan your next message with better context.",
+      "kind": "Email inspiration library",
+      "bestFor": [
+        "Email design inspiration",
+        "Brand campaign research",
+        "Comparing message layouts"
+      ],
+      "categories": [
+        "emails"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "getdesign-md",
+      "name": "getdesign.md",
+      "url": "https://agentswipefile.com/resources/getdesign-md/",
+      "officialUrl": "https://getdesign.md/",
+      "description": "Explore Markdown design references that describe the visual language of real websites.",
+      "kind": "Markdown reference library",
+      "bestFor": [
+        "Agent-readable design direction",
+        "Comparing design systems",
+        "Reusable interface context"
+      ],
+      "categories": [
+        "context",
+        "websites"
+      ],
+      "tags": [
+        "design-context",
+        "design-systems"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "inboox-ai",
+      "name": "Inboox.ai",
+      "url": "https://agentswipefile.com/resources/inboox-ai/",
+      "officialUrl": "https://app.inboox.ai",
+      "description": "An email-template resource with account access for browsing and working with email references.",
+      "kind": "Email reference library",
+      "bestFor": [
+        "Email-template discovery",
+        "Researching campaign layouts",
+        "Building an email reference shortlist"
+      ],
+      "categories": [
+        "emails"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "insense",
+      "name": "Insense",
+      "url": "https://agentswipefile.com/resources/insense/",
+      "officialUrl": "https://insense.pro/",
+      "description": "Explore a creator-content platform for planning and commissioning UGC and paid-social creative.",
+      "kind": "Creator-content platform",
+      "bestFor": [
+        "UGC production planning",
+        "Creator-content workflows",
+        "Researching creator brief requirements"
+      ],
+      "categories": [
+        "ugc"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "inspora-design",
+      "name": "inspora.design",
+      "url": "https://agentswipefile.com/resources/inspora-design/",
+      "officialUrl": "https://inspora.design/",
+      "description": "Explore a curated archive of visual design and creative work for a fresh perspective on your next project.",
+      "kind": "Design gallery",
+      "bestFor": [
+        "Visual reference discovery",
+        "Design moodboards",
+        "Website inspiration"
+      ],
+      "categories": [
+        "design",
+        "websites"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "jiro",
+      "name": "Jiro",
+      "url": "https://agentswipefile.com/resources/jiro/",
+      "officialUrl": "https://jiro.build/",
+      "description": "Browse design prompts, templates, and components that provide a concrete starting point for AI-built websites.",
+      "kind": "Design-prompt library",
+      "bestFor": [
+        "Website design prompts",
+        "Component inspiration",
+        "Communicating a visual direction to an agent"
+      ],
+      "categories": [
+        "websites",
+        "context"
+      ],
+      "tags": [
+        "prompts",
+        "sections-components",
+        "website-sections"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "kage",
+      "name": "Kage",
+      "url": "https://agentswipefile.com/resources/kage/",
+      "officialUrl": "https://kage.design/",
+      "description": "Move from real interface references to component-level design prompts for your AI workflow.",
+      "kind": "Agent-ready design library",
+      "bestFor": [
+        "Component-level reference research",
+        "Design-to-prompt handoffs",
+        "Landing-page visual direction"
+      ],
+      "categories": [
+        "websites",
+        "context"
+      ],
+      "tags": [
+        "prompts",
+        "sections-components",
+        "website-sections"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "klaviyo-flow-library",
+      "name": "Klaviyo Flow Library",
+      "url": "https://agentswipefile.com/resources/klaviyo-flow-library/",
+      "officialUrl": "https://www.klaviyo.com/features/flows",
+      "description": "Use lifecycle-flow examples to think through triggers, timing, branches, and customer follow-up.",
+      "kind": "Lifecycle template collection",
+      "bestFor": [
+        "Welcome-flow planning",
+        "Cart and post-purchase journeys",
+        "Email and SMS sequencing"
+      ],
+      "categories": [
+        "emails",
+        "sms"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "land-book",
+      "name": "Land-book",
+      "url": "https://agentswipefile.com/resources/land-book/",
+      "officialUrl": "https://land-book.com/",
+      "description": "A curated website gallery for finding visual direction, layout ideas, and distinct brand treatments.",
+      "kind": "Website gallery",
+      "bestFor": [
+        "Website art direction",
+        "Landing-page visual research",
+        "Comparing composition and typography"
+      ],
+      "categories": [
+        "websites"
+      ],
+      "tags": [
+        "landing-pages"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "landingfolio",
+      "name": "Landingfolio",
+      "url": "https://agentswipefile.com/resources/landingfolio/",
+      "officialUrl": "https://www.landingfolio.com/",
+      "description": "Browse landing-page designs and component references to move from page inspiration to a specific section.",
+      "kind": "Website and component library",
+      "bestFor": [
+        "Landing-page sections",
+        "Component-level design direction",
+        "Page-to-brief handoffs"
+      ],
+      "categories": [
+        "websites",
+        "context"
+      ],
+      "tags": [
+        "sections-components",
+        "landing-pages",
+        "website-sections"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "lapa-ninja",
+      "name": "Lapa Ninja",
+      "url": "https://agentswipefile.com/resources/lapa-ninja/",
+      "officialUrl": "https://www.lapa.ninja/",
+      "description": "Find landing-page references across industries and study full-page structure alongside visual execution.",
+      "kind": "Landing-page gallery",
+      "bestFor": [
+        "Landing-page layout research",
+        "Industry-specific website examples",
+        "Studying page sections in context"
+      ],
+      "categories": [
+        "websites"
+      ],
+      "tags": [
+        "landing-pages"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "loadmo-re",
+      "name": "loadmo.re",
+      "url": "https://agentswipefile.com/resources/loadmo-re/",
+      "officialUrl": "https://loadmo.re/",
+      "description": "Explore mobile website references with attention to bold composition and small-screen interactions.",
+      "kind": "Mobile website gallery",
+      "bestFor": [
+        "Mobile web inspiration",
+        "Responsive art direction",
+        "Small-screen layout ideas"
+      ],
+      "categories": [
+        "websites",
+        "apps"
+      ],
+      "tags": [
+        "landing-pages"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "mailcharts",
+      "name": "MailCharts",
+      "url": "https://agentswipefile.com/resources/mailcharts/",
+      "officialUrl": "https://www.mailcharts.com/",
+      "description": "Research brand messaging and campaign journeys to understand email and SMS strategy over time.",
+      "kind": "Messaging intelligence library",
+      "bestFor": [
+        "Lifecycle campaign research",
+        "Retail messaging patterns",
+        "Email and SMS comparisons"
+      ],
+      "categories": [
+        "emails",
+        "sms"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "marketing-mcp",
+      "name": "Marketing MCP",
+      "url": "https://agentswipefile.com/resources/marketing-mcp/",
+      "officialUrl": "https://marketingmcp.io/",
+      "description": "Explore a documented MCP knowledge tool for task-specific marketing and content guidance.",
+      "kind": "Marketing knowledge connector",
+      "bestFor": [
+        "Researching marketing guidance tools",
+        "Content-brief context",
+        "Task-scoped marketing knowledge"
+      ],
+      "categories": [
+        "context",
+        "social",
+        "websites"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "marketing-skills",
+      "name": "Marketing Skills",
+      "url": "https://agentswipefile.com/resources/marketing-skills/",
+      "officialUrl": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Explore reusable marketing instructions for AI agents across copy, content strategy, SEO, and related tasks.",
+      "kind": "Agent-skill collection",
+      "bestFor": [
+        "Task-specific agent instructions",
+        "Content and copy workflows",
+        "Building a reusable marketing toolkit"
+      ],
+      "categories": [
+        "context",
+        "emails",
+        "websites"
+      ],
+      "tags": [
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "messageduck",
+      "name": "MessageDuck",
+      "url": "https://agentswipefile.com/resources/messageduck/",
+      "officialUrl": "https://www.messageduck.com/",
+      "description": "Study real brand text messages to compare campaign copy, offers, and sending cadence.",
+      "kind": "SMS reference resource",
+      "bestFor": [
+        "SMS swipe research",
+        "Campaign copy patterns",
+        "Message cadence references"
+      ],
+      "categories": [
+        "sms"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "meta-ad-library",
+      "name": "Meta Ad Library",
+      "url": "https://agentswipefile.com/resources/meta-ad-library/",
+      "officialUrl": "https://www.facebook.com/ads/library/",
+      "description": "Look up live advertising from brands across Meta and inspect the original creative and advertiser.",
+      "kind": "Official ad library",
+      "bestFor": [
+        "Checking a competitor's current ads",
+        "Finding the original advertiser",
+        "Exploring paid-social messaging"
+      ],
+      "categories": [
+        "ads",
+        "ugc"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "milled",
+      "name": "Milled",
+      "url": "https://agentswipefile.com/resources/milled/",
+      "officialUrl": "https://milled.com/",
+      "description": "Browse brand email campaigns to study promotional timing, messaging, offers, and visual treatments.",
+      "kind": "Email campaign archive",
+      "bestFor": [
+        "Ecommerce email research",
+        "Seasonal campaign inspiration",
+        "Brand newsletter archives"
+      ],
+      "categories": [
+        "emails"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "minea",
+      "name": "Minea",
+      "url": "https://agentswipefile.com/resources/minea/",
+      "officialUrl": "https://www.minea.com/adspy",
+      "description": "Explore ecommerce ad and product research to connect creative ideas with the products behind them.",
+      "kind": "Ad and product research tool",
+      "bestFor": [
+        "Ecommerce ad discovery",
+        "Product-led creative research",
+        "Competitor reference shortlists"
+      ],
+      "categories": [
+        "ads",
+        "ugc"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "navbar-gallery",
+      "name": "navbar.gallery",
+      "url": "https://agentswipefile.com/resources/navbar-gallery/",
+      "officialUrl": "https://www.navbar.gallery/",
+      "description": "Explore navigation patterns to plan how people find their way through a website or product.",
+      "kind": "Navigation-pattern gallery",
+      "bestFor": [
+        "Website navigation research",
+        "Menu hierarchy",
+        "Desktop and mobile navigation ideas"
+      ],
+      "categories": [
+        "websites",
+        "apps"
+      ],
+      "tags": [
+        "sections-components",
+        "website-sections"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "nicelydone",
+      "name": "Nicelydone",
+      "url": "https://agentswipefile.com/resources/nicelydone/",
+      "officialUrl": "https://nicelydone.club/",
+      "description": "Find real web-app interfaces and user flows organized for product-design research.",
+      "kind": "Web-app design library",
+      "bestFor": [
+        "SaaS product UI",
+        "Web-app flow research",
+        "Real interface-pattern comparisons"
+      ],
+      "categories": [
+        "apps",
+        "websites"
+      ],
+      "tags": [
+        "product-flows",
+        "product-ui"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "og-folio",
+      "name": "OG Folio",
+      "url": "https://agentswipefile.com/resources/og-folio/",
+      "officialUrl": "https://ogfolio.com",
+      "description": "Explore social-share image references to study how brands package a page for its first impression.",
+      "kind": "Share-image gallery",
+      "bestFor": [
+        "Open Graph image inspiration",
+        "Article-cover direction",
+        "Brand-led social previews"
+      ],
+      "categories": [
+        "social",
+        "websites"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "one-page-love",
+      "name": "One Page Love",
+      "url": "https://agentswipefile.com/resources/one-page-love/",
+      "officialUrl": "https://onepagelove.com/",
+      "description": "Explore single-page websites and focused landing pages across a wide range of creative styles.",
+      "kind": "One-page website gallery",
+      "bestFor": [
+        "Single-page websites",
+        "Compact landing-page structure",
+        "Portfolio and launch-page references"
+      ],
+      "categories": [
+        "websites"
+      ],
+      "tags": [
+        "landing-pages",
+        "website-sections"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "page-flows",
+      "name": "Page Flows",
+      "url": "https://agentswipefile.com/resources/page-flows/",
+      "officialUrl": "https://pageflows.com/",
+      "description": "Study recorded user journeys to see how products handle interactions over time.",
+      "kind": "User-flow library",
+      "bestFor": [
+        "Onboarding and checkout flows",
+        "Interaction-state research",
+        "Understanding complete product journeys"
+      ],
+      "categories": [
+        "apps",
+        "websites",
+        "emails"
+      ],
+      "tags": [
+        "product-flows",
+        "video-motion",
+        "product-ui",
+        "motion-interactions"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "panoramata",
+      "name": "Panoramata",
+      "url": "https://agentswipefile.com/resources/panoramata/",
+      "officialUrl": "https://www.panoramata.co/platform",
+      "description": "Research competitor marketing across email, SMS, advertising, and related brand activity.",
+      "kind": "Marketing research platform",
+      "bestFor": [
+        "Cross-channel competitor research",
+        "Email and SMS campaign planning",
+        "Following a brand's marketing cadence"
+      ],
+      "categories": [
+        "emails",
+        "sms",
+        "ads"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "panoramata-sms",
+      "name": "Panoramata SMS",
+      "url": "https://agentswipefile.com/resources/panoramata-sms/",
+      "officialUrl": "https://www.panoramata.co/track/sms",
+      "description": "Explore Panoramata's SMS-focused research offering for competitor messages and campaign patterns.",
+      "kind": "SMS research library",
+      "bestFor": [
+        "Competitor SMS research",
+        "SMS campaign timing",
+        "Cross-brand offer comparisons"
+      ],
+      "categories": [
+        "sms"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "pipiads",
+      "name": "PiPiADS",
+      "url": "https://agentswipefile.com/resources/pipiads/",
+      "officialUrl": "https://www.pipiads.com/ad-library",
+      "description": "Research ad creatives and advertiser activity across TikTok and Meta-oriented ad libraries.",
+      "kind": "Ad intelligence tool",
+      "bestFor": [
+        "Paid-social creative discovery",
+        "Product and advertiser research",
+        "Comparing ad formats"
+      ],
+      "categories": [
+        "ads",
+        "ugc"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "pitch-deck-hunt",
+      "name": "Pitch Deck Hunt",
+      "url": "https://agentswipefile.com/resources/pitch-deck-hunt/",
+      "officialUrl": "https://www.pitchdeckhunt.com/",
+      "description": "Research startup pitch decks by company, category, and funding stage to understand narrative structure.",
+      "kind": "Pitch-deck library",
+      "bestFor": [
+        "Pitch narrative research",
+        "Fundraising presentation references",
+        "Comparing slide sequences"
+      ],
+      "categories": [
+        "presentations"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "postscript-flow-templates",
+      "name": "Postscript Flow Templates",
+      "url": "https://agentswipefile.com/resources/postscript-flow-templates/",
+      "officialUrl": "https://help.postscript.io/en/articles/13564037-automation-flow-templates",
+      "description": "Explore SMS automation templates as a starting point for triggers, timing, and message branches.",
+      "kind": "SMS automation templates",
+      "bestFor": [
+        "SMS automation planning",
+        "Shopify lifecycle messages",
+        "Trigger and delay structures"
+      ],
+      "categories": [
+        "sms"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "recent-design",
+      "name": "recent.design",
+      "url": "https://agentswipefile.com/resources/recent-design/",
+      "officialUrl": "https://recent.design/",
+      "description": "Explore recent design references to broaden your visual research beyond familiar product examples.",
+      "kind": "Design gallery",
+      "bestFor": [
+        "Fresh visual directions",
+        "Design moodboards",
+        "Creative reference discovery"
+      ],
+      "categories": [
+        "websites",
+        "design"
+      ],
+      "tags": [
+        "landing-pages"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "saasframe",
+      "name": "SaaSFrame",
+      "url": "https://agentswipefile.com/resources/saasframe/",
+      "officialUrl": "https://www.saasframe.io/",
+      "description": "Research SaaS marketing pages, product interfaces, and email patterns in one reference collection.",
+      "kind": "SaaS design library",
+      "bestFor": [
+        "SaaS website research",
+        "Product UI patterns",
+        "Cross-channel SaaS references"
+      ],
+      "categories": [
+        "websites",
+        "apps",
+        "emails"
+      ],
+      "tags": [
+        "landing-pages",
+        "website-sections",
+        "product-ui"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "saasframe-email-flows",
+      "name": "SaaSFrame Email Flows",
+      "url": "https://agentswipefile.com/resources/saasframe-email-flows/",
+      "officialUrl": "https://www.saasframe.io/email/flows",
+      "description": "A focused SaaSFrame collection for studying SaaS email journeys and lifecycle sequences.",
+      "kind": "SaaS email-flow library",
+      "bestFor": [
+        "SaaS welcome sequences",
+        "Onboarding email research",
+        "Lifecycle message structure"
+      ],
+      "categories": [
+        "emails"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "ui-sources",
+      "name": "ScreensDesign",
+      "url": "https://agentswipefile.com/resources/ui-sources/",
+      "officialUrl": "https://screensdesign.com/",
+      "description": "Explore app screens and complete mobile journeys through ScreensDesign, the current destination of UI Sources.",
+      "kind": "App-design library",
+      "bestFor": [
+        "App onboarding research",
+        "Mobile paywall references",
+        "Agent-assisted app research"
+      ],
+      "categories": [
+        "apps",
+        "context"
+      ],
+      "tags": [
+        "product-flows",
+        "product-ui",
+        "motion-interactions"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "seesaw",
+      "name": "Seesaw",
+      "url": "https://agentswipefile.com/resources/seesaw/",
+      "officialUrl": "https://seesaw.website",
+      "description": "Explore curated websites and interactive details for distinctive page and brand direction.",
+      "kind": "Website inspiration gallery",
+      "bestFor": [
+        "Website visual exploration",
+        "Interaction references",
+        "Creative portfolio inspiration"
+      ],
+      "categories": [
+        "websites"
+      ],
+      "tags": [
+        "landing-pages"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "supahero-io",
+      "name": "supahero.io",
+      "url": "https://agentswipefile.com/resources/supahero-io/",
+      "officialUrl": "https://supahero.io/",
+      "description": "Study website hero sections to compare first-screen messaging, composition, and calls to action.",
+      "kind": "Hero-section gallery",
+      "bestFor": [
+        "Hero-section inspiration",
+        "Above-the-fold hierarchy",
+        "Landing-page opening direction"
+      ],
+      "categories": [
+        "websites"
+      ],
+      "tags": [
+        "sections-components",
+        "website-sections"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "swipe-worthy",
+      "name": "Swipe-Worthy",
+      "url": "https://agentswipefile.com/resources/swipe-worthy/",
+      "officialUrl": "https://swiped.co/",
+      "description": "Study annotated marketing and copywriting examples with attention to message structure and persuasion.",
+      "kind": "Annotated swipe archive",
+      "bestFor": [
+        "Copywriting research",
+        "Direct-response structure",
+        "Learning from annotated examples"
+      ],
+      "categories": [
+        "ads",
+        "emails"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "swipekit",
+      "name": "Swipekit",
+      "url": "https://agentswipefile.com/resources/swipekit/",
+      "officialUrl": "https://swipekit.app/",
+      "description": "Save and organize ad references into boards, folders, and tags for a creative team's next project.",
+      "kind": "Ad swipe-file tool",
+      "bestFor": [
+        "Keeping ads organized",
+        "Shared creative-reference boards",
+        "Ad inspiration research"
+      ],
+      "categories": [
+        "ads",
+        "ugc"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "tiktok-commercial-content-library",
+      "name": "TikTok Commercial Content Library",
+      "url": "https://agentswipefile.com/resources/tiktok-commercial-content-library/",
+      "officialUrl": "https://library.tiktok.com/ads",
+      "description": "Use TikTok's commercial-content transparency library to research ads and advertiser information.",
+      "kind": "Official commercial-content library",
+      "bestFor": [
+        "Official TikTok ad research",
+        "Advertiser checks",
+        "Commercial-content references"
+      ],
+      "categories": [
+        "ads",
+        "ugc"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "tiktok-creative-center-top-ads",
+      "name": "TikTok Creative Center Top Ads",
+      "url": "https://agentswipefile.com/resources/tiktok-creative-center-top-ads/",
+      "officialUrl": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+      "description": "Explore TikTok ad examples by market and creative style to study short-form pacing and hooks.",
+      "kind": "Official creative library",
+      "bestFor": [
+        "Short-form ad research",
+        "Opening-hook analysis",
+        "Platform-native video structure"
+      ],
+      "categories": [
+        "ads",
+        "ugc"
+      ],
+      "tags": [
+        "video-motion",
+        "hooks"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "tiktok-one-content-suite",
+      "name": "TikTok One Content Suite",
+      "url": "https://agentswipefile.com/resources/tiktok-one-content-suite/",
+      "officialUrl": "https://ads.tiktok.com/business/en-US/blog/content-suite-creator-ugc-library",
+      "description": "Explore TikTok's brand-relevant creator-content discovery workflow and its route to authorized ad use.",
+      "kind": "Creator-content tool",
+      "bestFor": [
+        "Finding creator-led brand content",
+        "Researching organic-to-paid creative",
+        "Understanding creator authorization"
+      ],
+      "categories": [
+        "ugc"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "tiny-texts",
+      "name": "Tiny Texts",
+      "url": "https://agentswipefile.com/resources/tiny-texts/",
+      "officialUrl": "https://tinytexts.co/",
+      "description": "A focused source for SMS campaign examples and concise brand-message inspiration.",
+      "kind": "SMS swipe library",
+      "bestFor": [
+        "Short SMS copy research",
+        "Offer and CTA examples",
+        "Text-message inspiration"
+      ],
+      "categories": [
+        "sms"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "godly",
+      "name": "Godly",
+      "url": "https://agentswipefile.com/resources/godly/",
+      "officialUrl": "https://godly.design/",
+      "description": "Browse websites, apps and visual identities in one curated design feed.",
+      "kind": "Visual design gallery",
+      "bestFor": [
+        "Web design direction",
+        "App visual research",
+        "Logo and hero references"
+      ],
+      "categories": [
+        "websites",
+        "apps",
+        "design"
+      ],
+      "tags": [
+        "branding-type",
+        "sections-components",
+        "landing-pages",
+        "website-sections",
+        "brand-identity"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "curated",
+      "name": "Curated",
+      "url": "https://agentswipefile.com/resources/curated/",
+      "officialUrl": "https://curated.design/",
+      "description": "Turn website and section references into a design direction your coding agent can follow.",
+      "kind": "Website research & context",
+      "bestFor": [
+        "Landing-page research",
+        "Section briefs",
+        "Design-system context"
+      ],
+      "categories": [
+        "websites",
+        "context"
+      ],
+      "tags": [
+        "design-context",
+        "sections-components",
+        "landing-pages",
+        "website-sections",
+        "design-systems",
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "unsection",
+      "name": "Unsection",
+      "url": "https://agentswipefile.com/resources/unsection/",
+      "officialUrl": "https://www.unsection.com/",
+      "description": "Find real website sections by the specific job a landing page needs to do.",
+      "kind": "Website section library",
+      "bestFor": [
+        "Hero structure",
+        "Pricing layouts",
+        "CTA and footer patterns"
+      ],
+      "categories": [
+        "websites"
+      ],
+      "tags": [
+        "sections-components",
+        "product-flows",
+        "website-sections"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "calltoinspiration",
+      "name": "CallToInspiration",
+      "url": "https://agentswipefile.com/resources/calltoinspiration/",
+      "officialUrl": "https://calltoinspiration.com/",
+      "description": "Explore interface patterns for forms, navigation and the small interactions around a task.",
+      "kind": "UI pattern gallery",
+      "bestFor": [
+        "Form inspiration",
+        "Dashboard patterns",
+        "UI state research"
+      ],
+      "categories": [
+        "websites",
+        "apps"
+      ],
+      "tags": [
+        "sections-components",
+        "product-flows",
+        "website-sections",
+        "product-ui"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "a1-gallery",
+      "name": "A1 Gallery",
+      "url": "https://agentswipefile.com/resources/a1-gallery/",
+      "officialUrl": "https://www.a1.gallery/",
+      "description": "Research websites, page sections, fonts and palettes, with documented agent access.",
+      "kind": "Website & section gallery",
+      "bestFor": [
+        "Website direction",
+        "Section research",
+        "Agent-assisted design"
+      ],
+      "categories": [
+        "websites",
+        "design"
+      ],
+      "tags": [
+        "sections-components",
+        "branding-type",
+        "landing-pages",
+        "website-sections",
+        "brand-identity"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "prettysites",
+      "name": "PrettySites",
+      "url": "https://agentswipefile.com/resources/prettysites/",
+      "officialUrl": "https://prettysites.io/",
+      "description": "Explore website references and accompanying prompts for an AI-assisted build.",
+      "kind": "Website prompts & references",
+      "bestFor": [
+        "Website starting points",
+        "Reference-led prompts",
+        "Visual direction"
+      ],
+      "categories": [
+        "websites",
+        "context"
+      ],
+      "tags": [
+        "prompts",
+        "design-context",
+        "landing-pages"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "landing-love",
+      "name": "landing.love",
+      "url": "https://agentswipefile.com/resources/landing-love/",
+      "officialUrl": "https://www.landing.love/",
+      "description": "Study animated landing pages through recorded website previews.",
+      "kind": "Animated website gallery",
+      "bestFor": [
+        "Motion direction",
+        "Landing-page pacing",
+        "Interaction inspiration"
+      ],
+      "categories": [
+        "websites"
+      ],
+      "tags": [
+        "video-motion",
+        "landing-pages",
+        "motion-interactions"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "oversight-supply-sections",
+      "name": "Oversight Supply Sections",
+      "url": "https://agentswipefile.com/resources/oversight-supply-sections/",
+      "officialUrl": "https://supply.madebyoversight.com/sections",
+      "description": "Explore individual website sections before choosing a layout or implementation direction.",
+      "kind": "Website section collection",
+      "bestFor": [
+        "Hero exploration",
+        "Section composition",
+        "Landing-page briefs"
+      ],
+      "categories": [
+        "websites",
+        "context"
+      ],
+      "tags": [
+        "sections-components",
+        "website-sections"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "detail",
+      "name": "Detail",
+      "url": "https://agentswipefile.com/resources/detail/",
+      "officialUrl": "https://detail.design/",
+      "description": "Study the small visual and interaction choices that make an interface feel considered.",
+      "kind": "Interface detail gallery",
+      "bestFor": [
+        "Microinteractions",
+        "Interaction details",
+        "Interface polish"
+      ],
+      "categories": [
+        "apps",
+        "websites",
+        "design"
+      ],
+      "tags": [
+        "sections-components",
+        "website-sections",
+        "product-ui",
+        "motion-interactions"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "the-component-gallery",
+      "name": "The Component Gallery",
+      "url": "https://agentswipefile.com/resources/the-component-gallery/",
+      "officialUrl": "https://component.gallery/",
+      "description": "Compare components across real design systems and inspect their original documentation.",
+      "kind": "Design-system component index",
+      "bestFor": [
+        "Component research",
+        "Accessible UI patterns",
+        "Design-system comparisons"
+      ],
+      "categories": [
+        "design",
+        "websites",
+        "context"
+      ],
+      "tags": [
+        "sections-components",
+        "website-sections",
+        "design-systems"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "design-systems-surf",
+      "name": "Design Systems Surf",
+      "url": "https://agentswipefile.com/resources/design-systems-surf/",
+      "officialUrl": "https://designsystems.surf/",
+      "description": "Explore published design systems, foundations and component documentation.",
+      "kind": "Design-system directory",
+      "bestFor": [
+        "Design-system research",
+        "Foundation references",
+        "Component conventions"
+      ],
+      "categories": [
+        "design",
+        "context"
+      ],
+      "tags": [
+        "sections-components",
+        "design-context",
+        "design-systems"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "details-so",
+      "name": "Details.so",
+      "url": "https://agentswipefile.com/resources/details-so/",
+      "officialUrl": "https://www.details.so/inspo",
+      "description": "Find website sections and small interface treatments to sharpen an original web direction.",
+      "kind": "Website craft & section library",
+      "bestFor": [
+        "Hero details",
+        "Transitions",
+        "Agent-assisted web research"
+      ],
+      "categories": [
+        "websites",
+        "context"
+      ],
+      "tags": [
+        "sections-components",
+        "video-motion",
+        "website-sections",
+        "motion-interactions"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "before-click",
+      "name": "before.click",
+      "url": "https://agentswipefile.com/resources/before-click/",
+      "officialUrl": "https://before.click/",
+      "description": "Compare App Store screenshots, onboarding, paywalls and icons, with an official ASO research skill.",
+      "kind": "App Store screenshot gallery",
+      "bestFor": [
+        "App Store creative",
+        "Onboarding and paywalls",
+        "ASO research"
+      ],
+      "categories": [
+        "apps",
+        "ads"
+      ],
+      "tags": [
+        "product-flows",
+        "agent-skills",
+        "product-ui"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "launch-videos-gallery",
+      "name": "Launch Videos Gallery",
+      "url": "https://agentswipefile.com/resources/launch-videos-gallery/",
+      "officialUrl": "https://launchvideos.gallery/",
+      "description": "Explore product launch videos and study how they introduce an idea.",
+      "kind": "Product launch video gallery",
+      "bestFor": [
+        "Launch storyboards",
+        "Product demos",
+        "Motion references"
+      ],
+      "categories": [
+        "social",
+        "ads"
+      ],
+      "tags": [
+        "video-motion",
+        "hooks"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "savee",
+      "name": "Savee",
+      "url": "https://agentswipefile.com/resources/savee/",
+      "officialUrl": "https://savee.com/",
+      "description": "Save and organize visual references, then bring documented connections into your creative workflow.",
+      "kind": "Visual inspiration & boards",
+      "bestFor": [
+        "Visual moodboards",
+        "Reference organization",
+        "Agent-connected visual research"
+      ],
+      "categories": [
+        "design",
+        "context"
+      ],
+      "tags": [
+        "branding-type"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "what-ships",
+      "name": "What Ships",
+      "url": "https://agentswipefile.com/resources/what-ships/",
+      "officialUrl": "https://whatships.com/",
+      "description": "Find startup launch videos linked to their original posts and product context.",
+      "kind": "Startup launch video index",
+      "bestFor": [
+        "Launch narrative",
+        "Demo pacing",
+        "Product reveal ideas"
+      ],
+      "categories": [
+        "social",
+        "ads"
+      ],
+      "tags": [
+        "video-motion",
+        "hooks"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "appllama",
+      "name": "Appllama",
+      "url": "https://agentswipefile.com/resources/appllama/",
+      "officialUrl": "https://appllama.io/",
+      "description": "Research real app screens and flows, with documented tools for agent-assisted exploration.",
+      "kind": "Mobile screen & flow library",
+      "bestFor": [
+        "Onboarding research",
+        "Paywall patterns",
+        "Mobile screen references"
+      ],
+      "categories": [
+        "apps",
+        "context"
+      ],
+      "tags": [
+        "product-flows",
+        "agent-skills",
+        "product-ui",
+        "motion-interactions"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "maxibestof",
+      "name": "MaxiBestOf",
+      "url": "https://agentswipefile.com/resources/maxibestof/",
+      "officialUrl": "https://maxibestof.one/",
+      "description": "Explore curated websites, their sections and the typography that gives them character.",
+      "kind": "Website & typography gallery",
+      "bestFor": [
+        "Website moodboards",
+        "Typography pairings",
+        "Section research"
+      ],
+      "categories": [
+        "websites",
+        "design"
+      ],
+      "tags": [
+        "branding-type",
+        "sections-components",
+        "landing-pages",
+        "website-sections",
+        "brand-identity"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "devault-design-md",
+      "name": "Devault DESIGN.md",
+      "url": "https://agentswipefile.com/resources/devault-design-md/",
+      "officialUrl": "https://devault.design/design-md",
+      "description": "Choose an extracted design language and export structured context for your build.",
+      "kind": "Agent-readable design systems",
+      "bestFor": [
+        "DESIGN.md context",
+        "Design tokens",
+        "Reference-led UI direction"
+      ],
+      "categories": [
+        "context",
+        "design"
+      ],
+      "tags": [
+        "design-context",
+        "website-sections",
+        "design-systems"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "katagami",
+      "name": "Katagami",
+      "url": "https://agentswipefile.com/resources/katagami/",
+      "officialUrl": "https://katagami.ai/",
+      "description": "Explore reusable design languages, art styles and writing references for creative agents.",
+      "kind": "Design language & style library",
+      "bestFor": [
+        "Design language selection",
+        "Image style briefs",
+        "Agent context"
+      ],
+      "categories": [
+        "context",
+        "design"
+      ],
+      "tags": [
+        "design-context",
+        "prompts",
+        "design-systems"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "inspo-mcp",
+      "name": "Inspo MCP",
+      "url": "https://agentswipefile.com/resources/inspo-mcp/",
+      "officialUrl": "https://inspomcp.dev/",
+      "description": "Give a coding agent website captures, reference components and extracted design context.",
+      "kind": "Website references for agents",
+      "bestFor": [
+        "Agent-led web research",
+        "DESIGN.md references",
+        "Component direction"
+      ],
+      "categories": [
+        "websites",
+        "context"
+      ],
+      "tags": [
+        "design-context",
+        "sections-components",
+        "landing-pages",
+        "website-sections",
+        "design-systems"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "ui-skills",
+      "name": "UI Skills",
+      "url": "https://agentswipefile.com/resources/ui-skills/",
+      "officialUrl": "https://www.ui-skills.com/",
+      "description": "Find installable agent skills for interface craft, accessibility and motion.",
+      "kind": "Design-engineering skill directory",
+      "bestFor": [
+        "UI review skills",
+        "Motion quality",
+        "Agent workflow discovery"
+      ],
+      "categories": [
+        "context",
+        "design"
+      ],
+      "tags": [
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "skills-sh",
+      "name": "skills.sh",
+      "url": "https://agentswipefile.com/resources/skills-sh/",
+      "officialUrl": "https://www.skills.sh/",
+      "description": "Discover agent skills and inspect their source before adding one to a workflow.",
+      "kind": "Agent skill directory",
+      "bestFor": [
+        "Skill discovery",
+        "Workflow research",
+        "Source inspection"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "prompts-chat",
+      "name": "prompts.chat",
+      "url": "https://agentswipefile.com/resources/prompts-chat/",
+      "officialUrl": "https://prompts.chat/",
+      "description": "Browse a community prompt library, formerly Awesome ChatGPT Prompts, and adapt public prompts to your own task.",
+      "kind": "Community prompt library",
+      "bestFor": [
+        "Prompt starting points",
+        "Agent instructions",
+        "Prompt research"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "prompts"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "adpromptlab",
+      "name": "AdPromptLab",
+      "url": "https://agentswipefile.com/resources/adpromptlab/",
+      "officialUrl": "https://www.adpromptlab.com/",
+      "description": "Explore AI ad creative references alongside their prompt and model context.",
+      "kind": "AI ad prompt gallery",
+      "bestFor": [
+        "Ad concept prompts",
+        "Image direction",
+        "Prompt comparison"
+      ],
+      "categories": [
+        "ads",
+        "context"
+      ],
+      "tags": [
+        "prompts"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "brand-guidelines-brandguidelines-net",
+      "name": "Brand Guidelines (brandguidelines.net)",
+      "url": "https://agentswipefile.com/resources/brand-guidelines-brandguidelines-net/",
+      "officialUrl": "https://www.brandguidelines.net/",
+      "description": "Explore published brand guidelines and compare how identity rules are explained.",
+      "kind": "Brand guideline directory",
+      "bestFor": [
+        "Brand-system research",
+        "Guideline structure",
+        "Identity presentation"
+      ],
+      "categories": [
+        "design",
+        "presentations"
+      ],
+      "tags": [
+        "branding-type",
+        "brand-identity"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "brand-new-underconsideration",
+      "name": "Brand New (UnderConsideration)",
+      "url": "https://agentswipefile.com/resources/brand-new-underconsideration/",
+      "officialUrl": "https://www.underconsideration.com/brandnew/",
+      "description": "Read commentary on identity work and compare the decisions behind a rebrand.",
+      "kind": "Brand identity editorial",
+      "bestFor": [
+        "Identity research",
+        "Logo critique",
+        "Rebrand narratives"
+      ],
+      "categories": [
+        "design"
+      ],
+      "tags": [
+        "branding-type",
+        "brand-identity"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "rebrand-gallery",
+      "name": "Rebrand Gallery",
+      "url": "https://agentswipefile.com/resources/rebrand-gallery/",
+      "officialUrl": "https://www.rebrand.gallery/",
+      "description": "Study rebrand reveals alongside their visual identity and studio context.",
+      "kind": "Rebrand & identity gallery",
+      "bestFor": [
+        "Rebrand reveal ideas",
+        "Identity moodboards",
+        "Typography direction"
+      ],
+      "categories": [
+        "design",
+        "social"
+      ],
+      "tags": [
+        "branding-type",
+        "video-motion",
+        "brand-identity"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "adsee-ai",
+      "name": "AdSee AI",
+      "url": "https://agentswipefile.com/resources/adsee-ai/",
+      "officialUrl": "https://www.adsee.ai/",
+      "description": "Research video ads by message and visual content, with documented ad-intelligence tools.",
+      "kind": "YouTube ad research",
+      "bestFor": [
+        "YouTube ad research",
+        "Hook analysis",
+        "Competitor creative briefs"
+      ],
+      "categories": [
+        "ads"
+      ],
+      "tags": [
+        "hooks",
+        "video-motion"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "darkugc",
+      "name": "DarkUGC",
+      "url": "https://agentswipefile.com/resources/darkugc/",
+      "officialUrl": "https://darkugc.com/",
+      "description": "Explore creator-style app videos by brand, creator and creative format.",
+      "kind": "App UGC video library",
+      "bestFor": [
+        "App UGC scripts",
+        "Creator formats",
+        "Short-form research"
+      ],
+      "categories": [
+        "ugc",
+        "social"
+      ],
+      "tags": [
+        "video-motion",
+        "hooks"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "the-artoo-swipe-file",
+      "name": "The Artoo Swipe File",
+      "url": "https://agentswipefile.com/resources/the-artoo-swipe-file/",
+      "officialUrl": "https://swipe.artoodesign.com/",
+      "description": "Study DTC static ads by format, awareness level and the emotion behind the message.",
+      "kind": "DTC static ad swipe file",
+      "bestFor": [
+        "Static ad concepts",
+        "Awareness-led messaging",
+        "DTC visual research"
+      ],
+      "categories": [
+        "ads"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "sprites-ads-library",
+      "name": "Sprites Ads Library",
+      "url": "https://agentswipefile.com/resources/sprites-ads-library/",
+      "officialUrl": "https://www.sprites.ai/ads-library",
+      "description": "Explore public ad examples with hook, CTA and creative context.",
+      "kind": "Cross-platform ad library",
+      "bestFor": [
+        "Cross-platform references",
+        "Hook comparison",
+        "Creative briefs"
+      ],
+      "categories": [
+        "ads"
+      ],
+      "tags": [
+        "hooks"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "hookest",
+      "name": "Hookest",
+      "url": "https://agentswipefile.com/resources/hookest/",
+      "officialUrl": "https://hookest.com/",
+      "description": "Find hook references and explore their patterns through documented research tools.",
+      "kind": "Short-form hook library",
+      "bestFor": [
+        "Opening hooks",
+        "Short-form scripts",
+        "Agent-assisted hook research"
+      ],
+      "categories": [
+        "social",
+        "ugc",
+        "context"
+      ],
+      "tags": [
+        "hooks",
+        "video-motion"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "trendtrack",
+      "name": "TrendTrack",
+      "url": "https://agentswipefile.com/resources/trendtrack/",
+      "officialUrl": "https://www.trendtrack.io/",
+      "description": "Research ecommerce ads, brands and messages with source-linked intelligence tools.",
+      "kind": "Ecommerce creative intelligence",
+      "bestFor": [
+        "Competitor research",
+        "Ad angles",
+        "Email and hook research"
+      ],
+      "categories": [
+        "ads",
+        "emails"
+      ],
+      "tags": [
+        "hooks"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "gethookd",
+      "name": "GetHookd",
+      "url": "https://agentswipefile.com/resources/gethookd/",
+      "officialUrl": "https://www.gethookd.ai/",
+      "description": "Research live ad references, organize boards and compare hooks and creative angles.",
+      "kind": "Ad intelligence & swipe boards",
+      "bestFor": [
+        "Meta ad references",
+        "Hook research",
+        "Creative briefs"
+      ],
+      "categories": [
+        "ads",
+        "ugc"
+      ],
+      "tags": [
+        "hooks"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "best-pitch-deck",
+      "name": "Best Pitch Deck",
+      "url": "https://agentswipefile.com/resources/best-pitch-deck/",
+      "officialUrl": "https://bestpitchdeck.com/",
+      "description": "Explore startup pitch decks and study the sequence of an investor story.",
+      "kind": "Startup pitch deck library",
+      "bestFor": [
+        "Pitch structure",
+        "Slide hierarchy",
+        "Fundraising narrative"
+      ],
+      "categories": [
+        "presentations"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "pttrns",
+      "name": "Pttrns",
+      "url": "https://agentswipefile.com/resources/pttrns/",
+      "officialUrl": "https://www.pttrns.com/",
+      "description": "Explore mobile interface patterns and organize screen references for a design task.",
+      "kind": "Mobile UI pattern library",
+      "bestFor": [
+        "Mobile patterns",
+        "Screen research",
+        "UI collections"
+      ],
+      "categories": [
+        "apps"
+      ],
+      "tags": [
+        "product-flows",
+        "product-ui"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "pricingsaas",
+      "name": "PricingSaaS",
+      "url": "https://agentswipefile.com/resources/pricingsaas/",
+      "officialUrl": "https://pricingsaas.com/",
+      "description": "Study SaaS pricing pages and changes in packaging before designing your own comparison.",
+      "kind": "SaaS pricing intelligence",
+      "bestFor": [
+        "Pricing-page research",
+        "Packaging comparisons",
+        "Plan change tracking"
+      ],
+      "categories": [
+        "websites",
+        "context"
+      ],
+      "tags": [
+        "product-flows"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "saas-landing-page",
+      "name": "SaaS Landing Page",
+      "url": "https://agentswipefile.com/resources/saas-landing-page/",
+      "officialUrl": "https://saaslandingpage.com/",
+      "description": "Compare SaaS websites and individual page patterns for a focused design brief.",
+      "kind": "SaaS landing page gallery",
+      "bestFor": [
+        "SaaS positioning",
+        "Landing-page structure",
+        "Pricing-page examples"
+      ],
+      "categories": [
+        "websites"
+      ],
+      "tags": [
+        "sections-components",
+        "product-flows",
+        "landing-pages",
+        "website-sections"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "paywall-screens-superwall",
+      "name": "Paywall Screens (Superwall)",
+      "url": "https://agentswipefile.com/resources/paywall-screens-superwall/",
+      "officialUrl": "https://www.paywallscreens.com/",
+      "description": "Explore mobile paywall screens by app category and subscription presentation.",
+      "kind": "Mobile paywall gallery",
+      "bestFor": [
+        "Paywall structure",
+        "Subscription messaging",
+        "Mobile offer hierarchy"
+      ],
+      "categories": [
+        "apps"
+      ],
+      "tags": [
+        "product-flows",
+        "product-ui"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "adapty-paywall-library",
+      "name": "Adapty Paywall Library",
+      "url": "https://agentswipefile.com/resources/adapty-paywall-library/",
+      "officialUrl": "https://adapty.io/paywall-library/",
+      "description": "Compare mobile paywall examples and the way apps present subscription choices.",
+      "kind": "Mobile paywall reference library",
+      "bestFor": [
+        "Paywall layouts",
+        "Offer framing",
+        "Mobile subscription research"
+      ],
+      "categories": [
+        "apps"
+      ],
+      "tags": [
+        "product-flows",
+        "product-ui"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "paywallpro",
+      "name": "PaywallPro",
+      "url": "https://agentswipefile.com/resources/paywallpro/",
+      "officialUrl": "https://www.paywallpro.app/",
+      "description": "Research paywall screens, version changes and onboarding references, with an open Markdown subset.",
+      "kind": "Paywall & onboarding intelligence",
+      "bestFor": [
+        "Paywall comparisons",
+        "Onboarding sequences",
+        "Agent-readable app research"
+      ],
+      "categories": [
+        "apps"
+      ],
+      "tags": [
+        "product-flows",
+        "design-context",
+        "product-ui",
+        "motion-interactions"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "sendfolio",
+      "name": "Sendfolio",
+      "url": "https://agentswipefile.com/resources/sendfolio/",
+      "officialUrl": "https://sendfolio.com/",
+      "description": "Study real ecommerce text messages by brand, industry and occasion.",
+      "kind": "SMS marketing archive",
+      "bestFor": [
+        "SMS offer research",
+        "Seasonal messages",
+        "Competitor messaging"
+      ],
+      "categories": [
+        "sms"
+      ],
+      "tags": [],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-21"
+    },
+    {
+      "id": "awesome-mcp-servers",
+      "name": "Awesome MCP Servers",
+      "url": "https://agentswipefile.com/resources/awesome-mcp-servers/",
+      "officialUrl": "https://github.com/punkpeye/awesome-mcp-servers",
+      "description": "A public GitHub README that lists Model Context Protocol servers by category.",
+      "kind": "MCP server repository list",
+      "bestFor": [
+        "Finding MCP servers by category",
+        "Comparing local and hosted server entries",
+        "Choosing what to review before install"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "url": "https://agentswipefile.com/resources/impeccable/",
+      "officialUrl": "https://impeccable.style/",
+      "description": "An installable design skill and CLI that gives a coding agent shared design rules, a detector, and project setup.",
+      "kind": "Design skill for coding agents",
+      "bestFor": [
+        "Giving a coding agent design rules",
+        "Checking an interface against documented detectors",
+        "Comparing install paths for a coding tool"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-24"
+    },
+    {
+      "id": "taste-skill",
+      "name": "Taste Skill",
+      "url": "https://agentswipefile.com/resources/taste-skill/",
+      "officialUrl": "https://github.com/leonxlnx/taste-skill",
+      "description": "An open-source skill that gives a coding agent researched frontend directions, reference images, and a browser check.",
+      "kind": "Frontend design skill",
+      "bestFor": [
+        "Briefing a coding agent on frontend taste",
+        "Reviewing a skill before install",
+        "Comparing Claude Code and Codex install paths"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "awesome-claude-code",
+      "name": "Awesome Claude Code",
+      "url": "https://agentswipefile.com/resources/awesome-claude-code/",
+      "officialUrl": "https://github.com/hesreallyhim/awesome-claude-code",
+      "description": "A community GitHub list of Claude Code skills, guides, hooks, agents, and related tools.",
+      "kind": "Claude Code resource list",
+      "bestFor": [
+        "Finding Claude Code skills and hooks",
+        "Comparing community agents and guides",
+        "Choosing what to review before install"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "awesome-agent-skills",
+      "name": "Awesome Agent Skills",
+      "url": "https://agentswipefile.com/resources/awesome-agent-skills/",
+      "officialUrl": "https://officialskills.sh/",
+      "description": "A public directory of agent skills from vendor teams and the community, with the list maintained in a VoltAgent GitHub repository.",
+      "kind": "Agent skill directory",
+      "bestFor": [
+        "Finding official and community agent skills",
+        "Comparing skills by the team that published them",
+        "Opening a skill page before installing it"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "anthropic-skills",
+      "name": "Anthropic Skills",
+      "url": "https://agentswipefile.com/resources/anthropic-skills/",
+      "officialUrl": "https://github.com/anthropics/skills",
+      "description": "Anthropic’s public repository of example Agent Skills, a skill template, and the Agent Skills specification.",
+      "kind": "Official agent skills repository",
+      "bestFor": [
+        "Reading official skill examples",
+        "Starting from the skill template",
+        "Checking a skill’s license before reuse"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "awesome-selfhosted",
+      "name": "Awesome-Selfhosted",
+      "url": "https://agentswipefile.com/resources/awesome-selfhosted/",
+      "officialUrl": "https://awesome-selfhosted.net/",
+      "description": "A directory of free software network services and web applications that can be hosted on your own server.",
+      "kind": "Self-hosted software directory",
+      "bestFor": [
+        "Finding self-hosted alternatives to a hosted service",
+        "Comparing free network software by category",
+        "Checking the project license before adoption"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "repos"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "free-for-dev",
+      "name": "free-for.dev",
+      "url": "https://agentswipefile.com/resources/free-for-dev/",
+      "officialUrl": "https://free-for.dev/",
+      "description": "A public list of software and hosted offerings that publish a free tier for developers.",
+      "kind": "Free developer-tier directory",
+      "bestFor": [
+        "Finding a free tier for an infrastructure task",
+        "Checking whether an offer is a tier or only a trial",
+        "Comparing categories such as cloud, email, and generative AI"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "repos"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "public-apis",
+      "name": "Public APIs",
+      "url": "https://agentswipefile.com/resources/public-apis/",
+      "officialUrl": "https://github.com/public-apis/public-apis",
+      "description": "A community GitHub list of public APIs, plus a section of MCP servers with install destinations.",
+      "kind": "Public API directory",
+      "bestFor": [
+        "Finding a public API by subject",
+        "Seeing which listed APIs publish an MCP server",
+        "Separating the list from its APILayer sponsorship"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "awesome-llm-apps",
+      "name": "Awesome LLM Apps",
+      "url": "https://agentswipefile.com/resources/awesome-llm-apps/",
+      "officialUrl": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "A public repository of open-source AI agent apps, agent skills, and RAG examples.",
+      "kind": "LLM app and skill repository",
+      "bestFor": [
+        "Finding an open-source agent example to study",
+        "Comparing starter agents and agent skills",
+        "Checking the Apache-2.0 repo before reuse"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "openalternative",
+      "name": "OpenAlternative",
+      "url": "https://agentswipefile.com/resources/openalternative/",
+      "officialUrl": "https://openalternative.co/",
+      "description": "A public directory of open-source alternatives to proprietary software, with a CC0 GitHub list maintained beside the site.",
+      "kind": "Open-source alternatives directory",
+      "bestFor": [
+        "Finding an open-source alternative to a proprietary tool",
+        "Comparing alternatives by category",
+        "Separating the directory from its sponsor slots"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "repos"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "awesome-copilot",
+      "name": "Awesome GitHub Copilot",
+      "url": "https://agentswipefile.com/resources/awesome-copilot/",
+      "officialUrl": "https://awesome-copilot.github.com/",
+      "description": "A public library of community agents, instructions, skills, hooks, workflows, and plugins for GitHub Copilot.",
+      "kind": "GitHub Copilot customization library",
+      "bestFor": [
+        "Finding a Copilot skill or instruction",
+        "Comparing agents and plugins before install",
+        "Reading the learning hub for customization concepts"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "mcp-reference-servers",
+      "name": "MCP reference servers",
+      "url": "https://agentswipefile.com/resources/mcp-reference-servers/",
+      "officialUrl": "https://github.com/modelcontextprotocol/servers",
+      "description": "The official repository of reference MCP server implementations maintained with the Model Context Protocol project.",
+      "kind": "MCP reference server repository",
+      "bestFor": [
+        "Reading a small reference MCP server",
+        "Seeing how an official SDK is used",
+        "Separating reference code from the public server registry"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "awesome-claude-code-subagents",
+      "name": "Awesome Claude Code Subagents",
+      "url": "https://agentswipefile.com/resources/awesome-claude-code-subagents/",
+      "officialUrl": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "description": "A public GitHub collection of Claude Code subagents grouped into category folders.",
+      "kind": "Claude Code subagent directory",
+      "bestFor": [
+        "Finding a Claude Code subagent by job",
+        "Reading a subagent file before installing it",
+        "Separating the list from its sponsor blocks"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "openai-cookbook",
+      "name": "OpenAI Cookbook",
+      "url": "https://agentswipefile.com/resources/openai-cookbook/",
+      "officialUrl": "https://developers.openai.com/cookbook",
+      "description": "Official example code and guides for common OpenAI API tasks, published as a website and a MIT-licensed repository.",
+      "kind": "OpenAI API cookbook",
+      "bestFor": [
+        "Finding an official example for an API task",
+        "Reading a cookbook page as Markdown",
+        "Seeing what an example assumes before running it"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "prompts",
+        "repos"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "claude-cookbooks",
+      "name": "Claude Cookbooks",
+      "url": "https://agentswipefile.com/resources/claude-cookbooks/",
+      "officialUrl": "https://github.com/anthropics/claude-cookbooks",
+      "description": "Anthropic’s public collection of notebooks and guides for building with the Claude API.",
+      "kind": "Claude API cookbook",
+      "bestFor": [
+        "Finding a Claude API recipe to study",
+        "Comparing classification, summarization, and vision examples",
+        "Seeing the account boundary before running a notebook"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "prompts",
+        "repos"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "fabric-patterns",
+      "name": "Fabric patterns",
+      "url": "https://agentswipefile.com/resources/fabric-patterns/",
+      "officialUrl": "https://github.com/danielmiessler/Fabric/tree/main/data/patterns",
+      "description": "The pattern directory in Daniel Miessler’s Fabric project: a public collection of task-sized prompts, plus a CLI that can run them.",
+      "kind": "Prompt pattern library",
+      "bestFor": [
+        "Finding a prompt pattern for a writing or analysis task",
+        "Reading a pattern file before using it",
+        "Seeing the CLI boundary before installing Fabric"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "prompts",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "raycast-prompt-explorer",
+      "name": "Raycast Prompt Explorer",
+      "url": "https://agentswipefile.com/resources/raycast-prompt-explorer/",
+      "officialUrl": "https://ray.so/prompts",
+      "description": "Raycast’s public explorer of AI prompts, grouped by category, with a control to add a selection to the Raycast app.",
+      "kind": "Prompt explorer",
+      "bestFor": [
+        "Browsing prompts by task category",
+        "Comparing prompt titles before importing one",
+        "Keeping the Raycast app requirement separate from reading the page"
+      ],
+      "categories": [
+        "context"
+      ],
+      "tags": [
+        "prompts"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-10-23"
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "name": "UI UX Pro Max",
+      "url": "https://agentswipefile.com/resources/ui-ux-pro-max/",
+      "officialUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An open-source skill and CLI that searches a UI style, palette, type, and stack database and can write a project design-system file.",
+      "kind": "UI design skill",
+      "bestFor": [
+        "Briefing a coding agent on UI direction",
+        "Comparing the free skill with the described premium tier",
+        "Reviewing a skill before install"
+      ],
+      "categories": [
+        "design",
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "design-context",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-24"
+    },
+    {
+      "id": "mcp-for-blender",
+      "name": "MCP for Blender",
+      "url": "https://agentswipefile.com/resources/mcp-for-blender/",
+      "officialUrl": "https://github.com/ahujasid/mcp-for-blender",
+      "description": "A third-party Blender addon and MCP server that lets a coding agent create and edit a 3D scene. It is not a Blender Foundation product.",
+      "kind": "Blender MCP addon",
+      "bestFor": [
+        "Reviewing a Blender MCP before install",
+        "Separating the free addon from paid 3D generation",
+        "Checking which clients the README names"
+      ],
+      "categories": [
+        "design"
+      ],
+      "tags": [
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-24"
+    },
+    {
+      "id": "img2threejs",
+      "name": "img2threejs",
+      "url": "https://agentswipefile.com/resources/img2threejs/",
+      "officialUrl": "https://github.com/img2threejs/img2threejs",
+      "description": "A skill that turns one reference image into procedural Three.js code, plus a public gallery of code-built model demos.",
+      "kind": "Image-to-Three.js skill",
+      "bestFor": [
+        "Reviewing an image-to-3D skill before install",
+        "Opening a code-built Three.js demo",
+        "Seeing which agent hosts the README names"
+      ],
+      "categories": [
+        "design"
+      ],
+      "tags": [
+        "repos",
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-24"
+    },
+    {
+      "id": "video-shotcraft",
+      "name": "video-shotcraft",
+      "url": "https://agentswipefile.com/resources/video-shotcraft/",
+      "officialUrl": "https://vincentwei1021.github.io/video-shotcraft/",
+      "description": "A public gallery of motion-recipe cards for product videos, with a skill that builds Remotion films from your own pages and copy.",
+      "kind": "Product-video shot library",
+      "bestFor": [
+        "Browsing product-video shot recipes",
+        "Reviewing a Remotion skill before install",
+        "Checking audio and Remotion license limits"
+      ],
+      "categories": [
+        "design"
+      ],
+      "tags": [
+        "video-motion",
+        "repos",
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-24"
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "url": "https://agentswipefile.com/resources/hyperframes/",
+      "officialUrl": "https://github.com/heygen-com/hyperframes",
+      "description": "An open-source framework that renders HTML, CSS, and seekable animation to MP4, with agent skills for that production loop.",
+      "kind": "HTML-to-video framework",
+      "bestFor": [
+        "Reading how an agent is told to make an HTML video",
+        "Comparing the authoring model with Remotion",
+        "Reviewing skills before install"
+      ],
+      "categories": [
+        "design"
+      ],
+      "tags": [
+        "video-motion",
+        "repos",
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-24"
+    },
+    {
+      "id": "penpot",
+      "name": "Penpot",
+      "url": "https://agentswipefile.com/resources/penpot/",
+      "officialUrl": "https://penpot.app/",
+      "description": "A design and prototype platform with native design tokens, self-hosting, and an official MCP server for the open file.",
+      "kind": "Open-source design platform",
+      "bestFor": [
+        "Reading a design file as tokens and code",
+        "Comparing Penpot cloud plans",
+        "Reviewing the MCP setup before connecting it"
+      ],
+      "categories": [
+        "design"
+      ],
+      "tags": [
+        "repos",
+        "design-systems"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-24"
+    },
+    {
+      "id": "remotion",
+      "name": "Remotion",
+      "url": "https://agentswipefile.com/resources/remotion/",
+      "officialUrl": "https://www.remotion.dev/",
+      "description": "A React framework for making videos in code, with official agent skills. Individuals and organizations of up to three people can use the free license.",
+      "kind": "React video framework",
+      "bestFor": [
+        "Making a video in React",
+        "Installing the official Remotion skills after review",
+        "Checking whether a company license is required"
+      ],
+      "categories": [
+        "design"
+      ],
+      "tags": [
+        "video-motion",
+        "repos",
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-24"
+    },
+    {
+      "id": "lemo-opuscar",
+      "name": "Lemo-Opuscar",
+      "url": "https://agentswipefile.com/resources/lemo-opuscar/",
+      "officialUrl": "https://lemomo-ai.github.io/lemo-opuscar/",
+      "description": "A gallery of film styles made in code, each with a style prompt and a demo film, plus a Claude skill that directs a new film.",
+      "kind": "Code-made film style library",
+      "bestFor": [
+        "Browsing code-made film styles",
+        "Reading a style prompt before adapting it",
+        "Reviewing the Claude skill before install"
+      ],
+      "categories": [
+        "design"
+      ],
+      "tags": [
+        "video-motion",
+        "prompts",
+        "repos",
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-24"
+    },
+    {
+      "id": "diagram-design",
+      "name": "Diagram Design",
+      "url": "https://agentswipefile.com/resources/diagram-design/",
+      "officialUrl": "https://diagramdesign.dev/",
+      "description": "An agent skill that writes one self-contained HTML and SVG diagram, with a public gallery of diagram types.",
+      "kind": "Diagram design skill",
+      "bestFor": [
+        "Reviewing a diagram skill before install",
+        "Seeing the published diagram types",
+        "Checking what the skill sends over the network"
+      ],
+      "categories": [
+        "design"
+      ],
+      "tags": [
+        "repos",
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-10-24"
+    }
+  ]
+}

@@ -164,6 +164,24 @@ body{background:var(--paper) url('/images/beige-fine-grain-v2.webp') repeat;back
 @media(max-width:700px){.studio-collection-heading h1{font-size:27px;max-width:none}.studio-collection-heading .category-description{font-size:12px;line-height:1.6;margin-top:4px}.studio-collection-heading{padding:8px 0}.studio-collection-heading>div{margin-top:6px}.studio-collection-heading .breadcrumbs{margin-bottom:10px}.studio-card .access-tag{font-size:11px}}
 .access-tag.review-tag,.tag.review-tag{background:#f6e7cf;color:#6a4b16}
 .studio-card .access-tag.review-tag,.studio-inspector .access-tag.review-tag{background:#f6e7cf;color:#6a4b16}
+.newsletter-block{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;margin:28px 0;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:#f0ede6}
+.newsletter-block h2{margin:0 0 6px;font-size:22px}
+.newsletter-block p{margin:0;max-width:62ch;color:#344460}
+.newsletter-block form{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.newsletter-block label{display:grid;gap:6px;font-size:12px;font-weight:700}
+.newsletter-block input{min-height:44px;min-width:220px;padding:10px 12px;border:1px solid #bfb7a8;border-radius:8px;background:#fffefa;font:400 14px Manrope,system-ui,sans-serif;color:var(--ink)}
+.newsletter-compact{margin:0 0 22px}
+.site-footer .newsletter-block{width:calc(100% - 96px);max-width:1296px;margin:22px auto 0}
+.studio-footer .newsletter-block{margin:8px 0 22px}
+.badge-snippet img,.badge-resource img{display:block;margin:12px 0}
+.badge-markdown,.config-snippet,.badge-resource pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;border-radius:10px;background:#f0ede6}
+.badge-resource{padding:18px 0;border-top:1px solid var(--line)}
+.badge-resource h3,.badge-resource h4{margin-bottom:8px}
+.pack-steps{display:grid;gap:18px;padding:0;list-style:none}
+.pack-steps li{padding:16px 0;border-top:1px solid var(--line)}
+.pack-steps h3{margin-bottom:6px}
+.pack-meta{color:#49546b;font-size:13px}
+@media(max-width:700px){.site-footer .newsletter-block{width:calc(100% - 36px)}.newsletter-block input,.newsletter-block .button{width:100%}}
 
 .direct-answer{color:var(--ink);font-size:17px;line-height:1.7;max-width:68ch}
 .checked-line{font-size:13px;color:#49546b;margin-top:14px}
