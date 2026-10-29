@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 import os
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
+from display import public_text
 import starter_prompts
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -72,17 +73,18 @@ for file in OUT.rglob('*.html'):
         assert listing['numberOfItems']==len(cards)
         assert names==[item['name'] for item in listing['itemListElement']],file
         for card in cards:
-            categories=source[card['data-resource']]['categories']
-            tags=card.select('.card-asset-tags .asset-tag')
-            assert [tag['href'] for tag in tags]==['/libraries/'+category+'/' for category in categories],f'Asset tags disagree with reviewed categories: {file}'
+            assert not card.select('.asset-tag'),f'Category pills should stay off resource tiles: {file}'
+            assert not card.select('.fact-chip'),file
+            tile=card.get_text(' ',strip=True)
+            assert 'Checked' not in tile and 'Quick look' not in tile,file
         for i,(item,card) in enumerate(zip(listing['itemListElement'],cards),1):
-            assert item['position']==i and item['url']==SITE+card.select_one('.card-title')['href']
+            assert item['position']==i and item['url']==SITE+card.select_one('a.card-open')['href']
             resource=source[card['data-resource']]
             assert item['image']['url']==SITE+card.select_one('.vendor-icon')['src']==SITE+resource['icon']
             assert item.get('description')==('Featured resource' if resource['featured'] else None)
             assert item['image']['caption']==resource['name']+' logo'
             template=soup.select_one(f'template[data-inspector-template="{card["data-resource"]}"]')
-            assert template and str(template.select_one('.inspector-brief').string)==source[card['data-resource']]['agentPrompt']
+            assert template and str(template.select_one('.inspector-brief').string)==public_text(source[card['data-resource']]['agentPrompt'])
         counts['collections']+=1
         if '/libraries/' in canonical or '/collections/' in canonical:
             topic=lookup[page['about']['@id']]
@@ -92,7 +94,7 @@ for file in OUT.rglob('*.html'):
         slug=urlparse(canonical).path.strip('/').split('/')[-1]
         resource=source[slug]
         assert resource['description'] in soup.get_text(' ',strip=True)
-        assert resource['agentPrompt'] in soup.select_one('.prompt-copy').get_text()
+        assert public_text(resource['agentPrompt']) in soup.select_one('.prompt-copy').get_text()
         assert soup.select_one('link[rel=alternate][type="text/markdown"]')['href']==SITE+'/resources/'+slug+'.md'
         for plan in resource['workflow']['pricing']['plans']:
             assert plan['price'] in soup.get_text(' ',strip=True) and plan['billing'] in soup.get_text(' ',strip=True)
@@ -184,7 +186,7 @@ for r in catalog['resources']:
     assert all(facts[k]==source[r['slug']][k] for k in facts),r['slug']
     assert 'starterPrompts' not in source[r['slug']]
     md=(OUT/'resources'/f'{r["slug"]}.md').read_text()
-    assert r['agentPrompt'] in md and r['workflow']['pricing']['summary'] in md
+    assert public_text(r['agentPrompt']) in md and r['workflow']['pricing']['summary'] in md
     assert r['starterPrompts']['directAnswer'] in md
     for prompt in r['starterPrompts']['prompts']:
         assert prompt['prompt'] in md and prompt['title'] in md

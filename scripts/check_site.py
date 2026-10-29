@@ -5,6 +5,7 @@ import json
 import os
 import re
 from bs4 import BeautifulSoup
+from display import public_text
 
 ROOT=Path(__file__).resolve().parents[1]
 DIST=Path(os.environ.get('BUILD_DIR',str(ROOT/'dist'))).resolve()
@@ -68,7 +69,7 @@ assert len({r['slug'] for r in resources})==len(resources)
 for r in resources:
     assert (DIST/'resources'/r['slug']/'index.html').exists()
     md=DIST/'resources'/f'{r["slug"]}.md'
-    assert md.exists() and r['agentPrompt'] in md.read_text()
+    assert md.exists() and public_text(r['agentPrompt']) in md.read_text()
     assert parse_qs(urlparse(r['outboundUrl']).query)['utm_source']==['agentswipefile']
     assert r['bestFor'] and r['editorialNote'] and r['checkedAt']
 for p in DIST.rglob('*'):

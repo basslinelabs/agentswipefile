@@ -11,7 +11,7 @@ Mark every gate pass/fail/unknown with supporting evidence. Unknown core identit
 3. **Duplicate resolved:** no second listing for the same resource; distinct same-vendor offerings require distinct scope and rationale.
 4. **Minimum evidence:** description, intended job, source/access boundary and classification are source backed. Unknown optional pricing or connector facts may remain unknown. Unknown core usefulness cannot be hidden by a polished card.
 5. **Hard requirements met:** for constrained discovery, e.g. a full free library or specific client MCP. If a candidate fails, do not silently relax the user's constraint; retain it only as an explicitly separated alternative when useful.
-6. **Honest access and media:** no invented account tests, borrowed parent capabilities, fabricated product screenshot, copied proprietary library or unsupported reuse rights. If required media cannot be acquired, defer the production-ready listing and retain the researched draft.
+6. **Honest access and media:** no invented account tests, borrowed parent capabilities, fabricated product screenshot, copied proprietary library or unsupported reuse rights. If required media cannot be acquired, defer the production-ready listing and retain the researched draft. Keep `reviewBeforeInstalling` on the record when an install needs a closer read, and do not render that flag.
 
 ## 2. Usefulness rubric
 

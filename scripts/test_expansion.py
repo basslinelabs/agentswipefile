@@ -1,15 +1,87 @@
 """Guard the expansion's evidence boundaries and incumbent data fidelity."""
 from pathlib import Path
-import json,unittest
+import json,unittest,copy
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
 RES=json.loads((ROOT/'data/resources.json').read_text());BY={r['slug']:r for r in RES}
 BASE=json.loads((ROOT/'research/catalog-expansion-43/baseline-resources.json').read_text())
 TOPICS=json.loads((ROOT/'data/subcategories.json').read_text())
 COLLECTIONS=json.loads((ROOT/'data/collections.json').read_text())
+SHOT_CORE=('url','kind','checkedAt')
+PROVENANCE={'thumbnail','sourceUrl','capturedAt','viewport','method'}
+REFERO_SKILL_ACCESS={
+ 'label':'Refero Skill',
+ 'url':'https://doc.refero.design/skill/overview?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=refero',
+ 'status':'Vendor documented; connection not tested',
+}
+REFERO_SKILL_CAP={'status':'documented','freeAccess':False,'checkedAt':'2026-10-27'}
+REFERO_SKILL_LIMIT='On 2026-10-27 the pricing HTML shell had no plan text. The public JavaScript named Refero Skill, and the Pro included list already says Refero MCP and Refero Skill. The skill was not installed. Pricing amounts were not re-checked that day.'
+
+def without_taxonomy(record):
+ return {k:v for k,v in record.items() if k not in ('subcategories','collections','sectionTypes')}
+
 class ExpansionTests(unittest.TestCase):
+ def assert_screenshot(self,record):
+  shot=record['workflow']['screenshot']
+  extra=set(shot)-set(SHOT_CORE)
+  self.assertTrue(extra<=PROVENANCE,record['slug'])
+  self.assertEqual(shot['kind'],'source-page preview')
+  self.assertEqual(shot['url'],record['image'])
+  self.assertTrue((ROOT/'static'/record['image'].lstrip('/')).is_file(),record['slug'])
+  if not extra:return
+  self.assertEqual(extra,PROVENANCE,record['slug'])
+  self.assertEqual(shot['sourceUrl'],record['url'])
+  self.assertEqual(shot['viewport'],'1280x800')
+  self.assertEqual(shot['capturedAt'],'2026-10-27')
+  self.assertEqual(shot['method'],'headless Chrome')
+  self.assertTrue(shot['thumbnail'].startswith('/images/thumbs/'))
+  self.assertTrue((ROOT/'static'/shot['thumbnail'].lstrip('/')).is_file(),record['slug'])
+
+ def comparable(self,record):
+  data=copy.deepcopy(without_taxonomy(record))
+  shot=data['workflow']['screenshot']
+  data['workflow']['screenshot']={k:shot[k] for k in SHOT_CORE}
+  return data
+
+ def assert_refero_skill_is_the_only_incumbent_change(self,old,new):
+  current=self.comparable(new)
+  skill_access=[a for a in current['access'] if a['label']=='Refero Skill']
+  self.assertEqual(skill_access,[REFERO_SKILL_ACCESS])
+  current['access']=[a for a in current['access'] if a['label']!='Refero Skill']
+  skill_cap=current['workflow']['capabilities'].pop('skills')
+  self.assertEqual(skill_cap,REFERO_SKILL_CAP)
+  skill_ints=[i for i in current['workflow']['integrations'] if i['kind']=='skills']
+  self.assertEqual(len(skill_ints),1)
+  integ=skill_ints[0]
+  self.assertEqual(integ['label'],'Refero Skill')
+  self.assertEqual(integ['scope'],'resource')
+  self.assertEqual(integ['status'],'documented')
+  self.assertIs(integ['connectionTested'],False)
+  self.assertEqual(integ['checkedAt'],'2026-10-27')
+  self.assertTrue(integ['url'].startswith('https://doc.refero.design/skill/overview'))
+  self.assertIn('not installed',integ['evidenceSummary'].lower())
+  self.assertIn('Pro',integ['requirements'])
+  self.assertIn('did not install',integ['requirements'])
+  current['workflow']['integrations']=[i for i in current['workflow']['integrations'] if i['kind']!='skills']
+  skill_limits=[x for x in current['workflow']['limitations'] if x==REFERO_SKILL_LIMIT]
+  self.assertEqual(skill_limits,[REFERO_SKILL_LIMIT])
+  self.assertIn('was not installed',skill_limits[0])
+  self.assertIn('Pricing amounts were not re-checked',skill_limits[0])
+  current['workflow']['limitations']=[x for x in current['workflow']['limitations'] if x!=REFERO_SKILL_LIMIT]
+  for plan in current['workflow']['pricing']['plans']:
+   if plan['name'].startswith('Pro '):
+    self.assertTrue(any('Refero Skill' in item for item in plan['included']))
+  self.assertEqual(old,current)
+
  def test_incumbent_facts_preserved(self):
-  for old in BASE:self.assertEqual(old,{k:v for k,v in BY[old['slug']].items() if k not in ['subcategories','collections','sectionTypes']})
+  for old in BASE:
+   new=BY[old['slug']]
+   self.assert_screenshot(new)
+   if old['slug']=='refero':
+    self.assert_refero_skill_is_the_only_incumbent_change(without_taxonomy(old),new)
+   else:
+    self.assertEqual(without_taxonomy(old),self.comparable(new))
+
  def test_all_candidates_have_evidence_and_local_media(self):
   manifest=json.loads((ROOT/'research/catalog-expansion-43/manifest.json').read_text())
   prior,repos_batch,design_batch=3,15,9
