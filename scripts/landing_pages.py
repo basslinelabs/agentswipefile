@@ -37,6 +37,7 @@ GUIDE_LINKS = {
 }
 LLMS = ''
 BY_PATH = {}
+PICKS = {}
 
 def words(text):
     return re.findall(r"[A-Za-z0-9][A-Za-z0-9'’.-]*", text)
@@ -227,7 +228,7 @@ def with_toc(body):
     return nav + body
 
 def quick_picks(B, path):
-    slugs = GROUPS.get(path, [])
+    slugs = PICKS.get(path) or GROUPS.get(path, [])
     if not slugs:
         return ''
     cards = []
@@ -252,39 +253,8 @@ def page_shell(B, page, body, schemas, md):
 # Page bodies are built by functions so catalog placeholders stay in one place.
 
 def claude(B):
-    slugs = ['marketing-skills', 'before-click', 'anthropic-skills', 'awesome-agent-skills', 'skills-sh', 'marketing-mcp', 'hookest', 'foreplay', 'gethookd', 'trendtrack']
-    columns = ['name', 'kind', 'job', 'skill', 'mcp', 'clients', 'free', 'price', 'checked']
-    intro = '''<section><h2>What a Claude skill is, and what it is not</h2>
-<p>On this site, a skill is a documented instruction folder. An MCP server is a documented connector. A prompt library is a set of prompts. Those are different records, and a documented connection was not run.</p>
-<table class="compare-table"><thead><tr><th>Kind</th><th>What the catalog means</th><th>Example</th></tr></thead><tbody>
-<tr><td>Skill</td><td>Instructions a host can read</td><td><a href="/resources/marketing-skills/">Marketing Skills</a></td></tr>
-<tr><td>MCP</td><td>A connector the vendor documents</td><td><a href="/resources/foreplay/">Foreplay</a></td></tr>
-<tr><td>Prompt library</td><td>Prompts, without a documented connector</td><td><a href="/resources/adpromptlab/">AdPromptLab</a></td></tr>
-</tbody></table>
-<p>Anthropic Skills is the official examples repository in the catalog. Awesome Agent Skills and skills.sh are directories. Marketing Skills is a public GitHub collection whose summary says to read the current license.</p></section>'''
-    setup = '''<section><h2>A simple DTC setup</h2>
-<p>For copy, start with Marketing Skills and keep the claims your own. For paid social, use an ad record that documents an MCP, such as Foreplay, GetHookd, or TrendTrack, and read the plan limits on that record. For app screenshots and paywalls, before.click documents a skill and a public gallery. Paid tiers for before.click are not established.</p>
-<p>Before you install, read the source, the license, and what the skill can run. Records that flag an install say to read the source first. The free <a href="/skill/">Agent Swipe File skill</a> only shortlists this directory. It does not install these tools.</p></section>'''
-    blocks = []
-    md = ['## Shortlist', '']
-    for slug in slugs:
-        html_block, text = resource_block(slug)
-        blocks.append(html_block)
-        md.append(text)
-    prompt = resource_block('adpromptlab')[0]
-    body = intro + '<section class="compare-section"><h2>The shortlist at a glance</h2><p>The order is a reading order for DTC research. It is not a rank.</p>' + table(slugs, columns) + '</section><section><h2>Records in the shortlist</h2>' + ''.join(blocks) + '<h3>AdPromptLab</h3>' + prompt + '</section>' + setup
-    entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in slugs]
-    faqs = [
-        ('What are the best Claude skills for marketing?', 'This page does not rank skills. {{marketing-skills.link}} is a public collection for copy and content work. {{anthropic-skills.link}} is the official examples repository, and its summary says many skills are Apache 2.0 while document skills are source-available. Pair a skill with an ad record that documents an MCP, such as {{foreplay.link}}.'),
-        ('How do I add a marketing skill to Claude Code?', 'This directory did not run an installer, and the records do not share one command. {{anthropic-skills.link}} names Claude Code as a documented client. Read that README and the skill folder, and read the source where the record says an install needs a closer look.'),
-        ('What is the difference between a Claude skill and an MCP server?', 'A skill is instructions the agent reads. An MCP server is a connector the vendor documents. {{marketing-skills.link}} documents a skill and does not document an MCP. {{foreplay.link}} documents an MCP and does not document a skill.'),
-        ('Are there free Claude skills for marketing on GitHub?', '{{marketing-skills.link}} publishes instructions in a public GitHub repository, and the summary says to read the current license. {{awesome-agent-skills.link}} is a public MIT list. Free to read is not a license for every tool a list links to.'),
-        ('Can Claude skills help with Meta ads or ad creative?', 'No record in this shortlist is only a Meta ads skill. {{gethookd.link}} documents ad references, and its pricing display says API and MCP depend on tier and billing cycle. {{meta-ad-library.link}} is the official library. An active ad is not proof that it performed.'),
-        ('Do Claude skills work in Codex, Cursor, or other agents?', '{{anthropic-skills.link}} names Claude Code and Claude. {{skills-sh.link}} names Claude, Cursor, Codex, GitHub Copilot, Windsurf, Gemini, and Cline. A client list is what the record documents. This directory did not test those hosts.'),
-        ('Is it safe to install a Claude skill from GitHub?', 'Read the files and the license first. {{anthropic-skills.link}} and {{awesome-agent-skills.link}} say to read the files before an install. This directory did not install them. Keep your own product claims and brand assets.'),
-    ]
-    faqs = [(q, fill(a)) for q, a in faqs]
-    return body, [item_list('Claude skills for marketing shortlist', entries), faq_schema(faqs)], '\n'.join(md), faq_html(faqs)
+    from claude_skills_marketing import build
+    return build(B)
 
 def faq_html(faqs):
     return '<section><h2>FAQ</h2>' + ''.join(f'<article class="faq-item"><h3>{E(q)}</h3><p>{a}</p></article>' for q, a in faqs) + '</section>'
@@ -520,7 +490,7 @@ def mobbin_alts(B):
     return body, [item_list('Mobbin alternatives in reading order', entries), faq_schema(faqs)], '\n'.join(md), faq_html(faqs)
 
 PAGES = [
-    {'path': '/guides/claude-skills-for-marketing/', 'nav': 'Claude skills for marketing', 'title': "Claude Skills for Marketing: A DTC Team's Shortlist", 'h1': 'Claude skills for marketing: a shortlist for DTC teams', 'meta': 'Claude skills and MCP tools for marketing, compared for DTC teams: what each does, what is free, and how to pair them with real ad references.', 'answer': 'Claude skills for marketing are reusable SKILL.md folders, not one official marketing pack. This shortlist starts with Marketing Skills for copy and content, Anthropic Skills for the file format, and cataloged ad libraries whose records document an MCP. Every price and access cell comes from that resource record. We did not install or run these tools.', 'method': 'Facts in the tables come from each resource record. We did not install, sign in, or run these tools.', 'related': [('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/libraries/ads/', 'Ads library'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/skill/', 'The directory skill'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': claude, 'deck': 'A DTC shortlist of cataloged marketing skills and ad connectors.'},
+    {'path': '/guides/claude-skills-for-marketing/', 'nav': 'Claude skills for marketing', 'title': 'Claude Skills for Marketing: A DTC Creative-System Shortlist', 'h1': 'Claude skills for marketing: a shortlist for DTC creative systems', 'meta': 'Claude skills for marketing, grouped for DTC brand teams by job: copy, landing pages, brand design, email, ads, and product video.', 'answer': 'Claude skills for marketing are reusable instruction folders, not one official DTC pack. This page groups catalog records by job: copy, landing pages, brand design, email, ads, and product video. Marketing Skills is the copy collection. Other rows are separate records. The order is a reading order, not a rank.', 'method': 'Facts come from each resource record. A row is a skill only when that record documents a skill. We did not install a skill, sign in, or run a tool.', 'related': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/email-inspiration-by-campaign/', 'Email inspiration by campaign'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/skill/', 'The directory skill')], 'build': claude, 'deck': 'A DTC reading order of catalog records for copy, landing pages, brand design, email, ads, and product video.'},
     {'path': '/guides/ad-swipe-file/', 'nav': 'Ad swipe file', 'title': 'Ad Swipe File: Static and DTC Ad Libraries Compared', 'h1': 'Ad swipe file: where to find DTC ad examples and how to keep your own', 'meta': 'Where to find DTC and static ad examples, and which swipe file tools let you save, tag and hand ads to an AI agent. Free and paid options compared.', 'answer': 'An ad swipe file is a set of ads you study before a new brief. The Artoo Swipe File records DTC static ads by format, awareness, and emotion. Meta Ad Library is the official source for current ads. Foreplay, Swipekit, and GetHookd describe saving or organizing and document a connector. We did not sign in or embed ads.', 'method': 'Facts come from each resource record. A save cell is filled only when the record says save or organize. We did not sign in, embed ads, or test a connector.', 'related': [('/libraries/ads/', 'Ads library'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': ads, 'deck': 'Browse official and curated ad libraries, and see which records describe saving your own.'},
     {'path': '/guides/design-inspiration-mcp/', 'nav': 'Mobbin MCP', 'title': 'Mobbin MCP and Design Inspiration MCP Servers Compared', 'h1': 'Mobbin MCP and other design inspiration MCP servers', 'meta': 'Mobbin MCP and other design inspiration MCP servers for Claude, Cursor, or Codex, including what is free, what needs a plan, and Penpot MCP.', 'answer': "Mobbin MCP is a documented connector for Mobbin's app and web references, and the record says its beta usage terms can change. This page compares other cataloged design servers, including Penpot's current Help Center MCP. The older penpot-mcp repository is a separate archived repo. Table cells come from each record. We did not connect a server.", 'method': 'Facts come from each resource record. We did not connect, authenticate, or test a server. The list order groups jobs. It is not a rank.', 'related': [('/guides/design-md/', 'DESIGN.md'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': design_mcp, 'deck': 'Mobbin MCP and other cataloged design MCP servers, including Penpot.'},
     {'path': '/compare/remotion-vs-hyperframes/', 'nav': 'Remotion vs HyperFrames', 'title': 'Remotion vs HyperFrames: Code-to-Video for AI Agents', 'h1': 'Remotion vs HyperFrames: which code-to-video framework should your agent use?', 'meta': 'Remotion vs HyperFrames for AI video: how each works, license and pricing facts, the Remotion Claude skill, and which fits your team.', 'answer': 'Remotion and HyperFrames both turn code into video, and both document agent skills. The Remotion Claude skill is a separate repository cited on the Remotion record. Remotion\'s MCP is marked needs review and described as deprecated. HyperFrames is Apache-2.0 and published by HeyGen. This comparison uses catalog records. We did not render a video.', 'method': 'Facts come from each resource record. We did not install either project or render a video. HyperFrames\' own comparison is labeled as its own claim.', 'related': [('/collections/repos/', 'Repos'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': remotion, 'deck': 'A side-by-side of Remotion and HyperFrames from catalog records.'},
@@ -531,7 +501,7 @@ PAGES = [
 ]
 
 GROUPS = {
-    '/guides/claude-skills-for-marketing/': ['marketing-skills', 'before-click', 'anthropic-skills', 'awesome-agent-skills', 'skills-sh', 'marketing-mcp', 'hookest', 'foreplay', 'gethookd', 'trendtrack', 'adpromptlab', 'meta-ad-library'],
+    '/guides/claude-skills-for-marketing/': [],
     '/guides/ad-swipe-file/': ['the-artoo-swipe-file', 'sprites-ads-library', 'swipe-worthy', 'motion-creative-strategy-library', 'meta-ad-library', 'tiktok-creative-center-top-ads', 'billo-creative-insider', 'foreplay', 'swipekit', 'gethookd', 'trendtrack'],
     '/guides/design-inspiration-mcp/': ['mobbin', 'inspo-mcp', 'a1-gallery', 'curated', 'details-so', 'one-page-love', 'landingfolio', 'refero', 'savee', 'devault-design-md', 'penpot', 'mcp-for-blender', 'mcp-reference-servers'],
     '/compare/remotion-vs-hyperframes/': ['remotion', 'hyperframes', 'video-shotcraft', 'lemo-opuscar', 'img2threejs'],
@@ -605,5 +575,8 @@ def publish(B):
 # Registered after PAGES so this guide stays an appended entry.
 # GROUPS feeds the shared quick picks and the resource-page backlinks.
 from agent_skills_directory import PAGE as AGENT_SKILLS_PAGE, SLUGS as AGENT_SKILLS_SLUGS
+from claude_skills_marketing import MENTION_SLUGS as MARKETING_SLUGS, PICKS as MARKETING_PICKS
 PAGES.append(AGENT_SKILLS_PAGE)
 GROUPS[AGENT_SKILLS_PAGE['path']] = list(AGENT_SKILLS_SLUGS)
+GROUPS['/guides/claude-skills-for-marketing/'] = list(MARKETING_SLUGS)
+PICKS['/guides/claude-skills-for-marketing/'] = [slug for slug, _job in MARKETING_PICKS]

@@ -1,0 +1,23 @@
+{
+  "runId": "2026-11-03-claude-skills-for-marketing",
+  "date": "2026-11-03",
+  "task": "Add one catalog-backed guide at /guides/claude-skills-for-marketing/ for DTC brand marketers building AI creative systems.",
+  "query": "claude skills for marketing",
+  "suppliedTargeting": {
+    "volume": "110/mo US",
+    "competition": "low",
+    "source": "DataForSEO pull supplied in the request, dated 2026-10-27",
+    "rechecked": false,
+    "onPage": false
+  },
+  "hardRequirements": [
+    "Do not add catalog resources",
+    "Feature only existing data/resources.json records that are useful for ads, landing pages, email, brand/design, video/motion, or copy",
+    "Unknown stays unknown",
+    "Do not install or run external repos",
+    "Do not render review-before-installing",
+    "No paid APIs, sign-ups, or vendor logins",
+    "Do not merge or push to main"
+  ],
+  "actionScope": "Rewrite the existing guide page. No catalog edits. Local build and checks. Pull request only."
+}

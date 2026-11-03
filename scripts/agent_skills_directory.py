@@ -97,7 +97,7 @@ def build(B):
 <section><h2>For a DTC brand team</h2>
 <p>{{{{marketing-skills.link}}}} is the marketing record. {{{{marketing-skills.description}}}}</p>
 <p>The design skill records are {{{{ui-skills.link}}}}, {{{{impeccable.link}}}}, {{{{taste-skill.link}}}}, and {{{{ui-ux-pro-max.link}}}}.</p>
-<p>Use those records when the job is copy, content, or interface direction. This page did not install a skill or connect a server.</p></section>'''
+<p>Use those records when the job is copy, content, or interface direction. The <a href="/guides/claude-skills-for-marketing/">Claude skills for marketing</a> guide groups the DTC jobs. This page did not install a skill or connect a server.</p></section>'''
     # The shared guide shell adds the short answer, quick picks, and contents row.
     # Doubled braces keep catalog placeholders intact until fill().
     body = L.fill(intro.replace('{{{{', '{{').replace('}}}}', '}}'))

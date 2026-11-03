@@ -1,0 +1,30 @@
+{
+  "method": "Read current data/resources.json only. No new vendor fetch, install, or login. A row is featured when the record's kind, description, best-for lines, categories, or documented clients match ads, landing pages, email, brand/design, video/motion, or copy, and a Claude client or a documented skill is established where the row claims one.",
+  "featuredInTable": [
+    {"slug": "marketing-skills", "job": "Copy and content", "reason": "The only record whose description is marketing instructions for copy, content strategy, and SEO. Filed under Agent context, Emails, and Websites. Skill documented. Clients and MCP are not established."},
+    {"slug": "anthropic-skills", "job": "Official Claude skill files", "reason": "Official examples repository. Names Claude Code and Claude. Limitation lists frontend-design, pdf, and brand-guidelines among 19 folders reviewed 2026-10-23. Not a DTC marketing pack."},
+    {"slug": "curated", "job": "Landing pages", "reason": "Best-for lines are landing-page research, section briefs, and design-system context. Skill and MCP documented. Names Claude."},
+    {"slug": "impeccable", "job": "Brand and interface design", "reason": "Design skill that names Claude Code among 17 clients. Useful when an agent builds a page. Not an ad skill."},
+    {"slug": "taste-skill", "job": "Brand and interface design", "reason": "Frontend design skill. Names Claude Code and Codex."},
+    {"slug": "ui-ux-pro-max", "job": "Brand and interface design", "reason": "UI design skill. Names Claude Code among 23 clients. Premium tier names brand, logo, banner, slide, and icon skills, with no premium price on the record."},
+    {"slug": "email-love", "job": "Email", "reason": "Email research library. Names Claude. MCP documented with free access. Skill is not established. There is no separate email-skill record."},
+    {"slug": "before-click", "job": "Ads and short-form creative", "reason": "App Store creative and an ASO research skill. Categories include ads. Skill documented. Clients are not established."},
+    {"slug": "gethookd", "job": "Ads and short-form creative", "reason": "Meta ad references and hooks. Names Claude. MCP documented. Skill is not established."},
+    {"slug": "hookest", "job": "Ads and short-form creative", "reason": "Opening hooks and short-form scripts. Names Claude. MCP documented. Skill is not established."},
+    {"slug": "video-shotcraft", "job": "Product video", "reason": "Product-video shots and a skill that builds Remotion films from the visitor's pages and copy. Names Claude Code."},
+    {"slug": "remotion", "job": "Product video", "reason": "React video framework with official agent skills. Names Claude Code. Free license is an eligibility test. MCP is deprecated on the record."},
+    {"slug": "hyperframes", "job": "Product video", "reason": "HTML-to-video framework with agent skills. Names Claude Code. MCP is not established."}
+  ],
+  "mentionedNotTabulated": [
+    {"slug": "ui-skills", "outcome": "mentioned", "reason": "Documents interface and motion skills. Clients are not established, so it is not shown as a Claude skill."},
+    {"slug": "marketing-mcp", "outcome": "mentioned", "reason": "Documents a marketing knowledge connector. Skill and Claude clients are not established."}
+  ],
+  "excluded": [
+    {"slugs": ["skills-sh", "awesome-agent-skills", "awesome-copilot", "awesome-llm-apps", "prompts-chat"], "outcome": "rejected", "reason": "General directories or prompt libraries. They are not a marketing job. The agent skills directory already lists the skill indexes."},
+    {"slugs": ["refero", "appllama"], "outcome": "rejected", "reason": "Product UI skills. Onboarding and paywalls are not the marketing jobs on this page. before.click covers App Store creative."},
+    {"slugs": ["foreplay", "trendtrack", "swipekit", "adpromptlab", "meta-ad-library"], "outcome": "rejected", "reason": "Ad libraries or tools. None is a documented marketing skill. The ad swipe file guide already compares the save-and-browse set. GetHookd and Hookest stay because they name Claude."},
+    {"slugs": ["really-good-emails"], "outcome": "rejected", "reason": "Email library with no documented Claude client or skill. The email inspiration note covers campaign archives."},
+    {"slugs": ["inspo-mcp", "landingfolio", "a1-gallery"], "outcome": "rejected", "reason": "Landing-page references with MCP and no documented skill. The design MCP guide covers them. Curated is the landing record with a skill."},
+    {"slugs": ["lemo-opuscar", "img2threejs", "diagram-design", "katagami"], "outcome": "rejected", "reason": "Film styles, 3D, diagrams, or design languages. Not a DTC marketing system."}
+  ]
+}
