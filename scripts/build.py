@@ -336,7 +336,7 @@ CATEGORY_GUIDANCE={
  'sms':('Choosing SMS campaign references','SMS leaves little room for explanation. Research how a message connects the reason for sending, an offer or update, and a clear next action. Distinguish a single promotion from an automated lifecycle flow.',[
  'Check whether a library contains real campaign examples, flow templates or broader vendor documentation; they answer different questions.',
  'Compare timing, message length and landing-page context. A standalone screenshot may omit earlier messages or the relationship with the subscriber.',
- 'Use a reference for structure, then confirm your own consent, disclosure and messaging requirements with the relevant provider and guidance.' ],'/guides/email-inspiration-by-campaign/'),
+ 'Use a reference for structure, then confirm your own consent, disclosure and messaging requirements with the relevant provider and guidance.' ],'/guides/sms-marketing-examples/'),
  'websites':('Choosing website design references','Decide whether you need a complete site, a landing page or one section. Research how the message, hierarchy and next action work together before choosing a visual treatment.',[
  'For a landing page, study the page sequence and offer. For a section, keep enough surrounding context to understand its role.',
  'Compare screenshot collections with inspectable sites and design-context tools. Check the documented export or agent-access route for your workflow.',
@@ -575,7 +575,8 @@ def guide_pages():
   picks=quick_pick_row(related)
   toc='<nav class="page-toc" aria-label="On this page">'+''.join(f'<a href="#note-{i}">{E(h)}</a>' for i,h in enumerate([h for h,_ in sections]+['Sources worth exploring','Put it into practice']))+'</nav>'
   content=picks+toc+''.join(f'<section><h2 id="note-{i}">{E(h)}</h2><p>{E(p)}</p></section>' for i,(h,p) in enumerate(sections))+f'<section><h2 id="note-{len(sections)}">Sources worth exploring.</h2><div class="resource-grid related-grid">'+''.join(card(r) for r in related)+'</div></section>'+newsletter_block('page')
-  content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">Put it into practice.</h2><p>Choose a source, then give your agent the context it needs.</p><div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries {icon("arrow",15)}</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
+  sms_note='<p>For text messages, use <a href="/guides/sms-marketing-examples/">SMS marketing examples</a>.</p>' if slug=='email-inspiration-by-campaign' else ''
+  content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">Put it into practice.</h2><p>Choose a source, then give your agent the context it needs.</p>{sms_note}<div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries {icon("arrow",15)}</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
   schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':desc,'datePublished':TODAY,'dateModified':TODAY,'author':{'@id':SITE+'/#publisher'},'publisher':{'@id':SITE+'/#publisher'},'mainEntityOfPage':SITE+'/guides/'+slug+'/'}
   simple_page(title,desc,content,f'/guides/{slug}/',schemas=[schema])
   cards.append((f'/guides/{slug}/',title,desc))
@@ -621,7 +622,10 @@ def main():
  OUT.mkdir()
  shutil.copytree(ROOT/'static',OUT,dirs_exist_ok=True)
  shutil.copytree(ROOT/'assets',OUT/'assets',dirs_exist_ok=True)
- home();category_pages();collection_pages();resource_pages();agent_pages();skill_page();guide_cards=guide_pages();import landing_pages;guide_cards+=landing_pages.publish(sys.modules[__name__]);write_guide_index(guide_cards);info_pages();brand_page();growth_pages()
+ import landing_pages
+ import sms_marketing_examples
+ sms_marketing_examples.install(landing_pages)
+ home();category_pages();collection_pages();resource_pages();agent_pages();skill_page();guide_cards=guide_pages();guide_cards+=landing_pages.publish(sys.modules[__name__]);write_guide_index(guide_cards);info_pages();brand_page();growth_pages()
  starter_prompts.publish_hub(write,layout,crumb_schema,breadcrumbs,RES,CATEGORIES,icon('copy',16),SITE)
  public_fields=['collections','sectionTypes','subcategories','workflow','slug','name','url','outboundUrl','description','categories','kind','bestFor','editorialNote','pricing','access','agentPrompt','checkedAt','sourceStatus','image','icon','featured']
  catalog_resources=[]

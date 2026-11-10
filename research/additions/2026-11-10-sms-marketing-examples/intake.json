@@ -1,0 +1,22 @@
+{
+  "runId": "2026-11-10-sms-marketing-examples",
+  "date": "2026-11-10",
+  "task": "Add one catalog-backed guide at /guides/sms-marketing-examples/ for the query SMS marketing examples. Do not add catalog resources.",
+  "keyword": "sms marketing examples",
+  "volume": "140 US searches/month, LOW competition, DataForSEO US via treg, pulled 2026-10-27",
+  "scope": "Guide page only. No new data/resources.json records. No third-party installs, sign-ups, or paid APIs.",
+  "catalogSlugs": [
+    "attentive-texts-we-love",
+    "panoramata-sms",
+    "postscript-flow-templates",
+    "tiny-texts",
+    "messageduck",
+    "recart-campaign-library",
+    "klaviyo-flow-library",
+    "mailcharts",
+    "panoramata"
+  ],
+  "excluded": {
+    "milled": "Catalog record is an email archive and does not mention SMS. Live fetch on 2026-11-10 returned HTTP 403."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "runId": "2026-11-10-sms-marketing-examples",
+  "retrievedAt": "2026-11-10",
+  "method": "Public HTTP GET. No sign-in, no third-party code executed.",
+  "sources": [
+    {
+      "id": "attentive",
+      "url": "https://www.attentive.com/texts-we-love",
+      "status": 200,
+      "excerpt": "Texts We Love page categories include BFCM, Cart/Browse Abandonment, Product Launch, and Sign-Up Flow."
+    },
+    {
+      "id": "klaviyo",
+      "url": "https://www.klaviyo.com/features/flows",
+      "status": 200,
+      "excerpt": "Welcome series is described as an email or SMS flow. Abandoned cart reminder can send email and/or SMS. Cross-channel flows name email, SMS, and push. Price-drop and back-in-stock reminders are also named. Win-back appears in site navigation, not in that flow list."
+    },
+    {
+      "id": "postscript",
+      "url": "https://help.postscript.io/en/articles/13564037-automation-flow-templates",
+      "status": 200,
+      "excerpt": "Help page dated August 18, 2026. Example triggers: subscribing to texts, abandoning a cart. The public article does not list every template name."
+    },
+    {
+      "id": "messageduck",
+      "url": "https://www.messageduck.com/",
+      "status": 200,
+      "excerpt": "Homepage names planning a Black Friday, Cyber Monday, or Christmas SMS campaign as a search. Pro is shown at $19 per month, matching the catalog record."
+    },
+    {
+      "id": "recart",
+      "url": "https://recart.com/campaign-library",
+      "status": 200,
+      "excerpt": "Library page says you can search by brand, industry, or keyword, and names a flash sale and a product launch."
+    },
+    {
+      "id": "tiny-texts",
+      "url": "https://tinytexts.co/",
+      "status": 200,
+      "excerpt": "Homepage says follow, save, and share texts. Visible categories include apparel, beauty, footwear, food, and home. A price was not established."
+    },
+    {
+      "id": "panoramata-sms",
+      "url": "https://www.panoramata.co/track/sms",
+      "status": 200,
+      "excerpt": "Page says it monitors competitors' email and SMS/WhatsApp. Welcome flow and lost checkout are under Email Flows, not used as SMS job cells."
+    },
+    {
+      "id": "panoramata",
+      "url": "https://www.panoramata.co/platform",
+      "status": 200,
+      "excerpt": "Platform page covers competitor marketing including SMS. Used only as the separate cross-channel record."
+    },
+    {
+      "id": "mailcharts",
+      "url": "https://www.mailcharts.com/",
+      "status": 200,
+      "excerpt": "Homepage says SMS Examples are curated collections of engaging text messages. It does not name welcome, cart, launch, BFCM, win-back, or flows."
+    },
+    {
+      "id": "milled",
+      "url": "https://milled.com/",
+      "status": 403,
+      "excerpt": "Not used. Catalog record does not mention SMS."
+    }
+  ]
+}
