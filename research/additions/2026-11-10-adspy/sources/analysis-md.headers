@@ -1,0 +1,25 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 0
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline
+content-type: text/markdown; charset=utf-8
+date: Tue, 10 Nov 2026 21:18:25 GMT
+etag: "1ca878006897245debb7c33996c87067"
+link: <https://www.adspy.sh/features/creative-analysis>; rel="canonical"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000
+vary: Accept
+x-clerk-auth-reason: session-token-and-uat-missing
+x-clerk-auth-status: signed-out
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-matched-path: /md/features/creative-analysis
+x-nextjs-rewritten-path: /md/features/creative-analysis
+x-vercel-cache: PRERENDER
+x-vercel-id: pdx1::gn957-1794345505326-58dc35b7df61
+content-length: 11675
+

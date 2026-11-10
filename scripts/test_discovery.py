@@ -19,7 +19,8 @@ class DiscoveryTests(unittest.TestCase):
   prior=['awesome-mcp-servers','impeccable','taste-skill']
   batch=['awesome-claude-code','awesome-agent-skills','anthropic-skills','awesome-selfhosted','free-for-dev','public-apis','awesome-llm-apps','openalternative','awesome-copilot','mcp-reference-servers','awesome-claude-code-subagents','openai-cookbook','claude-cookbooks','fabric-patterns','raycast-prompt-explorer']
   design=['ui-ux-pro-max','mcp-for-blender','img2threejs','video-shotcraft','hyperframes','penpot','remotion','lemo-opuscar','diagram-design']
-  additions=prior+batch+design
+  inbound=['adspy']
+  additions=prior+batch+design+inbound
   intentional={'prompts-chat'}
   self.assertEqual(len(RES),len(BASE)+len(additions))
   by={r['slug']:r for r in RES}

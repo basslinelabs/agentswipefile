@@ -1,0 +1,206 @@
+# Adspy MCP: research Meta and Google ads from Claude or Codex
+
+Adspy · Features · https://www.adspy.sh/features/mcp · Updated Nov 9, 2026
+
+The Adspy (adspy.sh) MCP server connects Claude, Claude Code, Codex and other remote MCP clients to Adspy's library of public Meta and Google ads and to brands' organic TikTok, YouTube and Instagram posts, with 43 research tools to search creatives, read analysis, read social posts, run a Brand Full Analysis, fetch brands and accounts, and save to collections. It works on every plan, from $19/month for one source and $39 for all three: browsing is included, and each paid result says its price.
+
+- Endpoint: www.adspy.sh/mcp (Streamable HTTP, sign-in with OAuth)
+- Clients: Claude, Claude Code and Codex (And any remote MCP client; ChatGPT and Cursor coming soon)
+- Tools: 43 research tools (34 of them free or included)
+- Credits: 2,000 or 6,000 a month, or no count (Starter $19, Pro $39 and Unlimited $99)
+
+[Connect your AI](https://www.adspy.sh/sign-up?next=/app)
+
+The connect command and the tool calls are the ones the Adspy server lists; credit costs come from the published tariff (2026-10-23-v2). Results are not shown: they depend on the library when you ask.
+
+## How do you connect Adspy to your AI assistant?
+
+Adspy's MCP server lives at https://www.adspy.sh/mcp. Claude Code and Codex add it with one command, Claude on the web or desktop adds it as a custom connector that then works in Claude's mobile apps too, and any other remote MCP client takes the URL. Each client then opens Adspy's sign-in in the browser, where you choose the workspace. An owner or admin also sets the connection's spending limit; a member's connection gets up to 400 credits per paid result and 2,000 a month, and Unlimited and Enterprise have no limit to set.
+
+### Claude Code
+
+Version 2.1.186 or later. Run once, then sign in when the browser opens.
+
+`claude mcp add --transport http --scope user adspy 'https://www.adspy.sh/mcp' && claude mcp login adspy`
+
+### Codex
+
+Run once, then sign in when the browser opens.
+
+`codex mcp add adspy --url 'https://www.adspy.sh/mcp' && codex mcp login adspy`
+
+### Claude on the web or desktop
+
+Customize, Connectors, Add custom connector. Paste the endpoint; no client ID, secret or API key is needed.
+
+`https://www.adspy.sh/mcp`
+
+## Which tools does the Adspy MCP server provide?
+
+The Adspy MCP server provides 43 research tools, from checking the connection to exporting research. 34 of them are free or included: browsing ads, posts and their analyses costs no credits, with fair use. The followed-brands report is included with Unlimited and Enterprise. The others charge credits for results: a Brand Full Analysis or a report, reused free for 24 hours, a comparison, and a new brand or account.
+
+| Tool | Group | What it does | Credits | Changes your workspace |
+| --- | --- | --- | --- | --- |
+| `get_context` | Start | Checks the connection: workspace, permissions, credit balance and limits. | Free | No |
+| `list_playbooks` | Start | Shows ready research jobs by goal, each with its steps, its price and a prompt to run. | Free | No |
+| `quote_operation` | Start | Returns the most a paid call can cost before it runs. | Free | No |
+| `search_brands` | Find | Finds brands in the library by name. | Free | No |
+| `search_advertisers` | Find | Looks a brand up in Meta Ad Library and Google Ads Transparency. | Free | No |
+| `search_creatives` | Find | Searches ads with scopes, filters, AI tags and a sort order. | Included | No |
+| `search_creatives_by_meaning` | Find | Finds ads whose transcript says an idea you describe, even in other words. | Included | No |
+| `find_similar_creatives` | Find | Finds other brands' ads that share specific AI tags. | Included | No |
+| `get_creatives` | Read | Returns creatives with their source ads and existing transcripts. | Included | No |
+| `get_creative_analysis` | Read | Returns an ad's stored AI reading; an ad without one says so. | Included | No |
+| `get_brand_xray` | Read | Runs Brand X-Ray for one brand and range; reused free for 24 hours. | 60 credits | No |
+| `get_brand_full_analysis` | Read | Reads one brand's ads, organic posts and how they connect, each finding with its sample size and 95% interval; reused free for 24 hours, with the brand's social report. | 90 credits | No |
+| `compare_brands` | Read | Compares two to five brands on the same range. | Up to 60 credits per brand | No |
+| `list_creative_tags` | Read | Lists the AI tag vocabulary by category, for exact tag filters. | Free | No |
+| `count_creatives` | Read | Counts the ads matching a phrase, per search field. | Free | No |
+| `find_brand_by_domain` | Read | Finds the brands whose ads land on a domain. | Free | No |
+| `find_same_media` | Read | Lists every brand holding the exact same image or video. | Free | No |
+| `get_brand_freshness` | Read | Says when a brand's newest ad was seen and when its data was last collected. | Free | No |
+| `request_brand_fetch` | Fetch | Adds a missing Meta or Google advertiser to the library once you say yes; its 20 newest ads come with it. | 400 credits, new requests only | Yes |
+| `get_fetch_job` | Fetch | Reads a fetch's stage and the ads or posts processed. | Free | No |
+| `search_social_accounts` | Social posts | Finds a brand's TikTok, YouTube or Instagram account. | Free | No |
+| `request_social_fetch` | Social posts | Collects the organic posts of a TikTok, YouTube or Instagram account once you say yes; its 20 latest come with it. | 400 credits, 0 for an account Adspy already collects | Yes |
+| `list_social_posts` | Social posts | Lists a brand's organic posts by date, engagement or breakouts, with paid reach apart. | Included | No |
+| `get_social_posts` | Social posts | Reads posts in detail: snapshots, the ads that reused them and AI tags. | Included | No |
+| `find_posts_run_as_ads` | Social posts | Pairs a brand's organic posts with the ads that reused them. | Included | No |
+| `get_brand_social` | Social posts | Reports a brand's engagement, cadence, formats, breakouts and paid reach. | 60 credits, reused for 24 hours | No |
+| `compare_social` | Social posts | Compares two to five brands' organic posts with verdicts and their sample sizes. | Up to 60 credits per brand | No |
+| `list_collections` | Keep | Lists the workspace's collections. | Free | No |
+| `get_collection` | Keep | Reads a collection's saved ads and notes. | Included | No |
+| `save_creatives` | Keep | Saves ads to a collection, or creates one by name. | Free | Yes |
+| `update_note` | Keep | Writes the note on a saved ad. | Free | Yes |
+| `follow_brand` | Keep | Follows a brand in the workspace. | Free | Yes |
+| `unfollow_brand` | Keep | Stops following a brand in the workspace. | Free | Yes |
+| `list_followed_brands` | Keep | Lists the brands the workspace follows. | Free | No |
+| `get_followed_brands_report` | Keep | What changed at the followed brands over the last day, 7 days or 30 days. | Included with Unlimited and Enterprise | No |
+| `remove_creatives` | Keep | Takes ads out of a collection. | Free | Yes |
+| `update_collection` | Keep | Renames a collection or changes its description. | Free | Yes |
+| `delete_collection` | Keep | Deletes a collection and its notes; the ads stay in the library. | Free | Yes |
+| `export_research` | Export | Exports ads, social posts and post-ad pairs to CSV, Excel, JSON or a ZIP of media, ads also to Markdown or HTML; reports and comparisons to PDF, Excel, JSON or CSV. | Included; a report not read in 24 hours, 60 credits per brand | No |
+| `get_job` | Export | Reads an export's progress and its download link. | Free | No |
+| `list_exports` | Export | Lists your exports from the last 7 days. | Free | No |
+| `renew_delivery_links` | Export | Renews media links from an earlier result; links last 21 days. | Free | No |
+| `get_usage` | Start | Shows the organization's balance and receipts. | Free | No |
+
+## How do credits and spending limits work?
+
+Adspy includes browsing on every plan and charges results in credits: on Starter and Pro, from your organization's monthly credits (2,000 or 6,000); Unlimited has no credit count, and fair use applies. A session that reads 20 ads and 5 analyses, runs one Brand Full Analysis, compares 2 brands and adds one new brand costs 610 credits on Starter or Pro, where each connection carries its own spending limit for paid results: an owner or admin gives it one of the limits below. During a free trial, every plan counts 100 credits, and Unlimited's trial works like Pro until the plan starts.
+
+One session: 0 credits for 20 ads and 5 analyses, included; 90 credits for one Brand Full Analysis; 120 credits for a comparison of 2 brands; 400 credits for one new brand. Together 610 credits, 30.5% of the Starter plan's 2,000 monthly credits.
+
+| Limit | What it allows |
+| --- | --- |
+| Plan credits (default) | Up to the plan's monthly allowance; up to 400 credits per request |
+| Small budget | 500 credits a month; up to 100 per request |
+| Browse only | Browsing included, no paid results |
+| Custom | Your own monthly and per-request caps |
+
+## What does Adspy show inside the assistant?
+
+Adspy shows its results inside Claude as a research gallery, next to the assistant's answer. You can select ads, open a reading, save a selection or quote an export there, browse a brand's organic posts, and every paid action shows its credits on the button.
+
+- **Gallery:** The ads from a search, a similar-ads call or a collection, with carousels and one video playing at a time.
+- **Social posts:** A brand's organic TikTok, YouTube and Instagram posts, the posts it later ran as ads and its social report, on cards like the ad cards, marked when a post broke out, drew paid reach or ran as an ad.
+- **Analyze selected:** Opens the readings of the selected ads, included on every plan.
+- **Save:** Saves the selection to a new or existing collection, with a note editor on each ad.
+- **Detail:** The ad's media and copy, its transcript and full analysis, and its source ads.
+- **Export:** Quotes and runs an export as CSV, Excel, JSON, Markdown, HTML, PDF or a ZIP of media, with or without analysis.
+- **Quotes:** A paid action above the connection's limit waits for an organization admin to approve it on the website.
+
+## What can you ask Adspy from your assistant?
+
+Adspy answers research requests in plain words: the assistant picks the tools, says the price of a paid result and cites the ads it found. These requests use the tools listed next to them.
+
+- "Find 20 recent Meta video ads from Huel that mention protein." (`search_brands`, `search_creatives`). Playbook: [Keep watch on a competitor's new ads](https://www.adspy.sh/playbooks/competitor-watch)
+- "Read the hook and call to action of the five ads I picked." (`get_creative_analysis`). Playbook: [Take one ad apart](https://www.adspy.sh/playbooks/decode-an-ad)
+- "Run a Brand Full Analysis of AG1 over the last 90 days, then compare its ads with Huel's and Grüns'." (`get_brand_full_analysis`, `compare_brands`). Playbook: [Prepare a pitch or a creative audit](https://www.adspy.sh/playbooks/pitch-prep)
+- "Find ads from other brands that open like this one." (`find_similar_creatives`). Playbook: [Take one ad apart](https://www.adspy.sh/playbooks/decode-an-ad)
+- "This brand is missing: find its Meta advertiser and add it." (`search_advertisers`, `request_brand_fetch`, `get_fetch_job`). Playbook: [Add a brand Adspy does not have yet](https://www.adspy.sh/playbooks/add-a-brand)
+- "Show me Gymshark's TikTok posts that broke out this quarter, and which of them later ran as ads." (`search_social_accounts`, `request_social_fetch`, `list_social_posts`, `find_posts_run_as_ads`). Playbook: [See what a brand posts on TikTok, YouTube and Instagram](https://www.adspy.sh/playbooks/organic-social)
+- "Save these three openings to my Q4 collection with a note on each." (`save_creatives`, `update_note`). Playbook: [Build a swipe file](https://www.adspy.sh/playbooks/swipe-file)
+
+[All playbooks](https://www.adspy.sh/playbooks)
+
+## How to set up Adspy in your assistant
+
+Adspy's MCP server is set up once per person in Claude, Claude Code, Codex or any remote MCP client. Every research request then runs in the assistant: browsing is included, the assistant asks before adding a new brand or account, and other paid results say their price once. The Adspy website keeps the account side: the plan, the credit balance, each connection's spending limit and the approvals.
+
+### In your AI assistant
+
+1. Claude on the web or desktop: open Customize, then Connectors, choose + and Add custom connector, name it Adspy and paste https://www.adspy.sh/mcp, then sign in to Adspy and approve the connection. The connector then works in Claude's mobile apps too.
+2. Claude Code: claude mcp add --transport http --scope user adspy 'https://www.adspy.sh/mcp' && claude mcp login adspy
+3. Codex: codex mcp add adspy --url 'https://www.adspy.sh/mcp' && codex mcp login adspy
+4. Any other remote MCP client: add https://www.adspy.sh/mcp as a Streamable HTTP server; it opens Adspy's sign-in through OAuth, with no key to paste.
+5. Ask the assistant to run get_context first: it confirms the workspace, permissions and balance, for free.
+6. [The setup guide shows the steps for each client. ChatGPT and Cursor are coming soon.](https://www.adspy.sh/connect)
+
+## What the Adspy MCP server does not do
+
+### No free plan
+
+The MCP server needs a paid plan: Starter ($19/month), Pro ($39/month), Unlimited ($99/month) or Enterprise on contract. Adspy has no free plan; the first subscription starts with a 3-day free trial with 100 credits, card required, one trial per organization, person and card.
+
+### One source on Starter
+
+Starter covers one source: Meta, Google or TikTok (TikTok has posts, not ads); Pro and above cover every source. A brand's ads and posts on another source need Pro, from $39/month.
+
+### No spend or ROAS
+
+The tools return public ads and their recorded activity and analysis, and the public counts of organic posts. They have no spend, reach or conversion data, and assistants should not infer any.
+
+### No TikTok ads
+
+The tools cover Meta and Google ads and the organic posts of brands' TikTok, YouTube and Instagram accounts. TikTok ads are not covered.
+
+### No surprise charges
+
+Browsing costs no credits. The assistant asks before adding a new brand or account; other paid results say their price, stay within the connection's limit and wait for an admin's approval above it. Top-ups are not sold; the allowance renews each month.
+
+### Viewers read only
+
+A viewer's connection can read but not save, follow or fetch. Writing needs a member, admin or owner.
+
+## Questions about Adspy MCP
+
+### Which assistants work with Adspy?
+
+Claude, Claude Code, Codex and any other remote MCP client, with the setup shown on this page. ChatGPT and Cursor are coming soon. The server follows the MCP standard over Streamable HTTP with OAuth sign-in.
+
+### What costs credits, and what is included?
+
+Browsing is included on every plan, with fair use: searching and opening ads with their AI analysis, similar ads, collections, a brand's organic posts with their AI tags, posts run as ads, and files of them cost no credits. Credits pay for results only: a Brand Full Analysis (90 credits per brand and range), a social report, a Brand X-Ray or each brand in a comparison (60 credits), and a new brand or social account (400 credits). A report is free again for 24 hours. On Starter and Pro, reading past fair use costs 1 credit per new item until the limit resets; on Unlimited, new items wait for the reset.
+
+### Can my team share the credits?
+
+Yes. Credits belong to the team: everyone in the organization draws on the same monthly allowance, and an extra user adds no credits. An extra user is $5 a month on Starter, $15 on Pro and $29 on Unlimited. Each person connects with their own limit.
+
+### What is the difference between Starter, Pro and Unlimited?
+
+Every plan gives the assistant the same 43 research tools, except that the followed-brands report runs on Unlimited and Enterprise only; the plans differ in sources and credits. Starter ($19 a month) covers one source of Meta, Google or TikTok (TikTok has posts, not ads), with 2,000 credits a month; Pro ($39) covers every source, with 6,000; Unlimited ($99) covers every source with no credit count, and fair use applies. Enterprise, on contract, adds a REST API with API keys, limits set in the contract and invoice billing; Instagram is not in the API.
+
+### What happens to credits I do not use?
+
+Included credits reset at the end of each billing period; they do not carry over.
+
+## Sources and method
+
+The tool list matches the server's own tool definitions: a test fails if a tool is added or removed without this page changing. Each purpose sums up the tool's description, and the costs follow the published credit tariff (2026-10-23-v2). The server also lists get_view and save_view_state, which its in-chat gallery calls itself; hosts that show the gallery hide them, and renew_delivery_links, from the assistant.
+
+The session example adds up the published tariff: 20 ads and 5 analyses at 0 (browsing is included), one Brand Full Analysis at 90, a comparison of 2 brands at 60 per brand and one new brand at 400.
+
+Corrections: info@adspy.sh
+
+## Related features
+
+- [Creative search](https://www.adspy.sh/features/creative-search): Meta and Google ads by brand, copy or tag
+- [Brand X-Ray](https://www.adspy.sh/features/brand-x-ray): The patterns across one brand's ads
+- [Social posts](https://www.adspy.sh/features/social-posts): Brands' organic TikTok, YouTube and Instagram posts
+
+---
+
+Ad research in your AI assistant: find ads, understand the creative, and keep your team's research together. Built in Rennes. For the research behind your next campaign.
+
+[Creative search](https://www.adspy.sh/features/creative-search) · [Creative analysis](https://www.adspy.sh/features/creative-analysis) · [Brand Full Analysis](https://www.adspy.sh/features/brand-full-analysis) · [Social posts](https://www.adspy.sh/features/social-posts) · [Competitor tracking](https://www.adspy.sh/features/competitor-tracking) · [All features](https://www.adspy.sh/features) · [Competitor strategy](https://www.adspy.sh/playbooks/competitor-ad-strategy) · [Lasting hooks](https://www.adspy.sh/playbooks/hooks-that-last) · [Brand comparison](https://www.adspy.sh/playbooks/compare-brands) · [Posts run as ads](https://www.adspy.sh/playbooks/posts-run-as-ads) · [All playbooks](https://www.adspy.sh/playbooks) · [Connect your AI](https://www.adspy.sh/connect) · [API docs](https://www.adspy.sh/docs/api) · [Pricing](https://www.adspy.sh/pricing) · [Good to know](https://www.adspy.sh/good-to-know) · [Comparisons](https://www.adspy.sh/compare) · [Spectrum](https://www.adspy.sh/ad-teardowns) · [About](https://www.adspy.sh/about) · [Contact](https://www.adspy.sh/contact) · [Legal notice](https://www.adspy.sh/legal) · [Terms of Sale and Service](https://www.adspy.sh/terms) · [Privacy](https://www.adspy.sh/privacy)

@@ -1,0 +1,61 @@
+# About Adspy (adspy.sh): what it is and who runs it
+
+Adspy · About · https://www.adspy.sh/about · Updated Nov 9, 2026
+
+Adspy (adspy.sh) is an MCP server for ad research. Claude, Claude Code, Codex and other MCP clients use it to search public Meta and Google ads and the organic posts of brands' TikTok, YouTube and Instagram accounts. BURIZA, a French company, publishes and operates it.
+
+## What Adspy is
+
+Adspy is creative research for public ads, used from an AI assistant. Through its MCP server, the assistant searches the library, reads the available analysis of each ad (hook, angle, format, tone, call to action and transcript), reads a brand's ads and organic posts together, and keeps shared collections and notes for a team.
+
+The website is where you connect your assistant and manage your plan; the research happens in the assistant.
+
+Adspy is tested end to end in Claude, Claude Code and Codex, and any client that supports remote MCP servers can connect. ChatGPT and Cursor are coming soon.
+
+Adspy (adspy.sh) is not affiliated with AdSpy (adspy.com).
+
+- [Connect your AI](https://www.adspy.sh/connect)
+
+## What Adspy covers, and what it does not
+
+Adspy reads public sources only. It never connects your own ad or social accounts.
+
+- Meta ads: Facebook and Instagram.
+- Google ads: the Ads Transparency Center, including available YouTube creatives.
+- The organic posts of brands' TikTok, YouTube and Instagram accounts.
+- Not covered: TikTok ads, and ad platforms other than Meta and Google.
+- No spend, conversions, ROAS or reach for other brands' ads: they stay in each advertiser's own account, and a long running time does not show that an ad is profitable.
+- Library records · October 2026: 2.2M+ creative records, 7.5M+ source-ad records, 2.5k+ advertiser profiles. They count records, not unique ads.
+
+- [Good to know](https://www.adspy.sh/good-to-know)
+
+## Plans
+
+Starter $19 a month (one source: Meta, Google or TikTok; 2,000 credits), Pro $39 (every source; 6,000 credits), Unlimited $99 (every source; no credit count, fair use) and Enterprise on contract. The sources are Meta (Facebook and Instagram ads, and Instagram posts), Google (Google and YouTube ads, and YouTube posts) and TikTok (TikTok posts; TikTok ads are not covered). There is no free plan; the first subscription starts with a 3-day free trial with 100 credits, card required.
+
+- [Pricing](https://www.adspy.sh/pricing)
+
+## Who runs Adspy
+
+Adspy (adspy.sh) is published and operated by BURIZA. Adspy is independent of Meta and Google. It is built in Rennes, France.
+
+- Company: BURIZA, a French single-member simplified joint-stock company (SASU).
+- Registered office: 229 rue Saint-Honoré, 75001 Paris, France.
+- Registration: 930 929 252 RCS Paris. SIREN: 930 929 252. SIRET: 930 929 252 00011.
+- Publication director: Gaultier D’Acunto, President of BURIZA.
+
+- [Legal notice](https://www.adspy.sh/legal)
+- [BURIZA in the French government business directory](https://annuaire-entreprises.data.gouv.fr/entreprise/buriza-930929252)
+
+## Contact
+
+Write to info@adspy.sh for support, Enterprise, corrections, content notices and privacy requests. The contact page says what to include in each.
+
+- [Contact](https://www.adspy.sh/contact)
+- [info@adspy.sh](mailto:info@adspy.sh)
+
+---
+
+Ad research in your AI assistant: find ads, understand the creative, and keep your team's research together. Built in Rennes. For the research behind your next campaign.
+
+[Creative search](https://www.adspy.sh/features/creative-search) · [Creative analysis](https://www.adspy.sh/features/creative-analysis) · [Brand Full Analysis](https://www.adspy.sh/features/brand-full-analysis) · [Social posts](https://www.adspy.sh/features/social-posts) · [Competitor tracking](https://www.adspy.sh/features/competitor-tracking) · [All features](https://www.adspy.sh/features) · [Competitor strategy](https://www.adspy.sh/playbooks/competitor-ad-strategy) · [Lasting hooks](https://www.adspy.sh/playbooks/hooks-that-last) · [Brand comparison](https://www.adspy.sh/playbooks/compare-brands) · [Posts run as ads](https://www.adspy.sh/playbooks/posts-run-as-ads) · [All playbooks](https://www.adspy.sh/playbooks) · [Connect your AI](https://www.adspy.sh/connect) · [API docs](https://www.adspy.sh/docs/api) · [Pricing](https://www.adspy.sh/pricing) · [Good to know](https://www.adspy.sh/good-to-know) · [Comparisons](https://www.adspy.sh/compare) · [Spectrum](https://www.adspy.sh/ad-teardowns) · [About](https://www.adspy.sh/about) · [Contact](https://www.adspy.sh/contact) · [Legal notice](https://www.adspy.sh/legal) · [Terms of Sale and Service](https://www.adspy.sh/terms) · [Privacy](https://www.adspy.sh/privacy)

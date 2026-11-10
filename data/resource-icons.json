@@ -872,5 +872,15 @@
     "height": 80,
     "sha256": "2baf0dad8e91b2781b62b1c2fa78b483eedecfb111947db884fca8f5a45feb2b",
     "note": "GitHub account image shown on the repository. It is a personal photo, not a separate product mark. diagramdesign.dev had no icon link in the page reviewed."
+  },
+  "adspy": {
+    "icon": "/icons/adspy-ac4632cd27.webp",
+    "sourceUrl": "https://www.adspy.sh/icon1.png?a9223f2ace3bb873",
+    "sourcePage": "https://www.adspy.sh",
+    "checkedAt": "2026-11-10T21:21:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "ac4632cd2725ba4a14f7c40da48b08f70009cef445dc32885883d76ef09dfc9e",
+    "note": "Official 192x192 PNG favicon from the homepage icon link, resized to 80x80. The SVG at /icon.svg is the same planet mark."
   }
 }

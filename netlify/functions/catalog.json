@@ -3,8 +3,8 @@
   "name": "Agent Swipe File",
   "url": "https://agentswipefile.com",
   "generatedFrom": "data/resources.json",
-  "updatedAt": "2026-10-27",
-  "resourceCount": 136,
+  "updatedAt": "2026-11-10",
+  "resourceCount": 137,
   "maxLimit": 25,
   "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
   "categories": [
@@ -12,7 +12,7 @@
       "id": "ads",
       "label": "Ads",
       "url": "https://agentswipefile.com/libraries/ads/",
-      "count": 25
+      "count": 26
     },
     {
       "id": "ugc",
@@ -48,7 +48,7 @@
       "id": "social",
       "label": "Social",
       "url": "https://agentswipefile.com/libraries/social/",
-      "count": 11
+      "count": 12
     },
     {
       "id": "presentations",
@@ -60,7 +60,7 @@
       "id": "context",
       "label": "Agent context",
       "url": "https://agentswipefile.com/libraries/context/",
-      "count": 46
+      "count": 47
     },
     {
       "id": "design",
@@ -114,7 +114,7 @@
       "kinds": [
         "subcategory"
       ],
-      "count": 10
+      "count": 11
     },
     {
       "id": "branding-type",
@@ -3189,6 +3189,29 @@
       ],
       "reviewBeforeInstalling": true,
       "lastChecked": "2026-10-24"
+    },
+    {
+      "id": "adspy",
+      "name": "Adspy",
+      "url": "https://agentswipefile.com/resources/adspy/",
+      "officialUrl": "https://www.adspy.sh",
+      "description": "Research public Meta and Google ads, and organic TikTok, YouTube, and Instagram posts, through MCP in Claude, Claude Code, or Codex.",
+      "kind": "Ad research MCP",
+      "bestFor": [
+        "Auditing a brand's public ads",
+        "Reading hooks, formats, and transcripts",
+        "Keeping a shared team swipe file"
+      ],
+      "categories": [
+        "ads",
+        "social",
+        "context"
+      ],
+      "tags": [
+        "hooks"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-11-10"
     }
   ]
 }

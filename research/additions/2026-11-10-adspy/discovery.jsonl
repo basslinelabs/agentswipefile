@@ -1,0 +1,3 @@
+{"retrievedAt":"2026-11-10T21:18:04Z","tool":"curl","query":"supplied official URL","url":"https://www.adspy.sh","http":200,"note":"No discovery search. The input was one supplied product."}
+{"retrievedAt":"2026-11-10T21:18:04Z","tool":"curl","query":"official pricing page linked from the homepage","url":"https://www.adspy.sh/pricing","http":200}
+{"retrievedAt":"2026-11-10T21:18:04Z","tool":"curl","query":"official llms.txt supplied with the submission","url":"https://www.adspy.sh/llms.txt","http":200}

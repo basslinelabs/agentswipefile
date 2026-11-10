@@ -1,0 +1,131 @@
+# Adspy
+
+> Adspy (adspy.sh) is creative research for public Meta and Google ads in your AI assistant: through its MCP server, Claude, Claude Code, Codex and other MCP clients search the library, read the available creative analysis, read a brand's ads and organic posts together with a Brand Full Analysis, and keep shared collections. The signed-in website is where you connect your assistant and manage your plan; research happens in the assistant.
+
+Adspy uses public advertising data from Meta (Facebook and Instagram) and Google (Ads Transparency Center, including available YouTube creatives). It shows observed public ads, recorded activity and available analysis. Spend, conversions and ROAS stay in the advertiser's own account, and running time does not tell you whether an ad is profitable.
+
+Adspy also collects the organic posts of brands' TikTok, YouTube and Instagram accounts: each post's public counts, the posts far above the account's usual views, and the posts that later ran as ads in the library. Instagram (professional accounts, through Meta's official API) is read in Claude or Codex for now. TikTok ads are not covered.
+
+## When to use Adspy
+
+- Finding ad examples by brand, product or phrase across Meta and Google.
+- Reading an ad's hook, angle, format, tone, call to action and transcript, where analysis is available.
+- Seeing which hooks, formats and messages recur across a brand's ads and organic posts, and comparing brands (Brand Full Analysis).
+- Following brands and asking for their newest ads.
+- Keeping shared collections and notes with a team.
+- Reading a brand's organic TikTok, YouTube and Instagram posts: engagement (per view, or per follower on Instagram), breakouts, posting cadence, and the posts it later ran as ads (Social posts).
+- Researching from Claude, Claude Code, Codex or another MCP client through the Adspy MCP server.
+
+Not for: competitor spend, ROAS, reach or conversions; your own ad or social accounts (Adspy never connects them); TikTok ads and ad platforms other than Meta and Google; organic posts outside TikTok, YouTube and Instagram.
+
+## Key facts
+
+- Plans: Starter $19 a month (one source: Meta, Google or TikTok; 2,000 credits), Pro $39 (every source; 6,000 credits), Unlimited $99 (every source; no credit count, fair use) and Enterprise on contract. No free plan; the first subscription starts with a 3-day free trial with 100 credits, card required. Starter, Pro and Unlimited are billed monthly, Enterprise by invoice. The sources are Meta (Facebook and Instagram ads, and Instagram posts), Google (Google and YouTube ads, and YouTube posts) and TikTok (TikTok posts; TikTok ads are not covered); Starter covers the one source its organization chooses, and a change applies at renewal. Starter, Pro and Unlimited include one user; an additional user is $5 a month on Starter, $15 on Pro and $29 on Unlimited, and adds no credits: credits belong to the team. MCP works on every plan, by OAuth or an API key; the REST API is on Enterprise only, without Instagram.
+- Browsing is included on every plan, with fair use: searching and opening ads with their AI analysis, similar ads, collections, a brand's organic posts with their AI tags, posts run as ads, and files of them cost no credits. On Starter and Pro, reading past fair use costs 1 credit per new item until the limit resets; on Unlimited, new items wait for the reset.
+- Credits pay for results only: a Brand Full Analysis 90 per brand and range (free to reopen for 24 hours, and the brand's social report is then free for 24 hours too), a brand's social report asked alone 60, a Brand X-Ray 60, a comparison of ad strategies or social posts 60 per brand, adding a brand missing from the library 400, collecting a new TikTok, YouTube or Instagram account 400 (0 when Adspy already collects it). An export of reports not read in the last 24 hours costs what reading them costs (60 per brand); the rest of an export is included.
+- Library records · October 2026: 2.2M+ creative records, 7.5M+ source-ad records, 2.5k+ advertiser profiles, 3 sources: Meta, Google, TikTok.
+- Adspy (adspy.sh) is published and operated by BURIZA. Built in Rennes, France.
+- Adspy (adspy.sh) is not affiliated with AdSpy (adspy.com).
+
+## Pages
+
+- [Home](https://www.adspy.sh/index.md): one research session with Adspy in an AI assistant, the clients it works in, every tool and its price, the sources, plans and answers
+- [Pricing](https://www.adspy.sh/pricing.md): the Starter, Pro, Unlimited and Enterprise plans, sources, credits, additional users, the REST API
+- [Connect your AI](https://www.adspy.sh/connect.md): setting up Adspy in Claude, Claude Code, Codex or another MCP client, checking the connection, then the first questions to ask
+- [Good to know](https://www.adspy.sh/good-to-know.md): platforms, data freshness, countries, spend and ROAS, credits, teams
+- [About](https://www.adspy.sh/about.md): what Adspy is and is not, its plans and library, and BURIZA, the company that publishes it
+- [Contact](https://www.adspy.sh/contact.md): the one address for support, Enterprise, corrections, content notices, takedown and privacy requests, and what to include in each
+- [Legal notice](https://www.adspy.sh/legal.md): BURIZA, the company that publishes Adspy, its website host, and how to send a legal, privacy or content notice
+- [Terms of Sale and Service](https://www.adspy.sh/terms.md): the contract for plans, the free trial, credits, teams, the REST API, cancellation and refunds
+- [Privacy policy](https://www.adspy.sh/privacy.md): what personal data Adspy processes, including in public ads and organic posts, its providers, how long it keeps it and your rights
+- [Features](https://www.adspy.sh/features.md): every Adspy feature, and what each plan includes, feature by feature
+- [Creative search](https://www.adspy.sh/features/creative-search.md): Meta and Google ads by brand, copy or tag
+- [AI tags](https://www.adspy.sh/features/ai-tags.md): hooks, formats and angles as filters
+- [Brand fetch](https://www.adspy.sh/features/brand-fetch.md): request a brand the library is missing
+- [Creative analysis](https://www.adspy.sh/features/creative-analysis.md): hook, message and transcript for each ad
+- [Brand Full Analysis](https://www.adspy.sh/features/brand-full-analysis.md): a brand's ads, posts and how they connect
+- [Brand X-Ray](https://www.adspy.sh/features/brand-x-ray.md): the patterns across one brand's ads
+- [Social posts](https://www.adspy.sh/features/social-posts.md): brands' organic TikTok, YouTube and Instagram posts
+- [Competitor tracking](https://www.adspy.sh/features/competitor-tracking.md): follow brands and ask for their newest ads
+- [Collections](https://www.adspy.sh/features/collections.md): shared swipe files with your team's notes
+- [Claude and Codex](https://www.adspy.sh/features/mcp.md): Claude, Claude Code, Codex or any MCP client
+- [Playbooks](https://www.adspy.sh/playbooks.md): ready prompts for 13 ad research jobs, each with its steps, what comes back and its price
+- [Read a competitor's ad strategy](https://www.adspy.sh/playbooks/competitor-ad-strategy.md): one report on what a brand runs: formats, hooks, landing pages, what it keeps running and how its organic posts connect to its ads
+- [Keep watch on a competitor's new ads](https://www.adspy.sh/playbooks/competitor-watch.md): the ads a brand started running lately, grouped by angle, with the ones worth discussing saved for your team
+- [Compare brands side by side](https://www.adspy.sh/playbooks/compare-brands.md): two to five brands' ads in one comparison: formats, hooks and how long they keep ads running, with counts behind every figure
+- [Prepare a pitch or a creative audit](https://www.adspy.sh/playbooks/pitch-prep.md): a brand's ads read against its competitors, with observations backed by ads you can open, exported as a file for your deck
+- [Find hooks that keep running](https://www.adspy.sh/playbooks/hooks-that-last.md): the video ads a brand has kept live for a month or more, with how each one opens in its first seconds
+- [Take one ad apart](https://www.adspy.sh/playbooks/decode-an-ad.md): one ad's hook, script, offer and call to action, then ads from other brands built the same way
+- [Find ads that say your idea](https://www.adspy.sh/playbooks/ads-by-angle.md): the ads closest to an idea you describe in your own words, even when they never use those words
+- [Build a swipe file](https://www.adspy.sh/playbooks/swipe-file.md): a named collection of ads with a note on each, shared with your workspace and exported to a spreadsheet
+- [Write a creative brief from real ads](https://www.adspy.sh/playbooks/creative-brief.md): a brief for your next ad: angles to test, each backed by competitor ads you can open
+- [See what a brand posts on TikTok, YouTube and Instagram](https://www.adspy.sh/playbooks/organic-social.md): a brand's organic posts with their public counts, the ones far above its usual views, and how often it posts
+- [Spot the posts a brand ran as ads](https://www.adspy.sh/playbooks/posts-run-as-ads.md): the organic posts a brand later ran as paid ads, each matched to its ad, with the delay and how long the ad ran
+- [Scan a category](https://www.adspy.sh/playbooks/category-scan.md): who advertises on a topic right now, the formats they use and the claims they repeat
+- [Add a brand Adspy does not have yet](https://www.adspy.sh/playbooks/add-a-brand.md): a missing brand's ads collected from Meta or Google, then opened in the chat
+- [Spectrum](https://www.adspy.sh/ad-teardowns.md): ad teardowns: one ad from the library taken apart layer by layer, with what its versions, its lookalikes and the brand's other ads add
+- [Dr. Squatch's “Up to 51% off” soap ad, taken apart](https://www.adspy.sh/ad-teardowns/dr-squatch-subscription-image.md): 449 recorded days · 20 versions · still live
+- [Ffern's “Tuscan saffron” fragrance ad, taken apart](https://www.adspy.sh/ad-teardowns/ffern-tuscan-saffron-image.md): 289 ads · 276 ingredient names · one launch day
+- [Jones Road's “Running on coffee” ad, taken apart](https://www.adspy.sh/ad-teardowns/jones-road-beauty-running-on-coffee-image.md): 87 versions · 349 recorded days · 46 still live
+- [Our Place's “It's not just cute” video, taken apart](https://www.adspy.sh/ad-teardowns/our-place-wonder-oven-video.md): 404 recorded days · 19 versions · one post text
+- [All pages in one file](https://www.adspy.sh/llms-full.txt): this file, then the Markdown version of every page it lists
+
+## Comparisons
+
+- [All comparisons](https://www.adspy.sh/compare.md): how the comparisons are made
+- [Adspy.sh vs Meta Ad Library](https://www.adspy.sh/compare/meta-ad-library.md): Adspy and Meta Ad Library compared from Meta's own documentation: which ads each keeps, search, analysis, AI access and cost, and when the Ad Library is enough.
+- [Adspy.sh vs AdLibrary.com](https://www.adspy.sh/compare/adlibrary-com.md): Adspy and AdLibrary.com compared from public information: ad sources, AI enrichment, brand tracking, AI assistants and price, and where it fits better.
+- [Adspy.sh vs BigSpy](https://www.adspy.sh/compare/bigspy.md): Adspy and BigSpy compared from public information: ad networks, ad analysis, followed brands, AI assistants and price, and where BigSpy fits better.
+- [Adspy.sh vs VidTao](https://www.adspy.sh/compare/vidtao.md): Adspy and VidTao compared from public information: YouTube and Meta coverage, ad analysis, followed brands and price, and where VidTao fits better.
+- [Adspy.sh vs Foreplay](https://www.adspy.sh/compare/foreplay.md): Adspy and Foreplay compared from public information: sources, brand tracking, ad analysis, AI tags, AI assistants and price, and where Foreplay fits better.
+- [Adspy.sh vs Swipekit](https://www.adspy.sh/compare/swipekit.md): Adspy and Swipekit compared from public information: followed brands, new-brand speed, ad analysis, AI tags, sources and price, and where Swipekit fits better.
+- [Adspy.sh vs GetHookd](https://www.adspy.sh/compare/gethookd.md): Adspy and GetHookd compared from public information: followed brands, ended ads, ad analysis, AI assistants and price, and where GetHookd fits better.
+- [Adspy.sh vs Atria](https://www.adspy.sh/compare/atria.md): Adspy and Atria compared from public information: followed brands, new-brand speed, ad analysis, sources, AI assistants and price, and where Atria fits better.
+- [Adspy.sh vs Motion](https://www.adspy.sh/compare/motion.md): Adspy and Motion compared from public information: competitor research, ad sources, analysis, new brands, AI assistants and price, and where Motion fits better.
+- [Adspy.sh vs Superads](https://www.adspy.sh/compare/superads.md): Adspy and Superads compared from public information: competitor research, ad analysis, AI tags, AI assistants and price, and where Superads fits better.
+- [Adspy.sh vs Madgicx](https://www.adspy.sh/compare/madgicx.md): Adspy and Madgicx compared from public information: competitor research, ad analysis, AI assistants and pricing by ad spend, and where Madgicx fits better.
+- [Adspy.sh vs GoMarble](https://www.adspy.sh/compare/gomarble.md): Adspy and GoMarble compared from public information: competitor research, ad analysis, credits, AI assistants and price, and where GoMarble fits better.
+- [Adspy.sh vs Minea](https://www.adspy.sh/compare/minea.md): Adspy and Minea compared from public information: ad sources, ad analysis limits, followed brands, teams and price, and where Minea fits better.
+- [Adspy.sh vs Pipiads](https://www.adspy.sh/compare/pipiads.md): Adspy and Pipiads compared from public information: ad sources, credits, ad analysis, followed brands, AI assistants and price, and where Pipiads fits better.
+- [Adspy.sh vs WinningHunter](https://www.adspy.sh/compare/winninghunter.md): Adspy and WinningHunter compared from public information: followed brands, ad analysis, AI tags, sources and price, and where WinningHunter fits better.
+- [Adspy.sh vs TrendTrack](https://www.adspy.sh/compare/trendtrack.md): Adspy and TrendTrack compared from public information: followed brands, ad sources, analysis, AI assistants and price, and where TrendTrack fits better.
+- [Adspy.sh vs Dropispy](https://www.adspy.sh/compare/dropispy.md): Adspy and Dropispy compared from public information: ad sources, analysis, followed brands, AI assistants and price, and where Dropispy fits better.
+- [Adspy.sh vs PowerAdSpy](https://www.adspy.sh/compare/poweradspy.md): Adspy and PowerAdSpy compared from public information: ad networks, followed brands, ad analysis, AI tags and price, and where PowerAdSpy fits better.
+- [Adspy.sh vs Panoramata](https://www.adspy.sh/compare/panoramata.md): Adspy and Panoramata compared from public information: followed brands, new-brand speed, ad analysis, sources and price, and where Panoramata fits better.
+- [Adspy.sh vs AdClarity](https://www.adspy.sh/compare/adclarity.md): Adspy and AdClarity compared from public information: creative analysis, spend estimates, channels, markets and price, and where AdClarity fits better.
+
+## MCP server
+
+- Endpoint: https://www.adspy.sh/mcp (Streamable HTTP, OAuth sign-in in the browser). Requires a paid plan (Starter, Pro, Unlimited or Enterprise): Starter, Pro or Unlimited can be chosen during the sign-in, and Enterprise is set up on contract. On Starter, research covers the one source the organization chose (Meta, Google or TikTok).
+- Setup for each assistant: [Connect your AI](https://www.adspy.sh/connect.md). Server card: https://www.adspy.sh/.well-known/mcp/server-card.json.
+- Tested clients: Claude, Claude Code, Codex; any client with Streamable HTTP and OAuth 2.1 should work.
+- Claude Code: `claude mcp add --transport http --scope user adspy 'https://www.adspy.sh/mcp' && claude mcp login adspy`
+- Codex: `codex mcp add adspy --url 'https://www.adspy.sh/mcp' && codex mcp login adspy`
+- Claude web and desktop: Customize, Connectors, Add custom connector, with the endpoint above.
+- Start with the free `get_context` tool. Paid tools show a credit quote first (`quote_operation`).
+
+## REST API
+
+- Enterprise only, for your own servers: https://www.adspy.sh/api/v1, Bearer API keys, JSON with RFC 9457 errors, OpenAPI 3.1 at https://www.adspy.sh/openapi.json. Instagram is not available in the API.
+- [Overview](https://www.adspy.sh/docs/api.md)
+- [Quickstart](https://www.adspy.sh/docs/api/quickstart.md)
+- [Authentication and keys](https://www.adspy.sh/docs/api/authentication.md)
+- [Errors](https://www.adspy.sh/docs/api/errors.md)
+- [Pagination](https://www.adspy.sh/docs/api/pagination.md)
+- [Rate limits](https://www.adspy.sh/docs/api/rate-limits.md)
+- [Idempotency](https://www.adspy.sh/docs/api/idempotency.md)
+- [Jobs](https://www.adspy.sh/docs/api/jobs.md)
+- [Media links](https://www.adspy.sh/docs/api/media-links.md)
+- [Data model](https://www.adspy.sh/docs/api/data-model.md)
+- [Instagram](https://www.adspy.sh/docs/api/instagram.md)
+- [Changelog](https://www.adspy.sh/docs/api/changelog.md)
+- [Security](https://www.adspy.sh/docs/api/security.md)
+- [Reference](https://www.adspy.sh/docs/api/reference.md)
+
+## Ad library
+
+- [Ad library by brand](https://www.adspy.sh/library.md): one public page per brand with its recorded ads on Meta and Google (formats, video openings, recorded running time, a sample of ads), listed by category. Each brand page has a Markdown twin at /library/<brand>.md.
+
+## Contact
+
+- info@adspy.sh, including corrections to any page; what to send for each request: [Contact](https://www.adspy.sh/contact.md).

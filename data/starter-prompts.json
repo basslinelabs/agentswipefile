@@ -3264,6 +3264,30 @@
           "bestFor": "A team lead setting up a repeating way to use Diagram Design."
         }
       ]
+    },
+    "adspy": {
+      "directAnswer": "The fastest way to use Adspy for your brand is to start with auditing a brand's public ads, using only what this Ad research MCP listing documents.",
+      "intro": "How to use Adspy for your brand, with Adspy prompts for a public-ad audit, a hook and transcript read, and a shared swipe file. The three prompts cover auditing a brand's public ads, reading hooks, formats, and transcripts, and keeping a shared team swipe file.",
+      "prompts": [
+        {
+          "title": "Auditing a brand's public ads",
+          "prompt": "Based on my company, brand, or what you know about me, how should I start auditing a brand's public ads in Adspy?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nAdspy (https://www.adspy.sh) is the Ad research MCP at adspy.sh. It is a different product from Minea and it is not affiliated with AdSpy at adspy.com. Use it for auditing a brand's public ads: public Meta and Google ads, plus organic TikTok, YouTube, and Instagram posts, in Claude, Claude Code, or Codex. Public brand pages are free to read. Listing: https://agentswipefile.com/resources/adspy/.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. What should I open first for [brand], and which documented Adspy job does that use?",
+          "howToUse": "Paste this into a Claude Project with your brand notes, and expect a first pass on the public ads this listing documents.",
+          "bestFor": "Marketers choosing a first brand audit in Adspy."
+        },
+        {
+          "title": "Reading hooks, formats, and transcripts",
+          "prompt": "Based on my company, brand, or what you know about me, how do I use Adspy for reading hooks, formats, and transcripts?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nAdspy (https://www.adspy.sh) reads a public ad's hook, format, angle, and transcript where that analysis exists, for Meta and Google ads. It is the product at adspy.sh, not Minea. Listing: https://agentswipefile.com/resources/adspy/.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Give me one workflow: which brand to open, what to take from the hook and transcript, and a first version of [deliverable] in my own words.",
+          "howToUse": "Paste this into a Claude Project with your brand notes, and expect one workflow for a single brand.",
+          "bestFor": "A producer turning one brand's ads into an original direction."
+        },
+        {
+          "title": "Keeping a shared team swipe file",
+          "prompt": "Based on my company, brand, or what you know about me, how do we use Adspy for keeping a shared team swipe file?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nAdspy (https://www.adspy.sh) keeps shared collections of saved ads with a note on each, for a workspace using Claude, Claude Code, or Codex. This is adspy.sh, not Minea and not adspy.com. Listing: https://agentswipefile.com/resources/adspy/.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a repeating practice: what to save from Adspy each cycle for [brand], and what a person still checks before anything ships.",
+          "howToUse": "Paste this into a Claude Project with your brand notes, and expect a repeating research practice for the team.",
+          "bestFor": "A team lead keeping a shared Adspy swipe file."
+        }
+      ]
     }
   }
 }

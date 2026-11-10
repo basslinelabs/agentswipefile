@@ -1,0 +1,21 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 0
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline; filename="apple-icon.png"
+content-type: image/png
+date: Tue, 10 Nov 2026 21:18:28 GMT
+etag: "ad23c6f88a9b7a33b8ee7519cc710048"
+last-modified: Tue, 10 Nov 2026 21:18:28 GMT
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-matched-path: /apple-icon.png
+x-vercel-cache: MISS
+x-vercel-id: pdx1::w75q2-1794345508597-0eca959e5326
+content-length: 8070
+

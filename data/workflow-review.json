@@ -550,5 +550,56 @@
       "Cursor": true
     },
     "freeAccess": true
+  },
+  "adspy": {
+    "pricingSummary": "Public brand pages are free to read. Starter is $19 a month for one source and 2,000 credits, Pro is $39 a month for every source and 6,000 credits, and Unlimited is $99 a month with no credit count. Prices are in US dollars and billed monthly. There is no free plan. A first subscription starts with a 3-day trial, 100 credits, and a card. Enterprise is a contract with the REST API.",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$19 a month",
+        "billing": "Monthly, in US dollars. One user included.",
+        "included": [
+          "One source: Meta, Google, or TikTok",
+          "2,000 credits a month",
+          "MCP in Claude, Claude Code, and Codex",
+          "Browsing, shared collections, and notes"
+        ],
+        "limits": "TikTok is posts, not ads. An extra user is $5 a month and adds no credits. A first subscription includes a 3-day trial with 100 credits and a card."
+      },
+      {
+        "name": "Pro",
+        "price": "$39 a month",
+        "billing": "Monthly, in US dollars. One user included.",
+        "included": [
+          "Meta, Google, and TikTok",
+          "6,000 credits a month",
+          "MCP in Claude, Claude Code, and Codex",
+          "Brand comparisons across every source"
+        ],
+        "limits": "TikTok is posts, not ads. An extra user is $15 a month and adds no credits."
+      },
+      {
+        "name": "Unlimited",
+        "price": "$99 a month",
+        "billing": "Monthly, in US dollars. One user included.",
+        "included": [
+          "Meta, Google, and TikTok",
+          "No credit count, with fair use",
+          "MCP in Claude, Claude Code, and Codex"
+        ],
+        "limits": "TikTok is posts, not ads. An extra user is $29 a month and adds no credits. Past fair use, new items wait for the reset."
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "billing": "Contract, billed by invoice.",
+        "included": [
+          "Everything in Unlimited, within the contract",
+          "REST API with API keys",
+          "MCP in Claude, Claude Code, and Codex"
+        ],
+        "limits": "Price, users, and limits are set in the contract. Instagram is not in the REST API."
+      }
+    ]
   }
 }

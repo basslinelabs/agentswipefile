@@ -1,0 +1,23 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 215
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline
+content-type: text/plain; charset=utf-8
+date: Tue, 10 Nov 2026 21:18:04 GMT
+etag: "90372e01b16899e9d5446e9a4729a2f6"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-clerk-auth-reason: session-token-and-uat-missing
+x-clerk-auth-status: signed-out
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-matched-path: /llms.txt
+x-vercel-cache: HIT
+x-vercel-id: pdx1::tst5t-1794345484466-9e18a6a91a21
+content-length: 17572
+
