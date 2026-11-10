@@ -5,7 +5,7 @@ import json
 import os
 import re
 from bs4 import BeautifulSoup
-from display import public_text
+from display import public_text, voice_violations
 
 ROOT=Path(__file__).resolve().parents[1]
 DIST=Path(os.environ.get('BUILD_DIR',str(ROOT/'dist'))).resolve()
@@ -58,6 +58,8 @@ for page in pages:
         check(bool(form.select_one('input[name="form-name"]')),'form missing form-name')
         check(bool(form.select_one('input[type="email"][required]')),'form missing required reply email')
         check(bool(form.select_one('input[name="contact-consent"][required]')),'form missing consent')
+    banned=voice_violations(page.read_text())
+    check(not banned,'voice rule: '+', '.join(banned))
 
 assert len(canonicals)==len(set(canonicals)),'Duplicate canonical pages'
 catalog=json.loads((DIST/'catalog.json').read_text())

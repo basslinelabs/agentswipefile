@@ -7,6 +7,7 @@ from urllib.parse import urlparse
 import json
 from datetime import datetime, timezone
 import os
+import re
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 from display import public_text
@@ -96,8 +97,16 @@ for file in OUT.rglob('*.html'):
         assert resource['description'] in soup.get_text(' ',strip=True)
         assert public_text(resource['agentPrompt']) in soup.select_one('.prompt-copy').get_text()
         assert soup.select_one('link[rel=alternate][type="text/markdown"]')['href']==SITE+'/resources/'+slug+'.md'
+        visible=soup.get_text(' ',strip=True)
         for plan in resource['workflow']['pricing']['plans']:
-            assert plan['price'] in soup.get_text(' ',strip=True) and plan['billing'] in soup.get_text(' ',strip=True)
+            shown_price=public_text(plan['price'])
+            shown_billing=public_text(plan['billing'])
+            if shown_price:
+                assert shown_price in visible, (slug, plan['price'])
+            if shown_billing:
+                assert shown_billing in visible, (slug, plan['billing'])
+            for amount in re.findall(r'[$€£]\s*\d[\d,]*(?:\.\d+)?', plan['price']+' '+plan['billing']):
+                assert amount in visible, (slug, amount)
         article=lookup[page['mainEntity']['@id']]
         assert article['@type']=='Article' and article['dateModified'].endswith('Z') and page['lastReviewed']==resource['checkedAt']
         assert article['image']==SITE+resource['image'],f'Article image differs from the visible source preview: {file}'
@@ -186,7 +195,7 @@ for r in catalog['resources']:
     assert all(facts[k]==source[r['slug']][k] for k in facts),r['slug']
     assert 'starterPrompts' not in source[r['slug']]
     md=(OUT/'resources'/f'{r["slug"]}.md').read_text()
-    assert public_text(r['agentPrompt']) in md and r['workflow']['pricing']['summary'] in md
+    assert public_text(r['agentPrompt']) in md and public_text(r['workflow']['pricing']['summary']) in md
     assert r['starterPrompts']['directAnswer'] in md
     for prompt in r['starterPrompts']['prompts']:
         assert prompt['prompt'] in md and prompt['title'] in md

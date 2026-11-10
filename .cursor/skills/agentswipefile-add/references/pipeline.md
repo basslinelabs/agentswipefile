@@ -90,7 +90,9 @@ If model assistance is authorized, give it only the extracted evidence and enume
 
 ## 6. Write original editorial content and capture media
 
-Write a concise factual description, specific `kind`, useful `bestFor` tasks, practical editorial note and limitations. Avoid vendor superlatives and claims of improved conversions or results without evidence. Build an actionable `agentPrompt` naming the source, task, original-reference URLs, accessible plan boundary, evidence analysis and original adaptation. Use placeholders only for the eventual visitor's brand/task, never for unfinished catalog facts.
+Write a concise factual description, specific `kind`, useful `bestFor` tasks, practical editorial note and limitations. Avoid vendor superlatives and claims of improved conversions or results without evidence.
+
+Public voice, from the skill's Voice section: confident, concise, and professional. Pages do not carry method boxes, disclaimer boxes, “we did not sign in,” “last checked” lines, “not stated” cells, or source-attribution hedges. Facts stay true. Evidence and check dates stay in the run folder and the record, not in the visible copy. `npm run check` enforces this on rendered HTML. Build an actionable `agentPrompt` naming the source, task, original-reference URLs, accessible plan boundary, evidence analysis and original adaptation. Use placeholders only for the eventual visitor's brand/task, never for unfinished catalog facts.
 
 Also write exactly three compact starter prompts for the slug in `data/starter-prompts.json`. Follow the Starter prompts section of [data-contract.md](data-contract.md). The prompts are separate from `agentPrompt` and from `data/resources.json`. Ground them only in the reviewed record. Each one needs a short title and a one-line how-to-use note. A future add or update is incomplete until `python3 scripts/test_starter_prompts.py` passes.
 

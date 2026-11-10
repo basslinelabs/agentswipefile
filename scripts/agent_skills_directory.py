@@ -68,7 +68,7 @@ def icon_table(B):
                 f'<td>{L.E(job)}</td>'
                 '</tr>'
             )
-    head = '<th scope="col">Name</th><th scope="col">Type</th><th scope="col">What the record says it helps with</th>'
+    head = '<th scope="col">Name</th><th scope="col">Type</th><th scope="col">Best for</th>'
     caption = 'Catalog records grouped by job. The order is a reading order, not a rank.'
     return (
         '<div class="compare-wrap"><table class="compare-table icon-table">'
@@ -83,7 +83,7 @@ def build(B):
     mcp_note = L.E(sentences('awesome-mcp-servers', 2))
     cookbook = L.E(limitation('claude-cookbooks', 'skill marketplace'))
     intro = '''<section class="compare-section"><h2>Best agent skills, grouped by job</h2>
-<p>Best, on this page, means a reading order. It is not a quality rank. Names, types, and jobs are copied from the current catalog records.</p>
+<p>The groups are a reading order, not a quality rank.</p>
 ''' + icon_table(B) + f'''<p>Claude Cookbooks is in its own group. {cookbook}</p></section>
 <section><h2>Awesome Claude Code</h2>
 <p>{{{{awesome-claude-code.description}}}}</p>
@@ -97,7 +97,7 @@ def build(B):
 <section><h2>For a DTC brand team</h2>
 <p>{{{{marketing-skills.link}}}} is the marketing record. {{{{marketing-skills.description}}}}</p>
 <p>The design skill records are {{{{ui-skills.link}}}}, {{{{impeccable.link}}}}, {{{{taste-skill.link}}}}, and {{{{ui-ux-pro-max.link}}}}.</p>
-<p>Use those records when the job is copy, content, or interface direction. This page did not install a skill or connect a server.</p></section>'''
+<p>Use those records when the job is copy, content, or interface direction.</p></section>'''
     # The shared guide shell adds the short answer, quick picks, and contents row.
     # Doubled braces keep catalog placeholders intact until fill().
     body = L.fill(intro.replace('{{{{', '{{').replace('}}}}', '}}'))
@@ -132,8 +132,7 @@ PAGE = {
     'title': 'Agent Skills Directory: Claude Code and MCP',
     'h1': 'Agent skills directory: browse skills, Claude Code lists, and MCP servers',
     'meta': 'Browse an agent skills directory built from catalog records, grouped by job: skill indexes, official repos, design packs, Awesome Claude Code, and Awesome MCP Servers.',
-    'answer': 'An agent skills directory is where you browse skill folders and lists before you add one. This page groups catalog records by job: browse indexes, official skill repos, marketing and design packs, Awesome Claude Code, Awesome MCP Servers, and a subagent list. The order is a reading order, not a quality rank.',
-    'method': 'Facts come from each resource record. The groups are a reading order, not a rank. We did not install a skill, clone a list, or connect a server.',
+    'answer': 'An agent skills directory is a shelf of skill folders and lists you browse before you add one. This page groups the catalog by job, from skill indexes to Awesome Claude Code and Awesome MCP Servers.',
     'related': [
         ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'),
         ('/guides/frontend-design-skill/', 'Frontend design skill'),
