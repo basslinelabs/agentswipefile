@@ -6,7 +6,7 @@
   },
   "mobbin": {
     "title": "Mobbin MCP: UI and UX Library with Documented MCP Access for Agents",
-    "description": "Mobbin is a UI and UX library of real app screens and user journeys. Agents can use its documented MCP access. The connection was not tested.",
+    "description": "Mobbin is a UI and UX library of real app screens and user journeys. Agents can use its documented MCP access.",
     "h1": "Mobbin MCP"
   },
   "taste-skill": {
@@ -16,18 +16,18 @@
   },
   "remotion": {
     "title": "Remotion Claude Skill: React Video Framework with Official Agent Skills",
-    "description": "Remotion is a React framework for making videos in code, with official agent skills for Claude Code and other clients. The skills were not installed here.",
+    "description": "Remotion is a React framework for making videos in code, with official agent skills for Claude Code and other clients.",
     "h1": "Remotion Claude skill (agent skills)"
   },
   "penpot": {
     "title": "Penpot MCP: Official MCP Server for the Open Design File",
-    "description": "Penpot is an open-source design platform with an official MCP server for the open file. A connected agent can edit the focused page. Not tested here.",
+    "description": "Penpot is an open-source design platform with an official MCP server for the open file. A connected agent can edit the focused page.",
     "h1": "Penpot MCP"
   },
   "mcp-for-blender": {
     "title": "Blender MCP: MCP for Blender for Coding Agents",
-    "description": "A third-party Blender addon and MCP server for coding agents. Not a Blender Foundation product. Review the README before installing.",
+    "description": "A third-party Blender addon and MCP server for coding agents. It is not a Blender Foundation product.",
     "h1": "Blender MCP (MCP for Blender)",
-    "directAnswer": "MCP for Blender is a third-party MIT addon and MCP server for creating and editing a 3D scene. It is not a Blender Foundation product. The record names Claude Desktop, Claude Code, Codex, Cursor, Visual Studio Code, OpenCode, and Antigravity. The installer was not run. Review the README before installing."
+    "directAnswer": "MCP for Blender is a third-party MIT addon and MCP server for creating and editing a 3D scene. It is not a Blender Foundation product."
   }
 }

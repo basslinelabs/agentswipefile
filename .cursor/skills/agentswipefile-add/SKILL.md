@@ -22,6 +22,18 @@ Intake and baseline → discovery and URL resolution → deduplication → vendo
 
 Keep a dated run folder under `research/additions/<run-id>/` containing inputs, search receipts, candidate decisions, source extracts, evidence references, media provenance, final proposed records, baseline, diff, test output, and any release receipt. Do not publish this folder. Record every input's outcome: added, updated, duplicate, rejected, or deferred, with its reason and remaining work. Never silently drop a failed scrape.
 
+## Voice
+
+Public pages use a confident, concise, professional editorial tone, closer to a marketing magazine than a lab notebook.
+
+- A guide TL;DR is one or two sentences that say what the page gives the reader.
+- Do not publish method or disclaimer boxes, “we did not sign in,” “last checked” lines, “not stated” cells, or hedging such as “according to its public page,” “the page names,” “we did not verify,” or “as stated on.”
+- State a real fact in plain language, or cut it. Do not invent a claim to replace a hedge.
+- Keep source links where they help the reader, as ordinary links. Sourcing, check dates, and what was not done stay in data files and PR notes, not on the page.
+- `dateModified` stays in structured data. A byline may say “Updated <date>.”
+- Blank a comparison cell when the fact is unknown. Do not fill it with “Not stated” or “Not established.”
+- `npm run check` rejects those phrases in rendered HTML. Do not weaken that check to make a hedge pass.
+
 ## Essential decisions
 
 - Evaluate the actual library/tool and intended task. Popularity, featured status, a polished homepage, or an X endorsement does not prove usefulness or results. Use the evidence rubric; explain why a selected resource improves the directory.
