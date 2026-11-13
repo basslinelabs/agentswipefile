@@ -83,6 +83,7 @@ Before declaring the addition complete, require:
 - Each new listing is discoverable and consistent across cards, quick look, HTML, Markdown, catalog, llms index, sitemap, taxonomy and direct setup destinations.
 - Each new or updated listing has exactly three compact starter prompts in `data/starter-prompts.json`, rendered as cards on its page and the `/prompts/` hub, grounded only in the record, and `python3 scripts/test_starter_prompts.py` passes.
 - Local browser review and privacy boundary checks completed, or material gaps clearly reported as incomplete.
+- Public pages follow the Voice rule: one- or two-sentence leads, no method or disclaimer boxes, no “we did not sign in,” no “last checked” lines, no “not stated” cells, and no hedging. Evidence stays in the record and the run notes.
 - If released, the exact verified preview artifact was promoted within current authorization and the live receipt matches it. If not released, state that explicitly.
 
 Report observed results, not “zero issues” when a check was skipped, and not “live verified” based on historical release receipts.
