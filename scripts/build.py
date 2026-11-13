@@ -26,6 +26,31 @@ RES=sorted(RES,key=lambda r:STUDIO_ORDER.index(r['slug']) if r['slug'] in STUDIO
 SUBCATEGORIES=json.loads((ROOT/'data/subcategories.json').read_text())
 COLLECTIONS=json.loads((ROOT/'data/collections.json').read_text())
 SECTION_TYPES=json.loads((ROOT/'data/section-types.json').read_text())
+
+def load_resource_seo():
+ """Optional per-slug search title, meta description, H1, subtitle, and direct answer.
+ Slugs absent from the file keep the catalog heading and description."""
+ path=ROOT/'data/resource-seo.json'
+ if not path.exists():return {}
+ raw=json.loads(path.read_text())
+ if not isinstance(raw,dict):raise SystemExit('data/resource-seo.json must be an object keyed by resource slug')
+ allowed={'title','description','h1','subtitle','directAnswer'}
+ known={r['slug'] for r in RES}
+ for slug,entry in raw.items():
+  if slug not in known:raise SystemExit(f'data/resource-seo.json has unknown slug {slug}')
+  if not isinstance(entry,dict):raise SystemExit(f'data/resource-seo.json {slug} must be an object')
+  extra=sorted(set(entry)-allowed)
+  if extra:raise SystemExit(f'data/resource-seo.json {slug} has unsupported fields: {", ".join(extra)}')
+  for key in ('title','description','h1'):
+   value=entry.get(key)
+   if not isinstance(value,str) or not value.strip():raise SystemExit(f'data/resource-seo.json {slug} needs a {key}')
+  if 'Agent Swipe File' in entry['title']:raise SystemExit(f'data/resource-seo.json {slug} title should omit the site suffix')
+  if len(entry['description'])>155:raise SystemExit(f'data/resource-seo.json {slug} description is {len(entry["description"])} characters')
+  for key in ('subtitle','directAnswer'):
+   if key in entry and (not isinstance(entry[key],str) or not entry[key].strip()):raise SystemExit(f'data/resource-seo.json {slug} {key} must be text')
+ return raw
+
+RESOURCE_SEO=load_resource_seo()
 TODAY=date.today().isoformat()
 E=lambda x:html.escape(str(x),quote=True)
 CATEGORIES={
@@ -503,6 +528,21 @@ def workflow_html(r):
  plans=''.join(plan_article(plan) for plan in p['plans'])
  return f'''<section class="detail-panel workflow-panel"><span class="eyebrow">BEFORE YOU ADD IT</span><h2>How it fits your workflow.</h2><p>{E(display.public_text(w['primaryJob']))}. {E(display.public_text(w['included']))}</p><h3>Connections & plugins</h3>{'<ul class="integration-list">'+entries(direct)+'</ul>' if direct else '<p>Start in the browser, and check the vendor for connectors.</p>'}{'<h3>Supported clients & platforms</h3><div class="resource-tags">'+platforms+'</div>' if platforms else ''}{'<details class="vendor-capabilities"><summary>Connections in the wider vendor product</summary><p>These belong to the broader product, separate from this gallery.</p><ul class="integration-list">'+entries(parent)+'</ul></details>' if parent else ''}</section><section class="detail-panel workflow-pricing"><span class="eyebrow">THE PLAN, IN CONTEXT</span><h2>Pricing & what you get.</h2><p>{E(display.public_text(p['summary']))}</p><div class="plan-summaries">{plans}</div><a class="text-link" href="{E(p['sourceUrl'])}" target="_blank" rel="noopener">Check official plans {icon('arrow',14)}</a><small>Confirm billing, regional pricing, taxes, and current allowances.</small></section><section class="detail-panel"><h3>A few things to check.</h3><ul class="workflow-limits">{''.join('<li>'+E(item)+'</li>' for item in [display.public_text(x) for x in w['limitations']] if item)}</ul></section>'''
 
+def apply_resource_seo(r,body):
+ """Apply a search override without changing pages that are not in the map."""
+ seo=RESOURCE_SEO.get(r['slug'])
+ doc_title=None
+ meta=r['description']
+ page_name=r['name']+' resource guide'
+ headline=r['name']+': reference guide and agent brief'
+ if not seo:return doc_title,meta,page_name,headline,body
+ subtitle=seo.get('subtitle') or r['description']
+ lead=f'<h1>{E(r["name"])}</h1><p>{E(r["description"])}</p>'
+ replacement=f'<h1>{E(seo["h1"])}</h1><p>{E(subtitle)}</p>'
+ if seo.get('directAnswer'):replacement+=f'<p class="direct-answer">{E(seo["directAnswer"])}</p>'
+ if lead not in body:raise SystemExit(f'resource SEO could not find the hero heading for {r["slug"]}')
+ return seo['title'],seo['description'],seo['title'],seo['title'],body.replace(lead,replacement,1)
+
 def resource_pages():
  import landing_pages
  mentioned=landing_pages.mentions()
@@ -513,16 +553,12 @@ def resource_pages():
   body=f'''<div class="page-width">{breadcrumbs(crumb)}</div><section class="resource-hero page-width"><div class="resource-intro"><div class="resource-type">{vendor_icon(r)}<span>{E(r['kind'])}</span>{'<span class="tag tag-blue">Featured</span>' if r['featured'] else ''}{install_review_tag(r)}</div><h1>{E(r['name'])}</h1><p>{E(r['description'])}</p>{editorial_byline()}{asset_tags(r,"resource-tags")}<div class="resource-actions"><a class="button button-dark" href="{E(r['outboundUrl'])}" target="_blank" rel="noopener">{'Join the waitlist' if is_waitlist(r) else 'Visit resource'}<span class="button-circle">{icon('arrow',15)}</span></a><button type="button" class="button button-white" data-copy-target="prompt-{r['slug']}">{icon('copy',17)} <span data-copy-label>Copy agent brief</span></button><button type="button" class="button button-white" data-save="{r['slug']}" aria-pressed="false">{icon('bookmark',17)} <span data-save-label>Save resource</span></button></div></div><a class="resource-main-preview" href="{E(r['outboundUrl'])}" target="_blank" rel="noopener" aria-label="Visit {E(r['name'])}"><div class="mini-browser"><i></i><i></i><i></i><span>{E(urlparse(r['url']).netloc.replace('www.',''))}</span>{icon('arrow',12)}</div>{image(r,'full-resource-image',eager=True,priority=True)}</a></section><div class="resource-detail-layout page-width"><div><section class="detail-panel"><span class="eyebrow">A GOOD FIT FOR</span><h2>Where it comes in handy.</h2><ul class="best-for">{''.join(f'<li>{icon("check",16)}{E(b)}</li>' for b in r['bestFor'])}</ul>{('<p>'+E(display.public_text(r['editorialNote']))+'</p>') if display.public_text(r['editorialNote']) else ''}</section><section class="detail-panel prompt-panel" id="agent-brief"><div class="panel-heading"><div><span class="eyebrow">BRING YOUR AGENT</span><h2>Start with a better brief.</h2></div>{icon('terminal',25)}</div><p class="small-muted">Add your brand and goal, then paste this into your preferred agent.</p><div class="prompt-copy" id="prompt-{r['slug']}">{E(display.public_text(r['agentPrompt']))}</div><div class="prompt-actions"><button class="button button-dark" data-copy-target="prompt-{r['slug']}">{icon('copy',16)} Copy research brief</button><a class="text-link" href="/resources/{r['slug']}.md" download>{icon('download',15)} Download Markdown</a></div></section><section class="detail-panel"><h2>Use the reference. Keep the work yours.</h2><p>Study the choices that make an example useful: its structure, visual hierarchy, opening, and next action. Adapt the pattern to your actual product and audience. The original creator's assets, wording, claims, and identity stay with them.</p></section></div><aside class="resource-facts"><div class="facts-card"><span class="eyebrow">THE PRACTICAL DETAILS</span><h2>How to explore.</h2>{access}<div class="facts-pricing"><span>Access / pricing</span>{pricing_context(r)}</div><a class="text-link" href="/removal/?resource={E(r['slug'])}">Suggest a correction {icon('arrow',13)}</a></div><div class="facts-card quiet-card"><strong>Prefer a machine-readable version?</strong><p>The same editorial context, in a simpler format.</p><a href="/resources/{r['slug']}.md">Read Markdown {icon('arrow',14)}</a><a href="/catalog.json">Explore the JSON catalog {icon('arrow',14)}</a></div></aside></div>{resource_badge_html(r)}{newsletter_block("page")}<section class="related-section page-width"><div class="section-heading"><div><span class="eyebrow">KEEP EXPLORING</span><h2>A few more worth a look.</h2></div></div><div class="resource-grid related-grid">{''.join(card(s) for s in related)}</div></section>'''
   body=body.replace('<section class="detail-panel prompt-panel"',workflow_html(r)+'<section class="detail-panel prompt-panel"',1)
   body=body.replace('<section class="detail-panel"><h2>Use the reference. Keep the work yours.</h2>',starter_prompts.section_html(r,icon('copy',16))+'<section class="detail-panel"><h2>Use the reference. Keep the work yours.</h2>',1)
-  doc_title=None
-  meta=r['description']
-  if r['slug']=='mcp-for-blender':
-   doc_title,meta,intro=landing_pages.blender_copy()
-   body=body.replace(f'<h1>{E(r["name"])}</h1><p>{E(r["description"])}</p>',f'<h1>{E(r["name"])}</h1><p>{E(r["description"])}</p><p class="direct-answer">{E(intro)}</p>',1)
+  doc_title,meta,page_name,headline,body=apply_resource_seo(r,body)
   if r['slug'] in mentioned:
    links=' '.join(f'<a href="{E(href)}">{E(label)}</a>' for href,label in mentioned[r['slug']])
    body=body.replace('<section class="related-section',f'<section class="detail-panel page-width"><h2>Mentioned in</h2><p class="resource-actions">{links}</p></section><section class="related-section',1)
   entity={'@type':'CreativeWork','@id':r['url'].rstrip('/')+'/#resource','name':r['name'],'url':r['url'],'description':r['description'],'genre':[CATEGORIES[c][0] for c in r['categories']]+[COLLECTIONS[c]['label'] for c in r.get('collections',[])]+[SECTION_TYPES[c] for c in r.get('sectionTypes',[])],'image':SITE+r['image'],'thumbnailUrl':SITE+r['icon']}
-  schema={'@context':'https://schema.org','@type':'WebPage','name':r['name']+' resource guide','url':SITE+'/resources/'+r['slug']+'/','description':r['description'],'dateModified':r['checkedAt'],'publisher':{'@id':SITE+'/#publisher'},'about':entity,'mainEntity':{'@type':'Article','headline':r['name']+': reference guide and agent brief','description':r['description'],'dateModified':r['checkedAt'],'author':{'@id':SITE+'/#publisher'},'articleBody':display.public_text(r['editorialNote']),'articleSection':[CATEGORIES[c][0] for c in r['categories']],'citation':list(dict.fromkeys([r['outboundUrl'],r['workflow']['pricing']['sourceUrl']]+[a['url'] for a in r['access']]))}}
+  schema={'@context':'https://schema.org','@type':'WebPage','name':page_name,'url':SITE+'/resources/'+r['slug']+'/','description':r['description'],'dateModified':r['checkedAt'],'publisher':{'@id':SITE+'/#publisher'},'about':entity,'mainEntity':{'@type':'Article','headline':headline,'description':r['description'],'dateModified':r['checkedAt'],'author':{'@id':SITE+'/#publisher'},'articleBody':display.public_text(r['editorialNote']),'articleSection':[CATEGORIES[c][0] for c in r['categories']],'citation':list(dict.fromkeys([r['outboundUrl'],r['workflow']['pricing']['sourceUrl']]+[a['url'] for a in r['access']]))}}
   write(f'/resources/{r["slug"]}/index.html',layout(r['name']+' Guide',meta,body,f'/resources/{r["slug"]}/',[crumb_schema(crumb),schema,starter_prompts.howto(r,SITE)],document_title=doc_title))
   guide=markdown(r).replace('## Research brief for an agent',workflow_markdown(r)+'\n## Research brief for an agent')
   guide=guide.replace('## Keep the work original',starter_prompts.markdown_block(r)+'\n## Keep the work original')

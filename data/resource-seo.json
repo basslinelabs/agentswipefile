@@ -1,0 +1,33 @@
+{
+  "impeccable": {
+    "title": "Impeccable Skill: Design Skill and CLI for Claude Code and Coding Agents",
+    "description": "Impeccable is a design skill and CLI for Claude Code and other coding agents. It gives the agent shared design rules, a detector, and project setup.",
+    "h1": "Impeccable skill"
+  },
+  "mobbin": {
+    "title": "Mobbin MCP: UI and UX Library with Documented MCP Access for Agents",
+    "description": "Mobbin is a UI and UX library of real app screens and user journeys. Agents can use its documented MCP access.",
+    "h1": "Mobbin MCP"
+  },
+  "taste-skill": {
+    "title": "Taste Skill for Claude: Frontend Design Skill for Claude Code and Codex",
+    "description": "Taste Skill is a frontend design skill for Claude Code and Codex. It gives a coding agent researched directions, reference images, and a browser check.",
+    "h1": "Taste Skill for Claude Code"
+  },
+  "remotion": {
+    "title": "Remotion Claude Skill: React Video Framework with Official Agent Skills",
+    "description": "Remotion is a React framework for making videos in code, with official agent skills for Claude Code and other clients.",
+    "h1": "Remotion Claude skill (agent skills)"
+  },
+  "penpot": {
+    "title": "Penpot MCP: Official MCP Server for the Open Design File",
+    "description": "Penpot is an open-source design platform with an official MCP server for the open file. A connected agent can edit the focused page.",
+    "h1": "Penpot MCP"
+  },
+  "mcp-for-blender": {
+    "title": "Blender MCP: MCP for Blender for Coding Agents",
+    "description": "A third-party Blender addon and MCP server for coding agents. It is not a Blender Foundation product.",
+    "h1": "Blender MCP (MCP for Blender)",
+    "directAnswer": "MCP for Blender is a third-party MIT addon and MCP server for creating and editing a 3D scene. It is not a Blender Foundation product."
+  }
+}
