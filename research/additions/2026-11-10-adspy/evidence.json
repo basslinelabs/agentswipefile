@@ -1,0 +1,385 @@
+{
+  "runId": "2026-11-10-adspy",
+  "sources": [
+    {
+      "id": "source-001",
+      "key": "home",
+      "path": "sources/home.body",
+      "bytes": 242805,
+      "sha256": "9251ecd420e18fce386d51091ab1dcbb9fdc24bcbed5dbe9449beb9d0a423d83",
+      "retrievedAt": "2026-11-10T21:18:04Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-002",
+      "key": "pricing-html",
+      "path": "sources/pricing.body",
+      "bytes": 127896,
+      "sha256": "11cd445caebba2884319c8ee7c22107677de9610ad01cd019175eddc7b510d61",
+      "retrievedAt": "2026-11-10T21:18:04Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-003",
+      "key": "llms",
+      "path": "sources/llms.body",
+      "bytes": 17572,
+      "sha256": "4567e5ca76971d4c40b0b44047073b1f761c2478153c91530aec9ac1f26b9cef",
+      "retrievedAt": "2026-11-10T21:18:04Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-004",
+      "key": "pricing-md",
+      "path": "sources/pricing-md.body",
+      "bytes": 11987,
+      "sha256": "7db14ad6ae55388f3b9f6ac42c28ae8efdf28f65b3b20c04a281d25b6ceb95e6",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-005",
+      "key": "connect",
+      "path": "sources/connect-md.body",
+      "bytes": 7947,
+      "sha256": "ccdf77ab970c87637098518e7ef0cefab9abe76c9d8221f8de6f3f9e5c820a1e",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-006",
+      "key": "about",
+      "path": "sources/about-md.body",
+      "bytes": 4709,
+      "sha256": "a8a1569cd3ec73aad266d72e759ed35e7bee767b7ca255952f1a2f586be803e1",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-007",
+      "key": "mcp",
+      "path": "sources/mcp-md.body",
+      "bytes": 19109,
+      "sha256": "4781e0bc696cf46b9c9390975c0ab41b91a4675b1e37d9b3909e540a91814159",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-008",
+      "key": "collections",
+      "path": "sources/collections-md.body",
+      "bytes": 8298,
+      "sha256": "f498f15cf3a12c61b90c6e3e3f4e44adf6e9027604ace4ff20dd87f847f65887",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-009",
+      "key": "analysis",
+      "path": "sources/analysis-md.body",
+      "bytes": 11675,
+      "sha256": "407d122e5516ab8f0e61e65c6aa7fe2f959dc840647318a69d5aa22b77a86bed",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-010",
+      "key": "social",
+      "path": "sources/social-md.body",
+      "bytes": 14033,
+      "sha256": "9892a0ea905622ec991238fb337aef50a7e5b9b756f1ca021a855b08a2381331",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-011",
+      "key": "library",
+      "path": "sources/library-md.body",
+      "bytes": 10300,
+      "sha256": "5c07693c0a4bd0c5102989ed15b9b01e521bf8d94c07c7d6bbbb47fc2e68f25d",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-012",
+      "key": "terms",
+      "path": "sources/terms-md.body",
+      "bytes": 38363,
+      "sha256": "4f4817441e20a4fcf2c36085662e47e3e217c0c27909fad0f0f8840bcacbf8a5",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-013",
+      "key": "good",
+      "path": "sources/good-md.body",
+      "bytes": 6948,
+      "sha256": "84270b6928880ec0e6e16bbdfed331c7570d8fb089a8a6bda1a7f2ae8fd8fc36",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-014",
+      "key": "server-card",
+      "path": "sources/server-card.body",
+      "bytes": 9207,
+      "sha256": "cfd712ce4664031e2b7f49887507e8e2d311f240096af01572d998fd089fd5c1",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-015",
+      "key": "vuori",
+      "path": "sources/vuori.body",
+      "bytes": 15726,
+      "sha256": "8923abf1cd18b4df2a1244b8ca16d1fca339cf268df184d8bb682bd207e654b0",
+      "retrievedAt": "2026-11-10T21:20:30Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-016",
+      "key": "huel",
+      "path": "sources/huel.body",
+      "bytes": 12713,
+      "sha256": "0127a87e5e0018781a02dc33aa2148228ebbec134b6c809a1792b25b0bba3bd1",
+      "retrievedAt": "2026-11-10T21:20:30Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-017",
+      "key": "teardown",
+      "path": "sources/teardown.body",
+      "bytes": 24533,
+      "sha256": "77a821710cc1839c7c1b4d0499c820fb7f8576c8f285c2c717752156b35fd110",
+      "retrievedAt": "2026-11-10T21:20:30Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-018",
+      "key": "minea-compare",
+      "path": "sources/minea-compare.body",
+      "bytes": 10920,
+      "sha256": "5b078803243b81cb28c62dc8053054a4563bac993958ab5a5fb628875976e0d6",
+      "retrievedAt": "2026-11-10T21:20:30Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-019",
+      "key": "api",
+      "path": "sources/api-md.body",
+      "bytes": 3756,
+      "sha256": "b83ea7e95c31738a50e70df672dfdafa1bd919123fc8a04b88a4dd0be3d49418",
+      "retrievedAt": "2026-11-10T21:21:31Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-020",
+      "key": "icon-png",
+      "path": "sources/icon-png.body",
+      "bytes": 8694,
+      "sha256": "b281fbdcba2cddfd5fed7509b62e5378b5dbd52c09bd1b7c230728898c021cfa",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    },
+    {
+      "id": "source-021",
+      "key": "icon-svg",
+      "path": "sources/icon-svg.body",
+      "bytes": 730,
+      "sha256": "c8bc0bb2e713971c0fa71d63fac9c4ca1f35ae83928a8da0a4c4b82bfce12eee",
+      "retrievedAt": "2026-11-10T21:20:00Z",
+      "status": 200,
+      "method": "curl public GET"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-001",
+      "slug": "adspy",
+      "field": "identity",
+      "sourceId": "source-003",
+      "locator": "llms.txt title and affiliation line",
+      "excerpt": "Adspy (adspy.sh) is not affiliated with AdSpy (adspy.com).",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-11-10",
+      "rationale": "Official llms.txt and the about page both state the products are unaffiliated."
+    },
+    {
+      "id": "claim-002",
+      "slug": "adspy",
+      "field": "identity.distinctFromMinea",
+      "sourceId": "source-018",
+      "locator": "compare/minea.md opening",
+      "excerpt": "Minea (minea.com) is product research for dropshipping... Adspy (adspy.sh) is creative research on public Meta and Google ads.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-11-10",
+      "rationale": "The vendor comparison and the catalog URL for Minea (https://www.minea.com/adspy) are different products. Adspy was not merged into the Minea record."
+    },
+    {
+      "id": "claim-003",
+      "slug": "adspy",
+      "field": "workflow.capabilities.mcp",
+      "sourceId": "source-005",
+      "locator": "connect.md opening",
+      "excerpt": "Adspy (adspy.sh) is an MCP server for researching public Meta and Google ads and brands' TikTok, YouTube and Instagram posts.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-11-10",
+      "rationale": "The connect page names the product, the remote server, and the research job. The connection was not executed."
+    },
+    {
+      "id": "claim-004",
+      "slug": "adspy",
+      "field": "workflow.platforms",
+      "sourceId": "source-004",
+      "locator": "about.md What Adspy is",
+      "excerpt": "Adspy is tested end to end in Claude, Claude Code and Codex, and any client that supports remote MCP servers can connect. ChatGPT and Cursor are coming soon.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-11-10",
+      "rationale": "Named tested clients are Claude, Claude Code, and Codex. ChatGPT and Cursor stay off the platform list because the same page says they are coming soon. Generic client compatibility was not turned into extra platform rows."
+    },
+    {
+      "id": "claim-005",
+      "slug": "adspy",
+      "field": "workflow.pricing.plans",
+      "sourceId": "source-002",
+      "locator": "pricing.md plan headings and comparison table",
+      "excerpt": "Price | $19 a month | $39 a month | $99 a month | Custom, on contract",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-11-10",
+      "rationale": "The pricing page states US dollars, monthly billing for Starter, Pro, and Unlimited, and a contract for Enterprise. No free plan. First subscription is a 3-day trial with 100 credits and a card."
+    },
+    {
+      "id": "claim-006",
+      "slug": "adspy",
+      "field": "workflow.pricing.freeAccess",
+      "sourceId": "source-011",
+      "locator": "library.md release note",
+      "excerpt": "Every week, 200 more brands get a public page here, free for everyone to read, no account needed.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-11-10",
+      "rationale": "Public brand pages are a non-expiring limited preview. Assistant research is paid, so freeAccessType is limited_preview and MCP freeAccess is false."
+    },
+    {
+      "id": "claim-007",
+      "slug": "adspy",
+      "field": "workflow.capabilities.api",
+      "sourceId": "source-019",
+      "locator": "docs/api.md access line",
+      "excerpt": "Access: Adspy Enterprise; Instagram is not available in the API",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-11-10",
+      "rationale": "The REST API is part of this product and limited to Enterprise. It was not called."
+    },
+    {
+      "id": "claim-008",
+      "slug": "adspy",
+      "field": "workflow.capabilities.markdown",
+      "sourceId": "source-003",
+      "locator": "llms.txt ad library",
+      "excerpt": "Each brand page has a Markdown twin at /library/<brand>.md.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-11-10",
+      "rationale": "Public Markdown twins were fetched for Vuori and Huel and returned HTTP 200."
+    },
+    {
+      "id": "claim-009",
+      "slug": "adspy",
+      "field": "library.sample",
+      "sourceId": "source-015",
+      "locator": "library/vuori.md",
+      "excerpt": "Adspy has recorded 5,842 ad creatives for Vuori on Meta since Sep 16, 2025",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-11-10",
+      "rationale": "One sampled brand page in Fashion & Apparel. Not a full-library audit."
+    },
+    {
+      "id": "claim-010",
+      "slug": "adspy",
+      "field": "library.sample",
+      "sourceId": "source-016",
+      "locator": "library/huel.md",
+      "excerpt": "Adspy has recorded 3,953 ad creatives for Huel on Meta since Oct 15, 2021",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-11-10",
+      "rationale": "Second sample, Food & Beverage, with original Meta Ad Library links on the page."
+    },
+    {
+      "id": "claim-011",
+      "slug": "adspy",
+      "field": "library.sample",
+      "sourceId": "source-017",
+      "locator": "ad-teardowns/ffern",
+      "excerpt": "Ffern's image ad was first recorded on 29 August 2026, on Facebook.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-11-10",
+      "rationale": "Third public example, a Spectrum teardown, outside the two brand-index categories."
+    },
+    {
+      "id": "claim-012",
+      "slug": "adspy",
+      "field": "workflow.capabilities.skills",
+      "sourceId": "source-003",
+      "locator": "llms.txt playbooks",
+      "excerpt": "Playbooks: ready prompts for 13 ad research jobs",
+      "scope": "resource",
+      "decision": "not_established",
+      "reviewedAt": "2026-11-10",
+      "rationale": "Playbooks are product prompts, not an installable skill. skills stays not_established and agent-skills collection is not assigned."
+    },
+    {
+      "id": "claim-013",
+      "slug": "adspy",
+      "field": "inventoryCount",
+      "sourceId": "source-004",
+      "locator": "about.md versus library.md",
+      "excerpt": "Library records \u00b7 October 2026: 2.2M+ creative records, 7.5M+ source-ad records, 2.5k+ advertiser profiles. They count records, not unique ads.",
+      "scope": "resource",
+      "decision": "needs_review",
+      "reviewedAt": "2026-11-10",
+      "rationale": "The homepage and library page say 2.2M+ unique creatives. The about page says creative records and that the figures count records, not unique ads. No inventory count is published on the listing."
+    },
+    {
+      "id": "claim-014",
+      "slug": "adspy",
+      "field": "instagram.client",
+      "sourceId": "source-010",
+      "locator": "social-md professional accounts",
+      "excerpt": "in Claude or Codex any professional Instagram account",
+      "scope": "resource",
+      "decision": "needs_review",
+      "reviewedAt": "2026-11-10",
+      "rationale": "The social page includes Instagram for the product and separately names Claude or Codex for professional-account reads. Claude Code is not named in that sentence, so the limitation stays on the record and Claude Code is not given a separate Instagram claim."
+    }
+  ]
+}

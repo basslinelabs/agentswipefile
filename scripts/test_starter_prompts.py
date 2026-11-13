@@ -40,7 +40,7 @@ def main():
     assert DOCUMENT['schemaVersion'] == '1.0'
     slugs = [resource['slug'] for resource in RESOURCES]
     assert list(DOCUMENT['resources']) == slugs
-    assert len(slugs) == len(set(slugs)) == 136
+    assert len(slugs) == len(set(slugs)) == 137
     source_side = []
     for resource in RESOURCES:
         assert 'starterPrompts' not in resource

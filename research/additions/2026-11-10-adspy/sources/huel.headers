@@ -1,0 +1,20 @@
+HTTP/2 200 
+age: 0
+cache-control: public, max-age=0
+content-type: text/markdown; charset=utf-8
+date: Tue, 10 Nov 2026 21:19:28 GMT
+link: <https://www.adspy.sh/library/huel>; rel="canonical"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000
+vary: Accept
+x-clerk-auth-reason: session-token-and-uat-missing
+x-clerk-auth-status: signed-out
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-matched-path: /md/library/[slug]
+x-nextjs-rewritten-path: /md/library/huel
+x-vercel-cache: MISS
+x-vercel-id: pdx1::cdg1::x642x-1794345568170-efbead5fd1d2
+

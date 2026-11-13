@@ -1,0 +1,40 @@
+{
+  "runId": "2026-11-10-adspy",
+  "candidates": [
+    {
+      "slug": "adspy",
+      "name": "Adspy",
+      "canonicalUrl": "https://www.adspy.sh",
+      "aliases": ["adspy.sh"],
+      "notTheSameAs": [
+        {"name": "Minea", "slug": "minea", "url": "https://www.minea.com/adspy", "reason": "Different host, product, and ad sources. Minea's catalog URL is a path on minea.com. Adspy's compare page treats them as separate products."},
+        {"name": "AdSpy", "url": "https://adspy.com", "reason": "Official about page and llms.txt say adspy.sh is not affiliated with adspy.com."}
+      ],
+      "outcome": "added",
+      "reason": "Public pages establish an ads research product with a remote MCP, named clients, a public brand library, and priced plans. It fills an agent-access gap next to browser-first ad libraries and is not a duplicate of Minea.",
+      "gates": {
+        "inScope": "pass",
+        "identity": "pass",
+        "duplicate": "pass",
+        "minimumEvidence": "pass",
+        "hardRequirements": "pass",
+        "honestAccessAndMedia": "pass"
+      },
+      "usefulness": {
+        "taskFit": 3,
+        "contentDepth": 2,
+        "retrieval": 2,
+        "agentUsefulness": 3,
+        "distinctContribution": 3,
+        "notes": "Samples were Vuori, Huel, and the Ffern teardown, plus the library index. That is not a full-library audit. The MCP was read as documentation and was not connected."
+      },
+      "taxonomy": {
+        "categories": ["ads", "social", "context"],
+        "subcategories": ["hooks"],
+        "collections": [],
+        "sectionTypes": [],
+        "whyNoDesignCollection": "A generic MCP is not an installable skill, a DESIGN.md library, a prompt library, or a website-section gallery."
+      }
+    }
+  ]
+}

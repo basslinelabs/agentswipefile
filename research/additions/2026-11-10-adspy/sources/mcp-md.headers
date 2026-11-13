@@ -1,0 +1,25 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 0
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline
+content-type: text/markdown; charset=utf-8
+date: Tue, 10 Nov 2026 21:18:24 GMT
+etag: "dfe8c4ec9b156a00900c3964ee5e6733"
+link: <https://www.adspy.sh/features/mcp>; rel="canonical"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000
+vary: Accept
+x-clerk-auth-reason: session-token-and-uat-missing
+x-clerk-auth-status: signed-out
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-matched-path: /md/features/mcp
+x-nextjs-rewritten-path: /md/features/mcp
+x-vercel-cache: PRERENDER
+x-vercel-id: pdx1::n8rvc-1794345504359-a7937d327448
+content-length: 19109
+

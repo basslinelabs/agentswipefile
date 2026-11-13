@@ -67,6 +67,7 @@
   "penpot":"penpot.app and github.com/penpot/penpot are the same product. Repos and Design systems. Current MCP docs are help.penpot.app/mcp. The archived penpot/penpot-mcp repository is a citation, not a second listing.",
   "remotion":"remotion.dev and github.com/remotion-dev/remotion are the same product. Official skills live in remotion-dev/skills and are cited here, not listed separately. Repos and Agent skills. The MCP docs mark the MCP as deprecated.",
   "lemo-opuscar":"Code-made film styles. Repos, Agent skills, and Prompts. Demo films are CC BY 4.0; code is MIT.",
-  "diagram-design":"Installable diagram skill. Repos and Agent skills, with review before installing. The icon is the GitHub account image."
+  "diagram-design":"Installable diagram skill. Repos and Agent skills, with review before installing. The icon is the GitHub account image.",
+  "adspy":"Ads, social posts, and an agent connector. Public pages document Meta and Google ads plus organic TikTok, YouTube, and Instagram posts, with hook, format, and transcript analysis where analysis is available. MCP is a documented capability for Claude, Claude Code, and Codex, not an agent-skill or design-context collection. No website-section coverage. Distinct from Minea at minea.com/adspy and from AdSpy at adspy.com."
  }
 }

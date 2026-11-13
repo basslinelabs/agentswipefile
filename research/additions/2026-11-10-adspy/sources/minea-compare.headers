@@ -1,0 +1,25 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 0
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline
+content-type: text/markdown; charset=utf-8
+date: Tue, 10 Nov 2026 21:19:28 GMT
+etag: "f900974b6cef32e87ee011f98cd25abb"
+link: <https://www.adspy.sh/compare/minea>; rel="canonical"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000
+vary: Accept
+x-clerk-auth-reason: session-token-and-uat-missing
+x-clerk-auth-status: signed-out
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-matched-path: /md/compare/minea
+x-nextjs-rewritten-path: /md/compare/minea
+x-vercel-cache: PRERENDER
+x-vercel-id: pdx1::9rqq7-1794345568830-bea28d610fa6
+content-length: 10920
+

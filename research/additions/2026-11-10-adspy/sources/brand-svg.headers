@@ -1,0 +1,21 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 0
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline; filename="adspy-icon.svg"
+content-type: image/svg+xml
+date: Tue, 10 Nov 2026 21:18:29 GMT
+etag: "3d4aa603c3a4e78d79fc32fb8444f40c"
+last-modified: Tue, 10 Nov 2026 21:18:29 GMT
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-matched-path: /brand/adspy-icon.svg
+x-vercel-cache: MISS
+x-vercel-id: pdx1::qxg27-1794345509000-93b07c6696c2
+content-length: 730
+

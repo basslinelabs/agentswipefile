@@ -1,0 +1,144 @@
+# Adspy collections: a shared swipe file with notes
+
+Adspy · Features · https://www.adspy.sh/features/collections · Updated Nov 9, 2026
+
+Adspy (adspy.sh) collections are shared folders of saved ads where a team keeps its references and adds a note to each. Everyone in the workspace works from the same ads, saved and read from Claude, Codex or any remote MCP client.
+
+- Saving: Up to 100 ads at once (An ad saved twice is kept once)
+- Notes: One per saved ad (Up to 10,000 characters)
+- In your assistant: Free to save and read (Expanding the saved ads is included)
+- Team: $5, $15 or $29/month per extra user (By plan; an extra user adds no credits)
+
+[Connect your AI](https://www.adspy.sh/sign-up?next=/app)
+
+A collection from a sample workspace: 8 real Meta video ads from Huel, Grüns, AG1 by Athletic Greens, with the hooks and formats their AI tags share. The team and its notes are fictional; the ads and their tags are real. From a snapshot of the shared library taken on 23 September 2026.
+
+## What does an Adspy collection hold?
+
+An Adspy collection holds saved ads with your team's notes, under a name. It lives in a workspace, so everyone with access reads the same ads and notes from their own assistant, and the collection keeps each saved ad even when your plan changes.
+
+- **Saved ads:** Ask your assistant to save the ads it found, up to 100 at a time. Saving the same ad twice keeps it once.
+- **Notes:** One note per saved ad, up to 10,000 characters: why it caught your eye and what to take from it.
+- **Name:** A name of up to 100 characters, so a client folder reads as one. Saving to a new name creates the collection.
+- **Plan changes:** Nothing saved is deleted when a plan changes. On Starter, saved ads from outside its source stay saved and are listed as outside the plan when the collection is expanded.
+
+## What do a collection's ads have in common?
+
+In Adspy each saved ad carries its AI tags, so your assistant can count the hooks, formats, messages, offers, proof and calls to action a collection's ads share, once get_collection expands them, included in your plan. In the sample collection Greens powders watch, 4 of 8 ads open with a confession hook and 4 of 8 use a talking head format.
+
+### Hooks
+
+- Confession: 4 of 8
+- Pain Point Call-Out: 2 of 8
+- Bold Claim: 1 of 8
+
+### Formats
+
+- Talking Head: 4 of 8
+- Text Overlay on Footage: 2 of 8
+- POV: 1 of 8
+
+### Messages
+
+- Health Benefits: 4 of 8
+- Aspirational Lifestyle: 1 of 8
+- Benefit-Led: 1 of 8
+
+### Offers
+
+- No Offer: 5 of 8
+- Free Gift: 2 of 8
+- Percentage Off: 1 of 8
+
+### Proof
+
+- None: 6 of 8
+- Before After Results: 1 of 8
+- Influencer Endorsement: 1 of 8
+
+### Calls to action
+
+- Learn More: 5 of 8
+- Shop Now: 3 of 8
+
+Most frequent pair: Confession + Talking Head, in 3 of the saved ads.
+
+## How does a team share collections?
+
+An Adspy workspace shares its collections, notes and followed brands with everyone invited to it. Starter, Pro and Unlimited include one user each; an extra user is $5 a month on Starter, $15 on Pro and $29 on Unlimited. Credits belong to the team: everyone in the organization draws on the same monthly allowance, and an extra user adds no credits.
+
+| Role | What they can do |
+| --- | --- |
+| Owner | Owns the workspace and can do everything an admin can |
+| Admin | Manages the workspace and its team, and invites people |
+| Member | Researches, saves creatives and writes notes |
+| Viewer | Reads the workspace without making changes |
+
+## How to build a swipe file in Adspy
+
+Adspy collections work in your AI assistant, Claude, Claude Code, Codex or any remote MCP client, through the Adspy MCP server. save_creatives saves up to 100 ads at a time and update_note writes a note on each, for free; list_collections and get_collection read them back, with the ads expanded, included in your plan.
+
+### In your AI assistant
+
+1. [Connect Adspy to your AI assistant once: Claude, Claude Code, Codex or any remote MCP client. The setup guide has the steps for each.](https://www.adspy.sh/connect)
+2. Ask the assistant to keep what it found, for example "save these five ads to a collection called Q4 hooks with a note on each".
+
+- `save_creatives` saves ads to a collection, or creates one by name. Free.
+- `update_note` writes the note on a saved ad. Free.
+- `list_collections` lists the workspace's collections. Free.
+- `get_collection` reads saved ads and notes, and can expand the ads. Included.
+- `remove_creatives` takes ads out of a collection, with their notes there. Free.
+- `update_collection` renames a collection or changes its description. Free.
+- `delete_collection` deletes a collection and its notes; the ads stay in the library. Free.
+
+## What collections do not do
+
+### No briefs written for you
+
+Adspy does not generate briefs. Notes on saved ads hold your team's own words, and anything your assistant drafts from them is the assistant's, not Adspy's.
+
+### Invitations are links
+
+Adspy creates a private invitation link for each teammate, valid for 7 days, and sends no email. Share the link yourself.
+
+### Public ads only
+
+Collections hold ads from Adspy's library of public Meta and Google ads. They do not import your own ads or files.
+
+## Questions about collections
+
+### Can I save ads from my AI assistant?
+
+Yes. The assistant saves ads with save_creatives and writes notes with update_note, for free. Everyone in the workspace reads the same collections with list_collections and get_collection.
+
+### What happens to saved ads if I change plans?
+
+They stay, with their notes. Collections belong to the workspace, and nothing saved is deleted when a plan changes.
+
+### Can a client see a collection without editing it?
+
+Invite them to the workspace as a viewer: a viewer's connection reads collections and notes but cannot save or write. Each person counts as one user.
+
+### Is there a limit on collection size?
+
+You can save up to 100 ads per request and keep adding. get_collection reads them back 20 at a time by default, up to 100.
+
+## Sources and method
+
+The example is the collection "Greens powders watch" from a sample workspace, in a snapshot of the shared library taken on 23 September 2026. Its 8 ads and their AI tags are real; the organization, people and notes are written for the example.
+
+The shared traits are counted with Adspy's own function: each value's share is of the saved ads with a known value in that dimension, unknown values are left out, and explicit absence such as No offer counts as evidence.
+
+Corrections: info@adspy.sh
+
+## Related features
+
+- [Creative search](https://www.adspy.sh/features/creative-search): Meta and Google ads by brand, copy or tag
+- [Competitor tracking](https://www.adspy.sh/features/competitor-tracking): Follow brands and ask for their newest ads
+- [Claude and Codex](https://www.adspy.sh/features/mcp): Claude, Claude Code, Codex or any MCP client
+
+---
+
+Ad research in your AI assistant: find ads, understand the creative, and keep your team's research together. Built in Rennes. For the research behind your next campaign.
+
+[Creative search](https://www.adspy.sh/features/creative-search) · [Creative analysis](https://www.adspy.sh/features/creative-analysis) · [Brand Full Analysis](https://www.adspy.sh/features/brand-full-analysis) · [Social posts](https://www.adspy.sh/features/social-posts) · [Competitor tracking](https://www.adspy.sh/features/competitor-tracking) · [All features](https://www.adspy.sh/features) · [Competitor strategy](https://www.adspy.sh/playbooks/competitor-ad-strategy) · [Lasting hooks](https://www.adspy.sh/playbooks/hooks-that-last) · [Brand comparison](https://www.adspy.sh/playbooks/compare-brands) · [Posts run as ads](https://www.adspy.sh/playbooks/posts-run-as-ads) · [All playbooks](https://www.adspy.sh/playbooks) · [Connect your AI](https://www.adspy.sh/connect) · [API docs](https://www.adspy.sh/docs/api) · [Pricing](https://www.adspy.sh/pricing) · [Good to know](https://www.adspy.sh/good-to-know) · [Comparisons](https://www.adspy.sh/compare) · [Spectrum](https://www.adspy.sh/ad-teardowns) · [About](https://www.adspy.sh/about) · [Contact](https://www.adspy.sh/contact) · [Legal notice](https://www.adspy.sh/legal) · [Terms of Sale and Service](https://www.adspy.sh/terms) · [Privacy](https://www.adspy.sh/privacy)

@@ -20219,5 +20219,272 @@
       "agent-skills"
     ],
     "sectionTypes": []
+  },
+  {
+    "slug": "adspy",
+    "name": "Adspy",
+    "url": "https://www.adspy.sh",
+    "outboundUrl": "https://www.adspy.sh?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=adspy",
+    "description": "Research public Meta and Google ads, and organic TikTok, YouTube, and Instagram posts, through MCP in Claude, Claude Code, or Codex.",
+    "categories": [
+      "ads",
+      "social",
+      "context"
+    ],
+    "kind": "Ad research MCP",
+    "bestFor": [
+      "Auditing a brand's public ads",
+      "Reading hooks, formats, and transcripts",
+      "Keeping a shared team swipe file"
+    ],
+    "editorialNote": "Adspy at adspy.sh is a different product from Minea, and it is not affiliated with AdSpy at adspy.com. Public brand pages are free to read. Research in an assistant uses a paid plan.",
+    "pricing": "From $19/month",
+    "access": [
+      {
+        "label": "Browser",
+        "url": "https://www.adspy.sh",
+        "status": "Public page reviewed"
+      },
+      {
+        "label": "MCP",
+        "url": "https://www.adspy.sh/connect",
+        "status": "Vendor documented"
+      },
+      {
+        "label": "API",
+        "url": "https://www.adspy.sh/docs/api",
+        "status": "Vendor documented"
+      },
+      {
+        "label": "Markdown",
+        "url": "https://www.adspy.sh/llms.txt",
+        "status": "Public page reviewed"
+      }
+    ],
+    "agentPrompt": "I am making [asset and goal] for [brand, audience, and product]. Use Adspy at adspy.sh (https://www.adspy.sh?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=adspy) as the reference source, within the access available to me. This is not Minea and it is not AdSpy at adspy.com. Focus on auditing a brand's public ads and reading hooks, formats, and transcripts where analysis is available. Public brand pages are free to read. Assistant research uses a paid plan. Find three relevant references and return their original source URLs. For each, explain the opening, structure, visual or narrative choices, and call to action. Say why it fits our task and identify anything you could not access. Then propose three original directions grounded in our brand voice and actual product facts. Use references to understand patterns; do not copy another brand's wording, claims, identity, or footage.",
+    "checkedAt": "2026-11-10",
+    "sourceStatus": "Public pages reviewed",
+    "sourceTitle": "Adspy | Ad research in your AI assistant, through MCP",
+    "image": "/images/adspy.webp",
+    "icon": "/icons/adspy-ac4632cd27.webp",
+    "featured": false,
+    "discoveryUrl": "",
+    "workflow": {
+      "primaryJob": "Research competitors and creative patterns",
+      "included": "Research public Meta and Google ads, and organic TikTok, YouTube, and Instagram posts, through MCP in Claude, Claude Code, or Codex.",
+      "capabilities": {
+        "mcp": {
+          "status": "documented",
+          "freeAccess": false,
+          "checkedAt": "2026-11-10"
+        },
+        "api": {
+          "status": "documented",
+          "freeAccess": false,
+          "checkedAt": "2026-11-10"
+        },
+        "figmaPlugin": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-11-10"
+        },
+        "browserExtension": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-11-10"
+        },
+        "markdown": {
+          "status": "documented",
+          "freeAccess": true,
+          "checkedAt": "2026-11-10"
+        },
+        "skills": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-11-10"
+        }
+      },
+      "integrations": [
+        {
+          "kind": "mcp",
+          "label": "MCP",
+          "url": "https://www.adspy.sh/connect?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=adspy",
+          "sourceUrl": "https://www.adspy.sh/connect?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=adspy",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "checkedAt": "2026-11-10",
+          "evidenceSummary": "Adspy (adspy.sh) is an MCP server for researching public Meta and Google ads and brands' TikTok, YouTube and Instagram posts. Tested clients: Claude, Claude Code, Codex.",
+          "requirements": "Paid plan. Sign in with OAuth in the browser, or use an API key."
+        },
+        {
+          "kind": "api",
+          "label": "REST API",
+          "url": "https://www.adspy.sh/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=adspy",
+          "sourceUrl": "https://www.adspy.sh/docs/api?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=adspy",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "checkedAt": "2026-11-10",
+          "evidenceSummary": "Access: Adspy Enterprise; Instagram is not available in the API.",
+          "requirements": "Enterprise contract. Instagram is not in the REST API."
+        },
+        {
+          "kind": "markdown",
+          "label": "Markdown",
+          "url": "https://www.adspy.sh/llms.txt?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=adspy",
+          "sourceUrl": "https://www.adspy.sh/llms.txt?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=adspy",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "checkedAt": "2026-11-10",
+          "evidenceSummary": "Each brand page has a Markdown twin at /library/<brand>.md.",
+          "requirements": "Public Markdown pages. Assistant research uses a paid plan."
+        }
+      ],
+      "platforms": [
+        {
+          "platform": "Claude",
+          "sourceUrl": "https://www.adspy.sh/connect?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=adspy",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "freeAccess": false,
+          "checkedAt": "2026-11-10"
+        },
+        {
+          "platform": "Claude Code",
+          "sourceUrl": "https://www.adspy.sh/connect?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=adspy",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "freeAccess": false,
+          "checkedAt": "2026-11-10"
+        },
+        {
+          "platform": "Codex",
+          "sourceUrl": "https://www.adspy.sh/connect?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=adspy",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "freeAccess": false,
+          "checkedAt": "2026-11-10"
+        }
+      ],
+      "pricing": {
+        "accessLabel": "From $19/month",
+        "summary": "Public brand pages are free to read. Starter is $19 a month for one source and 2,000 credits, Pro is $39 a month for every source and 6,000 credits, and Unlimited is $99 a month with no credit count. Prices are in US dollars and billed monthly. There is no free plan. A first subscription starts with a 3-day trial, 100 credits, and a card. Enterprise is a contract with the REST API.",
+        "freeAccess": true,
+        "freeAccessType": "limited_preview",
+        "paidPlansAvailable": true,
+        "model": "freemium",
+        "display": {
+          "headline": "From $19/month",
+          "detail": "Public brand pages are free. Starter, Pro, and Unlimited are monthly."
+        },
+        "sourceUrl": "https://www.adspy.sh/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adspy",
+        "checkedAt": "2026-11-10",
+        "status": "documented",
+        "scope": "resource",
+        "unknowns": [
+          "Taxes and regional checkout differences",
+          "Enterprise contract price",
+          "Numeric fair-use ceiling beyond the stated per-item credit",
+          "Homepage and library say 2.2M+ unique creatives. The about page says 2.2M+ creative records and that the figures count records, not unique ads."
+        ],
+        "plans": [
+          {
+            "name": "Starter",
+            "price": "$19 a month",
+            "billing": "Monthly, in US dollars. One user included.",
+            "included": [
+              "One source: Meta, Google, or TikTok",
+              "2,000 credits a month",
+              "MCP in Claude, Claude Code, and Codex",
+              "Browsing, shared collections, and notes"
+            ],
+            "limits": "TikTok is posts, not ads. An extra user is $5 a month and adds no credits. A first subscription includes a 3-day trial with 100 credits and a card.",
+            "planType": "paid",
+            "billingCycle": "monthly",
+            "sourceUrl": "https://www.adspy.sh/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adspy",
+            "checkedAt": "2026-11-10",
+            "status": "documented"
+          },
+          {
+            "name": "Pro",
+            "price": "$39 a month",
+            "billing": "Monthly, in US dollars. One user included.",
+            "included": [
+              "Meta, Google, and TikTok",
+              "6,000 credits a month",
+              "MCP in Claude, Claude Code, and Codex",
+              "Brand comparisons across every source"
+            ],
+            "limits": "TikTok is posts, not ads. An extra user is $15 a month and adds no credits.",
+            "planType": "paid",
+            "billingCycle": "monthly",
+            "sourceUrl": "https://www.adspy.sh/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adspy",
+            "checkedAt": "2026-11-10",
+            "status": "documented"
+          },
+          {
+            "name": "Unlimited",
+            "price": "$99 a month",
+            "billing": "Monthly, in US dollars. One user included.",
+            "included": [
+              "Meta, Google, and TikTok",
+              "No credit count, with fair use",
+              "MCP in Claude, Claude Code, and Codex"
+            ],
+            "limits": "TikTok is posts, not ads. An extra user is $29 a month and adds no credits. Past fair use, new items wait for the reset.",
+            "planType": "paid",
+            "billingCycle": "monthly",
+            "sourceUrl": "https://www.adspy.sh/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adspy",
+            "checkedAt": "2026-11-10",
+            "status": "documented"
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "billing": "Contract, billed by invoice.",
+            "included": [
+              "Everything in Unlimited, within the contract",
+              "REST API with API keys",
+              "MCP in Claude, Claude Code, and Codex"
+            ],
+            "limits": "Price, users, and limits are set in the contract. Instagram is not in the REST API.",
+            "planType": "paid",
+            "billingCycle": "contract",
+            "sourceUrl": "https://www.adspy.sh/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adspy",
+            "checkedAt": "2026-11-10",
+            "status": "documented"
+          }
+        ]
+      },
+      "limitations": [
+        "Spend, conversions, ROAS, and reach are not in the records.",
+        "TikTok coverage is organic posts. TikTok ads are not covered.",
+        "Starter includes one source: Meta, Google, or TikTok. A source change applies at the next renewal.",
+        "Instagram reads cover professional accounts in Claude or Codex.",
+        "Adspy is tested in Claude, Claude Code, and Codex. ChatGPT and Cursor are coming soon.",
+        "The REST API is on Enterprise, and Instagram is not in that API."
+      ],
+      "reviewedAt": "2026-11-10",
+      "screenshot": {
+        "url": "/images/adspy.webp",
+        "kind": "source-page preview",
+        "checkedAt": "2026-11-10",
+        "thumbnail": "/images/thumbs/adspy.webp",
+        "sourceUrl": "https://www.adspy.sh",
+        "capturedAt": "2026-11-10",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
+      }
+    },
+    "subcategories": [
+      "hooks"
+    ],
+    "collections": [],
+    "sectionTypes": []
   }
 ]

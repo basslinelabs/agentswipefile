@@ -1,0 +1,24 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 0
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline
+content-type: text/markdown; charset=utf-8
+date: Tue, 10 Nov 2026 21:18:22 GMT
+etag: "34550793f28632e98760b1471251ba42"
+link: <https://www.adspy.sh/pricing>; rel="canonical"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000
+vary: Accept
+x-clerk-auth-reason: session-token-and-uat-missing
+x-clerk-auth-status: signed-out
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-matched-path: /pricing.md
+x-vercel-cache: PRERENDER
+x-vercel-id: pdx1::fsf9s-1794345502872-50340c88aebb
+content-length: 11987
+

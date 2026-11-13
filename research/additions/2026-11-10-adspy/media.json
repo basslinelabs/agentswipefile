@@ -1,0 +1,25 @@
+{
+  "runId": "2026-11-10-adspy",
+  "screenshot": {
+    "path": "static/images/adspy.webp",
+    "thumbnail": "static/images/thumbs/adspy.webp",
+    "kind": "source-page preview",
+    "sourceUrl": "https://www.adspy.sh",
+    "capturedAt": "2026-11-10",
+    "viewport": "1280x800",
+    "method": "headless Chrome",
+    "captureReceipt": "verification/homepage-1280x800.png",
+    "dimensions": "1280x800",
+    "note": "Capture of the public homepage. It shows the Adspy name, the planet mark, and the stated clients and sources. It is not a generated product screenshot and not the Open Graph image."
+  },
+  "icon": {
+    "path": "static/icons/adspy-ac4632cd27.webp",
+    "sourceUrl": "https://www.adspy.sh/icon1.png?a9223f2ace3bb873",
+    "sourcePage": "https://www.adspy.sh",
+    "sourceDimensions": "192x192 PNG",
+    "outputDimensions": "80x80",
+    "sha256": "ac4632cd2725ba4a14f7c40da48b08f70009cef445dc32885883d76ef09dfc9e",
+    "checkedAt": "2026-11-10T21:21:00Z",
+    "note": "Homepage rel=icon PNG. Resized with Pillow. Alpha preserved. The linked SVG is the same planet mark."
+  }
+}
