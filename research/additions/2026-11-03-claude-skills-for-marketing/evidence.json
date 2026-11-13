@@ -1,0 +1,32 @@
+{
+  "collectedAt": "2026-11-03",
+  "method": "Catalog records already in data/resources.json. Vendor pages were not fetched again. Repos were not installed or executed.",
+  "recordCheckedAt": {
+    "marketing-skills": "2026-10-21",
+    "email-love": "2026-10-21",
+    "curated": "2026-10-21",
+    "before-click": "2026-10-21",
+    "gethookd": "2026-10-21",
+    "hookest": "2026-10-21",
+    "ui-skills": "2026-10-21",
+    "marketing-mcp": "2026-10-21",
+    "anthropic-skills": "2026-10-23",
+    "taste-skill": "2026-10-23",
+    "impeccable": "2026-10-24",
+    "ui-ux-pro-max": "2026-10-24",
+    "video-shotcraft": "2026-10-24",
+    "remotion": "2026-10-24",
+    "hyperframes": "2026-10-24"
+  },
+  "pageCheckedLine": "2026-10-27",
+  "pageCheckedLineMeaning": "The shared guide shell date. It is not a new vendor check on 2026-11-03.",
+  "claims": [
+    "Marketing Skills description and categories come from that record.",
+    "Anthropic folder names come from the limitation that names brand-guidelines.",
+    "Client names come from workflow.platforms with status documented and scope resource.",
+    "Skill and MCP lines use the existing capability status and freeAccess fields.",
+    "Prices quoted on the page are the pricing summaries already stored on the records.",
+    "Remotion's deprecated MCP and free-license eligibility test are limitation lines on that record.",
+    "Search volume was not printed. The supplied 110/mo figure was not rechecked."
+  ]
+}

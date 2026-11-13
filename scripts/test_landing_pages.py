@@ -226,5 +226,43 @@ class LandingTests(unittest.TestCase):
             resource = BeautifulSoup((OUT / 'resources' / slug / 'index.html').read_text(), 'html.parser')
             self.assertIsNotNone(resource.select_one(f'a[href="{path}"]'), slug)
 
+    def test_claude_skills_for_marketing_is_grouped_by_job(self):
+        path = '/guides/claude-skills-for-marketing/'
+        soup = BeautifulSoup((OUT / 'guides/claude-skills-for-marketing/index.html').read_text(), 'html.parser')
+        self.assertTrue(soup.h1.get_text().startswith('Claude skills for marketing'))
+        self.assertTrue(soup.title.get_text().startswith('Claude Skills for Marketing'))
+        self.assertIsNotNone(soup.select_one('.direct-answer.tldr'))
+        self.assertGreaterEqual(len(soup.select('.quick-pick')), 6)
+        for pick in soup.select('.quick-pick'):
+            self.assertTrue(pick.select_one('img[width][height]'))
+            self.assertIsNotNone(pick.select_one('.vendor-icon'))
+        self.assertGreaterEqual(len(soup.select('.icon-table .job-band')), 6)
+        bands = [band.get_text(strip=True) for band in soup.select('.icon-table .job-band')]
+        for label in ('Copy and content', 'Landing pages', 'Email', 'Ads and short-form creative', 'Product video'):
+            self.assertIn(label, bands)
+        text = soup.get_text(' ', strip=True)
+        self.assertNotIn('Review before installing', text)
+        self.assertIsNone(re.search(r'\bstars?\b|search volume|DataForSEO|\bCPC\b|searches/mo', text))
+        linked = {a['href'].strip('/').split('/')[-1] for a in soup.select('a[href^="/resources/"]')}
+        featured = {
+            'marketing-skills', 'anthropic-skills', 'curated', 'impeccable', 'taste-skill', 'ui-ux-pro-max',
+            'email-love', 'before-click', 'gethookd', 'hookest', 'video-shotcraft', 'remotion', 'hyperframes',
+            'ui-skills', 'marketing-mcp',
+        }
+        self.assertTrue(featured <= linked)
+        padded = {'skills-sh', 'awesome-agent-skills', 'awesome-copilot', 'refero', 'appllama', 'adpromptlab', 'foreplay', 'lemo-opuscar'}
+        self.assertTrue(padded.isdisjoint(linked))
+        graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+        self.assertTrue(any(node.get('@type') == 'FAQPage' for node in graph))
+        listing = next(node for node in graph if node.get('@type') == 'ItemList' and 'marketing' in node.get('name', '').lower())
+        self.assertEqual(listing['numberOfItems'], 13)
+        index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(index.select_one(f'a[href="{path}"]'))
+        directory = BeautifulSoup((OUT / 'guides/agent-skills-directory/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(directory.select_one(f'a[href="{path}"]'))
+        for slug in featured:
+            resource = BeautifulSoup((OUT / 'resources' / slug / 'index.html').read_text(), 'html.parser')
+            self.assertIsNotNone(resource.select_one(f'a[href="{path}"]'), slug)
+
 if __name__ == '__main__':
     unittest.main()
