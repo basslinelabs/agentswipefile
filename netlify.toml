@@ -76,3 +76,14 @@
     Content-Type = "image/svg+xml"
     Cache-Control = "public, max-age=86400"
     Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/6fa34ac2e31a88970c96d6ef638cd260.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+
+# After a successful deploy, ping IndexNow. The script no-ops unless
+# CONTEXT is production and the host is agentswipefile.com, so deploy
+# previews and branch deploys do not ping. onSuccess cannot fail the deploy.
+[[plugins]]
+package = "/plugins/netlify-plugin-indexnow"

@@ -42,10 +42,11 @@ Verified against the local project on 2026-10-23. Public catalog schema was `2.0
 - `integrations`: array of documented or qualified integration entries. Each has `kind`, `label`, `url` (actual human setup/docs/listing destination), `sourceUrl` (evidence source), `scope`, `status`, `connectionTested`, `checkedAt`, `evidenceSummary`, `requirements`. Preserve documented account/tier/quota/beta constraints. Do not put credentials or signed operational server tokens in URLs.
 - `platforms`: array of explicitly documented clients/platforms with `platform`, `sourceUrl`, `scope`, `status`, `connectionTested`, `freeAccess`, `checkedAt`. Do not infer clients from generic protocol compatibility or gallery examples. Separate vendor-side free connector access from client-side subscription requirements.
 - `pricing`: structured pricing evidence, below.
-- `limitations`: array of concrete access, verification and usage boundaries. Say documentation-only review when appropriate; if a connector was actually tested, state the precise tested scope separately.
+- `limitations`: array of concrete access and usage boundaries for the record. Keep verification limits here. Do not render method or disclaimer sentences on the page (“we did not sign in,” “not tested,” “not stated”). If a connector was actually tested, state the precise tested scope in the record.
 - `reviewedAt`: actual review date.
 - `screenshot`: `{url, kind, checkedAt}`; matches `image`, accurately labels source-page preview versus vendor social preview. A browser capture may also record `thumbnail`, `sourceUrl` (the official `url`, without referral parameters), `capturedAt`, `viewport`, and `method`. Those extras do not replace `url`, `kind`, or `checkedAt`.
-- `reviewBeforeInstalling`: internal boolean for records whose install needs a closer read. Keep it on the source record. Do not render it as a badge, filter, visible label, Markdown sentence, or JSON-LD text, and do not prefix `editorialNote`, `limitations`, or `agentPrompt` with "Review before installing." State the specific check in the sentence itself.
+- `reviewBeforeInstalling`: internal boolean for records whose install needs a closer read. Keep it on the source record. Do not render it as a badge, filter, visible label, Markdown sentence, or JSON-LD text, and do not prefix `editorialNote`, `limitations`, or `agentPrompt` with "Review before installing."
+- Public voice: `sourceStatus`, `checkedAt`, and “connection not tested” stay on the record. Do not render them as a “Last checked” line, a method box, or a “Not stated” cell. The page states the fact or leaves the cell blank. See the Voice section in `SKILL.md`.
 
 ### Evidence states and scope
 

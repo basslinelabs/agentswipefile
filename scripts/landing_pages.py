@@ -42,6 +42,14 @@ PICKS = {}
 def words(text):
     return re.findall(r"[A-Za-z0-9][A-Za-z0-9'’.-]*", text)
 
+def answer_ok(path, answer):
+    parts = [part for part in re.split(r'(?<=[.!?])\s+', answer.strip()) if part.strip()]
+    if not 1 <= len(parts) <= 2:
+        raise SystemExit(f'{path} direct answer needs 1–2 sentences, got {len(parts)}: {answer}')
+    count = len(words(answer))
+    if count > 45:
+        raise SystemExit(f'{path} direct answer is {count} words')
+
 def clean(text):
     text = public_text(text)
     text = re.sub(r'GitHub stars\s+\d[\d,]*;?\s*', '', text)
@@ -123,8 +131,10 @@ def saves_own(slug):
 def plans(slug):
     rows = []
     for plan in resource(slug)['workflow']['pricing']['plans']:
-        billing = re.sub(r'/mo\b', '/month', plan['billing'])
-        rows.append(f"{plan['name']}: {plan['price']}. {billing}.")
+        price = clean(plan['price'])
+        billing = clean(re.sub(r'/mo\b', '/month', plan['billing']))
+        bits = '. '.join(part for part in (price, billing) if part)
+        rows.append(f"{plan['name']}: {bits}." if bits else f"{plan['name']}.")
     return ' '.join(rows) if rows else 'No plan rows on the record.'
 
 def limits(slug):
@@ -152,11 +162,11 @@ def resource_block(slug):
     icon = f'<img class="vendor-icon" src="{E(r["icon"])}" width="27" height="27" alt="">' if r.get('icon') else ''
     body = f'''<h3 id="{E(slug)}">{icon}{E(r["name"])}</h3>
 <p>{E(clean(r["description"]))}</p>
-<p>{E(clean(r["editorialNote"]))}</p>
-<p>Pricing summary, as listed on {E(r["checkedAt"])}. Scope: {E(price.get("scope") or "not established")}. {E(clean(price["summary"]))}</p>
+{('<p>'+E(clean(r["editorialNote"]))+'</p>') if clean(r["editorialNote"]) else ''}
+<p>{E(clean(price["summary"]))}</p>
 <p>{E(plans(slug))}</p>
 <ul>{cap_html}</ul>
-<p>Clients named on the record: {E(clients(slug))}.</p>
+{('<p>Clients: '+E(clients(slug))+'.</p>') if clients(slug) != 'Not established' else ''}
 {('<ul>'+limit_html+'</ul>') if limit_html else ''}
 {('<ul>'+''.join(ints)+'</ul>') if ints else ''}
 <p><a href="/resources/{slug}/">Resource page</a> · <a href="{E(r["outboundUrl"])}" target="_blank" rel="noopener">Official source</a> · <a href="{E(price["sourceUrl"])}" target="_blank" rel="noopener">Pricing source</a></p>'''
@@ -173,20 +183,20 @@ def cell(slug, column):
     if column == 'skill': return mark(E(cap_phrase(slug, 'skills')))
     if column == 'mcp': return mark(E(cap_phrase(slug, 'mcp')))
     if column == 'api': return mark(E(cap_phrase(slug, 'api')))
-    if column == 'clients': return E(clients(slug))
-    if column == 'price': return E(clean(resource(slug)['workflow']['pricing']['summary']) + f" As listed on {resource(slug)['checkedAt']}.")
-    if column == 'checked': return E(resource(slug)['checkedAt'])
-    if column == 'save': return mark('Described on the record' if saves_own(slug) else 'Not established')
-    if column == 'spec': return mark('Not stated')
+    if column == 'clients':
+        names = clients(slug)
+        return '' if names == 'Not established' else E(names)
+    if column == 'price': return E(clean(resource(slug)['workflow']['pricing']['summary']))
+    if column == 'save': return mark('Described on the record' if saves_own(slug) else '')
     if column == 'free':
         value = resource(slug)['workflow']['pricing'].get('freeAccess')
         return mark({True: 'Free access documented', False: 'Free access not included', None: 'Not established'}[value])
     raise SystemExit(column)
 
 HEADINGS = {
-    'name': 'Name', 'kind': 'Type', 'job': 'What the record says it helps with', 'skill': 'Agent skill',
-    'mcp': 'MCP', 'api': 'API', 'clients': 'Clients named', 'price': 'Price summary', 'checked': 'Record checked',
-    'save': 'Save or organize, as described', 'spec': "Follows Google's spec?", 'free': 'Free access on the record',
+    'name': 'Name', 'kind': 'Type', 'job': 'Best for', 'skill': 'Agent skill',
+    'mcp': 'MCP', 'api': 'API', 'clients': 'Clients', 'price': 'Price',
+    'save': 'Save or organize', 'free': 'Free access',
 }
 
 def table(slugs, columns):
@@ -241,13 +251,11 @@ def quick_picks(B, path):
 def page_shell(B, page, body, schemas, md):
     path = page['path']
     crumb = [('Home', '/'), ('Field notes', '/guides/'), (page['nav'], None)] if path.startswith('/guides/') else [('Home', '/'), ('Compare', '/compare/'), (page['nav'], None)]
-    hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p><p class="checked-line">Last checked {CHECKED}.</p><p class="callout">{E(page["method"])}</p>{B.editorial_byline()}</section><div class="prose page-width">{with_toc(quick_picks(B, path) + body)}{related_html(page["related"])}</div>'''
+    answer_ok(path, page['answer'])
+    hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p>{B.editorial_byline()}</section><div class="prose page-width">{with_toc(quick_picks(B, path) + body)}{related_html(page["related"])}</div>'''
     B.write(path + 'index.html', B.layout(page['h1'], page['meta'], hero, path, [B.crumb_schema(crumb), article(B, page['h1'], page['answer']), *schemas], document_title=page['title']))
     md_path = path.rstrip('/') + '.md'
-    B.write(md_path, f'# {page["h1"]}\n\n{page["answer"]}\n\nLast checked {CHECKED}.\n\n{page["method"]}\n\n{md}\n')
-    count = len(words(page['answer']))
-    if not 40 <= count <= 60:
-        raise SystemExit(f'{path} direct answer is {count} words')
+    B.write(md_path, f'# {page["h1"]}\n\n{page["answer"]}\n\n{md}\n')
     BY_PATH[path] = page
 
 # Page bodies are built by functions so catalog placeholders stay in one place.
@@ -262,9 +270,9 @@ def faq_html(faqs):
 def ads(B):
     browse = ['the-artoo-swipe-file', 'sprites-ads-library', 'swipe-worthy', 'motion-creative-strategy-library', 'meta-ad-library', 'tiktok-creative-center-top-ads', 'billo-creative-insider']
     tools = ['foreplay', 'swipekit', 'gethookd', 'trendtrack']
-    columns = ['name', 'free', 'save', 'mcp', 'api', 'clients', 'price', 'checked']
+    columns = ['name', 'free', 'save', 'mcp', 'api', 'clients', 'price']
     intro = '''<section><h2>Browse a library, or save your own</h2>
-<p>Official libraries show what a platform publishes. Other records are study libraries. A save-or-organize cell is filled only when the description, editorial note, or best-for lines say save or organize. Otherwise the cell stays "Not established".</p>
+<p>Official libraries show what a platform publishes. Other records are study libraries. A save-or-organize cell is filled when the record describes saving or organizing.</p>
 <p>The <a href="/libraries/ads/">ads library</a> is the full catalog list. <a href="/guides/choose-ad-inspiration/">Choosing an ad reference</a> is the research method. This page is the swipe-file job.</p></section>'''
     blocks = []
     md = []
@@ -283,7 +291,7 @@ def ads(B):
         ('What is the best tool to save Facebook and Instagram ads?', 'There is no winner on this page. {{foreplay.link}} describes saving paid-social references, and its summary lists Basic at the price on the record. {{swipekit.link}} describes saving ads into boards, and its price is not established. {{gethookd.link}} describes organizing boards. Check the current plan before you rely on a connector.'),
         ('Is there a free alternative to Foreplay for saving ads?', 'A free browse library is not the same as a tool that saves your own file. {{meta-ad-library.link}} documents free access for looking up ads. A free way to save and tag your own ads is not established on these records.'),
         ('Where can I find static ad examples for ecommerce brands?', '{{the-artoo-swipe-file.link}} is the DTC static-ad record. {{motion-creative-strategy-library.link}} is a creative-strategy library, and its pricing scope is the wider vendor product, so those prices are not a library fee. {{swipe-worthy.link}} is an annotated archive, and its price is not established.'),
-        ('Can I connect my ad swipe file to ChatGPT or Claude?', 'Only where the record says so. {{foreplay.link}} names ChatGPT and Claude. {{gethookd.link}} names Claude, ChatGPT, Gemini, Cursor, and Perplexity. {{swipekit.link}} documents an MCP and an API and names no clients. None of these connections was tested.'),
+        ('Can I connect my ad swipe file to ChatGPT or Claude?', 'Only where the record says so. {{foreplay.link}} names ChatGPT and Claude. {{gethookd.link}} names Claude, ChatGPT, Gemini, Cursor, and Perplexity. {{swipekit.link}} documents an MCP and an API and names no clients.'),
         ('Is it OK to copy ads from a swipe file?', 'No. Use a reference to study the structure, then write from your own product facts. The original advertiser keeps the copy, claims, and assets. An active ad does not show that it was profitable.'),
     ]
     faqs = [(q, fill(a)) for q, a in faqs]
@@ -291,13 +299,13 @@ def ads(B):
 
 def design_mcp(B):
     slugs = ['mobbin', 'inspo-mcp', 'a1-gallery', 'curated', 'details-so', 'one-page-love', 'landingfolio', 'refero', 'savee', 'devault-design-md', 'penpot', 'mcp-for-blender', 'mcp-reference-servers']
-    columns = ['name', 'job', 'mcp', 'skill', 'clients', 'price', 'checked']
+    columns = ['name', 'job', 'mcp', 'skill', 'clients', 'price']
     penpot = external('design-inspiration-mcp', 'https://help.penpot.app/mcp/', 'Penpot MCP help')
     intro = f'''<section><h2>What a design inspiration MCP does</h2>
-<p>These servers are documented ways for an agent to reach references or a design file. A screen library, a DESIGN.md file, and an editable design file are different jobs. This directory did not connect to any server.</p>
+<p>These servers are ways for an agent to reach references or a design file. A screen library, a DESIGN.md file, and an editable design file are different jobs.</p>
 <p>Mobbin MCP is the lead because the Mobbin record documents an MCP, and the Pro plan limits say MCP beta usage terms can change. The order below groups jobs. It is not a quality rank.</p></section>
 <section><h2>Penpot MCP</h2>
-<p>Penpot's current MCP is documented at {penpot}. The Penpot record covers that help page. Only the older github.com/penpot/penpot-mcp repository was archived, on 2026-02-03. The help page says a connected agent can create, rename, move, delete, and restyle the focused page. That edit access was not tested.</p></section>'''
+<p>Penpot's current MCP is documented at {penpot}. The Penpot record covers that help page. Only the older github.com/penpot/penpot-mcp repository was archived, on 2026-02-03. The help page says a connected agent can create, rename, move, delete, and restyle the focused page.</p></section>'''
     blocks = []
     md = ['## Penpot', 'Current docs: https://help.penpot.app/mcp/. The older penpot-mcp repository was archived on 2026-02-03.', '']
     for slug in slugs:
@@ -307,12 +315,12 @@ def design_mcp(B):
     body = intro + '<section class="compare-section"><h2>The comparison</h2>' + table(slugs, columns) + '</section><section><h2>Records</h2>' + ''.join(blocks) + '</section>'
     faqs = [
         ('What is the best MCP server for design inspiration?', 'There is no single best server on this page. {{mobbin.link}} documents an MCP for app screens, with beta usage terms that can change. {{inspo-mcp.link}} documents a free hosted MCP. {{refero.link}} documents MCP on paid plans. Pick by the reference you need.'),
-        ('Is there a free design inspiration MCP for Claude or Cursor?', '{{inspo-mcp.link}} documents a free hosted MCP with noauth, and it names Claude and Cursor. {{a1-gallery.link}} documents a free MCP allowance and a paid allowance. Free access for {{mobbin.link}} MCP is not established. A documented client was not tested.'),
+        ('Is there a free design inspiration MCP for Claude or Cursor?', '{{inspo-mcp.link}} documents a free hosted MCP with noauth, and it names Claude and Cursor. {{a1-gallery.link}} documents a free MCP allowance and a paid allowance. Free access for {{mobbin.link}} MCP is not on the record.'),
         ('Does Mobbin have an MCP server?', 'Yes. The {{mobbin.link}} record documents an MCP, and the Pro plan limits say MCP beta usage terms can change. API access is planned, not documented as available. The clients named are ChatGPT, Claude, Cursor, and Figma.'),
-        ('How do I give Claude Code real website references when it builds a page?', 'Use a record that documents website references and an MCP. {{inspo-mcp.link}}, {{a1-gallery.link}}, {{curated.link}}, {{details-so.link}}, {{one-page-love.link}}, and {{landingfolio.link}} are the website records on this page. Read the plan and sign-in lines on each record. This page did not connect one.'),
-        ('What is a DESIGN.md file, and which MCPs provide one?', 'DESIGN.md is a separate format, explained in the <a href="/guides/design-md/">DESIGN.md guide</a>. {{devault-design-md.link}} documents a DESIGN.md library, with MCP on the paid plan. {{inspo-mcp.link}} and {{curated.link}} also document DESIGN.md context. Whether a file follows the Google spec is not stated on these records.'),
+        ('How do I give Claude Code real website references when it builds a page?', 'Use a record that documents website references and an MCP. {{inspo-mcp.link}}, {{a1-gallery.link}}, {{curated.link}}, {{details-so.link}}, {{one-page-love.link}}, and {{landingfolio.link}} are the website records on this page. Read the plan and sign-in lines on each record.'),
+        ('What is a DESIGN.md file, and which MCPs provide one?', 'DESIGN.md is a separate format, explained in the <a href="/guides/design-md/">DESIGN.md guide</a>. {{devault-design-md.link}} documents a DESIGN.md library, with MCP on the paid plan. {{inspo-mcp.link}} and {{curated.link}} also document DESIGN.md context.'),
         ('Is there a Figma MCP alternative that is open source?', 'This catalog has no official Figma MCP entry, so this page does not describe one. {{penpot.link}} is an MPL-2.0 design tool with a documented MCP. Its older penpot-mcp repository was archived on 2026-02-03. The current help page is the one linked above.'),
-        ('Can a design MCP change my files?', 'Only the Penpot record says so. Its limitation says the agent can create, rename, move, delete, and restyle the focused page. The other records on this page do not say they edit your files. None of this was tested.'),
+        ('Can a design MCP change my files?', 'Only the Penpot record says so. Its limitation says the agent can create, rename, move, delete, and restyle the focused page. The other records on this page do not say they edit your files.'),
     ]
     faqs = [(q, fill(a)) for q, a in faqs]
     entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in slugs]
@@ -322,27 +330,26 @@ def remotion(B):
     rows = [
         ('What you write', '{{remotion.description}}', '{{hyperframes.description}}'),
         ('License and price', '{{remotion.summary}} {{remotion.display}}', '{{hyperframes.display}} {{hyperframes.summary}}'),
-        ('Agent skills', '{{remotion.skills}} The skills repository is cited on the record. Its license is not established.', '{{hyperframes.skills}} The record says install was not run.'),
+        ('Agent skills', '{{remotion.skills}} The skills repository is cited on the record.', '{{hyperframes.skills}}'),
         ('MCP', '{{remotion.mcp}} The record says the MCP is deprecated. Do not treat it as a current connector.', '{{hyperframes.mcp}}'),
         ('Clients named', '{{remotion.clients}}', '{{hyperframes.clients}}'),
-        ('Record checked', '{{remotion.checked}}', '{{hyperframes.checked}}'),
     ]
     skills = ['video-shotcraft', 'lemo-opuscar', 'img2threejs']
     intro = '''<section><h2>Remotion Claude skill</h2>
-<p>The Remotion record cites github.com/remotion-dev/skills and says the install was not run. That citation is the Remotion Claude skill covered here. The same record says the skills repository has no LICENSE file established. Remotion itself is not described as open source. The free license is an eligibility test for individuals, non-profits, non-commercial evaluation, and for-profits up to three employees.</p>
-<p>HyperFrames is published by HeyGen. Its README comparison with Remotion is the project's own comparison, not an independent test. Studio and HeyGen media prices are not established.</p></section>'''
+<p>The Remotion record cites github.com/remotion-dev/skills. That citation is the Remotion Claude skill covered here. The skills repository has no LICENSE file on the record. Remotion itself is not described as open source. The free license is an eligibility test for individuals, non-profits, non-commercial evaluation, and for-profits up to three employees.</p>
+<p>HyperFrames is published by HeyGen. Its README includes HyperFrames' own comparison with Remotion. Studio and HeyGen media prices are not on the record.</p></section>'''
     blocks = []
     md = []
     for slug in ['remotion', 'hyperframes', *skills]:
         html_block, text = resource_block(slug)
         blocks.append(html_block)
         md.append(text)
-    body = intro + '<section class="compare-section"><h2>Side by side</h2><p>These rows are attributes. They do not pick a winner.</p>' + versus('remotion', 'hyperframes', rows) + '</section><section><h2>Cataloged skills and alternatives</h2><p>Only cataloged projects are listed. This directory did not render a video.</p>' + ''.join(blocks) + '</section>'
+    body = intro + '<section class="compare-section"><h2>Side by side</h2>' + versus('remotion', 'hyperframes', rows) + '</section><section><h2>Cataloged skills and alternatives</h2>' + ''.join(blocks) + '</section>'
     faqs = [
         ('What is the difference between Remotion and HyperFrames?', '{{remotion.link}} is a React framework for video. {{hyperframes.link}} renders HTML, CSS, and seekable animation to MP4. Both document agent skills. The Remotion MCP is needs review and the record calls it deprecated. HyperFrames MCP is not established.'),
         ('Is Remotion free for commercial use?', 'The record describes a free license for eligible entities, including for-profits of up to three people. Larger teams use paid licenses. The summary lists Automators, Creators, and Enterprise prices. Free use is an eligibility test, not a promise that every company qualifies.'),
-        ('Is HyperFrames open source?', 'The {{hyperframes.link}} record describes an Apache-2.0 framework and says HeyGen publishes the repository. Studio and HeyGen media prices were not on the pages reviewed. Apache-2.0 describes the framework license, not a hosted studio plan.'),
-        ('Can Claude Code make videos with Remotion?', 'The Remotion record documents skills and names Claude Code among the clients on its skills material. The Remotion Claude skill repository is cited there. This directory did not install the skill or render a video.'),
+        ('Is HyperFrames open source?', 'The {{hyperframes.link}} record describes an Apache-2.0 framework and says HeyGen publishes the repository. Studio and HeyGen media prices are not on the record. Apache-2.0 describes the framework license, not a hosted studio plan.'),
+        ('Can Claude Code make videos with Remotion?', 'The Remotion record documents skills and names Claude Code among the clients on its skills material. The Remotion Claude skill repository is cited there.'),
         ('Does Remotion have an MCP server?', 'The record status is needs review, and a limitation says the MCP is deprecated. Do not treat it as a current connector. Use the documented skills path, and read it before installing.'),
         ('What are the best open-source alternatives to Remotion?', 'This page does not rank alternatives. Cataloged projects are {{video-shotcraft.link}}, {{lemo-opuscar.link}}, and {{img2threejs.link}}. video-shotcraft is Apache-2.0 and uses Remotion under a separate license. Lemo-Opuscar documents MIT code and CC BY 4.0 demo media. img2threejs is Apache-2.0. Other names are not in the catalog, so they are not listed.'),
         ('Which is better for making product videos with AI agents?', 'It depends on the authoring model, the team size, and the license. Choose Remotion when the team wants React and fits the free-license rules, or when it will pay. Choose HyperFrames when the team wants HTML and CSS under Apache-2.0. This page does not name a winner.'),
@@ -357,12 +364,11 @@ def impeccable(B):
         ('License and price', '{{impeccable.summary}}', '{{ui-ux-pro-max.summary}}'),
         ('Clients named', '{{impeccable.count}} clients: {{impeccable.clients}}', '{{ui-ux-pro-max.count}} clients: {{ui-ux-pro-max.clients}}'),
         ('MCP', '{{impeccable.mcp}}', '{{ui-ux-pro-max.mcp}}'),
-        ('Record checked', '{{impeccable.checked}}', '{{ui-ux-pro-max.checked}}'),
     ]
     alts = ['taste-skill', 'ui-skills', 'anthropic-skills', 'curated']
     intro = '''<section><h2>Frontend design skill, and Taste Skill for Claude Code</h2>
 <p>The Impeccable skill is the primary comparison. A detector result is not an accessibility or visual-quality proof. That limit is on the Impeccable record. UI UX Pro Max writes a per-project MASTER.md, which the record says is not a single published design system. On 2026-10-24 the README and the uupm.cc page disagreed on style, palette, and stack counts. Neither count was audited, so this page does not repeat the numbers.</p>
-<p>Taste Skill is a separate MIT skill. Its documented clients are Claude Code and Codex. The README did not document Cursor. UI Skills names no clients.</p></section>'''
+<p>Taste Skill is a separate MIT skill. Its clients are Claude Code and Codex. UI Skills names no clients.</p></section>'''
     blocks = []
     md = []
     for slug in ['impeccable', 'ui-ux-pro-max', *alts]:
@@ -374,7 +380,7 @@ def impeccable(B):
         ('What is the difference between the Impeccable skill and UI UX Pro Max?', 'The {{impeccable.link}} skill gives shared design rules, a detector, and project setup, under Apache-2.0, with no subscription price on the record. {{ui-ux-pro-max.link}} is MIT and searches a style database. It can write MASTER.md. Its premium tier has no public price on the record.'),
         ('Which design skill is best for Claude Code?', 'This page does not pick a best skill. Impeccable, UI UX Pro Max, and {{taste-skill.link}} all name Claude Code. Taste Skill names Claude Code and Codex only. Read the source and the license before installing.'),
         ('Is UI UX Pro Max free?', 'The repository is MIT, and the record says the Basic tier is the repository. A premium tier is described and no premium price was found. Treat the price as unknown.'),
-        ('Does the Impeccable skill work with Cursor or Codex?', 'The Impeccable record names Cursor and Codex CLI among 17 clients. It also says install adds a hook on Cursor, Claude Code, Codex, GitHub Copilot, and Grok Build. The installer was not run.'),
+        ('Does the Impeccable skill work with Cursor or Codex?', 'The Impeccable record names Cursor and Codex CLI among 17 clients. Install adds a hook on Cursor, Claude Code, Codex, GitHub Copilot, and Grok Build.'),
         ('What are good alternatives to UI UX Pro Max?', 'Cataloged alternatives here are {{taste-skill.link}}, {{ui-skills.link}}, {{anthropic-skills.link}}, and {{curated.link}}. Taste Skill is MIT. UI Skills documents an MCP, and its paid price is not established. This is not a rank.'),
         ('Can I use the Impeccable skill and UI UX Pro Max together?', 'The two records do not document combined use. Check both READMEs before you install them together. This page does not say that the combination works.'),
         ('How do I make Claude Code frontend designs look less generic?', 'The <a href="/guides/frontend-design-skill/">frontend design skill</a> guide covers Anthropic\'s skill and these alternatives. A skill can add rules or a file. It does not prove the result is better. Keep your own brand facts in the brief.'),
@@ -386,15 +392,15 @@ def impeccable(B):
 def design_md(B):
     spec = external('design-md', 'https://github.com/google-labs-code/design.md', "Google's DESIGN.md repository")
     slugs = ['getdesign-md', 'getdesign-ai', 'devault-design-md', 'inspo-mcp', 'curated', 'katagami']
-    columns = ['name', 'job', 'free', 'mcp', 'skill', 'clients', 'price', 'spec', 'checked']
+    columns = ['name', 'job', 'free', 'mcp', 'skill', 'clients', 'price']
     intro = f'''<section><h2>What DESIGN.md is</h2>
-<p>Format facts in this section were read from {spec} on {CHECKED}. Library facts come from catalog records. This directory did not run the CLI or lint a file.</p>
+<p>The format below is from {spec}. The LICENSE file is Apache 2.0.</p>
 <p>The README describes DESIGN.md as YAML tokens plus Markdown prose. The token schema comment says the current version is alpha, and the Status section says the format is at version alpha. The LICENSE file begins with Apache License Version 2.0.</p>
 <p>Token types named in the README are Color, Dimension, Token Reference, and Typography. Sections may be omitted. Sections that are present must follow this order: Overview (alias Brand and Style), Colors, Typography, Layout (alias Layout and Spacing), Elevation and Depth (alias Elevation), Shapes, Components, and Do's and Don'ts.</p>
-<p>The README documents <code>npx @google/design.md lint DESIGN.md</code>, a diff command, and export formats json-tailwind, css-tailwind, tailwind, and dtcg. Those commands were not run.</p>
-<p>DESIGN.md is not the same file as a project README. This site does not claim it is the same as CLAUDE.md or AGENTS.md, because those files were not compared line by line. It is also not a standard this catalog says every agent vendor has adopted.</p></section>
+<p>The README documents <code>npx @google/design.md lint DESIGN.md</code>, a diff command, and export formats json-tailwind, css-tailwind, tailwind, and dtcg.</p>
+<p>DESIGN.md is a design-system file. A project README, CLAUDE.md, or AGENTS.md has a different job. It is not a standard this catalog says every agent vendor has adopted.</p></section>
 <section><h2>An original example for a fictional brand</h2>
-<p>Northwind Pantry is fictional. This fragment shows the kind of sections the spec names. It is not a vendor file, and it was not linted.</p>
+<p>Northwind Pantry is fictional. This fragment shows the kind of sections the spec names.</p>
 <pre class="prompt-copy">## Overview
 Northwind Pantry is a mail-order pantry. The page should feel like a printed label.
 
@@ -406,7 +412,7 @@ A serif for the name. A plain sans for the ingredients. Prices stay in sentence 
 
 ## Do's and Don'ts
 Do show the product name before the offer. Don't borrow another brand's label or claims.</pre>
-<p>Follows Google's spec? Not stated. The column on every catalog row says the same thing, because none of these records says the file matches that spec.</p></section>'''
+</section>'''
     mention = '''<section><h2>A similar file that is not DESIGN.md</h2>
 <p>UI UX Pro Max writes MASTER.md, and the record says that file is not a single published design system. See the <a href="/compare/impeccable-vs-ui-ux-pro-max/">Impeccable skill comparison</a>.</p></section>'''
     blocks = []
@@ -421,9 +427,9 @@ Do show the product name before the offer. Don't borrow another brand's label or
         ('Who created the DESIGN.md format?', f'The spec this page cites is {spec}. There is no catalog entry for that repository. This page does not call the format a standard that agent vendors have adopted.'),
         ('What should a DESIGN.md file include?', 'The README says sections that are present must follow Overview, Colors, Typography, Layout, Elevation and Depth, Shapes, Components, and Do\'s and Don\'ts. Sections may be omitted. Token types named there are Color, Dimension, Token Reference, and Typography.'),
         ('How do I use DESIGN.md with Claude Code or Cursor?', 'Put the file where your agent can read it, then check the client against the library record. {{inspo-mcp.link}} names Claude, Cursor, and Codex. {{curated.link}} names Claude, Cursor, Codex, and OpenCode. A file does not by itself prove the agent will follow it.'),
-        ('Where can I find DESIGN.md examples for real brands?', 'Catalog records that mention the format are {{getdesign-md.link}}, {{getdesign-ai.link}}, {{devault-design-md.link}}, {{inspo-mcp.link}}, {{curated.link}}, and {{katagami.link}}. getdesign.md pricing is not established. Devault lists a count of design systems on a free plan. Whether those files follow the Google spec is not stated.'),
+        ('Where can I find DESIGN.md examples for real brands?', 'Catalog records that mention the format are {{getdesign-md.link}}, {{getdesign-ai.link}}, {{devault-design-md.link}}, {{inspo-mcp.link}}, {{curated.link}}, and {{katagami.link}}. Devault lists a count of design systems on a free plan.'),
         ('Is DESIGN.md the same as CLAUDE.md or AGENTS.md?', 'This page does not say they are the same. DESIGN.md, as the Google README describes it, is a design-system file. A project instruction file has a different job. Compare the files you actually use.'),
-        ('How do I check whether my DESIGN.md file is valid?', 'The README documents a lint command, a diff command, and export formats. This directory did not run them. A passing lint, if you run one, is the tool\'s own check. It is not a promise of a better design.'),
+        ('How do I check whether my DESIGN.md file is valid?', 'The README documents a lint command, a diff command, and export formats. A passing lint is the tool\'s own check.'),
     ]
     faqs = [(q, fill(a)) for q, a in faqs]
     entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in slugs]
@@ -435,11 +441,11 @@ def frontend(B):
     readme = external('frontend-design-skill', 'https://github.com/anthropics/skills', 'anthropics/skills README')
     quote = "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
     slugs = ['anthropic-skills', 'impeccable', 'ui-ux-pro-max', 'taste-skill', 'ui-skills', 'curated', 'skills-sh', 'awesome-agent-skills']
-    columns = ['name', 'job', 'skill', 'mcp', 'clients', 'price', 'checked']
+    columns = ['name', 'job', 'skill', 'mcp', 'clients', 'price']
     intro = f'''<section><h2>Anthropic's frontend-design skill</h2>
-<p>The skill people usually mean is Anthropic's frontend-design file. There is no catalog entry for that folder. The description line, read on {CHECKED}, says: "{E(quote)}"</p>
-<p>The file lives at {skill}. Its frontmatter says "Complete terms in LICENSE.txt". That {license} begins with Apache License Version 2.0. The {readme} says many skills are Apache 2.0 and that document skills are source-available. It also documents <code>/plugin marketplace add anthropics/skills</code> and install commands for document-skills and example-skills. This page did not confirm which plugin bundle contains frontend-design.</p>
-<p>The SKILL.md that was read does not name Cursor or Codex. @@anthropic-skills.link@@ is the catalog record for the repository. It names Claude Code and Claude, and it says the frontend-design folder is one of 19 folders reviewed on 2026-10-23. The skill bodies were not executed.</p></section>'''
+<p>The skill people usually mean is Anthropic's frontend-design file. There is no catalog entry for that folder. Its description says: "{E(quote)}"</p>
+<p>The file lives at {skill}. Its frontmatter says "Complete terms in LICENSE.txt". That {license} begins with Apache License Version 2.0. The {readme} says many skills are Apache 2.0 and that document skills are source-available. It also documents <code>/plugin marketplace add anthropics/skills</code> and install commands for document-skills and example-skills.</p>
+<p>The SKILL.md does not name Cursor or Codex. @@anthropic-skills.link@@ is the catalog record for the repository. It names Claude Code and Claude, and the frontend-design folder is one of 19 folders in that review.</p></section>'''
     intro = intro.replace('@@anthropic-skills.link@@', '{{anthropic-skills.link}}')
     blocks = []
     md = [f'## Anthropic frontend-design', quote, '']
@@ -451,7 +457,7 @@ def frontend(B):
     faqs = [
         ('What is the frontend design skill?', f'The name usually points at Anthropic\'s frontend-design SKILL.md. Its description line, read on {CHECKED}, is quoted above. {{anthropic-skills.link}} is the catalog record for the repository that contains that folder.'),
         ('Is Anthropic\'s frontend-design skill free?', f'The folder\'s LICENSE.txt begins with Apache License Version 2.0, and the repository is public to read. The Anthropic Skills summary says example skills on Claude.ai are for paid plans, without prices. This page does not set a price for the file itself.'),
-        ('How do I install the frontend-design skill in Claude Code?', 'The skills README documents a marketplace add command and install commands for document-skills and example-skills. This page did not confirm which bundle contains frontend-design. Read the SKILL.md and install from the source you have checked. This directory did not install it.'),
+        ('How do I install the frontend-design skill in Claude Code?', 'The skills README documents a marketplace add command and install commands for document-skills and example-skills. Read the SKILL.md and install from the source you have checked.'),
         ('Does the frontend-design skill work in Cursor or Codex?', 'The SKILL.md read on 2026-10-27 does not name Cursor or Codex. This page does not add hosts the file does not name. Other skills on this page name their own clients. {{impeccable.link}} names both Cursor and Codex CLI. {{taste-skill.link}} names Claude Code and Codex, and does not name Cursor.'),
         ('What is the best Claude skill for frontend design?', 'This page does not score skills. Read Anthropic\'s file, then compare {{impeccable.link}}, {{ui-ux-pro-max.link}}, and {{taste-skill.link}} by the job. Impeccable adds a detector. UI UX Pro Max writes MASTER.md. Taste Skill names a browser check and Node 22+.'),
         ('What is the difference between frontend-design and the Impeccable skill?', 'Anthropic\'s file is guidance for visual direction, quoted above. The Impeccable skill adds rules, a detector, and hooks on named hosts. The detector is not an accessibility proof. They are separate projects.'),
@@ -465,10 +471,10 @@ def frontend(B):
 def mobbin_alts(B):
     alts = ['refero', 'ui-sources', 'nicelydone', 'page-flows', 'appshots', 'pttrns', 'appllama']
     niche = ['saasframe', '60fps-design', 'detail', 'adapty-paywall-library', 'paywall-screens-superwall', 'paywallpro', 'before-click']
-    columns = ['name', 'job', 'free', 'mcp', 'skill', 'clients', 'price', 'checked']
+    columns = ['name', 'job', 'free', 'mcp', 'skill', 'clients', 'price']
     intro = '''<section><h2>Mobbin is the baseline row</h2>
-<p>Mobbin stays in the table so you can compare jobs. It is not a quality rank, and the alternatives are not ordered by score. Agent Swipe File does not sell these tools. Nothing on this page was signed into or connected.</p>
-<p>Refero documents a skill on paid plans. That skill is on the catalog record and was not installed. One connector note for Mobbin MCP is on the <a href="/guides/design-inspiration-mcp/">design MCP guide</a>.</p></section>'''
+<p>Mobbin stays in the table so you can compare jobs. The alternatives are not ordered by score.</p>
+<p>Refero documents a skill on paid plans. One connector note for Mobbin MCP is on the <a href="/guides/design-inspiration-mcp/">design MCP guide</a>.</p></section>'''
     blocks = []
     md = []
     for slug in ['mobbin', *alts, *niche]:
@@ -480,24 +486,24 @@ def mobbin_alts(B):
         ('What is the best alternative to Mobbin?', 'It depends on the job. For web and iOS screens and flows, start with {{refero.link}}. For iOS journeys, see {{ui-sources.link}}, which the record calls ScreensDesign. For SaaS web apps, see {{nicelydone.link}}. For recorded journeys, see {{page-flows.link}}. This is not a winner.'),
         ('Is there a free Mobbin alternative?', '{{pttrns.link}} says it is free with an account, with no card or upgrade. {{refero.link}} documents a limited free preview and keeps MCP off that preview. A free library and a free MCP are different facts. Check the record.'),
         ('Is Refero better than Mobbin?', 'This page does not say one is better. {{refero.link}} documents web and iOS flows, a limited free preview, and MCP on paid plans, plus a Refero Skill on the Pro included list. {{mobbin.link}} documents app and web references and an MCP whose beta terms can change. Choose by the platform and the connector you need.'),
-        ('Which Mobbin alternatives have an MCP server?', 'The records that document an MCP are {{refero.link}}, {{ui-sources.link}}, {{nicelydone.link}}, and {{appllama.link}}. Refero and Appllama say the MCP is on paid plans. {{page-flows.link}}, {{appshots.link}}, and {{pttrns.link}} do not document an MCP. None was tested.'),
+        ('Which Mobbin alternatives have an MCP server?', 'The records that document an MCP are {{refero.link}}, {{ui-sources.link}}, {{nicelydone.link}}, and {{appllama.link}}. Refero and Appllama say the MCP is on paid plans. {{page-flows.link}}, {{appshots.link}}, and {{pttrns.link}} do not document an MCP.'),
         ('What happened to UI Sources?', 'The {{ui-sources.link}} record says the former UI Sources URL redirects to ScreensDesign. Use the current product name and read its MCP and plan notes. The Pro price on the record is the annual amount shown there.'),
         ('Which Mobbin alternative is best for web apps?', 'For web-app UI and flows, {{nicelydone.link}} is the record that says so, and its price is not established. {{saasframe.link}} is a narrower SaaS marketing and product-UI library. {{page-flows.link}} is recorded journeys. Match the job, not a rank.'),
-        ('Can I use Mobbin with Claude or Cursor?', 'The Mobbin record names Claude and Cursor among its clients, and it documents an MCP. The plan limits say the beta usage terms can change. Details are on the <a href="/guides/design-inspiration-mcp/">Mobbin MCP guide</a>. This page did not connect it.'),
+        ('Can I use Mobbin with Claude or Cursor?', 'The Mobbin record names Claude and Cursor among its clients, and it documents an MCP. The plan limits say the beta usage terms can change. Details are on the <a href="/guides/design-inspiration-mcp/">Mobbin MCP guide</a>.'),
     ]
     faqs = [(q, fill(a)) for q, a in faqs]
     entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in alts]
     return body, [item_list('Mobbin alternatives in reading order', entries), faq_schema(faqs)], '\n'.join(md), faq_html(faqs)
 
 PAGES = [
-    {'path': '/guides/claude-skills-for-marketing/', 'nav': 'Claude skills for marketing', 'title': 'Claude Skills for Marketing: A DTC Creative-System Shortlist', 'h1': 'Claude skills for marketing: a shortlist for DTC creative systems', 'meta': 'Claude skills for marketing, grouped for DTC brand teams by job: copy, landing pages, brand design, email, ads, and product video.', 'answer': 'Claude skills for marketing are reusable instruction folders, not one official DTC pack. This page groups catalog records by job: copy, landing pages, brand design, email, ads, and product video. Marketing Skills is the copy collection. Other rows are separate records. The order is a reading order, not a rank.', 'method': 'Facts come from each resource record. A row is a skill only when that record documents a skill. We did not install a skill, sign in, or run a tool.', 'related': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/email-inspiration-by-campaign/', 'Email inspiration by campaign'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/skill/', 'The directory skill')], 'build': claude, 'deck': 'A DTC reading order of catalog records for copy, landing pages, brand design, email, ads, and product video.'},
-    {'path': '/guides/ad-swipe-file/', 'nav': 'Ad swipe file', 'title': 'Ad Swipe File: Static and DTC Ad Libraries Compared', 'h1': 'Ad swipe file: where to find DTC ad examples and how to keep your own', 'meta': 'Where to find DTC and static ad examples, and which swipe file tools let you save, tag and hand ads to an AI agent. Free and paid options compared.', 'answer': 'An ad swipe file is a set of ads you study before a new brief. The Artoo Swipe File records DTC static ads by format, awareness, and emotion. Meta Ad Library is the official source for current ads. Foreplay, Swipekit, and GetHookd describe saving or organizing and document a connector. We did not sign in or embed ads.', 'method': 'Facts come from each resource record. A save cell is filled only when the record says save or organize. We did not sign in, embed ads, or test a connector.', 'related': [('/libraries/ads/', 'Ads library'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': ads, 'deck': 'Browse official and curated ad libraries, and see which records describe saving your own.'},
-    {'path': '/guides/design-inspiration-mcp/', 'nav': 'Mobbin MCP', 'title': 'Mobbin MCP and Design Inspiration MCP Servers Compared', 'h1': 'Mobbin MCP and other design inspiration MCP servers', 'meta': 'Mobbin MCP and other design inspiration MCP servers for Claude, Cursor, or Codex, including what is free, what needs a plan, and Penpot MCP.', 'answer': "Mobbin MCP is a documented connector for Mobbin's app and web references, and the record says its beta usage terms can change. This page compares other cataloged design servers, including Penpot's current Help Center MCP. The older penpot-mcp repository is a separate archived repo. Table cells come from each record. We did not connect a server.", 'method': 'Facts come from each resource record. We did not connect, authenticate, or test a server. The list order groups jobs. It is not a rank.', 'related': [('/guides/design-md/', 'DESIGN.md'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': design_mcp, 'deck': 'Mobbin MCP and other cataloged design MCP servers, including Penpot.'},
-    {'path': '/compare/remotion-vs-hyperframes/', 'nav': 'Remotion vs HyperFrames', 'title': 'Remotion vs HyperFrames: Code-to-Video for AI Agents', 'h1': 'Remotion vs HyperFrames: which code-to-video framework should your agent use?', 'meta': 'Remotion vs HyperFrames for AI video: how each works, license and pricing facts, the Remotion Claude skill, and which fits your team.', 'answer': 'Remotion and HyperFrames both turn code into video, and both document agent skills. The Remotion Claude skill is a separate repository cited on the Remotion record. Remotion\'s MCP is marked needs review and described as deprecated. HyperFrames is Apache-2.0 and published by HeyGen. This comparison uses catalog records. We did not render a video.', 'method': 'Facts come from each resource record. We did not install either project or render a video. HyperFrames\' own comparison is labeled as its own claim.', 'related': [('/collections/repos/', 'Repos'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': remotion, 'deck': 'A side-by-side of Remotion and HyperFrames from catalog records.'},
-    {'path': '/compare/impeccable-vs-ui-ux-pro-max/', 'nav': 'Impeccable skill', 'title': 'Impeccable Skill vs UI UX Pro Max: Design Skills Compared', 'h1': 'Impeccable skill vs UI UX Pro Max for coding agents', 'meta': 'The Impeccable skill vs UI UX Pro Max for Claude Code, Cursor, and Codex, plus Taste Skill and other cataloged design skills.', 'answer': 'The Impeccable skill is a free Apache-2.0 frontend design skill with a detector the record says is not an accessibility proof. UI UX Pro Max is an MIT skill that can write a MASTER.md file. Taste Skill is a separate MIT skill for Claude Code and Codex. This comparison uses catalog records. We did not install either skill.', 'method': 'Facts come from each resource record. We did not run an installer. Client counts are the length of each record\'s client list.', 'related': [('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md'), ('/collections/agent-skills/', 'Agent skills'), ('/collections/design-systems/', 'Design systems')], 'build': impeccable, 'deck': 'The Impeccable skill beside UI UX Pro Max and other cataloged design skills.'},
-    {'path': '/guides/design-md/', 'nav': 'DESIGN.md', 'title': 'DESIGN.md: What It Is, How It Works, and Examples', 'h1': 'DESIGN.md: what it is and where to find good examples', 'meta': "What a DESIGN.md file is, the sections in Google's spec, how to lint one, and where to find cataloged DESIGN.md examples.", 'answer': "DESIGN.md is a YAML-and-Markdown design file described in Google's design.md repository. The token schema comment calls the current version alpha, and the LICENSE file is Apache 2.0. This page lists cataloged tools that mention the format. Following that spec is not stated unless a record says so. We did not lint a file.", 'method': "Format facts were read from the Google repository README and LICENSE on 2026-10-27. Library facts come from catalog records. We did not run the CLI.", 'related': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')], 'build': design_md, 'deck': 'What DESIGN.md is, from the Google spec, plus cataloged examples.'},
-    {'path': '/guides/frontend-design-skill/', 'nav': 'Frontend design skill', 'title': "Frontend Design Skill: Anthropic's vs the Alternatives", 'h1': "Frontend design skill: Anthropic's version and the best alternatives", 'meta': "What Anthropic's frontend-design skill does, where the files live, and how Impeccable, UI UX Pro Max, Taste Skill, and other design skills compare.", 'answer': "Anthropic's frontend-design skill is a SKILL.md for distinctive UI work, and that folder's LICENSE.txt is Apache 2.0. The catalog's Anthropic Skills record includes the folder among 19 reviewed on 2026-10-23. Impeccable, UI UX Pro Max, and Taste Skill are separate cataloged skills. The list order is not a score. We did not install them.", 'method': 'The Anthropic description and license were read from the official folder on 2026-10-27. Other facts come from catalog records. We did not install or run a skill.', 'related': [('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': frontend, 'deck': "Anthropic's frontend-design skill beside cataloged alternatives."},
-    {'path': '/guides/mobbin-alternatives/', 'nav': 'Mobbin alternatives', 'title': 'Mobbin Alternatives: 7 UI Libraries, Free and With MCP', 'h1': 'Mobbin alternatives: 7 UI reference libraries compared', 'meta': 'Refero, ScreensDesign, Nicelydone, Page Flows, Appshots, Pttrns, and Appllama compared with Mobbin on price, free access, flows, and MCP.', 'answer': 'These Mobbin alternatives are other cataloged UI libraries, with Mobbin kept as the baseline row. Refero, ScreensDesign, Nicelydone, and Appllama document an MCP. Pttrns is free with an account. Page Flows and Appshots do not document a connector. Prices come from each record. We did not sign in or test a connection.', 'method': 'Facts come from each resource record. Mobbin is the baseline row, not a rank. We did not sign in or test a connector.', 'related': [('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison')], 'build': mobbin_alts, 'deck': 'Seven cataloged UI libraries compared with Mobbin as the baseline.'},
+    {'path': '/guides/claude-skills-for-marketing/', 'nav': 'Claude skills for marketing', 'title': 'Claude Skills for Marketing: A DTC Creative-System Shortlist', 'h1': 'Claude skills for marketing: a shortlist for DTC creative systems', 'meta': 'Claude skills for marketing, grouped for DTC brand teams by job: copy, landing pages, brand design, email, ads, and product video.', 'answer': 'Claude skills for marketing are instruction folders, not one official DTC pack. This page groups catalog records by job: copy, landing pages, brand, email, ads, and product video.', 'related': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/email-inspiration-by-campaign/', 'Email inspiration by campaign'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/skill/', 'The directory skill')], 'build': claude, 'deck': 'A DTC reading order of catalog records for copy, landing pages, brand design, email, ads, and product video.'},
+    {'path': '/guides/ad-swipe-file/', 'nav': 'Ad swipe file', 'title': 'Ad Swipe File: Static and DTC Ad Libraries Compared', 'h1': 'Ad swipe file: where to find DTC ad examples and how to keep your own', 'meta': 'Where to find DTC and static ad examples, and which swipe file tools let you save, tag and hand ads to an AI agent. Free and paid options compared.', 'answer': 'An ad swipe file is a set of ads you study before a new brief. This page compares DTC libraries, official ad libraries, and tools for saving your own.', 'related': [('/libraries/ads/', 'Ads library'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': ads, 'deck': 'Browse official and curated ad libraries, and see which records describe saving your own.'},
+    {'path': '/guides/design-inspiration-mcp/', 'nav': 'Mobbin MCP', 'title': 'Mobbin MCP and Design Inspiration MCP Servers Compared', 'h1': 'Mobbin MCP and other design inspiration MCP servers', 'meta': 'Mobbin MCP and other design inspiration MCP servers for Claude, Cursor, or Codex, including what is free, what needs a plan, and Penpot MCP.', 'answer': 'Mobbin MCP is a connector for Mobbin\'s app and web references. This page compares the other design MCP servers in the catalog, including Penpot.', 'related': [('/guides/design-md/', 'DESIGN.md'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': design_mcp, 'deck': 'Mobbin MCP and other cataloged design MCP servers, including Penpot.'},
+    {'path': '/compare/remotion-vs-hyperframes/', 'nav': 'Remotion vs HyperFrames', 'title': 'Remotion vs HyperFrames: Code-to-Video for AI Agents', 'h1': 'Remotion vs HyperFrames: which code-to-video framework should your agent use?', 'meta': 'Remotion vs HyperFrames for AI video: how each works, license and pricing facts, the Remotion Claude skill, and which fits your team.', 'answer': 'Remotion and HyperFrames both turn code into video and publish agent skills. HyperFrames is Apache-2.0 from HeyGen, and Remotion\'s MCP is marked needs review.', 'related': [('/collections/repos/', 'Repos'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': remotion, 'deck': 'A side-by-side of Remotion and HyperFrames from catalog records.'},
+    {'path': '/compare/impeccable-vs-ui-ux-pro-max/', 'nav': 'Impeccable skill', 'title': 'Impeccable Skill vs UI UX Pro Max: Design Skills Compared', 'h1': 'Impeccable skill vs UI UX Pro Max for coding agents', 'meta': 'The Impeccable skill vs UI UX Pro Max for Claude Code, Cursor, and Codex, plus Taste Skill and other cataloged design skills.', 'answer': 'The Impeccable skill is a free Apache-2.0 frontend design skill, and its detector is not an accessibility proof. UI UX Pro Max is an MIT skill that can write a MASTER.md file.', 'related': [('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md'), ('/collections/agent-skills/', 'Agent skills'), ('/collections/design-systems/', 'Design systems')], 'build': impeccable, 'deck': 'The Impeccable skill beside UI UX Pro Max and other cataloged design skills.'},
+    {'path': '/guides/design-md/', 'nav': 'DESIGN.md', 'title': 'DESIGN.md: What It Is, How It Works, and Examples', 'h1': 'DESIGN.md: what it is and where to find good examples', 'meta': "What a DESIGN.md file is, the sections in Google's spec, how to lint one, and where to find cataloged DESIGN.md examples.", 'answer': 'DESIGN.md is a YAML-and-Markdown design file from Google\'s design.md repository. The current version is alpha, and the license is Apache 2.0.', 'related': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')], 'build': design_md, 'deck': 'What DESIGN.md is, from the Google spec, plus cataloged examples.'},
+    {'path': '/guides/frontend-design-skill/', 'nav': 'Frontend design skill', 'title': "Frontend Design Skill: Anthropic's vs the Alternatives", 'h1': "Frontend design skill: Anthropic's version and the best alternatives", 'meta': "What Anthropic's frontend-design skill does, where the files live, and how Impeccable, UI UX Pro Max, Taste Skill, and other design skills compare.", 'answer': 'Anthropic\'s frontend-design skill is a SKILL.md for distinctive UI work, under Apache 2.0. Impeccable, UI UX Pro Max, and Taste Skill are separate alternatives.', 'related': [('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': frontend, 'deck': "Anthropic's frontend-design skill beside cataloged alternatives."},
+    {'path': '/guides/mobbin-alternatives/', 'nav': 'Mobbin alternatives', 'title': 'Mobbin Alternatives: 7 UI Libraries, Free and With MCP', 'h1': 'Mobbin alternatives: 7 UI reference libraries compared', 'meta': 'Refero, ScreensDesign, Nicelydone, Page Flows, Appshots, Pttrns, and Appllama compared with Mobbin on price, free access, flows, and MCP.', 'answer': 'Seven UI libraries sit beside Mobbin for screens, flows, and product UI. Refero, ScreensDesign, Nicelydone, and Appllama publish an MCP.', 'related': [('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison')], 'build': mobbin_alts, 'deck': 'Seven cataloged UI libraries compared with Mobbin as the baseline.'},
 ]
 
 GROUPS = {
@@ -527,12 +533,10 @@ def guide_links(key):
     return ' ' + ' '.join(f'<a href="{E(href)}">{E(label)}</a>' for href, label in pairs)
 
 def blender_copy():
-    answer = 'MCP for Blender is a third-party MIT addon and MCP server for creating and editing a 3D scene. It is not a Blender Foundation product. The record names Claude Desktop, Claude Code, Codex, Cursor, Visual Studio Code, OpenCode, and Antigravity. The installer was not run. Review the README before installing.'
+    answer = 'MCP for Blender is a third-party MIT addon and MCP server for creating and editing a 3D scene. It is not a Blender Foundation product.'
     title = 'Blender MCP: MCP for Blender for Coding Agents'
-    meta = 'A third-party Blender addon and MCP server for coding agents. Not a Blender Foundation product. Review the README before installing.'
-    count = len(words(answer))
-    if not 40 <= count <= 60:
-        raise SystemExit(f'Blender intro is {count} words')
+    meta = 'A third-party Blender addon and MCP server for coding agents. It is not a Blender Foundation product.'
+    answer_ok('mcp-for-blender', answer)
     return title, meta, answer
 
 def check_page(path, html_text):
@@ -546,6 +550,10 @@ def check_page(path, html_text):
         raise SystemExit(f'{path} contains a search-volume figure')
     if 'Bassline' in html_text:
         raise SystemExit(f'{path} mentions Bassline')
+    from display import voice_violations
+    banned = voice_violations(html_text)
+    if banned:
+        raise SystemExit(f'{path} breaks the voice rule: {", ".join(banned)}')
 
 def publish(B):
     global RES, LLMS
@@ -566,7 +574,7 @@ def publish(B):
     # Compare index is a WebPage. Its ItemList is not a collection of resource cards.
     items = ''.join(f'<a class="guide-card" href="{E(p["path"])}"><h2>{E(p["nav"])}</h2><p>{E(p["deck"])}</p><span class="text-link">Read the comparison</span></a>' for p in compare)
     listing = item_list('Comparisons', [(p['nav'], B.SITE + p['path']) for p in compare])
-    body = f'<div class="page-width">{B.breadcrumbs([("Home","/"),("Compare",None)])}</div><section class="text-hero page-width"><h1>Compare cataloged tools</h1><p class="tldr">Side-by-side notes from resource records. They do not name a winner.</p></section><div class="prose page-width"><div class="guide-grid">{items}</div></div>'
+    body = f'<div class="page-width">{B.breadcrumbs([("Home","/"),("Compare",None)])}</div><section class="text-hero page-width"><h1>Compare cataloged tools</h1><p class="tldr">Side-by-side notes on cataloged creative tools.</p></section><div class="prose page-width"><div class="guide-grid">{items}</div></div>'
     B.write('/compare/index.html', B.layout('Compare', 'Side-by-side notes on cataloged creative tools.', body, '/compare/', [B.crumb_schema([('Home', '/'), ('Compare', None)]), listing], document_title='Compare Creative Tools'))
     lines.insert(0, f'- [Compare]({B.SITE}/compare/): Side-by-side notes on cataloged creative tools.')
     LLMS = '\n## Guides and comparisons\n\n' + '\n'.join(lines) + '\n'

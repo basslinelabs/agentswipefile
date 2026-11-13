@@ -42,8 +42,14 @@ class LandingTests(unittest.TestCase):
             self.assertTrue(article['dateModified'].startswith('2026-10-27'))
             answer = soup.select_one('.direct-answer').get_text(' ', strip=True)
             self.assertEqual(article['description'], answer)
-            self.assertTrue(40 <= len(words(answer)) <= 60, (path, len(words(answer))))
-            self.assertIn('Last checked 2026-10-27', soup.get_text(' ', strip=True))
+            sentences = [part for part in re.split(r'(?<=[.!?])\s+', answer) if part.strip()]
+            self.assertTrue(1 <= len(sentences) <= 2, (path, len(sentences), answer))
+            self.assertLessEqual(len(words(answer)), 45, (path, len(words(answer))))
+            self.assertNotIn('Last checked', soup.get_text(' ', strip=True))
+            self.assertIsNone(soup.select_one('.callout'))
+            self.assertIsNone(soup.select_one('.checked-line'))
+            self.assertNotIn('We did not', soup.get_text())
+            self.assertNotIn('Not stated', soup.get_text())
             faq = next(node for node in graph if node.get('@type') == 'FAQPage')
             visible = soup.get_text()
             for question in faq['mainEntity']:
@@ -93,8 +99,75 @@ class LandingTests(unittest.TestCase):
         self.assertIn("don't read as templated defaults", front_text)
         blender = BeautifulSoup((OUT / 'resources/mcp-for-blender/index.html').read_text(), 'html.parser')
         self.assertIn('Blender MCP:', blender.title.get_text())
-        self.assertTrue(40 <= len(words(blender.select_one('.direct-answer').get_text())) <= 60)
+        blender_answer = blender.select_one('.direct-answer').get_text()
+        blender_sentences = [part for part in re.split(r'(?<=[.!?])\s+', blender_answer.strip()) if part.strip()]
+        self.assertTrue(1 <= len(blender_sentences) <= 2, blender_answer)
+        self.assertLessEqual(len(words(blender_answer)), 45)
         self.assertIn("not a Blender Foundation product", blender.get_text())
+
+    def test_sms_marketing_examples_uses_catalog_records(self):
+        path = '/guides/sms-marketing-examples/'
+        page = OUT / 'guides/sms-marketing-examples/index.html'
+        self.assertTrue(page.is_file(), path)
+        soup = BeautifulSoup(page.read_text(), 'html.parser')
+        self.assertEqual(len(soup.find_all('h1')), 1)
+        self.assertEqual(soup.h1.get_text(), 'SMS marketing examples: libraries for DTC brands')
+        self.assertTrue(soup.title.get_text().startswith('SMS Marketing Examples: Libraries for DTC Brands'))
+        answer = soup.select_one('.direct-answer.tldr').get_text(' ', strip=True)
+        self.assertIn('SMS marketing examples', answer)
+        sms_sentences = [part for part in re.split(r'(?<=[.!?])\s+', answer) if part.strip()]
+        self.assertTrue(1 <= len(sms_sentences) <= 2, answer)
+        self.assertLessEqual(len(words(answer)), 45)
+        self.assertGreaterEqual(len(soup.select('.quick-picks .resource-card')), 8)
+        self.assertGreaterEqual(len(soup.select('.quick-picks .save-button')), 8)
+        for card in soup.select('.quick-picks .resource-card'):
+            self.assertTrue(card.select_one('.card-preview img[width][height]'))
+            self.assertTrue(card.select_one('.vendor-icon'))
+            self.assertTrue(card.select_one('.card-line'))
+            self.assertTrue(card.select_one('button.save-button[data-save]'))
+        self.assertIsNotNone(soup.select_one('.icon-table'))
+        headers = [header.get_text(strip=True) for header in soup.select('.icon-table thead th')]
+        for label in ('Welcome', 'Abandoned cart', 'Launch / drop', 'BFCM / promo', 'Win-back', 'Flows'):
+            self.assertIn(label, headers)
+        text = soup.get_text(' ', strip=True)
+        self.assertNotIn('Not stated', text)
+        self.assertNotIn('Last checked', text)
+        self.assertNotIn('We did not', text)
+        self.assertIsNone(soup.select_one('.callout'))
+        self.assertIsNone(soup.select_one('.checked-line'))
+        self.assertIn('TCPA', text)
+        self.assertIn('November 27', text)
+        self.assertNotIn('Review before installing', text)
+        self.assertIsNone(soup.select_one('.review-tag'))
+        self.assertIsNone(re.search(r'\bstars?\b|search volume|DataForSEO|\bCPC\b|searches/mo', text))
+        self.assertNotIn('Milled', text)
+        linked = {anchor['href'].strip('/').split('/')[-1] for anchor in soup.select('a[href^="/resources/"]')}
+        expected = {
+            'attentive-texts-we-love', 'recart-campaign-library', 'tiny-texts', 'messageduck',
+            'klaviyo-flow-library', 'postscript-flow-templates', 'panoramata-sms', 'mailcharts', 'panoramata',
+        }
+        self.assertTrue(expected <= linked)
+        self.assertNotIn('milled', linked)
+        catalog = json.dumps(RES)
+        for amount in re.findall(r'\$\d[\d,]*(?:\.\d+)?', text):
+            self.assertIn(amount, catalog, amount)
+        self.assertIsNotNone(soup.select_one('a[href="/guides/email-inspiration-by-campaign/"]'))
+        graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+        article = next(node for node in graph if node.get('@type') == 'Article')
+        self.assertEqual(article['headline'], soup.h1.get_text())
+        self.assertEqual(article['description'], answer)
+        sitemap = (OUT / 'sitemap.xml').read_text()
+        self.assertIn(SITE + path, sitemap)
+        self.assertIn(path.rstrip('/'), (OUT / 'llms.txt').read_text())
+        index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(index.select_one(f'a[href="{path}"]'))
+        email = BeautifulSoup((OUT / 'guides/email-inspiration-by-campaign/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(email.select_one(f'a[href="{path}"]'))
+        sms_library = BeautifulSoup((OUT / 'libraries/sms/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(sms_library.select_one(f'a[href="{path}"]'))
+        for slug in expected:
+            resource = BeautifulSoup((OUT / 'resources' / slug / 'index.html').read_text(), 'html.parser')
+            self.assertIsNotNone(resource.select_one(f'a[href="{path}"]'), slug)
 
     def test_agent_skills_directory_builds_from_catalog(self):
         path = '/guides/agent-skills-directory/'
