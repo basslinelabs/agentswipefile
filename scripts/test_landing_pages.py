@@ -153,6 +153,10 @@ class LandingTests(unittest.TestCase):
         for amount in re.findall(r'\$\d[\d,]*(?:\.\d+)?', text):
             self.assertIn(amount, catalog, amount)
         self.assertIsNotNone(soup.select_one('a[href="/guides/email-inspiration-by-campaign/"]'))
+        self.assertIn('DTC retention programs run email and SMS together', text)
+        shelf = next(p for p in soup.select('p') if 'different shelf' in p.get_text())
+        self.assertIsNotNone(shelf.select_one('a[href="/libraries/emails/"]'))
+        self.assertEqual(shelf.select_one('a[href="/libraries/emails/"]').get_text(), 'email libraries')
         graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
         article = next(node for node in graph if node.get('@type') == 'Article')
         self.assertEqual(article['headline'], soup.h1.get_text())

@@ -1,0 +1,142 @@
+"""Search-title override for the email library hub, and the unchanged titles everywhere else."""
+from pathlib import Path
+import json
+import os
+import re
+import unittest
+from bs4 import BeautifulSoup
+import build
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = Path(os.environ.get('BUILD_DIR', str(ROOT / 'dist')))
+SITE = 'https://agentswipefile.com'
+SEO = json.loads((ROOT / 'data/page-seo.json').read_text())
+LIBRARY = '/libraries/emails/'
+GUIDE = '/guides/email-inspiration-by-campaign/'
+PHRASE = 'email design inspiration'
+VOLUME = re.compile(r'search volume|DataForSEO|searches/mo|\bCPC\b')
+UNCHANGED = ('ads', 'sms', 'ugc', 'apps')
+
+
+def graph_of(path):
+    soup = BeautifulSoup((OUT / path.strip('/') / 'index.html').read_text(), 'html.parser')
+    graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+    return soup, graph
+
+
+class PageSeoTests(unittest.TestCase):
+    def test_override_file_is_the_email_hub_and_the_campaign_guide(self):
+        self.assertEqual(set(SEO), {LIBRARY, GUIDE})
+        library = SEO[LIBRARY]
+        self.assertEqual(set(library), {'title', 'description', 'h1'})
+        self.assertLessEqual(len(library['description']), 155)
+        self.assertNotIn('Agent Swipe File', library['title'])
+        self.assertEqual(library['title'].lower().count(PHRASE), 1)
+        self.assertEqual(library['h1'].lower().count(PHRASE), 1)
+        self.assertEqual(library['description'].lower().count(PHRASE), 1)
+        guide = SEO[GUIDE]
+        self.assertEqual(set(guide), {'description'})
+        self.assertEqual(guide['description'].lower().count(PHRASE), 1)
+        self.assertLessEqual(len(guide['description']), 155)
+        self.assertEqual(build.CATEGORIES['emails'][1], 'Email inspiration libraries')
+        self.assertTrue(build.CATEGORIES['emails'][2].startswith('Explore campaign archives'))
+        builtin = next(item for item in build.GUIDES if item[0] == 'email-inspiration-by-campaign')
+        self.assertEqual(builtin[1], 'Better email references start with the campaign.')
+        self.assertEqual(builtin[2], 'Choose email inspiration by the job the message needs to do, not just the visual style.')
+
+    def test_email_library_uses_the_search_title(self):
+        entry = SEO[LIBRARY]
+        soup, graph = graph_of(LIBRARY)
+        title = entry['title'] + ' | Agent Swipe File'
+        webpage = next(node for node in graph if node.get('@id', '').endswith('#webpage'))
+        topic = next(node for node in graph if node.get('@id', '').endswith('#topic'))
+        self.assertEqual(soup.title.get_text(), title)
+        self.assertEqual(soup.select_one('meta[property="og:title"]')['content'], title)
+        twitter = soup.select_one('meta[name="twitter:title"]')
+        if twitter is not None:
+            self.assertEqual(twitter['content'], title)
+        meta = soup.select_one('meta[name="description"]')['content']
+        self.assertEqual(meta, entry['description'])
+        self.assertEqual(soup.select_one('meta[property="og:description"]')['content'], meta)
+        self.assertEqual(soup.h1.get_text(), entry['h1'])
+        intro = soup.select_one('.studio-collection-heading .category-description')
+        self.assertEqual(intro.get_text(), meta)
+        self.assertEqual(webpage['@type'], 'CollectionPage')
+        self.assertEqual(webpage['name'], entry['title'])
+        self.assertEqual(webpage['description'], meta)
+        self.assertEqual(topic['@type'], 'DefinedTerm')
+        self.assertEqual(topic['name'], 'Emails')
+        self.assertEqual(topic['description'], meta)
+        crumbs = soup.select_one('nav.breadcrumbs').get_text(' ', strip=True)
+        self.assertIn('Emails', crumbs)
+        self.assertNotIn(PHRASE, crumbs.lower())
+        self.assertEqual(soup.select_one('link[rel=canonical]')['href'], SITE + LIBRARY)
+        self.assertNotIn('Email inspiration libraries', soup.get_text(' ', strip=True))
+        self.assertNotIn('Explore campaign archives, lifecycle examples, and email-design collections.', str(soup))
+        guide = soup.select_one('.category-guide')
+        self.assertEqual(guide.select_one('a[href="/guides/sms-marketing-examples/"]').get_text(), 'SMS marketing examples')
+        self.assertIn('DTC retention programs run email and SMS together', guide.get_text())
+        self.assertIsNotNone(guide.select_one('a[href="/guides/email-inspiration-by-campaign/"]'))
+        self.assertIsNone(VOLUME.search(soup.get_text(' ', strip=True)))
+        self.assertIsNone(VOLUME.search(soup.title.get_text() + meta))
+
+    def test_campaign_guide_keeps_its_title_and_adds_the_phrase_once(self):
+        entry = SEO[GUIDE]
+        soup, graph = graph_of(GUIDE)
+        webpage = next(node for node in graph if node.get('@id', '').endswith('#webpage'))
+        article = next(node for node in graph if node.get('@type') == 'Article')
+        self.assertEqual(soup.title.get_text(), 'Email Inspiration by Campaign | Agent Swipe File')
+        self.assertEqual(soup.h1.get_text(), 'Better email references start with the campaign.')
+        self.assertEqual(article['headline'], soup.h1.get_text())
+        meta = soup.select_one('meta[name="description"]')['content']
+        self.assertEqual(meta, entry['description'])
+        self.assertEqual(soup.select_one('meta[property="og:description"]')['content'], meta)
+        self.assertEqual(soup.select_one('meta[property="og:title"]')['content'], soup.title.get_text())
+        self.assertEqual(webpage['description'], meta)
+        self.assertEqual(article['description'], meta)
+        tldr = soup.select_one('.text-hero .tldr')
+        self.assertEqual(tldr.get_text(), meta)
+        self.assertEqual(tldr.get_text().lower().count(PHRASE), 1)
+        link = tldr.select_one('a')
+        self.assertEqual(link['href'], LIBRARY)
+        self.assertEqual(link.get_text(), PHRASE)
+        for section in soup.select('.prose > section'):
+            heading = section.find('h2')
+            if heading and heading.get('id', '').startswith('note-') and heading.get_text().startswith(('Name', 'Look', 'Read', 'Turn')):
+                self.assertNotIn(PHRASE, section.get_text().lower())
+        self.assertIsNotNone(soup.select_one('a[href="/guides/sms-marketing-examples/"]'))
+        self.assertEqual(soup.select_one('link[rel=canonical]')['href'], SITE + GUIDE)
+        self.assertNotIn('Choose email inspiration by the job the message needs to do, not just the visual style.', str(soup))
+        self.assertIsNone(VOLUME.search(soup.get_text(' ', strip=True)))
+        index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        card = index.select_one(f'a[href="{GUIDE}"]')
+        self.assertEqual(card.select_one('p').get_text(), meta)
+        llms = (OUT / 'llms.txt').read_text()
+        self.assertIn(SEO[LIBRARY]['description'], llms)
+        self.assertIn(meta, llms)
+        self.assertNotIn('Explore campaign archives, lifecycle examples, and email-design collections.', llms)
+        self.assertNotIn('Choose email inspiration by the job the message needs to do, not just the visual style.', llms)
+
+    def test_other_library_pages_keep_the_built_in_title(self):
+        for key in UNCHANGED:
+            self.assertNotIn(f'/libraries/{key}/', SEO)
+            label, title, desc, _glyph = build.CATEGORIES[key]
+            soup, graph = graph_of(f'/libraries/{key}/')
+            webpage = next(node for node in graph if node.get('@id', '').endswith('#webpage'))
+            topic = next(node for node in graph if node.get('@id', '').endswith('#topic'))
+            self.assertEqual(soup.title.get_text(), title + ' | Agent Swipe File', key)
+            self.assertEqual(soup.h1.get_text(), title, key)
+            self.assertEqual(soup.select_one('meta[name="description"]')['content'], desc, key)
+            self.assertEqual(soup.select_one('.category-description').get_text(), desc, key)
+            self.assertEqual(webpage['name'], title, key)
+            self.assertEqual(webpage['description'], desc, key)
+            self.assertEqual(topic['name'], label, key)
+            self.assertIsNone(soup.select_one('.category-guide a[href="/guides/sms-marketing-examples/"]'), key)
+        ad = next(item for item in build.GUIDES if item[0] == 'choose-ad-inspiration')
+        soup, _graph = graph_of('/guides/choose-ad-inspiration/')
+        self.assertEqual(soup.select_one('meta[name="description"]')['content'], ad[2])
+        self.assertIsNone(soup.select_one('.tldr a'))
+        sitemap = (OUT / 'sitemap.xml').read_text()
+        self.assertIn(SITE + LIBRARY, sitemap)
+        self.assertIn(SITE + GUIDE, sitemap)
+        self.assertEqual(sitemap.count('/libraries/'), len(build.CATEGORIES))
