@@ -882,5 +882,15 @@
     "height": 80,
     "sha256": "ac4632cd2725ba4a14f7c40da48b08f70009cef445dc32885883d76ef09dfc9e",
     "note": "Official 192x192 PNG favicon from the homepage icon link, resized to 80x80. The SVG at /icon.svg is the same planet mark."
+  },
+  "provenhits": {
+    "icon": "/icons/provenhits-1f57b1a565.webp",
+    "sourceUrl": "https://provenhits.com/apple-touch-icon.png",
+    "sourcePage": "https://provenhits.com/",
+    "checkedAt": "2026-11-19T17:33:49Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "1f57b1a5659d77e330b70d642d9b7d34e996a76eb1e05bde3f38b50f14725911",
+    "note": "Official 180x180 PNG apple-touch icon linked from the homepage, resized to 80x80. It is the orange rounded square with a white P shown in the header. The same mark is the 32x32 and 16x16 favicons."
   }
 }

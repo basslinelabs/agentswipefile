@@ -601,5 +601,104 @@
         "limits": "Price, users, and limits are set in the contract. Instagram is not in the REST API."
       }
     ]
+  },
+  "provenhits": {
+    "pricingSummary": "Free includes the ad library, 20 one-time credits, one client workspace, and tracking for 3 advertisers. Pro is $39 a month or $390 a year, with 200 credits a month, up to 3 clients, and 25 tracked advertisers. Agency is $149 a month or $1,490 a year, with 800 credits a month, unlimited clients, and 200 tracked advertisers. Credit packs are $10 for 100, $40 for 500, and $100 for 1,500, and those pack credits do not expire. Prices are in US dollars. Browsing, competitor tracking, and free reports do not use credits.",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "Free",
+        "billing": "Free plan. The 20 credits are one-time, not a monthly refill.",
+        "included": [
+          "Full ad-intelligence library",
+          "20 credits to start",
+          "1 client workspace",
+          "Track up to 3 advertisers",
+          "AI image ads, videos, and landing pages",
+          "No card required to start"
+        ],
+        "limits": "Monthly credit refills and multiple clients are on paid plans. An image ad is 2 credits, a landing page is 3, and a video is 6."
+      },
+      {
+        "name": "Pro",
+        "price": "$39/month",
+        "billing": "Monthly, in US dollars.",
+        "included": [
+          "200 credits every month",
+          "Full ad-intelligence library",
+          "Up to 3 clients",
+          "Track up to 25 advertisers",
+          "AI image ads, videos, and landing pages",
+          "Failed generations are refunded automatically"
+        ],
+        "limits": "Unlimited clients are on Agency."
+      },
+      {
+        "name": "Pro yearly",
+        "price": "$390/year",
+        "billing": "Yearly, in US dollars. The annual total is $390.",
+        "included": [
+          "200 credits every month",
+          "Full ad-intelligence library",
+          "Up to 3 clients",
+          "Track up to 25 advertisers",
+          "AI image ads, videos, and landing pages"
+        ],
+        "limits": "Same Pro entitlements, billed once a year."
+      },
+      {
+        "name": "Agency",
+        "price": "$149/month",
+        "billing": "Monthly, in US dollars.",
+        "included": [
+          "800 credits every month",
+          "Everything in Pro",
+          "Unlimited clients",
+          "Track up to 200 advertisers",
+          "Competitor reports for client pitches"
+        ],
+        "limits": "Generation still spends credits at 2, 3, and 6."
+      },
+      {
+        "name": "Agency yearly",
+        "price": "$1,490/year",
+        "billing": "Yearly, in US dollars. The annual total is $1,490.",
+        "included": [
+          "800 credits every month",
+          "Everything in Pro",
+          "Unlimited clients",
+          "Track up to 200 advertisers",
+          "Competitor reports for client pitches"
+        ],
+        "limits": "Same Agency entitlements, billed once a year."
+      },
+      {
+        "name": "100 credits",
+        "price": "$10",
+        "billing": "One-time, in US dollars. These credits do not expire.",
+        "included": [
+          "100 credits"
+        ],
+        "limits": "A top-up for any plan. Buying a pack requires sign-in."
+      },
+      {
+        "name": "500 credits",
+        "price": "$40",
+        "billing": "One-time, in US dollars. These credits do not expire.",
+        "included": [
+          "500 credits"
+        ],
+        "limits": "A top-up for any plan. Buying a pack requires sign-in."
+      },
+      {
+        "name": "1500 credits",
+        "price": "$100",
+        "billing": "One-time, in US dollars. These credits do not expire.",
+        "included": [
+          "1500 credits"
+        ],
+        "limits": "A top-up for any plan. Buying a pack requires sign-in."
+      }
+    ]
   }
 }
