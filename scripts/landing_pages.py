@@ -24,13 +24,13 @@ GUIDE_LINKS = {
     'ads': [('/guides/ad-swipe-file/', 'Compare ad swipe files')],
     'ugc': [('/guides/ad-swipe-file/', 'Compare ad swipe files')],
     'websites': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
-    'apps': [('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
+    'apps': [('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
     'context': [('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md')],
     'agent-skills': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison')],
     'design-context': [('/guides/design-md/', 'DESIGN.md'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
     'motion-interactions': [('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')],
     'repos': [('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')],
-    'product-ui': [('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
+    'product-ui': [('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
     'design-systems': [('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/design-md/', 'DESIGN.md')],
     'landing-pages': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
     'website-sections': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
@@ -303,7 +303,7 @@ def design_mcp(B):
     penpot = external('design-inspiration-mcp', 'https://help.penpot.app/mcp/', 'Penpot MCP help')
     intro = f'''<section><h2>What a design inspiration MCP does</h2>
 <p>These servers are ways for an agent to reach references or a design file. A screen library, a DESIGN.md file, and an editable design file are different jobs.</p>
-<p>Mobbin MCP is the lead because the Mobbin record documents an MCP, and the Pro plan limits say MCP beta usage terms can change. The order below groups jobs. It is not a quality rank.</p></section>
+<p>Mobbin MCP is the lead because the Mobbin record documents an MCP, and the Pro plan limits say MCP beta usage terms can change. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the client steps and the current plan. The order below groups jobs. It is not a quality rank.</p></section>
 <section><h2>Penpot MCP</h2>
 <p>Penpot's current MCP is documented at {penpot}. The Penpot record covers that help page. Only the older github.com/penpot/penpot-mcp repository was archived, on 2026-02-03. The help page says a connected agent can create, rename, move, delete, and restyle the focused page.</p></section>'''
     blocks = []
@@ -315,8 +315,8 @@ def design_mcp(B):
     body = intro + '<section class="compare-section"><h2>The comparison</h2>' + table(slugs, columns) + '</section><section><h2>Records</h2>' + ''.join(blocks) + '</section>'
     faqs = [
         ('What is the best MCP server for design inspiration?', 'There is no single best server on this page. {{mobbin.link}} documents an MCP for app screens, with beta usage terms that can change. {{inspo-mcp.link}} documents a free hosted MCP. {{refero.link}} documents MCP on paid plans. Pick by the reference you need.'),
-        ('Is there a free design inspiration MCP for Claude or Cursor?', '{{inspo-mcp.link}} documents a free hosted MCP with noauth, and it names Claude and Cursor. {{a1-gallery.link}} documents a free MCP allowance and a paid allowance. Free access for {{mobbin.link}} MCP is not on the record.'),
-        ('Does Mobbin have an MCP server?', 'Yes. The {{mobbin.link}} record documents an MCP, and the Pro plan limits say MCP beta usage terms can change. API access is planned, not documented as available. The clients named are ChatGPT, Claude, Cursor, and Figma.'),
+        ('Is there a free design inspiration MCP for Claude or Cursor?', '{{inspo-mcp.link}} documents a free hosted MCP with noauth, and it names Claude and Cursor. {{a1-gallery.link}} documents a free MCP allowance and a paid allowance. Free access for {{mobbin.link}} MCP is not on the record. Plan access is on the <a href="/guides/mobbin-mcp/">Mobbin MCP setup guide</a>.'),
+        ('Does Mobbin have an MCP server?', 'Yes. The {{mobbin.link}} record documents an MCP. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> covers the clients, plans, and server URL. The clients named on the record are ChatGPT, Claude, Cursor, and Figma.'),
         ('How do I give Claude Code real website references when it builds a page?', 'Use a record that documents website references and an MCP. {{inspo-mcp.link}}, {{a1-gallery.link}}, {{curated.link}}, {{details-so.link}}, {{one-page-love.link}}, and {{landingfolio.link}} are the website records on this page. Read the plan and sign-in lines on each record.'),
         ('What is a DESIGN.md file, and which MCPs provide one?', 'DESIGN.md is a separate format, explained in the <a href="/guides/design-md/">DESIGN.md guide</a>. {{devault-design-md.link}} documents a DESIGN.md library, with MCP on the paid plan. {{inspo-mcp.link}} and {{curated.link}} also document DESIGN.md context.'),
         ('Is there a Figma MCP alternative that is open source?', 'This catalog has no official Figma MCP entry, so this page does not describe one. {{penpot.link}} is an MPL-2.0 design tool with a documented MCP. Its older penpot-mcp repository was archived on 2026-02-03. The current help page is the one linked above.'),
@@ -474,7 +474,7 @@ def mobbin_alts(B):
     columns = ['name', 'job', 'free', 'mcp', 'skill', 'clients', 'price']
     intro = '''<section><h2>Mobbin is the baseline row</h2>
 <p>Mobbin stays in the table so you can compare jobs. The alternatives are not ordered by score.</p>
-<p>Refero documents a skill on paid plans. One connector note for Mobbin MCP is on the <a href="/guides/design-inspiration-mcp/">design MCP guide</a>.</p></section>'''
+<p>Refero documents a skill on paid plans. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the documented clients. The <a href="/guides/design-inspiration-mcp/">design MCP guide</a> compares other servers.</p></section>'''
     blocks = []
     md = []
     for slug in ['mobbin', *alts, *niche]:
@@ -489,7 +489,7 @@ def mobbin_alts(B):
         ('Which Mobbin alternatives have an MCP server?', 'The records that document an MCP are {{refero.link}}, {{ui-sources.link}}, {{nicelydone.link}}, and {{appllama.link}}. Refero and Appllama say the MCP is on paid plans. {{page-flows.link}}, {{appshots.link}}, and {{pttrns.link}} do not document an MCP.'),
         ('What happened to UI Sources?', 'The {{ui-sources.link}} record says the former UI Sources URL redirects to ScreensDesign. Use the current product name and read its MCP and plan notes. The Pro price on the record is the annual amount shown there.'),
         ('Which Mobbin alternative is best for web apps?', 'For web-app UI and flows, {{nicelydone.link}} is the record that says so, and its price is not established. {{saasframe.link}} is a narrower SaaS marketing and product-UI library. {{page-flows.link}} is recorded journeys. Match the job, not a rank.'),
-        ('Can I use Mobbin with Claude or Cursor?', 'The Mobbin record names Claude and Cursor among its clients, and it documents an MCP. The plan limits say the beta usage terms can change. Details are on the <a href="/guides/design-inspiration-mcp/">Mobbin MCP guide</a>.'),
+        ('Can I use Mobbin with Claude or Cursor?', 'The Mobbin record names Claude and Cursor among its clients, and it documents an MCP. The plan limits say the beta usage terms can change. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the client steps.'),
     ]
     faqs = [(q, fill(a)) for q, a in faqs]
     entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in alts]
@@ -584,7 +584,16 @@ def publish(B):
 # GROUPS feeds the shared quick picks and the resource-page backlinks.
 from agent_skills_directory import PAGE as AGENT_SKILLS_PAGE, SLUGS as AGENT_SKILLS_SLUGS
 from claude_skills_marketing import MENTION_SLUGS as MARKETING_SLUGS, PICKS as MARKETING_PICKS
+from mobbin_mcp_guide import PAGE as MOBBIN_MCP_PAGE, LIBRARY_SLUGS as MOBBIN_MCP_LIBRARIES
 PAGES.append(AGENT_SKILLS_PAGE)
+PAGES.append(MOBBIN_MCP_PAGE)
 GROUPS[AGENT_SKILLS_PAGE['path']] = list(AGENT_SKILLS_SLUGS)
+GROUPS[MOBBIN_MCP_PAGE['path']] = list(MOBBIN_MCP_LIBRARIES)
+_quick_picks = quick_picks
+
+def quick_picks(B, path):
+    if path == MOBBIN_MCP_PAGE['path']:
+        return ''
+    return _quick_picks(B, path)
 GROUPS['/guides/claude-skills-for-marketing/'] = list(MARKETING_SLUGS)
 PICKS['/guides/claude-skills-for-marketing/'] = [slug for slug, _job in MARKETING_PICKS]

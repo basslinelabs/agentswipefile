@@ -265,5 +265,75 @@ class LandingTests(unittest.TestCase):
             resource = BeautifulSoup((OUT / 'resources' / slug / 'index.html').read_text(), 'html.parser')
             self.assertIsNotNone(resource.select_one(f'a[href="{path}"]'), slug)
 
+    def test_mobbin_mcp_guide_is_the_setup_page(self):
+        path = '/guides/mobbin-mcp/'
+        page = OUT / 'guides/mobbin-mcp/index.html'
+        self.assertTrue(page.is_file(), path)
+        soup = BeautifulSoup(page.read_text(), 'html.parser')
+        self.assertEqual(len(soup.find_all('h1')), 1)
+        self.assertEqual(soup.h1.get_text(), 'Mobbin MCP: how to connect it to Claude, Cursor, and ChatGPT')
+        self.assertEqual(
+            soup.title.get_text(),
+            'Mobbin MCP: How to Connect Mobbin to Claude, Cursor, and ChatGPT | Agent Swipe File',
+        )
+        meta = soup.select_one('meta[name="description"]')['content']
+        self.assertLessEqual(len(meta), 155)
+        self.assertIn('Mobbin MCP', meta)
+        answer = soup.select_one('.direct-answer.tldr').get_text(' ', strip=True)
+        sentences = [part for part in re.split(r'(?<=[.!?])\s+', answer) if part.strip()]
+        self.assertTrue(1 <= len(sentences) <= 2, answer)
+        self.assertLessEqual(len(words(answer)), 45)
+        text = soup.get_text(' ', strip=True)
+        self.assertIn('https://api.mobbin.com/mcp', text)
+        self.assertIn('claude plugin marketplace add mobbin/skills', text)
+        self.assertIn('copilot mcp add --transport http mobbin https://api.mobbin.com/mcp', text)
+        self.assertIn('$10', text)
+        self.assertIn('$16', text)
+        self.assertIn('60 requests per 60 seconds', text)
+        self.assertNotIn('Not stated', text)
+        self.assertNotIn('Last checked', text)
+        self.assertNotIn('We did not', text)
+        self.assertIsNone(soup.select_one('.callout'))
+        self.assertIsNone(re.search(r'search volume|DataForSEO|\bCPC\b|searches/mo', text))
+        for heading in ('Claude Desktop and Web', 'Cursor', 'ChatGPT', 'Codex CLI', 'VS Code', 'Zed'):
+            self.assertTrue(soup.find(lambda tag: tag.name in ('h2', 'h3') and heading in tag.get_text()))
+        linked = {anchor['href'].split('?')[0].rstrip('/').split('/')[-1] for anchor in soup.select('a[href^="/resources/"]')}
+        self.assertTrue({'refero', 'ui-sources', 'nicelydone', 'appllama'} <= linked)
+        self.assertGreaterEqual(len(soup.select('.quick-pick')), 4)
+        self.assertIsNotNone(soup.select_one('.icon-table'))
+        graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+        article = next(node for node in graph if node.get('@type') == 'Article')
+        self.assertEqual(article['headline'], soup.h1.get_text())
+        self.assertEqual(article['description'], answer)
+        faq = next(node for node in graph if node.get('@type') == 'FAQPage')
+        self.assertGreaterEqual(len(faq['mainEntity']), 3)
+        for question in faq['mainEntity']:
+            self.assertIn(question['name'], text)
+            self.assertIn(question['acceptedAnswer']['text'], text)
+        for anchor in soup.select('a[href^="http"]'):
+            if 'agentswipefile.' in anchor['href']:
+                continue
+            self.assertIn('utm_source=agentswipefile', anchor['href'], anchor['href'])
+            self.assertNotIn('api.mobbin.com', anchor['href'])
+        sitemap = (OUT / 'sitemap.xml').read_text()
+        self.assertIn(SITE + path, sitemap)
+        self.assertIn(path.rstrip('/'), (OUT / 'llms.txt').read_text())
+        index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        card = index.select_one(f'a[href="{path}"]')
+        self.assertIsNotNone(card)
+        self.assertEqual(card.h2.get_text(), 'Set up the Mobbin MCP')
+        listing = BeautifulSoup((OUT / 'resources/mobbin/index.html').read_text(), 'html.parser')
+        setup = listing.select_one('a[href="/guides/mobbin-mcp/"]')
+        self.assertIsNotNone(setup)
+        self.assertEqual(setup.get_text(), 'Set up the Mobbin MCP')
+        self.assertIn('MCP', listing.title.get_text())
+        self.assertNotIn('How to Connect', listing.title.get_text())
+        alternatives = BeautifulSoup((OUT / 'guides/mobbin-alternatives/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(alternatives.select_one('a[href="/guides/mobbin-mcp/"]'))
+        comparison = BeautifulSoup((OUT / 'guides/design-inspiration-mcp/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(comparison.select_one('a[href="/guides/mobbin-mcp/"]'))
+        mobbin = BY['mobbin']
+        self.assertFalse(mobbin['workflow']['integrations'][0]['connectionTested'])
+
 if __name__ == '__main__':
     unittest.main()

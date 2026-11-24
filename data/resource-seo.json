@@ -5,9 +5,9 @@
     "h1": "Impeccable skill"
   },
   "mobbin": {
-    "title": "Mobbin MCP: UI and UX Library with Documented MCP Access for Agents",
-    "description": "Mobbin is a UI and UX library of real app screens and user journeys. Agents can use its documented MCP access.",
-    "h1": "Mobbin MCP"
+    "title": "Mobbin UI Library: App Screens and Flows with MCP Access",
+    "description": "Mobbin is a UI and UX library of real app screens and user journeys. Connect its MCP from the setup guide.",
+    "h1": "Mobbin library with MCP"
   },
   "taste-skill": {
     "title": "Taste Skill for Claude: Frontend Design Skill for Claude Code and Codex",

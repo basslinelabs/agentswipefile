@@ -1,0 +1,14 @@
+{
+  "runId": "2026-11-24-mobbin-mcp",
+  "date": "2026-11-24",
+  "task": "Add a setup guide at /guides/mobbin-mcp/ for the query mobbin mcp. Do not add catalog records.",
+  "actionScope": "Local guide, tests, and a pull request against main. No production deploy, no vendor login, no MCP connection, no paid API.",
+  "inputs": [
+    "Mobbin official docs and pricing pages"
+  ],
+  "catalog": {
+    "resourcesUnchanged": true,
+    "sha256": "89febf06b14b3fd011b97a6b16f47b5ac22366b38df1a24a18d54645526dd5fa",
+    "count": 137
+  }
+}

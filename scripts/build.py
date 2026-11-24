@@ -554,6 +554,9 @@ def resource_pages():
   body=body.replace('<section class="detail-panel prompt-panel"',workflow_html(r)+'<section class="detail-panel prompt-panel"',1)
   body=body.replace('<section class="detail-panel"><h2>Use the reference. Keep the work yours.</h2>',starter_prompts.section_html(r,icon('copy',16))+'<section class="detail-panel"><h2>Use the reference. Keep the work yours.</h2>',1)
   doc_title,meta,page_name,headline,body=apply_resource_seo(r,body)
+  if r['slug']=='mobbin':
+   setup='<section class="detail-panel page-width"><h2>Set up the Mobbin MCP</h2><p><a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for Claude, Cursor, ChatGPT, and the other clients Mobbin documents.</p></section>'
+   body=body.replace('<div class="resource-detail-layout page-width"><div>','<div class="resource-detail-layout page-width"><div>'+setup,1)
   if r['slug'] in mentioned:
    links=' '.join(f'<a href="{E(href)}">{E(label)}</a>' for href,label in mentioned[r['slug']])
    body=body.replace('<section class="related-section',f'<section class="detail-panel page-width"><h2>Mentioned in</h2><p class="resource-actions">{links}</p></section><section class="related-section',1)

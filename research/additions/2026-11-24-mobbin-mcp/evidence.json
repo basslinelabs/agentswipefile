@@ -1,0 +1,32 @@
+{
+  "runId": "2026-11-24-mobbin-mcp",
+  "retrievedAt": "2026-11-24T18:00:00Z",
+  "method": "Public HTTP fetch. No sign-in, no paid API, no MCP connection.",
+  "catalog": {
+    "resourcesJsonChanged": false,
+    "sha256": "89febf06b14b3fd011b97a6b16f47b5ac22366b38df1a24a18d54645526dd5fa",
+    "note": "Prefix of the SHA-256 of data/resources.json at intake. The file was not edited. connectionTested stays false."
+  },
+  "sources": [
+    {"id": "intro", "url": "https://docs.mobbin.com/mcp/introduction.md", "establishes": "MCP is on Pro, Team, and Enterprise. Streamable HTTP, OAuth, no API key, browser sign-in."},
+    {"id": "features", "url": "https://docs.mobbin.com/mcp/features.md", "establishes": "Tools search_screens, search_flows, search_sections, list_collections, get_collection_contents, create_collection, save_content, add_comment. Image URLs expire after 30 days. Interactive gallery on ChatGPT, Claude Desktop and Web, and Codex app."},
+    {"id": "clients", "url": "https://docs.mobbin.com/mcp/clients/overview.md", "establishes": "Named client list. Any Streamable HTTP and OAuth client can connect."},
+    {"id": "client-pages", "url": "https://docs.mobbin.com/llms.txt", "establishes": "Per-client setup pages fetched as .md on 2026-11-24. Commands, menu paths, and the server URL https://api.mobbin.com/mcp are copied from those pages."},
+    {"id": "rate-limits", "url": "https://docs.mobbin.com/rate-limits.md", "establishes": "MCP 60 requests per 60 seconds per user. Deep Search 500 calls per day, reset 00:00 UTC. 429 and Retry-After."},
+    {"id": "api", "url": "https://docs.mobbin.com/api/quickstart.md", "establishes": "REST API on Team and Enterprise. Base URL https://api.mobbin.com. Bearer key from Settings > API keys."},
+    {"id": "overview", "url": "https://docs.mobbin.com/overview.md", "establishes": "MCP on Pro, Team, and Enterprise. API on Team and Enterprise."},
+    {"id": "credits", "url": "https://docs.mobbin.com/ai-credits.md", "establishes": "Standard search 0 credits. Successful deep search_screens uses 5. Pro 300/month, Team and Enterprise 600 per member per month. Beta started 12 October 2026. End date not announced."},
+    {"id": "disconnect", "url": "https://docs.mobbin.com/mcp/disconnect.md", "establishes": "Revoke under Account Settings > MCP."},
+    {"id": "integration", "url": "https://docs.mobbin.com/mcp/build-an-integration.md", "establishes": "OAuth metadata URL, PKCE, no integrator fee, Pro/Team/Enterprise required."},
+    {"id": "pricing-html", "url": "https://mobbin.com/pricing", "establishes": "Visible yearly prices: Pro $10/month billed yearly, Team $16 per member/month billed yearly. Comparison table: MCP included on Pro, Team, Enterprise, not Free. REST API included on Team and Enterprise only. Yearly and quarterly toggles. Finance+ not used on the guide."},
+    {"id": "pricing-payload", "url": "https://mobbin.com/pricing", "establishes": "Page payload amounts in cents: Pro quarterly 4500 and yearly 12000; Team quarterly 7200 and yearly 19200. These match $45 / $120 and $72 / $192. Older monthly price IDs are in the payload and are not shown in the billing toggle."},
+    {"id": "pricing-md", "url": "https://mobbin.com/pricing.md", "establishes": "last_updated 2026-09-11. No monthly billing interval. Yearly is about 33% less than quarterly. Same plan prices as the HTML payload."},
+    {"id": "education", "url": "https://mobbin.com/education", "establishes": "Student Pro shown from $5/month. FAQ payload: 50% off individual Pro at checkout when the school is recognized, valid 2 years, not valid on Team. Educators are eligible."},
+    {"id": "mcp-md", "url": "https://mobbin.com/mcp", "establishes": "Accept: text/markdown returned the agent page, last_updated 2026-10-31, endpoint https://api.mobbin.com/mcp. The HTML page does not print that URL; the docs and the markdown page do."}
+  ],
+  "notUsed": [
+    "Catalog sentence that MCP beta terms can change and that API access is forthcoming. Current docs do not say that. data/resources.json was left unchanged so this branch stays clear of PR 20.",
+    "Finance+ count. The pricing HTML says over 88 apps. pricing.md says more than 65. The guide does not mention Finance+.",
+    "Hidden monthly price IDs from 2024 in the pricing payload. The billing control offers yearly and quarterly only."
+  ]
+}
