@@ -55,7 +55,7 @@ class VisualTests(unittest.TestCase):
         self.assertEqual(later['loading'], 'lazy')
 
     def test_guides_open_with_picks_and_a_table(self):
-        for path in ['guides/ad-swipe-file/index.html', 'compare/remotion-vs-hyperframes/index.html', 'guides/choose-ad-inspiration/index.html']:
+        for path in ['guides/ad-swipe-file/index.html', 'guides/design-inspiration-mcp/index.html', 'guides/choose-ad-inspiration/index.html']:
             soup = BeautifulSoup((DIST / path).read_text(), 'html.parser')
             self.assertTrue(soup.select_one('.tldr'), path)
             self.assertTrue(soup.select_one('.quick-pick img[width][height]'), path)

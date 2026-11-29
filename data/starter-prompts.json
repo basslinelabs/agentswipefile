@@ -529,30 +529,6 @@
         }
       ]
     },
-    "cohley": {
-      "directAnswer": "The fastest way to use Cohley for your brand is to start with brand-owned content programs, using only what this Content-production platform listing documents.",
-      "intro": "How to use Cohley for your brand, with Cohley prompts and Cohley examples for DTC. The three prompts below cover different jobs from this listing: Brand-owned content programs; UGC asset planning; Creator-content operations. For how to use Cohley with Claude, paste a prompt into a Claude Project that already has your brand facts.",
-      "prompts": [
-        {
-          "title": "Brand-owned content programs",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Cohley to brand-owned content programs?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nCohley (https://www.cohley.com/ugc) is listed as Content-production platform. Research a content-production platform built around creator assets, customer content, and brand workflows. Listing: https://agentswipefile.com/resources/cohley/. Native connectors were not established in this listing.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. What should I try first in Cohley for [brand], which listed job it uses, and what to skip?",
-          "howToUse": "Paste this into a Claude Project with your brand docs, or ChatGPT with memory; expect a first pass, plus questions if your context is missing.",
-          "bestFor": "DTC marketers choosing a first use of Cohley."
-        },
-        {
-          "title": "UGC asset planning",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Cohley to UGC asset planning?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Offer I can support: [offer].\n\nCohley (https://www.cohley.com/ugc) is listed as Content-production platform. Research a content-production platform built around creator assets, customer content, and brand workflows. Listing: https://agentswipefile.com/resources/cohley/. Native connectors were not established in this listing.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Give me one workflow for this: what to look up in Cohley, the pattern I can adapt, and a first version of [deliverable] in my own words.",
-          "howToUse": "Paste this into a Claude Project with your brand docs, or ChatGPT with memory; expect one concrete workflow, plus questions if your context is missing.",
-          "bestFor": "A producer turning Cohley into one asset for their brand."
-        },
-        {
-          "title": "Creator-content operations",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Cohley to creator-content operations?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nCohley (https://www.cohley.com/ugc) is listed as Content-production platform. Research a content-production platform built around creator assets, customer content, and brand workflows. Listing: https://agentswipefile.com/resources/cohley/. Native connectors were not established in this listing.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a weekly rhythm for this: what to pull from Cohley each cycle, and what a person still checks before anything ships.",
-          "howToUse": "Paste this into a Claude Project with your brand docs, or ChatGPT with memory; expect a small weekly routine, plus questions if your context is missing.",
-          "bestFor": "A marketing lead building a repeating Cohley practice."
-        }
-      ]
-    },
     "collect-ui": {
       "directAnswer": "The fastest way to use Collect UI for your brand is to start with UI component inspiration, using only what this UI inspiration gallery listing documents.",
       "intro": "How to use Collect UI for your brand, with Collect UI prompts and Collect UI examples for DTC. The three prompts below cover different jobs from this listing: UI component inspiration; Exploring alternative screen layouts; Pattern-specific visual research. For how to use Collect UI with Claude, paste a prompt into a Claude Project that already has your brand facts.",
@@ -670,30 +646,6 @@
           "prompt": "Based on my company, brand, or what you know about me, how can I best apply Inboox.ai to building an email reference shortlist?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nInboox.ai (https://app.inboox.ai) is listed as Email reference library. An email-template resource with account access for browsing and working with email references. Listing: https://agentswipefile.com/resources/inboox-ai/. Native connectors were not established in this listing.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a weekly rhythm for this: what to pull from Inboox.ai each cycle, and what a person still checks before anything ships.",
           "howToUse": "Paste this into a Claude Project with your brand docs, or ChatGPT with memory; expect a small weekly routine, plus questions if your context is missing.",
           "bestFor": "A marketing lead building a repeating Inboox.ai practice."
-        }
-      ]
-    },
-    "insense": {
-      "directAnswer": "The fastest way to use Insense for your brand is to start with UGC production planning, using only what this Creator-content platform listing documents.",
-      "intro": "How to use Insense for your brand, with Insense prompts and Insense examples for DTC. The three prompts below cover different jobs from this listing: UGC production planning; Creator-content workflows; Researching creator brief requirements. For how to use Insense with Claude, paste a prompt into a Claude Project that already has your brand facts.",
-      "prompts": [
-        {
-          "title": "UGC production planning",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Insense to UGC production planning?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nInsense (https://insense.pro/) is listed as Creator-content platform. Explore a creator-content platform for planning and commissioning UGC and paid-social creative. Listing: https://agentswipefile.com/resources/insense/. Native connectors were not established in this listing.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. What should I try first in Insense for [brand], which listed job it uses, and what to skip?",
-          "howToUse": "Paste this into a Claude Project with your brand docs, or ChatGPT with memory; expect a first pass, plus questions if your context is missing.",
-          "bestFor": "DTC marketers choosing a first use of Insense."
-        },
-        {
-          "title": "Creator-content workflows",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Insense to creator-content workflows?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Offer I can support: [offer].\n\nInsense (https://insense.pro/) is listed as Creator-content platform. Explore a creator-content platform for planning and commissioning UGC and paid-social creative. Listing: https://agentswipefile.com/resources/insense/. Native connectors were not established in this listing.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Give me one workflow for this: what to look up in Insense, the pattern I can adapt, and a first version of [deliverable] in my own words.",
-          "howToUse": "Paste this into a Claude Project with your brand docs, or ChatGPT with memory; expect one concrete workflow, plus questions if your context is missing.",
-          "bestFor": "A producer turning Insense into one asset for their brand."
-        },
-        {
-          "title": "Researching creator brief requirements",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Insense to researching creator brief requirements?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nInsense (https://insense.pro/) is listed as Creator-content platform. Explore a creator-content platform for planning and commissioning UGC and paid-social creative. Listing: https://agentswipefile.com/resources/insense/. Native connectors were not established in this listing.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a weekly rhythm for this: what to pull from Insense each cycle, and what a person still checks before anything ships.",
-          "howToUse": "Paste this into a Claude Project with your brand docs, or ChatGPT with memory; expect a small weekly routine, plus questions if your context is missing.",
-          "bestFor": "A marketing lead building a repeating Insense practice."
         }
       ]
     },
@@ -3073,54 +3025,6 @@
         }
       ]
     },
-    "mcp-for-blender": {
-      "directAnswer": "The fastest way to use MCP for Blender for your brand is to start with reviewing a Blender MCP before install, using only what this Blender MCP addon listing documents.",
-      "intro": "How to use MCP for Blender for your brand, with MCP for Blender prompts and MCP for Blender examples for a product or build team. The three prompts below cover different jobs from this listing: Reviewing a Blender MCP before install; Separating the free addon from paid 3D generation; Checking which clients the README names. For how to use MCP for Blender with Claude, the listing names Claude Desktop, Claude Code. Paste a prompt into Claude with your own brand facts.",
-      "prompts": [
-        {
-          "title": "Reviewing a Blender MCP before install",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply MCP for Blender to reviewing a Blender MCP before install?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nMCP for Blender (https://github.com/ahujasid/mcp-for-blender) is listed as Blender MCP addon. A third-party Blender addon and MCP server that lets a coding agent create and edit a 3D scene. Listing: https://agentswipefile.com/resources/mcp-for-blender/. The listing documents MCP and Markdown. Named clients include Claude Desktop, Claude Code, Codex, and 4 more on the listing. Listing limit: Not affiliated with the Blender Foundation.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. What should I try first in MCP for Blender for [brand], which listed job it uses, and what to skip?",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a first pass, plus questions if your context is missing.",
-          "bestFor": "Builders deciding what to try first with MCP for Blender."
-        },
-        {
-          "title": "Separating the free addon from paid 3D",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply MCP for Blender to separating the free addon from paid 3D generation?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Offer I can support: [offer].\n\nMCP for Blender (https://github.com/ahujasid/mcp-for-blender) is listed as Blender MCP addon. A third-party Blender addon and MCP server that lets a coding agent create and edit a 3D scene. Listing: https://agentswipefile.com/resources/mcp-for-blender/. The listing documents MCP and Markdown. Named clients include Claude Desktop, Claude Code, Codex, and 4 more on the listing. Listing limit: Not affiliated with the Blender Foundation.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Give me one workflow for this: what to look up in MCP for Blender, the pattern I can adapt, and a first version of [deliverable] in my own words.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect one concrete workflow, plus questions if your context is missing.",
-          "bestFor": "Someone applying MCP for Blender to one task in their own project."
-        },
-        {
-          "title": "Checking which clients the README names",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply MCP for Blender to checking which clients the README names?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nMCP for Blender (https://github.com/ahujasid/mcp-for-blender) is listed as Blender MCP addon. A third-party Blender addon and MCP server that lets a coding agent create and edit a 3D scene. Listing: https://agentswipefile.com/resources/mcp-for-blender/. The listing documents MCP and Markdown. Named clients include Claude Desktop, Claude Code, Codex, and 4 more on the listing. Listing limit: Not affiliated with the Blender Foundation.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a weekly rhythm for this: what to pull from MCP for Blender each cycle, and what a person still checks before anything ships.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a small weekly routine, plus questions if your context is missing.",
-          "bestFor": "A team lead setting up a repeating way to use MCP for Blender."
-        }
-      ]
-    },
-    "img2threejs": {
-      "directAnswer": "The fastest way to use img2threejs for your brand is to start with reviewing an image-to-3D skill before install, using only what this Image-to-Three.js skill listing documents.",
-      "intro": "How to use img2threejs for your brand, with img2threejs prompts and img2threejs examples for a product or build team. The three prompts below cover different jobs from this listing: Reviewing an image-to-3D skill before install; Opening a code-built Three.js demo; Seeing which agent hosts the README names. For how to use img2threejs with Claude, the listing names Claude Code. Paste a prompt into Claude with your own brand facts.",
-      "prompts": [
-        {
-          "title": "Reviewing an image-to-3D skill before",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply img2threejs to reviewing an image-to-3D skill before install?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nimg2threejs (https://github.com/img2threejs/img2threejs) is listed as Image-to-Three.js skill. A skill that turns one reference image into procedural Three.js code, plus a public gallery of code-built model demos. Listing: https://agentswipefile.com/resources/img2threejs/. The listing documents Markdown and skills. Named clients include Claude Code, Codex, OpenCode, and 1 more on the listing. Listing limit: The gallery also has work in progress, per the README.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. What should I try first in img2threejs for [brand], which listed job it uses, and what to skip?",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a first pass, plus questions if your context is missing.",
-          "bestFor": "Builders deciding what to try first with img2threejs."
-        },
-        {
-          "title": "Opening a code-built Three.js demo",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply img2threejs to opening a code-built Three.js demo?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Offer I can support: [offer].\n\nimg2threejs (https://github.com/img2threejs/img2threejs) is listed as Image-to-Three.js skill. A skill that turns one reference image into procedural Three.js code, plus a public gallery of code-built model demos. Listing: https://agentswipefile.com/resources/img2threejs/. The listing documents Markdown and skills. Named clients include Claude Code, Codex, OpenCode, and 1 more on the listing. Listing limit: The gallery also has work in progress, per the README.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Give me one workflow for this: what to look up in img2threejs, the pattern I can adapt, and a first version of [deliverable] in my own words.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect one concrete workflow, plus questions if your context is missing.",
-          "bestFor": "Someone applying img2threejs to one task in their own project."
-        },
-        {
-          "title": "Seeing which agent hosts the README names",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply img2threejs to seeing which agent hosts the README names?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nimg2threejs (https://github.com/img2threejs/img2threejs) is listed as Image-to-Three.js skill. A skill that turns one reference image into procedural Three.js code, plus a public gallery of code-built model demos. Listing: https://agentswipefile.com/resources/img2threejs/. The listing documents Markdown and skills. Named clients include Claude Code, Codex, OpenCode, and 1 more on the listing. Listing limit: The gallery also has work in progress, per the README.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a weekly rhythm for this: what to pull from img2threejs each cycle, and what a person still checks before anything ships.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a small weekly routine, plus questions if your context is missing.",
-          "bestFor": "A team lead setting up a repeating way to use img2threejs."
-        }
-      ]
-    },
     "video-shotcraft": {
       "directAnswer": "The fastest way to use video-shotcraft for your brand is to start with browsing product-video shot recipes, using only what this Product-video shot library listing documents.",
       "intro": "How to use video-shotcraft for your brand, with video-shotcraft prompts and video-shotcraft examples for a product or build team. The three prompts below cover different jobs from this listing: Browsing product-video shot recipes; Reviewing a Remotion skill before install; Checking audio and Remotion license limits. For how to use video-shotcraft with Claude, the listing names Claude Code. Paste a prompt into Claude with your own brand facts.",
@@ -3145,78 +3049,6 @@
         }
       ]
     },
-    "hyperframes": {
-      "directAnswer": "The fastest way to use HyperFrames for your brand is to start with reading how an agent is told to make an HTML video, using only what this HTML-to-video framework listing documents.",
-      "intro": "How to use HyperFrames for your brand, with HyperFrames prompts and HyperFrames examples for a product or build team. The three prompts below cover different jobs from this listing: Reading how an agent is told to make an HTML video; Comparing the authoring model with Remotion; Reviewing skills before install. For how to use HyperFrames with Claude, the listing names Claude Code. Paste a prompt into Claude with your own brand facts.",
-      "prompts": [
-        {
-          "title": "Reading how an agent is told to make an",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply HyperFrames to reading how an agent is told to make an HTML video?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nHyperFrames (https://github.com/heygen-com/hyperframes) is listed as HTML-to-video framework. An open-source framework that renders HTML, CSS, and seekable animation to MP4, with agent skills for that production loop. Listing: https://agentswipefile.com/resources/hyperframes/. The listing documents Markdown and skills. Named clients include Claude Code, Codex, Cursor, and 1 more on the listing. Listing limit: GitHub topics include mcp.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. What should I try first in HyperFrames for [brand], which listed job it uses, and what to skip?",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a first pass, plus questions if your context is missing.",
-          "bestFor": "Builders deciding what to try first with HyperFrames."
-        },
-        {
-          "title": "Comparing the authoring model with",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply HyperFrames to comparing the authoring model with Remotion?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Offer I can support: [offer].\n\nHyperFrames (https://github.com/heygen-com/hyperframes) is listed as HTML-to-video framework. An open-source framework that renders HTML, CSS, and seekable animation to MP4, with agent skills for that production loop. Listing: https://agentswipefile.com/resources/hyperframes/. The listing documents Markdown and skills. Named clients include Claude Code, Codex, Cursor, and 1 more on the listing. Listing limit: GitHub topics include mcp.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Give me one workflow for this: what to look up in HyperFrames, the pattern I can adapt, and a first version of [deliverable] in my own words.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect one concrete workflow, plus questions if your context is missing.",
-          "bestFor": "Someone applying HyperFrames to one task in their own project."
-        },
-        {
-          "title": "Reviewing skills before install",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply HyperFrames to reviewing skills before install?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nHyperFrames (https://github.com/heygen-com/hyperframes) is listed as HTML-to-video framework. An open-source framework that renders HTML, CSS, and seekable animation to MP4, with agent skills for that production loop. Listing: https://agentswipefile.com/resources/hyperframes/. The listing documents Markdown and skills. Named clients include Claude Code, Codex, Cursor, and 1 more on the listing. Listing limit: GitHub topics include mcp.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a weekly rhythm for this: what to pull from HyperFrames each cycle, and what a person still checks before anything ships.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a small weekly routine, plus questions if your context is missing.",
-          "bestFor": "A team lead setting up a repeating way to use HyperFrames."
-        }
-      ]
-    },
-    "penpot": {
-      "directAnswer": "The fastest way to use Penpot for your brand is to start with reading a design file as tokens and code, using only what this Open-source design platform listing documents.",
-      "intro": "How to use Penpot for your brand, with Penpot prompts and Penpot examples for a product or build team. The three prompts below cover different jobs from this listing: Reading a design file as tokens and code; Comparing Penpot cloud plans; Reviewing the MCP setup before connecting it. For how to use Penpot with Claude, the listing names Claude, Claude Desktop. Paste a prompt into Claude with your own brand facts.",
-      "prompts": [
-        {
-          "title": "Reading a design file as tokens and code",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Penpot to reading a design file as tokens and code?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nPenpot (https://penpot.app/) is listed as Open-source design platform. A design and prototype platform with native design tokens, self-hosting, and an official MCP server for the open file. Listing: https://agentswipefile.com/resources/penpot/. The listing documents MCP, an API, and Markdown. Named clients include Cursor, Claude, Visual Studio Code, and 2 more on the listing. Listing limit: The MCP help page says the agent can create, rename, move, delete, and restyle the focused page.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. What should I try first in Penpot for [brand], which listed job it uses, and what to skip?",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a first pass, plus questions if your context is missing.",
-          "bestFor": "Builders deciding what to try first with Penpot."
-        },
-        {
-          "title": "Comparing Penpot cloud plans",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Penpot to comparing Penpot cloud plans?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Offer I can support: [offer].\n\nPenpot (https://penpot.app/) is listed as Open-source design platform. A design and prototype platform with native design tokens, self-hosting, and an official MCP server for the open file. Listing: https://agentswipefile.com/resources/penpot/. The listing documents MCP, an API, and Markdown. Named clients include Cursor, Claude, Visual Studio Code, and 2 more on the listing. Listing limit: The MCP help page says the agent can create, rename, move, delete, and restyle the focused page.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Give me one workflow for this: what to look up in Penpot, the pattern I can adapt, and a first version of [deliverable] in my own words.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect one concrete workflow, plus questions if your context is missing.",
-          "bestFor": "Someone applying Penpot to one task in their own project."
-        },
-        {
-          "title": "Reviewing the MCP setup before connecting",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Penpot to reviewing the MCP setup before connecting it?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nPenpot (https://penpot.app/) is listed as Open-source design platform. A design and prototype platform with native design tokens, self-hosting, and an official MCP server for the open file. Listing: https://agentswipefile.com/resources/penpot/. The listing documents MCP, an API, and Markdown. Named clients include Cursor, Claude, Visual Studio Code, and 2 more on the listing. Listing limit: The MCP help page says the agent can create, rename, move, delete, and restyle the focused page.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a weekly rhythm for this: what to pull from Penpot each cycle, and what a person still checks before anything ships.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a small weekly routine, plus questions if your context is missing.",
-          "bestFor": "A team lead setting up a repeating way to use Penpot."
-        }
-      ]
-    },
-    "remotion": {
-      "directAnswer": "The fastest way to use Remotion for your brand is to start with making a video in React, using only what this React video framework listing documents.",
-      "intro": "How to use Remotion for your brand, with Remotion prompts and Remotion examples for a product or build team. The three prompts below cover different jobs from this listing: Making a video in React; Installing the official Remotion skills after review; Checking whether a company license is required. For how to use Remotion with Claude, the listing names Claude Code. Paste a prompt into Claude with your own brand facts.",
-      "prompts": [
-        {
-          "title": "Making a video in React",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Remotion to making a video in React?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nRemotion (https://www.remotion.dev/) is listed as React video framework. A React framework for making videos in code, with official agent skills. Listing: https://agentswipefile.com/resources/remotion/. The listing documents Markdown and skills. Named clients include Claude Code, Codex, Kimi Code, and 1 more on the listing. Listing limit: The MCP is deprecated.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. What should I try first in Remotion for [brand], which listed job it uses, and what to skip?",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a first pass, plus questions if your context is missing.",
-          "bestFor": "Builders deciding what to try first with Remotion."
-        },
-        {
-          "title": "Installing the official Remotion skills",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Remotion to installing the official Remotion skills after review?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Offer I can support: [offer].\n\nRemotion (https://www.remotion.dev/) is listed as React video framework. A React framework for making videos in code, with official agent skills. Listing: https://agentswipefile.com/resources/remotion/. The listing documents Markdown and skills. Named clients include Claude Code, Codex, Kimi Code, and 1 more on the listing. Listing limit: The MCP is deprecated.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Give me one workflow for this: what to look up in Remotion, the pattern I can adapt, and a first version of [deliverable] in my own words.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect one concrete workflow, plus questions if your context is missing.",
-          "bestFor": "Someone applying Remotion to one task in their own project."
-        },
-        {
-          "title": "Checking whether a company license is",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Remotion to checking whether a company license is required?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nRemotion (https://www.remotion.dev/) is listed as React video framework. A React framework for making videos in code, with official agent skills. Listing: https://agentswipefile.com/resources/remotion/. The listing documents Markdown and skills. Named clients include Claude Code, Codex, Kimi Code, and 1 more on the listing. Listing limit: The MCP is deprecated.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a weekly rhythm for this: what to pull from Remotion each cycle, and what a person still checks before anything ships.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a small weekly routine, plus questions if your context is missing.",
-          "bestFor": "A team lead setting up a repeating way to use Remotion."
-        }
-      ]
-    },
     "lemo-opuscar": {
       "directAnswer": "The fastest way to use Lemo-Opuscar for your brand is to start with browsing code-made film styles, using only what this Code-made film style library listing documents.",
       "intro": "How to use Lemo-Opuscar for your brand, with Lemo-Opuscar prompts and Lemo-Opuscar examples for a product or build team. The three prompts below cover different jobs from this listing: Browsing code-made film styles; Reading a style prompt before adapting it; Reviewing the Claude skill before install. For how to use Lemo-Opuscar with Claude, the listing names Claude Code. Paste a prompt into Claude with your own brand facts.",
@@ -3238,30 +3070,6 @@
           "prompt": "Based on my company, brand, or what you know about me, how can I best apply Lemo-Opuscar to reviewing the Claude skill before install?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nLemo-Opuscar (https://lemomo-ai.github.io/lemo-opuscar/) is listed as Code-made film style library. A gallery of film styles made in code, each with a style prompt and a demo film, plus a Claude skill that directs a new film. Listing: https://agentswipefile.com/resources/lemo-opuscar/. The listing documents Markdown and skills. Named clients include Claude Code. Listing limit: The README says results are tuned for Claude Opus 5.5.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a weekly rhythm for this: what to pull from Lemo-Opuscar each cycle, and what a person still checks before anything ships.",
           "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a small weekly routine, plus questions if your context is missing.",
           "bestFor": "A team lead setting up a repeating way to use Lemo-Opuscar."
-        }
-      ]
-    },
-    "diagram-design": {
-      "directAnswer": "The fastest way to use Diagram Design for your brand is to start with reviewing a diagram skill before install, using only what this Diagram design skill listing documents.",
-      "intro": "How to use Diagram Design for your brand, with Diagram Design prompts and Diagram Design examples for a product or build team. The three prompts below cover different jobs from this listing: Reviewing a diagram skill before install; Seeing the published diagram types; Checking what the skill sends over the network. For how to use Diagram Design with Claude, the listing names Claude Code. Paste a prompt into Claude with your own brand facts.",
-      "prompts": [
-        {
-          "title": "Reviewing a diagram skill before install",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Diagram Design to reviewing a diagram skill before install?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nDiagram Design (https://diagramdesign.dev/) is listed as Diagram design skill. An agent skill that writes one self-contained HTML and SVG diagram, with a public gallery of diagram types. Listing: https://agentswipefile.com/resources/diagram-design/. The listing documents Markdown and skills. Named clients include Cursor, Claude Code, Codex, and 6 more on the listing. Listing limit: PRIVACY.md says generated files load Google Fonts by default.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. What should I try first in Diagram Design for [brand], which listed job it uses, and what to skip?",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a first pass, plus questions if your context is missing.",
-          "bestFor": "Builders deciding what to try first with Diagram Design."
-        },
-        {
-          "title": "Seeing the published diagram types",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Diagram Design to seeing the published diagram types?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Offer I can support: [offer].\n\nDiagram Design (https://diagramdesign.dev/) is listed as Diagram design skill. An agent skill that writes one self-contained HTML and SVG diagram, with a public gallery of diagram types. Listing: https://agentswipefile.com/resources/diagram-design/. The listing documents Markdown and skills. Named clients include Cursor, Claude Code, Codex, and 6 more on the listing. Listing limit: PRIVACY.md says generated files load Google Fonts by default.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Give me one workflow for this: what to look up in Diagram Design, the pattern I can adapt, and a first version of [deliverable] in my own words.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect one concrete workflow, plus questions if your context is missing.",
-          "bestFor": "Someone applying Diagram Design to one task in their own project."
-        },
-        {
-          "title": "Checking what the skill sends over the",
-          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Diagram Design to checking what the skill sends over the network?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nDiagram Design (https://diagramdesign.dev/) is listed as Diagram design skill. An agent skill that writes one self-contained HTML and SVG diagram, with a public gallery of diagram types. Listing: https://agentswipefile.com/resources/diagram-design/. The listing documents Markdown and skills. Named clients include Cursor, Claude Code, Codex, and 6 more on the listing. Listing limit: PRIVACY.md says generated files load Google Fonts by default.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a weekly rhythm for this: what to pull from Diagram Design each cycle, and what a person still checks before anything ships.",
-          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a small weekly routine, plus questions if your context is missing.",
-          "bestFor": "A team lead setting up a repeating way to use Diagram Design."
         }
       ]
     },

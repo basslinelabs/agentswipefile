@@ -17,11 +17,11 @@ MAX_LIMIT=25
 DTC_PACK={
  'slug':'dtc-ugc-ad-stack',
  'title':'The DTC UGC ad stack',
- 'description':'Catalog resources for a DTC brand marketer researching ads and creator examples, then scripting and generating video. Each why line is that resource’s catalog description.',
+ 'description':'Catalog resources for a DTC brand marketer researching ads and creator examples, then studying shot and motion references. Each why line is that resource’s catalog description.',
  'steps':[
   {'id':'research','title':'Research','slugs':['meta-ad-library','tiktok-creative-center-top-ads','tiktok-commercial-content-library','minea','the-artoo-swipe-file','monroe','foreplay']},
   {'id':'script','title':'Script','slugs':['billo-creative-insider','hookest','adpromptlab']},
-  {'id':'generate','title':'Generate','slugs':['video-shotcraft','remotion','hyperframes']},
+  {'id':'study','title':'Study','slugs':['video-shotcraft','lemo-opuscar','60fps-design']},
   {'id':'edit','title':'Edit','slugs':[]},
   {'id':'qa','title':'QA','slugs':[]},
  ]
@@ -136,7 +136,7 @@ def llms_txt(resources,categories,collections,guides):
  for resource in resources:
   if resource.get('featured'):
    lines.append(f'- [{resource["name"]}]({SITE}/resources/{resource["slug"]}.md): featured resource. Read the Markdown guide, then the catalog record.')
- lines+=['','## Optional','',f'- [Free directory skill]({SITE}/skill/): task matching from the public catalog. No MCP server is required for the skill.',f'- [How we curate]({SITE}/about/)',f'- [Privacy]({SITE}/privacy/)','']
+ lines+=['','## Optional','',f'- [Free directory skill]({SITE}/skill/): a short intake, then a few reference libraries from this catalog. No MCP server is required for the skill.',f'- [How we curate]({SITE}/about/)',f'- [Privacy]({SITE}/privacy/)','']
  if not by_slug:raise SystemExit('llms.txt needs the catalog.')
  return '\n'.join(lines)
 
@@ -287,7 +287,7 @@ def pack_page_body(resources):
  steps=[]
  for step in DTC_PACK['steps']:
   if step['id']=='edit':
-   body='<p>No listing’s description, kind, or best-for line describes a UGC timeline editor. Remotion and HyperFrames sit under Generate as code-based video tools.</p>'
+   body='<p>No listing’s description, kind, or best-for line describes a UGC timeline editor. The Study step is shot and motion references, not a renderer.</p>'
   elif step['id']=='qa':
    body='<p>No listing’s description, kind, or best-for line describes an ad-claim or footage QA tool. A listing does not grant reuse of another brand’s footage, likeness, or claims. <a href="/guides/ugc-reference-to-brief/">From a UGC reference to an original brief</a> is a field note about writing a brief, not a QA product.</p>'
   else:

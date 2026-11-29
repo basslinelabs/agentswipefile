@@ -4,13 +4,13 @@
   "landing-pages":["awwwards","collect-ui","land-book","landingfolio","lapa-ninja","loadmo-re","one-page-love","recent-design","saasframe","seesaw","godly","curated","a1-gallery","prettysites","landing-love","maxibestof","inspo-mcp","saas-landing-page"],
   "website-sections":["getdesign-ai","collect-ui","cta-gallery","jiro","kage","landingfolio","navbar-gallery","one-page-love","saasframe","supahero-io","godly","curated","unsection","calltoinspiration","a1-gallery","oversight-supply-sections","detail","the-component-gallery","details-so","maxibestof","devault-design-md","inspo-mcp","saas-landing-page"],
   "product-ui":["mobbin","refero","appkittie","appshots","nicelydone","page-flows","saasframe","ui-sources","calltoinspiration","before-click","appllama","pttrns","paywall-screens-superwall","adapty-paywall-library","paywallpro","detail"],
-  "design-systems":["getdesign-ai","getdesign-md","design-systems-surf","the-component-gallery","devault-design-md","katagami","curated","inspo-mcp","penpot"],
+  "design-systems":["getdesign-ai","getdesign-md","design-systems-surf","the-component-gallery","devault-design-md","katagami","curated","inspo-mcp"],
   "brand-identity":["rebrand-gallery","deck-gallery","godly","a1-gallery","maxibestof","brand-guidelines-brandguidelines-net","brand-new-underconsideration"],
   "motion-interactions":["mobbin","landing-love","60fps-design","page-flows","ui-sources","detail","details-so","appllama","paywallpro"],
   "design-context":["getdesign-ai","getdesign-md","devault-design-md","katagami","curated","inspo-mcp","ui-ux-pro-max"],
-  "agent-skills":["marketing-skills","before-click","ui-skills","skills-sh","appllama","curated","awesome-claude-code","awesome-agent-skills","anthropic-skills","awesome-llm-apps","awesome-copilot","ui-ux-pro-max","img2threejs","video-shotcraft","hyperframes","remotion","lemo-opuscar","diagram-design"],
+  "agent-skills":["marketing-skills","before-click","ui-skills","skills-sh","appllama","curated","awesome-claude-code","awesome-agent-skills","anthropic-skills","awesome-llm-apps","awesome-copilot","ui-ux-pro-max","video-shotcraft","lemo-opuscar"],
   "prompts":["jiro","kage","prettysites","katagami","prompts-chat","adpromptlab","openai-cookbook","claude-cookbooks","fabric-patterns","raycast-prompt-explorer","lemo-opuscar"],
-  "repos":["awesome-mcp-servers","impeccable","taste-skill","awesome-claude-code","awesome-agent-skills","anthropic-skills","awesome-selfhosted","free-for-dev","public-apis","awesome-llm-apps","openalternative","awesome-copilot","mcp-reference-servers","awesome-claude-code-subagents","openai-cookbook","claude-cookbooks","fabric-patterns","ui-ux-pro-max","mcp-for-blender","img2threejs","video-shotcraft","hyperframes","penpot","remotion","lemo-opuscar","diagram-design"]
+  "repos":["awesome-mcp-servers","impeccable","taste-skill","awesome-claude-code","awesome-agent-skills","anthropic-skills","awesome-selfhosted","free-for-dev","public-apis","awesome-llm-apps","openalternative","awesome-copilot","mcp-reference-servers","awesome-claude-code-subagents","openai-cookbook","claude-cookbooks","fabric-patterns","ui-ux-pro-max","video-shotcraft","lemo-opuscar"]
  },
  "sectionCoverage":{
   "getdesign-ai":["hero","pricing","footer","cta"],
@@ -60,14 +60,14 @@
   "raycast-prompt-explorer":"Prompt explorer only. Prompts, not Repos. The ray-so repo also contains other ray.so tools.",
   "prompts-chat":"Already listed. Kept the prompts-chat slug and moved no duplicate. The existing Prompts collection was labeled Prompt libraries; the label is now Prompts. The paid verified badge is a supporter perk, not a reason to create a second listing.",
   "ui-ux-pro-max":"Installable UI skill that can write a project design-system file. Repos, Agent skills, and Design context. Premium price was not on the pages reviewed.",
-  "mcp-for-blender":"github.com/ahujasid/blender-mcp redirects to github.com/ahujasid/mcp-for-blender. Documented MCP addon. Repos only, with review before installing. Not a Blender Foundation product.",
-  "img2threejs":"Image-to-Three.js skill. Repos and Agent skills. The live gallery is img2threejs.io; the catalog preview is the GitHub page because the WebGL capture did not finish.",
-  "video-shotcraft":"Product-video shot library and skill. Repos and Agent skills, topic Video & motion. Shot-count claims disagree and were not reconciled.",
-  "hyperframes":"HeyGen HTML-to-video framework and skills. Repos and Agent skills, topic Video & motion. A GitHub topic named mcp is not documentation of an MCP server.",
-  "penpot":"penpot.app and github.com/penpot/penpot are the same product. Repos and Design systems. Current MCP docs are help.penpot.app/mcp. The archived penpot/penpot-mcp repository is a citation, not a second listing.",
-  "remotion":"remotion.dev and github.com/remotion-dev/remotion are the same product. Official skills live in remotion-dev/skills and are cited here, not listed separately. Repos and Agent skills. The MCP docs mark the MCP as deprecated.",
+  "mcp-for-blender":"Removed from the public catalog on 2026-11-29. The record's job is creating and editing a 3D scene, including paid generation plans. Not a reference library.",
+  "img2threejs":"Removed from the public catalog on 2026-11-29. The record's job is turning one image into Three.js code. The demo gallery is of that generator.",
+  "video-shotcraft":"Kept, flagged. Product-video shot library and skill. The description leads with a public gallery of motion-recipe cards. A skill that builds Remotion films is also documented. Repos and Agent skills.",
+  "hyperframes":"Removed from the public catalog on 2026-11-29. The record's job is rendering HTML, CSS, and animation to MP4.",
+  "penpot":"Removed from the public catalog on 2026-11-29. The record is a design and prototype platform for creating files, not a library of references.",
+  "remotion":"Removed from the public catalog on 2026-11-29. The record's job is making videos in React.",
   "lemo-opuscar":"Code-made film styles. Repos, Agent skills, and Prompts. Demo films are CC BY 4.0; code is MIT.",
-  "diagram-design":"Installable diagram skill. Repos and Agent skills, with review before installing. The icon is the GitHub account image.",
+  "diagram-design":"Removed from the public catalog on 2026-11-29. The record's job is writing one HTML and SVG diagram. The gallery is of diagram types that skill produces.",
   "adspy":"Ads, social posts, and an agent connector. Public pages document Meta and Google ads plus organic TikTok, YouTube, and Instagram posts, with hook, format, and transcript analysis where analysis is available. MCP is a documented capability for Claude, Claude Code, and Codex, not an agent-skill or design-context collection. No website-section coverage. Distinct from Minea at minea.com/adspy and from AdSpy at adspy.com."
  }
 }

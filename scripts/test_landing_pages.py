@@ -15,7 +15,6 @@ PATHS = [
     '/guides/claude-skills-for-marketing/',
     '/guides/ad-swipe-file/',
     '/guides/design-inspiration-mcp/',
-    '/compare/remotion-vs-hyperframes/',
     '/compare/impeccable-vs-ui-ux-pro-max/',
     '/guides/design-md/',
     '/guides/frontend-design-skill/',
@@ -85,11 +84,11 @@ class LandingTests(unittest.TestCase):
                     self.assertIn(note[:48], text)
             for amount in re.findall(r'\$\d[\d,]*(?:\.\d+)?', text):
                 self.assertIn(amount, catalog, (path, amount))
-        penpot = (OUT / 'guides/design-inspiration-mcp/index.html').read_text()
-        self.assertIn('penpot-mcp', penpot)
-        self.assertIn('2026-02-03', penpot)
-        self.assertIn('help.penpot.app/mcp/', penpot)
-        self.assertIsNone(re.search(r'Penpot MCP(?: server)? is archived|the MCP is archived|MCP is archived', penpot))
+        design_mcp = (OUT / 'guides/design-inspiration-mcp/index.html').read_text()
+        self.assertNotIn('/resources/penpot/', design_mcp)
+        self.assertNotIn('/resources/mcp-for-blender/', design_mcp)
+        self.assertIn('Mobbin MCP', design_mcp)
+        self.assertIsNone(re.search(r'Mobbin MCP(?: server)? is archived|the MCP is archived', design_mcp))
         design = (OUT / 'guides/design-md/index.html').read_text()
         self.assertIn('github.com/google-labs-code/design.md', design)
         self.assertIn('utm_source=agentswipefile', design)
@@ -98,13 +97,23 @@ class LandingTests(unittest.TestCase):
         self.assertIn('skills/frontend-design/SKILL.md', front)
         front_text = BeautifulSoup(front, 'html.parser').get_text()
         self.assertIn("don't read as templated defaults", front_text)
-        blender = BeautifulSoup((OUT / 'resources/mcp-for-blender/index.html').read_text(), 'html.parser')
-        self.assertIn('Blender MCP:', blender.title.get_text())
-        blender_answer = blender.select_one('.direct-answer').get_text()
-        blender_sentences = [part for part in re.split(r'(?<=[.!?])\s+', blender_answer.strip()) if part.strip()]
-        self.assertTrue(1 <= len(blender_sentences) <= 2, blender_answer)
-        self.assertLessEqual(len(words(blender_answer)), 45)
-        self.assertIn("not a Blender Foundation product", blender.get_text())
+        redirects = (OUT / '_redirects').read_text()
+        for source, destination in (
+            ('/resources/mcp-for-blender/', '/guides/design-inspiration-mcp/'),
+            ('/resources/blender-mcp/', '/guides/design-inspiration-mcp/'),
+            ('/resources/hyperframes/', '/collections/motion-interactions/'),
+            ('/resources/remotion/', '/collections/motion-interactions/'),
+            ('/compare/remotion-vs-hyperframes/', '/collections/motion-interactions/'),
+            ('/resources/penpot/', '/collections/design-systems/'),
+            ('/resources/insense/', '/libraries/ugc/'),
+            ('/resources/cohley/', '/libraries/ugc/'),
+        ):
+            self.assertIn(f'{source} {destination} 301!', redirects)
+            self.assertFalse((OUT / source.strip('/') / 'index.html').exists(), source)
+        sitemap = (OUT / 'sitemap.xml').read_text()
+        self.assertNotIn('/resources/remotion/', sitemap)
+        self.assertNotIn('/compare/remotion-vs-hyperframes/', sitemap)
+        self.assertIn('https://agentswipefile.com/skill/', sitemap)
 
     def test_sms_marketing_examples_uses_catalog_records(self):
         path = '/guides/sms-marketing-examples/'
@@ -247,16 +256,16 @@ class LandingTests(unittest.TestCase):
         linked = {a['href'].strip('/').split('/')[-1] for a in soup.select('a[href^="/resources/"]')}
         featured = {
             'marketing-skills', 'anthropic-skills', 'curated', 'impeccable', 'taste-skill', 'ui-ux-pro-max',
-            'email-love', 'before-click', 'gethookd', 'hookest', 'video-shotcraft', 'remotion', 'hyperframes',
+            'email-love', 'before-click', 'gethookd', 'hookest', 'video-shotcraft',
             'ui-skills', 'marketing-mcp',
         }
         self.assertTrue(featured <= linked)
-        padded = {'skills-sh', 'awesome-agent-skills', 'awesome-copilot', 'refero', 'appllama', 'adpromptlab', 'foreplay', 'lemo-opuscar'}
+        padded = {'skills-sh', 'awesome-agent-skills', 'awesome-copilot', 'refero', 'appllama', 'adpromptlab', 'foreplay', 'lemo-opuscar', 'remotion', 'hyperframes'}
         self.assertTrue(padded.isdisjoint(linked))
         graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
         self.assertTrue(any(node.get('@type') == 'FAQPage' for node in graph))
         listing = next(node for node in graph if node.get('@type') == 'ItemList' and 'marketing' in node.get('name', '').lower())
-        self.assertEqual(listing['numberOfItems'], 13)
+        self.assertEqual(listing['numberOfItems'], 11)
         index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
         self.assertIsNotNone(index.select_one(f'a[href="{path}"]'))
         directory = BeautifulSoup((OUT / 'guides/agent-skills-directory/index.html').read_text(), 'html.parser')

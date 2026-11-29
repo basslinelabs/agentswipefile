@@ -5,16 +5,15 @@ import os
 import re
 import unittest
 from bs4 import BeautifulSoup
-import landing_pages
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = Path(os.environ.get('BUILD_DIR', str(ROOT / 'dist')))
 SITE = 'https://agentswipefile.com'
 RESOURCES = {r['slug']: r for r in json.loads((ROOT / 'data/resources.json').read_text())}
 SEO = json.loads((ROOT / 'data/resource-seo.json').read_text())
-OVERRIDES = ('impeccable', 'mobbin', 'taste-skill', 'remotion', 'penpot', 'mcp-for-blender')
-SAMPLE = ('bassline', 'refero', 'posts-design', 'hyperframes', 'awesome-mcp-servers')
-NO_MCP = ('impeccable', 'taste-skill', 'remotion')
+OVERRIDES = ('impeccable', 'mobbin', 'taste-skill')
+SAMPLE = ('bassline', 'refero', 'posts-design', 'awesome-mcp-servers', 'really-good-emails')
+NO_MCP = ('impeccable', 'taste-skill')
 VOLUME = re.compile(r'search volume|DataForSEO|searches/mo|\b1,900\b|\b1,300\b|\b5,400\b')
 
 
@@ -35,13 +34,13 @@ def page(slug):
 
 
 class ResourceSeoTests(unittest.TestCase):
-    def test_override_file_is_exactly_the_six_slugs(self):
+    def test_override_file_is_exactly_the_remaining_slugs(self):
         self.assertEqual(list(SEO), list(OVERRIDES))
         for entry in SEO.values():
             self.assertLessEqual(len(entry['description']), 155)
             self.assertNotIn('Agent Swipe File', entry['title'])
 
-    def test_six_pages_render_search_title_and_h1(self):
+    def test_override_pages_render_search_title_and_h1(self):
         for slug in OVERRIDES:
             entry = SEO[slug]
             record = RESOURCES[slug]
@@ -66,19 +65,8 @@ class ResourceSeoTests(unittest.TestCase):
             self.assertEqual(soup.select_one('link[rel=canonical]')['href'], f'{SITE}/resources/{slug}/', slug)
             self.assertTrue((OUT / 'resources' / f'{slug}.md').read_text().startswith(f'# {record["name"]}\n'), slug)
             self.assertIsNone(VOLUME.search(title + '\n' + meta + '\n' + h1), slug)
-            if slug == 'mcp-for-blender':
-                reviewed_title, reviewed_meta, reviewed_answer = landing_pages.blender_copy()
-                self.assertEqual(entry['title'], reviewed_title)
-                self.assertEqual(entry['description'], reviewed_meta)
-                self.assertEqual(entry['directAnswer'], reviewed_answer)
-                answer = hero.select_one('.direct-answer')
-                self.assertIsNotNone(answer)
-                self.assertEqual(answer.get_text(), reviewed_answer)
-                self.assertIn('not a Blender Foundation product', answer.get_text())
-                self.assertIn('not a Blender Foundation product', record['description'])
-            else:
-                self.assertIsNone(hero.select_one('.direct-answer'), slug)
-                self.assertNotIn('directAnswer', entry, slug)
+            self.assertIsNone(hero.select_one('.direct-answer'), slug)
+            self.assertNotIn('directAnswer', entry, slug)
 
     def test_mcp_and_skill_words_follow_the_catalog(self):
         for slug in NO_MCP:
@@ -90,7 +78,7 @@ class ResourceSeoTests(unittest.TestCase):
             ])
             self.assertNotIn('MCP', head, slug)
             self.assertIn('Claude', head, slug)
-        for slug in ('mobbin', 'penpot', 'mcp-for-blender'):
+        for slug in ('mobbin',):
             soup = page(slug)[0]
             self.assertIn('MCP', soup.title.get_text(), slug)
             self.assertIn('MCP', soup.h1.get_text(), slug)

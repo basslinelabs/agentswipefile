@@ -1,13 +1,13 @@
 ---
 name: agentswipefile-add
-description: Research, evaluate, and add creative resource libraries and tools to AgentSwipefile from supplied links or files, or discovery on X and the web. Covers source evidence, pricing, integrations, taxonomy, media, catalog merging, and local verification.
+description: Research, evaluate, and add creative reference libraries to AgentSwipefile from supplied links or files, or discovery on X and the web. Rejects generation tools. Covers source evidence, pricing, integrations, taxonomy, media, catalog merging, and local verification.
 ---
 
 # AgentSwipefile Add
 
 Turn a URL, resource list, file, social post/thread, repository, or search brief into source-backed additions to Agent Swipe File. Accept requests such as “add these links,” “find the best email libraries online,” or “search X for design-context resources.” Discover and select resources when discovery is requested; do not require the user to supply every candidate.
 
-Agent Swipe File is a directory of creative reference **libraries and tools**, not a database of individual tweets, ads, images, or screens. Extract the underlying resource from a shared example or roundup. This is the maintenance skill; the separate public `agentswipefile` skill helps visitors find existing resources.
+Agent Swipe File is a directory of creative reference **libraries**, not a database of individual tweets, ads, images, or screens, and not a list of generation tools. A reference library is a collection of examples, inspiration, ads, screens, emails, prompts, swipe files, design systems, or creative archives, or a repo or tool whose job is to deliver or query that material for an agent. Reject a product or repo whose main job is to generate video, images, music, voiceover, ads, or code, or to render that output. Extract the underlying library from a shared example or roundup. This is the maintenance skill; the separate public `agentswipefile` skill helps visitors find existing resources.
 
 ## Start here
 

@@ -73,8 +73,10 @@ class ExpansionTests(unittest.TestCase):
     self.assertTrue(any('Refero Skill' in item for item in plan['included']))
   self.assertEqual(old,current)
 
+ REMOVED={'hyperframes','remotion','mcp-for-blender','img2threejs','diagram-design','penpot','insense','cohley'}
  def test_incumbent_facts_preserved(self):
   for old in BASE:
+   if old['slug'] in self.REMOVED:continue
    new=BY[old['slug']]
    self.assert_screenshot(new)
    if old['slug']=='refero':
@@ -86,7 +88,7 @@ class ExpansionTests(unittest.TestCase):
   manifest=json.loads((ROOT/'research/catalog-expansion-43/manifest.json').read_text())
   prior,repos_batch,design_batch=3,15,9
   inbound=['adspy']
-  self.assertEqual(len(manifest),43);self.assertEqual(len(RES),len(BASE)+43+prior+repos_batch+design_batch+len(inbound))
+  self.assertEqual(len(manifest),43);self.assertEqual(len(RES),len(BASE)+43+prior+repos_batch+design_batch+len(inbound)-len(self.REMOVED))
   self.assertEqual(BY['adspy']['url'],'https://www.adspy.sh')
   self.assertNotEqual(BY['adspy']['url'],BY['minea']['url'])
   self.assertIn('minea.com',BY['minea']['url'])
