@@ -78,19 +78,19 @@ def main():
  for name in ['featured.svg','featured-dark.svg']:
   svg=(DIST/'badges'/name).read_text()
   if 'Featured on Agent Swipe File' not in svg or 'width="248"' not in svg:fail(name)
- sample=BY['remotion']
- page=BeautifulSoup((DIST/'resources/remotion/index.html').read_text(),'html.parser')
- expected=growth_kit.badge_markdown('remotion')
- snippet=page.select_one('#badge-md-remotion').get_text()
+ sample=BY['video-shotcraft']
+ page=BeautifulSoup((DIST/'resources/video-shotcraft/index.html').read_text(),'html.parser')
+ expected=growth_kit.badge_markdown('video-shotcraft')
+ snippet=page.select_one('#badge-md-video-shotcraft').get_text()
  if snippet!=expected:fail(f'Badge markdown mismatch: {snippet}')
  if page.select_one('.badge-snippet img')['src']!='/badges/featured.svg':fail('Resource badge image')
  text=page.get_text(' ',strip=True)
- if 'Review before installing' in text or page.select_one('.review-tag'):fail('Remotion page renders the review label')
- if not sample.get('reviewBeforeInstalling'):fail('Remotion record lost the internal review flag')
- if 'The official skills repository is github.com/remotion-dev/skills' not in text:fail('Remotion install note missing from the page')
+ if 'Review before installing' in text or page.select_one('.review-tag'):fail('video-shotcraft page renders the review label')
+ if not sample.get('reviewBeforeInstalling'):fail('video-shotcraft record lost the internal review flag')
+ if sample['description'] not in text:fail('video-shotcraft description missing from the page')
  badges=BeautifulSoup((DIST/'badges/index.html').read_text(),'html.parser')
  if len(badges.select('.badge-resource'))!=len(SOURCE):fail('Badge page coverage')
- if badges.select_one('#badge-md-remotion').get_text()!=expected:fail('Badge page markdown')
+ if badges.select_one('#badge-md-video-shotcraft').get_text()!=expected:fail('Badge page markdown')
  agents=BeautifulSoup((DIST/'agents/index.html').read_text(),'html.parser')
  agent_text=agents.get_text(' ',strip=True)
  for needle in ['/llms.txt','/llms-full.txt','/api/resources.json','/api/categories.json','/feed.xml','search_resources','get_resource','list_categories','list_recent','https://agentswipefile.com/mcp','Claude Code','Cursor','Claude Desktop']:
@@ -123,6 +123,15 @@ def main():
  if 'packages' in server:fail('server.json must not publish a package')
  redirects=(DIST/'_redirects').read_text()
  if '/mcp /.netlify/functions/mcp 200!' not in redirects:fail('MCP rewrite missing')
+ for source, destination in (
+  ('/resources/hyperframes/','/collections/motion-interactions/'),
+  ('/resources/remotion.md','/collections/motion-interactions/'),
+  ('/resources/img2threejs/','/collections/agent-skills/'),
+  ('/resources/diagram-design.md','/collections/agent-skills/'),
+ ):
+  if f'{source} {destination} 301!' not in redirects:fail(f'redirect missing for {source}')
+  if (DIST/source.strip('/')).exists() and source.endswith('/'):fail(f'removed page still built {source}')
+ if f'{SITE}/skill/' not in llms:fail('llms.txt missing the skill page')
  print(json.dumps({'resources':len(SOURCE),'llms':'index plus full file','feed':len(items),'badges':2,'pack':growth_kit.DTC_PACK['slug'],'newsletter':'rss fallback'},indent=2))
 
 def beehiiv_build():

@@ -2,6 +2,8 @@
 
 Primary origin: `https://agentswipefile.com`. Fetch `/catalog.json` without authentication. A resource page is `/resources/{slug}/`; the equivalent Markdown is `/resources/{slug}.md`. `/llms.txt` lists the public entry points. The catalog's `schemaVersion` identifies its data contract.
 
+The catalog lists reference libraries. A missing price, client, or capability is unknown. Do not treat a missing field as proof the vendor lacks it, and do not invent the value. `updatedAt` on a saved file is the catalog date, not a fresh price check.
+
 ## Resource fields
 
 | Field | Meaning |

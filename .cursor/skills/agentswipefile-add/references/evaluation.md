@@ -6,7 +6,7 @@ This rubric and the run format are new proposed operating guidance. They are not
 
 Mark every gate pass/fail/unknown with supporting evidence. Unknown core identity/content gates lead to deferral, not a fabricated pass.
 
-1. **In scope:** a reusable creative-reference library, research/organization tool, prompt/skill/design-context source, or related resource useful to the directory's audience. A single X post or a random individual ad is a lead, not usually a listing.
+1. **In scope:** a reference library. That is a collection of examples, inspiration, ads, screens, emails, prompts, swipe files, design systems, or creative archives, or a repo or tool whose main job is to deliver or query that reference material for an agent. Reject a product or repo whose main job is to generate video, images, music, voiceover, ads, or code, or to render that output. A design-rules skill that points at a library can stay when the reference material is the main value; flag that call. A single X post or a random individual ad is a lead, not usually a listing.
 2. **Identity and availability established:** correct official destination, genuine offering; distinguish unavailable evidence from a dead product. A waitlist/early-access resource may be listed when its purpose and status are clear, but never imply browsable content or working features. An X-only announcement with no verifiable offering is deferred.
 3. **Duplicate resolved:** no second listing for the same resource; distinct same-vendor offerings require distinct scope and rationale.
 4. **Minimum evidence:** description, intended job, source/access boundary and classification are source backed. Unknown optional pricing or connector facts may remain unknown. Unknown core usefulness cannot be hidden by a polished card.
@@ -70,6 +70,7 @@ Use these to validate the skill with realistic inputs. Synthetic scenarios below
 | Candidate useful for emails but fits none of nine design collections | Keep valid asset category; don't invent a false design collection membership |
 | Local build passes, deployment was never requested | Report prepared locally; no production change or GitHub publication |
 | New or updated resource without three starter prompts | Add three compact prompts in `data/starter-prompts.json` from that record only, with a short title and a one-line how-to-use note; `test_starter_prompts.py` passes; do not invent features to fill a prompt |
+| Video, image, music, voice, ad, or code generator, or a production platform whose record is not a reference library | Reject. The catalog lists reference libraries only. A gallery whose main documented value is the reference material can stay, and the pull request flags it |
 
 Record per case: fixture/input, observed action/output, pass/fail, evidence path, failure reason and fix/retest result. A frontmatter validator is not a behavioral eval. Only report cases actually exercised as tested.
 

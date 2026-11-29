@@ -3,8 +3,8 @@
   "name": "Agent Swipe File",
   "url": "https://agentswipefile.com",
   "generatedFrom": "data/resources.json",
-  "updatedAt": "2026-11-10",
-  "resourceCount": 137,
+  "updatedAt": "2026-11-29",
+  "resourceCount": 129,
   "maxLimit": 25,
   "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
   "categories": [
@@ -18,7 +18,7 @@
       "id": "ugc",
       "label": "UGC",
       "url": "https://agentswipefile.com/libraries/ugc/",
-      "count": 17
+      "count": 15
     },
     {
       "id": "emails",
@@ -66,7 +66,7 @@
       "id": "design",
       "label": "Design assets",
       "url": "https://agentswipefile.com/libraries/design/",
-      "count": 26
+      "count": 20
     }
   ],
   "tags": [
@@ -87,7 +87,7 @@
         "subcategory",
         "collection"
       ],
-      "count": 23,
+      "count": 19,
       "url": "https://agentswipefile.com/collections/agent-skills/"
     },
     {
@@ -106,7 +106,7 @@
       "kinds": [
         "subcategory"
       ],
-      "count": 17
+      "count": 15
     },
     {
       "id": "hooks",
@@ -173,7 +173,7 @@
       "kinds": [
         "collection"
       ],
-      "count": 9,
+      "count": 8,
       "url": "https://agentswipefile.com/collections/design-systems/"
     },
     {
@@ -200,7 +200,7 @@
       "kinds": [
         "collection"
       ],
-      "count": 26,
+      "count": 20,
       "url": "https://agentswipefile.com/collections/repos/"
     }
   ],
@@ -670,25 +670,6 @@
       "lastChecked": "2026-10-21"
     },
     {
-      "id": "cohley",
-      "name": "Cohley",
-      "url": "https://agentswipefile.com/resources/cohley/",
-      "officialUrl": "https://www.cohley.com/ugc",
-      "description": "Research a content-production platform built around creator assets, customer content, and brand workflows.",
-      "kind": "Content-production platform",
-      "bestFor": [
-        "Brand-owned content programs",
-        "UGC asset planning",
-        "Creator-content operations"
-      ],
-      "categories": [
-        "ugc"
-      ],
-      "tags": [],
-      "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
-    },
-    {
       "id": "collect-ui",
       "name": "Collect UI",
       "url": "https://agentswipefile.com/resources/collect-ui/",
@@ -790,25 +771,6 @@
       ],
       "categories": [
         "emails"
-      ],
-      "tags": [],
-      "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
-    },
-    {
-      "id": "insense",
-      "name": "Insense",
-      "url": "https://agentswipefile.com/resources/insense/",
-      "officialUrl": "https://insense.pro/",
-      "description": "Explore a creator-content platform for planning and commissioning UGC and paid-social creative.",
-      "kind": "Creator-content platform",
-      "bestFor": [
-        "UGC production planning",
-        "Creator-content workflows",
-        "Researching creator brief requirements"
-      ],
-      "categories": [
-        "ugc"
       ],
       "tags": [],
       "reviewBeforeInstalling": false,
@@ -3011,49 +2973,6 @@
       "lastChecked": "2026-10-24"
     },
     {
-      "id": "mcp-for-blender",
-      "name": "MCP for Blender",
-      "url": "https://agentswipefile.com/resources/mcp-for-blender/",
-      "officialUrl": "https://github.com/ahujasid/mcp-for-blender",
-      "description": "A third-party Blender addon and MCP server that lets a coding agent create and edit a 3D scene. It is not a Blender Foundation product.",
-      "kind": "Blender MCP addon",
-      "bestFor": [
-        "Reviewing a Blender MCP before install",
-        "Separating the free addon from paid 3D generation",
-        "Checking which clients the README names"
-      ],
-      "categories": [
-        "design"
-      ],
-      "tags": [
-        "repos"
-      ],
-      "reviewBeforeInstalling": true,
-      "lastChecked": "2026-10-24"
-    },
-    {
-      "id": "img2threejs",
-      "name": "img2threejs",
-      "url": "https://agentswipefile.com/resources/img2threejs/",
-      "officialUrl": "https://github.com/img2threejs/img2threejs",
-      "description": "A skill that turns one reference image into procedural Three.js code, plus a public gallery of code-built model demos.",
-      "kind": "Image-to-Three.js skill",
-      "bestFor": [
-        "Reviewing an image-to-3D skill before install",
-        "Opening a code-built Three.js demo",
-        "Seeing which agent hosts the README names"
-      ],
-      "categories": [
-        "design"
-      ],
-      "tags": [
-        "repos",
-        "agent-skills"
-      ],
-      "reviewBeforeInstalling": true,
-      "lastChecked": "2026-10-24"
-    },
-    {
       "id": "video-shotcraft",
       "name": "video-shotcraft",
       "url": "https://agentswipefile.com/resources/video-shotcraft/",
@@ -3064,74 +2983,6 @@
         "Browsing product-video shot recipes",
         "Reviewing a Remotion skill before install",
         "Checking audio and Remotion license limits"
-      ],
-      "categories": [
-        "design"
-      ],
-      "tags": [
-        "video-motion",
-        "repos",
-        "agent-skills"
-      ],
-      "reviewBeforeInstalling": true,
-      "lastChecked": "2026-10-24"
-    },
-    {
-      "id": "hyperframes",
-      "name": "HyperFrames",
-      "url": "https://agentswipefile.com/resources/hyperframes/",
-      "officialUrl": "https://github.com/heygen-com/hyperframes",
-      "description": "An open-source framework that renders HTML, CSS, and seekable animation to MP4, with agent skills for that production loop.",
-      "kind": "HTML-to-video framework",
-      "bestFor": [
-        "Reading how an agent is told to make an HTML video",
-        "Comparing the authoring model with Remotion",
-        "Reviewing skills before install"
-      ],
-      "categories": [
-        "design"
-      ],
-      "tags": [
-        "video-motion",
-        "repos",
-        "agent-skills"
-      ],
-      "reviewBeforeInstalling": true,
-      "lastChecked": "2026-10-24"
-    },
-    {
-      "id": "penpot",
-      "name": "Penpot",
-      "url": "https://agentswipefile.com/resources/penpot/",
-      "officialUrl": "https://penpot.app/",
-      "description": "A design and prototype platform with native design tokens, self-hosting, and an official MCP server for the open file.",
-      "kind": "Open-source design platform",
-      "bestFor": [
-        "Reading a design file as tokens and code",
-        "Comparing Penpot cloud plans",
-        "Reviewing the MCP setup before connecting it"
-      ],
-      "categories": [
-        "design"
-      ],
-      "tags": [
-        "repos",
-        "design-systems"
-      ],
-      "reviewBeforeInstalling": true,
-      "lastChecked": "2026-10-24"
-    },
-    {
-      "id": "remotion",
-      "name": "Remotion",
-      "url": "https://agentswipefile.com/resources/remotion/",
-      "officialUrl": "https://www.remotion.dev/",
-      "description": "A React framework for making videos in code, with official agent skills. Individuals and organizations of up to three people can use the free license.",
-      "kind": "React video framework",
-      "bestFor": [
-        "Making a video in React",
-        "Installing the official Remotion skills after review",
-        "Checking whether a company license is required"
       ],
       "categories": [
         "design"
@@ -3162,28 +3013,6 @@
       "tags": [
         "video-motion",
         "prompts",
-        "repos",
-        "agent-skills"
-      ],
-      "reviewBeforeInstalling": true,
-      "lastChecked": "2026-10-24"
-    },
-    {
-      "id": "diagram-design",
-      "name": "Diagram Design",
-      "url": "https://agentswipefile.com/resources/diagram-design/",
-      "officialUrl": "https://diagramdesign.dev/",
-      "description": "An agent skill that writes one self-contained HTML and SVG diagram, with a public gallery of diagram types.",
-      "kind": "Diagram design skill",
-      "bestFor": [
-        "Reviewing a diagram skill before install",
-        "Seeing the published diagram types",
-        "Checking what the skill sends over the network"
-      ],
-      "categories": [
-        "design"
-      ],
-      "tags": [
         "repos",
         "agent-skills"
       ],

@@ -10,7 +10,7 @@ JOBS = [
     ('Brand and interface design', ['impeccable', 'taste-skill', 'ui-ux-pro-max']),
     ('Email', ['email-love']),
     ('Ads and short-form creative', ['before-click', 'gethookd', 'hookest']),
-    ('Product video', ['video-shotcraft', 'remotion', 'hyperframes']),
+    ('Product video', ['video-shotcraft']),
 ]
 # Linked beside the table. The catalog does not list a Claude client for either.
 MENTIONED = ['ui-skills', 'marketing-mcp']
@@ -85,13 +85,11 @@ def icon_table(B):
 
 def build(B):
     L = _lp()
-    for slug in ('impeccable', 'taste-skill', 'ui-ux-pro-max', 'curated', 'email-love', 'gethookd', 'hookest', 'video-shotcraft', 'remotion', 'hyperframes', 'anthropic-skills'):
+    for slug in ('impeccable', 'taste-skill', 'ui-ux-pro-max', 'curated', 'email-love', 'gethookd', 'hookest', 'video-shotcraft', 'anthropic-skills'):
         require_client(slug, 'Claude Code' if slug not in ('curated', 'email-love', 'gethookd', 'hookest') else 'Claude')
     folders = limitation('anthropic-skills', 'brand-guidelines')
     if 'brand-guidelines' not in folders or '19' not in folders:
         raise SystemExit('anthropic skill-folder fact moved')
-    remotion_mcp = L.E(limitation('remotion', 'deprecated'))
-    remotion_free = L.E(limitation('remotion', 'eligibility test'))
     filed = L.E(filed_under(B, 'marketing-skills'))
     intro = f'''<section class="compare-section"><h2>Grouped by marketing job</h2>
 <p>The order is a reading order for a DTC brand team. It is not a rank.</p>
@@ -119,8 +117,7 @@ def build(B):
 <p>Other ad libraries are on the <a href="/guides/ad-swipe-file/">ad swipe file</a> guide.</p></section>
 <section><h2>Product video</h2>
 <p>{{{{video-shotcraft.description}}}} It names {{{{video-shotcraft.clients}}}} and publishes an agent skill.</p>
-<p>{{{{remotion.description}}}} {remotion_free} {remotion_mcp} It names {{{{remotion.clients}}}}.</p>
-<p>{{{{hyperframes.description}}}} It names {{{{hyperframes.clients}}}} and publishes agent skills.</p></section>
+<p>The catalog lists that shot library. It does not list a tool whose job is to render a video.</p></section>
 <section><h2>Left off the table</h2>
 <p>{{{{ui-skills.description}}}} It publishes agent skills and an MCP.</p>
 <p>{{{{marketing-mcp.description}}}} It publishes an MCP for marketing guidance.</p>
@@ -134,7 +131,7 @@ def build(B):
         ('Does Anthropic publish a DTC marketing skill?', '{{anthropic-skills.link}} is the official examples repository, including brand-guidelines, frontend-design, and pdf among 19 skill folders. {{marketing-skills.description}}'),
         ('How do I add a marketing skill to Claude Code?', 'Read the skill folder and its license, then follow that repository\'s install notes. {{anthropic-skills.link}} names Claude Code and Claude. {{marketing-skills.link}} publishes the marketing instructions in a public GitHub repository.'),
         ('Which records cover landing pages, email, and ads?', '{{curated.description}} It names {{curated.clients}}. {{email-love.description}} It names {{email-love.clients}}. {{before-click.description}} {{gethookd.link}} and {{hookest.link}} publish an MCP for ad and hook research.'),
-        ('Which records document product-video skills?', '{{video-shotcraft.description}} It names {{video-shotcraft.clients}}. {{remotion.description}} It names {{remotion.clients}}. {{hyperframes.description}} It names {{hyperframes.clients}}.'),
+        ('Which records document product-video references?', '{{video-shotcraft.description}} It names {{video-shotcraft.clients}}. The catalog does not list a video renderer.'),
     ]
     faqs = [(question, L.fill(answer)) for question, answer in faqs]
     md_lines = ['## Quick picks', '']

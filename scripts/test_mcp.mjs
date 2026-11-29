@@ -29,10 +29,10 @@ assert.deepEqual(blank.results, []);
 const longQuery = searchResources(catalog, {query: 'x'.repeat(201)});
 assert.equal(longQuery.results.length, 0);
 
-const remotion = getResource(catalog, {id: 'remotion'});
-assert.equal(remotion.resource.reviewBeforeInstalling, true);
-assert.equal('warning' in remotion.resource, false);
-assert.equal(remotion.resource.url, 'https://agentswipefile.com/resources/remotion/');
+const shotcraft = getResource(catalog, {id: 'video-shotcraft'});
+assert.equal(shotcraft.resource.reviewBeforeInstalling, true);
+assert.equal('warning' in shotcraft.resource, false);
+assert.equal(shotcraft.resource.url, 'https://agentswipefile.com/resources/video-shotcraft/');
 
 const plain = getResource(catalog, {id: 'mobbin'});
 assert.equal(plain.resource.reviewBeforeInstalling, false);
@@ -93,17 +93,17 @@ async function callTool(name, args) {
   return payload;
 }
 
-const found = await callTool('search_resources', {query: 'Remotion', limit: 80});
-const remotionHit = found.results.find(record => record.id === 'remotion');
-assert.equal(remotionHit.reviewBeforeInstalling, true);
-assert.equal('warning' in remotionHit, false);
-assert.equal(remotionHit.url, 'https://agentswipefile.com/resources/remotion/');
+const found = await callTool('search_resources', {query: 'video-shotcraft', limit: 80});
+const shotcraftHit = found.results.find(record => record.id === 'video-shotcraft');
+assert.equal(shotcraftHit.reviewBeforeInstalling, true);
+assert.equal('warning' in shotcraftHit, false);
+assert.equal(shotcraftHit.url, 'https://agentswipefile.com/resources/video-shotcraft/');
 assert.equal(found.limit, 25);
 
-const hyperframes = await callTool('get_resource', {id: 'hyperframes'});
-assert.equal(hyperframes.resource.reviewBeforeInstalling, true);
-assert.equal('warning' in hyperframes.resource, false);
-assert.equal(hyperframes.resource.url, 'https://agentswipefile.com/resources/hyperframes/');
+const removedGenerator = await rpc('tools/call', {name: 'get_resource', arguments: {id: 'hyperframes'}});
+assert.equal(removedGenerator.isError, true);
+assert.match(JSON.parse(removedGenerator.content[0].text).error, /No resource/);
+assert.equal(found.results.some(record => record.id === 'remotion' || record.id === 'hyperframes'), false);
 assert.doesNotMatch(JSON.stringify(listed.tools), /review before installing/i);
 
 const missingResult = await rpc('tools/call', {name: 'get_resource', arguments: {id: 'missing-resource'}});

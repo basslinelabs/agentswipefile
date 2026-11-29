@@ -14,7 +14,7 @@ def load_catalog(path=None):
     if path:
         return json.loads(Path(path).read_text()),'local file'
     try:
-        request=urllib.request.Request(PRIMARY,headers={'User-Agent':'AgentSwipeFile-Skill/1.3'})
+        request=urllib.request.Request(PRIMARY,headers={'User-Agent':'AgentSwipeFile-Skill/2.0'})
         with urllib.request.urlopen(request,timeout=20) as response:
             catalog=json.loads(response.read(4_000_000))
         if not isinstance(catalog.get('resources'),list):
@@ -23,7 +23,7 @@ def load_catalog(path=None):
     except (urllib.error.URLError,ValueError,TimeoutError) as exc:
         raise RuntimeError('The public catalog is unavailable. Do not invent live resource facts.') from exc
 
-def shortlist(catalog,query='',asset=None,requires=None,platform=None,free=False,limit=3,subcategory=None,collection=None,section=None):
+def shortlist(catalog,query='',asset=None,requires=None,platform=None,free=False,limit=5,subcategory=None,collection=None,section=None):
     tokens=set(re.findall(r'[a-z0-9]+',query.lower()))-{'a','an','and','for','the','to','with','i','need'}
     results=[]
     for resource in catalog['resources']:
@@ -52,12 +52,12 @@ def main():
     parser.add_argument('--query',default='')
     parser.add_argument('--asset',choices=['ads','ugc','emails','sms','websites','apps','social','presentations','context','design'])
     parser.add_argument('--subcategory',choices=['design-context','agent-skills','prompts','video-motion','hooks','branding-type','sections-components','product-flows'],help='Optional topic within the primary asset categories; not a native integration requirement.')
-    parser.add_argument('--collection',choices=['landing-pages','website-sections','product-ui','design-systems','brand-identity','motion-interactions','design-context','agent-skills','prompts'])
+    parser.add_argument('--collection',choices=['landing-pages','website-sections','product-ui','design-systems','brand-identity','motion-interactions','design-context','agent-skills','repos','prompts'])
     parser.add_argument('--section',choices=['hero','navigation','pricing','testimonials','forms','cta','footer'],help='Require documented reference coverage of this section type, not the vendor own homepage.')
     parser.add_argument('--requires',choices=['mcp','api','figmaPlugin','browserExtension','markdown','skills'])
     parser.add_argument('--platform')
     parser.add_argument('--free',action='store_true',help='Require documented free access, which may be a limited preview. This does not establish free full-library or connector access.')
-    parser.add_argument('--limit',type=int,default=3)
+    parser.add_argument('--limit',type=int,default=5)
     parser.add_argument('--catalog-file')
     args=parser.parse_args()
     if not 1<=args.limit<=20:parser.error('--limit must be between 1 and 20')

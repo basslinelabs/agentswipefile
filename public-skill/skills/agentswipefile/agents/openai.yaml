@@ -4,6 +4,6 @@ interface:
   icon_large: "./assets/icon.svg"
   brand_color: "#2855F6"
   short_description: "Find creative references that fit your workflow"
-  default_prompt: "Use $agentswipefile to find the best reference libraries for my task, budget, and agent workflow."
+  default_prompt: "Use $agentswipefile to find reference libraries for my brand, channel, and budget."
 policy:
   allow_implicit_invocation: true
