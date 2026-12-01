@@ -217,6 +217,9 @@ def resource_badge_html(resource):
  return f'''<section class="badge-snippet detail-panel"><h2>Featured here? Add the badge.</h2><p>A static badge that links to this page. It does not mean the vendor endorses the directory.</p><a href="{E(SITE)}/resources/{E(resource["slug"])}/?utm_source=badge&amp;utm_medium=referral"><img src="/badges/featured.svg" width="248" height="28" alt="Featured on Agent Swipe File"></a><pre class="badge-markdown" id="badge-md-{E(resource["slug"])}">{E(markdown)}</pre><button class="button button-white" type="button" data-copy-target="badge-md-{E(resource["slug"])}" data-copy-kind="snippet">Copy Markdown</button></section>'''
 
 def agents_page_body():
+ # Directory credit for the read-only server. utm_source is required on every outbound link.
+ glama='https://glama.ai/mcp/connectors/com.agentswipefile/agent-swipe-file?utm_source=agentswipefile&utm_medium=referral&utm_campaign=mcp'
+ glama_badge='https://glama.ai/mcp/connectors/com.agentswipefile/agent-swipe-file/badges/score.svg'
  configs=[
   ('Claude Code','''{
   "mcpServers": {
@@ -258,6 +261,8 @@ def agents_page_body():
 <li><code>list_categories</code> — category and tag counts.</li>
 <li><code>list_recent</code> — newest catalog check dates, optional limit.</li>
 </ul>
+<p>Also listed on <a href="{E(glama)}">Glama</a>.</p>
+<p><a href="{E(glama)}"><img src="{E(glama_badge)}" width="110" height="20" alt="Agent Swipe File MCP connector on Glama"></a></p>
 <p>Every result includes the resource page URL on agentswipefile.com. The local static server does not run this function. After <code>npm run build</code>, run <code>node scripts/mcp-local.mjs</code> and POST to <code>http://127.0.0.1:4174/mcp</code>.</p></section>
 <section><h2>Client setup.</h2>{blocks}</section>
 <section><h2>What the server will not do.</h2><p>It cannot add or edit listings, install a vendor’s code, or fetch a live vendor page. Open the resource page before you act on a result.</p></section>'''
