@@ -1,0 +1,31 @@
+{
+  "runId": "2026-12-07-cinematic-ui",
+  "date": "2026-12-07",
+  "task": "Add one vetted resource, Cinematic UI, to the current catalog.",
+  "inputs": [
+    {
+      "name": "Cinematic UI",
+      "officialSite": "https://cinematicskill.com/",
+      "gallery": "https://cinematicskill.com/gallery/",
+      "repository": "https://github.com/akseolabs-seo/cinematic-ui",
+      "operator": "AK SEO Labs",
+      "operatorSite": "https://akseolabs.com/",
+      "placement": {
+        "categories": ["design", "context"],
+        "collections": ["repos", "agent-skills"]
+      }
+    }
+  ],
+  "hardRequirements": [
+    "Re-verify every fact from public pages and GitHub before writing",
+    "Merge only into the current data/resources.json",
+    "connectionTested stays false",
+    "Do not install or run the skill or its scripts",
+    "Do not render a review-before-installing tag",
+    "Real homepage screenshot and official favicon",
+    "Exactly three starter prompts",
+    "Open a pull request and do not merge"
+  ],
+  "actionScope": "Local catalog addition, checks, deploy preview. No production publish. No paid APIs.",
+  "paidBudget": null
+}

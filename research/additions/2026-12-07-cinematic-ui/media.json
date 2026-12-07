@@ -1,0 +1,29 @@
+{
+  "screenshot": {
+    "sourceUrl": "https://cinematicskill.com/",
+    "capturedAt": "2026-12-07",
+    "viewport": "1280x800",
+    "method": "headless Chrome",
+    "kind": "source-page preview",
+    "localPath": "static/images/cinematic-ui.webp",
+    "pngPath": "research/additions/2026-12-07-cinematic-ui/verification/cinematicskill-1280x800.png",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "sha256": "7dbeb6518652ed128a1632b1680d2d2fbc4ed356c3b069dc1f5869ee5cbb8bf6",
+    "note": "Second capture after webfonts loaded. The headline AI websites all look the same. is in the frame. Not an OG image."
+  },
+  "icon": {
+    "sourceUrl": "https://cinematicskill.com/favicon.svg",
+    "sourcePage": "https://cinematicskill.com/",
+    "checkedAt": "2026-12-07T17:45:35Z",
+    "localPath": "static/icons/cinematic-ui-3bf3be1fed.webp",
+    "dimensions": [
+      80,
+      80
+    ],
+    "sha256": "3bf3be1fed46a7de801a832f48b75785a792f876888e699a28a7bd6be172a78c",
+    "method": "Local raster of the saved SVG. No external references. Chrome headless, then WebP."
+  }
+}

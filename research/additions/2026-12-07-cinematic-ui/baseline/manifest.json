@@ -1,0 +1,36 @@
+[
+  {
+    "path": "data/resources.json",
+    "sha256": "89febf06b14b3fd011b97a6b16f47b5ac22366b38df1a24a18d54645526dd5fa",
+    "bytes": 948313
+  },
+  {
+    "path": "data/starter-prompts.json",
+    "sha256": "795428fbeb6217493b4da0b366f76aeaa303cc439285795901b5f3e78401b8e9",
+    "bytes": 596491
+  },
+  {
+    "path": "data/resource-icons.json",
+    "sha256": "5629e390a0ad0bcacd029f5edc0a5aa3742607dc2dee9d539b11b15353a55324",
+    "bytes": 38423
+  },
+  {
+    "path": "data/collection-review.json",
+    "sha256": "0ab245a92eb56398d79d2ea604d89309f1da06d28c84a272503f46c80016f704",
+    "bytes": 9981
+  },
+  {
+    "path": "data/publication.json",
+    "sha256": "e83d48c16bcec1dcb4ea635335d009e3325ac2bbd6d6d441e2c2f8b8c3018761",
+    "bytes": 1498
+  },
+  {
+    "resourceCount": 137,
+    "featured": [
+      "bassline",
+      "mobbin",
+      "refero"
+    ],
+    "slugCount": 137
+  }
+]

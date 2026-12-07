@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purser — Business account and spend cards for startups (fictional demo)</title>
+<meta name="description" content="Purser is a fictional business account with spend cards for startups: a card per person with its own limit, merchants and approvals, live payments, instant freeze. Demo only, not a real financial product.">
+<link rel="canonical" href="https://cinematicskill.com/demos/purser/">
+<meta property="og:title" content="Purser — Cards with rules (fictional demo)">
+<meta property="og:description" content="A card per person with its own limit and approvals. Fictional product, illustrative fees.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="theme-color" content="#e6e7e2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 20'%3E%3Crect width='32' height='20' rx='2.5' fill='%23161817'/%3E%3Crect x='29' width='3' height='20' rx='1' fill='%232BD27A'/%3E%3Crect x='4' y='6' width='6' height='5' rx='1' fill='%23bfc2bb'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Geist:wght@400;500;600&family=Share+Tech+Mono&display=swap">
+<link rel="stylesheet" href="assets/reel.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#cards">Skip to how cards work</a>
+
+<!-- Instruments -->
+<header class="chrome">
+  <a class="wordmark" href="#top" aria-label="Purser, back to top"><span class="wm-card" aria-hidden="true"></span>Purser</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#cards">How cards work</a><a href="#fees">Fees</a><a href="#safety">Safety</a><a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn-card btn-sm chrome-cta" href="#apply"><span class="chip" aria-hidden="true"></span>Open an account</a>
+</header>
+
+<div class="deck-counter" aria-hidden="true">
+  <div class="dc-edges"></div>
+  <div class="dc-top"><span class="dc-n emb">01/08</span><span class="dc-label emb">Cards with rules</span></div>
+</div>
+
+<div class="slip" aria-hidden="true">
+  <span class="slip-card"><span class="slip-edge"></span></span>
+  <span class="slip-text"><span class="slip-k">Your card</span><span class="slip-v emb"><span class="s-name">Maya Okafor</span> · <span class="s-limit">$2,000</span>/mo · <span class="s-status">Active</span></span></span>
+</div>
+
+<main>
+  <!-- 1 · ARRIVAL -->
+  <section id="top" class="arrival" data-scene="arrival" data-still="0.56">
+    <div class="frame">
+      <div class="room" aria-hidden="true">
+        <div class="ceiling"><div class="ceiling-grid"></div></div>
+        <div class="floor"><div class="floor-grid"></div></div>
+        <div class="haze"></div>
+      </div>
+
+      <div class="lead-wrap" aria-hidden="true">
+        <div class="lead-pose">
+          <div class="deck"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="card card-3d lead" data-holder>
+            <div class="face front">
+              <span class="c-brand">Purser</span><span class="c-type emb">Business</span>
+              <span class="c-chip"></span><span class="c-wave"></span>
+              <span class="c-num emb">4417 •••• •••• <span class="h-last4">2081</span></span>
+              <span class="c-name emb h-name">Maya Okafor</span><span class="c-role emb h-role">Design</span>
+              <span class="c-edge"></span><span class="c-sheen"></span>
+            </div>
+            <div class="face back"><span class="c-stripe"></span><span class="c-back-brand">Purser</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="kicker emb">Business account and spend cards for startups</p>
+        <h1><span class="line"><span>Cards with</span></span> <span class="line"><span>rules.</span></span></h1>
+        <p class="lede">Give everyone on your team a card with its own limit, merchants and approvals. Every payment shows up the moment it happens, any card can be frozen in a second, and the month closes without a receipt hunt.</p>
+        <div class="ctas">
+          <a class="btn-card" href="#apply"><span class="chip" aria-hidden="true"></span>Open an account</a>
+          <a class="btn-line" href="/cdn-cgi/l/email-protection#146775787167546461666771663a716c7579647871">Talk to sales</a>
+        </div>
+        <p class="trust">Free to open · No personal guarantee · About 10 minutes to apply</p>
+      </div>
+
+      <div class="stats">
+        <p class="stats-cap">An example Tuesday at a 14-person company</p>
+        <ul>
+          <li><span class="odo-stat">14 cards</span></li>
+          <li><span class="odo-stat">37 payments</span></li>
+          <li><span class="odo-stat">6 cities</span></li>
+          <li><span class="odo-stat">1 account</span></li>
+        </ul>
+      </div>
+      <div class="through" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- 2 · CONTROLS -->
+  <section id="cards" class="controls dark" data-scene="controls" data-flow>
+    <div class="frame">
+      <header class="sec-head">
+        <p class="label emb">How cards work</p>
+        <h2>Set the rules once. Then let people spend.</h2>
+      </header>
+      <div class="controls-grid">
+        <div class="card-col">
+          <div class="card-sticky">
+            <div class="card rule-card" id="ruleCard" data-holder>
+              <div class="face front">
+                <span class="c-brand">Purser</span><span class="c-type emb">Business</span>
+                <span class="c-chip"></span><span class="c-wave"></span>
+                <span class="c-status" id="cardStatus">ACTIVE</span>
+                <span class="c-num emb">4417 •••• •••• <span class="h-last4">2081</span></span>
+                <span class="c-name emb h-name">Maya Okafor</span><span class="c-role emb h-role">Design</span>
+                <span class="c-limit emb"><span class="h-limit">$2,000</span> / mo</span>
+                <span class="c-edge"></span><span class="c-frost"></span><span class="c-sheen"></span>
+              </div>
+            </div>
+            <p class="card-caption" aria-live="polite"><span class="h-name">Maya Okafor</span>'s card · <span class="h-limit">$2,000</span> a month · <span class="h-status">active</span></p>
+          </div>
+        </div>
+
+        <div class="steps">
+          <article class="step" id="step-who">
+            <p class="step-n emb">01 · Who</p>
+            <h3>Pick who it's for.</h3>
+            <p>Start from a role. Each one comes with merchant rules you can change later: design pays for software, sales for travel and client meals, operations for supplies and shipping.</p>
+            <div class="roles" role="group" aria-label="Who the card is for">
+              <button type="button" class="role" data-role="design" aria-pressed="true">Design</button>
+              <button type="button" class="role" data-role="sales" aria-pressed="false">Sales</button>
+              <button type="button" class="role" data-role="ops" aria-pressed="false">Operations</button>
+            </div>
+            <p class="pays">This card pays for <span class="slot" id="slot">SOFTWARE</span></p>
+            <ul class="merchants" id="merchants"><li>Design tools</li><li>Software subscriptions</li><li>Cloud hosting</li><li>Stock images</li></ul>
+          </article>
+
+          <article class="step" id="step-limit">
+            <p class="step-n emb">02 · How much</p>
+            <h3>Set the limit.</h3>
+            <p>Drag to set a monthly limit. Small payments go straight through. Raise the limit and the card starts asking: a manager approves anything over $500, and above $5,000 a founder also signs off on payments over $2,500.</p>
+            <div class="limit-read"><span class="odo-limit" id="limitOdo">$2,000</span><span class="per">a month</span></div>
+            <div class="range">
+              <label for="limit" class="range-label emb">Monthly limit</label>
+              <div class="range-track" aria-hidden="true"><span class="range-fill"></span><span class="range-thumb"><span></span></span>
+                <span class="tick" style="--at:.1"></span><span class="tick" style="--at:.5"></span></div>
+              <input type="range" id="limit" min="0" max="10000" step="100" value="2000" aria-valuetext="$2,000 a month">
+              <div class="range-scale" aria-hidden="true"><span>$0</span><span>$1,000</span><span>$5,000</span><span>$10,000</span></div>
+            </div>
+            <ol class="chain" id="chain">
+              <li data-n="1"><span class="dot"></span><span class="chain-k emb">Cardholder</span><span class="chain-v">Every payment goes straight through.</span></li>
+              <li data-n="2"><span class="dot"></span><span class="chain-k emb">Manager</span><span class="chain-v">Payments over $500 wait for a manager.</span></li>
+              <li data-n="3"><span class="dot"></span><span class="chain-k emb">Founder</span><span class="chain-v">Payments over $2,500 also need a founder.</span></li>
+            </ol>
+          </article>
+
+          <article class="step" id="step-freeze">
+            <p class="step-n emb">03 · Stop</p>
+            <h3>Freeze it in a second.</h3>
+            <p>Lost card, odd charge, someone leaving: press and hold to freeze. New payments are declined until you hold again. Nothing else on the account changes.</p>
+            <button type="button" class="hold" id="hold" aria-describedby="holdHint"><span class="hold-fill"></span><span class="hold-ring" aria-hidden="true"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" pathLength="1"/></svg></span><span class="hold-label">Hold to freeze</span></button>
+            <p class="hint" id="holdHint">Press and hold. On a keyboard, hold Space or Enter.</p>
+            <p class="sr" id="holdLive" aria-live="assertive"></p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · BOARD -->
+  <section id="payments" class="board light dealt" data-scene="board" data-flow>
+    <div class="frame">
+      <header class="sec-head split">
+        <div><p class="label emb">Every payment</p><h2>Seen as it happens.</h2></div>
+        <p class="sec-body">A payment lands here the moment the card is used: who, where, how much. The cardholder gets a text asking for the receipt. They reply with a photo, and Purser attaches it to the payment.</p>
+      </header>
+      <div class="flapboard">
+        <div class="fb-head" aria-hidden="true"><span>Cardholder</span><span>Merchant</span><span>Amount</span><span>Receipt</span></div>
+        <div class="fb-rows" id="fbRows" aria-hidden="true"></div>
+        <p class="sr">An example board of recent card payments, updating every few seconds.</p>
+        <div class="fb-foot"><button type="button" class="btn-mini" id="fbPause" aria-pressed="false">Pause board</button><span class="fb-live"><span class="live-dot"></span>Example data</span></div>
+      </div>
+      <div class="facts">
+        <p>Categories and receipts are filled in before you look.</p>
+        <p>Exports to your accounting software, or to a CSV.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · FEES -->
+  <section id="fees" class="fees paper dealt" data-scene="fees" data-flow>
+    <div class="frame">
+      <div class="fees-grid">
+        <div class="fees-intro">
+          <p class="label emb">Fees <span class="illus">Illustrative</span></p>
+          <h2>What it costs.</h2>
+          <p class="sec-body">No monthly fee and no minimum balance. This is every charge on the account.</p>
+          <div class="apply-slip paper-slip">
+            <a class="btn-card" href="#apply"><span class="chip" aria-hidden="true"></span>Open an account</a>
+            <p class="trust">Free to open · No personal guarantee</p>
+            <span class="slip-live" aria-hidden="true"></span>
+          </div>
+        </div>
+        <ul class="fee-list ledger">
+          <li tabindex="0"><span class="fee-k">Business account</span><span class="fee-v"><span class="fee-amt">$0</span> <span class="fee-unit">a month</span></span></li>
+          <li tabindex="0"><span class="fee-k">Physical and virtual cards</span><span class="fee-v"><span class="fee-amt">$0</span><span class="fee-unit">, up to 100 cards</span></span></li>
+          <li tabindex="0"><span class="fee-k">ACH transfers, in and out</span><span class="fee-v"><span class="fee-amt">$0</span></span></li>
+          <li tabindex="0"><span class="fee-k">Domestic wire, outgoing</span><span class="fee-v"><span class="fee-amt">$8</span> <span class="fee-unit">each</span></span></li>
+          <li tabindex="0"><span class="fee-k">International wire, outgoing</span><span class="fee-v"><span class="fee-amt">$20 + 0.5%</span> <span class="fee-unit">exchange</span></span></li>
+          <li tabindex="0"><span class="fee-k">Card payments in other currencies</span><span class="fee-v"><span class="fee-amt">1%</span></span></li>
+          <li tabindex="0"><span class="fee-k">Replacement card</span><span class="fee-v"><span class="fee-amt">First free</span><span class="fee-unit">, then $10</span></span></li>
+        </ul>
+      </div>
+      <p class="fee-note">Incoming wires, freezing cards, extra users and closing the account cost nothing.</p>
+    </div>
+  </section>
+
+  <!-- 5 · SAFETY -->
+  <section id="safety" class="safety dark dealt" data-scene="safety" data-flow>
+    <div class="frame">
+      <p class="label emb">Safety <span class="illus">Illustrative</span></p>
+      <p class="statement" id="statement">Purser is not a bank. Your money is held at a partner bank in your company's name, and we never lend it out.</p>
+      <ul class="safe-list">
+        <li><h3>Insured deposits</h3><p>Deposits are held at Ellery Bank, N.A. (fictional), Member FDIC, and insured up to $250,000 per depositor, per ownership category.</p></li>
+        <li><h3>A number per card</h3><p>Each card has its own number, so a leaked one stops at that card. Freeze it from your phone.</p></li>
+        <li><h3>Every change logged</h3><p>Two-step sign-in for everyone. Every limit change, freeze and login is recorded with who did it.</p></li>
+        <li><h3>Audited yearly</h3><p>An outside auditor reviews our controls every year (SOC 2 Type II, illustrative).</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6 · MONTH END -->
+  <section id="month" class="close light" data-scene="close" data-still="0.85">
+    <div class="frame">
+      <div class="close-copy">
+        <p class="label emb">Month end</p>
+        <h2>The month closes itself.</h2>
+        <p class="sec-body">By the last day, each payment already has its receipt, its category and its cardholder. Export it and you're done.</p>
+      </div>
+      <div class="table-top" aria-hidden="true" id="closeCards"></div>
+      <div class="close-total">
+        <span class="odo-total" id="totalOdo">$18,406.52</span>
+        <span class="total-cap">spent on 14 cards in October</span>
+        <span class="total-cap miss"><b>0</b> receipts missing</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · FAQ -->
+  <section id="faq" class="faq paper dealt" data-scene="faq" data-flow>
+    <div class="frame">
+      <h2>Questions founders ask</h2>
+      <div class="qa">
+        <details><summary>Who can apply?</summary><p>Companies registered in the US (LLC or C-corp) with a US address, and an owner who can verify their identity. You don't need to have raised money.</p></details>
+        <details><summary>How long does it take?</summary><p>The application takes about 10 minutes. Most companies get a decision within one business day, and virtual cards work as soon as the account opens.</p></details>
+        <details><summary>Is there a credit check or a personal guarantee?</summary><p>No. Purser cards spend money already in your account, so there's no personal credit check and no personal guarantee.</p></details>
+        <details><summary>Can I limit a card to certain merchants?</summary><p>Yes. Allow or block categories or single merchants on each card, and change them whenever you like.</p></details>
+        <details><summary>What happens to a frozen card?</summary><p>New payments are declined. Payments that already went through stay settled, and you can unfreeze it at any time.</p></details>
+        <details><summary>Can I close the account?</summary><p>Yes, from settings, at any time. There's no closing fee, and we send the remaining balance to the account you choose.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · DEAL -->
+  <section id="apply" class="deal dark" data-scene="deal" data-hold data-still="0.5">
+    <div class="frame">
+      <div class="hand" aria-hidden="true" id="hand"></div>
+      <div class="deal-copy">
+        <h2 class="deal-h"><span>Deal the</span> <span>team in.</span></h2>
+        <p class="deal-body">Open an account in about 10 minutes. When it's approved, hand out the first card.</p>
+        <div class="apply-slip">
+          <p class="first-card emb" aria-live="polite">First card: <span class="h-name">Maya Okafor</span> · <span class="h-role">Design</span> · <span class="h-limit">$2,000</span> a month</p>
+          <div class="ctas">
+            <a class="btn-card" href="#apply"><span class="chip" aria-hidden="true"></span>Open an account</a>
+            <a class="btn-line" href="/cdn-cgi/l/email-protection#bdcedcd1d8cefdcdc8cfced8cf93d8c5dcd0cdd1d8">Talk to sales</a>
+          </div>
+          <p class="trust">For 50 or more cards, or a move from another provider.</p>
+          <span class="slip-live" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="credits">
+  <p class="disclaimer">Purser is a fictional product made for a design demo. It is not a bank or a real financial product, and nothing on this page is an offer. Ellery Bank, N.A. is fictional. All rates, fees and regulatory wording are illustrative.</p>
+  <p class="fonts">Type: Bricolage Grotesque, Geist and Share Tech Mono, under the SIL Open Font License. © 2026 Purser (fictional).</p>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script type="module" src="assets/main.js"></script>
+</body>
+</html>
