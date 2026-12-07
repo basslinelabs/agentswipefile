@@ -2,7 +2,7 @@
 
 Run: `research/additions/2026-12-07-cinematic-ui`
 Date: 2026-12-07
-State: prepared locally and checked. Production was not changed. A Netlify deploy preview was not created: this environment has no Netlify CLI login or `NETLIFY_AUTH_TOKEN`.
+State: prepared locally and checked. Production was not changed. Netlify opened deploy preview 24 for the pull request.
 
 ## Outcome
 
@@ -35,6 +35,12 @@ Nothing was marked `needs_review`. Cursor and Gemini CLI are documented on the R
 `npm run build` and `npm run check` passed: 138 resources, starter prompts, site, schema, discovery, expansion, landing pages, growth, search, analytics, and MCP catalog checks.
 
 Local browser review of `/resources/cinematic-ui/` at 1280×900 and 390×844: headline, icon, screenshot, categories, collections, and three prompt cards render. Search for `Cinematic UI` returned that card only. No "Review before installing" text on the page. The internal flag remains true.
+
+## Preview
+
+Deploy preview: https://deploy-preview-24--agentswipefile.netlify.app/resources/cinematic-ui/
+
+Checked 2026-12-07. The page returned HTTP 200, the catalog count was 138, and the response header was `x-robots-tag: noindex`. The HTML canonical still points at https://agentswipefile.com/resources/cinematic-ui/. Featured order on the preview catalog was Mobbin, Bassline, Refero.
 
 ## Rollback
 
