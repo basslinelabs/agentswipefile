@@ -38,4 +38,24 @@ assert.equal(denied.events().length,before);
 assert.equal(denied.window['ga-disable-G-BB0R42K5CP'],true);
 const gpc=boot('granted',true);assert.equal(gpc.scripts.length,0);
 gpc.window.basslineAnalytics.showChoice();assert.equal(gpc.elements.get('analytics-choice').querySelector('[data-accept]').disabled,true);
+const granted=boot('granted');
+granted.window.basslineAnalytics.track('generate_lead',{form_id:'suggest-resource',referral_source:'linkedin',referral_detail:'private@example.com newsletter'});
+const lead=granted.events().find(x=>x[1]==='generate_lead')[2];
+assert.equal(lead.form_id,'suggest-resource');
+assert.equal(lead.referral_source,'linkedin');
+assert.equal(lead.referral_detail,undefined);
+assert.equal(lead.email,undefined);
+for (const unsafe of ['X / Twitter','private@example.com','A directory or awesome list','','other<script>']) {
+ granted.window.basslineAnalytics.track('generate_lead',{form_id:'suggest-resource',referral_source:unsafe});
+ const sent=granted.events().filter(x=>x[1]==='generate_lead').at(-1)[2];
+ assert.equal(sent.referral_source,undefined,unsafe);
+}
+const site=readFileSync(new URL('../assets/site.js',import.meta.url),'utf8');
+const blockStart=site.indexOf('const referralSources');
+const block=site.slice(blockStart,site.indexOf('};',blockStart)+2);
+const mapped=vm.runInNewContext(`${block}\nreferralSources;`);
+assert.deepEqual(Object.values(mapped),['x-twitter','linkedin','google-search','ai-assistant','directory','github','newsletter','friend','other']);
+assert.match(site,/new URLSearchParams\(new FormData\(form\)\)/);
+assert.match(site,/referral_source:referralSource/);
+assert.doesNotMatch(site,/referral-detail|referral_detail/);
 console.log('GA4 opt-in, opt-out, GPC, resource enrichment, event classification and query privacy passed.');
