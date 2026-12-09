@@ -85,9 +85,22 @@ class ExpansionTests(unittest.TestCase):
  def test_all_candidates_have_evidence_and_local_media(self):
   manifest=json.loads((ROOT/'research/catalog-expansion-43/manifest.json').read_text())
   prior,repos_batch,design_batch=3,15,9
-  inbound=['adspy','cinematic-ui']
+  inbound=['adspy','cinematic-ui','provenhits']
   self.assertEqual(len(manifest),43);self.assertEqual(len(RES),len(BASE)+43+prior+repos_batch+design_batch+len(inbound))
   self.assertEqual(BY['adspy']['url'],'https://www.adspy.sh')
+  self.assertEqual(BY['provenhits']['url'],'https://provenhits.com/')
+  self.assertEqual(BY['provenhits']['categories'],['ads'])
+  self.assertEqual(BY['provenhits']['subcategories'],['hooks'])
+  self.assertEqual(BY['provenhits']['collections'],[])
+  self.assertEqual(BY['provenhits']['workflow']['capabilities']['mcp']['status'],'not_established')
+  self.assertEqual(BY['provenhits']['workflow']['capabilities']['api']['status'],'not_established')
+  self.assertEqual(BY['provenhits']['workflow']['integrations'],[])
+  self.assertEqual(BY['provenhits']['workflow']['platforms'],[])
+  self.assertIs(BY['provenhits']['workflow']['pricing']['freeAccess'],True)
+  self.assertEqual(BY['provenhits']['workflow']['pricing']['plans'][1]['price'],'$39/month')
+  self.assertEqual(BY['provenhits']['workflow']['pricing']['plans'][2]['price'],'$390/year')
+  self.assertFalse(BY['provenhits'].get('reviewBeforeInstalling',False))
+  self.assertNotIn('Review before installing',BY['provenhits']['editorialNote'])
   self.assertNotEqual(BY['adspy']['url'],BY['minea']['url'])
   self.assertIn('minea.com',BY['minea']['url'])
   self.assertEqual(BY['adspy']['workflow']['capabilities']['mcp']['status'],'documented')

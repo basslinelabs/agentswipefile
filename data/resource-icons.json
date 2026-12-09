@@ -892,5 +892,15 @@
     "height": 80,
     "sha256": "3bf3be1fed46a7de801a832f48b75785a792f876888e699a28a7bd6be172a78c",
     "note": "Official favicon.svg from cinematicskill.com, rasterized locally to 80×80. The SVG has no external references."
+  },
+  "provenhits": {
+    "icon": "/icons/provenhits-1f57b1a565.webp",
+    "sourceUrl": "https://provenhits.com/apple-touch-icon.png",
+    "sourcePage": "https://provenhits.com/",
+    "checkedAt": "2026-11-19T17:33:49Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "1f57b1a5659d77e330b70d642d9b7d34e996a76eb1e05bde3f38b50f14725911",
+    "note": "Official 180x180 PNG apple-touch icon linked from the homepage, resized to 80x80. It is the orange rounded square with a white P shown in the header. The same mark is the 32x32 and 16x16 favicons."
   }
 }

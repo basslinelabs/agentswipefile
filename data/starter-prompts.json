@@ -3312,6 +3312,30 @@
           "bestFor": "A team lead setting up a repeating way to use Cinematic UI."
         }
       ]
+    },
+    "provenhits": {
+      "directAnswer": "The fastest way to use ProvenHits for your brand is to start with searching long-running ads in a niche, using only what this Ad library and AI ad generator listing documents.",
+      "intro": "How to use ProvenHits for your brand, with ProvenHits prompts for a niche search, an original ad, and a client tracking practice. The three prompts cover searching long-running ads in a niche, turning a hook and offer into your own ad, and tracking competitors across a client roster.",
+      "prompts": [
+        {
+          "title": "Search long-running ads in a niche",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply ProvenHits to searching long-running ads in a niche?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nProvenHits (https://provenhits.com/) is an ad library and AI ad generator for Facebook, Instagram, and Google. Use it for searching long-running ads in a niche, ranked by days running and creative versions, with filters for niche, city, format, angle, and offer. Public industry pages cover local services and Shopify niches and are updated daily. Listing: https://agentswipefile.com/resources/provenhits/.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. What should I open first for [brand], and which documented ProvenHits job does that use?",
+          "howToUse": "Paste this into a Claude Project with your brand notes, and expect a first pass on long-running ads in one niche.",
+          "bestFor": "Marketers choosing a first niche search in ProvenHits."
+        },
+        {
+          "title": "Turn a hook and offer into your ad",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply ProvenHits to turning a hook and offer into your own ad?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nProvenHits (https://provenhits.com/) breaks an ad into its hook, angle, offer, and landing page, then generates on-brand image ads, 15–30 second videos, and landing pages from your logo, colors, and offers. Use it for turning a hook and offer into your own ad. Listing: https://agentswipefile.com/resources/provenhits/.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Give me one workflow for [brand]: which public example to study, what to take from the hook and offer, and a first version of [deliverable] in my own words.",
+          "howToUse": "Paste this into a Claude Project with your brand notes, and expect one workflow from a hook and offer to your own ad.",
+          "bestFor": "A producer turning one hook and offer into an original ad."
+        },
+        {
+          "title": "Track competitors for a client roster",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply ProvenHits to tracking competitors across a client roster?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nProvenHits (https://provenhits.com/) tracks competitors in the ad library. The free plan tracks 3 advertisers and one client workspace. Pro tracks 25 advertisers and up to 3 clients. Agency tracks 200 advertisers with unlimited clients. Use it for tracking competitors across a client roster. Listing: https://agentswipefile.com/resources/provenhits/.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Propose a repeating practice: what to pull from ProvenHits each cycle for [brand], and what a person still checks before anything ships.",
+          "howToUse": "Paste this into a Claude Project with your brand notes, and expect a repeating competitor-tracking practice for the team.",
+          "bestFor": "A team lead tracking competitors across a client roster."
+        }
+      ]
     }
   }
 }

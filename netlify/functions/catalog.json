@@ -3,8 +3,8 @@
   "name": "Agent Swipe File",
   "url": "https://agentswipefile.com",
   "generatedFrom": "data/resources.json",
-  "updatedAt": "2026-12-07",
-  "resourceCount": 138,
+  "updatedAt": "2026-12-09",
+  "resourceCount": 139,
   "maxLimit": 25,
   "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
   "categories": [
@@ -12,7 +12,7 @@
       "id": "ads",
       "label": "Ads",
       "url": "https://agentswipefile.com/libraries/ads/",
-      "count": 26
+      "count": 27
     },
     {
       "id": "ugc",
@@ -114,7 +114,7 @@
       "kinds": [
         "subcategory"
       ],
-      "count": 11
+      "count": 12
     },
     {
       "id": "branding-type",
@@ -3235,6 +3235,27 @@
       ],
       "reviewBeforeInstalling": true,
       "lastChecked": "2026-12-07"
+    },
+    {
+      "id": "provenhits",
+      "name": "ProvenHits",
+      "url": "https://agentswipefile.com/resources/provenhits/",
+      "officialUrl": "https://provenhits.com/",
+      "description": "Rank Facebook, Instagram, and Google ads by days running and creative versions, then generate on-brand image ads, 15–30 second videos, and landing pages.",
+      "kind": "Ad library and AI ad generator",
+      "bestFor": [
+        "Searching long-running ads in a niche",
+        "Turning a hook and offer into your own ad",
+        "Tracking competitors across a client roster"
+      ],
+      "categories": [
+        "ads"
+      ],
+      "tags": [
+        "hooks"
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-11-19"
     }
   ]
 }

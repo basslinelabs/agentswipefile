@@ -20674,5 +20674,255 @@
       "agent-skills"
     ],
     "sectionTypes": []
+  },
+  {
+    "slug": "provenhits",
+    "name": "ProvenHits",
+    "url": "https://provenhits.com/",
+    "outboundUrl": "https://provenhits.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=provenhits",
+    "description": "Rank Facebook, Instagram, and Google ads by days running and creative versions, then generate on-brand image ads, 15–30 second videos, and landing pages.",
+    "categories": [
+      "ads"
+    ],
+    "kind": "Ad library and AI ad generator",
+    "bestFor": [
+      "Searching long-running ads in a niche",
+      "Turning a hook and offer into your own ad",
+      "Tracking competitors across a client roster"
+    ],
+    "editorialNote": "Start with a niche or a city and filter by format, angle, and offer. Read the hook, angle, offer, and landing page, then rebuild the angle with your own logo, colors, and offer. Public industry pages cover local services and Shopify niches and are updated daily. The free plan includes the ad library. Generation spends credits.",
+    "pricing": "Free + from $39/month",
+    "access": [
+      {
+        "label": "Browser",
+        "url": "https://provenhits.com/",
+        "status": "Public page reviewed"
+      }
+    ],
+    "agentPrompt": "I am making [asset and goal] for [brand, audience, and product]. Use ProvenHits (https://provenhits.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=provenhits) as a reference source, within the access available to me. Focus on searching long-running ads in a niche and turning a hook, angle, and offer into an original image ad, 15–30 second video, or landing page. The library covers Facebook, Instagram, and Google ads and ranks them by days running and version count. Public industry pages and the free tools are open in the browser. The full library opens a sign-in page. Generation uses credits: 2 for an image ad, 3 for a landing page, and 6 for a video. Find three relevant references and return their original source URLs. For each, explain the opening, structure, offer, and landing page. Say why it fits our task and identify anything you could not access. Then propose three original directions grounded in our brand voice and actual product facts. Use references to understand patterns; do not copy another brand's wording, claims, identity, or footage.",
+    "checkedAt": "2026-11-19",
+    "sourceStatus": "Public pages reviewed",
+    "sourceTitle": "ProvenHits: Ad Library & AI Facebook Ad Generator",
+    "image": "/images/provenhits.webp",
+    "icon": "/icons/provenhits-1f57b1a565.webp",
+    "featured": false,
+    "discoveryUrl": "",
+    "reviewBeforeInstalling": false,
+    "workflow": {
+      "primaryJob": "Research competitors and creative patterns",
+      "included": "Rank Facebook, Instagram, and Google ads by days running and creative versions, then generate on-brand image ads, 15–30 second videos, and landing pages.",
+      "capabilities": {
+        "mcp": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-11-19"
+        },
+        "api": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-11-19"
+        },
+        "figmaPlugin": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-11-19"
+        },
+        "browserExtension": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-11-19"
+        },
+        "markdown": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-11-19"
+        },
+        "skills": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-11-19"
+        }
+      },
+      "integrations": [],
+      "platforms": [],
+      "pricing": {
+        "accessLabel": "Free + from $39/month",
+        "summary": "Free includes the ad library, 20 one-time credits, one client workspace, and tracking for 3 advertisers. Pro is $39 a month or $390 a year, with 200 credits a month, up to 3 clients, and 25 tracked advertisers. Agency is $149 a month or $1,490 a year, with 800 credits a month, unlimited clients, and 200 tracked advertisers. Credit packs are $10 for 100, $40 for 500, and $100 for 1,500, and those pack credits do not expire. Prices are in US dollars. Browsing, competitor tracking, and free reports do not use credits.",
+        "freeAccess": true,
+        "paidPlansAvailable": true,
+        "model": "freemium",
+        "display": {
+          "headline": "Free + from $39/month",
+          "detail": "Pro is $39/month or $390/year. Agency is $149/month or $1,490/year."
+        },
+        "sourceUrl": "https://provenhits.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=provenhits",
+        "checkedAt": "2026-11-19",
+        "status": "documented",
+        "scope": "resource",
+        "unknowns": [
+          "Taxes and regional checkout differences",
+          "Whether a free account or unused one-time credits expire",
+          "A 3-credit video hook variant is in the public site script and is not listed on the pricing page"
+        ],
+        "plans": [
+          {
+            "name": "Free",
+            "price": "Free",
+            "billing": "Free plan. The 20 credits are one-time, not a monthly refill.",
+            "included": [
+              "Full ad-intelligence library",
+              "20 credits to start",
+              "1 client workspace",
+              "Track up to 3 advertisers",
+              "AI image ads, videos, and landing pages",
+              "No card required to start"
+            ],
+            "limits": "Monthly credit refills and multiple clients are on paid plans. An image ad is 2 credits, a landing page is 3, and a video is 6.",
+            "planType": "free",
+            "billingCycle": "free",
+            "sourceUrl": "https://provenhits.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=provenhits",
+            "checkedAt": "2026-11-19",
+            "status": "documented"
+          },
+          {
+            "name": "Pro",
+            "price": "$39/month",
+            "billing": "Monthly, in US dollars.",
+            "included": [
+              "200 credits every month",
+              "Full ad-intelligence library",
+              "Up to 3 clients",
+              "Track up to 25 advertisers",
+              "AI image ads, videos, and landing pages",
+              "Failed generations are refunded automatically"
+            ],
+            "limits": "Unlimited clients are on Agency.",
+            "planType": "paid",
+            "billingCycle": "monthly",
+            "sourceUrl": "https://provenhits.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=provenhits",
+            "checkedAt": "2026-11-19",
+            "status": "documented"
+          },
+          {
+            "name": "Pro yearly",
+            "price": "$390/year",
+            "billing": "Yearly, in US dollars. The annual total is $390.",
+            "included": [
+              "200 credits every month",
+              "Full ad-intelligence library",
+              "Up to 3 clients",
+              "Track up to 25 advertisers",
+              "AI image ads, videos, and landing pages"
+            ],
+            "limits": "Same Pro entitlements, billed once a year.",
+            "planType": "paid",
+            "billingCycle": "yearly",
+            "sourceUrl": "https://provenhits.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=provenhits",
+            "checkedAt": "2026-11-19",
+            "status": "documented"
+          },
+          {
+            "name": "Agency",
+            "price": "$149/month",
+            "billing": "Monthly, in US dollars.",
+            "included": [
+              "800 credits every month",
+              "Everything in Pro",
+              "Unlimited clients",
+              "Track up to 200 advertisers",
+              "Competitor reports for client pitches"
+            ],
+            "limits": "Generation still spends credits at 2, 3, and 6.",
+            "planType": "paid",
+            "billingCycle": "monthly",
+            "sourceUrl": "https://provenhits.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=provenhits",
+            "checkedAt": "2026-11-19",
+            "status": "documented"
+          },
+          {
+            "name": "Agency yearly",
+            "price": "$1,490/year",
+            "billing": "Yearly, in US dollars. The annual total is $1,490.",
+            "included": [
+              "800 credits every month",
+              "Everything in Pro",
+              "Unlimited clients",
+              "Track up to 200 advertisers",
+              "Competitor reports for client pitches"
+            ],
+            "limits": "Same Agency entitlements, billed once a year.",
+            "planType": "paid",
+            "billingCycle": "yearly",
+            "sourceUrl": "https://provenhits.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=provenhits",
+            "checkedAt": "2026-11-19",
+            "status": "documented"
+          },
+          {
+            "name": "100 credits",
+            "price": "$10",
+            "billing": "One-time, in US dollars. These credits do not expire.",
+            "included": [
+              "100 credits"
+            ],
+            "limits": "A top-up for any plan. Buying a pack requires sign-in.",
+            "planType": "paid",
+            "billingCycle": "one-time",
+            "sourceUrl": "https://provenhits.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=provenhits",
+            "checkedAt": "2026-11-19",
+            "status": "documented"
+          },
+          {
+            "name": "500 credits",
+            "price": "$40",
+            "billing": "One-time, in US dollars. These credits do not expire.",
+            "included": [
+              "500 credits"
+            ],
+            "limits": "A top-up for any plan. Buying a pack requires sign-in.",
+            "planType": "paid",
+            "billingCycle": "one-time",
+            "sourceUrl": "https://provenhits.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=provenhits",
+            "checkedAt": "2026-11-19",
+            "status": "documented"
+          },
+          {
+            "name": "1500 credits",
+            "price": "$100",
+            "billing": "One-time, in US dollars. These credits do not expire.",
+            "included": [
+              "1500 credits"
+            ],
+            "limits": "A top-up for any plan. Buying a pack requires sign-in.",
+            "planType": "paid",
+            "billingCycle": "one-time",
+            "sourceUrl": "https://provenhits.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=provenhits",
+            "checkedAt": "2026-11-19",
+            "status": "documented"
+          }
+        ]
+      },
+      "limitations": [
+        "The library at /library opens a sign-in page. Industry example pages and the free tools do not.",
+        "Image ads cost 2 credits, landing pages cost 3, and 15–30 second videos cost 6.",
+        "The free Google ads lookup covers text and image ads. YouTube video is not included there.",
+        "Ads are ranked by days running and version count. That ranking is not a performance report."
+      ],
+      "reviewedAt": "2026-11-19",
+      "screenshot": {
+        "url": "/images/provenhits.webp",
+        "kind": "source-page preview",
+        "checkedAt": "2026-11-19",
+        "thumbnail": "/images/thumbs/provenhits.webp",
+        "sourceUrl": "https://provenhits.com/",
+        "capturedAt": "2026-11-19",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
+      }
+    },
+    "subcategories": [
+      "hooks"
+    ],
+    "collections": [],
+    "sectionTypes": []
   }
 ]
