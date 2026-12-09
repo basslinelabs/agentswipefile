@@ -29,7 +29,7 @@ Agent Swipe File is the public name. The user asked for premium, clean, organize
 ## Product Principles
 - Offer nine source-reviewed collections alongside the ten asset types. Multiple collection placements are allowed when supported by the source.
 - Search tasks, names, domains and documented integrations locally; show section facets only when they narrow at least three supported resources.
-- Measure resource previews, guide views, saves, vendor visits and agent actions only with analytics consent. Never send search text, contact details, or free-text form fields. A listing request may send the selected referral category from a fixed list.
+- Measure resource previews, guide views, saves, vendor visits and agent actions only with analytics consent. Never send search text, contact details, or free-text form fields. The optional how-you-heard answer on a listing request stays with the form submission and is not sent to analytics.
 - Begin with the creative task and asset type.
 - Make resource fit and access requirements easy to compare.
 - Keep human and agent information consistent and source linked.

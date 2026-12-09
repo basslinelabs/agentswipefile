@@ -60,33 +60,23 @@ for page in pages:
         check(bool(form.select_one('input[name="contact-consent"][required]')),'form missing consent')
         names=[node.get('name') for node in form.find_all(['input','select','textarea'])]
         if form.get('name')=='suggest-resource':
-            source=form.select_one('select[name="referral-source"]')
-            detail=form.select_one('input[name="referral-detail"]')
-            check(source is not None and detail is not None and 'name' in names,'listing form missing referral fields')
-            if source is not None and detail is not None and 'name' in names:
-                check(not source.has_attr('required') and not detail.has_attr('required'),'referral fields must stay optional')
-                check(detail.get('type','text')!='hidden','referral detail must stay visible')
-                options=[(o.get('value'),o.get_text(strip=True)) for o in source.select('option')]
-                check(options==[
-                    ('','Select one'),
-                    ('X / Twitter','X / Twitter'),
-                    ('LinkedIn','LinkedIn'),
-                    ('Google search','Google search'),
-                    ('AI assistant (ChatGPT, Claude, Perplexity, etc.)','AI assistant (ChatGPT, Claude, Perplexity, etc.)'),
-                    ('A directory or awesome list','A directory or awesome list'),
-                    ('GitHub','GitHub'),
-                    ('Newsletter','Newsletter'),
-                    ('Friend or colleague','Friend or colleague'),
-                    ('Other','Other'),
-                ],'referral source options changed')
+            sources=form.select('[name="referral-source"]')
+            source=sources[0] if len(sources)==1 else None
+            check(len(sources)==1 and source is not None and source.name=='input','listing form must have exactly one referral-source input')
+            check('referral-detail' not in names and form.select_one('select[name="referral-source"]') is None,'listing form must not include a referral select or detail field')
+            if source is not None and source.name=='input' and 'name' in names:
+                check(not source.has_attr('required'),'referral source must stay optional')
+                check(source.get('type')=='text','referral source must be a visible text input')
+                check(source.get('maxlength')=='200','referral source maxlength')
+                check(source.get('placeholder')=='e.g. a post on X, a friend, Google','referral source placeholder')
                 name_at=names.index('name')
-                check(names.index('referral-source')<name_at and names.index('referral-detail')<name_at,'referral fields must sit before name and email')
-                check(names.index('referral-source')<names.index('referral-detail'),'referral detail must follow the source select')
+                check(names.index('referral-source')<name_at and names.index('referral-source')<names.index('email'),'referral source must sit before name and email')
                 source_label=source.find_parent('label')
-                detail_label=detail.find_parent('label')
-                check(bool(source_label) and source_label.get_text(' ',strip=True).startswith('How did you hear about us?'),'referral source label')
-                check(bool(detail_label) and 'Where exactly? (optional)' in detail_label.get_text(' ',strip=True),'referral detail label')
-                check(source.find_parent(class_='honeypot') is None and detail.find_parent(class_='honeypot') is None,'referral fields must not be honeypot fields')
+                label_text=source_label.get_text(' ',strip=True) if source_label else ''
+                check(label_text.startswith('How did you hear about us?'),'referral source label')
+                check('Where exactly?' not in label_text,'referral source is the only referral question')
+                check(source.find_parent(class_='honeypot') is None,'referral source must not be a honeypot field')
+                check(form.get('data-netlify')=='true' and form.get('method','').upper()=='POST','listing form must stay detectable by Netlify')
                 check(form.get('netlify-honeypot')=='website-company' and form.select_one('input[name="website-company"]') is not None,'listing form honeypot changed')
                 check(source.get('aria-describedby')=='referral-source-help','referral source missing optional description')
         else:

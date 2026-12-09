@@ -266,17 +266,6 @@
   const resourceParam = params.get('resource');
   const resourceField = document.querySelector('#resource-url');
   if (resourceParam && resourceField && /^[a-z0-9-]+$/.test(resourceParam)) resourceField.value = `${location.origin}/resources/${resourceParam}/`;
-  const referralSources = {
-    'X / Twitter':'x-twitter',
-    'LinkedIn':'linkedin',
-    'Google search':'google-search',
-    'AI assistant (ChatGPT, Claude, Perplexity, etc.)':'ai-assistant',
-    'A directory or awesome list':'directory',
-    'GitHub':'github',
-    'Newsletter':'newsletter',
-    'Friend or colleague':'friend',
-    'Other':'other'
-  };
   document.querySelectorAll('form[data-contact-form]').forEach(form => form.addEventListener('submit', async event => {
     event.preventDefault();
     if (!form.reportValidity()) return;
@@ -288,8 +277,7 @@
       const payload = new URLSearchParams(new FormData(form));
       const result = await fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:payload.toString()});
       if (!result.ok) throw new Error('Submission failed');
-      const referralSource = referralSources[form.querySelector('[name="referral-source"]')?.value];
-      track('generate_lead',{form_id:form.getAttribute('name') || 'directory_contact',...(referralSource?{referral_source:referralSource}:{})});
+      track('generate_lead',{form_id:form.getAttribute('name') || 'directory_contact'});
       location.assign(form.getAttribute('action') || '/thanks/');
     } catch { track('form_error',{form_id:form.getAttribute('name') || 'directory_contact',error_type:'submission_failed'}); status.textContent = 'Your request could not be sent. Please try again in a moment.'; button.disabled = false; }
   }));
