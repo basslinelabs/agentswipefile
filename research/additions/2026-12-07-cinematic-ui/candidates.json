@@ -1,0 +1,38 @@
+{
+  "runId": "2026-12-07-cinematic-ui",
+  "candidates": [
+    {
+      "slug": "cinematic-ui",
+      "name": "Cinematic UI",
+      "canonicalUrl": "https://cinematicskill.com/",
+      "repository": "https://github.com/akseolabs-seo/cinematic-ui",
+      "duplicateOf": null,
+      "outcome": "added",
+      "reason": "Public MIT agent skill with a documented install path, a six-demo English gallery, and a distinct film-direction method next to Impeccable, Taste Skill, and UI UX Pro Max.",
+      "gates": {
+        "inScope": "pass",
+        "identity": "pass",
+        "duplicate": "pass",
+        "minimumEvidence": "pass",
+        "hardRequirements": "pass",
+        "honestAccessAndMedia": "pass"
+      },
+      "scores": {
+        "taskFit": 3,
+        "contentDepth": 2,
+        "retrieval": 2,
+        "agentUsefulness": 3,
+        "distinctContribution": 3
+      },
+      "scoreNotes": "Sampled three of six English live demos plus the Lockwork treatment, both galleries, the docs, the FAQ, SKILL.md, and the README. Not a line-by-line audit of every reference file. The FAQ itself separates this skill from frontend-design, Impeccable, and Taste Skill.",
+      "nearestExisting": ["impeccable", "taste-skill", "ui-ux-pro-max"],
+      "unknowns": [
+        "MCP, API, Figma plugin, and browser extension",
+        "Client subscriptions for Claude Code, Codex, Cursor, and Gemini CLI",
+        "Price of an optional Runware key",
+        "Whether a paid hosted plan exists outside the reviewed pages",
+        "Whether Cinematic Cut and Cinematic PPT are published anywhere else"
+      ]
+    }
+  ]
+}

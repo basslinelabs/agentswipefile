@@ -882,5 +882,15 @@
     "height": 80,
     "sha256": "ac4632cd2725ba4a14f7c40da48b08f70009cef445dc32885883d76ef09dfc9e",
     "note": "Official 192x192 PNG favicon from the homepage icon link, resized to 80x80. The SVG at /icon.svg is the same planet mark."
+  },
+  "cinematic-ui": {
+    "icon": "/icons/cinematic-ui-3bf3be1fed.webp",
+    "sourceUrl": "https://cinematicskill.com/favicon.svg",
+    "sourcePage": "https://cinematicskill.com/",
+    "checkedAt": "2026-12-07T17:45:35Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "3bf3be1fed46a7de801a832f48b75785a792f876888e699a28a7bd6be172a78c",
+    "note": "Official favicon.svg from cinematicskill.com, rasterized locally to 80×80. The SVG has no external references."
   }
 }

@@ -85,7 +85,7 @@ class ExpansionTests(unittest.TestCase):
  def test_all_candidates_have_evidence_and_local_media(self):
   manifest=json.loads((ROOT/'research/catalog-expansion-43/manifest.json').read_text())
   prior,repos_batch,design_batch=3,15,9
-  inbound=['adspy']
+  inbound=['adspy','cinematic-ui']
   self.assertEqual(len(manifest),43);self.assertEqual(len(RES),len(BASE)+43+prior+repos_batch+design_batch+len(inbound))
   self.assertEqual(BY['adspy']['url'],'https://www.adspy.sh')
   self.assertNotEqual(BY['adspy']['url'],BY['minea']['url'])
@@ -95,6 +95,12 @@ class ExpansionTests(unittest.TestCase):
   self.assertEqual([p['platform'] for p in BY['adspy']['workflow']['platforms']],['Claude','Claude Code','Codex'])
   self.assertNotIn('Review before installing',BY['adspy']['editorialNote'])
   self.assertFalse(BY['adspy'].get('reviewBeforeInstalling',False))
+  self.assertEqual(BY['cinematic-ui']['url'],'https://cinematicskill.com/')
+  self.assertEqual(BY['cinematic-ui']['collections'],['repos','agent-skills'])
+  self.assertEqual(BY['cinematic-ui']['categories'],['design','context'])
+  self.assertIs(BY['cinematic-ui']['workflow']['integrations'][0]['connectionTested'],False)
+  self.assertNotIn('Review before installing',BY['cinematic-ui']['editorialNote'])
+  self.assertTrue(BY['cinematic-ui']['reviewBeforeInstalling'])
   for e in manifest:
    r=BY[e['slug']]
    self.assertEqual(e['home']['status'],200)

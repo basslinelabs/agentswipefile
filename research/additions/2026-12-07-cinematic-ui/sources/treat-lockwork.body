@@ -1,0 +1,532 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lockwork: AI Ops Agent Site Directed After The Andromeda Strain | Cinematic UI</title><meta name="description" content="A landing page for a fictional AI operations agent, built by an agent with Cinematic UI and directed after Robert Wise’s The Andromeda Strain (1971): a lab-white monitor wall that shows the work step by step and stops at the one irreversible key."><link rel="canonical" href="https://cinematicskill.com/gallery/lockwork/"><link rel="alternate" hreflang="en" href="https://cinematicskill.com/gallery/lockwork/"><link rel="alternate" hreflang="zh-Hant-TW" href="https://cinematicskill.com/zh-tw/gallery/lockwork/"><link rel="alternate" hreflang="x-default" href="https://cinematicskill.com/gallery/lockwork/"><meta property="og:type" content="website"><meta property="og:title" content="Lockwork: AI Ops Agent Site Directed After The Andromeda Strain | Cinematic UI"><meta property="og:description" content="A landing page for a fictional AI operations agent, built by an agent with Cinematic UI and directed after Robert Wise’s The Andromeda Strain (1971): a lab-white monitor wall that shows the work step by step and stops at the one irreversible key."><meta property="og:url" content="https://cinematicskill.com/gallery/lockwork/"><meta property="og:image" content="https://cinematicskill.com/media/demos/lockwork-1.jpg"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="Cinematic UI"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#e8dfcc"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Cinematic UI blog" href="/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&amp;family=Martian+Mono:wght@400;500;700&amp;family=Reenie+Beanie&amp;display=swap"><script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Lockwork","description":"A landing page for a fictional AI operations agent, built by an agent with Cinematic UI and directed after Robert Wise’s The Andromeda Strain (1971): a lab-white monitor wall that shows the work step by step and stops at the one irreversible key.","image":"https://cinematicskill.com/media/demos/lockwork-1.jpg","url":"https://cinematicskill.com/demos/lockwork/","creator":{"@type":"SoftwareApplication","name":"Cinematic UI 2.0"},"inLanguage":"en"}</script><link rel="stylesheet" href="/_astro/Base.HjTni4fs.css"><style>.prod-head[data-astro-cid-7zv5ofeb] .label[data-astro-cid-7zv5ofeb] a[data-astro-cid-7zv5ofeb]{color:inherit}.logline[data-astro-cid-7zv5ofeb]{color:var(--fg)!important;max-width:34em!important;font-size:clamp(19px,1.8vw,24px)!important}.actions[data-astro-cid-7zv5ofeb]{flex-wrap:wrap;gap:12px;display:flex}.hero-still[data-astro-cid-7zv5ofeb]{max-width:1480px;padding:0 var(--gutter);margin:0 auto}.hero-still[data-astro-cid-7zv5ofeb] img[data-astro-cid-7zv5ofeb]{width:100%;box-shadow:0 40px 80px -50px #1b1d24cc}.meta[data-astro-cid-7zv5ofeb]{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px 32px;margin:0 0 48px;display:grid}.meta[data-astro-cid-7zv5ofeb] dt[data-astro-cid-7zv5ofeb]{margin-bottom:6px}.meta[data-astro-cid-7zv5ofeb] dd[data-astro-cid-7zv5ofeb]{margin:0;font-size:16px;line-height:1.5}.swatches[data-astro-cid-7zv5ofeb]{flex-wrap:wrap;align-items:center;gap:8px;display:flex}.swatches[data-astro-cid-7zv5ofeb] i[data-astro-cid-7zv5ofeb]{border:1px solid var(--rule-strong);width:26px;height:26px}.swatches[data-astro-cid-7zv5ofeb] code[data-astro-cid-7zv5ofeb]{font:400 12px var(--f-mono)}.strip[data-astro-cid-7zv5ofeb]{grid-template-columns:1fr 1fr;gap:16px;margin-bottom:64px;display:grid}.screening[data-astro-cid-7zv5ofeb] h2[data-astro-cid-7zv5ofeb],.treatment[data-astro-cid-7zv5ofeb] h2[data-astro-cid-7zv5ofeb]{letter-spacing:-.03em;margin-bottom:8px;font-size:clamp(28px,3vw,40px);font-weight:800}.screen-wrap[data-astro-cid-7zv5ofeb]{background:var(--ink);margin-top:18px;padding:10px}.screen-wrap[data-astro-cid-7zv5ofeb] iframe[data-astro-cid-7zv5ofeb]{background:#fff;border:0;width:100%;height:min(78vh,760px);display:block}.treatment[data-astro-cid-7zv5ofeb]{margin-top:72px}.treatment[data-astro-cid-7zv5ofeb] summary[data-astro-cid-7zv5ofeb]{cursor:pointer;font:700 15px var(--f-text);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-top:16px;padding:14px 0}.treatment[data-astro-cid-7zv5ofeb] .prose[data-astro-cid-7zv5ofeb]{max-width:78ch;margin-top:24px;font-size:15.5px}.pager[data-astro-cid-7zv5ofeb]{grid-template-columns:1fr 1fr;gap:16px;margin-top:72px;display:grid}.pager[data-astro-cid-7zv5ofeb] a[data-astro-cid-7zv5ofeb]{border:1.5px solid var(--rule-strong);font:700 20px/1.2 var(--f-display);gap:6px;padding:20px;text-decoration:none;display:grid}.pager[data-astro-cid-7zv5ofeb] a[data-astro-cid-7zv5ofeb]:last-child{text-align:right}@media (width<=760px){.strip[data-astro-cid-7zv5ofeb],.pager[data-astro-cid-7zv5ofeb]{grid-template-columns:1fr}.screen-wrap[data-astro-cid-7zv5ofeb] iframe[data-astro-cid-7zv5ofeb]{height:70vh}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><div class="band" aria-hidden="true"><svg viewBox="0 0 28 360" preserveAspectRatio="none"><defs><clipPath id="band-lit"><rect id="band-lit-rect" x="0" y="0" width="28" height="0"></rect></clipPath></defs><path class="wave" d="M11.88 0.3h4.24v1.2h-4.24zM9.53 2.3h8.94v1.2h-8.94zM10.32 4.3h7.35v1.2h-7.35zM10.03 6.3h7.93v1.2h-7.93zM7.97 8.3h12.05v1.2h-12.05zM8.06 10.3h11.88v1.2h-11.88zM8.33 12.3h11.35v1.2h-11.35zM6.31 14.3h15.39v1.2h-15.39zM5.88 16.3h16.23v1.2h-16.23zM6.45 18.3h15.09v1.2h-15.09zM5.60 20.3h16.80v1.2h-16.80zM5.64 22.3h16.71v1.2h-16.71zM4.73 24.3h18.54v1.2h-18.54zM7.33 26.3h13.34v1.2h-13.34zM6.77 28.3h14.45v1.2h-14.45zM5.39 30.3h17.21v1.2h-17.21zM5.64 32.3h16.72v1.2h-16.72zM8.62 34.3h10.77v1.2h-10.77zM6.27 36.3h15.45v1.2h-15.45zM7.47 38.3h13.06v1.2h-13.06zM6.16 40.3h15.67v1.2h-15.67zM7.04 42.3h13.91v1.2h-13.91zM9.71 44.3h8.59v1.2h-8.59zM8.88 46.3h10.24v1.2h-10.24zM8.19 48.3h11.62v1.2h-11.62zM9.28 50.3h9.44v1.2h-9.44zM9.81 52.3h8.37v1.2h-8.37zM10.35 54.3h7.31v1.2h-7.31zM10.09 56.3h7.83v1.2h-7.83zM10.15 58.3h7.70v1.2h-7.70zM10.88 60.3h6.24v1.2h-6.24zM10.75 62.3h6.49v1.2h-6.49zM9.51 64.3h8.98v1.2h-8.98zM10.50 66.3h6.99v1.2h-6.99zM10.85 68.3h6.30v1.2h-6.30zM10.50 70.3h7.00v1.2h-7.00zM10.22 72.3h7.55v1.2h-7.55zM10.59 74.3h6.82v1.2h-6.82zM9.28 76.3h9.45v1.2h-9.45zM10.25 78.3h7.50v1.2h-7.50zM10.08 80.3h7.85v1.2h-7.85zM10.01 82.3h7.99v1.2h-7.99zM11.71 84.3h4.58v1.2h-4.58zM11.31 86.3h5.38v1.2h-5.38zM10.59 88.3h6.83v1.2h-6.83zM10.49 90.3h7.02v1.2h-7.02zM10.50 92.3h7.00v1.2h-7.00zM10.86 94.3h6.27v1.2h-6.27zM9.13 96.3h9.74v1.2h-9.74zM11.02 98.3h5.96v1.2h-5.96zM10.26 100.3h7.49v1.2h-7.49zM10.31 102.3h7.38v1.2h-7.38zM9.61 104.3h8.78v1.2h-8.78zM9.13 106.3h9.74v1.2h-9.74zM10.21 108.3h7.58v1.2h-7.58zM11.13 110.3h5.73v1.2h-5.73zM10.87 112.3h6.26v1.2h-6.26zM11.36 114.3h5.28v1.2h-5.28zM10.98 116.3h6.03v1.2h-6.03zM10.52 118.3h6.95v1.2h-6.95zM10.36 120.3h7.27v1.2h-7.27zM9.48 122.3h9.04v1.2h-9.04zM8.82 124.3h10.36v1.2h-10.36zM9.53 126.3h8.93v1.2h-8.93zM6.95 128.3h14.10v1.2h-14.10zM8.04 130.3h11.93v1.2h-11.93zM6.13 132.3h15.73v1.2h-15.73zM6.61 134.3h14.78v1.2h-14.78zM6.28 136.3h15.45v1.2h-15.45zM6.50 138.3h15.01v1.2h-15.01zM6.33 140.3h15.34v1.2h-15.34zM5.34 142.3h17.32v1.2h-17.32zM4.09 144.3h19.82v1.2h-19.82zM6.56 146.3h14.89v1.2h-14.89zM5.18 148.3h17.65v1.2h-17.65zM7.36 150.3h13.27v1.2h-13.27zM6.05 152.3h15.90v1.2h-15.90zM7.32 154.3h13.36v1.2h-13.36zM7.69 156.3h12.61v1.2h-12.61zM7.81 158.3h12.39v1.2h-12.39zM6.77 160.3h14.46v1.2h-14.46zM7.07 162.3h13.86v1.2h-13.86zM10.01 164.3h7.98v1.2h-7.98zM8.56 166.3h10.88v1.2h-10.88zM10.98 168.3h6.04v1.2h-6.04zM10.79 170.3h6.43v1.2h-6.43zM11.46 172.3h5.08v1.2h-5.08zM11.14 174.3h5.71v1.2h-5.71zM8.37 176.3h11.27v1.2h-11.27zM9.86 178.3h8.27v1.2h-8.27zM8.11 180.3h11.79v1.2h-11.79zM9.27 182.3h9.47v1.2h-9.47zM7.75 184.3h12.50v1.2h-12.50zM6.83 186.3h14.34v1.2h-14.34zM8.37 188.3h11.26v1.2h-11.26zM4.79 190.3h18.41v1.2h-18.41zM4.71 192.3h18.57v1.2h-18.57zM4.53 194.3h18.93v1.2h-18.93zM4.49 196.3h19.03v1.2h-19.03zM4.40 198.3h19.20v1.2h-19.20zM5.15 200.3h17.70v1.2h-17.70zM7.44 202.3h13.12v1.2h-13.12zM8.75 204.3h10.51v1.2h-10.51zM7.95 206.3h12.10v1.2h-12.10zM8.88 208.3h10.24v1.2h-10.24zM9.42 210.3h9.17v1.2h-9.17zM7.50 212.3h12.99v1.2h-12.99zM9.19 214.3h9.61v1.2h-9.61zM7.97 216.3h12.06v1.2h-12.06zM9.15 218.3h9.70v1.2h-9.70zM9.04 220.3h9.93v1.2h-9.93zM10.54 222.3h6.93v1.2h-6.93zM9.47 224.3h9.07v1.2h-9.07zM11.15 226.3h5.70v1.2h-5.70zM11.17 228.3h5.66v1.2h-5.66zM10.08 230.3h7.84v1.2h-7.84zM11.34 232.3h5.32v1.2h-5.32zM10.42 234.3h7.16v1.2h-7.16zM11.34 236.3h5.32v1.2h-5.32zM9.25 238.3h9.49v1.2h-9.49zM9.83 240.3h8.35v1.2h-8.35zM9.20 242.3h9.61v1.2h-9.61zM11.25 244.3h5.50v1.2h-5.50zM9.42 246.3h9.16v1.2h-9.16zM11.06 248.3h5.88v1.2h-5.88zM9.63 250.3h8.73v1.2h-8.73zM10.62 252.3h6.75v1.2h-6.75zM10.62 254.3h6.75v1.2h-6.75zM11.31 256.3h5.38v1.2h-5.38zM11.22 258.3h5.57v1.2h-5.57zM11.08 260.3h5.84v1.2h-5.84zM10.16 262.3h7.68v1.2h-7.68zM11.14 264.3h5.72v1.2h-5.72zM9.38 266.3h9.24v1.2h-9.24zM9.43 268.3h9.14v1.2h-9.14zM9.33 270.3h9.34v1.2h-9.34zM9.84 272.3h8.33v1.2h-8.33zM10.99 274.3h6.03v1.2h-6.03zM10.86 276.3h6.27v1.2h-6.27zM9.12 278.3h9.75v1.2h-9.75zM11.06 280.3h5.88v1.2h-5.88zM10.11 282.3h7.79v1.2h-7.79zM10.03 284.3h7.95v1.2h-7.95zM11.77 286.3h4.46v1.2h-4.46zM9.84 288.3h8.33v1.2h-8.33zM9.41 290.3h9.17v1.2h-9.17zM8.60 292.3h10.80v1.2h-10.80zM8.16 294.3h11.69v1.2h-11.69zM8.16 296.3h11.67v1.2h-11.67zM8.77 298.3h10.47v1.2h-10.47zM8.95 300.3h10.10v1.2h-10.10zM6.84 302.3h14.31v1.2h-14.31zM5.82 304.3h16.37v1.2h-16.37zM7.38 306.3h13.25v1.2h-13.25zM7.79 308.3h12.42v1.2h-12.42zM6.83 310.3h14.34v1.2h-14.34zM4.47 312.3h19.06v1.2h-19.06zM5.82 314.3h16.37v1.2h-16.37zM6.71 316.3h14.58v1.2h-14.58zM5.46 318.3h17.07v1.2h-17.07zM5.02 320.3h17.95v1.2h-17.95zM6.99 322.3h14.02v1.2h-14.02zM5.48 324.3h17.04v1.2h-17.04zM7.07 326.3h13.85v1.2h-13.85zM8.30 328.3h11.39v1.2h-11.39zM8.21 330.3h11.57v1.2h-11.57zM6.27 332.3h15.47v1.2h-15.47zM6.89 334.3h14.22v1.2h-14.22zM8.64 336.3h10.73v1.2h-10.73zM8.64 338.3h10.71v1.2h-10.71zM9.27 340.3h9.47v1.2h-9.47zM11.36 342.3h5.29v1.2h-5.29zM10.34 344.3h7.31v1.2h-7.31zM10.87 346.3h6.26v1.2h-6.26zM9.46 348.3h9.09v1.2h-9.09zM8.73 350.3h10.55v1.2h-10.55zM7.49 352.3h13.01v1.2h-13.01zM6.33 354.3h15.34v1.2h-15.34zM7.56 356.3h12.89v1.2h-12.89zM8.37 358.3h11.25v1.2h-11.25z"></path><path class="lit" d="M11.88 0.3h4.24v1.2h-4.24zM9.53 2.3h8.94v1.2h-8.94zM10.32 4.3h7.35v1.2h-7.35zM10.03 6.3h7.93v1.2h-7.93zM7.97 8.3h12.05v1.2h-12.05zM8.06 10.3h11.88v1.2h-11.88zM8.33 12.3h11.35v1.2h-11.35zM6.31 14.3h15.39v1.2h-15.39zM5.88 16.3h16.23v1.2h-16.23zM6.45 18.3h15.09v1.2h-15.09zM5.60 20.3h16.80v1.2h-16.80zM5.64 22.3h16.71v1.2h-16.71zM4.73 24.3h18.54v1.2h-18.54zM7.33 26.3h13.34v1.2h-13.34zM6.77 28.3h14.45v1.2h-14.45zM5.39 30.3h17.21v1.2h-17.21zM5.64 32.3h16.72v1.2h-16.72zM8.62 34.3h10.77v1.2h-10.77zM6.27 36.3h15.45v1.2h-15.45zM7.47 38.3h13.06v1.2h-13.06zM6.16 40.3h15.67v1.2h-15.67zM7.04 42.3h13.91v1.2h-13.91zM9.71 44.3h8.59v1.2h-8.59zM8.88 46.3h10.24v1.2h-10.24zM8.19 48.3h11.62v1.2h-11.62zM9.28 50.3h9.44v1.2h-9.44zM9.81 52.3h8.37v1.2h-8.37zM10.35 54.3h7.31v1.2h-7.31zM10.09 56.3h7.83v1.2h-7.83zM10.15 58.3h7.70v1.2h-7.70zM10.88 60.3h6.24v1.2h-6.24zM10.75 62.3h6.49v1.2h-6.49zM9.51 64.3h8.98v1.2h-8.98zM10.50 66.3h6.99v1.2h-6.99zM10.85 68.3h6.30v1.2h-6.30zM10.50 70.3h7.00v1.2h-7.00zM10.22 72.3h7.55v1.2h-7.55zM10.59 74.3h6.82v1.2h-6.82zM9.28 76.3h9.45v1.2h-9.45zM10.25 78.3h7.50v1.2h-7.50zM10.08 80.3h7.85v1.2h-7.85zM10.01 82.3h7.99v1.2h-7.99zM11.71 84.3h4.58v1.2h-4.58zM11.31 86.3h5.38v1.2h-5.38zM10.59 88.3h6.83v1.2h-6.83zM10.49 90.3h7.02v1.2h-7.02zM10.50 92.3h7.00v1.2h-7.00zM10.86 94.3h6.27v1.2h-6.27zM9.13 96.3h9.74v1.2h-9.74zM11.02 98.3h5.96v1.2h-5.96zM10.26 100.3h7.49v1.2h-7.49zM10.31 102.3h7.38v1.2h-7.38zM9.61 104.3h8.78v1.2h-8.78zM9.13 106.3h9.74v1.2h-9.74zM10.21 108.3h7.58v1.2h-7.58zM11.13 110.3h5.73v1.2h-5.73zM10.87 112.3h6.26v1.2h-6.26zM11.36 114.3h5.28v1.2h-5.28zM10.98 116.3h6.03v1.2h-6.03zM10.52 118.3h6.95v1.2h-6.95zM10.36 120.3h7.27v1.2h-7.27zM9.48 122.3h9.04v1.2h-9.04zM8.82 124.3h10.36v1.2h-10.36zM9.53 126.3h8.93v1.2h-8.93zM6.95 128.3h14.10v1.2h-14.10zM8.04 130.3h11.93v1.2h-11.93zM6.13 132.3h15.73v1.2h-15.73zM6.61 134.3h14.78v1.2h-14.78zM6.28 136.3h15.45v1.2h-15.45zM6.50 138.3h15.01v1.2h-15.01zM6.33 140.3h15.34v1.2h-15.34zM5.34 142.3h17.32v1.2h-17.32zM4.09 144.3h19.82v1.2h-19.82zM6.56 146.3h14.89v1.2h-14.89zM5.18 148.3h17.65v1.2h-17.65zM7.36 150.3h13.27v1.2h-13.27zM6.05 152.3h15.90v1.2h-15.90zM7.32 154.3h13.36v1.2h-13.36zM7.69 156.3h12.61v1.2h-12.61zM7.81 158.3h12.39v1.2h-12.39zM6.77 160.3h14.46v1.2h-14.46zM7.07 162.3h13.86v1.2h-13.86zM10.01 164.3h7.98v1.2h-7.98zM8.56 166.3h10.88v1.2h-10.88zM10.98 168.3h6.04v1.2h-6.04zM10.79 170.3h6.43v1.2h-6.43zM11.46 172.3h5.08v1.2h-5.08zM11.14 174.3h5.71v1.2h-5.71zM8.37 176.3h11.27v1.2h-11.27zM9.86 178.3h8.27v1.2h-8.27zM8.11 180.3h11.79v1.2h-11.79zM9.27 182.3h9.47v1.2h-9.47zM7.75 184.3h12.50v1.2h-12.50zM6.83 186.3h14.34v1.2h-14.34zM8.37 188.3h11.26v1.2h-11.26zM4.79 190.3h18.41v1.2h-18.41zM4.71 192.3h18.57v1.2h-18.57zM4.53 194.3h18.93v1.2h-18.93zM4.49 196.3h19.03v1.2h-19.03zM4.40 198.3h19.20v1.2h-19.20zM5.15 200.3h17.70v1.2h-17.70zM7.44 202.3h13.12v1.2h-13.12zM8.75 204.3h10.51v1.2h-10.51zM7.95 206.3h12.10v1.2h-12.10zM8.88 208.3h10.24v1.2h-10.24zM9.42 210.3h9.17v1.2h-9.17zM7.50 212.3h12.99v1.2h-12.99zM9.19 214.3h9.61v1.2h-9.61zM7.97 216.3h12.06v1.2h-12.06zM9.15 218.3h9.70v1.2h-9.70zM9.04 220.3h9.93v1.2h-9.93zM10.54 222.3h6.93v1.2h-6.93zM9.47 224.3h9.07v1.2h-9.07zM11.15 226.3h5.70v1.2h-5.70zM11.17 228.3h5.66v1.2h-5.66zM10.08 230.3h7.84v1.2h-7.84zM11.34 232.3h5.32v1.2h-5.32zM10.42 234.3h7.16v1.2h-7.16zM11.34 236.3h5.32v1.2h-5.32zM9.25 238.3h9.49v1.2h-9.49zM9.83 240.3h8.35v1.2h-8.35zM9.20 242.3h9.61v1.2h-9.61zM11.25 244.3h5.50v1.2h-5.50zM9.42 246.3h9.16v1.2h-9.16zM11.06 248.3h5.88v1.2h-5.88zM9.63 250.3h8.73v1.2h-8.73zM10.62 252.3h6.75v1.2h-6.75zM10.62 254.3h6.75v1.2h-6.75zM11.31 256.3h5.38v1.2h-5.38zM11.22 258.3h5.57v1.2h-5.57zM11.08 260.3h5.84v1.2h-5.84zM10.16 262.3h7.68v1.2h-7.68zM11.14 264.3h5.72v1.2h-5.72zM9.38 266.3h9.24v1.2h-9.24zM9.43 268.3h9.14v1.2h-9.14zM9.33 270.3h9.34v1.2h-9.34zM9.84 272.3h8.33v1.2h-8.33zM10.99 274.3h6.03v1.2h-6.03zM10.86 276.3h6.27v1.2h-6.27zM9.12 278.3h9.75v1.2h-9.75zM11.06 280.3h5.88v1.2h-5.88zM10.11 282.3h7.79v1.2h-7.79zM10.03 284.3h7.95v1.2h-7.95zM11.77 286.3h4.46v1.2h-4.46zM9.84 288.3h8.33v1.2h-8.33zM9.41 290.3h9.17v1.2h-9.17zM8.60 292.3h10.80v1.2h-10.80zM8.16 294.3h11.69v1.2h-11.69zM8.16 296.3h11.67v1.2h-11.67zM8.77 298.3h10.47v1.2h-10.47zM8.95 300.3h10.10v1.2h-10.10zM6.84 302.3h14.31v1.2h-14.31zM5.82 304.3h16.37v1.2h-16.37zM7.38 306.3h13.25v1.2h-13.25zM7.79 308.3h12.42v1.2h-12.42zM6.83 310.3h14.34v1.2h-14.34zM4.47 312.3h19.06v1.2h-19.06zM5.82 314.3h16.37v1.2h-16.37zM6.71 316.3h14.58v1.2h-14.58zM5.46 318.3h17.07v1.2h-17.07zM5.02 320.3h17.95v1.2h-17.95zM6.99 322.3h14.02v1.2h-14.02zM5.48 324.3h17.04v1.2h-17.04zM7.07 326.3h13.85v1.2h-13.85zM8.30 328.3h11.39v1.2h-11.39zM8.21 330.3h11.57v1.2h-11.57zM6.27 332.3h15.47v1.2h-15.47zM6.89 334.3h14.22v1.2h-14.22zM8.64 336.3h10.73v1.2h-10.73zM8.64 338.3h10.71v1.2h-10.71zM9.27 340.3h9.47v1.2h-9.47zM11.36 342.3h5.29v1.2h-5.29zM10.34 344.3h7.31v1.2h-7.31zM10.87 346.3h6.26v1.2h-6.26zM9.46 348.3h9.09v1.2h-9.09zM8.73 350.3h10.55v1.2h-10.55zM7.49 352.3h13.01v1.2h-13.01zM6.33 354.3h15.34v1.2h-15.34zM7.56 356.3h12.89v1.2h-12.89zM8.37 358.3h11.25v1.2h-11.25z" clip-path="url(#band-lit)"></path><rect id="band-head" class="head" x="0" y="0" width="28" height="1.4"></rect></svg><span class="band-label">Cinematic UI 2.0</span></div><script type="module">var e=document.getElementById(`band-lit-rect`),t=document.getElementById(`band-head`),n=-1,r=r=>{if(Math.abs(r-n)<5e-4)return;n=r;let i=Math.max(0,Math.min(1,r))*360;e?.setAttribute(`height`,String(i)),t?.setAttribute(`y`,String(Math.min(358.6,i)))};window.__band=r;var i=()=>{if(window.__bandDriven)return;let e=document.documentElement.scrollHeight-innerHeight;r(e>0?scrollY/e:0)};addEventListener(`scroll`,i,{passive:!0}),addEventListener(`resize`,i),i();</script><div class="page"><header class="chrome solid" id="chrome"><a class="wordmark" href="/" aria-label="Cinematic UI 2.0 — home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true" fill="currentColor"><polygon points="9.5,5.5 24.9,3.7 28.4,29.6 11.6,31.4"></polygon><polygon points="28.0,3.4 43.5,1.6 48.5,27.5 31.7,29.3"></polygon><polygon points="12.1,36.5 29.1,34.7 32.6,60.6 14.2,62.4"></polygon><polygon points="32.5,34.4 49.5,32.6 54.5,58.5 36.2,60.3"></polygon></svg>Cinematic UI <small>2.0</small></a><nav class="nav" aria-label="Primary"><a href="/gallery/" aria-current="page">Gallery</a><a href="/docs/">Docs</a><a href="/blog/">Blog</a><a href="/about/">About</a></nav><a class="lang" href="/zh-tw/gallery/lockwork/" hreflang="zh-Hant-TW" lang="zh-Hant-TW">中文</a><button class="tag" type="button" data-copy="git clone https://github.com/akseolabs-seo/cinematic-ui ~/.claude/skills/cinematic-ui" aria-label="Install free: Copy — git clone https://github.com/akseolabs-seo/cinematic-ui ~/.claude/skills/cinematic-ui"><span class="front"><i class="dot" aria-hidden="true"></i>Install free</span><span class="back" aria-hidden="true">Copy · copies one git clone line</span></button><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button></header><div class="mobile-nav" id="mobile-nav" hidden><button class="menu-btn" type="button" style="display:inline-flex" data-close>Close</button><a href="/">Home</a><a href="/gallery/">Gallery</a><a href="/docs/">Docs</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/changelog/">Changelog</a></div><p class="sr-live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p><script type="module">var e=document.querySelector(`.sr-live`);document.addEventListener(`click`,async t=>{let n=t.target.closest(`[data-copy]`);if(!n)return;try{await navigator.clipboard.writeText(n.dataset.copy||``)}catch{}let r=document.documentElement.lang.startsWith(`zh`);e&&(e.textContent=r?`安裝指令已複製到剪貼簿`:`Install command copied to clipboard`);let i=n.querySelector(`[data-label]`);if(i){let e=i.textContent;i.textContent=r?`已複製`:`Copied`,setTimeout(()=>i.textContent=e,1600)}});var t=document.getElementById(`mobile-nav`),n=document.querySelector(`.chrome .menu-btn`);n?.addEventListener(`click`,()=>{t.hidden=!1,n.setAttribute(`aria-expanded`,`true`),t.querySelector(`a`)?.focus()}),t.querySelector(`[data-close]`)?.addEventListener(`click`,()=>{t.hidden=!0,n.setAttribute(`aria-expanded`,`false`),n.focus()}),addEventListener(`keydown`,e=>{e.key===`Escape`&&!t.hidden&&(t.hidden=!0,n.focus())});</script><main id="main"><article data-astro-cid-7zv5ofeb><header class="page-head prod-head" data-astro-cid-7zv5ofeb><p class="label" data-astro-cid-7zv5ofeb><a href="/gallery/" data-astro-cid-7zv5ofeb>← Gallery</a> · Roll 01 / 06 · AI ops agents</p><h1 data-astro-cid-7zv5ofeb>Lockwork</h1><p class="logline" data-astro-cid-7zv5ofeb>An ops lead who has watched a dozen agents ace a demo wants one she can let near production; Lockwork shows the work step by step and stops at the one irreversible step until a named person turns the key.</p><p class="actions" data-astro-cid-7zv5ofeb><a class="btn primary" href="/demos/lockwork/" target="_blank" rel="noopener" data-astro-cid-7zv5ofeb>Watch live ↗</a><a class="btn" href="#treatment" data-astro-cid-7zv5ofeb>Read the treatment</a></p></header><figure class="hero-still" data-astro-cid-7zv5ofeb><img src="/media/demos/lockwork-1.jpg" alt="Lockwork — first frame" width="1440" height="900" data-astro-cid-7zv5ofeb></figure><div class="doc-wrap prod-body" data-astro-cid-7zv5ofeb><dl class="meta" data-astro-cid-7zv5ofeb><div data-astro-cid-7zv5ofeb><dt class="label" data-astro-cid-7zv5ofeb>Director · film</dt><dd data-astro-cid-7zv5ofeb>Robert Wise · The Andromeda Strain (1971)</dd></div><div data-astro-cid-7zv5ofeb><dt class="label" data-astro-cid-7zv5ofeb>Medium</dt><dd data-astro-cid-7zv5ofeb>Live typeset readouts in a hairline monitor wall on flat lab-white grounds, with SVG/CSS gate doors; no images, no 3D</dd></div><div data-astro-cid-7zv5ofeb><dt class="label" data-astro-cid-7zv5ofeb>The lead</dt><dd data-astro-cid-7zv5ofeb>JOB-0412, &quot;Refund last night&#39;s duplicate charges&quot;: typed, planned and revised, held at the door, split into levels, replaced by your own task, closed.</dd></div><div data-astro-cid-7zv5ofeb><dt class="label" data-astro-cid-7zv5ofeb>The audience&#39;s part</dt><dd data-astro-cid-7zv5ofeb>Type a task and watch its level verdict and plan print; a Level 4 step stops at a key you approve or stop.</dd></div><div data-astro-cid-7zv5ofeb><dt class="label" data-astro-cid-7zv5ofeb>Grade</dt><dd class="swatches" data-astro-cid-7zv5ofeb><i style="background:#EDEEEA" data-astro-cid-7zv5ofeb></i><code data-astro-cid-7zv5ofeb>#EDEEEA</code><i style="background:#F2C200" data-astro-cid-7zv5ofeb></i><code data-astro-cid-7zv5ofeb>#F2C200</code></dd></div></dl><div class="strip" data-astro-cid-7zv5ofeb><img src="/media/demos/lockwork-2.jpg" alt="Lockwork — frame 2" loading="lazy" width="1440" height="900" data-astro-cid-7zv5ofeb><img src="/media/demos/lockwork-3.jpg" alt="Lockwork — frame 3" loading="lazy" width="1440" height="900" data-astro-cid-7zv5ofeb></div><section class="screening" data-astro-cid-7zv5ofeb><h2 data-astro-cid-7zv5ofeb>Screening</h2><p class="label" data-astro-cid-7zv5ofeb>The live production, running below. Scroll inside it.</p><div class="screen-wrap" data-astro-cid-7zv5ofeb><iframe src="/demos/lockwork/" title="Lockwork — live" loading="lazy" data-astro-cid-7zv5ofeb></iframe></div></section><section id="treatment" class="treatment" data-astro-cid-7zv5ofeb><h2 data-astro-cid-7zv5ofeb>The treatment (treatment.md)</h2><p class="label" data-astro-cid-7zv5ofeb>Written by the agent during production, unedited.</p><details data-astro-cid-7zv5ofeb><summary data-astro-cid-7zv5ofeb>Open the full treatment</summary><div class="prose" lang="en" data-astro-cid-7zv5ofeb><p>Fictional demo. Lockwork is an invented company; every person, customer and figure on the page is
+illustrative, and the footer says so.</p>
+<h2>1. Development</h2>
+<p><strong>Product truth.</strong> Lockwork runs AI agents on a company&#39;s operations queue (billing fixes, access requests,
+ticket triage, on-call chores). Every tool an agent can call sits at one of four levels: 1 Read, 2 Draft,
+3 Act (reversible, within limits), 4 Key (irreversible or over a limit: waits for a named person). Every
+step is written to a run log.
+<strong>Audience.</strong> Ops and engineering leaders who have seen agent demos and are now deciding whether one can
+be let into production. Solution-aware, sceptical, with security in the room.
+<strong>Primary action.</strong> Request access (a 30-minute working session on one of their own tasks, then a free
+30-day pilot at Levels 1–2). <strong>Secondary.</strong> Try the sandbox prompt on the page; read the docs.</p>
+<p><strong>Logline.</strong> An ops lead who has watched a dozen agents ace a demo wants one she can let near production;
+what stops her is that nobody can say what an agent may touch or what it did at 2 a.m.; Lockwork shows the
+work step by step and stops at the one irreversible step until a named person turns the key.</p>
+<p><strong>Audience arc.</strong> Arrives believing: agents are good demos and unsafe employees. Leaves believing: I can
+give it a level, read everything it did, and nothing irreversible happens without one of us.
+<strong>Controlling idea.</strong> Trust is a procedure you can watch.</p>
+<h2>2. Casting session</h2>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Mechanism for the dramatic problem (trust in an autonomous worker)</th>
+<th>Signature shot</th>
+<th>Risk / wrong for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Robert Wise — <em>The Andromeda Strain</em> (1971)</strong></td>
+<td>Procedure staged as drama: split screens of simultaneous work, scientists typing to the computer and reading its printed answers, a descent through containment levels with a check at every door, and one named man who holds the key</td>
+<td>The team descending level by level through decontamination while readouts print on the monitors</td>
+<td>Biohazard and self-destruct costume; a cold film. Wrong for warmth or consumer products</td>
+</tr>
+<tr>
+<td>Sidney Lumet — <em>Fail Safe</em> (1964)</td>
+<td>The war room&#39;s big board, authority confirmed by voice, lenses tightening as tension rises</td>
+<td>The president, one phone and an interpreter in a bare room</td>
+<td>Its subject is automation failing catastrophically: the worst message an agent platform could send</td>
+</tr>
+<tr>
+<td>Buster Keaton — <em>The General</em> (1926)</td>
+<td>One man doing a whole crew&#39;s job on a moving machine, shown in one wide take so you know the stunt is real</td>
+<td>Keaton alone on the tender, chopping wood and switching track while the chase runs behind him</td>
+<td>Comedy and silent-film costume undercut a security conversation</td>
+</tr>
+</tbody></table>
+<p><strong>Kept: Wise.</strong> The product&#39;s problem is the one the film dramatises: work done by a system inside levels
+of containment, watched on monitors, with a human key at the last door. Lumet set aside because his film
+argues that automated procedure ends the world; Keaton because his proof-by-wide-take is charming where
+this audience needs evidence.
+<strong>Competitor test.</strong> A generic agent site could borrow &quot;a live run on screen&quot;. It could not borrow the four
+levels as a descent with doors, the LED floor indicator reporting the agent&#39;s current clearance, key-plate
+actions for every human decision, and the diff as the brand&#39;s type switch: all four come from Lockwork&#39;s
+own permission model.</p>
+<p><strong>Filmography check</strong> (last three: Fincher / Zodiac, Anno / Shin Godzilla, Sciamma / Portrait).
+Differs on director; medium (live readouts in a split-panel monitor wall with gate doors on lab white
+stepping to graphite, vs a drawn SVG line, typeset paper documents, live 3D glass); form (autoplaying fixed
+hero + typed sandbox + click-driven lift + two scrubbed scenes + flow docs); type (Chivo / Chivo Mono, diff
+switch); lead (a job through eight states); interaction (type a task, then approve or stop its Level 4
+step); ending (product in use: your task waiting at its level); instruments (LED floor indicator +
+teleprinter strip). Shares only &quot;opens mid-action&quot; with Zodiac.</p>
+<p><strong>Mechanisms → on screen</strong></p>
+<ol>
+<li><em>Descent through levels, a door at each</em> → the Levels lift: four floor buttons; each press closes two
+door halves over the stage with the level plate on the seam and opens on the next level; the ground
+steps one tone darker per level (lab white → graphite). The pilot and final scenes open the same doors.</li>
+<li><em>Split screens of simultaneous procedure</em> → the hero is a monitor wall: four hairline panels (the human
+words, task + plan, tool calls, effect / gate) running at once. The sandbox reuses the wall.</li>
+<li><em>Typing to the computer, reading its printed answer</em> → the sandbox: the visitor types a task, the page
+answers line by line (typewriter), with a level verdict (slot roll).</li>
+<li><em>Readouts are the dialogue</em> → two voices in type: humans in Chivo, the agent in Chivo Mono, printed;
+the audit-log wall in the pull-back is a month of readouts.</li>
+<li><em>The one man with the key</em> → every Level 4 step stops at a gate with a named key holder. In the hero
+autoplay &quot;Dana R.&quot; approves after five seconds unless you approve or stop first; in the sandbox the key
+is yours. All human decisions use the same key-plate button, including Request access.</li>
+<li><em>High-key, shadowless, colour-coded light</em> → flat lab-white grounds, hairlines, no shadows or
+gradients, tone by level, one colour only where a person decides.</li>
+<li><em>The clock always running</em> → run clock in the teleprinter strip; LED floor indicator follows the run.</li>
+</ol>
+<h2>3. Medium</h2>
+<p><strong>Designed: live typeset readouts in a hairline monitor wall, flat lab grounds and SVG gate doors.</strong> No
+canvas except the LED indicator (type-fx draws it), no photographs, no 3D. Wise&#39;s mechanism (procedure on
+many monitors at once, inside levels of containment) becomes typeset readouts in split panels on flat
+grounds that darken by level, because an agent&#39;s work <em>is</em> text and the drama is where it is allowed to act.
+<strong>Why not 3D:</strong> a modelled lab would be the film&#39;s costume; the work happens on the monitors.</p>
+<h2>4. Lead, cast, location, asset call</h2>
+<p><strong>Lead: the job</strong> — JOB-0412, &quot;Refund last night&#39;s duplicate charges.&quot; Its verb is the product&#39;s: it is
+worked, and it waits at the door.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>State</th>
+<th>Shot / scene</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Typed in as a task</td>
+<td>Loader / hero task panel</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Planned, then revised (&quot;all 14&quot; → &quot;the 3 confirmed duplicates&quot;)</td>
+<td>Hero plan line (typewriter)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Worked across panels: reads, drafts, retries</td>
+<td>Hero wall</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Held at the door, Level 4, $1,240.00, key holder named</td>
+<td>Hero gate</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Split into its levels (each floor shows its JOB-0412 step)</td>
+<td>Levels lift</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Replaced by the visitor&#39;s own task</td>
+<td>Sandbox (the turn)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>One line in a month of log</td>
+<td>Log pull-back</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Closed; the visitor&#39;s task typed back, waiting at its level</td>
+<td>Final card</td>
+</tr>
+</tbody></table>
+<p><strong>Supporting cast:</strong> jobs 0413 (offboarding) and 0414 (on-call latency) in the hero loop; Dana Ruiz
+(Finance key holder), fictional customer Harrow &amp; Pike. <strong>Location:</strong> one facility, high-key and
+shadowless; floors darken with consequence. <strong>Asset call:</strong> answered by the brief: no paid generation,
+no footage needed. Everything is type, SVG and CSS. Fonts: Chivo, Chivo Mono (Google Fonts, OFL). Nothing
+open for the user to supply.</p>
+<h2>5. Screenplay</h2>
+<p>All visible copy is in <code>copy.md</code>.</p>
+<h2>6. Storyboard</h2>
+<p><strong>Form:</strong> hybrid. Autoplaying fixed-stage hero, two short scrubbed set pieces, a click-driven lift, a typed
+sandbox, and calm flow documents for proof, offer and questions.
+<strong>Skeleton:</strong> wave with a cold open · turn in the middle (~45 %, the sandbox) · opens mid-action (the agent
+already working) · ends on the product in use (your task at its level beside the key).</p>
+<h3>Award pass</h3>
+<pre><code>WORLD OBJECT   The level door: two halves meeting on a seam that carries a level plate, opened by a key.
+               Reaches the loader (LED floor test + wall hairlines), the cuts (doors part into the pilot and
+               the final; doors close and open in the lift and over the hero&#39;s gate panel), every human-decision
+               button (key plate with a notched bit: Request access, Approve), the progress mark (LED floor
+               indicator), section marks (L1–L4 plates), the footer (closing plate).
+LEAD STATES    typed → planned &amp; revised → worked → held at the door → split into levels → replaced by yours
+               → one line in a month → closed, yours waiting
+LOADER         0.9 s: the LED indicator runs its floor test 1-2-3-4 while the four panel hairlines draw; the
+               last hairline lands as the task line cuts on. H1 and CTA are in the DOM and visible at first paint.
+CUT MATERIAL   Door halves (top/bottom) closing or parting on a seam plate. Exception: push between the calm
+               documents, where nothing should perform.
+ACCENT         Key yellow #F2C200 — &quot;a person decides here&quot;. ≤ 5 % of any frame: the gate prompt, the KEY floor,
+               Approve, and Request access (asking for access is the visitor&#39;s decision; it is a key).
+TYPE           Chivo (humans: headlines, body) · Chivo Mono (the agent: plans, logs, labels) · switch = the diff,
+               a struck word followed by its replacement, once per chapter headline · display deliberately small
+               (≤ 3.4 vw) because the monitor wall and the level numerals carry the scale; the numerals
+               (34 vmin) are the only giant type.
+INSTRUMENTS    TL wordmark · top-centre LED floor indicator (the agent&#39;s current level; KEY in yellow when
+               waiting) · TR key-plate Request access · bottom-centre teleprinter strip (last printed step +
+               run clock, pause control) · phone: LED in the slate, bottom bar with the key plate.
+VERB           Hand it a task and hold the key: type it, watch it plan, approve or stop the one irreversible step.
+TRIGGERS       autoplay (hero run, LED, teleprinter) · click (approve/stop, pause, lift floors, example chips)
+               · input (sandbox) · idle (sandbox suggests a task after 7 s) · hover/focus (log highlighter)
+               · scroll-enter-then-play (odometers, final typewriter) · scroll scrub (doors + read-fill,
+               log pull-back). 7 kinds; scroll scrubs 3 of 19 performances.
+TYPE CAST      signature typewriter + led-matrix, cube-flip, slot-roll, odometer, highlighter, read-fill (table below)
+RHYTHM         Set pieces: hero wall, pilot door, lift, sandbox, log pull-back, last door. Calm documents: results,
+               access + form, questions, credits. Phone: the wall stacks (plan, gate), tools become one line,
+               the lift swipes, the pull-back is shorter.
+</code></pre>
+<h3>Trigger table</h3>
+<table>
+<thead>
+<tr>
+<th>Beat</th>
+<th>Performance</th>
+<th>Trigger</th>
+<th>Keyboard / touch</th>
+<th>Reduced motion</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Loader</td>
+<td>LED floor test, panel hairlines draw</td>
+<td>autoplay (once)</td>
+<td>—</td>
+<td>skipped; wall drawn</td>
+</tr>
+<tr>
+<td>Hero</td>
+<td>JOB-0412 → 0413 → 0414 run loop</td>
+<td>autoplay, pauses off-screen</td>
+<td>Pause/Play button (Space when focused)</td>
+<td>paused at JOB-0412 held at the door; Play button</td>
+</tr>
+<tr>
+<td>Hero</td>
+<td>Plan line typed, revised</td>
+<td>autoplay (run clock)</td>
+<td>—</td>
+<td>full revised line</td>
+</tr>
+<tr>
+<td>Hero</td>
+<td>Gate: Approve / Stop; Dana approves at 5 s</td>
+<td>click</td>
+<td>buttons, Enter; tap</td>
+<td>buttons work, state cuts</td>
+</tr>
+<tr>
+<td>Chrome</td>
+<td>LED floor indicator follows the run&#39;s level</td>
+<td>autoplay (state)</td>
+<td>it is a link to the lift</td>
+<td>static level</td>
+</tr>
+<tr>
+<td>Chrome</td>
+<td>Teleprinter strip prints the last step</td>
+<td>autoplay</td>
+<td>—</td>
+<td>last line static</td>
+</tr>
+<tr>
+<td>Pilot</td>
+<td>Doors part on the seam</td>
+<td>scroll scrub</td>
+<td>scroll, Space, PgDn</td>
+<td>doors open</td>
+</tr>
+<tr>
+<td>Pilot</td>
+<td>Statement lit in reading order</td>
+<td>scroll scrub (read-fill)</td>
+<td>scroll</td>
+<td>fully lit</td>
+</tr>
+<tr>
+<td>Lift</td>
+<td>Doors close/open, ground darkens, level name flips</td>
+<td>click</td>
+<td>floor buttons, ←/→ ↑/↓, swipe</td>
+<td>instant switch</td>
+</tr>
+<tr>
+<td>Sandbox</td>
+<td>Example chips fill the box</td>
+<td>click</td>
+<td>buttons; tap</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Sandbox</td>
+<td>Ghost suggestion types itself after 7 s idle</td>
+<td>idle</td>
+<td>any key dismisses</td>
+<td>off (chips remain)</td>
+</tr>
+<tr>
+<td>Sandbox</td>
+<td>Level verdict rolls, plan types, steps print, key gate</td>
+<td>input (Enter / Run)</td>
+<td>Enter in field; tap Run</td>
+<td>verdict and plan at rest</td>
+</tr>
+<tr>
+<td>Log</td>
+<td>Pull-back from one line to a month</td>
+<td>scroll scrub</td>
+<td>scroll</td>
+<td>the pulled-back still</td>
+</tr>
+<tr>
+<td>Log</td>
+<td>Marker drawn behind the key-holder field</td>
+<td>hover / focus</td>
+<td>rows are focusable; tap</td>
+<td>marker shown on focus</td>
+</tr>
+<tr>
+<td>Results</td>
+<td>Figures roll once to exact values</td>
+<td>scroll enter, then play</td>
+<td>—</td>
+<td>exact values</td>
+</tr>
+<tr>
+<td>Final</td>
+<td>Your task typed back, with its level</td>
+<td>scroll enter, then play</td>
+<td>—</td>
+<td>full text</td>
+</tr>
+<tr>
+<td>Final</td>
+<td>Last door parts</td>
+<td>scroll scrub</td>
+<td>scroll</td>
+<td>open</td>
+</tr>
+</tbody></table>
+<p>Scroll scrubs: pilot doors (+ read-fill as one scene), log pull-back, last door — 3 scenes, about a sixth of
+the 19 performances.</p>
+<h3>Type cast</h3>
+<table>
+<thead>
+<tr>
+<th>Effect</th>
+<th>Job</th>
+<th>Trigger</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>typewriter</strong> (signature)</td>
+<td>The agent&#39;s voice thinking aloud: typed, considered, deleted, retyped</td>
+<td>autoplay (hero run) · input (sandbox answer) · idle (ghost suggestion) · scroll enter (final echo)</td>
+<td>Hero plan line; sandbox plan; sandbox ghost; final card</td>
+</tr>
+<tr>
+<td>led-matrix</td>
+<td>Elevator floor indicator: the level the agent is working at right now</td>
+<td>autoplay, state-driven</td>
+<td>Chrome, top centre</td>
+</tr>
+<tr>
+<td>cube-flip</td>
+<td>A switch with mass: the floor name tips to the next as the lift moves</td>
+<td>click</td>
+<td>Lift: Read / Draft / Act / Key</td>
+</tr>
+<tr>
+<td>slot-roll</td>
+<td>A result that really was uncertain: the level your task needs</td>
+<td>input</td>
+<td>Sandbox verdict</td>
+</tr>
+<tr>
+<td>odometer</td>
+<td>Proof: illustrative pilot figures roll once to exact values</td>
+<td>scroll enter, then play</td>
+<td>Results</td>
+</tr>
+<tr>
+<td>highlighter</td>
+<td>Attention answered: marker behind who held the key</td>
+<td>hover / focus</td>
+<td>Log rows</td>
+</tr>
+<tr>
+<td>read-fill</td>
+<td>The one statement, read aloud by the scroll</td>
+<td>scroll scrub</td>
+<td>Pilot</td>
+</tr>
+</tbody></table>
+<p>Latin check: every effect is rendered in Chivo / Chivo Mono at its real size in <code>--act</code> frames.</p>
+<h3>Shot list</h3>
+<table>
+<thead>
+<tr>
+<th># · slug</th>
+<th>Beat</th>
+<th>Shot / camera</th>
+<th>Blocking</th>
+<th>Light / colour</th>
+<th>Cut out (eye-trace)</th>
+<th>Len</th>
+<th>E</th>
+<th>Money frame</th>
+<th>Mobile</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 · INT. MONITOR WALL — FLOOR 0 (<code>floor</code>)</td>
+<td>Cold open, mid-action</td>
+<td>WS frontal, lock-off; four panels</td>
+<td>Task cuts on; plan types and revises; steps print with level tags; tools stream; at L4 the gate panel&#39;s doors close, yellow plate, Dana approves at 5 s; next job</td>
+<td>High-key lab white, hairlines; yellow only at the gate</td>
+<td>Push; eye at the gate panel → the pilot&#39;s door seam waits at centre</td>
+<td>flow (100svh)</td>
+<td>7</td>
+<td>JOB-0412 held at the door</td>
+<td>H1 + CTA, then plan + gate stacked, tools one line</td>
+</tr>
+<tr>
+<td>2 · THE FIRST DOOR (<code>pilot</code>)</td>
+<td>Ordinary world: the two questions</td>
+<td>MS lock-off</td>
+<td>Door halves (graphite) part from the seam plate &quot;L1 · READ&quot;; the statement lights word by word</td>
+<td>White ground behind graphite doors</td>
+<td>Push; eye at the last lit word → the lift numeral, left</td>
+<td>240</td>
+<td>3</td>
+<td>Doors open, statement lit</td>
+<td>Same, type re-broken</td>
+</tr>
+<tr>
+<td>3 · THE LIFT (<code>levels</code>)</td>
+<td>How control works</td>
+<td>Lock-off frontal; giant numeral left, floor text right, floor buttons</td>
+<td>Click a floor: doors close (plate on seam), ground steps darker, name cube-flips, doors open</td>
+<td>Ground L1 #EDEEEA → L4 #1C1F21; yellow on the Key floor</td>
+<td>Push; eye on the Key plate → the sandbox&#39;s Run key</td>
+<td>flow (100svh)</td>
+<td>6</td>
+<td>Level 4, graphite, yellow plate</td>
+<td>Numeral top, text below, buttons as a row; swipe</td>
+</tr>
+<tr>
+<td>4 · THE SANDBOX (<code>sandbox</code>)</td>
+<td>The turn: your task</td>
+<td>Monitor wall again, closer (2 panels + prompt)</td>
+<td>Type → verdict rolls → plan types → steps → gate: you approve or stop; persists to log, form, final</td>
+<td>Lab white; yellow on your key</td>
+<td>Push; eye at &quot;approved by you&quot; → the log line</td>
+<td>flow</td>
+<td>9</td>
+<td>Your task held at your key</td>
+<td>Stacked</td>
+</tr>
+<tr>
+<td>5 · THE LOG, OCTOBER (<code>log</code>)</td>
+<td>Every step written down</td>
+<td>ECU on one line → ELS of a month (scale 5.5 → 1)</td>
+<td>One line (JOB-0412, key: Dana Ruiz) pulls back into ~400 lines; your line marked if you ran one; readable rows below with hover marker</td>
+<td>Light grey wall, ink lines</td>
+<td>Push; eye on the totals → the results figures</td>
+<td>260</td>
+<td>6</td>
+<td>The wall with totals</td>
+<td>Shorter, scale 4 → 1</td>
+</tr>
+<tr>
+<td>6 · RESULTS (<code>results</code>)</td>
+<td>Proof</td>
+<td>Eye level, document</td>
+<td>Four figures roll once; one quote</td>
+<td>Plain</td>
+<td>Push</td>
+<td>flow</td>
+<td>5</td>
+<td>Figures at rest</td>
+<td>One column</td>
+</tr>
+<tr>
+<td>7 · ACCESS (<code>access</code>)</td>
+<td>The offer</td>
+<td>Eye level, document</td>
+<td>Three steps, price, form (task prefilled), security notes beside the button</td>
+<td>Plain white</td>
+<td>Push</td>
+<td>flow</td>
+<td>3</td>
+<td>Form</td>
+<td>One column</td>
+</tr>
+<tr>
+<td>8 · QUESTIONS (<code>faq</code>)</td>
+<td>Objections</td>
+<td>Document</td>
+<td><code>&lt;details&gt;</code></td>
+<td>Plain</td>
+<td>Push</td>
+<td>flow</td>
+<td>2</td>
+<td>—</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>9 · THE LAST DOOR (<code>final</code>)</td>
+<td>Final image: product in use</td>
+<td>MS lock-off</td>
+<td>Doors (plate &quot;L4 · KEY&quot;) part onto graphite; your task types back with its level; key-plate CTA</td>
+<td>Graphite, one yellow key</td>
+<td>Credits</td>
+<td>220</td>
+<td>5</td>
+<td>Your task beside the key</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>10 · CREDITS</td>
+<td>Footer</td>
+<td>—</td>
+<td>Closing plate, fictional-demo statement</td>
+<td>Graphite</td>
+<td>—</td>
+<td>flow</td>
+<td>1</td>
+<td>—</td>
+<td>Same</td>
+</tr>
+</tbody></table>
+<p><strong>Screens to the offer:</strong> Request access is in the slate from frame one (and the phone&#39;s bottom bar); the
+full offer is about 10 screens down on desktop, 12 on a phone.
+<strong>Hold budget:</strong> pinned holds ≈ pilot 140 + log 160 + final 120 = 420vh of ≈ 1,500vh ≈ 28 %; acceptable for
+medium copy; the lift and sandbox are not pinned.</p>
+<p><strong>The audience&#39;s part</strong></p>
+<pre><code>Action       types a task (or taps an example) and presses Run
+Response     the level verdict rolls, the plan types out, steps print with their levels; a Level 4 step stops at a key
+Consequence  the visitor approves or stops; &quot;approved by you&quot; / &quot;stopped by you&quot; is written into the log section,
+             the task prefills the access form and is typed back on the final card
+Equivalent   Enter in the field, Tab to Approve / Stop, Enter; tap on touch
+</code></pre>
+<p><strong>Sequence check.</strong> The wall returns once (hero → sandbox) on purpose: the second time it runs your job.
+The door appears four times (pilot, lift, hero gate, final): it is the motif, and its plate changes each
+time (L1 → floors → KEY → L4). Grounds travel white → graphite only where consequence rises (lift L4, final).
+Typewriter appears at the opening, the turn and the end. Energy 7 3 6 9 6 5 3 2 5.</p>
+<p><strong>Short laptop (1366×640):</strong> the wall drops its tools panel to four lines; the lift numeral scales by vmin;
+pinned scenes size by svh. <strong>Ultrawide:</strong> the wall&#39;s panels widen, line length capped inside panels.</p>
+<h2>CRO decisions (cro-master)</h2>
+<ul>
+<li><strong>Awareness:</strong> solution-aware and sceptical. Lead with the differentiator (control and record), not the category.</li>
+<li><strong>Offer:</strong> a 30-minute working session on one of their tasks, then a free 30-day pilot at Levels 1–2. Price shown (&quot;from $1,500 a month&quot;, illustrative) because hiding it reads as enterprise-only.</li>
+<li><strong>One primary action:</strong> Request access, the only yellow button (slate, hero, access, final, phone bar). Secondary actions are text links (sandbox, docs).</li>
+<li><strong>Objections → proof next to the action:</strong> what can it touch (levels), what did it do (log), what if it&#39;s wrong (undo answer), where does data go (VPC, no training) sit beside the form; &quot;no sales sequence&quot; and the reply time under the button.</li>
+<li><strong>Friction:</strong> three fields; the task field is prefilled from the sandbox.</li>
+<li><strong>Claims:</strong> every figure is labelled illustrative; the customer and quote are fictional and say so.</li>
+</ul>
+</div></details></section><nav class="pager" aria-label="Other productions" data-astro-cid-7zv5ofeb><a href="/gallery/lattice-kiki/" data-astro-cid-7zv5ofeb><span class="label" data-astro-cid-7zv5ofeb>Previous</span>Lattice (Miyazaki cut)</a><a href="/gallery/purser/" data-astro-cid-7zv5ofeb><span class="label" data-astro-cid-7zv5ofeb>Next</span>Purser</a></nav><p class="label" style="margin-top:40px" data-astro-cid-7zv5ofeb>Every production on this site is a fictional brand. The output is real: made by agents using the skill.</p></div></article></main><footer class="credits night" id="credits"><div class="roll"><h2>End credits</h2><p class="label" style="color:rgb(232 223 204/.6)">Directed by</p><p class="lead-credit">you, and your agent</p><dl><dt>Producer</dt><dd>the brief, the audience, what may be claimed</dd><dt>Screenwriter</dt><dd>real copy, written before layout</dd><dt>Cinematographer</dt><dd>camera, lens, exposure, medium</dd><dt>Gaffer</dt><dd>where light comes from, what stays dark</dd><dt>Production designer</dt><dd>grid, type, colour, material</dd><dt>Editor</dt><dd>scroll rhythm and the cuts between scenes</dd><dt>Colourist</dt><dd>the colour script, grain, contrast</dd><dt>Title designer</dt><dd>opening titles, intertitles, these credits</dd></dl><div class="about-card"><div class="mono" aria-hidden="true">AK</div><div><p class="label" style="color:rgb(232 223 204/.6);margin:0">A skill by</p><p style="margin-top:6px"><strong style="color:var(--plaster)">AK · AK SEO Labs</strong></p><p>A researcher of search systems and algorithms who designs sites, content and AI automation as one system. Cinematic UI is his directing method, written for agents.</p><a href="/about/">About the author →</a></div></div><p style="font-size:13px;color:rgb(232 223 204/.6);max-width:46em;margin:0 auto 48px">Every production on this site is a fictional brand. The output is real: made by agents using the skill. This site was directed with Cinematic UI 2.0.</p></div><div class="fine"><span>© 2026 AK SEO Labs · Released under the MIT License.</span><nav aria-label="Footer"><a href="/gallery/">Gallery</a><a href="/docs/">Docs</a><a href="/blog/">Blog</a><a href="/changelog/">Changelog</a><a href="/about/">About</a><a href="https://github.com/akseolabs-seo/cinematic-ui" rel="noopener">GitHub</a></nav></div></footer></div></body></html>

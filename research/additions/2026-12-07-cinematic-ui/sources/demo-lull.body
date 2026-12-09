@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lull: incident response and on-call in four keys (fictional demo)</title>
+<meta name="description" content="Lull pages the right engineer, opens the war room, runs your rollback and drafts the postmortem. Acknowledge, war room, roll back, resolve: four keys. Fictional product, design demo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='26' height='24' rx='5' fill='%2322252c'/%3E%3Crect x='3' y='3' width='26' height='22' rx='5' fill='%23ff4a1c'/%3E%3Ctext x='16' y='20' font-family='monospace' font-size='14' font-weight='700' text-anchor='middle' fill='%23121317'%3EL%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Lull: four keys from page to postmortem">
+<meta property="og:description" content="Incident response and on-call for engineering teams. A fictional product, built as a design demo.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Spline+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="./assets/reel.css">
+<link rel="stylesheet" href="./assets/site.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#drill">Skip to the drill</a>
+
+<!-- ============ instruments ============ -->
+<header class="chrome" id="top">
+  <a class="mark" href="#top" aria-label="Lull, back to the top"><span class="cap">l</span><span class="cap">u</span><span class="cap">l</span><span class="cap">l</span></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#drill">Product tour</a><a href="#roles">Roles</a><a href="#wiring">Integrations</a><a href="#security">Security</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+  </nav>
+  <div class="clock" aria-hidden="true">
+  <div class="clock-rail"><i style="--at:0"></i><i style="--at:.09"></i><i style="--at:.2"></i><i style="--at:.3"></i><i style="--at:.41"></i><i style="--at:.52"></i><i style="--at:.63"></i><i style="--at:.75"></i><i style="--at:.87"></i><i style="--at:1"></i><b class="clock-fill"></b></div>
+  <span class="clock-time">03:12</span>
+</div>
+  <a class="signin" href="#signup" data-dialog="signup">Sign in</a>
+  <a class="key key--cta key--sm" href="#signup" data-dialog="signup"><span>Start free</span><kbd aria-hidden="true">↵</kbd></a>
+</header>
+
+
+<div class="lowbar" aria-hidden="true"></div>
+<div class="chip" role="status" aria-live="off">
+  <i class="chip-dot" aria-hidden="true"></i><span class="chip-id">INC-2417</span><span class="chip-state">Firing</span><span class="chip-time">paging you</span>
+</div>
+
+<button class="key key--sm key--help" type="button" data-dialog="sheet" aria-haspopup="dialog"><kbd aria-hidden="true">?</kbd><span>Shortcuts</span></button>
+
+<main>
+
+<!-- ============ 1 · page (hero) ============ -->
+<section class="page" data-scene="page" data-hold data-still="0.3" style="--length: 240">
+  <div class="frame">
+    <div class="hero-copy">
+      <p class="stamp"><time>03:12</time> Incident response and on-call for engineering teams</p>
+      <h1><span class="line"><span>Four keys from page</span></span> <span class="line"><span>to postmortem.</span></span></h1>
+      <p class="sub">Lull wakes the right engineer, opens the war room, runs your rollback and writes the first draft of the postmortem. Whoever is on call presses <kbd class="cap">A</kbd>, <kbd class="cap">W</kbd>, <kbd class="cap">M</kbd> and <kbd class="cap">R</kbd>. Then they go back to bed.</p>
+      <div class="ctas">
+        <a class="key key--cta" href="#signup" data-dialog="signup"><span>Start free</span><kbd aria-hidden="true">↵</kbd></a>
+        <a class="key key--ghost" href="#demo" data-dialog="demo"><span>Book a demo</span></a>
+      </div>
+      <p class="micro">Free for up to 5 responders. No credit card.</p>
+    </div>
+
+    <div class="feed" aria-label="Live feed (simulated)">
+      <div class="feed-bar">
+        <span class="feed-live"><i class="feed-dot" aria-hidden="true"></i>Live feed</span>
+        <span class="feed-src">datadog · grafana · sentry</span>
+        <button class="key key--xs" type="button" id="feedToggle" aria-pressed="false"><kbd aria-hidden="true">II</kbd><span>Pause feed</span></button>
+      </div>
+      <svg class="spark" viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true"><path class="spark-limit" d="M0 30 H400"/><path class="spark-line" d="M0 60 L400 20"/></svg>
+      <ol class="feed-log" aria-hidden="true">
+        <li><time>03:11:52</time> payments-worker queue depth 1.2k</li>
+        <li><time>03:11:56</time> checkout-api p99 1.62 s</li>
+        <li><time>03:11:59</time> checkout-api 5xx 2.8%</li>
+        <li><time>03:12:01</time> db-primary connections 5 / 5</li>
+        <li><time>03:12:03</time> checkout-api p99 2.07 s</li>
+      </ol>
+      <div class="inc-row" id="incRow">
+        <span class="inc-dot" aria-hidden="true"></span>
+        <span class="inc-id">INC-2417</span>
+        <span class="inc-what">checkout-api p99 latency 2.41 s</span>
+        <span class="inc-who">Paging you, primary on call</span>
+      </div>
+    </div>
+
+    <div class="hero-word">
+      <p class="status-word big" id="heroWord" aria-label="Incident status: Firing">Firing.</p>
+      <p class="hint">Press <kbd class="cap">A</kbd> to take this page, or scroll down to the drill.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2 · drill (the audience's part) ============ -->
+<section class="drill" id="drill" data-scene="drill" data-cut data-hold data-still="0.5" style="--cut: 100; --length: 340">
+  <div class="frame">
+    <div class="cut-edge" aria-hidden="true"></div>
+    <div class="drill-head">
+      <p class="stamp"><time>03:13</time> Your turn</p>
+      <h2>Take the pager.</h2>
+      <p class="lede">This is a real-shaped incident on a checkout service, and you are on call. Press the keys, or tap them.</p>
+    </div>
+
+    <div class="console" id="console" role="group" aria-label="Incident drill, INC-2417">
+      <div class="con-bar">
+        <span class="sev">SEV-2</span><span class="con-id">INC-2417 · SEV-2 · checkout-api</span><span class="con-timer" aria-label="Your time">0:00</span>
+        <button class="key key--act key--ghost key--xs key--replay" type="button" data-act="u" aria-keyshortcuts="U"><kbd aria-hidden="true">U</kbd><span>Replay</span></button>
+      </div>
+      <p class="status-word mid" id="drillWord">Firing.</p>
+      <p class="con-title">p99 latency above 2 s, error rate 4.1%</p>
+      <p class="con-meta">Escalates to Sam Ito in 5:00 if nobody answers</p>
+      <ul class="roster" id="roster" aria-label="Responders">
+        <li data-who="you"><b>You</b> <span>primary on call</span> <em data-s="Paging,On it,On it,On it,Done">Paging</em></li>
+        <li data-who="sam"><b>Sam Ito</b> <span>secondary</span> <em data-s="Wakes at 5:00,Asleep,Asleep,Asleep,Asleep">Wakes at 5:00</em></li>
+        <li data-who="marco"><b>Marco Diaz</b> <span>shipped 4f2a1c</span> <em data-s="Not paged,Not paged,In the war room,In the war room,Writing the fix">Not paged</em></li>
+      </ul>
+      <ol class="captions" id="captions" aria-live="polite">
+        <li data-x="0">Lull is paging you by push, then SMS. If nobody answers in five minutes, it wakes your secondary.</li>
+        <li data-x="1">Acknowledged. The escalation timer stops, so Sam keeps sleeping, and #checkout hears that someone has it.</li>
+        <li data-x="2">War room open. Lull made #inc-2417, started a call and pulled in Marco Diaz, who merged 4f2a1c nine minutes before the alert.</li>
+        <li data-x="3">Rolled back. The service runbook reverted 4f2a1c through your deploy pipeline. p99 is back to 280 ms.</li>
+        <li data-x="4">Resolved. The status page is updated, the incident is closed and a postmortem draft is waiting for you.</li>
+      </ol>
+      <p class="nudge" id="nudge" aria-hidden="true"></p>
+      <div class="keys" role="toolbar" aria-label="Incident actions">
+        <button class="key key--act" type="button" data-act="a" aria-keyshortcuts="A" aria-label="Acknowledge"><kbd aria-hidden="true">A</kbd><span class="l-full">Acknowledge</span><span class="l-short">Ack</span></button>
+        <button class="key key--act" type="button" data-act="w" aria-keyshortcuts="W" aria-label="War room"><kbd aria-hidden="true">W</kbd><span class="l-full">War room</span><span class="l-short">Room</span></button>
+        <button class="key key--act" type="button" data-act="m" aria-keyshortcuts="M" aria-label="Roll back"><kbd aria-hidden="true">M</kbd><span class="l-full">Roll back</span><span class="l-short">Roll back</span></button>
+        <button class="key key--act" type="button" data-act="r" aria-keyshortcuts="R" aria-label="Resolve"><kbd aria-hidden="true">R</kbd><span class="l-full">Resolve</span><span class="l-short">Resolve</span></button>
+      </div>
+      <div class="insert" id="insert" aria-hidden="true"><kbd>A</kbd></div>
+    </div>
+
+    <aside class="timeline" aria-label="Incident timeline">
+      <div class="tl-graph">
+        <span class="tl-label">checkout-api p99</span><span class="tl-val" id="tlVal">2.41 s</span>
+        <svg viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path class="tl-limit" d="M0 40 H300"/><path class="tl-line" id="tlLine" d="M0 70 L300 20"/></svg>
+      </div>
+      <ol class="log" id="log">
+        <li data-x="0"><time>03:12:04</time> Datadog: checkout-api p99 2.41 s</li>
+        <li data-x="0"><time>03:12:05</time> Paging you by push</li>
+        <li data-x="1"><time>03:12:41</time> Acknowledged by you</li>
+        <li data-x="1"><time>03:12:41</time> Escalation to Sam Ito cancelled</li>
+        <li data-x="1"><time>03:12:42</time> Posted in #checkout: someone has it</li>
+        <li data-x="2"><time>03:12:58</time> #inc-2417 created, call started</li>
+        <li data-x="2"><time>03:12:59</time> Marco Diaz joined, merged 4f2a1c at 03:03</li>
+        <li data-x="3"><time>03:13:20</time> Runbook: revert 4f2a1c</li>
+        <li data-x="3"><time>03:14:31</time> Rollback finished, p99 280 ms</li>
+        <li data-x="4"><time>03:15:02</time> Resolved by you, status page updated</li>
+        <li data-x="4"><time>03:15:03</time> Postmortem draft created</li>
+      </ol>
+      <article class="pm" id="pm" aria-label="Postmortem draft">
+        <p class="pm-h">Postmortem draft · INC-2417</p>
+        <p class="pm-cause"><span id="pmCause">Cause, to confirm: commit 4f2a1c lowered the database connection pool from 50 to 5, so checkout requests queued behind it.</span></p>
+        <p class="pm-meta">Detected by Datadog at 03:12. Acknowledged, rolled back and resolved from the keyboard.</p>
+        <p class="pm-you" id="pmYou" hidden></p>
+        <a class="key key--cta key--sm" href="#signup" data-dialog="signup"><span>Run this on your own alerts</span><kbd aria-hidden="true">↵</kbd></a>
+      </article>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 3 · dawn ============ -->
+<section class="dawn" data-scene="dawn" data-cut data-still="0.95" style="--cut: 80; --length: 260">
+  <div class="frame">
+    <div class="dawn-ground" aria-hidden="true"></div>
+    <div class="dawn-in">
+      <p class="stamp"><time>06:40</time> Morning</p>
+      <p class="statement" id="statement">Most incidents are not hard. They are slow. The page goes to someone who has never touched the service, the channel fills with people who did not ship the change, and the postmortem waits until Thursday. Lull takes out the waiting.</p>
+    </div>
+    <div class="wipe" aria-hidden="true"></div>
+    <p class="wipe-ts" aria-hidden="true">03:15 → 06:40</p>
+  </div>
+</section>
+
+<!-- ============ 4 · numbers ============ -->
+<section class="numbers doc" data-scene="numbers" data-flow>
+  <div class="frame">
+    <h2 class="h-small">What teams see in the first quarter</h2>
+    <ul class="stats">
+      <li><p class="odo" data-odo>2 min</p><p>median time from page to acknowledge</p></li>
+      <li><p class="odo" data-odo>11 min</p><p>median time from page to mitigation</p></li>
+      <li><p class="odo" data-odo>38%</p><p>fewer pages once duplicate alerts are grouped</p></li>
+      <li><p class="odo" data-odo>1 day</p><p>from resolve to a reviewed postmortem</p></li>
+    </ul>
+    <p class="note">Illustrative figures for a fictional product. Nothing here was measured.</p>
+  </div>
+</section>
+
+<!-- ============ 5 · roles ============ -->
+<section class="roles doc" id="roles" data-scene="roles" data-flow>
+  <div class="frame">
+    <div class="roles-side">
+      <p class="stamp"><time>09:30</time> Standup</p>
+      <h2>Three people have to say yes.</h2>
+      <p class="lede">The engineer who carries the pager, the manager who owns the rotation and the CTO who signs the contract want different things from the same tool. Pick one.</p>
+      <div class="tabs" role="tablist" aria-label="Roles">
+        <button class="key key--paper" role="tab" id="tab-sre" aria-controls="panel-sre" aria-selected="true" type="button"><kbd aria-hidden="true">1</kbd><span>On call</span></button>
+        <button class="key key--paper" role="tab" id="tab-em" aria-controls="panel-em" aria-selected="false" tabindex="-1" type="button"><kbd aria-hidden="true">2</kbd><span>Engineering manager</span></button>
+        <button class="key key--paper" role="tab" id="tab-cto" aria-controls="panel-cto" aria-selected="false" tabindex="-1" type="button"><kbd aria-hidden="true">3</kbd><span>CTO</span></button>
+      </div>
+      <p class="role-word" id="roleWord" aria-hidden="true">On call.</p>
+    </div>
+    <div class="panels">
+      <div class="panel" role="tabpanel" id="panel-sre" aria-labelledby="tab-sre">
+        <h3>Sleep through the noise.</h3>
+        <ul class="feats">
+          <li><b>Grouped alerts.</b> Twenty alerts from one bad deploy become one incident with twenty signals attached.</li>
+          <li><b>Every action has a key.</b> Acknowledge, open the war room, roll back and resolve from the keyboard, from Slack, or from your phone's lock screen.</li>
+          <li><b>Runbooks that run.</b> Attach a rollback, a feature-flag flip or a scale-up to a service, and <kbd class="cap">M</kbd> runs it after you confirm.</li>
+          <li><b>Swaps in two taps.</b> Trade a shift with a teammate without asking anyone to edit the schedule.</li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-em" aria-labelledby="tab-em" hidden>
+        <h3>See who is carrying the pager.</h3>
+        <ul class="feats">
+          <li><b>Load per person.</b> Pages, night pages and hours awake for each engineer, week by week.</li>
+          <li><b>Fair rotations.</b> Follow-the-sun schedules, holidays, and a warning when one person lands on call twice in a month.</li>
+          <li><b>Postmortems that get finished.</b> Drafts assemble from the timeline, and action items go to Jira or Linear with an owner and a date.</li>
+          <li><b>Handoff notes.</b> The outgoing on-call writes three lines, and the incoming one reads them before the first page.</li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-cto" aria-labelledby="tab-cto" hidden>
+        <h3>Know what broke and what it cost.</h3>
+        <ul class="feats">
+          <li><b>Reliability by service.</b> Incidents, minutes of impact and repeat causes for each service and team.</li>
+          <li><b>Cost of downtime.</b> Put a revenue-per-minute figure on a service and every incident report carries it.</li>
+          <li><b>One audit trail.</b> Every page, acknowledgement and rollback is logged with who did it and when.</li>
+          <li><b>Spend you can predict.</b> You pay per responder. Viewers and stakeholders are free.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6 · wiring ============ -->
+<section class="wiring doc" id="wiring" data-scene="wiring" data-flow>
+  <div class="frame">
+    <div class="wiring-head">
+      <p class="stamp"><time>10:15</time> Wiring</p>
+      <h2>Alerts in. Fixes out.</h2>
+      <p class="lede">Lull takes alerts from your monitoring, routes them by service owner, and acts through the tools your team already has open. Hover or tap a tool to see what it does here.</p>
+    </div>
+    <div class="wiring-body">
+      <div class="tools">
+        <div class="tool-group"><p class="tg-h">Alerts in</p>
+          <ul>
+            <li><button class="key key--tile" type="button" data-tool="Datadog" aria-describedby="note-dd">Datadog</button><p class="tool-note" id="note-dd">Monitors arrive as signals. Lull groups them by service and tags, then pages whoever owns that service tonight.</p></li>
+            <li><button class="key key--tile" type="button" data-tool="Grafana" aria-describedby="note-gf">Grafana</button><p class="tool-note" id="note-gf">Alert rules post to Lull with their labels. Firing and resolved states stay in sync, so a recovered alert closes itself.</p></li>
+            <li><button class="key key--tile" type="button" data-tool="Alertmanager" aria-describedby="note-am">Prometheus Alertmanager</button><p class="tool-note" id="note-am">Point a receiver at Lull. Grouping and silences you already wrote in Alertmanager are respected.</p></li>
+            <li><button class="key key--tile" type="button" data-tool="Sentry" aria-describedby="note-se">Sentry</button><p class="tool-note" id="note-se">A new issue spike opens an incident with the release that introduced it already attached.</p></li>
+            <li><button class="key key--tile" type="button" data-tool="CloudWatch" aria-describedby="note-cw">Amazon CloudWatch</button><p class="tool-note" id="note-cw">Alarms come in through SNS. Lull maps each alarm to a service by its tags.</p></li>
+            <li><button class="key key--tile" type="button" data-tool="your API" aria-describedby="note-api">Webhook and API</button><p class="tool-note" id="note-api">Anything that can send JSON can page someone. The schema is one page long.</p></li>
+          </ul>
+        </div>
+        <div class="tool-group"><p class="tg-h">Talk</p>
+          <ul>
+            <li><button class="key key--tile" type="button" data-tool="Slack" aria-describedby="note-sl">Slack</button><p class="tool-note" id="note-sl">The incident message carries all four actions as buttons, and #inc channels open and archive themselves.</p></li>
+            <li><button class="key key--tile" type="button" data-tool="Teams" aria-describedby="note-mt">Microsoft Teams</button><p class="tool-note" id="note-mt">The same four actions as adaptive cards, for teams that live in Teams.</p></li>
+            <li><button class="key key--tile" type="button" data-tool="Zoom" aria-describedby="note-zm">Zoom</button><p class="tool-note" id="note-zm"><kbd class="cap">W</kbd> starts a bridge and posts the link in the war room channel.</p></li>
+          </ul>
+        </div>
+        <div class="tool-group"><p class="tg-h">Fix and record</p>
+          <ul>
+            <li><button class="key key--tile" type="button" data-tool="GitHub" aria-describedby="note-gh">GitHub</button><p class="tool-note" id="note-gh">Lull reads recent merges and deploys, so the war room invites whoever shipped last.</p></li>
+            <li><button class="key key--tile" type="button" data-tool="Argo CD" aria-describedby="note-ar">Argo CD</button><p class="tool-note" id="note-ar"><kbd class="cap">M</kbd> can sync a service back to its previous healthy revision after you confirm.</p></li>
+            <li><button class="key key--tile" type="button" data-tool="Jira" aria-describedby="note-ji">Jira</button><p class="tool-note" id="note-ji">Postmortem action items become tickets with an owner, a due date and a link back to the incident.</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="preview" id="preview" aria-live="polite">
+        <p class="pv-k">Inspecting</p>
+        <h3 class="pv-title" id="pvTitle">From Datadog</h3>
+        <p class="pv-body" id="pvBody">Monitors arrive as signals. Lull groups them by service and tags, then pages whoever owns that service tonight.</p>
+        <pre class="pv-code" id="pvCode" aria-hidden="true"></pre>
+      </div>
+    </div>
+    <p class="note">Integration names belong to their owners. This list is illustrative.</p>
+  </div>
+</section>
+
+<!-- ============ 7 · security ============ -->
+<section class="security doc" id="security" data-scene="security" data-flow>
+  <div class="frame">
+    <div class="sec-side">
+      <p class="stamp"><time>11:00</time> Security review</p>
+      <h2>Ready for the audit as well as the outage.</h2>
+    </div>
+    <div class="sec-body">
+      <p class="lede">Lull stores alert payloads, schedules and incident timelines. It does not need access to your production data, and it keeps no log contents unless someone attaches them to an incident.</p>
+      <ol class="audit">
+        <li><time>11:00:01</time>SSO with SAML or OIDC, and SCIM provisioning</li>
+        <li><time>11:00:02</time>Roles per service: who can page, acknowledge, roll back, or only watch</li>
+        <li><time>11:00:03</time>An audit log of every action, exportable to your SIEM</li>
+        <li><time>11:00:04</time>Data stored in the EU or the US, encrypted at rest and in transit</li>
+        <li><time>11:00:05</time>SOC 2 Type II report and a pen-test summary on request</li>
+      </ol>
+      <p class="callout">When Slack is down, paging still works. Pages go out by push, SMS and voice from two regions on separate providers, and you can acknowledge by replying to the text.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8 · pricing ============ -->
+<section class="pricing doc" id="pricing" data-scene="pricing" data-flow>
+  <div class="frame">
+    <div class="pr-head">
+      <div>
+        <p class="stamp"><time>14:00</time> Budget</p>
+        <h2>Pay for the people who get paged.</h2>
+        <p class="lede">Viewers and stakeholders are free on every plan.</p>
+      </div>
+      <div class="billing" role="group" aria-label="Billing period">
+        <button class="key key--paper key--sm" type="button" data-bill="m" aria-pressed="false">Monthly</button>
+        <button class="key key--paper key--sm" type="button" data-bill="a" aria-pressed="true">Annual, save 17%</button>
+      </div>
+    </div>
+
+    <div class="calc" role="group" aria-labelledby="seatsLabel">
+      <div class="calc-in">
+        <label for="seats" id="seatsLabel">How many people carry the pager?</label>
+        <div class="calc-row">
+          <button class="key key--paper calc-step" type="button" data-step="-1" aria-controls="seats" aria-label="Fewer responders"><kbd aria-hidden="true">−</kbd></button>
+          <input id="seats" type="number" inputmode="numeric" min="1" max="999" value="10" aria-describedby="calcOut">
+          <button class="key key--paper calc-step" type="button" data-step="1" aria-controls="seats" aria-label="More responders"><kbd aria-hidden="true">+</kbd></button>
+          <span class="calc-unit">Responders</span>
+        </div>
+      </div>
+      <div class="calc-sum">
+        <p class="calc-total" id="calcTotal" aria-hidden="true"><span class="calc-amt" id="calcAmt">$190</span><span class="calc-per">a month</span></p>
+        <p class="calc-out" id="calcOut" aria-live="polite">Team plan, billed annually: $190 a month for 10 responders.</p>
+      </div>
+    </div>
+
+    <div class="plans" id="plans">
+      <article class="plan" data-plan="free">
+        <h3>Free</h3>
+        <p class="pl-fit">For a team's first rotation.</p>
+        <p class="pl-price"><span class="amt" data-price data-m="0" data-a="0">$0</span><span class="per">up to 5 responders</span></p>
+        <ul>
+          <li>Up to 5 responders</li>
+          <li>One schedule and escalation policy</li>
+          <li>Push and email paging</li>
+          <li>Slack app with all four keys</li>
+          <li>30 days of history</li>
+        </ul>
+        <a class="key key--cta" href="#signup" data-dialog="signup"><span>Start free</span><kbd aria-hidden="true">↵</kbd></a>
+        <p class="micro">No credit card.</p>
+      </article>
+      <article class="plan plan--raised" data-plan="team">
+        <p class="pl-flag">Most teams start here</p>
+        <h3>Team</h3>
+        <p class="pl-fit">For teams with a real rotation.</p>
+        <p class="pl-price"><span class="amt" data-price data-m="23" data-a="19">$19</span><span class="per">per responder per month<span class="per-bill">, billed annually</span></span></p>
+        <p class="pl-plus">Everything in Free, plus:</p>
+        <ul>
+          <li>Unlimited schedules and escalation policies</li>
+          <li>SMS and voice paging</li>
+          <li>Runbooks and one-key rollback</li>
+          <li>A public status page</li>
+          <li>Postmortem drafts and action items</li>
+          <li>One year of history</li>
+        </ul>
+        <a class="key key--paper" href="#signup" data-dialog="signup"><span>Start a 14-day Team trial</span></a>
+      </article>
+      <article class="plan" data-plan="business">
+        <h3>Business</h3>
+        <p class="pl-fit">For several teams and a security review.</p>
+        <p class="pl-price"><span class="amt" data-price data-m="47" data-a="39">$39</span><span class="per">per responder per month<span class="per-bill">, billed annually</span></span></p>
+        <p class="pl-plus">Everything in Team, plus:</p>
+        <ul>
+          <li>SSO, SCIM and audit log</li>
+          <li>EU or US data residency</li>
+          <li>Reliability and downtime-cost reports</li>
+          <li>99.95% uptime SLA</li>
+          <li>Unlimited history</li>
+        </ul>
+        <a class="key key--ghost" href="#demo" data-dialog="demo"><span>Book a demo</span></a>
+      </article>
+    </div>
+
+    <div class="terms">
+      <p>Over 200 responders, or need a relay inside your own network? We'll quote it. <a href="#demo" data-dialog="demo">Talk to sales</a>.</p>
+      <p>Cancel any time on monthly billing. Annual plans are refunded for unused months within the first 60 days.</p>
+    </div>
+
+    <div class="compare-wrap" tabindex="0" role="region" aria-label="Compare plans">
+      <table class="compare">
+        <caption>Compare plans</caption>
+        <thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Free</th><th scope="col">Team</th><th scope="col">Business</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Responders</th><td>Up to 5</td><td>Unlimited</td><td>Unlimited</td></tr>
+          <tr><th scope="row">Viewers and stakeholders</th><td>Free</td><td>Free</td><td>Free</td></tr>
+          <tr><th scope="row">Paging</th><td>Push, email</td><td>Push, email, SMS, voice</td><td>Push, email, SMS, voice</td></tr>
+          <tr><th scope="row">Slack and Teams apps</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+          <tr><th scope="row">Keyboard actions</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+          <tr><th scope="row">Schedules and escalation</th><td>One</td><td>Unlimited</td><td>Unlimited</td></tr>
+          <tr><th scope="row">Runbooks and rollback</th><td class="no">No</td><td>Yes</td><td>Yes</td></tr>
+          <tr><th scope="row">Status page</th><td class="no">No</td><td>Public</td><td>Public and private</td></tr>
+          <tr><th scope="row">Postmortem drafts</th><td class="no">No</td><td>Yes</td><td>Yes</td></tr>
+          <tr><th scope="row">Reliability and cost reports</th><td class="no">No</td><td class="no">No</td><td>Yes</td></tr>
+          <tr><th scope="row">SSO, SCIM, audit log</th><td class="no">No</td><td class="no">No</td><td>Yes</td></tr>
+          <tr><th scope="row">Data residency</th><td>US</td><td>US</td><td>EU or US</td></tr>
+          <tr><th scope="row">Uptime SLA</th><td class="no">None</td><td>99.9%</td><td>99.95%</td></tr>
+          <tr><th scope="row">History</th><td>30 days</td><td>1 year</td><td>Unlimited</td></tr>
+          <tr><th scope="row">Support</th><td>Community</td><td>Email, next business day</td><td>Named contact, one-hour reply on SEV-1</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9 · faq ============ -->
+<section class="faq doc" id="faq" data-scene="faq" data-flow>
+  <div class="frame">
+    <div class="faq-side">
+      <p class="stamp"><time>16:20</time> Questions</p>
+      <h2>Questions from the people who sign off</h2>
+    </div>
+    <div class="qa">
+      <details><summary>What counts as a responder?</summary><p>Anyone who can be paged. People who only read incidents, follow the status page or get the weekly report are viewers, and viewers are free.</p></details>
+      <details><summary>What if Slack, or Lull itself, goes down?</summary><p>Paging does not depend on Slack. Push, SMS and voice go out from two regions on separate providers, and you can acknowledge by replying to the text. Our own status lives on a separate domain and provider.</p></details>
+      <details><summary>Can we bring our current schedules?</summary><p>Yes. Import schedules and escalation policies from a CSV or through the API, then run Lull next to your current pager for two weeks before you switch.</p></details>
+      <details><summary>Do the keys work on a phone?</summary><p>The four actions are buttons in the app and on the push notification, so you can acknowledge from the lock screen. In Slack they are buttons on the incident message.</p></details>
+      <details><summary>Do we need runbooks before M does anything?</summary><p>No. Without a runbook, <kbd class="cap">M</kbd> opens the last deploys for the service with a revert button beside each one. With a runbook, it runs the step you attached and asks you to confirm first.</p></details>
+      <details><summary>Who writes the postmortem?</summary><p>Your team does. Lull lays out a draft from the timeline: alerts, messages, deploys and graphs, in order. It leaves the cause and the action items for you to confirm, and it never names a person as the cause.</p></details>
+      <details><summary>How long does setup take?</summary><p>Connecting one alert source, one schedule and Slack usually takes an afternoon. Business plans include a guided setup call.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 · quiet (final) ============ -->
+<section class="quiet" data-scene="quiet" data-hold data-still="0.9" style="--length: 130">
+  <div class="frame">
+    <div class="quiet-copy">
+      <p class="stamp"><time>23:00</time> Quiet</p>
+      <h2>Go back to sleep.</h2>
+      <p class="sub" id="finalLine">Connect one alert source and one schedule today, and the next page goes to the right person.</p>
+      <div class="ctas">
+        <a class="key key--cta" href="#signup" data-dialog="signup"><span>Start free</span><kbd aria-hidden="true">↵</kbd></a>
+        <a class="key key--ghost" href="#demo" data-dialog="demo"><span>Book a demo</span></a>
+      </div>
+      <p class="micro">Free for up to 5 responders. No credit card.</p>
+    </div>
+    <div class="feed feed--quiet" aria-label="Live feed, after the incident">
+      <div class="feed-bar">
+        <span class="feed-live"><i class="feed-dot" aria-hidden="true"></i>Live feed</span>
+        <span class="feed-src">datadog · grafana · sentry</span>
+      </div>
+      <svg class="spark" viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true"><path class="spark-limit" d="M0 30 H400"/><path class="spark-line" d="M0 62 L40 61 L80 62.5 L120 61.5 L160 62 L200 61 L240 62 L280 61.5 L320 62.5 L360 61.5 L400 62"/></svg>
+      <ol class="feed-log feed-log--still">
+        <li><time>09:41</time> Postmortem for INC-2417 reviewed, 2 action items</li>
+        <li><time>11:20</time> OPS-881 merged: connection pool back to 50</li>
+        <li><time>18:00</time> Handoff note written for tonight's on-call</li>
+        <li><time>23:00</time> Nothing firing</li>
+      </ol>
+      <div class="inc-row inc-row--quiet">
+        <span class="inc-dot" aria-hidden="true"></span>
+        <span class="inc-id">INC-2417</span>
+        <span class="inc-what">Resolved, postmortem filed</span>
+        <span class="inc-who">On call tonight: Sam Ito</span>
+      </div>
+    </div>
+    <div class="hero-word">
+      <p class="status-word big" id="quietWord" aria-label="Incident status: Quiet">Quiet.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p class="fiction">Lull is a fictional product made for a design demo. Every company, person, figure and price on this page is illustrative.</p>
+    <nav aria-label="Footer"><a href="#drill">Product tour</a><a href="#pricing">Pricing</a><a href="#security">Security</a><a href="#faq">FAQ</a></nav>
+    <p class="colo">Set in Bricolage Grotesque and Spline Sans Mono.</p>
+  </div>
+</footer>
+
+<!-- ============ dialogs ============ -->
+<dialog class="sheet" id="sheet" aria-labelledby="sheetH">
+  <div class="sheet-in">
+    <h2 id="sheetH">Keyboard shortcuts</h2>
+    <dl class="sc">
+      <div><dt><kbd class="cap">A</kbd></dt><dd>Acknowledge</dd></div>
+      <div><dt><kbd class="cap">W</kbd></dt><dd>Open the war room</dd></div>
+      <div><dt><kbd class="cap">M</kbd></dt><dd>Roll back</dd></div>
+      <div><dt><kbd class="cap">R</kbd></dt><dd>Resolve</dd></div>
+      <div><dt><kbd class="cap">U</kbd></dt><dd>Replay the drill</dd></div>
+      <div><dt><kbd class="cap">?</kbd></dt><dd>Open this sheet</dd></div>
+      <div><dt><kbd class="cap">Esc</kbd></dt><dd>Close</dd></div>
+    </dl>
+    <p class="sheet-k">Jump to</p>
+    <nav class="sheet-nav" aria-label="Jump to"><a href="#drill">Drill</a><a href="#roles">Roles</a><a href="#wiring">Integrations</a><a href="#security">Security</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+    <form method="dialog"><button class="key key--sm" type="submit"><kbd aria-hidden="true">Esc</kbd><span>Close</span></button></form>
+  </div>
+</dialog>
+
+<dialog class="sheet form-sheet" id="formSheet" aria-labelledby="formH">
+  <form class="sheet-in" id="leadForm" novalidate>
+    <h2 id="formH">Start free</h2>
+    <p class="form-note" id="formNote">Free for up to 5 responders. No credit card.</p>
+    <label for="f-email">Work email</label>
+    <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="e.g. priya@yourco.dev">
+    <div class="team-field">
+      <label for="f-team">Team name</label>
+      <input id="f-team" name="team" type="text" autocomplete="organization">
+    </div>
+    <div class="demo-only">
+      <label for="f-size">Team size</label>
+      <select id="f-size" name="size"><option>1 to 10 responders</option><option>11 to 50 responders</option><option>51 to 200 responders</option><option>More than 200</option></select>
+    </div>
+    <p class="form-err" id="formErr" role="alert"></p>
+    <div class="form-actions">
+      <button class="key key--cta" type="submit" id="formSubmit"><span class="m-signup">Create workspace</span><span class="m-demo">Request a demo</span><span class="m-signin">Email me a link</span><kbd aria-hidden="true">↵</kbd></button>
+      <button class="key key--ghost key--sm" type="button" id="formClose"><span>Close</span></button>
+    </div>
+    <p class="form-next"><span class="m-signup">Your workspace opens with a sample schedule and this drill, so you can try the four keys before connecting anything.</span><span class="m-demo">We reply within one business day.</span><span class="m-signin">The link works once and expires after 15 minutes.</span></p>
+    <p class="form-done" id="formDone" hidden>This is a demo page, so nothing was sent and no account was created.</p>
+  </form>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script type="module" src="./assets/app.js"></script>
+</body>
+</html>

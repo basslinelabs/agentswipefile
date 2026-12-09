@@ -1,0 +1,282 @@
+{
+  "runId": "2026-12-07-cinematic-ui",
+  "retrievedAt": "2026-12-07T17:28:00Z",
+  "sources": [
+    {
+      "id": "about",
+      "path": "sources/about.body",
+      "bytes": 22942,
+      "sha256": "7e4ccc3fa63bf0f93f0377ea036153b47de48c49d8f721bb51b02cb5c6a07ed7"
+    },
+    {
+      "id": "changelog",
+      "path": "sources/changelog.body",
+      "bytes": 35633,
+      "sha256": "0e4dbbc5f272dc9e87527d4848256161ed82c4e3fcaedad0991f704849958846"
+    },
+    {
+      "id": "commits",
+      "path": "sources/commits.json",
+      "bytes": 17624,
+      "sha256": "9afd56457ab221125d31f01d40c2aa675fe9af156e6f1d4fba92862c560825aa"
+    },
+    {
+      "id": "contributors",
+      "path": "sources/contributors.json",
+      "bytes": 1007,
+      "sha256": "bd1365eda83cf72a1dec02bbea9ecb11334f1085a45da0ce39bb8d2976525b5d"
+    },
+    {
+      "id": "demo-lockwork",
+      "path": "sources/demo-lockwork.body",
+      "bytes": 20141,
+      "sha256": "526e70fa127c5a0a025b4406fa63c67ecfbeeff0b22ab14f08839a104fba232e"
+    },
+    {
+      "id": "demo-lull",
+      "path": "sources/demo-lull.body",
+      "bytes": 36823,
+      "sha256": "c925c7c8c6d8599561e78871c5ece97c66badb6c2b854651f2131bc939f6d3da"
+    },
+    {
+      "id": "demo-purser",
+      "path": "sources/demo-purser.body",
+      "bytes": 18730,
+      "sha256": "15c0f77293fda5f337aeacfb2d66c2db417558cc8ab343f9858de248da26011c"
+    },
+    {
+      "id": "directors",
+      "path": "sources/directors.body",
+      "bytes": 19921,
+      "sha256": "87e9cf56614a25108d9b9c250933a1bf72844f62b4b1ceef9ee583d503af7878"
+    },
+    {
+      "id": "docs",
+      "path": "sources/docs.body",
+      "bytes": 29920,
+      "sha256": "5124dcfcdf38fa8c0543163ad5127d026ce5b92e69d83a7a61314595c0b6979e"
+    },
+    {
+      "id": "faq",
+      "path": "sources/faq.body",
+      "bytes": 29461,
+      "sha256": "fa06d71a58c97357dd968c49cfed7e64b77f13f128311ff7bbbde21878ddca63"
+    },
+    {
+      "id": "favicon",
+      "path": "sources/favicon.body",
+      "bytes": 388,
+      "sha256": "8d43a9a8a4fe52d50c779e33c5674e13a945c3315137f0a0e64419627f361ff4"
+    },
+    {
+      "id": "gallery",
+      "path": "sources/gallery.body",
+      "bytes": 29676,
+      "sha256": "e6c91f04b0e73559178ade3ab0b4d2cb3f89a84effda9e58374998a3a367d550"
+    },
+    {
+      "id": "getting-started",
+      "path": "sources/getting-started.body",
+      "bytes": 30618,
+      "sha256": "aaa4f8d69f4428df7903c5873663bb0b3f9ee79bff0564a48d21b798d56a2e53"
+    },
+    {
+      "id": "home",
+      "path": "sources/home.body",
+      "bytes": 57837,
+      "sha256": "aa11f8fc4f5b8d5ff55cfd6a21714977afadeb6f65a4693b40103ff37b04be79"
+    },
+    {
+      "id": "license-api",
+      "path": "sources/license-api.json",
+      "bytes": 2410,
+      "sha256": "fc3ab37951064700c07d8730b912f5bd87dddd9a46ba1ccf375a0fc0e757aa22"
+    },
+    {
+      "id": "license-raw",
+      "path": "sources/license-raw.body",
+      "bytes": 1056,
+      "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
+    },
+    {
+      "id": "operator",
+      "path": "sources/operator.body",
+      "bytes": 120800,
+      "sha256": "737e4fea94dae6de73096a3e6340e7ab57ed06e79bf537a83c897af1ed3b4f17"
+    },
+    {
+      "id": "readme-api",
+      "path": "sources/readme-api.json",
+      "bytes": 16505,
+      "sha256": "e4a68a89ad104238216db3508a4f4c8375faf1498adf0466cef4ee744c8adc9c"
+    },
+    {
+      "id": "readme-raw",
+      "path": "sources/readme-raw.body",
+      "bytes": 11371,
+      "sha256": "b7e114eb7e1ea7b90a0d4a71b9ef8f3174447531b3ee727044349c22ac86916b"
+    },
+    {
+      "id": "repo",
+      "path": "sources/repo.json",
+      "bytes": 6076,
+      "sha256": "990002cbb76806de91247d1f5358df9405fa5ecf62e9f476957d10c300f0205e"
+    },
+    {
+      "id": "skill-raw",
+      "path": "sources/skill-raw.body",
+      "bytes": 13744,
+      "sha256": "458415bbfc4b73f12a5e72998288ccb5e907b610e9301745f7ab890f5f21be3b"
+    },
+    {
+      "id": "skills-sh",
+      "path": "sources/skills-sh.body",
+      "bytes": 47558,
+      "sha256": "ca61f21e20609ca105f1289d1dbdb4c8f9776325ead24242f50fa9755de0c1b1"
+    },
+    {
+      "id": "treat-lockwork",
+      "path": "sources/treat-lockwork.body",
+      "bytes": 47830,
+      "sha256": "e7c2790276f532dc1b12ed7633810572c42ec21830d258b9480bd2b48d8026ed"
+    },
+    {
+      "id": "tree",
+      "path": "sources/tree.json",
+      "bytes": 19704,
+      "sha256": "044fb22d2e2c88981300a304c12a3f70a02ca5ea67fbead1c448851e0add58bd"
+    },
+    {
+      "id": "zh-gallery",
+      "path": "sources/zh-gallery.body",
+      "bytes": 27635,
+      "sha256": "afc9df7bd869e01d933bc12d2c885acadd9588dd625f4c0d48a760d6d47a233f"
+    },
+    {
+      "id": "live-catalog",
+      "path": "sources/live-catalog.json",
+      "bytes": 1578754,
+      "sha256": "eecb64d49675613318153ed0b3afa7d87edde656131a4a1f08540381db5a718b",
+      "note": "Public catalog resourceCount 137, cinematic-ui absent. Retrieved 2026-12-07."
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-identity",
+      "field": "url",
+      "sourceId": "home",
+      "excerpt": "canonical https://cinematicskill.com/",
+      "decision": "documented",
+      "rationale": "Homepage canonical and title name Cinematic UI."
+    },
+    {
+      "id": "claim-repo",
+      "field": "workflow.integrations.skills",
+      "sourceId": "repo",
+      "excerpt": "full_name akseolabs-seo/cinematic-ui, homepage https://cinematicskill.com/, default_branch master, license MIT, pushed_at 2026-11-29T11:23:33Z, stargazers_count 144, forks_count 30, created_at 2026-04-03T19:50:54Z",
+      "decision": "documented",
+      "rationale": "GitHub API for the repository linked from the site."
+    },
+    {
+      "id": "claim-contributor",
+      "field": "workflow.limitations",
+      "sourceId": "contributors",
+      "excerpt": "akseolabs-seo, 5 contributions, only listed login",
+      "decision": "documented",
+      "rationale": "Contributors API returned one account."
+    },
+    {
+      "id": "claim-version",
+      "field": "name",
+      "sourceId": "skill-raw",
+      "excerpt": "metadata version 2.11.0, edition Cinematic UI 2.0 — Director's Cut",
+      "decision": "documented",
+      "rationale": "SKILL.md front matter matches the README title and the 2026-11-29 changelog heading."
+    },
+    {
+      "id": "claim-license",
+      "field": "workflow.pricing.freeAccess",
+      "sourceId": "faq",
+      "excerpt": "Is Cinematic UI free? Yes. It is open source under the MIT licence.",
+      "decision": "documented",
+      "rationale": "FAQ plus the MIT LICENSE file. No subscription price was on the pages reviewed."
+    },
+    {
+      "id": "claim-clients",
+      "field": "workflow.platforms",
+      "sourceId": "getting-started",
+      "excerpt": "Claude Code clone into ~/.claude/skills/cinematic-ui. Codex CLI clone into ~/.codex/skills/cinematic-ui.",
+      "decision": "documented",
+      "rationale": "Getting started and the FAQ name those two clone paths. The README also names Cursor and Gemini CLI on the skills.sh install line."
+    },
+    {
+      "id": "claim-gallery-en",
+      "field": "editorialNote",
+      "sourceId": "gallery",
+      "excerpt": "The rushes · 6 rolls. Lockwork, Purser, Lull, Odd Lot, Lattice (Matrix cut), Lattice (Miyazaki cut). Every production is a fictional brand.",
+      "decision": "documented",
+      "rationale": "English gallery title and six rolls. Three live demos returned HTTP 200: lockwork, purser, lull."
+    },
+    {
+      "id": "claim-gallery-zh",
+      "field": "editorialNote",
+      "sourceId": "zh-gallery",
+      "excerpt": "樣片 · 4 卷",
+      "decision": "documented",
+      "rationale": "Traditional Chinese gallery shows four productions. 6+4 matches the README count of ten live sites."
+    },
+    {
+      "id": "claim-operator",
+      "field": "editorialNote",
+      "sourceId": "about",
+      "excerpt": "I'm AK, founder of AK SEO Labs.",
+      "decision": "documented",
+      "rationale": "About page links AK SEO Labs to https://akseolabs.com. Gallery footer: © 2026 AK SEO Labs."
+    },
+    {
+      "id": "claim-mcp",
+      "field": "workflow.capabilities.mcp",
+      "sourceId": "faq",
+      "excerpt": "Which agents does it work with? Claude Code and Codex CLI ... point it at SKILL.md.",
+      "decision": "not_established",
+      "rationale": "No MCP server, API, Figma plugin, or browser extension is documented for this skill. Runware is an optional third-party image key, not this product's API."
+    },
+    {
+      "id": "claim-tiers",
+      "field": "workflow.pricing.plans",
+      "sourceId": "readme-raw",
+      "excerpt": "Quick, Standard, Flagship",
+      "decision": "documented",
+      "rationale": "These are production depths in the README and SKILL.md, not priced plans."
+    },
+    {
+      "id": "claim-companions",
+      "field": "workflow.limitations",
+      "sourceId": "about",
+      "excerpt": "It is a series: websites with Cinematic UI, promo films with Cinematic Cut, presentations with Cinematic PPT. The other two will join this site later.",
+      "decision": "not_established",
+      "rationale": "Named as later companions. Not listed as current installable skills."
+    },
+    {
+      "id": "claim-connection",
+      "field": "workflow.integrations.connectionTested",
+      "sourceId": "readme-raw",
+      "excerpt": "npx skills add and git clone are documented.",
+      "decision": "not_established",
+      "rationale": "connectionTested stays false. No install or script was run."
+    }
+  ],
+  "samples": [
+    "https://cinematicskill.com/demos/lockwork/",
+    "https://cinematicskill.com/demos/purser/",
+    "https://cinematicskill.com/demos/lull/",
+    "https://cinematicskill.com/gallery/lockwork/"
+  ],
+  "notRun": [
+    "npx skills add",
+    "git clone of the skill",
+    "npm i playwright-core",
+    "node scripts",
+    "blender"
+  ]
+}

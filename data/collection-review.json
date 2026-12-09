@@ -8,9 +8,9 @@
   "brand-identity":["rebrand-gallery","deck-gallery","godly","a1-gallery","maxibestof","brand-guidelines-brandguidelines-net","brand-new-underconsideration"],
   "motion-interactions":["mobbin","landing-love","60fps-design","page-flows","ui-sources","detail","details-so","appllama","paywallpro"],
   "design-context":["getdesign-ai","getdesign-md","devault-design-md","katagami","curated","inspo-mcp","ui-ux-pro-max"],
-  "agent-skills":["marketing-skills","before-click","ui-skills","skills-sh","appllama","curated","awesome-claude-code","awesome-agent-skills","anthropic-skills","awesome-llm-apps","awesome-copilot","ui-ux-pro-max","img2threejs","video-shotcraft","hyperframes","remotion","lemo-opuscar","diagram-design"],
+  "agent-skills":["marketing-skills","before-click","ui-skills","skills-sh","appllama","curated","awesome-claude-code","awesome-agent-skills","anthropic-skills","awesome-llm-apps","awesome-copilot","ui-ux-pro-max","img2threejs","video-shotcraft","hyperframes","remotion","lemo-opuscar","diagram-design","cinematic-ui"],
   "prompts":["jiro","kage","prettysites","katagami","prompts-chat","adpromptlab","openai-cookbook","claude-cookbooks","fabric-patterns","raycast-prompt-explorer","lemo-opuscar"],
-  "repos":["awesome-mcp-servers","impeccable","taste-skill","awesome-claude-code","awesome-agent-skills","anthropic-skills","awesome-selfhosted","free-for-dev","public-apis","awesome-llm-apps","openalternative","awesome-copilot","mcp-reference-servers","awesome-claude-code-subagents","openai-cookbook","claude-cookbooks","fabric-patterns","ui-ux-pro-max","mcp-for-blender","img2threejs","video-shotcraft","hyperframes","penpot","remotion","lemo-opuscar","diagram-design"]
+  "repos":["awesome-mcp-servers","impeccable","taste-skill","awesome-claude-code","awesome-agent-skills","anthropic-skills","awesome-selfhosted","free-for-dev","public-apis","awesome-llm-apps","openalternative","awesome-copilot","mcp-reference-servers","awesome-claude-code-subagents","openai-cookbook","claude-cookbooks","fabric-patterns","ui-ux-pro-max","mcp-for-blender","img2threejs","video-shotcraft","hyperframes","penpot","remotion","lemo-opuscar","diagram-design","cinematic-ui"]
  },
  "sectionCoverage":{
   "getdesign-ai":["hero","pricing","footer","cta"],
@@ -68,6 +68,7 @@
   "remotion":"remotion.dev and github.com/remotion-dev/remotion are the same product. Official skills live in remotion-dev/skills and are cited here, not listed separately. Repos and Agent skills. The MCP docs mark the MCP as deprecated.",
   "lemo-opuscar":"Code-made film styles. Repos, Agent skills, and Prompts. Demo films are CC BY 4.0; code is MIT.",
   "diagram-design":"Installable diagram skill. Repos and Agent skills, with review before installing. The icon is the GitHub account image.",
+  "cinematic-ui":"cinematicskill.com and github.com/akseolabs-seo/cinematic-ui are the same project. Installable skill on the public master branch. Repos and Agent skills. The English gallery is six fictional-brand demos, not a third-party landing-page library, so Landing pages and Website sections were not assigned.",
   "adspy":"Ads, social posts, and an agent connector. Public pages document Meta and Google ads plus organic TikTok, YouTube, and Instagram posts, with hook, format, and transcript analysis where analysis is available. MCP is a documented capability for Claude, Claude Code, and Codex, not an agent-skill or design-context collection. No website-section coverage. Distinct from Minea at minea.com/adspy and from AdSpy at adspy.com."
  }
 }

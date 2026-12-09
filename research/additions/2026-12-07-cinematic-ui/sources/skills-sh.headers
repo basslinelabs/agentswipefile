@@ -1,0 +1,36 @@
+HTTP/2 308 
+cache-control: public, max-age=0, must-revalidate
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com https://vercel.live; script-src-elem 'self' 'unsafe-inline' https://va.vercel-scripts.com https://vercel.live; style-src 'self' 'unsafe-inline' https://vercel.live; img-src 'self' data: blob: https://vercel.com https://vercel.live; connect-src 'self' https://vercel.live wss://ws-us3.pusher.com; font-src 'self' https://vercel.live https://assets.vercel.com; frame-src https://vercel.live; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://vercel.com
+content-type: text/plain
+date: Mon, 07 Dec 2026 17:29:26 GMT
+location: https://www.skills.sh/akseolabs-seo/cinematic-ui
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=https://www.skills.sh/akseolabs-seo/cinematic-ui
+server: Vercel
+strict-transport-security: max-age=63072000
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-vercel-id: cle1::49589-1796664566009-ac133b2d134a
+
+HTTP/2 200 
+age: 0
+cache-control: public, max-age=0, must-revalidate
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com https://vercel.live; script-src-elem 'self' 'unsafe-inline' https://va.vercel-scripts.com https://vercel.live; style-src 'self' 'unsafe-inline' https://vercel.live; img-src 'self' data: blob: https://vercel.com https://vercel.live; connect-src 'self' https://vercel.live wss://ws-us3.pusher.com; font-src 'self' https://vercel.live https://assets.vercel.com; frame-src https://vercel.live; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://vercel.com
+content-type: text/html; charset=utf-8
+date: Mon, 07 Dec 2026 17:29:26 GMT
+etag: "6ggujsaxnu10o2"
+link: </_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/immutable/media/ee6db54b00f87578-s.p.02nmhx5ck_ir6.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/immutable/media/github-light.40-1am_m4clzg.svg>; rel=preload; as="image", </_next/static/immutable/media/github-dark.07nj0hyg1zjm_.svg>; rel=preload; as="image"
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: region=us; Path=/; Expires=Tue, 08 Dec 2026 17:29:26 GMT; Max-Age=86400
+strict-transport-security: max-age=63072000
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-matched-path: /[owner]/[repo]
+x-nextjs-prerender: 1
+x-nextjs-stale-time: 300
+x-powered-by: Next.js
+x-vercel-cache: MISS
+x-vercel-id: cle1::iad1::4qgcj-1796664566047-bfac70feb146
+

@@ -40,7 +40,9 @@ def main():
     assert DOCUMENT['schemaVersion'] == '1.0'
     slugs = [resource['slug'] for resource in RESOURCES]
     assert list(DOCUMENT['resources']) == slugs
-    assert len(slugs) == len(set(slugs)) == 137
+    # 137 records before Cinematic UI, plus that one addition.
+    assert len(slugs) == len(set(slugs)) == 138
+    assert 'cinematic-ui' in slugs
     source_side = []
     for resource in RESOURCES:
         assert 'starterPrompts' not in resource

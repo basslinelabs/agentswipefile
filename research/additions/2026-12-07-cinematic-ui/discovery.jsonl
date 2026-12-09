@@ -1,0 +1,3 @@
+{"retrievedAt":"2026-12-07T17:28:00Z","tool":"supplied input","query":null,"url":"https://cinematicskill.com/","note":"Approved inbound. No open-web discovery pass. Live catalog checked the same day."}
+{"retrievedAt":"2026-12-07T17:28:00Z","tool":"curl","url":"https://agentswipefile.com/catalog.json","status":200,"note":"resourceCount 137, cinematic-ui absent. Local catalog matched."}
+{"retrievedAt":"2026-12-07T17:28:00Z","tool":"gh api","url":"https://github.com/akseolabs-seo/cinematic-ui","status":200,"note":"Public repo. MIT. master. 144 stars. 30 forks. One listed contributor."}

@@ -3,8 +3,8 @@
   "name": "Agent Swipe File",
   "url": "https://agentswipefile.com",
   "generatedFrom": "data/resources.json",
-  "updatedAt": "2026-11-10",
-  "resourceCount": 137,
+  "updatedAt": "2026-12-07",
+  "resourceCount": 138,
   "maxLimit": 25,
   "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
   "categories": [
@@ -60,13 +60,13 @@
       "id": "context",
       "label": "Agent context",
       "url": "https://agentswipefile.com/libraries/context/",
-      "count": 47
+      "count": 48
     },
     {
       "id": "design",
       "label": "Design assets",
       "url": "https://agentswipefile.com/libraries/design/",
-      "count": 26
+      "count": 27
     }
   ],
   "tags": [
@@ -87,7 +87,7 @@
         "subcategory",
         "collection"
       ],
-      "count": 23,
+      "count": 24,
       "url": "https://agentswipefile.com/collections/agent-skills/"
     },
     {
@@ -200,7 +200,7 @@
       "kinds": [
         "collection"
       ],
-      "count": 26,
+      "count": 27,
       "url": "https://agentswipefile.com/collections/repos/"
     }
   ],
@@ -3212,6 +3212,29 @@
       ],
       "reviewBeforeInstalling": false,
       "lastChecked": "2026-11-10"
+    },
+    {
+      "id": "cinematic-ui",
+      "name": "Cinematic UI",
+      "url": "https://agentswipefile.com/resources/cinematic-ui/",
+      "officialUrl": "https://cinematicskill.com/",
+      "description": "A free MIT skill that has a coding agent cast a director, write a shot list for each section, and check the rendered frames.",
+      "kind": "Cinematic design skill",
+      "bestFor": [
+        "Casting a director for a first homepage",
+        "Screening rendered frames before a page handoff",
+        "Running the site and the app as separate productions"
+      ],
+      "categories": [
+        "design",
+        "context"
+      ],
+      "tags": [
+        "agent-skills",
+        "repos"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-12-07"
     }
   ]
 }
