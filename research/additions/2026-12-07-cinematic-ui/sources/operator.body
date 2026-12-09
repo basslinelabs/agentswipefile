@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-6ZDW195KD8');
+      (function(){
+        var s = document.createElement('script');
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-6ZDW195KD8';
+        s.async = true;
+        if ('requestIdleCallback' in window) {
+          requestIdleCallback(function(){ document.head.appendChild(s); });
+        } else {
+          setTimeout(function(){ document.head.appendChild(s); }, 2000);
+        }
+      })();
+    </script>
+    <link rel="preload" href="https://akseolabs.com/wp-content/themes/akseolabs/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="https://akseolabs.com/wp-content/themes/akseolabs/assets/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <title>AKSEO Labs — 技術派 SEO 顧問與搜尋研究</title>
+<meta name="description" content="AKSEO Labs 是技術派 SEO 顧問服務，以中文協助海內外企業整理網站架構、內容主題、技術與品牌搜尋。AK 自 2016 年起投入 SEO，熟悉大型、多語系網站與程式化 SEO。" />
+<link rel="canonical" href="https://akseolabs.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="AKSEO Labs — 技術派 SEO 顧問與搜尋研究" />
+<meta property="og:description" content="AKSEO Labs 是技術派 SEO 顧問服務，以中文協助海內外企業整理網站架構、內容主題、技術與品牌搜尋。AK 自 2016 年起投入 SEO，熟悉大型、多語系網站與程式化 SEO。" />
+<meta property="og:url" content="https://akseolabs.com/" />
+<meta property="og:image" content="https://akseolabs.com/og-default.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:site_name" content="AKSEO Labs" />
+<meta property="og:locale" content="zh_TW" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AKSEO Labs — 技術派 SEO 顧問與搜尋研究" />
+<meta name="twitter:description" content="AKSEO Labs 是技術派 SEO 顧問服務，以中文協助海內外企業整理網站架構、內容主題、技術與品牌搜尋。AK 自 2016 年起投入 SEO，熟悉大型、多語系網站與程式化 SEO。" />
+<meta name="twitter:image" content="https://akseolabs.com/og-default.png" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+
+<link rel='stylesheet' id='akseo-v4-base-css' href='https://akseolabs.com/wp-content/themes/akseolabs/assets/v4-base.css?ver=1795839012' media='all' />
+<link rel='stylesheet' id='akseo-v4-css' href='https://akseolabs.com/wp-content/themes/akseolabs/assets/v4/v4.css?ver=1795838886' media='all' />
+<link rel='stylesheet' id='akseo-v4-dock-css' href='https://akseolabs.com/wp-content/themes/akseolabs/assets/v4/command-dock.css?ver=1795872040' media='all' />
+  </head>
+  <body class="min-h-screen flex flex-col v4" data-route="/">
+        <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[9999] focus:bg-accent-green focus:text-black focus:px-4 focus:py-2 focus:rounded-lg focus:text-sm focus:font-semibold">跳到主要內容</a>
+
+        <div class="v4-progress" data-v4-progress aria-hidden="true"></div>
+<nav class="v4-nav" aria-label="主要導覽">
+  <div class="v4-nav__in">
+    <a class="v4-nav__brand" href="/" aria-label="AKSEO Labs 首頁"><img src="/logo.svg" alt="AKSEO Labs" width="122" height="32" /></a>
+    <div class="v4-nav__links">
+              <a href="/services">SEO 服務</a>
+              <a href="/tools">SEO 工具</a>
+              <a href="/glossary/">SEO 詞彙表</a>
+              <a href="/blog">研究文章</a>
+              <a href="/evidence">公開紀錄</a>
+              <a href="/about">關於 AK</a>
+              <a href="/faq">常見問題</a>
+          </div>
+    <div class="v4-nav__end">
+      <button id="nav-search-btn" class="v4-nav__search" aria-label="搜尋"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><span>搜尋</span><kbd>⌘K</kbd></button>
+      <a class="v4-btn v4-btn--sm" href="/#v4-cta">取得案例與價格</a>
+      <button id="nav-search-btn-mobile" class="v4-nav__icon" aria-label="搜尋"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button>
+      <button id="mobile-toggle" class="v4-nav__icon v4-nav__burger" aria-label="開啟選單" aria-expanded="false"><svg class="v4-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+  <div id="mobile-menu" inert class="v4-nav__menu" style="max-height: 0; overflow: hidden; pointer-events: none; transition: max-height 0.3s ease;">
+          <a class="mobile-link" href="/services">SEO 服務</a>
+          <a class="mobile-link" href="/tools">SEO 工具</a>
+          <a class="mobile-link" href="/glossary/">SEO 詞彙表</a>
+          <a class="mobile-link" href="/blog">研究文章</a>
+          <a class="mobile-link" href="/evidence">公開紀錄</a>
+          <a class="mobile-link" href="/about">關於 AK</a>
+          <a class="mobile-link" href="/faq">常見問題</a>
+      </div>
+</nav>
+        <main id="main-content" class="flex-1 w-full relative z-10 pt-16 overflow-x-clip">
+<div class="v4-home" data-v4-home>
+
+  <section class="v4-hero" aria-labelledby="home-title">
+    <canvas class="v4-rain" data-v4-rain aria-hidden="true"></canvas>
+    <div class="v4-hero__in">
+      <svg class="v4-mark" data-v4-mark viewBox="0 0 244 68" role="img" aria-label="AKSEO Labs">
+        <defs>
+          <clipPath id="v4-flask"><path d="M29 19v16L15 56c-2 4 1 8 5 8h32c4 0 7-4 5-8L43 35V19z" /></clipPath>
+          <linearGradient id="v4-liquid" x1="0" y1="40" x2="0" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2bffb6" /><stop offset="1" stop-color="#00b377" /></linearGradient>
+        </defs>
+        <g clip-path="url(#v4-flask)">
+          <g class="v4-mark__liquid">
+            <path class="v4-mark__wave" fill="url(#v4-liquid)" d="M-36 47q9-3.4 18 0t18 0 18 0 18 0 18 0 18 0 18 0 18 0V72H-36z" />
+          </g>
+          <circle class="v4-mark__bub" cx="30" cy="60" r="2.1" />
+          <circle class="v4-mark__bub" cx="38" cy="62" r="1.6" />
+          <circle class="v4-mark__bub" cx="44" cy="61" r="1.3" />
+        </g>
+        <path d="M26 14h20v5H26z" fill="none" stroke="#f5f7fa" stroke-width="2.6" stroke-linejoin="round" />
+        <path d="M29 19v16L15 56c-2 4 1 8 5 8h32c4 0 7-4 5-8L43 35V19" fill="none" stroke="#f5f7fa" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+        <g class="v4-mark__nodes"><path d="M27.5 10.4 33 8.8M39 8.8l5.5 1.6" stroke="#f5f7fa" stroke-width="1.2" stroke-linecap="round" /><circle cx="36" cy="8" r="3.2" fill="#00e599" stroke="#f5f7fa" stroke-width="1.3" /><circle cx="25" cy="11" r="2.4" fill="#00cc88" stroke="#f5f7fa" stroke-width="1" /><circle cx="47" cy="11" r="2.4" fill="#00cc88" stroke="#f5f7fa" stroke-width="1" /></g>
+        <text x="72" y="46" font-size="30" font-weight="800"><tspan fill="#fff">AK</tspan><tspan fill="#00e599">SEO</tspan><tspan fill="#8b98a0" font-size="22" font-weight="700"> Labs</tspan></text>
+      </svg>
+
+      <p class="v4-eyebrow">AK SEO Labs · 技術派 SEO 顧問與搜尋研究</p>
+      <h1 id="home-title"><span>自然流量卡住時，</span><strong>先找出最值得做的事。</strong></h1>
+
+      <div class="v4-home-search" data-home-search>
+  <p class="v4-ghost" aria-hidden="true"><span>搜尋</span><b data-v4-query>我的網站要先處理什麼？</b><i></i></p>
+  <div class="v4-home-tabs" role="tablist" aria-label="選擇搜尋方式" hidden>
+          <button type="button" role="tab" id="home-tab-lead" aria-controls="home-panel-lead" aria-selected="true" tabindex="0">索取案例與報價</button>
+          <button type="button" role="tab" id="home-tab-knowledge" aria-controls="home-panel-knowledge" aria-selected="false" tabindex="-1">站內知識搜尋</button>
+          <button type="button" role="tab" id="home-tab-tools" aria-controls="home-panel-tools" aria-selected="false" tabindex="-1">SEO 工具快找</button>
+      </div>
+
+  <div id="home-panel-lead" role="tabpanel" aria-labelledby="home-tab-lead">
+    <form action="/api/waitlist" method="post" data-waitlist data-loc="search-hero" class="v4-form">
+      <input type="text" name="website" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <div class="v4-sb" data-v4-sb>
+        <svg class="v4-sb__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>        <input id="search-home-email" type="email" name="email" autocomplete="email" placeholder="留下 Email，查看案例與合作價格範圍" aria-label="留下 Email，查看案例與合作價格範圍" required />
+        <button type="submit"><span>取得案例與價格</span><kbd>ENTER</kbd></button>
+      </div>
+      <p class="v4-form__msg" data-waitlist-msg>我會寄出案例、合作方式與價格範圍；你看完再決定是否回覆。資料只用於這次索取，你可隨時退訂。<a href="/privacy">隱私權政策</a></p>
+    </form>
+  </div>
+
+  <div id="home-panel-knowledge" class="v4-home-results" role="tabpanel" aria-labelledby="home-tab-knowledge" data-home-knowledge data-dock-blocker hidden>
+    <label class="v4-sb">
+      <svg class="v4-sb__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>      <input type="search" aria-label="搜尋站內知識" aria-controls="home-knowledge-results" placeholder="試試「搜尋意圖」或「canonical」" autocomplete="off" maxlength="100" />
+    </label>
+    <p class="v4-home-results__status" role="status">搜尋研究文章、工具與 SEO 詞彙。</p>
+    <ul id="home-knowledge-results" class="v4-home-results__list" aria-label="站內搜尋結果" hidden></ul>
+    <nav class="v4-home-results__links" aria-label="瀏覽站內資源">
+      <a href="/blog">研究文章</a><a href="/tools">工具清冊</a>
+      <a href="/glossary/">SEO 詞彙表</a>    </nav>
+          <script type="application/json" data-home-glossary>[{"url":"\/glossary\/ai-overviews\/","title":"AI 摘要（AI Overviews）是什麼？出現條件、引用來源與常見誤解","excerpt":"AI 摘要是 Google 搜尋在部分查詢上，用 AI 生成一段摘要回答，並在旁邊附上來源連結的功能。","type":"glossary"},{"url":"\/glossary\/ai-seo\/","title":"AI SEO 意思與定義：範圍與和傳統 SEO 的分別","excerpt":"AI SEO是業界對兩件事的統稱：用 AI 工具協助做 SEO 工作，以及讓內容在 AI 回答中被提及與引用。","type":"glossary"},{"url":"\/glossary\/geo\/","title":"生成式引擎最佳化（GEO）意思與定義：範圍與和 SEO 的差異","excerpt":"生成式引擎最佳化是調整內容，讓生成式搜尋工具更容易引用或提到你網站的做法，概念出自 2023 年的同名論文。","type":"glossary"},{"url":"\/glossary\/query-fan-out\/","title":"查詢扇出（Query Fan-Out）意思與定義：運作機制與對內容的影響","excerpt":"查詢扇出是搜尋系統把一個問題拆成多個相關的子查詢，分頭檢索各子題的資料，再合併成一份回答的做法。","type":"glossary"},{"url":"\/glossary\/token\/","title":"詞元（Token）意思與定義：定義與中英文計算差異","excerpt":"詞元是語言模型處理文字時使用的基本單位，模型先把文字切成詞元再運算，輸入輸出的長度與費用也以詞元計算。","type":"glossary"},{"url":"\/glossary\/sitelinks\/","title":"網站連結（Sitelinks）是什麼？顯示條件與控制方式","excerpt":"網站連結是 Google 在部分自然搜尋結果的主連結下，自動顯示的一組同網站連結，讓人直接前往相關頁面。","type":"glossary"},{"url":"\/glossary\/title-link\/","title":"標題連結（Title Link）是什麼？生成規則與常見改寫原因","excerpt":"標題連結是 Google 搜尋結果中可以點進頁面的主標題文字，由系統根據網頁及其他可用來源自動選擇並生成。","type":"glossary"},{"url":"\/glossary\/content-marketing\/","title":"內容行銷（Content Marketing）是什麼？定義與和 SEO 的關係","excerpt":"內容行銷是持續製作對明確受眾有用的內容，藉此吸引並留住他們，最後促成對企業有利的行動。","type":"glossary"},{"url":"\/glossary\/entity\/","title":"實體（Entity）是什麼？定義與在搜尋中的角色","excerpt":"實體是搜尋引擎能辨認的獨立對象，例如人、公司、地點或產品，可用名稱、屬性與關係和同名的其他事物區分開來。","type":"glossary"},{"url":"\/glossary\/entity-seo\/","title":"實體 SEO（Entity SEO）意思與定義：做法與適用情境","excerpt":"實體 SEO是圍繞品牌、人物或主題等實體規劃內容，並用一致的名稱與結構化資料，讓搜尋引擎確認你寫的是哪一個實體。","type":"glossary"},{"url":"\/glossary\/knowledge-graph\/","title":"知識圖譜（Knowledge Graph）是什麼？資料來源與和實體的關係","excerpt":"知識圖譜是把人、地點、作品等事物當成節點，再用有意義的關係把它們連起來，讓電腦能查詢事物之間關聯的資料庫。","type":"glossary"},{"url":"\/glossary\/meta-description\/","title":"中繼描述（Meta Description）是什麼？寫法與長度","excerpt":"中繼描述是寫在網頁 head 裡的一段 meta 標籤文字，用來概述這一頁的內容，Google 有時會拿它當搜尋結果下方的摘要。","type":"glossary"},{"url":"\/glossary\/semantic-seo\/","title":"語意 SEO（Semantic SEO）是什麼？定義與做法","excerpt":"語意 SEO是依讀者需求與主題裡的實體、屬性和關係來規劃內容的做法，目的是讓頁面完整回答問題，也讓搜尋引擎更容易看懂內容在談什麼。","type":"glossary"},{"url":"\/glossary\/title-tag\/","title":"標題標籤（Title Tag）是什麼？寫法與長度","excerpt":"標題標籤是寫在網頁 head 裡的 title 元素，替頁面取一個名字，會顯示在瀏覽器分頁，也是搜尋結果標題的主要來源。","type":"glossary"},{"url":"\/glossary\/search-intent\/","title":"搜尋意圖（Search Intent）意思與定義：四種類型與判斷方式","excerpt":"搜尋意圖是使用者輸入某個搜尋字詞時真正想完成的事，常見類型有找資訊、前往特定網站、比較選項，以及購買或申請。","type":"glossary"},{"url":"\/glossary\/ctr\/","title":"點擊率（CTR）意思與定義：公式與基準值","excerpt":"點擊率是點擊次數占曝光次數的比例，用來衡量搜尋結果或廣告被看見之後，有多少比例被使用者點開。","type":"glossary"},{"url":"\/glossary\/da\/","title":"網域權威分數（DA）意思與定義：Moz 的算法與判讀","excerpt":"網域權威分數是 Moz 用連結資料與預測模型估算的 1 到 100 分指標，預測網域在搜尋結果中的相對排名競爭力。","type":"glossary"},{"url":"\/glossary\/dr\/","title":"DR 值是什麼？Ahrefs 網域評級怎麼看","excerpt":"DR（Domain Rating）是 Ahrefs 用自己的反向連結資料計算的網域評級，分數介於 0 到 100。它比較的是網域的連結實力，不能拿來當成 Google 對網站的評分。","type":"glossary"},{"url":"\/glossary\/rank-tracking\/","title":"排名追蹤（Rank Tracking）是什麼？做法與常見工具","excerpt":"排名追蹤是用固定的關鍵字、地區和裝置，定期記錄網站在搜尋結果中的名次與實際排名網址，藉此觀察排名變化的做法。","type":"glossary"},{"url":"\/glossary\/roi\/","title":"投資報酬率（ROI）是什麼？公式與例子","excerpt":"投資報酬率是用淨回報除以同一範圍的投入成本得到的百分比，表示每投入一份成本，淨賺回多少。","type":"glossary"},{"url":"\/glossary\/hreflang\/","title":"hreflang 標記是什麼？寫法與常見錯誤","excerpt":"hreflang 標記是寫在網頁裡的標記，告訴 Google 同一份內容有哪些語言或地區版本，讓搜尋結果把合適的版本給對的使用者。","type":"glossary"},{"url":"\/glossary\/gbp\/","title":"Google 商家檔案（GBP）是什麼？搜尋與地圖怎麼用","excerpt":"Google 商家檔案（GBP）是商家管理自己在 Google 搜尋與地圖上顯示資料的工具。店家可以更新營業時間、地址與服務，也能回覆顧客評論。","type":"glossary"},{"url":"\/glossary\/competitor-analysis\/","title":"競爭對手分析（Competitor Analysis）是什麼？步驟與常用指標","excerpt":"競爭對手分析是找出在同一批搜尋結果中與你爭奪曝光的網站，比較它們的頁面與做法，找出自己可以補強或做出差異的地方。","type":"glossary"},{"url":"\/glossary\/keyword-research\/","title":"關鍵字研究（Keyword Research）是什麼？流程與常用工具","excerpt":"關鍵字研究是找出目標受眾實際會搜尋的字詞，並分析搜尋量、意圖與競爭程度，據此決定網站該寫哪些頁面的研究工作。","type":"glossary"},{"url":"\/glossary\/long-tail-keyword\/","title":"長尾關鍵字（Long-tail Keyword）是什麼？定義與判斷方式","excerpt":"長尾關鍵字是搜尋量低、通常更長更具體的查詢，單一字詞的流量少，但數量龐大，意圖也通常更明確。","type":"glossary"},{"url":"\/glossary\/on-page-seo\/","title":"頁面 SEO（On-Page SEO）意思與定義：涵蓋項目","excerpt":"頁面 SEO是針對單一網頁本身所做的最佳化，包含內容、標題、描述、內部連結與圖片等，讓讀者與搜尋引擎都看懂這一頁在談什麼。","type":"glossary"},{"url":"\/glossary\/ranking-factor\/","title":"排名因素（Ranking Factor）是什麼？定義與官方說法","excerpt":"排名因素是搜尋引擎決定頁面先後順序時參考的條件或訊號，例如內容相關性、連結與頁面體驗，實際由多個系統組合運作，沒有單一公式。","type":"glossary"},{"url":"\/glossary\/seo\/","title":"搜尋引擎最佳化（SEO）意思與定義：運作方式與常見分支","excerpt":"搜尋引擎最佳化是調整網站的內容、技術與連結，讓搜尋引擎能找到並看懂網頁，使有需求的人在自然搜尋結果中更容易找到它的工作。","type":"glossary"},{"url":"\/glossary\/serp\/","title":"搜尋引擎結果頁（SERP）意思與定義：組成區塊與常見功能","excerpt":"搜尋引擎結果頁是使用者送出查詢後，搜尋引擎顯示的那一頁，除了一般網站連結，也可能有廣告、地圖、圖片與 AI 摘要。","type":"glossary"},{"url":"\/glossary\/seo-audit\/","title":"SEO 健檢（SEO Audit）是什麼？先查哪些問題","excerpt":"SEO 健檢是檢查網站的爬取、索引、內容和搜尋表現，找出妨礙自然搜尋的問題。健檢的結果應該告訴你哪些網址受影響、問題怎麼重現，以及先修哪一項。","type":"glossary"},{"url":"\/glossary\/seo-consultant\/","title":"SEO 顧問（SEO Consultant）意思與定義：職責與和代操的差異","excerpt":"SEO 顧問是協助企業診斷網站的搜尋問題、規劃優化策略，並指導或協助執行的專業人員。","type":"glossary"},{"url":"\/glossary\/technical-seo\/","title":"技術 SEO（Technical SEO）是什麼？涵蓋項目與檢查順序","excerpt":"技術 SEO是改善網站底層設定的工作，例如爬取、索引、轉址與速度，讓搜尋引擎能順利找到、讀懂並收錄頁面。","type":"glossary"},{"url":"\/glossary\/e-e-a-t\/","title":"經驗、專業、權威與可信度（E-E-A-T）是什麼？四個字母的意思與官方說法","excerpt":"經驗、專業、權威與可信度是 Google 品質評估指南用來判斷內容能否信任的四個面向，其中以可信度最重要。","type":"glossary"},{"url":"\/glossary\/ga4\/","title":"Google Analytics 4（GA4）是什麼？功能與和舊版的差異","excerpt":"Google Analytics 4是 Google 的網站與應用程式分析工具，以事件記錄使用者的瀏覽與互動，再用報表呈現流量來源與成果。","type":"glossary"},{"url":"\/glossary\/gsc\/","title":"Google 搜尋主控台（GSC）是什麼？主要報表與用途","excerpt":"Google 搜尋主控台是 Google 提供給網站經營者的工具，用來查看網站在 Google 搜尋的曝光、點擊、收錄狀況與問題通知。","type":"glossary"},{"url":"\/glossary\/psi\/","title":"PSI 分析是什麼？PageSpeed Insights 報告怎麼讀","excerpt":"PageSpeed Insights（PSI）是 Google 用來檢查網址效能的免費工具。報告會列 Lighthouse 的模擬測試，有足夠資料時也會提供真實使用者的體驗。","type":"glossary"},{"url":"\/glossary\/301-redirect\/","title":"301 永久轉址（301 Redirect）意思與定義：設定方式與適用情境","excerpt":"301 永久轉址是伺服器回應舊網址時，告訴瀏覽器與搜尋引擎該頁已永久搬到新網址的 HTTP 回應。","type":"glossary"},{"url":"\/glossary\/redirect\/","title":"轉址（Redirect）是什麼？類型與寫法","excerpt":"轉址是網站在瀏覽器或爬蟲請求某個網址時，把它帶往另一個網址的機制，可用於永久搬移或暫時改道。","type":"glossary"},{"url":"\/glossary\/canonical-tag\/","title":"標準網址標籤（Canonical Tag）是什麼？寫法與 Google 的判斷","excerpt":"標準網址標籤是寫在網頁頁首的 HTML 標記，用來告訴搜尋引擎，相同或非常相似的多個網址中，你希望哪一個當作代表網址。","type":"glossary"},{"url":"\/glossary\/core-web-vitals\/","title":"CWV 是什麼？LCP、INP、CLS 各在量什麼","excerpt":"核心網頁指標（CWV）是 Google 用來衡量網頁體驗的一組指標。LCP 看主要內容載入，INP 看操作後的回應，CLS 看畫面有沒有突然位移。","type":"glossary"},{"url":"\/glossary\/crawling\/","title":"爬取是什麼？Crawling 和建立索引的差別","excerpt":"爬取（crawling）是搜尋引擎的爬蟲向伺服器請求網址、取回網頁內容的過程。爬蟲可以透過連結或 sitemap 發現網址，抓到頁面後才有資料評估是否建立索引。","type":"glossary"},{"url":"\/glossary\/cls\/","title":"累計版面配置位移（CLS）是什麼？公式與門檻","excerpt":"累計版面配置位移是核心網頁指標之一，衡量頁面載入與瀏覽期間可見元素非預期移動的程度，分數越低越穩定。","type":"glossary"},{"url":"\/glossary\/indexing\/","title":"建立索引（Indexing）是什麼？流程與常見未收錄原因","excerpt":"建立索引是搜尋引擎分析爬到的頁面內容，再決定是否存進索引資料庫的步驟，頁面要先被收錄，才有機會出現在搜尋結果。","type":"glossary"},{"url":"\/glossary\/inp\/","title":"INP 是什麼？怎麼衡量網頁互動延遲","excerpt":"INP（Interaction to Next Paint）衡量使用者操作網頁後，畫面下一次更新花了多久。它看的是整次造訪期間的互動延遲，挑一個偏慢的互動當代表。","type":"glossary"},{"url":"\/glossary\/json-ld\/","title":"JSON-LD 格式是什麼？寫法與常見類型","excerpt":"JSON-LD 格式是用 JSON 描述可互相連結資料的格式，網頁用它說明名稱、類型、屬性，以及不同對象之間的關係。","type":"glossary"},{"url":"\/glossary\/lcp\/","title":"最大內容繪製（LCP）是什麼？計算方式與門檻","excerpt":"最大內容繪製是核心網頁指標之一，衡量從開始載入頁面，到可見範圍內最大的圖片、影片畫面或文字區塊呈現所需的時間。","type":"glossary"},{"url":"\/glossary\/log-file-analysis\/","title":"伺服器日誌分析（Log File Analysis）是什麼？看哪些欄位與用途","excerpt":"伺服器日誌分析是讀取網站伺服器記錄下來的每一筆請求，統計爬蟲實際來過哪些網址、得到什麼回應的分析方法。","type":"glossary"},{"url":"\/glossary\/robots-txt\/","title":"robots.txt 檔案意思與定義：寫法與指令","excerpt":"robots.txt 檔案是放在網站根目錄的純文字檔，用來告訴遵守規範的爬蟲哪些路徑可以抓取、哪些不要抓取。","type":"glossary"},{"url":"\/glossary\/structured-data\/","title":"結構化資料（Structured Data）是什麼？定義與常見格式","excerpt":"結構化資料是用標準化格式與詞彙，明確標出網頁內容與其中對象和屬性的標記，讓搜尋引擎能更準確讀懂頁面。","type":"glossary"},{"url":"\/glossary\/schema-org\/","title":"Schema.org 詞彙是什麼？定義與和結構化資料的關係","excerpt":"Schema.org 詞彙是 Google、Microsoft、Yahoo 與 Yandex 共同維護的一套詞彙表，規定網頁資訊可以標成哪些類型與欄位。","type":"glossary"},{"url":"\/glossary\/site-architecture\/","title":"網站架構（Site Architecture）是什麼？層級原則與常見型態","excerpt":"網站架構是網站把頁面分成哪些類別、放在哪個層級，並用導覽、麵包屑與站內連結串起來的整體安排。","type":"glossary"},{"url":"\/glossary\/site-migration\/","title":"網站遷移（Site Migration）是什麼？類型與風險檢查","excerpt":"網站遷移是更換網域、主機、網址結構或內容平台，把網站搬到新環境的過程，搬動時要設定轉址來保住原有的連結與流量。","type":"glossary"},{"url":"\/glossary\/xml-sitemap\/","title":"XML 網站地圖（XML Sitemap）意思與定義：格式與提交方式","excerpt":"XML 網站地圖是列出網站網址與更新日期的 XML 檔案，讓搜尋引擎更容易發現網站希望被收錄的頁面。","type":"glossary"},{"url":"\/glossary\/search-index\/","title":"索引庫（Search Index）是什麼？定義與運作方式","excerpt":"索引庫是搜尋引擎爬取網頁後整理儲存的資料庫，裡面有各頁的文字、標記與代表網址等資訊，使用者搜尋時系統就從這裡找出結果。","type":"glossary"},{"url":"\/glossary\/internal-link\/","title":"內部連結（Internal Link）是什麼？定義與配置原則","excerpt":"內部連結是從網站的一個頁面指向同一網站另一個頁面的超連結，讓讀者與爬蟲都能在頁面之間移動。","type":"glossary"},{"url":"\/glossary\/aeo\/","title":"答案引擎最佳化（AEO）是什麼？和 GEO、LLMO 的差異與適用範圍","excerpt":"答案引擎最佳化是把網站內容寫成搜尋摘要、語音助理與 AI 對話能直接採用的答案，讓系統找得到、引得到的做法。","type":"glossary"},{"url":"\/glossary\/llmo\/","title":"大型語言模型最佳化（LLMO）是什麼？定義分歧與做法界線","excerpt":"大型語言模型最佳化是業界對「讓網站內容更容易被大型語言模型找到、理解與引用」這類做法的統稱，沒有官方定義。","type":"glossary"},{"url":"\/glossary\/llms-txt\/","title":"LLM 網站文字清單檔（llms.txt）是什麼？檔案格式與 Google 的態度","excerpt":"LLM 網站文字清單檔是放在網站根目錄的 llms.txt 文字檔，用 Markdown 列出網站的重點內容與文件連結，供 AI 工具快速讀取。","type":"glossary"},{"url":"\/glossary\/panda\/","title":"熊貓演算法（Google Panda）是什麼？推出時間線與現況","excerpt":"熊貓演算法是 Google 在 2011 年推出的搜尋排名改動，目的是讓原創、資訊充分的頁面比低價值或大量複製的頁面更容易被找到。","type":"glossary"},{"url":"\/glossary\/penguin\/","title":"企鵝演算法是什麼？Google 怎麼處理連結垃圾","excerpt":"企鵝演算法是 Google 在 2012 年推出、用來降低連結操弄效果的排名系統。2016 年它併入 Google 的核心排名系統，企鵝不再以獨立一批更新運作。","type":"glossary"},{"url":"\/glossary\/hummingbird\/","title":"蜂鳥演算法（Hummingbird）是什麼？2013 年改版重點與影響","excerpt":"蜂鳥演算法是 Google 在 2013 年推出的搜尋排名系統大改版，重點是理解整句查詢的意思，而不只是比對查詢裡的單一關鍵字。","type":"glossary"},{"url":"\/glossary\/pagerank\/","title":"網頁排名演算法（PR）是什麼？計算概念、專利與現況","excerpt":"網頁排名演算法是 Google 創辦人在 1998 年發表的連結分析方法，依「誰連到這一頁、連過來的頁面有多重要」來估算頁面的重要程度。","type":"glossary"},{"url":"\/glossary\/rankbrain\/","title":"RankBrain 排名系統是什麼？推出背景與在排名中的角色","excerpt":"RankBrain 排名系統是 Google 在 2015 年公開的機器學習排名系統，用來理解詞語和概念的關係，讓用詞不同但意思相近的查詢找到相關結果。","type":"glossary"},{"url":"\/glossary\/featured-snippet\/","title":"精選摘要（Featured Snippet）是什麼？出現條件與常見類型","excerpt":"精選摘要是 Google 在搜尋結果中以方塊顯示的一小段網頁內容，用來直接回答使用者的問題，並附上來源網頁的連結。","type":"glossary"},{"url":"\/glossary\/knowledge-panel\/","title":"Google 知識面板（Knowledge Panel）是什麼？","excerpt":"Google 知識面板是搜尋結果中自動整理人物、組織或地點資料的資訊框。它會把名稱、簡介、圖片等資料放在一起，讓搜尋者辨認自己找的是哪個對象。","type":"glossary"},{"url":"\/glossary\/people-also-ask\/","title":"其他人也問了（PAA）是什麼？運作方式與觀察用法","excerpt":"其他人也問了是 Google 搜尋結果中可展開的一組相關問題，點開問題時會顯示簡短答案，並可能附上一個來源頁面。","type":"glossary"},{"url":"\/glossary\/rich-result\/","title":"複合式搜尋結果是什麼？怎麼測試 Rich Results","excerpt":"複合式搜尋結果是在一般搜尋結果上加顯星等、價格或活動日期等資訊的版型。支援的結構化資料能讓網頁具備顯示資格，實際顯示與否由 Google 決定。","type":"glossary"},{"url":"\/glossary\/topical-authority\/","title":"主題權威（Topical Authority）是什麼？提出者與評估方式","excerpt":"主題權威是業界形容網站在特定主題上持續提供完整、可信又彼此連結的內容，逐步成為相關資訊來源的概念。","type":"glossary"},{"url":"\/glossary\/topical-map\/","title":"主題地圖（Topical Map）是什麼？提出者與建置步驟","excerpt":"主題地圖是依網站角色與主題，事先規劃每一頁回答什麼問題、屬於哪一組、彼此如何連結的內容架構，也稱內容藍圖。","type":"glossary"},{"url":"\/glossary\/information-gain\/","title":"資訊增益是什麼？怎麼看內容有沒有多給答案","excerpt":"資訊增益是相對已有資料，額外提供了多少能幫讀者理解或判斷的新資訊。寫內容時，可以把同一問題的既有答案放在旁邊，看看這頁有沒有新增值得查證的細節、數據或做法。","type":"glossary"},{"url":"\/glossary\/cloaking\/","title":"偽裝內容（Cloaking）是什麼？判定標準與常見型態","excerpt":"偽裝內容是網站向搜尋引擎與一般訪客顯示不同內容，並藉此誤導使用者或操弄排名的行為，屬於 Google 垃圾內容政策。","type":"glossary"},{"url":"\/glossary\/content-farm\/","title":"內容農場（Content Farm）是什麼？怎麼辨認","excerpt":"內容農場是把大量頁面當成流量來源，反覆生產低成本、低原創性或低實用性內容的網站俗稱。Google 的垃圾內容政策另有「大規模內容濫用」規範，重點是大量製作頁面的目的和內容價值。","type":"glossary"},{"url":"\/glossary\/keyword-stuffing\/","title":"關鍵字堆砌（Keyword Stuffing）是什麼？怎樣算過度與修正方式","excerpt":"關鍵字堆砌是在網頁上不自然地塞入大量關鍵字、地名或數字，試圖影響搜尋結果排名的做法。","type":"glossary"},{"url":"\/glossary\/pbn\/","title":"私人部落格網路（PBN）是什麼？運作方式與風險","excerpt":"私人部落格網路是同一人或團體控制的一批網站，常用有舊連結的過期網域建立，專門放連結導向目標網站來影響排名。","type":"glossary"},{"url":"\/glossary\/black-hat-seo\/","title":"黑帽 SEO（Black Hat SEO）是什麼？常見手法與後果","excerpt":"黑帽 SEO是用欺騙讀者或操弄搜尋引擎的手法換取排名，例如偽裝內容、隱藏文字與買賣連結，違反搜尋引擎的垃圾內容政策。","type":"glossary"},{"url":"\/glossary\/keyword-cannibalization\/","title":"關鍵字蠶食（Keyword Cannibalization）是什麼？","excerpt":"關鍵字蠶食是同站多個頁面在競逐同一種搜尋需求，原本該回答的頁面可能拿不到穩定曝光。同一查詢出現兩頁時，要先看兩頁在回答的是同一件事，還是各有分工。","type":"glossary"},{"url":"\/glossary\/ymyl\/","title":"攸關金錢或生命的主題（YMYL）是什麼？涵蓋範圍與品質要求","excerpt":"攸關金錢或生命的主題是 Google 品質評估指南中的分類，指內容一旦出錯，就可能嚴重傷害讀者健康、財務、安全或社會福祉的主題。","type":"glossary"},{"url":"\/glossary\/meta-robots-tag\/","title":"Meta Robots 標籤（Meta Robots Tag）是什麼？寫法與常用指令","excerpt":"Meta Robots 標籤是放在 HTML head 裡給搜尋引擎爬蟲讀取的 meta 指令，可以指定這一頁是否被收錄，以及摘要能怎麼顯示。","type":"glossary"},{"url":"\/glossary\/open-graph\/","title":"OG 標籤（Open Graph）是什麼？標記寫法與社群預覽","excerpt":"OG 標籤是 Open Graph 協定的 meta 標籤，網站用它指定網址被貼到社群或聊天軟體時要顯示的標題、說明與圖片。","type":"glossary"},{"url":"\/glossary\/soft-404\/","title":"軟性 404（Soft 404）是什麼？成因與偵測方式","excerpt":"軟性 404是網址對 Google 回傳 200 成功狀態，頁面內容卻是「找不到」或幾乎空白，Google 因此當成錯誤頁處理的情況。","type":"glossary"},{"url":"\/glossary\/ttfb\/","title":"第一個位元組時間（TTFB）是什麼？計算位置與判讀基準","excerpt":"第一個位元組時間是從瀏覽器送出請求，到收到伺服器回應第一個位元組所花的時間，用來判斷網站回應速度。","type":"glossary"},{"url":"\/glossary\/nofollow\/","title":"不追蹤連結（nofollow）是什麼？寫法與 sponsored、ugc 的分別","excerpt":"不追蹤連結是加上 rel=\u0022nofollow\u0022 的超連結，用來請搜尋引擎不要把這條連結當成網站對目的頁的一般推薦。","type":"glossary"},{"url":"\/glossary\/noindex\/","title":"noindex 是什麼？寫法與和 robots.txt 的分別","excerpt":"noindex是寫在頁面或 HTTP 回應裡的指令，告訴搜尋引擎不要把這個頁面收錄，也不要放進搜尋結果。","type":"glossary"},{"url":"\/glossary\/anchor-text\/","title":"錨文字（Anchor Text）是什麼？類型與配置原則","excerpt":"錨文字是超連結中可以點擊的那段文字，用來告訴讀者與搜尋引擎，這個連結點進去會到什麼樣的頁面。","type":"glossary"},{"url":"\/glossary\/disavow\/","title":"拒絕連結工具（Disavow）是什麼？什麼情況才用","excerpt":"拒絕連結工具是向 Google 提交網址或網域清單，請它評估網站時忽略這些反向連結的進階工具。Google 建議只在大量可疑連結已造成或可能造成人工處置，而且移除不了時使用。","type":"glossary"},{"url":"\/glossary\/content-hub\/","title":"Content Hub 是什麼？內容中心怎麼分工","excerpt":"內容中心（Content Hub）是同一主題的入口和一組互相連結的內容，例如指南、教學與工具。入口讓讀者知道有哪些問題可以往下查，子頁則各自把其中一個任務講完。","type":"glossary"},{"url":"\/glossary\/pillar-page\/","title":"Pillar Page 是什麼？支柱頁和子頁怎麼分工","excerpt":"支柱頁（Pillar Page）是一個大主題的總覽頁，先給讀者理解全貌需要的基本答案。細節由各自的子頁回答，支柱頁在讀者需要更深入的地方連過去。","type":"glossary"},{"url":"\/glossary\/topic-cluster\/","title":"主題集群（Topic Cluster）是什麼？結構與內部連結做法","excerpt":"主題集群是把一個主題拆成一頁總覽（支柱頁）與多個子題頁，並用內部連結互相串起來的內容組織方式。","type":"glossary"},{"url":"\/glossary\/bounce-rate\/","title":"跳出率（Bounce Rate）是什麼？公式與判讀","excerpt":"跳出率是 Google Analytics 4 中未達參與條件的網站或應用程式工作階段，占全部工作階段的百分比。","type":"glossary"},{"url":"\/glossary\/conversion-rate\/","title":"轉換率（CVR）是什麼？公式與判讀","excerpt":"轉換率是完成指定目標（購買、填表單、預約等）的人數或工作階段，占同一群訪客總數的比例，用來看網站讓人完成任務的能力。","type":"glossary"},{"url":"\/glossary\/cro\/","title":"CRO 是什麼？轉換率最佳化怎麼做","excerpt":"CRO（Conversion Rate Optimization）是找出訪客在哪一步卡住，再用量測和測試改善轉換流程的方法。要先定義所謂的轉換，例如完成購買、送出表單或預約，再比較修改前後的結果。","type":"glossary"},{"url":"\/glossary\/dwell-time\/","title":"搜尋停留時間（Dwell Time）是什麼？定義與常見誤解","excerpt":"搜尋停留時間是使用者點進搜尋結果後，到回到搜尋頁或做出下一個搜尋動作之間的時間，是資訊檢索研究中的行為指標。","type":"glossary"},{"url":"\/glossary\/organic-traffic\/","title":"自然搜尋流量（Organic Traffic）是什麼？計算範圍與判讀","excerpt":"自然搜尋流量是使用者從搜尋引擎的自然搜尋結果（不含廣告）點進網站的造訪量，可用點擊或工作階段計算。","type":"glossary"},{"url":"\/glossary\/pageviews\/","title":"Pageview 是什麼？瀏覽次數和使用者數的差別","excerpt":"Pageview 指一次網頁瀏覽，在 GA4 以 page_view 事件記錄。同一個人再開一次同一頁，瀏覽次數可以再加一，使用者數不會因此多一個人。","type":"glossary"},{"url":"\/glossary\/search-volume\/","title":"搜尋量（Search Volume）是什麼？數字來源與判讀","excerpt":"搜尋量是某個關鍵字在特定搜尋引擎、地區與期間被搜尋的次數或估計次數，通常以月平均表示，用來估計需求大小。","type":"glossary"},{"url":"\/glossary\/share-of-voice\/","title":"搜尋聲量占比（SOV）是什麼？公式與判讀","excerpt":"搜尋聲量占比是在一組固定追蹤的關鍵字中，某網站的搜尋點擊或能見度，占整個市場加總的百分比。","type":"glossary"},{"url":"\/glossary\/zero-click-search\/","title":"零點擊搜尋（Zero-Click Search）是什麼？比例與對流量的影響","excerpt":"零點擊搜尋是使用者在 Google 搜尋後沒有點擊任何結果就結束，可能是答案已在結果頁，也可能是放棄或改搜別的詞。","type":"glossary"},{"url":"\/glossary\/organic-search\/","title":"自然搜尋（Organic Search）是什麼？範圍與和付費搜尋的差異","excerpt":"自然搜尋是搜尋結果頁中依搜尋引擎排名顯示、不用付費購買版位的結果，使用者從這些結果點進網站，就算自然搜尋流量。","type":"glossary"},{"url":"\/glossary\/search-query\/","title":"搜尋字詞（Search Query）是什麼？和關鍵字的差異","excerpt":"搜尋字詞是使用者在搜尋引擎的輸入框裡實際打下的文字，可以是單一詞，也可以是一整句問題。","type":"glossary"},{"url":"\/glossary\/amp\/","title":"加速行動網頁（AMP）是什麼？現況與是否仍需要","excerpt":"加速行動網頁是 Google 主導推出的開源網頁格式，限制 HTML 與 JavaScript 的用法，讓行動裝置上的頁面載入得更快。","type":"glossary"},{"url":"\/glossary\/cdn\/","title":"內容傳遞網路（CDN）是什麼？運作方式與對 SEO 的影響","excerpt":"內容傳遞網路是分布在各地的伺服器網路，把網站的圖片、樣式等檔案快取在離訪客較近的節點，讓載入更快、減輕主機負擔。","type":"glossary"},{"url":"\/glossary\/infinite-scroll\/","title":"Infinite Scroll 是什麼？無限捲動如何被 Google 找到","excerpt":"無限捲動（Infinite Scroll）是使用者往下捲時，頁面自動載入下一批內容的設計。如果希望搜尋引擎也能發現後面的項目，要讓每一批有可直接開啟的網址和可爬取的連結。","type":"glossary"},{"url":"\/glossary\/javascript-seo\/","title":"JavaScript 搜尋最佳化（JavaScript SEO）是什麼？常見問題與檢查方法","excerpt":"JavaScript 搜尋最佳化是確保搜尋引擎能爬取、轉譯並索引由 JavaScript 產生的內容與連結的檢查與調整工作。","type":"glossary"},{"url":"\/glossary\/lazy-loading\/","title":"延遲載入（Lazy Loading）是什麼？寫法與對 SEO 的影響","excerpt":"延遲載入是先載入使用者一開始就會看到的內容，圖片、影片等其他資源等到快捲動到時才載入的網頁做法。","type":"glossary"},{"url":"\/glossary\/minification\/","title":"Minification 是什麼？程式碼精簡和壓縮的差別","excerpt":"Minification 是拿掉程式碼裡不影響執行的空白、註解等內容，縮小 HTML、CSS 或 JavaScript 的檔案。它改的是檔案內容，跟傳送時用 Brotli 或 gzip 再縮一次是不同步驟。","type":"glossary"},{"url":"\/glossary\/prerendering\/","title":"Prerender 是什麼？預先轉譯和 SSR 的差別","excerpt":"預先轉譯（prerendering）是先執行頁面並產出 HTML，再把產好的結果傳給瀏覽器。它和每次收到請求才運算的 SSR 不同，內容一更新就需要安排重新產出。","type":"glossary"},{"url":"\/glossary\/rwd\/","title":"響應式網頁設計（RWD）是什麼？寫法與 Google 的建議","excerpt":"響應式網頁設計是讓同一個網址、同一份 HTML 的網頁，依螢幕寬度自動調整版面與圖片，讓手機和電腦都好閱讀的設計方式。","type":"glossary"},{"url":"\/glossary\/server-log\/","title":"伺服器日誌（Server Log）是什麼？欄位內容與用途","excerpt":"伺服器日誌是網站伺服器依每次請求寫下的紀錄，讓管理者能查何時收到哪些請求，以及網站當時怎麼回應。","type":"glossary"},{"url":"\/glossary\/ssr\/","title":"SSR 是什麼？網站的伺服器端轉譯怎麼運作","excerpt":"SSR 在網站開發裡指伺服器端轉譯，先由伺服器產生頁面的 HTML，再交給瀏覽器。首份回應就能包含正文，瀏覽器仍可以接著執行 JavaScript，讓頁面可互動。","type":"glossary"},{"url":"\/glossary\/subdomain\/","title":"子網域（Subdomain）是什麼？和子目錄的取捨","excerpt":"子網域是網域名稱最前面再加上的一段名稱，例如 shop.example.com 裡的 shop，常用來把商店或說明中心放到獨立的主機。","type":"glossary"},{"url":"\/glossary\/url-slug\/","title":"網址代稱（URL Slug）是什麼？命名原則與寫法","excerpt":"網址代稱是網址路徑最後的那一段文字，例如 \/blog\/seo-guide 裡的 seo-guide，用來識別頁面內容。","type":"glossary"},{"url":"\/glossary\/user-agent\/","title":"使用者代理程式（UA）是什麼？字串格式與常見爬蟲","excerpt":"使用者代理程式是發出 HTTP 請求的軟體，瀏覽器或爬蟲會在請求標頭用一串文字表明自己的名稱與版本。","type":"glossary"},{"url":"\/glossary\/cosine-similarity\/","title":"餘弦相似度（Cosine Similarity）是什麼？公式與在語意比對的用法","excerpt":"餘弦相似度是用兩個向量夾角的餘弦值衡量方向接近程度的指標，範圍從負 1 到 1，常用來比較查詢與文件在語意向量空間中的相似程度。","type":"glossary"},{"url":"\/glossary\/information-retrieval\/","title":"資訊檢索（IR）是什麼？基本流程與核心概念","excerpt":"資訊檢索是從大量文件中，依使用者的查詢找出相關內容並排序呈現的技術與學科，搜尋引擎是它最常見的應用。","type":"glossary"},{"url":"\/glossary\/inverted-index\/","title":"倒排索引（Inverted Index）是什麼？搜尋怎麼找文件","excerpt":"倒排索引把一個詞對應到含有這個詞的文件清單，和從文件查出其詞項的正向索引方向相反。搜尋時可以先用查詢詞找到候選文件，再交給後續步驟排序。","type":"glossary"},{"url":"\/glossary\/lemmatization\/","title":"詞形還原（Lemmatization）是什麼？和詞幹提取的差異","excerpt":"詞形還原是把英文等語言中變化後的單字，依詞性與字典還原成原形的處理，例如把 went 與 going 都還原成 go。","type":"glossary"},{"url":"\/glossary\/ner\/","title":"命名實體辨識（NER）是什麼？運作方式與搜尋應用","excerpt":"命名實體辨識是從文字中找出人名、機構、地名、日期等特定對象，並標示它們類別的自然語言處理技術。","type":"glossary"},{"url":"\/glossary\/bm25\/","title":"Okapi BM25 排序函數是什麼？公式與參數","excerpt":"Okapi BM25 排序函數是搜尋引擎常用的文字相關性評分公式，依查詢詞在文件中的出現次數、詞的稀有程度與文件長度，替每份文件打分數。","type":"glossary"},{"url":"\/glossary\/reranking\/","title":"重排序（Reranking）是什麼？運作方式與常見模型","excerpt":"重排序是搜尋流程的第二階段，先用快速方法撈出一批候選資料，再用更精細的模型重新評分，把最相關的排到前面。","type":"glossary"},{"url":"\/glossary\/semantic-search\/","title":"語意搜尋（Semantic Search）是什麼？不只比對字面","excerpt":"語意搜尋是根據查詢的意思、語境與實體關係找資料的方法。兩個用字不同的問題也能找到相近結果，因為搜尋系統可以同時參考文字、同義關係或向量等線索。","type":"glossary"},{"url":"\/glossary\/stemming\/","title":"詞幹提取（Stemming）是什麼？常見演算法與限制","excerpt":"詞幹提取是用規則切掉詞尾變化，把 connected、connecting 這類詞還原成共同詞幹 connect 的文字處理方式。","type":"glossary"},{"url":"\/glossary\/stop-words\/","title":"Stop Words 是什麼？搜尋為何會略過停用詞","excerpt":"停用詞（Stop Words）是搜尋系統在處理文字時選擇略過的常見詞，例如英文的 the 或 of。哪些詞適合略過取決於語言和任務，完整片語有時仍要保留這些字才不會改變意思。","type":"glossary"},{"url":"\/glossary\/tf-idf\/","title":"詞頻與逆文件頻率（TF-IDF）是什麼？公式與例子","excerpt":"詞頻與逆文件頻率是替詞加權的方法，詞在某篇文件出現越多、在整批文件越少見，權重越高。","type":"glossary"},{"url":"\/glossary\/broken-link\/","title":"Broken Link 是什麼？怎麼查連結失效","excerpt":"失效連結（Broken Link）是原本指向某個資源，點開後卻到不了該資源的連結。常見原因是頁面搬家、拼錯網址或目的地回傳 404，修正前先查它實際通到哪裡。","type":"glossary"},{"url":"\/glossary\/external-link\/","title":"External Link 是什麼？外部連結與反向連結的差別","excerpt":"外部連結（External Link）是由本站頁面指向其他網站的連結，常用來引用來源或補充資料。同一個連結從被連到的網站看過去，則是指向它的反向連結。","type":"glossary"},{"url":"\/glossary\/share-of-model\/","title":"模型占有率（SoM）是什麼？定義與測量方式","excerpt":"模型占有率是在固定的一組問題下，統計某品牌在生成式 AI 的回答中被提到或推薦的比例，用來和競爭對手比較。","type":"glossary"},{"url":"\/glossary\/medic-update\/","title":"醫療更新（Medic Update）是什麼？2018 年更新與影響範圍","excerpt":"醫療更新是業界對 Google 2018 年 8 月 1 日廣泛核心更新的稱呼，因受影響網站以健康與醫療類居多而得名。","type":"glossary"},{"url":"\/glossary\/algorithmic-authorship\/","title":"演算法式寫作（Algorithmic Authorship）是什麼？提出者與運作方式","excerpt":"演算法式寫作是 Koray Tuğberk Gübür 提出的說法，指用固定規則規範句型與段落結構，讓大量內容的寫法保持一致。","type":"glossary"},{"url":"\/glossary\/central-entity\/","title":"中心實體（Central Entity）是什麼？一個站圍繞哪個對象","excerpt":"中心實體是特定主題地圖方法中，整組網站內容共同圍繞的主要對象。每一頁回答對象的不同面向，頁面上最主要在講什麼，和整站選的中心實體不一定一樣。","type":"glossary"},{"url":"\/glossary\/central-search-intent\/","title":"核心搜尋意圖（Central Search Intent）是什麼？提出者與定義","excerpt":"核心搜尋意圖是 Koray 的主題地圖方法裡，整組內容共同要滿足的那個主要搜尋任務，用來決定頁面該寫什麼、怎麼取捨。","type":"glossary"},{"url":"\/glossary\/contextual-border\/","title":"語境邊界（Contextual Border）是什麼？提出者與用法","excerpt":"語境邊界是語意 SEO 用來判斷內容該寫到哪裡為止的概念，出自 Koray 的框架，Google 沒有官方定義。","type":"glossary"},{"url":"\/glossary\/contextual-bridge\/","title":"語境橋接（Contextual Bridge）是什麼？提出者與寫法","excerpt":"語境橋接是用兩個主題共有的問題或屬性，把兩頁自然連起來，讓讀者知道為什麼要往下一頁走的概念。","type":"glossary"},{"url":"\/glossary\/contextual-flow\/","title":"語境流（Contextual Flow）是什麼？段落怎麼接才順","excerpt":"語境流是依讀者理解問題的順序安排內容，讓前一段的答案自然接到下一個問題。讀者先弄清楚名詞，再看到如何判斷或操作，比照關鍵字清單逐一鋪段落更容易跟上。","type":"glossary"},{"url":"\/glossary\/contextual-hierarchy\/","title":"情境階層（Contextual Hierarchy）是什麼？提出者與層級結構","excerpt":"情境階層是把主要情境與較窄的子情境排成上下層的方式，用來決定內容要寫在同一頁還是拆成獨立頁面。","type":"glossary"},{"url":"\/glossary\/contextual-vector\/","title":"語境向量（Contextual Vector）是什麼？提出者與用法","excerpt":"語境向量是一頁內容從標題到各層小標一路推進的方向與順序，用來讓整頁圍繞同一個主題不偏離。","type":"glossary"},{"url":"\/glossary\/cost-of-retrieval\/","title":"檢索成本（Cost of Retrieval）是什麼？提出者與概念","excerpt":"檢索成本是 Koray 用來說明搜尋引擎抓取、轉譯並理解一個網站要花多少資源的說法，網站越重複混亂，成本越高。","type":"glossary"},{"url":"\/glossary\/macro-context\/","title":"宏觀語境（Macro Context）是什麼？提出者與和微觀語境的分別","excerpt":"宏觀語境是 SEO 圈用來指一個頁面整體要談的主題與要完成的任務，頁面裡每一段內容都該圍繞它。","type":"glossary"},{"url":"\/glossary\/micro-context\/","title":"微觀語境（Micro Context）是什麼？提出者與和宏觀語境的分別","excerpt":"微觀語境是頁面中某個小節或段落各自處理的具體條件、屬性或情境，位在整頁宏觀語境之下，補上讀者需要的細節。","type":"glossary"},{"url":"\/glossary\/outer-section\/","title":"外圍區（Outer Section）是什麼？提出者與區塊配置","excerpt":"外圍區是主題地圖中環繞核心區的部分，放與核心主題相關、但不直接處理網站主要任務的周邊內容。","type":"glossary"},{"url":"\/glossary\/ranking-signal-consolidation\/","title":"排名訊號整合（Ranking Signal Consolidation）是什麼？提出者與做法","excerpt":"排名訊號整合是把分散在多個相似或重複網址的連結等排名訊號，集中到你要保留的那一個網址的做法。","type":"glossary"},{"url":"\/glossary\/ranking-signal-dilution\/","title":"排名訊號稀釋（Ranking Signal Dilution）是什麼？提出者與成因","excerpt":"排名訊號稀釋是同一個網站有多個頁面競爭同一個查詢時，連結等排名訊號被分散，搜尋引擎難以判斷該排哪一頁的現象。","type":"glossary"},{"url":"\/glossary\/search-engine-trust\/","title":"搜尋引擎信任（Search Engine Trust）是什麼？提出者與判斷依據","excerpt":"搜尋引擎信任是 SEO 圈用來形容搜尋引擎是否把某個網站視為可靠來源的說法，Google 沒有公布任何信任分數。","type":"glossary"},{"url":"\/glossary\/semantic-content-brief\/","title":"語意內容簡報（Semantic Content Brief）是什麼？提出者與內容項目","excerpt":"語意內容簡報是寫稿前的編輯文件，載明這頁要回答的問題、主題語境、段落順序、所需證據與相關連結。","type":"glossary"},{"url":"\/glossary\/semantic-content-network\/","title":"語意內容網絡是什麼？和 Semantic Network 有什麼關係","excerpt":"語意內容網絡是把同一主題的問題分給多個各有任務、透過內部連結相接的頁面。Semantic Network 也指更廣的概念關係網，這裡說的是它用於網站內容分工的做法。","type":"glossary"},{"url":"\/glossary\/source-context\/","title":"來源情境（Source Context）是什麼？提出者與判斷方式","excerpt":"來源情境是網站在開放網路上的角色與功能，包含它的目的與營運方式，用來決定內容該從哪個角度談主題。","type":"glossary"},{"url":"\/glossary\/visual-semantics\/","title":"視覺語意（Visual Semantics）是什麼？提出者與圖像上的做法","excerpt":"視覺語意是圖片、表格和版面元件所傳達的意義，讓讀者不用逐字閱讀，就能看出頁面在講什麼、能做什麼。","type":"glossary"},{"url":"\/glossary\/semantic-distance\/","title":"語意距離（Semantic Distance）是什麼？提出者與概念","excerpt":"語意距離是衡量兩個詞、概念或主題在意思上有多接近的概念，可由人工判斷，也能用詞向量計算。","type":"glossary"},{"url":"\/glossary\/topical-coverage\/","title":"主題覆蓋度（Topical Coverage）是什麼？提出者與衡量方式","excerpt":"主題覆蓋度是衡量網站在某個主題範圍內，已回答多少必要問題與面向的程度，是 Koray 主題權威公式的第一項。","type":"glossary"},{"url":"\/glossary\/keyword-difficulty\/","title":"關鍵字難度（KD）是什麼？計算方式與判讀","excerpt":"關鍵字難度是 SEO 工具估算的 0 到 100 分指標，預測一個關鍵字要排進 Google 搜尋結果第一頁的相對困難程度。","type":"glossary"},{"url":"\/glossary\/parasite-seo\/","title":"寄生式SEO（Parasite SEO）是什麼？定義與 Google 的政策界線","excerpt":"寄生式SEO是把內容放到高信譽的第三方網站，借用該站既有的排名優勢取得曝光，Google 把違規的版本稱為網站信譽濫用。","type":"glossary"},{"url":"\/glossary\/programmatic-seo\/","title":"pSEO 是什麼？程式化 SEO 怎麼用資料做頁面","excerpt":"程式化 SEO（pSEO）是把結構化資料套進共用版型，批次產生能回答不同搜尋需求的頁面。每頁要有自己需要的資料，例如某個日期的事件或某間門市的營業資訊，不只是把名稱換掉。","type":"glossary"},{"url":"\/glossary\/broken-link-building\/","title":"失效連結建置（Broken Link Building）是什麼？步驟與外聯範例","excerpt":"失效連結建置是找出其他網站上連到已消失頁面的連結，提供自己的替代內容，請對方把壞連結改成連到你的網址。","type":"glossary"},{"url":"\/glossary\/link-bait\/","title":"連結誘餌（Link Bait）是什麼？定義與常見類型","excerpt":"連結誘餌是刻意做成值得別人主動分享或連結的內容，例如獨家數據或實用工具，用來吸引自然產生的外部連結。","type":"glossary"},{"url":"\/glossary\/linkable-asset\/","title":"可獲連結資產（Linkable Asset）是什麼？類型與規劃","excerpt":"可獲連結資產是專門做來讓其他網站願意引用並放連結的公開內容或工具，例如調查報告、計算機與年度排名。","type":"glossary"},{"url":"\/glossary\/prompt-injection\/","title":"提示詞注入（Prompt Injection）是什麼？攻擊方式與防護","excerpt":"提示詞注入是攻擊者把惡意指令藏在使用者輸入，或模型讀取的網頁與文件裡，誘使大型語言模型當成合法指示執行的安全問題。","type":"glossary"},{"url":"\/glossary\/rag\/","title":"檢索增強生成（RAG）是什麼？運作流程與在搜尋上的角色","excerpt":"檢索增強生成是讓語言模型先從外部資料找出相關內容，再依這些內容撰寫答案的做法，簡稱 RAG。","type":"glossary"},{"url":"\/glossary\/llm\/","title":"大型語言模型（LLM）是什麼？運作原理與在搜尋的用途","excerpt":"大型語言模型是用海量文字訓練、能理解並生成自然語言的 AI 模型，ChatGPT 和 Gemini 背後都是這類模型。","type":"glossary"},{"url":"\/glossary\/context-window\/","title":"上下文視窗（Context Window）是什麼？長度限制與影響","excerpt":"上下文視窗是語言模型單次請求能處理的文字總量上限，以詞元計算，輸入的指令、文件、對話紀錄與模型的回答都會占用。","type":"glossary"},{"url":"\/glossary\/chatgpt-user\/","title":"ChatGPT-User 是什麼？OpenAI 的 User-Agent 怎麼分","excerpt":"ChatGPT-User 是 OpenAI 用於使用者觸發取頁請求的 User-Agent。它和用於 ChatGPT 搜尋的 OAI-SearchBot、用於訓練用途的 GPTBot 有不同工作。","type":"glossary"},{"url":"\/glossary\/chatgpt-search\/","title":"ChatGPT Search 是什麼？怎麼查網頁並附來源","excerpt":"ChatGPT Search 是 ChatGPT 的網路搜尋功能，可以查找網頁，再把資訊整理成回答並附上來源連結。它和單靠模型已知的資訊回答不同，使用者可以打開引用核對說法。","type":"glossary"},{"url":"\/glossary\/reviews-system\/","title":"評論系統（Reviews System）是什麼？評測內容的判斷標準","excerpt":"評論系統是 Google 用來獎勵有深入分析與原創研究的評測、比較與推薦文章的排名系統。","type":"glossary"},{"url":"\/glossary\/ai-crawler\/","title":"AI 爬蟲是什麼？搜尋、訓練與即時取頁怎麼分","excerpt":"AI 爬蟲是 AI 服務用來自動讀取網頁的程式，有些負責建立搜尋索引，有些收集訓練資料。另外有應使用者要求即時取頁的代理，管理網站時要按個別 User-Agent 和用途區分。","type":"glossary"},{"url":"\/glossary\/lsi\/","title":"LSI 是什麼？潛在語意索引和 SEO 的關係","excerpt":"LSI（Latent Semantic Indexing）是把詞和文件之間的關係降到較少維度的資訊檢索方法。這種做法可以找出用詞不同但內容相近的文件，和業界拿來販售的「LSI 關鍵字」清單是不同概念。","type":"glossary"},{"url":"\/glossary\/discussions-and-forums\/","title":"討論區結果（Discussions and Forums）是什麼？出現條件與內容策略","excerpt":"討論區結果是 Google 在部分查詢的搜尋結果中，集中列出論壇與社群網站討論串的區塊，讓人先看網友的實際經驗與意見。","type":"glossary"},{"url":"\/glossary\/ndcg\/","title":"正規化折損累積增益（NDCG）是什麼？公式與例子","excerpt":"正規化折損累積增益是評估排序品質的指標，依各結果的相關程度與名次計分，再除以理想排序的得分，結果介於 0 到 1。","type":"glossary"},{"url":"\/glossary\/word-embedding\/","title":"詞嵌入（Word Embedding）是什麼？運作原理與搜尋用途","excerpt":"詞嵌入是把詞轉成一串數字（向量），讓意思相近的詞在數字空間裡位置也相近，電腦因此能比較詞與詞的相似度。","type":"glossary"},{"url":"\/glossary\/hybrid-search\/","title":"混合搜尋（Hybrid Search）是什麼？運作方式與組合做法","excerpt":"混合搜尋是同時用關鍵字比對與語意向量兩種方式找資料，再把兩份結果合併排序，讓精確詞和相近意思都找得到。","type":"glossary"},{"url":"\/glossary\/vector-search\/","title":"向量搜尋（Vector Search）是什麼？運作方式與適用情境","excerpt":"向量搜尋是把查詢與資料都轉成數字向量，再比較向量的距離，找出意思最接近的內容，不需要字面完全相同。","type":"glossary"},{"url":"\/glossary\/agentic-search\/","title":"代理式搜尋（Agentic Search）是什麼？定義與運作方式","excerpt":"代理式搜尋是由 AI 代理自己把複雜問題拆成多個查詢，邊查邊判斷資料夠不夠，不夠就換個方式再查的搜尋方式。","type":"glossary"},{"url":"\/glossary\/grounding-with-google-search\/","title":"Google 搜尋依據（Grounding with Google Search）是什麼？運作方式與引用機制","excerpt":"Google 搜尋依據是讓 Gemini 等模型回答前先查 Google 搜尋的最新網頁資料，並附上來源的開發者功能。","type":"glossary"},{"url":"\/glossary\/ai-citation\/","title":"AI引用（AI Citation）是什麼？被引用的條件與觀察方式","excerpt":"AI引用是 AI 回答附上的來源連結，讓讀者能點回原始網頁，核對回答裡的數字或說法是否真的出自那份資料。","type":"glossary"},{"url":"\/glossary\/search-live\/","title":"即時搜尋（Search Live）是什麼？功能說明與使用方式","excerpt":"即時搜尋是 Google 在 AI 模式提供的即時對話功能，可用語音提問、用相機補充畫面並連續追問，回答附有來源連結。","type":"glossary"},{"url":"\/glossary\/knowledge-cutoff\/","title":"知識截止日（Knowledge Cutoff）是什麼？定義與對搜尋回答的影響","excerpt":"知識截止日是 AI 模型訓練資料收集到的最後日期，這個日期之後發生的事，模型除非另外搜尋或被提供資料，否則並不知道。","type":"glossary"},{"url":"\/glossary\/google-extended\/","title":"Google-Extended 是什麼？robots.txt 控制哪些用途","excerpt":"Google-Extended 是可寫在 robots.txt 裡的產品控制符，用來管理 Google 將網站內容用於部分 Gemini 訓練及答案查證的用途。它不是獨立爬取網頁的 User-Agent，也不影響網站是否能出現在 Google 搜尋或自然排名。","type":"glossary"},{"url":"\/glossary\/prompt-tracking\/","title":"提示詞追蹤（Prompt Tracking）是什麼？怎麼記錄 AI 引用","excerpt":"提示詞追蹤是定期在同一 AI 搜尋產品裡重跑一組固定問題，記錄答案如何介紹品牌、引用哪些網址。比較時要把產品、模型、日期和問法一起存下來，才知道兩次結果可不可以放在一起看。","type":"glossary"},{"url":"\/glossary\/brand-mention\/","title":"品牌提及（Brand Mention）是什麼？定義與在 AI 搜尋的作用","excerpt":"品牌提及是品牌名稱出現在網頁、論壇或 AI 回答等文字中的次數與情境，不論有沒有附連結都算。","type":"glossary"},{"url":"\/glossary\/image-pack\/","title":"圖片組合（Image Pack）是什麼？出現條件與優化方式","excerpt":"圖片組合是 Google 在一般搜尋結果中插入的一排可點圖片，常在搜尋款式或外觀時出現，讓人先看圖再決定點哪個網站。","type":"glossary"},{"url":"\/glossary\/link-spam\/","title":"垃圾連結（Link Spam）是什麼？定義與 Google 的處理","excerpt":"垃圾連結是主要為了操弄搜尋排名而建立的連結，例如買賣連結、過度互換連結或自動大量建立的連結，違反 Google 垃圾內容政策。","type":"glossary"},{"url":"\/glossary\/sos-alerts\/","title":"Google SOS 快訊（SOS Alerts）是什麼？什麼時候出現","excerpt":"SOS 快訊是 Google 在重大緊急事件期間，在搜尋或地圖中集中提供的危機資訊。它可能顯示當地公告、緊急電話和地圖，會依事件、搜尋內容與所在區域出現。","type":"glossary"},{"url":"\/glossary\/reconsideration-request\/","title":"重新審查要求（Reconsideration Request）是什麼？提交流程與寫法","excerpt":"重新審查要求是網站收到 Google 人工判決處罰後，修正問題並在 Search Console 提交說明與證據，請 Google 重新審查的申請。","type":"glossary"},{"url":"\/glossary\/core-update\/","title":"Google 核心更新（Core Update）是什麼？排名波動怎麼看","excerpt":"Google 核心更新是 Google 對核心搜尋排名系統所做的廣泛調整，可能重新排列許多查詢的結果。某些頁面下滑時，先比較更新前後受影響的查詢與頁面，再確認下滑是集中在某類內容還是遍及全站。","type":"glossary"},{"url":"\/glossary\/link-farm\/","title":"連結農場（Link Farm）是什麼？特徵與風險","excerpt":"連結農場是一群專門為製造或交換排名連結而設立的網站，彼此大量互連，對讀者幾乎沒有獨立的資訊價值。","type":"glossary"},{"url":"\/glossary\/comment-spam\/","title":"留言垃圾內容（Comment Spam）是什麼？常見型態與防範","excerpt":"留言垃圾內容是有人在留言區或論壇等開放輸入的欄位，大量貼入無關廣告或夾帶連結的文字，企圖導流或操弄連結訊號。","type":"glossary"},{"url":"\/glossary\/main-content\/","title":"網頁的主要內容（Main Content）是什麼？怎麼分辨","excerpt":"主要內容是直接幫訪客完成頁面目的的文字、影音或功能。食譜的材料和步驟、商品頁的規格和下單區都可能是主要內容，通用導覽則通常是輔助內容。","type":"glossary"},{"url":"\/glossary\/back-button-hijacking\/","title":"返回按鈕劫持（Back Button Hijacking）是什麼？定義與政策處理","excerpt":"返回按鈕劫持是網站干擾瀏覽器的返回功能，讓訪客按返回鍵時無法立刻回到上一頁的行為，Google 列為垃圾內容政策違規。","type":"glossary"},{"url":"\/glossary\/search-quality-rater\/","title":"Search Quality Rater 是什麼？搜尋品質評估員在評什麼","excerpt":"搜尋品質評估員是依 Google 品質評估指南，判斷頁面品質與搜尋結果是否符合需求的評估人員。Google 用這些回饋評估搜尋系統的調整結果，評估員不會直接替單一頁面更改排名。","type":"glossary"},{"url":"\/glossary\/sge\/","title":"生成式搜尋體驗（SGE）是什麼？時間線與現況","excerpt":"生成式搜尋體驗是 Google 在 2023 年於 Search Labs 試辦的 AI 搜尋實驗，在結果上方先給摘要與來源連結，後來成為 AI 摘要。","type":"glossary"},{"url":"\/glossary\/doorway-page\/","title":"入口頁（Doorway Page）是什麼？判定標準與常見型態","excerpt":"入口頁是為了排名而大量建立、內容相近的頁面，只負責攔截特定搜尋再把訪客導向同一處，Google 稱為入口頁濫用。","type":"glossary"},{"url":"\/glossary\/answer-engine\/","title":"Answer Engine 是什麼？答案引擎和搜尋引擎差在哪","excerpt":"答案引擎是收到問題後直接整理出答案的搜尋工具，有些也會列出資訊來源。它跟只提供連結讓你逐頁查找的搜尋介面不同，讀者可以先讀結論，再點來源查證細節。","type":"glossary"},{"url":"\/glossary\/conversational-search\/","title":"對話式搜尋是什麼？為什麼能接著上一題追問","excerpt":"對話式搜尋是用自然語言提問，並能根據前幾輪問答再補條件或追問的搜尋方式。第一輪可以先問大方向，下一輪只講變動條件，系統會把先前的對話一起納入理解。","type":"glossary"},{"url":"\/glossary\/navboost\/","title":"Navboost 是什麼？Google 排序怎麼用查詢與點擊資料","excerpt":"Navboost 是 Google 搜尋用來參考歷史查詢與點擊資料、調整部分網頁排序的系統。美國反壟斷案公開資料揭露了它在 Google 搜尋中的用途，公開紀錄沒有提供一條能由單頁點擊直接換算排名的公式。","type":"glossary"},{"url":"\/glossary\/helpful-content-system\/","title":"實用內容系統（Helpful Content System）是什麼？時間線與現況","excerpt":"實用內容系統是 Google 2022 年推出的排名系統，用來降低只為搜尋流量而寫、對讀者沒有幫助的內容，2024 年 3 月起併入核心排名系統。","type":"glossary"},{"url":"\/glossary\/scraped-content\/","title":"抓取內容（Scraped Content）是什麼？判定標準與處理方式","excerpt":"抓取內容是用程式擷取其他網站的文字、圖片或資料，原樣或稍加改寫就放到自己網站，卻沒有新增實質價值，Google 垃圾內容政策視為違規。","type":"glossary"},{"url":"\/glossary\/shopping-graph\/","title":"購物圖譜（Shopping Graph）是什麼？資料來源與運作方式","excerpt":"購物圖譜是 Google 整合商家提供與網路上的商品資訊所建立的資料庫，涵蓋商品、賣家、價格、評價與庫存。","type":"glossary"},{"url":"\/glossary\/spambrain\/","title":"SpamBrain 是什麼？運作方式與時間線","excerpt":"SpamBrain是 Google 用 AI 偵測垃圾內容與垃圾連結的系統，目的是讓操弄排名的手法起不了作用。","type":"glossary"},{"url":"\/glossary\/scaled-content-abuse\/","title":"濫用大量內容（Scaled Content Abuse）是什麼？判定標準與案例","excerpt":"濫用大量內容是 Google 垃圾內容政策的一項，指為操弄排名而大量產出對使用者沒有幫助的頁面，不論用 AI、自動化或人工製作都可能違規。","type":"glossary"},{"url":"\/glossary\/manual-action\/","title":"人工判決處罰（Manual Action）是什麼？類型與處理流程","excerpt":"人工判決處罰是 Google 審查人員確認網站違反垃圾內容政策後，對整個網站或部分頁面降低排名或移出搜尋結果的處置。","type":"glossary"},{"url":"\/glossary\/favicon\/","title":"網站圖示（Favicon）是什麼？規格、設定方式與搜尋結果顯示","excerpt":"網站圖示是為一個網站提供辨識的小圖示，瀏覽器可用它標記分頁或書籤，Google 也可能在搜尋結果旁顯示。","type":"glossary"},{"url":"\/glossary\/gtin\/","title":"全球交易品項識別碼（GTIN）是什麼？碼別、寫法與商品結構化資料","excerpt":"全球交易品項識別碼是 GS1 制定的商品編號，常印在條碼下方，有 8、12、13 或 14 位數字，讓不同商店與平台認得出同一個商品。","type":"glossary"},{"url":"\/glossary\/alternative-text\/","title":"替代文字（Alt Text）是什麼？寫法、範例與 SEO 影響","excerpt":"替代文字是寫在圖片標籤 alt 屬性中的文字說明，讓螢幕閱讀器、圖片載入失敗的畫面與搜尋引擎都能知道圖片的內容。","type":"glossary"},{"url":"\/glossary\/url\/","title":"URL 是什麼？看懂網址的組成與用途","excerpt":"URL（Uniform Resource Locator）是描述如何找到網路資源的網址，可以指向網頁、圖片或檔案。常見的網頁 URL 由協定、主機與路徑組成，也可以加上查詢參數和頁內定位符號。","type":"glossary"},{"url":"\/glossary\/ssl-tls\/","title":"SSL\/TLS 是什麼？SSL 憑證、TLS 與 HTTPS 的差別","excerpt":"TLS 是保護網路連線的加密協定，HTTPS 用它加密瀏覽器和網站之間傳輸的資料，並驗證伺服器身分。SSL 是 TLS 的前身，現在常說的 SSL 憑證，多半是用在 TLS 連線上的網站憑證。","type":"glossary"},{"url":"\/glossary\/bert\/","title":"Google BERT 是什麼？搜尋怎麼看懂查詢的語境","excerpt":"Google BERT 是 Google 搜尋用來理解文字組合如何表達不同意思與意圖的 AI 系統。它會參考字詞前後的語境，有助系統分辨只換一個用詞就改變意思的查詢。","type":"glossary"}]</script>
+      </div>
+
+  <div id="home-panel-tools" class="v4-home-results" role="tabpanel" aria-labelledby="home-tab-tools" data-home-tools data-dock-blocker hidden>
+    <label class="v4-sb">
+      <svg class="v4-sb__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>      <input type="search" aria-label="快找 SEO 工具" aria-controls="home-tool-results" placeholder="試試「標題」、Schema 或 robots" autocomplete="off" />
+    </label>
+    <p class="v4-home-results__status" role="status">19 款工具</p>
+    <ul id="home-tool-results" class="v4-home-results__list" aria-label="快速篩選工具">
+              <li data-tool-search="content-checker Google 內容指南檢查器 輸入網域，用 Google 內容自評問題檢查最多 100 篇文章的內容品質，標出最該先改的文章，並下載 PDF 報告。 分析工具">
+          <a href="/tools/content-checker/"><small>分析工具</small><strong>Google 內容指南檢查器</strong><span>輸入網域，用 Google 內容自評問題檢查最多 100 篇文章的內容品質，標出最該先改的文章，並下載 PDF 報告。</span></a>
+        </li>
+              <li data-tool-search="ai-crawler-checker AI 爬蟲存取檢查器 輸入網址，檢查 Googlebot 與主要 AI 爬蟲在 robots.txt 的允許狀態，並實際請求一次看伺服器是否回應。 分析工具">
+          <a href="/tools/ai-crawler-checker"><small>分析工具</small><strong>AI 爬蟲存取檢查器</strong><span>輸入網址，檢查 Googlebot 與主要 AI 爬蟲在 robots.txt 的允許狀態，並實際請求一次看伺服器是否回應。</span></a>
+        </li>
+              <li data-tool-search="http-status-checker HTTP 狀態碼與轉址鏈檢查器 貼上最多 10 個網址，逐跳追蹤 HTTP 狀態碼、轉址鏈與 noindex、canonical 標頭，並匯出 CSV。 分析工具">
+          <a href="/tools/http-status-checker"><small>分析工具</small><strong>HTTP 狀態碼與轉址鏈檢查器</strong><span>貼上最多 10 個網址，逐跳追蹤 HTTP 狀態碼、轉址鏈與 noindex、canonical 標頭，並匯出 CSV。</span></a>
+        </li>
+              <li data-tool-search="utm-builder UTM 產生器 輸入網址與來源、媒介、活動名稱，產出含 UTM 參數的活動網址，並預估 GA4 預設管道，支援批次與 CSV 下載。 產生工具">
+          <a href="/tools/utm-builder"><small>產生工具</small><strong>UTM 產生器</strong><span>輸入網址與來源、媒介、活動名稱，產出含 UTM 參數的活動網址，並預估 GA4 預設管道，支援批次與 CSV 下載。</span></a>
+        </li>
+              <li data-tool-search="schema-validator 結構化資料檢查器 貼上 HTML 或 JSON-LD，離線預檢結構化資料的必要與建議屬性、語法錯誤，並比對內容是否出現在頁面可見文字。 分析工具">
+          <a href="/tools/schema-validator"><small>分析工具</small><strong>結構化資料檢查器</strong><span>貼上 HTML 或 JSON-LD，離線預檢結構化資料的必要與建議屬性、語法錯誤，並比對內容是否出現在頁面可見文字。</span></a>
+        </li>
+              <li data-tool-search="gsc-analyzer GSC 機會與蠶食分析器 上傳 Search Console 匯出的 CSV，找出第 8 到 20 名機會、高曝光低點閱查詢與可能蠶食的關鍵字，資料只在瀏覽器處理。 分析工具">
+          <a href="/tools/gsc-analyzer"><small>分析工具</small><strong>GSC 機會與蠶食分析器</strong><span>上傳 Search Console 匯出的 CSV，找出第 8 到 20 名機會、高曝光低點閱查詢與可能蠶食的關鍵字，資料只在瀏覽器處理。</span></a>
+        </li>
+              <li data-tool-search="serp-simulator SERP 模擬器 預覽搜尋結果的標題與描述，量測像素寬度，並檢查段落離開上下文後是否好讀。 預覽工具">
+          <a href="/tools/serp-simulator"><small>預覽工具</small><strong>SERP 模擬器</strong><span>預覽搜尋結果的標題與描述，量測像素寬度，並檢查段落離開上下文後是否好讀。</span></a>
+        </li>
+              <li data-tool-search="schema-generator Schema JSON-LD 產生器 選擇類型並產生可直接複製的 JSON-LD 結構化資料。 產生工具">
+          <a href="/tools/schema-generator"><small>產生工具</small><strong>Schema JSON-LD 產生器</strong><span>選擇類型並產生可直接複製的 JSON-LD 結構化資料。</span></a>
+        </li>
+              <li data-tool-search="og-preview Open Graph 預覽器 預覽 Facebook、LINE、Twitter/X、Discord 的社群分享卡片。 預覽工具">
+          <a href="/tools/og-preview"><small>預覽工具</small><strong>Open Graph 預覽器</strong><span>預覽 Facebook、LINE、Twitter/X、Discord 的社群分享卡片。</span></a>
+        </li>
+              <li data-tool-search="heading-analyzer Heading 結構分析器 用 H1-H6 樹狀圖查看標題層級與常見結構問題。 分析工具">
+          <a href="/tools/heading-analyzer"><small>分析工具</small><strong>Heading 結構分析器</strong><span>用 H1-H6 樹狀圖查看標題層級與常見結構問題。</span></a>
+        </li>
+              <li data-tool-search="cloaking-detector Cloaking 偵測器 比較使用者版與爬蟲版 HTML，找出需要人工確認的差異。 分析工具">
+          <a href="/tools/cloaking-detector"><small>分析工具</small><strong>Cloaking 偵測器</strong><span>比較使用者版與爬蟲版 HTML，找出需要人工確認的差異。</span></a>
+        </li>
+              <li data-tool-search="hidden-content-scanner 隱藏內容掃描器 掃描 display:none、font-size:0、同色文字與 text-indent 等隱藏文字手法。 分析工具">
+          <a href="/tools/hidden-content-scanner"><small>分析工具</small><strong>隱藏內容掃描器</strong><span>掃描 display:none、font-size:0、同色文字與 text-indent 等隱藏文字手法。</span></a>
+        </li>
+              <li data-tool-search="anchor-text-analyzer Anchor Text 分析器 查看錨點文字比例、品牌詞與精確匹配分布。 分析工具">
+          <a href="/tools/anchor-text-analyzer"><small>分析工具</small><strong>Anchor Text 分析器</strong><span>查看錨點文字比例、品牌詞與精確匹配分布。</span></a>
+        </li>
+              <li data-tool-search="google-dork-generator Google Dork 產生器 組合 site:、inurl:、intitle:、filetype: 等語法，用於公開資料搜尋。 搜尋工具">
+          <a href="/tools/google-dork-generator"><small>搜尋工具</small><strong>Google Dork 產生器</strong><span>組合 site:、inurl:、intitle:、filetype: 等語法，用於公開資料搜尋。</span></a>
+        </li>
+              <li data-tool-search="robots-generator Robots.txt 產生器 視覺化設定 User-agent、Sitemap 與 AI 爬蟲規則。 產生工具">
+          <a href="/tools/robots-generator"><small>產生工具</small><strong>Robots.txt 產生器</strong><span>視覺化設定 User-agent、Sitemap 與 AI 爬蟲規則。</span></a>
+        </li>
+              <li data-tool-search="hreflang-generator Hreflang 標籤產生器 選擇語言與地區組合，產出 HTML、HTTP、XML 三種格式的多語系標籤。 產生工具">
+          <a href="/tools/hreflang-generator"><small>產生工具</small><strong>Hreflang 標籤產生器</strong><span>選擇語言與地區組合，產出 HTML、HTTP、XML 三種格式的多語系標籤。</span></a>
+        </li>
+              <li data-tool-search="sitemap-generator XML Sitemap 產生器 把 URL 列表整理成可下載的 XML Sitemap。 產生工具">
+          <a href="/tools/sitemap-generator"><small>產生工具</small><strong>XML Sitemap 產生器</strong><span>把 URL 列表整理成可下載的 XML Sitemap。</span></a>
+        </li>
+              <li data-tool-search="meta-extractor 頁面 Meta 擷取器 從 HTML 擷取 title、OG、Schema、hreflang 等頁面標籤。 分析工具">
+          <a href="/tools/meta-extractor"><small>分析工具</small><strong>頁面 Meta 擷取器</strong><span>從 HTML 擷取 title、OG、Schema、hreflang 等頁面標籤。</span></a>
+        </li>
+              <li data-tool-search="google-algorithm-updates Google 演算法更新時間軸 按日期與類別查找 Google 演算法更新紀錄與研究摘要。 研究資源">
+          <a href="/tools/google-algorithm-updates"><small>研究資源</small><strong>Google 演算法更新時間軸</strong><span>按日期與類別查找 Google 演算法更新紀錄與研究摘要。</span></a>
+        </li>
+          </ul>
+  </div>
+</div>
+
+      <nav class="v4-shortcuts" aria-label="熱門搜尋">
+        <span>熱門搜尋</span><a href="#services-title">SEO 服務</a><a href="/evidence">公開紀錄</a><a href="/tools">免費 SEO 工具</a><a href="/blog/category/algorithm">演算法研究</a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="v4-sec v4-over" aria-labelledby="proof-title">
+    <div class="v4-wrap">
+      <div class="v4-overview" data-r>
+        <span id="proof-title" class="v4-overview__tag"><svg class="v4-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c0 6 4 10 10 10-6 0-10 4-10 10 0-6-4-10-10-10 6 0 10-4 10-10Z"/></svg> 搜尋概覽</span>
+        <p>AK 是技術派 SEO 顧問、AKSEO Labs 創辦人，從台灣以繁體中文服務全球企業，長期研究搜尋與社群推薦系統，並自 2016 年投入程式化 SEO。工作會從網站目標與現況開始，整理策略、語意內容、技術索引、規模化頁面與品牌搜尋的優先順序；面對上萬頁或多語系網站，則從資料、模板、爬取、索引與維護方式一起規劃。<a href="/about">認識 AK 與公開研究</a></p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="v4-sec v4-services" aria-labelledby="services-title">
+    <div class="v4-wrap v4-services__grid">
+      <header class="v4-services__side">
+        <div class="v4-sticky">
+          <p class="v4-eyebrow">SEO 服務</p>
+          <h2 id="services-title">從網站問題出發，<br>找到合適的服務。</h2>
+          <p>不同網站有不同的優先順序。先看現況，再組合需要的服務。</p>
+          <div class="v4-mini" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><span data-v4-sq>我的網站要先處理什麼？</span></div>
+          <a class="v4-link" href="/services">查看六個服務模組</a>
+        </div>
+      </header>
+      <div class="v4-serp">
+        <p class="v4-serp__count" data-r>約有 6 項結果</p>
+                  <article class="v4-result" data-r data-q="我的網站要先處理什麼？" style="--d:0">
+            <small>akseolabs.com › services › 01</small>
+            <h3><a href="/services#module-01">SEO 策略規劃</a></h3>
+            <p>先把網站目前的技術、內容、索引、商業頁與競爭環境放在同一張圖上，找出最值得先處理的問題，再整理成可執行的順序。</p>
+          </article>
+                  <article class="v4-result" data-r data-q="內容不少，怎麼讓主題更清楚？" style="--d:1">
+            <small>akseolabs.com › services › 02</small>
+            <h3><a href="/services#module-02">語意 SEO 優化</a></h3>
+            <p>網站有內容但主題關係不清楚時，重新整理主題網絡、核心頁、內容集群與站內連結，讓分散頁面共同回答同一組搜尋需求。</p>
+          </article>
+                  <article class="v4-result" data-r data-q="內容需求很大，怎麼維持產量與品質？" style="--d:2">
+            <small>akseolabs.com › services › 03</small>
+            <h3><a href="/services#module-03">AI 內容建置</a></h3>
+            <p>把主題規劃、生成、人工審核、品質控管與內部連結接成可重複運作的內容流程，讓團隊擴大產量時仍有清楚的品質檢查。</p>
+          </article>
+                  <article class="v4-result" data-r data-q="上萬頁與多語系網站怎麼穩定擴張？" style="--d:2">
+            <small>akseolabs.com › services › 04</small>
+            <h3><a href="/services#module-04">程式化 SEO（規模化自動建頁）</a></h3>
+            <p>把搜尋需求整理成資料、模板與頁面系統，適合產品、地區、分類與多語系等具備結構化資料的網站；同時處理內部連結、爬取與索引。</p>
+          </article>
+                  <article class="v4-result" data-r data-q="搜尋引擎怎麼找到並理解重要頁面？" style="--d:2">
+            <small>akseolabs.com › services › 05</small>
+            <h3><a href="/services#module-05">技術 SEO 與基礎建設</a></h3>
+            <p>從網站架構、Sitemap、Core Web Vitals、Schema 與國際 SEO 著手，讓搜尋引擎順利找到、讀取與理解重要頁面。</p>
+          </article>
+                  <article class="v4-result" data-r data-q="怎麼讓品牌在搜尋與 AI 回答裡被正確理解？" style="--d:2">
+            <small>akseolabs.com › services › 06</small>
+            <h3><a href="/services#module-06">品牌搜尋與 AI 引用布局</a></h3>
+            <p>整理自有內容資產、外部語意訊號與品牌提及布局，讓品牌在搜尋結果與 AI 回答中更容易被正確理解。</p>
+          </article>
+              </div>
+    </div>
+  </section>
+
+  <section class="v4-sec v4-diag" aria-labelledby="diagnostic-title">
+    <div class="v4-wrap">
+      <header class="v4-head v4-head--wide" data-r>
+        <p class="v4-eyebrow">公開實證帳本</p>
+        <h2 id="diagnostic-title">看 AK 怎麼查一個網站。</h2>
+        <p>從自站技術審計、規模化部署自述到媒體對研究的查核，每筆紀錄都寫明來源及核對範圍。</p>
+      </header>
+      <ul class="v4-proof-cards" aria-label="公開實證帳本">
+      <li>
+      <a class="v4-proof-card" href="/evidence#self-site-technical-audit">
+        <span class="v4-proof-card__stamp"><span>審計樣本 · 完全自有站</span><time datetime="2026-07-21">2026-07-21</time></span>
+        <strong>AKSEO Labs 自站 65 個 URL 技術審計樣本</strong>
+        <dl>
+          <div><dt>來源</dt><dd>AKSEO Labs 自站審計紀錄</dd></div>
+          <div><dt>驗證範圍</dt><dd>這份清單來自 AKSEO Labs 自站，讀者可以依相同項目回看技術 SEO 檢查範圍。</dd></div>
+        </dl>
+        <span class="v4-proof-card__open">查看完整紀錄</span>
+      </a>
+    </li>
+      <li>
+      <a class="v4-proof-card" href="/evidence#deployment-record">
+        <span class="v4-proof-card__stamp"><span>第一方自述 · 規模化部署</span><time datetime="2026-07-29">2026-07-29</time></span>
+        <strong>程式化 SEO 的部署規模與測試紀錄</strong>
+        <dl>
+          <div><dt>來源</dt><dd>關於 AK</dd></div>
+          <div><dt>驗證範圍</dt><dd>這筆紀錄整理 AK 對程式化 SEO 經歷與測試規模的第一方說明。</dd></div>
+        </dl>
+        <span class="v4-proof-card__open">查看完整紀錄</span>
+      </a>
+    </li>
+      <li>
+      <a class="v4-proof-card" href="/evidence#abmedia-patent-review">
+        <span class="v4-proof-card__stamp"><span>獨立第三方 · 媒體</span><time datetime="2026-05-19">2026-05-19</time></span>
+        <strong>鏈新聞 ABMedia 查核 Threads 專利研究</strong>
+        <dl>
+          <div><dt>來源</dt><dd>翻 Meta 專利解 Threads 演算法</dd></div>
+          <div><dt>驗證範圍</dt><dd>這筆紀錄涵蓋獨立媒體對一篇專利研究的閱讀與評述。</dd></div>
+        </dl>
+        <span class="v4-proof-card__open">查看完整紀錄</span>
+      </a>
+    </li>
+  </ul>
+      <ol class="v4-steps" aria-label="SEO 診斷三步驟">
+        <li data-r><span>01</span><strong>看清現況</strong><p>一起檢查技術、內容、索引、競爭與商業頁，找到最值得先處理的問題。</p></li>
+        <li data-r style="--d:1"><span>02</span><strong>排出順序</strong><p>依網站目標組合服務，把資源放在能推動下一步的地方。</p></li>
+        <li data-r style="--d:2"><span>03</span><strong>回看變化</strong><p>用查詢、索引、可見度與任務結果檢查改動是否完成原本的工作。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="v4-sec v4-tools" aria-labelledby="resources-title">
+    <div class="v4-wrap">
+      <header class="v4-head v4-head--row" data-r>
+        <div><p class="v4-eyebrow">免費工具</p><h2 id="resources-title">先用工具看清楚網站現況。</h2></div>
+        <div><p>工具適合快速檢查，研究文章補充原理；需要整體規劃時，再回到網站目標與優先順序。</p><a class="v4-link" href="/tools">查看全部 19 個免費工具</a></div>
+      </header>
+      <div class="v4-tgrid">
+        <a class="v4-tool" data-r href="/tools/serp-simulator">
+          <div class="v4-tool__view v4-tv-serp" aria-hidden="true"><small>example.com › blog</small><b>你的標題在搜尋結果長這樣</b><i></i><i></i></div>
+          <h3>SERP 模擬器</h3><p>預覽搜尋結果版面</p>
+        </a>
+        <a class="v4-tool" data-r style="--d:1" href="/tools/schema-generator">
+          <div class="v4-tool__view v4-tv-code" aria-hidden="true"><code><em>"@type"</em>: <u>"Article"</u>,</code><code><em>"headline"</em>: <u>"…"</u>,</code><code><em>"author"</em>: { … }</code></div>
+          <h3>Schema 生成器</h3><p>產生 JSON-LD 結構化資料</p>
+        </a>
+        <a class="v4-tool" data-r style="--d:2" href="/tools/heading-analyzer">
+          <div class="v4-tool__view v4-tv-tree" aria-hidden="true"><b style="--w:78%">H1</b><b style="--w:62%;--x:1">H2</b><b style="--w:48%;--x:2">H3</b><b style="--w:62%;--x:1">H2</b></div>
+          <h3>標題分析器</h3><p>檢查 H1–H6 文件架構</p>
+        </a>
+        <a class="v4-tool" data-r style="--d:3" href="/tools/cloaking-detector">
+          <div class="v4-tool__view v4-tv-diff" aria-hidden="true"><span><small>使用者</small><i></i><i></i></span><span><small>Googlebot</small><i></i><i class="w"></i></span></div>
+          <h3>偽裝偵測</h3><p>檢查 Cloaking 風險</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+    <section class="v4-sec v4-latest" aria-labelledby="latest-title">
+    <div class="v4-wrap">
+      <header class="v4-head v4-head--row v4-head--end" data-r>
+        <div><h2 id="latest-title">最新研究文章</h2></div>
+        <div><a class="v4-link" href="/blog">全部文章</a></div>
+      </header>
+      <div class="v4-list">
+        <article class="v4-row" data-r style="--d:0">
+  <div class="v4-row__text">
+    <small>akseolabs.com › blog › 演算法解析</small>
+    <h3><a href="/blog/gsc-https-not-evaluated">GSC 顯示「未評估 HTTPS」怎麼辦？先分清要修還是等</a></h3>
+    <p><time datetime="2026-12-03T03:51:07">2026/12/03</time> · 對照 HTTP 與 HTTPS，查完整轉址鏈、憑證、標準網址和檢索時間。先修明確故障，確認 Google 剛檢索且其他檢查正常，再考慮隔天複查。</p>
+  </div>
+      <a class="v4-row__thumb" href="/blog/gsc-https-not-evaluated" tabindex="-1" aria-hidden="true"><img src="https://akseolabs.com/wp-content/uploads/gsc-https-not-evaluated-cover-480x270.webp" alt="" loading="lazy" decoding="async" width="480" height="270" /></a>
+  </article>
+<article class="v4-row" data-r style="--d:1">
+  <div class="v4-row__text">
+    <small>akseolabs.com › blog › 演算法解析</small>
+    <h3><a href="/blog/core-update-recovery">Google 核心更新後排名下降：如何判斷與因應</a></h3>
+    <p><time datetime="2026-11-30T21:10:58">2026/11/30</time> · Google核心更新前後排名下滑，先核對推出日期，再用Search Console比較同一組查詢和網址。分流表幫你判斷要不要改版、先修技術，還是深入檢查內容。</p>
+  </div>
+      <a class="v4-row__thumb" href="/blog/core-update-recovery" tabindex="-1" aria-hidden="true"><img src="https://akseolabs.com/wp-content/uploads/c1-1749-cover-22f73877b3-480x270.webp" alt="" loading="lazy" decoding="async" width="480" height="270" /></a>
+  </article>
+<article class="v4-row" data-r style="--d:2">
+  <div class="v4-row__text">
+    <small>akseolabs.com › blog › 演算法解析</small>
+    <h3><a href="/blog/seo-contract-checklist">SEO 合約注意事項：簽約前逐條對照的條款清單</a></h3>
+    <p><time datetime="2026-11-19T02:38:58">2026/11/19</time> · SEO 服務合約的條款對照表：服務範圍、成效定義、帳號權限、改動揭露、終止與交接，逐條寫出為什麼要寫、Google 官方提醒什麼、簽約前該問什麼。</p>
+  </div>
+      <a class="v4-row__thumb" href="/blog/seo-contract-checklist" tabindex="-1" aria-hidden="true"><img src="https://akseolabs.com/wp-content/uploads/img-01-cover-5-480x270.webp" alt="" loading="lazy" decoding="async" width="480" height="270" /></a>
+  </article>
+<article class="v4-row" data-r style="--d:2">
+  <div class="v4-row__text">
+    <small>akseolabs.com › blog › 演算法解析</small>
+    <h3><a href="/blog/modern-web-guidance-seo">Modern Web Guidance 是什麼？AI 改版網站後怎麼驗收 SEO</a></h3>
+    <p><time datetime="2026-11-17T02:55:38">2026/11/17</time> · Modern Web Guidance 管的是前端程式碼寫法與瀏覽器相容性；內容、檢索與索引另由 Google 搜尋中心的規則決定。附職責對照表、安裝指令與改版後的 SEO 驗收清單。</p>
+  </div>
+      <a class="v4-row__thumb" href="/blog/modern-web-guidance-seo" tabindex="-1" aria-hidden="true"><img src="https://akseolabs.com/wp-content/uploads/img-01-cover-4-480x270.webp" alt="" loading="lazy" decoding="async" width="480" height="270" /></a>
+  </article>
+<article class="v4-row" data-r style="--d:2">
+  <div class="v4-row__text">
+    <small>akseolabs.com › blog › 演算法解析</small>
+    <h3><a href="/blog/ai-ready-website">AI-Ready Website 是什麼？三種 AI 讀者與分層決策表</a></h3>
+    <p><time datetime="2026-11-16T02:34:57">2026/11/16</time> · AI-Ready Website 的準備項目要按讀者分層：Google 搜尋的 AI 功能靠可索引與清楚內容，AI 助理靠可讀取與一致的說法，瀏覽器代理靠可操作介面。決策表把每一項標成做、略過或視需要。</p>
+  </div>
+      <a class="v4-row__thumb" href="/blog/ai-ready-website" tabindex="-1" aria-hidden="true"><img src="https://akseolabs.com/wp-content/uploads/img-01-cover-3-480x270.webp" alt="" loading="lazy" decoding="async" width="480" height="270" /></a>
+  </article>
+      </div>
+    </div>
+  </section>
+  
+  <section class="v4-sec v4-faq" aria-labelledby="faq-title">
+    <div class="v4-wrap v4-faq__grid">
+      <header data-r><p class="v4-eyebrow">常見問題</p><h2 id="faq-title">合作前，先把重要問題了解清楚。</h2><a class="v4-link" href="/faq">查看全部 30 個常見問題</a></header>
+      <div class="v4-paa" data-r>
+                  <details open><summary>AK 的 SEO 服務適合怎樣的網站？<i aria-hidden="true"></i></summary><p>合作前先看網站目前的技術、內容、索引、商業頁與競爭環境，再決定從策略、內容、技術、規模化或品牌搜尋哪個方向開始。</p></details>
+                  <details><summary>SEO 什麼時候能看見變化？<i aria-hidden="true"></i></summary><p>觀察時間會受網站起點、競爭環境與執行範圍影響。合作開始時會一起訂出觀察指標與檢查節點，讓每個階段都有清楚的判斷依據。</p></details>
+                  <details><summary>AK 怎麼收費？<i aria-hidden="true"></i></summary><p>合作方式包含一次性策略規劃、特定專案與月費顧問，不綁長約。留下 Email 後，可取得合作方式、案例與價格範圍。</p></details>
+                  <details><summary>留下 Email 之後會發生什麼？<i aria-hidden="true"></i></summary><p>我會寄出合作方式、案例與價格範圍。你看過內容並回覆後，由 AK 親自接續討論；資料只用於這次索取與回覆。</p></details>
+              </div>
+    </div>
+  </section>
+
+  <section class="v4-cta" id="v4-cta" aria-labelledby="final-title">
+    <canvas class="v4-rain" data-v4-rain="view" aria-hidden="true"></canvas>
+    <div class="v4-cta__in" data-r>
+      <h2 id="final-title">先看看案例與價格，<br>再決定下一步。</h2>
+      <form action="/api/waitlist" method="post" data-waitlist data-loc="search-final" class="v4-form">
+        <input type="text" name="website" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <div class="v4-sb" data-v4-sb>
+          <svg class="v4-sb__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>          <input id="search-final-email" type="email" name="email" autocomplete="email" placeholder="留下 Email，查看案例、合作方式與價格範圍" aria-label="留下 Email，查看案例、合作方式與價格範圍" required />
+          <button type="submit"><span>寄給我案例與價格</span><kbd>ENTER</kbd></button>
+        </div>
+        <p class="v4-form__msg" data-waitlist-msg>看完內容後再提供網站資料；由 AK 親自回覆，資料只用於這次索取，你可隨時退訂。<a href="/privacy">隱私權政策</a></p>
+      </form>
+    </div>
+  </section>
+</div>
+    </main>
+    <footer class="v4-foot">
+  <div class="v4-wrap">
+    <nav class="v4-pager" aria-label="網站頁面" style="--pager-count:8">
+      <span class="v4-pager__cap" aria-hidden="true">AKSE</span>
+              <a href="/" aria-current="page"><b aria-hidden="true">O</b><small aria-hidden="true">1</small><span>首頁</span></a>
+              <a href="/services"><b aria-hidden="true">O</b><small aria-hidden="true">2</small><span>服務</span></a>
+              <a href="/tools"><b aria-hidden="true">O</b><small aria-hidden="true">3</small><span>工具</span></a>
+              <a href="/glossary/"><b aria-hidden="true">O</b><small aria-hidden="true">4</small><span>詞彙</span></a>
+              <a href="/blog"><b aria-hidden="true">O</b><small aria-hidden="true">5</small><span>文章</span></a>
+              <a href="/evidence"><b aria-hidden="true">O</b><small aria-hidden="true">6</small><span>紀錄</span></a>
+              <a href="/about"><b aria-hidden="true">O</b><small aria-hidden="true">7</small><span>關於</span></a>
+              <a href="/faq"><b aria-hidden="true">O</b><small aria-hidden="true">8</small><span>問答</span></a>
+            <span class="v4-pager__end" aria-hidden="true">Labs</span>
+    </nav>
+    <div class="v4-foot__grid">
+      <p>AKSEO Labs 是技術派 <a href="/about">SEO 顧問</a>服務，以中文協助海內外企業整理網站架構、內容主題、技術與品牌搜尋。AK 自 2016 年起投入 SEO，熟悉大型、多語系網站與程式化 SEO 的工作方式。</p>
+      <div><strong>政策</strong><a href="/editorial-policy">編輯政策</a><a href="/privacy">隱私權政策</a><a href="/disclaimer">免責聲明</a><a href="/sitemap">網站地圖</a></div>
+      <div><strong>公開足跡</strong><a href="https://www.threads.com/@darkseoking" target="_blank" rel="noopener noreferrer">Threads</a><a href="https://github.com/akseolabs-seo" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/evidence">公開紀錄</a></div>
+    </div>
+    <p class="v4-foot__legal">&copy; 2026 AKSEO Labs</p>
+  </div>
+</footer>
+    <script type="application/json" id="akseo-search-catalog">[{"url":"\/tools\/content-checker\/","title":"Google \u5167\u5bb9\u6307\u5357\u6aa2\u67e5\u5668","excerpt":"\u8f38\u5165\u7db2\u57df\uff0c\u7528 Google \u5167\u5bb9\u81ea\u8a55\u554f\u984c\u6aa2\u67e5\u6700\u591a 100 \u7bc7\u6587\u7ae0\u7684\u5167\u5bb9\u54c1\u8cea\uff0c\u6a19\u51fa\u6700\u8a72\u5148\u6539\u7684\u6587\u7ae0\uff0c\u4e26\u4e0b\u8f09 PDF \u5831\u544a\u3002","type":"tool"},{"url":"\/tools\/ai-crawler-checker","title":"AI \u722c\u87f2\u5b58\u53d6\u6aa2\u67e5\u5668","excerpt":"\u8f38\u5165\u7db2\u5740\uff0c\u6aa2\u67e5 Googlebot \u8207\u4e3b\u8981 AI \u722c\u87f2\u5728 robots.txt \u7684\u5141\u8a31\u72c0\u614b\uff0c\u4e26\u5be6\u969b\u8acb\u6c42\u4e00\u6b21\u770b\u4f3a\u670d\u5668\u662f\u5426\u56de\u61c9\u3002","type":"tool"},{"url":"\/tools\/http-status-checker","title":"HTTP \u72c0\u614b\u78bc\u8207\u8f49\u5740\u93c8\u6aa2\u67e5\u5668","excerpt":"\u8cbc\u4e0a\u6700\u591a 10 \u500b\u7db2\u5740\uff0c\u9010\u8df3\u8ffd\u8e64 HTTP \u72c0\u614b\u78bc\u3001\u8f49\u5740\u93c8\u8207 noindex\u3001canonical \u6a19\u982d\uff0c\u4e26\u532f\u51fa CSV\u3002","type":"tool"},{"url":"\/tools\/utm-builder","title":"UTM \u7522\u751f\u5668","excerpt":"\u8f38\u5165\u7db2\u5740\u8207\u4f86\u6e90\u3001\u5a92\u4ecb\u3001\u6d3b\u52d5\u540d\u7a31\uff0c\u7522\u51fa\u542b UTM \u53c3\u6578\u7684\u6d3b\u52d5\u7db2\u5740\uff0c\u4e26\u9810\u4f30 GA4 \u9810\u8a2d\u7ba1\u9053\uff0c\u652f\u63f4\u6279\u6b21\u8207 CSV \u4e0b\u8f09\u3002","type":"tool"},{"url":"\/tools\/schema-validator","title":"\u7d50\u69cb\u5316\u8cc7\u6599\u6aa2\u67e5\u5668","excerpt":"\u8cbc\u4e0a HTML \u6216 JSON-LD\uff0c\u96e2\u7dda\u9810\u6aa2\u7d50\u69cb\u5316\u8cc7\u6599\u7684\u5fc5\u8981\u8207\u5efa\u8b70\u5c6c\u6027\u3001\u8a9e\u6cd5\u932f\u8aa4\uff0c\u4e26\u6bd4\u5c0d\u5167\u5bb9\u662f\u5426\u51fa\u73fe\u5728\u9801\u9762\u53ef\u898b\u6587\u5b57\u3002","type":"tool"},{"url":"\/tools\/gsc-analyzer","title":"GSC \u6a5f\u6703\u8207\u8836\u98df\u5206\u6790\u5668","excerpt":"\u4e0a\u50b3 Search Console \u532f\u51fa\u7684 CSV\uff0c\u627e\u51fa\u7b2c 8 \u5230 20 \u540d\u6a5f\u6703\u3001\u9ad8\u66dd\u5149\u4f4e\u9ede\u95b1\u67e5\u8a62\u8207\u53ef\u80fd\u8836\u98df\u7684\u95dc\u9375\u5b57\uff0c\u8cc7\u6599\u53ea\u5728\u700f\u89bd\u5668\u8655\u7406\u3002","type":"tool"},{"url":"\/tools\/serp-simulator","title":"SERP \u6a21\u64ec\u5668","excerpt":"\u9810\u89bd\u641c\u5c0b\u7d50\u679c\u7684\u6a19\u984c\u8207\u63cf\u8ff0\uff0c\u91cf\u6e2c\u50cf\u7d20\u5bec\u5ea6\uff0c\u4e26\u6aa2\u67e5\u6bb5\u843d\u96e2\u958b\u4e0a\u4e0b\u6587\u5f8c\u662f\u5426\u597d\u8b80\u3002","type":"tool"},{"url":"\/tools\/schema-generator","title":"Schema JSON-LD \u7522\u751f\u5668","excerpt":"\u9078\u64c7\u985e\u578b\u4e26\u7522\u751f\u53ef\u76f4\u63a5\u8907\u88fd\u7684 JSON-LD \u7d50\u69cb\u5316\u8cc7\u6599\u3002","type":"tool"},{"url":"\/tools\/og-preview","title":"Open Graph \u9810\u89bd\u5668","excerpt":"\u9810\u89bd Facebook\u3001LINE\u3001Twitter\/X\u3001Discord \u7684\u793e\u7fa4\u5206\u4eab\u5361\u7247\u3002","type":"tool"},{"url":"\/tools\/heading-analyzer","title":"Heading \u7d50\u69cb\u5206\u6790\u5668","excerpt":"\u7528 H1-H6 \u6a39\u72c0\u5716\u67e5\u770b\u6a19\u984c\u5c64\u7d1a\u8207\u5e38\u898b\u7d50\u69cb\u554f\u984c\u3002","type":"tool"},{"url":"\/tools\/cloaking-detector","title":"Cloaking \u5075\u6e2c\u5668","excerpt":"\u6bd4\u8f03\u4f7f\u7528\u8005\u7248\u8207\u722c\u87f2\u7248 HTML\uff0c\u627e\u51fa\u9700\u8981\u4eba\u5de5\u78ba\u8a8d\u7684\u5dee\u7570\u3002","type":"tool"},{"url":"\/tools\/hidden-content-scanner","title":"\u96b1\u85cf\u5167\u5bb9\u6383\u63cf\u5668","excerpt":"\u6383\u63cf display:none\u3001font-size:0\u3001\u540c\u8272\u6587\u5b57\u8207 text-indent \u7b49\u96b1\u85cf\u6587\u5b57\u624b\u6cd5\u3002","type":"tool"},{"url":"\/tools\/anchor-text-analyzer","title":"Anchor Text \u5206\u6790\u5668","excerpt":"\u67e5\u770b\u9328\u9ede\u6587\u5b57\u6bd4\u4f8b\u3001\u54c1\u724c\u8a5e\u8207\u7cbe\u78ba\u5339\u914d\u5206\u5e03\u3002","type":"tool"},{"url":"\/tools\/google-dork-generator","title":"Google Dork \u7522\u751f\u5668","excerpt":"\u7d44\u5408 site:\u3001inurl:\u3001intitle:\u3001filetype: \u7b49\u8a9e\u6cd5\uff0c\u7528\u65bc\u516c\u958b\u8cc7\u6599\u641c\u5c0b\u3002","type":"tool"},{"url":"\/tools\/robots-generator","title":"Robots.txt \u7522\u751f\u5668","excerpt":"\u8996\u89ba\u5316\u8a2d\u5b9a User-agent\u3001Sitemap \u8207 AI \u722c\u87f2\u898f\u5247\u3002","type":"tool"},{"url":"\/tools\/hreflang-generator","title":"Hreflang \u6a19\u7c64\u7522\u751f\u5668","excerpt":"\u9078\u64c7\u8a9e\u8a00\u8207\u5730\u5340\u7d44\u5408\uff0c\u7522\u51fa HTML\u3001HTTP\u3001XML \u4e09\u7a2e\u683c\u5f0f\u7684\u591a\u8a9e\u7cfb\u6a19\u7c64\u3002","type":"tool"},{"url":"\/tools\/sitemap-generator","title":"XML Sitemap \u7522\u751f\u5668","excerpt":"\u628a URL \u5217\u8868\u6574\u7406\u6210\u53ef\u4e0b\u8f09\u7684 XML Sitemap\u3002","type":"tool"},{"url":"\/tools\/meta-extractor","title":"\u9801\u9762 Meta \u64f7\u53d6\u5668","excerpt":"\u5f9e HTML \u64f7\u53d6 title\u3001OG\u3001Schema\u3001hreflang \u7b49\u9801\u9762\u6a19\u7c64\u3002","type":"tool"},{"url":"\/tools\/google-algorithm-updates","title":"Google \u6f14\u7b97\u6cd5\u66f4\u65b0\u6642\u9593\u8ef8","excerpt":"\u6309\u65e5\u671f\u8207\u985e\u5225\u67e5\u627e Google \u6f14\u7b97\u6cd5\u66f4\u65b0\u7d00\u9304\u8207\u7814\u7a76\u6458\u8981\u3002","type":"tool"},{"url":"\/blog\/category\/seo-practice","title":"SEO \u5be6\u6230","excerpt":"\u5f9e\u641c\u5c0b\u610f\u5716\u3001\u95dc\u9375\u5b57\u7814\u7a76\u3001\u9801\u9762\u512a\u5316\u5230\u5167\u90e8\u9023\u7d50\uff0c\u6574\u7406\u53ef\u57f7\u884c\u3001\u53ef\u9a57\u8b49\u7684 SEO \u5be6\u6230\u65b9\u6cd5\u3002"},{"url":"\/blog\/category\/technical-seo","title":"\u6280\u8853 SEO","excerpt":"\u6280\u8853 SEO \u5167\u5bb9\u4e2d\u5fc3\uff0c\u6db5\u84cb\u722c\u53d6\u3001\u7d22\u5f15\u3001\u7db2\u7ad9\u6539\u7248\u3001URL\u3001Schema\u3001Sitemap \u8207\u7db2\u7ad9\u6548\u80fd\u3002"},{"url":"\/blog\/category\/ai-content","title":"AI \u5167\u5bb9\u7b56\u7565","excerpt":"AI SEO\u3001GEO\u3001AI Overviews \u8207\u5167\u5bb9\u7cfb\u7d71\u6307\u5357\uff0c\u805a\u7126\u53ef\u5f15\u7528\u6027\u3001\u5be6\u9ad4\u8a0a\u865f\u8207\u53ef\u91cd\u8907\u91cf\u6e2c\u3002"},{"url":"\/blog\/category\/algorithm","title":"\u6f14\u7b97\u6cd5\u89e3\u6790","excerpt":"\u4ee5\u5b98\u65b9\u6587\u4ef6\u3001\u516c\u958b\u7814\u7a76\u8207\u53ef\u91cd\u73fe\u89c0\u5bdf\u89e3\u6790\u641c\u5c0b\u3001\u63a8\u85a6\u8207\u751f\u6210\u7cfb\u7d71\uff0c\u4e0d\u628a\u63a8\u6e2c\u5beb\u6210\u78ba\u5b9a\u898f\u5247\u3002"}]</script>
+<div id="search-modal" class="fixed inset-0 z-[9990] hidden">
+  <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" id="search-modal-bg"></div>
+  <div class="absolute top-[15%] left-1/2 -translate-x-1/2 w-[92vw] max-w-xl">
+    <div class="bg-[#0a0a0a] border border-dark-border/60 rounded-xl overflow-hidden shadow-[0_0_60px_rgba(0,0,0,0.5)]">
+      <!-- Search input -->
+      <div class="flex items-center gap-3 px-4 py-3 border-b border-dark-border/40">
+        <svg class="w-5 h-5 text-text-muted shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+        </svg>
+        <input
+          type="text"
+          id="search-input"
+          class="flex-1 bg-transparent text-sm text-white outline-none placeholder:text-text-muted/60"
+          placeholder="搜尋服務、工具、研究文章..."
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="搜尋網站內容"
+        />
+        <kbd class="hidden sm:inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-dark-card border border-dark-border text-[10px] text-text-muted font-mono">ESC</kbd>
+      </div>
+
+      <!-- Results container -->
+      <div id="search-results" class="max-h-[50vh] overflow-y-auto">
+        <!-- Default state -->
+        <div id="search-default" class="px-4 py-8 text-center">
+          <div class="text-text-muted text-xs font-mono uppercase tracking-widest mb-2">網站搜尋</div>
+          <div class="text-text-secondary text-sm">輸入關鍵字開始搜尋</div>
+          <div class="text-text-muted text-xs mt-3">提示：試試搜尋「SEO」或「案例」</div>
+        </div>
+
+        <!-- Easter egg result -->
+        <div id="search-easter-egg" class="hidden px-4 py-4">
+          <div class="bg-accent-green/5 border border-accent-green/20 rounded-lg p-4">
+            <div class="flex items-center gap-2 mb-2">
+              <svg class="w-5 h-5 text-accent-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v7l-5 8a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-8V3M7 15h10"/></svg>
+              <span class="text-accent-green text-sm font-bold" id="search-ee-title"></span>
+            </div>
+            <div class="text-text-secondary text-xs" id="search-ee-desc"></div>
+            <a id="search-ee-link" href="#" class="inline-block mt-2 text-accent-green text-xs hover:underline"></a>
+          </div>
+        </div>
+
+        <!-- Pagefind results -->
+        <div id="search-pagefind-results" class="hidden"></div>
+
+        <!-- No results -->
+        <div id="search-no-results" class="hidden px-4 py-8 text-center">
+          <div class="text-text-muted text-sm">目前沒有符合的內容</div>
+        </div>
+
+        <!-- Loading -->
+        <div id="search-loading" class="hidden px-4 py-8 text-center">
+          <div class="text-accent-green text-sm font-mono">搜尋中…</div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="flex items-center justify-between px-4 py-2 border-t border-dark-border/30 text-[10px] text-text-muted font-mono">
+        <span>站內搜尋 · 文章與工具</span>
+        <div class="flex items-center gap-3">
+          <span><kbd class="px-1 py-0.5 rounded bg-dark-card border border-dark-border">↑↓</kbd> 瀏覽</span>
+          <span><kbd class="px-1 py-0.5 rounded bg-dark-card border border-dark-border">↵</kbd> 開啟</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <aside class="v4-dock" data-command-dock data-mode="home" data-state="bar"
+  data-tool-action=""
+  data-tool-result=""
+  data-tool-input=""
+  aria-label="SEO 案例與報價" inert>
+  <div class="v4-dock__bar" data-dock-bar>
+    <span class="v4-dock__signal" aria-hidden="true"></span>
+    <p class="v4-dock__prompt" id="command-dock-prompt"><span class="v4-dock__desktop">想先看真實案例與大概報價再決定聊不聊？留個 Email，系統直接寄到信箱，不打電話推銷。</span><span class="v4-dock__mobile">先看案例與大概報價？</span></p>
+    <button class="v4-dock__action" type="button" data-dock-open aria-controls="command-dock-panel" aria-expanded="false" aria-describedby="command-dock-prompt">
+      <span class="v4-dock__desktop">看案例與報價</span><span class="v4-dock__mobile">寄到信箱</span><svg class="v4-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v8H5m5-5-5 5 5 5"/></svg>    </button>
+    <button class="v4-dock__icon" type="button" data-dock-minimize aria-label="收合案例與報價膠囊">
+      <svg class="v4-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg>
+    </button>
+  </div>
+  <button class="v4-dock__icon v4-dock__launcher" type="button" data-dock-restore aria-label="顯示案例與報價膠囊" hidden>
+    <svg class="v4-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 7 5 5-5 5m8 0h6"/></svg>
+  </button>
+  <dialog class="v4-dock__panel" id="command-dock-panel" data-dock-panel aria-labelledby="command-dock-title" aria-describedby="command-dock-detail">
+    <div class="v4-dock__head">
+      <h2 id="command-dock-title">看案例與報價</h2>
+      <button class="v4-dock__icon" type="button" data-dock-close aria-label="關閉案例與報價表單" autofocus>
+        <svg class="v4-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <p class="v4-dock__detail" id="command-dock-detail">想先看真實案例與大概報價再決定聊不聊？留個 Email，系統直接寄到信箱，不打電話推銷。</p>
+    <form action="/api/waitlist" method="post" data-waitlist data-loc="floating_dock">
+              <input type="hidden" name="page_type" value="home" />
+              <input type="hidden" name="page_slug" value="home" />
+              <input type="hidden" name="context_group" value="commercial" />
+            <input type="hidden" name="cta_surface" value="floating_dock" />
+      <input type="hidden" name="intent_tag" value="" />
+      <input type="text" name="website" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <div class="v4-dock__intents" role="group" aria-label="你目前想了解什麼（選填）">
+                  <button type="button" data-intent="site_stuck" aria-pressed="false">自己站點卡關</button>
+                  <button type="button" data-intent="refer_friend" aria-pressed="false">幫朋友或公司了解</button>
+                  <button type="button" data-intent="view_pricing" aria-pressed="false">先收案例報價</button>
+              </div>
+      <div class="v4-sb v4-dock__field" data-v4-sb>
+        <svg class="v4-sb__icon v4-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <label for="command-dock-email" class="sr-only">Email</label>
+        <input id="command-dock-email" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="你的 Email" />
+        <button type="submit">取得案例與報價 <svg class="v4-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v8H5m5-5-5 5 5 5"/></svg></button>
+      </div>
+      <label class="v4-dock__consent"><input type="checkbox" name="marketing_opt_in" value="1" />同時訂閱後續 SEO 實戰更新</label>
+      <p class="v4-dock__status" data-waitlist-msg><a href="/privacy">隱私權政策</a></p>
+    </form>
+  </dialog>
+</aside>
+    <button
+      id="back-to-top"
+      class="fixed bottom-6 right-6 z-50 w-10 h-10 bg-dark-card/95 border border-dark-border rounded-full flex items-center justify-center text-text-muted hover:text-accent-green hover:border-accent-green/30 transition-all opacity-0 pointer-events-none"
+      aria-label="回到頂部"
+    >
+      <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+    </button>
+    <script data-cfasync="false">(function(){var t=Date.now();function s(){document.querySelectorAll("form[data-waitlist]").forEach(function(f){if(f.querySelector("input[name=_ts]"))return;[["_ts",String(t)],["_js","ak"+(t%9973)]].forEach(function(p){var i=document.createElement("input");i.type="hidden";i.name=p[0];i.value=p[1];f.appendChild(i);});});}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",s);}else{s();}})();</script>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/akseolabs/*","/*\\?(.+)","/api/*"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"moderate"}]}
+</script>
+<script data-wp-strategy="defer" defer id="akseo-main-js" src="https://akseolabs.com/wp-content/themes/akseolabs/assets/js/main.js?ver=1795839034"></script>
+<script data-wp-strategy="defer" defer id="akseo-pages-v4-rain-js" src="https://akseolabs.com/wp-content/themes/akseolabs/assets/js/pages/v4-rain.js?ver=1795839012"></script>
+<script data-wp-strategy="defer" defer id="akseo-pages-v4-home-search-js" src="https://akseolabs.com/wp-content/themes/akseolabs/assets/js/pages/v4-home-search.js?ver=1795839012"></script>
+<script data-wp-strategy="defer" defer id="akseo-v4-js" src="https://akseolabs.com/wp-content/themes/akseolabs/assets/v4/v4.js?ver=1795838160"></script>
+<script data-wp-strategy="defer" defer id="akseo-pages-command-dock-js" src="https://akseolabs.com/wp-content/themes/akseolabs/assets/js/pages/command-dock.js?ver=1795839012"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://akseolabs.com/#website","name":"AKSEO Labs","alternateName":["AK 的 SEO 實驗室","AK SEO Labs"],"url":"https://akseolabs.com/","publisher":{"@id":"https://akseolabs.com/#organization"},"inLanguage":"zh-Hant"},{"@type":["Organization","ProfessionalService"],"@id":"https://akseolabs.com/#organization","name":"AKSEO Labs","alternateName":["AK 的 SEO 實驗室","AK SEO Labs"],"url":"https://akseolabs.com/","logo":"https://akseolabs.com/logo.svg","description":"技術派 SEO 顧問服務，總部在台灣，以中文服務海內外各種規模的企業，從中小企業到大型網站團隊。協助企業判斷網站自然流量問題，規劃 SEO 策略、內容架構、AI 內容流程、品牌搜尋與 AI 引用布局與技術 SEO 改善，並具備程式化 SEO 與大型、多語系網站的架構經驗。","founder":{"@id":"https://akseolabs.com/#ak"},"areaServed":"Worldwide","knowsLanguage":["zh-Hant"],"knowsAbout":["SEO 策略規劃","AI Search 優化","語意 SEO 架構","AI 內容自動化","程式化 SEO","規模化自動建頁","大型網站 SEO 架構","爬取預算優化","國際化與多語系 SEO","技術 SEO"],"sameAs":["https://github.com/akseolabs-seo"]},{"@type":"Person","@id":"https://akseolabs.com/#ak","name":"AK","alternateName":"darkseoking","url":"https://akseolabs.com/about","jobTitle":"技術派 SEO 顧問","description":"技術派 SEO 顧問，從台灣出發、以中文服務海內外各種規模的企業，協助企業規劃 SEO 策略、語意內容架構、AI 內容流程與技術 SEO 改善。自 2016 年起投入程式化 SEO，長期處理大型與多語系網站的架構與索引問題。","worksFor":{"@id":"https://akseolabs.com/#organization"},"knowsAbout":["SEO 優化","搜尋引擎演算法","語意 SEO","AI 內容自動化","程式化 SEO","規模化自動建頁","大型網站 SEO 架構","國際化與多語系 SEO","搜尋引擎專利研究"],"sameAs":["https://github.com/akseolabs-seo","https://www.threads.com/@darkseoking"]}]}</script>
+  </body>
+</html>

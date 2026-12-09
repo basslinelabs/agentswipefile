@@ -3289,6 +3289,30 @@
         }
       ]
     },
+    "cinematic-ui": {
+      "directAnswer": "The fastest way to use Cinematic UI for your brand is to start with casting a director for a first homepage, using only what this Cinematic design skill listing documents.",
+      "intro": "How to use Cinematic UI for your brand, with Cinematic UI prompts for a first homepage, a rendered-frame check, and a site-and-app practice. The three prompts cover casting a director for a first homepage, screening rendered frames before a page handoff, and running the site and the app as separate productions.",
+      "prompts": [
+        {
+          "title": "First homepage pass",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Cinematic UI to casting a director for a first homepage?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nCinematic UI (https://cinematicskill.com/) is listed as Cinematic design skill. A free MIT skill that has a coding agent cast a director, write a shot list for each section, and check the rendered frames. Listing: https://agentswipefile.com/resources/cinematic-ui/. Documented clone paths are Claude Code and Codex CLI. Quick, Standard, and Flagship are production depths, not prices. The six English gallery brands are fictional.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Do not install the skill or run its scripts. What should I try first in Cinematic UI for [brand], which listed job it uses, and what to skip?",
+          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a first pass, plus questions if your context is missing.",
+          "bestFor": "Builders deciding what to try first with Cinematic UI."
+        },
+        {
+          "title": "Screen rendered frames",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Cinematic UI to screening rendered frames before a page handoff?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nCinematic UI (https://cinematicskill.com/) is listed as Cinematic design skill. A free MIT skill that has a coding agent cast a director, write a shot list for each section, and check the rendered frames. Listing: https://agentswipefile.com/resources/cinematic-ui/. It stops to ask when the product is unclear, when it needs assets, or when something would publish outside the project. It does not spend generation credits without a yes.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Do not install the skill or run its scripts. Give me one workflow for this: what to look up in Cinematic UI, the pattern I can adapt, and a first version of [deliverable] in my own words.",
+          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect one concrete workflow, plus questions if your context is missing.",
+          "bestFor": "Someone applying Cinematic UI to one page in their own project."
+        },
+        {
+          "title": "Keep the site and app apart",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Cinematic UI to running the site and the app as separate productions?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nCinematic UI (https://cinematicskill.com/) is listed as Cinematic design skill. A free MIT skill that has a coding agent cast a director, write a shot list for each section, and check the rendered frames. Listing: https://agentswipefile.com/resources/cinematic-ui/. A marketing site and its signed-in app are separate productions. The English gallery and the Traditional Chinese gallery are fictional-brand demos.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Do not install the skill or run its scripts. Propose a weekly rhythm for this: what to pull from Cinematic UI each cycle, and what a person still checks before anything ships.",
+          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a small weekly routine, plus questions if your context is missing.",
+          "bestFor": "A team lead setting up a repeating way to use Cinematic UI."
+        }
+      ]
+    },
     "provenhits": {
       "directAnswer": "The fastest way to use ProvenHits for your brand is to start with searching long-running ads in a niche, using only what this Ad library and AI ad generator listing documents.",
       "intro": "How to use ProvenHits for your brand, with ProvenHits prompts for a niche search, an original ad, and a client tracking practice. The three prompts cover searching long-running ads in a niche, turning a hook and offer into your own ad, and tracking competitors across a client roster.",

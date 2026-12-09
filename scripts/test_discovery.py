@@ -19,7 +19,7 @@ class DiscoveryTests(unittest.TestCase):
   prior=['awesome-mcp-servers','impeccable','taste-skill']
   batch=['awesome-claude-code','awesome-agent-skills','anthropic-skills','awesome-selfhosted','free-for-dev','public-apis','awesome-llm-apps','openalternative','awesome-copilot','mcp-reference-servers','awesome-claude-code-subagents','openai-cookbook','claude-cookbooks','fabric-patterns','raycast-prompt-explorer']
   design=['ui-ux-pro-max','mcp-for-blender','img2threejs','video-shotcraft','hyperframes','penpot','remotion','lemo-opuscar','diagram-design']
-  inbound=['adspy','provenhits']
+  inbound=['adspy','cinematic-ui','provenhits']
   additions=prior+batch+design+inbound
   intentional={'prompts-chat'}
   self.assertEqual(len(RES),len(BASE)+len(additions))
@@ -126,7 +126,7 @@ class DiscoveryTests(unittest.TestCase):
   repos=BeautifulSoup((ROOT/'dist/collections/repos/index.html').read_text(),'html.parser')
   repo_cards=[card['data-resource'] for card in repos.select('.studio-card')]
   self.assertEqual(repo_cards[:3],['awesome-mcp-servers','impeccable','taste-skill'])
-  self.assertEqual(repo_cards,['awesome-mcp-servers','impeccable','taste-skill','awesome-claude-code','awesome-agent-skills','anthropic-skills','awesome-selfhosted','free-for-dev','public-apis','awesome-llm-apps','openalternative','awesome-copilot','mcp-reference-servers','awesome-claude-code-subagents','openai-cookbook','claude-cookbooks','fabric-patterns','ui-ux-pro-max','mcp-for-blender','img2threejs','video-shotcraft','hyperframes','penpot','remotion','lemo-opuscar','diagram-design'])
+  self.assertEqual(repo_cards,['awesome-mcp-servers','impeccable','taste-skill','awesome-claude-code','awesome-agent-skills','anthropic-skills','awesome-selfhosted','free-for-dev','public-apis','awesome-llm-apps','openalternative','awesome-copilot','mcp-reference-servers','awesome-claude-code-subagents','openai-cookbook','claude-cookbooks','fabric-patterns','ui-ux-pro-max','mcp-for-blender','img2threejs','video-shotcraft','hyperframes','penpot','remotion','lemo-opuscar','diagram-design','cinematic-ui'])
   nav=BeautifulSoup((ROOT/'dist/index.html').read_text(),'html.parser')
   labels=[a.get_text(' ',strip=True) for a in nav.select('.studio-categories a')]
   self.assertTrue(any(label.startswith('Repos') for label in labels))

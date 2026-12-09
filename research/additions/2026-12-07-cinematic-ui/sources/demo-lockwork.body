@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lockwork — operations agents that stop at the key</title>
+<meta name="description" content="Lockwork agents clear your operations queue at the level you grant them. Anything irreversible waits for a named person. A fictional design demo.">
+<link rel="canonical" href="https://cinematicskill.com/demos/lockwork/">
+<meta property="og:title" content="Lockwork — agents that do the work. You keep the key.">
+<meta property="og:description" content="Operations agents with four permission levels and a run log. Fictional design demo.">
+<meta property="og:image" content="screening/og.jpg">
+<meta name="theme-color" content="#EDEEEA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2315171A'/%3E%3Ccircle cx='16' cy='13' r='5' fill='%23F2C200'/%3E%3Cpath d='M13 16h6l2 10H11z' fill='%23F2C200'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;500;700;800;900&family=Chivo+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="kit/reel.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="slate" aria-label="Lockwork">
+  <a class="wordmark" href="#top" aria-label="Lockwork, back to top">
+    <svg class="keyhole" viewBox="0 0 16 20" aria-hidden="true"><circle cx="8" cy="6.5" r="4.2"/><path d="M5.6 9.5h4.8l1.6 9.2H4z"/></svg>
+    <span>Lockwork</span>
+  </a>
+  <a class="floor" href="#levels" aria-describedby="floor-now">
+    <span class="floor-label" aria-hidden="true">Agent level</span>
+    <span class="led" id="led">1 READ</span>
+    <span class="sr" id="floor-now" aria-live="off">Agent level, go to the levels</span>
+  </a>
+  <nav class="slate-nav" aria-label="Primary">
+    <a class="docs" href="docs.html">Docs</a>
+    <a class="keyplate" href="#access"><span>Request access</span></a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- 1 · INT. MONITOR WALL — FLOOR 0 -->
+<section class="sc-floor" data-scene="floor" data-flow id="top">
+  <div class="frame">
+    <div class="wall" id="hero-wall" data-job="0">
+      <div class="panel p-words">
+        <p class="eyebrow">Operations agents</p>
+        <h1>
+          <span class="sr">Agents that do the work. You keep the key.</span>
+          <span class="h-line" aria-hidden="true">Agents that do</span>
+          <span class="h-line" aria-hidden="true">the <span class="diff"><s>demo</s> <span class="ins">work.</span></span></span>
+          <span class="h-line h-second" aria-hidden="true">You keep the key.</span>
+        </h1>
+        <div class="runstrip" aria-hidden="true">
+          <p class="rs-head"><span class="rs-task">JOB-0412 · Refund last night's duplicate charges.</span><span class="rs-lvl">PLAN</span></p>
+          <p class="rs-plan">Refund the 3 confirmed duplicates. Retry the other 11.</p>
+        </div>
+        <p class="sub">Lockwork agents clear your operations queue: billing fixes, access requests, ticket triage, on-call chores. Each one works at the level you grant it. Anything it can't undo waits for a named person to approve.</p>
+        <div class="ctas">
+          <a class="keyplate keyplate-lg" href="#access"><span>Request access</span></a>
+          <a class="textlink" href="#sandbox">Give it a task <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="micro">30-minute working session. Bring one real task.</p>
+        <div class="queue" aria-hidden="true">
+          <div class="ph"><span>Queue</span><span>Harrow &amp; Pike · today</span></div>
+          <ol>
+            <li data-q="0"><span>JOB-0412</span><span>Refund duplicate charges</span><span class="q-st">running</span></li>
+            <li data-q="1"><span>JOB-0413</span><span>Offboard j.okafor</span><span class="q-st">queued</span></li>
+            <li data-q="2"><span>JOB-0414</span><span>Checkout latency alert</span><span class="q-st">queued</span></li>
+          </ol>
+        </div>
+        <div class="caption">
+          <button class="play" type="button" id="hero-play" aria-pressed="false" aria-controls="hero-wall"><span class="play-ico" aria-hidden="true"></span><span class="play-txt">Pause</span></button>
+          <span>Replay of a scripted run at a fictional company.</span>
+        </div>
+      </div>
+
+      <div class="panel p-task" aria-label="The agent's task and plan">
+        <div class="ph"><span>Task</span><span class="job-id">JOB-0412 · Billing</span></div>
+        <p class="task-line">Refund last night's duplicate charges.</p>
+        <div class="ph ph-sub"><span>Plan</span><span class="plan-state">revised</span></div>
+        <p class="plan-line">Refund the 3 confirmed duplicates. Retry the other 11.</p>
+        <ol class="steps" aria-label="Steps"></ol>
+      </div>
+
+      <div class="panel p-tools" aria-hidden="true">
+        <div class="ph"><span>Tool calls</span><span class="tool-count">0</span></div>
+        <ol class="tools"></ol>
+      </div>
+
+      <div class="panel p-gate">
+        <div class="ph"><span>Effect</span><span class="effect-level">—</span></div>
+        <ol class="effects" aria-label="What changed"></ol>
+        <div class="gate" data-state="open" data-level="4">
+          <div class="door door-t" aria-hidden="true"></div>
+          <div class="door door-b" aria-hidden="true"></div>
+          <div class="seam" aria-hidden="true"><span>Level 4 · Key</span></div>
+          <div class="ask" role="group" aria-label="Needs a key">
+            <p class="ask-tag">Needs a key</p>
+            <p class="ask-action">Issue 3 refunds · $1,240.00</p>
+            <p class="ask-holder">Key holder: Dana Ruiz, Finance</p>
+            <p class="ask-timer" aria-live="polite"></p>
+            <div class="ask-btns">
+              <button type="button" class="keyplate keybtn approve"><span>Approve</span></button>
+              <button type="button" class="stopbtn stop">Stop</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · THE FIRST DOOR -->
+<section class="sc-pilot" data-scene="pilot" data-still="0.95" style="--length: 240">
+  <div class="frame">
+    <div class="pilot-copy">
+      <p class="eyebrow">Why agent pilots stall</p>
+      <p class="statement" id="statement">The demo goes well. Then security asks two questions: what is it allowed to touch, and what did it do at 2 a.m. last Tuesday? If nobody can answer, the pilot ends there.</p>
+      <p class="follow">Lockwork is built around those two questions. Levels decide what an agent may touch. The run log records every step it took, and who approved it.</p>
+    </div>
+    <div class="bigdoor" aria-hidden="true" data-level="1">
+      <div class="door door-t"></div><div class="door door-b"></div>
+      <div class="seam"><span>Level 1 · Read</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · THE LIFT -->
+<section class="sc-levels" data-scene="levels" data-flow id="levels">
+  <div class="frame">
+    <div class="lift" data-level="1">
+      <header class="lift-head">
+        <h2><span class="sr">Give it a level.</span><span aria-hidden="true">Give it <span class="diff"><s>admin</s> <span class="ins">a level.</span></span></span></h2>
+        <p>Every tool an agent can use sits at one of four levels. You grant them per agent and per system, and you can lower one in the middle of a run.</p>
+      </header>
+      <div class="lift-stage" id="lift-stage" tabindex="-1">
+        <div class="numeral" aria-hidden="true">1</div>
+        <div class="lvl-name" aria-hidden="true">Read</div>
+        <div class="floors">
+          <article class="lvl" data-l="1">
+            <h3><span class="lvl-n">Level 1</span> Read</h3>
+            <p>Looks, never changes. Logs, tickets, dashboards, invoices.</p>
+            <p class="lvl-ex"><span>JOB-0412</span> Read the billing run log, 02:00–02:14</p>
+            <p class="lvl-who">No one approves. Every read is logged.</p>
+          </article>
+          <article class="lvl" data-l="2">
+            <h3><span class="lvl-n">Level 2</span> Draft</h3>
+            <p>Prepares the change and stops: replies, refunds, pull requests, config diffs.</p>
+            <p class="lvl-ex"><span>JOB-0412</span> Draft refunds for the 3 duplicates</p>
+            <p class="lvl-who">A person sends it, or throws it away.</p>
+          </article>
+          <article class="lvl" data-l="3">
+            <h3><span class="lvl-n">Level 3</span> Act</h3>
+            <p>Makes changes it can undo, inside limits you set: retries, reassignments, restarts, suspended accounts.</p>
+            <p class="lvl-ex"><span>JOB-0412</span> Retry the 11 card errors</p>
+            <p class="lvl-who">No approval inside the limits. One click reverses the run.</p>
+          </article>
+          <article class="lvl" data-l="4">
+            <h3><span class="lvl-n">Level 4</span> Key</h3>
+            <p>Anything it can't undo, or anything over a limit: refunds, deletions, production rollbacks.</p>
+            <p class="lvl-ex"><span>JOB-0412</span> Issue 3 refunds · $1,240.00</p>
+            <p class="lvl-who">A named key holder approves, every time.</p>
+          </article>
+        </div>
+        <p class="yours" aria-live="polite" hidden></p>
+        <div class="liftdoor" aria-hidden="true" data-level="1">
+          <div class="door door-t"></div><div class="door door-b"></div>
+          <div class="seam"><span>Level 1</span></div>
+        </div>
+      </div>
+      <div class="panelbtns" role="group" aria-label="Choose a level">
+        <button type="button" data-go="1" aria-pressed="true"><b>1</b> Read</button>
+        <button type="button" data-go="2" aria-pressed="false"><b>2</b> Draft</button>
+        <button type="button" data-go="3" aria-pressed="false"><b>3</b> Act</button>
+        <button type="button" data-go="4" aria-pressed="false" class="is-key"><b>4</b> Key</button>
+        <span class="hint" aria-hidden="true">Arrow keys or swipe</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · THE SANDBOX -->
+<section class="sc-sandbox" data-scene="sandbox" data-flow id="sandbox">
+  <div class="frame">
+    <header class="sb-head">
+      <p class="eyebrow">Sandbox</p>
+      <h2><span class="sr">Give it a task.</span><span aria-hidden="true">Give it a <span class="diff"><s>prompt</s> <span class="ins">task.</span></span></span></h2>
+      <p>Type something your team does by hand. The sandbox is scripted, so nothing real runs, but the levels are the ones the product uses.</p>
+    </header>
+    <form class="prompt" id="prompt" autocomplete="off">
+      <label for="task" class="sr">A task your team does by hand</label>
+      <div class="field">
+        <span class="field-pre" aria-hidden="true">task&gt;</span>
+        <input id="task" name="task" type="text" maxlength="96" placeholder="Refund customers charged twice yesterday" enterkeyhint="go">
+        <span class="ghost" aria-hidden="true"></span>
+      </div>
+      <button type="submit" class="runbtn">Run in sandbox</button>
+    </form>
+    <div class="chips" role="group" aria-label="Example tasks">
+      <button type="button" class="chip">Offboard a contractor</button>
+      <button type="button" class="chip">Triage overnight tickets</button>
+      <button type="button" class="chip">Chase unpaid invoices</button>
+      <button type="button" class="chip">Rotate an API key</button>
+    </div>
+
+    <div class="wall wall-sb" id="sb-wall" data-idle="true">
+      <div class="panel p-verdict">
+        <div class="ph"><span>Verdict</span><span class="job-id">—</span></div>
+        <div class="verdict" aria-live="polite"><span class="slot">L– ———</span></div>
+        <p class="verdict-cap">Highest level this task needs</p>
+        <p class="sb-task"></p>
+      </div>
+      <div class="panel p-task">
+        <div class="ph"><span>Plan</span><span class="plan-state"></span></div>
+        <p class="plan-line">Waiting for a task.</p>
+        <ol class="steps" aria-label="Steps"></ol>
+      </div>
+      <div class="panel p-gate">
+        <div class="ph"><span>Effect</span><span class="effect-level">—</span></div>
+        <ol class="effects" aria-label="What changed"></ol>
+        <div class="gate" data-state="open" data-level="4">
+          <div class="door door-t" aria-hidden="true"></div>
+          <div class="door door-b" aria-hidden="true"></div>
+          <div class="seam" aria-hidden="true"><span>Level 4 · Key</span></div>
+          <div class="ask" role="group" aria-label="Needs a key">
+            <p class="ask-tag">Needs a key</p>
+            <p class="ask-action"></p>
+            <p class="ask-holder">This step needs a key. In the sandbox, the key is yours.</p>
+            <div class="ask-btns">
+              <button type="button" class="keyplate keybtn approve"><span>Approve</span></button>
+              <button type="button" class="stopbtn stop">Stop</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="sb-note">Scripted simulation. No API calls; nothing leaves your browser.</p>
+  </div>
+</section>
+
+<!-- 5 · THE LOG, OCTOBER -->
+<section class="sc-log" data-scene="log" data-still="0.95" style="--length: 260">
+  <div class="frame">
+    <div class="logwall" aria-hidden="true"></div>
+    <div class="log-copy">
+      <h2>Every step is written down.</h2>
+      <p>Each run leaves a log your auditors can read: the tool it called, the records it touched, the level it used, and who held the key. Export it, or stream it to your SIEM.</p>
+      <ol class="logrows" aria-label="Run log, latest Level 4 steps"></ol>
+      <p class="log-total">October at Harrow &amp; Pike: 14,212 steps, 312 keys turned.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · RESULTS -->
+<section class="sc-results" data-scene="results" data-flow>
+  <div class="frame">
+    <header class="doc-head">
+      <p class="eyebrow">From a 60-day pilot</p>
+      <p class="fine">Illustrative figures for a fictional customer, Harrow &amp; Pike Logistics.</p>
+    </header>
+    <dl class="figures">
+      <div><dt class="fig"><span class="odo" data-to="2,140">2,140</span></dt><dd>tickets closed with no one touching them</dd></div>
+      <div><dt class="fig"><span class="odo" data-to="41">41</span><small>min</small></dt><dd>median time to first action on overnight alerts, down from 6 h 10 min</dd></div>
+      <div><dt class="fig"><span class="zero">0</span></dt><dd>irreversible actions taken without a key</dd></div>
+      <div><dt class="fig"><span class="odo" data-to="3">3</span><small>min</small></dt><dd><span class="sr">3 </span>minutes, median wait for a key holder</dd></div>
+    </dl>
+    <figure class="quote">
+      <blockquote><p>We stopped arguing about whether to trust it. Now we argue about which level to give it, which is a much better argument.</p></blockquote>
+      <figcaption>Priya Natarajan, Head of Platform Operations, Harrow &amp; Pike (fictional)</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 7 · ACCESS -->
+<section class="sc-access" data-scene="access" data-flow id="access">
+  <div class="frame">
+    <div class="access-text">
+      <h2>Request access</h2>
+      <p>Lockwork is in early access for operations teams of 20 to 500 people. The first month looks like this:</p>
+      <ol class="month">
+        <li><b>Day 1</b><span>A 30-minute working session. Bring one task your team does by hand; we run it with you in a sandbox against your tools' test accounts.</span></li>
+        <li><b>Days 2–30</b><span>A 30-day pilot at Levels 1 and 2, free. The agents read and draft. Nothing changes unless your team sends it.</span></li>
+        <li><b>Then</b><span>Raise levels when the log has earned it.</span></li>
+      </ol>
+      <p class="price">After the pilot, plans start at $1,500 a month for 2,000 runs (illustrative pricing).</p>
+    </div>
+    <form class="access-form" id="access-form" novalidate>
+      <label>Work email<input type="email" name="email" required autocomplete="email" placeholder="you@company.com"></label>
+      <label>Company<input type="text" name="company" required autocomplete="organization"></label>
+      <label>The first task you'd hand it<textarea name="first" rows="2" id="first-task"></textarea></label>
+      <div class="f-seam">
+        <button type="submit" class="keyplate keyplate-lg"><span>Request access</span></button>
+        <p class="form-note">We reply within one business day with two times for the session. No sales sequence.</p>
+      </div>
+      <p class="form-sent" role="status" hidden></p>
+      <p class="security">Runs in your cloud or ours. Customer data is never used to train models. SSO, SCIM, and separate credentials for every agent.</p>
+    </form>
+  </div>
+</section>
+
+<!-- 8 · QUESTIONS -->
+<section class="sc-faq" data-scene="faq" data-flow id="questions">
+  <div class="frame">
+    <h2 class="faq-h">Questions</h2>
+    <div class="faq">
+      <details><summary>What happens when an agent gets it wrong?</summary><p>At Levels 1 and 2 nothing has changed yet, so you discard the draft. At Level 3 every action has a recorded undo, and one click reverses the run. Level 4 actions don't happen without a person.</p></details>
+      <details><summary>Which tools does it work with?</summary><p>Anything with an API or a command line: ticketing, billing, identity, cloud consoles, chat. Each connection gets its own credentials and its own level.</p></details>
+      <details><summary>Does it replace my team?</summary><p>It takes the queue nobody gets to. The decisions stay with the people holding keys.</p></details>
+      <details><summary>Can we run it in our own cloud?</summary><p>Yes. The agent runtime deploys into your VPC, and the log stays there unless you export it.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · THE LAST DOOR -->
+<section class="sc-final" data-scene="final" data-still="0.95" data-hold style="--length: 150">
+  <div class="frame">
+    <div class="monolith" data-level="4">
+      <div class="door door-t">
+        <h2><span class="sr">Start with one task.</span><span aria-hidden="true">Start with <span class="diff"><s>everything</s> <span class="ins">one task.</span></span></span></h2>
+      </div>
+      <div class="m-seam">
+        <p class="echo" id="echo">JOB-0412 · Refund last night's duplicate charges. · Level 4</p>
+        <a class="keyplate keyplate-lg" href="#access"><span>Request access</span></a>
+      </div>
+      <div class="door door-b">
+        <p class="m-line">Bring it to the session. We'll run it with you, at the level you choose.</p>
+        <a class="textlink" href="docs.html">Read the docs</a>
+      </div>
+      <div class="seam" aria-hidden="true"><span>Level 4 · Key</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sc-credits" data-scene="credits" data-flow>
+  <div class="frame">
+    <footer>
+      <p class="closing" aria-hidden="true"><span>Doors closed</span><span>0 steps running</span></p>
+      <p>Lockwork is a fictional company made as a design demo. The product, people, customers and figures are invented and illustrative, and no real systems are called.</p>
+      <p class="fine">Type: Chivo and Chivo Mono, SIL Open Font License.</p>
+    </footer>
+  </div>
+</section>
+</main>
+
+<div class="printer" aria-hidden="true"><span class="pr-line">02:14:07 · L1 · run JOB-0412 started</span><span class="pr-clock">RUN 00:00</span></div>
+<div class="phonebar"><a class="keyplate" href="#access"><span>Request access</span></a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
