@@ -58,6 +58,39 @@ for page in pages:
         check(bool(form.select_one('input[name="form-name"]')),'form missing form-name')
         check(bool(form.select_one('input[type="email"][required]')),'form missing required reply email')
         check(bool(form.select_one('input[name="contact-consent"][required]')),'form missing consent')
+        names=[node.get('name') for node in form.find_all(['input','select','textarea'])]
+        if form.get('name')=='suggest-resource':
+            source=form.select_one('select[name="referral-source"]')
+            detail=form.select_one('input[name="referral-detail"]')
+            check(source is not None and detail is not None and 'name' in names,'listing form missing referral fields')
+            if source is not None and detail is not None and 'name' in names:
+                check(not source.has_attr('required') and not detail.has_attr('required'),'referral fields must stay optional')
+                check(detail.get('type','text')!='hidden','referral detail must stay visible')
+                options=[(o.get('value'),o.get_text(strip=True)) for o in source.select('option')]
+                check(options==[
+                    ('','Select one'),
+                    ('X / Twitter','X / Twitter'),
+                    ('LinkedIn','LinkedIn'),
+                    ('Google search','Google search'),
+                    ('AI assistant (ChatGPT, Claude, Perplexity, etc.)','AI assistant (ChatGPT, Claude, Perplexity, etc.)'),
+                    ('A directory or awesome list','A directory or awesome list'),
+                    ('GitHub','GitHub'),
+                    ('Newsletter','Newsletter'),
+                    ('Friend or colleague','Friend or colleague'),
+                    ('Other','Other'),
+                ],'referral source options changed')
+                name_at=names.index('name')
+                check(names.index('referral-source')<name_at and names.index('referral-detail')<name_at,'referral fields must sit before name and email')
+                check(names.index('referral-source')<names.index('referral-detail'),'referral detail must follow the source select')
+                source_label=source.find_parent('label')
+                detail_label=detail.find_parent('label')
+                check(bool(source_label) and source_label.get_text(' ',strip=True).startswith('How did you hear about us?'),'referral source label')
+                check(bool(detail_label) and 'Where exactly? (optional)' in detail_label.get_text(' ',strip=True),'referral detail label')
+                check(source.find_parent(class_='honeypot') is None and detail.find_parent(class_='honeypot') is None,'referral fields must not be honeypot fields')
+                check(form.get('netlify-honeypot')=='website-company' and form.select_one('input[name="website-company"]') is not None,'listing form honeypot changed')
+                check(source.get('aria-describedby')=='referral-source-help','referral source missing optional description')
+        else:
+            check('referral-source' not in names and 'referral-detail' not in names,'referral fields belong only on the listing form')
     banned=voice_violations(page.read_text())
     check(not banned,'voice rule: '+', '.join(banned))
 

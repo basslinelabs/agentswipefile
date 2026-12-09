@@ -15,7 +15,8 @@
   if (navigator.globalPrivacyControl === true) consent = 'denied';
   let initialized = false, lastPage = '', scrolled = false;
   const allowed = new Set(['page_view','scroll','cta_click','beta_form_start','inquiry_start','generate_lead','form_error','booking_start','appointment_booked','view_service','view_case_study','resource_preview','resource_view','resource_save','resource_unsave','agent_brief_copy','resource_outbound_click','resource_documentation_click','agent_skill_click','collection_select','filter_apply','search_results_view','contact_click']);
-  const paramKeys = new Set(['form_id','placement','service_id','resource_id','resource_name','category','collection_id','section_type','destination_host','access_filter','result_count','error_type','percent_scrolled','link_type']);
+  const paramKeys = new Set(['form_id','placement','service_id','resource_id','resource_name','category','collection_id','section_type','destination_host','access_filter','result_count','error_type','percent_scrolled','link_type','referral_source']);
+  const referralSources = new Set(['x-twitter','linkedin','google-search','ai-assistant','directory','github','newsletter','friend','other']);
   const clean = value => typeof value === 'number' ? value : String(value).replace(/[^a-zA-Z0-9_.\-/]/g, '_').slice(0,80);
   function safeUrl(raw, campaign = false) {
     try {
@@ -36,7 +37,11 @@
     const resource=resources[params.resource_id];
     params={...(resource?{resource_name:resource.name,category:resource.categories[0]}:{}),collection_id:location.pathname.startsWith('/collections/')?location.pathname.split('/')[2]:'all',...params};
     const safe = {send_to: measurementId, site_id: site, page_location: safeUrl(location.href), page_referrer: safeUrl(document.referrer)};
-    for (const [k,v] of Object.entries(params)) if (paramKeys.has(k) && v != null) safe[k] = clean(v);
+    for (const [k,v] of Object.entries(params)) {
+      if (!paramKeys.has(k) || v == null || v === '') continue;
+      if (k === 'referral_source' && !referralSources.has(v)) continue;
+      safe[k] = clean(v);
+    }
     gtag('event', name, safe);
   }
   function page() {
