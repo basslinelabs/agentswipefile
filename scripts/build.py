@@ -11,6 +11,7 @@ import shutil
 import re
 import hashlib
 import gzip
+import subprocess
 import sys
 import display
 import starter_prompts
@@ -674,9 +675,6 @@ def index_categories():
   out[key]=(label,seo['h1'] if seo else title,seo['description'] if seo else desc,glyph)
  return out
 
-def index_guides():
- return [(slug,title,PAGE_SEO.get(f'/guides/{slug}/',{}).get('description',desc),cat,sections) for slug,title,desc,cat,sections in GUIDES]
-
 def guide_pages():
  cards=[]
  for slug,title,desc,cat,sections in GUIDES:
@@ -725,6 +723,108 @@ def info_pages():
  write('/thanks/index.html',layout('Your request is in.','Your request has been received.',f'<section class="thanks-page page-width"><span class="category-orb">{icon("check",30)}</span><span class="eyebrow">MESSAGE RECEIVED</span><h1>Your request is in.</h1><p>Thanks for helping make the collection better.<br>We’ll review your note and get in touch if needed.</p><a class="button button-dark" href="/">Back to the collection <span class="button-circle">{icon("arrow",15)}</span></a></section>','/thanks/',noindex=True))
  write('/404.html',layout('This reference slipped away.','The page you requested could not be found.',f'<section class="thanks-page page-width"><span class="eyebrow">404 · NOTHING ON THIS SHELF</span><h1>This reference<br>slipped away.</h1><p>There is still plenty of good inspiration to explore.</p><a class="button button-dark" href="/">Explore the collection {icon("arrow",15)}</a></section>','/404.html',noindex=True))
 
+W3C_DATE=re.compile(r'^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2}))?$')
+BROWSE_SECTIONS=(('Guides','guides'),('Libraries','libraries'),('Collections','collections'),('Compare','compare'),('Packs','packs'))
+
+def resource_stamp(resource):
+ """Latest last-checked or reviewed date stored on the resource record."""
+ if not resource:return ''
+ stamps=[]
+ reviewed=(resource.get('workflow') or {}).get('reviewedAt')
+ for value in (resource.get('checkedAt'), reviewed):
+  if isinstance(value,str) and W3C_DATE.fullmatch(value):
+   stamps.append(value[:10])
+ return max(stamps) if stamps else ''
+
+def newest_stamp(resources):
+ stamps=[resource_stamp(resource) for resource in resources]
+ stamps=[stamp for stamp in stamps if stamp]
+ return max(stamps) if stamps else ''
+
+@lru_cache(maxsize=None)
+def git_committed_at(path):
+ """Last commit date for a source file, as a W3C datetime. Empty when git has no date."""
+ try:
+  completed=subprocess.run(['git','log','-1','--format=%cI','--',str(path)],cwd=ROOT,capture_output=True,text=True,check=False)
+ except OSError:
+  return ''
+ value=(completed.stdout or '').strip()
+ return value if W3C_DATE.fullmatch(value) else ''
+
+def guide_source(slug):
+ """Source file that defines a guide, so its sitemap date follows that file's last commit."""
+ needle=f'/guides/{slug}/'
+ assign=f"PATH = '{needle}'"
+ for path in sorted((ROOT/'scripts').glob('*.py')):
+  if path.name.startswith('test_'):continue
+  text=path.read_text(encoding='utf-8')
+  if assign in text or f'PATH = "{needle}"' in text:
+   return path
+ if any(item[0]==slug for item in GUIDES):
+  return ROOT/'scripts'/'build.py'
+ landing=ROOT/'scripts'/'landing_pages.py'
+ if needle in landing.read_text(encoding='utf-8'):
+  return landing
+ return None
+
+def pack_members(slug):
+ from growth_kit import DTC_PACK
+ if slug!=DTC_PACK['slug']:return []
+ by_slug={resource['slug']:resource for resource in RES}
+ return [by_slug[item] for step in DTC_PACK['steps'] for item in step['slugs'] if item in by_slug]
+
+def sitemap_lastmod(path):
+ """Per-URL lastmod. Build day is only the fallback when the page has no earlier date."""
+ parts=[part for part in path.strip('/').split('/') if part]
+ if len(parts)==2 and parts[0]=='resources':
+  return resource_stamp(next((resource for resource in RES if resource['slug']==parts[1]),None)) or TODAY
+ if len(parts)==2 and parts[0]=='libraries':
+  return newest_stamp([resource for resource in RES if parts[1] in resource['categories']]) or TODAY
+ if len(parts)==2 and parts[0]=='collections':
+  return newest_stamp([resource for resource in RES if parts[1] in resource.get('collections',[])]) or TODAY
+ if len(parts)==2 and parts[0]=='packs':
+  return newest_stamp(pack_members(parts[1])) or TODAY
+ if len(parts)==2 and parts[0]=='guides':
+  source=guide_source(parts[1])
+  if source:
+   committed=git_committed_at(source)
+   if committed:return committed
+ return TODAY
+
+def section_pages(folder):
+ root=OUT/folder
+ if not root.is_dir():return []
+ pages=[]
+ for page in root.rglob('index.html'):
+  parent=page.parent.relative_to(OUT).as_posix()
+  pages.append('/'+parent+'/')
+ return sorted(set(pages))
+
+def page_label(path):
+ file=OUT/'index.html' if path=='/' else OUT/path.strip('/')/'index.html'
+ match=re.search(r'<title>(.*?)</title>',file.read_text(encoding='utf-8'),re.S)
+ label=html.unescape(match.group(1)) if match else path
+ return re.sub(r'\s*\|\s*Agent Swipe File\s*$','',re.sub(r'\s+',' ',label)).strip() or path
+
+def browse_section():
+ blocks=[]
+ for label,folder in BROWSE_SECTIONS:
+  pages=section_pages(folder)
+  if not pages:continue
+  links=''.join(f'<a href="{E(path)}">{E(page_label(path))}</a>' for path in pages)
+  blocks.append(f'<p>{E(label)}</p><nav aria-label="{E(label)}">{links}</nav>')
+ if not blocks:return ''
+ return '<div id="browse-everything"><p>Browse everything</p>'+''.join(blocks)+'</div>'
+
+def add_homepage_browse_section():
+ page=OUT/'index.html'
+ text=page.read_text(encoding='utf-8')
+ marker='<nav aria-label="Directory information">'
+ section=browse_section()
+ if marker not in text or not section:
+  raise SystemExit('Could not place the homepage browse section')
+ page.write_text(text.replace(marker,section+marker,1),encoding='utf-8')
+
 def growth_pages():
  simple_page('The catalog, for agents.','How to read the Agent Swipe File feeds and connect the read-only MCP server.',agents_page_body(),'/agents/','FOR AGENTS AND TOOLS')
  simple_page('Featured on Agent Swipe File.','Copy a badge that links back to a resource page.',badges_page_body(RES),'/badges/','A CREDIT, NOT AN ENDORSEMENT')
@@ -748,11 +848,11 @@ def main():
   record['starterPrompts']=starter_prompts.public_entry(r['slug'])
   catalog_resources.append(record)
  write('/catalog.json',json.dumps({'schemaVersion':'2.0','name':'Agent Swipe File','url':SITE,'updatedAt':PUBLICATION['contentModifiedAt'][:10],'resourceCount':len(RES),'taxonomy':{'categories':{k:v[0] for k,v in CATEGORIES.items()},'subcategories':SUBCATEGORIES,'collections':{k:{'label':c['label'],'description':c['description'],'url':SITE+'/collections/'+k+'/'} for k,c in COLLECTIONS.items()},'sectionTypes':SECTION_TYPES},'resources':catalog_resources},indent=2,ensure_ascii=False))
- write_machine_files(write,ROOT,RES,index_categories(),SUBCATEGORIES,COLLECTIONS,PUBLICATION['contentModifiedAt'][:10],index_guides(),landing_pages.LLMS)
+ write_machine_files(write,ROOT,RES,index_categories(),SUBCATEGORIES,COLLECTIONS,PUBLICATION['contentModifiedAt'][:10],guide_cards,landing_pages.LLMS)
  write('/robots.txt',robots_txt())
- modified=PUBLICATION['contentModifiedAt']
+ add_homepage_browse_section()
  paths=['/']+['/'+str(p.relative_to(OUT)).replace('index.html','') for p in OUT.rglob('index.html') if p.parent!=OUT and p.parent.name!='thanks']
- write('/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{E(SITE+p)}</loc><lastmod>{modified}</lastmod></url>' for p in sorted(set(paths)))+'</urlset>')
+ write('/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{E(SITE+p)}</loc><lastmod>{E(sitemap_lastmod(p))}</lastmod></url>' for p in sorted(set(paths)))+'</urlset>')
  (OUT/'sitemap.xml.gz').write_bytes(gzip.compress((OUT/'sitemap.xml').read_bytes(),mtime=0))
  redirects='https://agentswipefile.netlify.app/* https://agentswipefile.com/:splat 301!\n/index.html / 301!\n'
  redirects+=''.join(f'{path}index.html {path} 301!\n' for path in sorted(set(paths)) if path!='/')

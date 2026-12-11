@@ -97,6 +97,14 @@ def catalog_document(resources,categories,subcategories,collections,updated_at):
 def categories_document(document):
  return {'schemaVersion':document['schemaVersion'],'name':document['name'],'url':document['url'],'updatedAt':document['updatedAt'],'categories':document['categories'],'tags':document['tags']}
 
+def llms_guide_line(entry):
+ """One guide index line. Entries are (path, title, description) or the older (slug, title, description, ...) tuple."""
+ if isinstance(entry[0],str) and entry[0].startswith('/'):
+  path,title,desc=entry[0],entry[1],entry[2]
+ else:
+  path,title,desc=f'/guides/{entry[0]}/',entry[1],entry[2]
+ return f'- [{title}]({SITE}{path}): {desc}'
+
 def llms_txt(resources,categories,collections,guides):
  by_slug={resource['slug']:resource for resource in resources}
  lines=[
@@ -124,8 +132,8 @@ def llms_txt(resources,categories,collections,guides):
   '',
   f'- [Field notes]({SITE}/guides/): short research guides.',
  ]
- for slug,title,desc,_cat,_sections in guides:
-  lines.append(f'- [{title}]({SITE}/guides/{slug}/): {desc}')
+ for entry in guides:
+  lines.append(llms_guide_line(entry))
  lines+=['','## Packs','',f'- [The DTC UGC ad stack]({SITE}/packs/dtc-ugc-ad-stack/): {DTC_PACK["description"]}','','## Categories','']
  for key,(label,_title,desc,_glyph) in categories.items():
   lines.append(f'- [{label}]({SITE}/libraries/{key}/): {desc}')
