@@ -33,6 +33,18 @@ class SentenceSplitTests(unittest.TestCase):
             counts = check_copy.scan(dist, resources, {})
         self.assertEqual(counts['repeated_sentences'], 0)
 
+    def test_a_fill_in_blank_is_not_boilerplate(self):
+        sentence = 'I am making [asset and goal] for [brand, audience, and product].'
+        page = f'<html><body><p>{sentence}</p></body></html>'
+        with tempfile.TemporaryDirectory() as tmp:
+            dist = Path(tmp)
+            for name in ('one', 'two', 'three', 'four'):
+                path = dist / 'guides' / name / 'index.html'
+                path.parent.mkdir(parents=True)
+                path.write_text(page, encoding='utf-8')
+            counts = check_copy.scan(dist, [], {})
+        self.assertEqual(counts['repeated_sentences'], 0)
+
     def test_a_sentence_on_four_pages_still_counts(self):
         shared = 'Confirm billing, regional pricing, taxes, and current allowances.'
         with tempfile.TemporaryDirectory() as tmp:

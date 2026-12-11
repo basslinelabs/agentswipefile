@@ -72,11 +72,11 @@ def main():
             assert name in body and resource['url'] in body
             assert f'https://agentswipefile.com/resources/{slug}/' in body
             assert 'Based on my company, brand, or what you know about me' in body
-            assert 'I am ' in body
             for token in PLACEHOLDERS:
-                assert token in body
-            assert 'ask follow-up questions' in body.lower()
-            assert 'Do not invent features, integrations, prices, or results.' in body
+                assert token in body, (slug, token)
+            assert 'ask follow-up questions' not in body.lower()
+            assert 'Do not invent features, integrations, prices, or results.' not in body
+            assert 'Native connectors were not established' not in body
             assert lower_first(sentence(resource['bestFor'][index])).rstrip('.') in body
             assert len(sentences(how)) == 1 and '\n' not in how
             assert 'http' not in how and '[' not in how

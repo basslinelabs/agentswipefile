@@ -94,6 +94,9 @@ def sentences_of(text):
             sentence = ' '.join(part.split())
             if not sentence or sentence[-1] not in '.!?':
                 continue
+            # A [placeholder] is a fill-in blank, repeated because every brief asks for it.
+            if '[' in sentence:
+                continue
             words = re.findall(r"[A-Za-z0-9']+", sentence)
             if len(words) >= MIN_SENTENCE_WORDS:
                 found.add(sentence)

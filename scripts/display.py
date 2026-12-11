@@ -70,8 +70,6 @@ SHARED_SENTENCES = frozenset(item.casefold() for item in {
     'a source preview does not establish access to a private library',
     'public source review only',
     'no signup, purchase, integration execution or vendor account functionality tested',
-    'i am making a [deliverable] for [brand]',
-    'i am making [asset and goal] for [brand, audience, and product]',
     'do not invent features, integrations, prices, or results',
     'ask follow-up questions if you do not already know my brand, product, audience, channel, or goal',
     'use references to understand patterns; do not copy another brand\'s wording, claims, identity, or footage',
@@ -183,6 +181,12 @@ def human_html(text):
     if not plain:
         return ''
     return _wrap_dates(E(plain))
+
+def prompt_html(text):
+    """Escape a cleaned prompt. Paragraph breaks stay so the visible text matches the record."""
+    if not text:
+        return ''
+    return _wrap_dates(E(text))
 
 def voice_violations(text):
     return [label for pattern, label in PAGE_BANS if pattern.search(text)]

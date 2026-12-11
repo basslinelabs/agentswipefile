@@ -311,7 +311,9 @@ def pack_page_body(resources):
    items=[]
    for slug in step['slugs']:
     resource=by[slug]
-    items.append(f'''<li><h3><a href="/resources/{E(slug)}/">{E(resource["name"])}</a></h3><p>{E(resource["description"])}</p><p class="pack-meta">Catalog kind: {E(resource["kind"])}. Access label: {E(resource["pricing"])}.</p></li>''')
+    access=resource.get('pricing') or ''
+    access_bit=f' Access label: {E(access)}.' if access else ''
+    items.append(f'''<li><h3><a href="/resources/{E(slug)}/">{E(resource["name"])}</a></h3><p>{E(resource["description"])}</p><p class="pack-meta">Catalog kind: {E(resource["kind"])}.{access_bit}</p></li>''')
    body=f'<ol class="pack-steps">{"".join(items)}</ol>'
   steps.append(f'<section id="{E(step["id"])}"><h2>{E(step["title"])}</h2>{body}</section>')
  return f'''{''.join(steps)}{newsletter_block("page")}'''

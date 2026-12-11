@@ -66,13 +66,13 @@ def prompt_card(prompt, copy_id, copy_icon, heading, button_class, anchor='', co
         return (
             head
             + f'<details class="r-prompt"><summary>Show prompt</summary>'
-            + f'<div class="starter-prompt-copy" id="{copy_id}">{display.human_html(prompt["prompt"])}</div></details></li>'
+            + f'<div class="starter-prompt-copy" id="{copy_id}">{display.prompt_html(prompt["prompt"])}</div></details></li>'
         )
     return (
         head
         + f'<p class="starter-how">{E(prompt["howToUse"])}</p>'
         + f'<p class="starter-best-for">{E(prompt["bestFor"])}</p>'
-        + f'<div class="starter-prompt-copy" id="{copy_id}">{display.human_html(prompt["prompt"])}</div></li>'
+        + f'<div class="starter-prompt-copy" id="{copy_id}">{display.prompt_html(prompt["prompt"])}</div></li>'
     )
 
 def prompt_note(found):
