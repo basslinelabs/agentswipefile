@@ -38,16 +38,16 @@ def write(path, text):
 
 
 class CheckCopyTests(unittest.TestCase):
-    def test_strict_defaults_to_warn(self):
-        self.assertIs(check_copy.STRICT, False)
-        self.assertIn('warn, STRICT=False', check_copy.format_report(check_copy.empty_counts()))
+    def test_strict_fails_when_any_rule_hits(self):
+        self.assertIs(check_copy.STRICT, True)
+        self.assertIn('fail, STRICT=True', check_copy.format_report(check_copy.empty_counts()))
 
-    def test_exit_code_ignores_hits_until_strict(self):
+    def test_exit_code_follows_strict(self):
         hits = {rule: 2 for rule in check_copy.RULES}
         clear = check_copy.empty_counts()
-        self.assertEqual(check_copy.exit_code(hits), 0)
-        self.assertEqual(check_copy.exit_code(hits, strict=True), 1)
-        self.assertEqual(check_copy.exit_code(clear, strict=True), 0)
+        self.assertEqual(check_copy.exit_code(hits), 1)
+        self.assertEqual(check_copy.exit_code(hits, strict=False), 0)
+        self.assertEqual(check_copy.exit_code(clear), 0)
 
     def test_scan_counts_each_rule_on_fixtures(self):
         resources = [

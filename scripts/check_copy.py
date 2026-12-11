@@ -1,7 +1,6 @@
-"""Warn on anti-slop copy in the build and in public fields.
+"""Fail the build on anti-slop copy in the build and in public fields.
 
-STRICT stays False until the data-cleanup PR. Warn mode prints a count per
-rule and exits 0. Fail mode exits 1 when any count is above zero.
+Fail mode prints a count per rule and exits 1 when any count is above zero.
 """
 from pathlib import Path
 import json
@@ -12,7 +11,7 @@ from collections import defaultdict
 
 from bs4 import BeautifulSoup
 
-STRICT = False
+STRICT = True
 
 RULES = (
     'dates_outside_time',
