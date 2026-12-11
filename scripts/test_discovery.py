@@ -110,9 +110,12 @@ class DiscoveryTests(unittest.TestCase):
   }
   for slug,note in notes.items():
    page=(ROOT/f'dist/resources/{slug}/index.html').read_text()
+   guide=(ROOT/f'dist/resources/{slug}.md').read_text()
    self.assertNotIn('Review before installing',page)
    self.assertNotIn('review-tag',page)
-   self.assertIn(note,page)
+   self.assertNotIn(note,page)
+   self.assertIn(note,guide)
+   self.assertIn(note,by[slug]['editorialNote'])
    self.assertTrue(by[slug]['reviewBeforeInstalling'])
    record=by[slug]
    for entry in record['workflow']['integrations']+record['workflow']['platforms']:

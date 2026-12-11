@@ -15,7 +15,7 @@ import subprocess
 import sys
 import display
 import starter_prompts
-from growth_kit import agents_page_body,badges_page_body,newsletter_block,pack_index_body,pack_page_body,privacy_newsletter_note,resource_badge_html,robots_txt,write_machine_files
+from growth_kit import agents_page_body,badges_page_body,newsletter_block,pack_index_body,pack_page_body,privacy_newsletter_note,robots_txt,write_machine_files
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=Path(os.environ.get('BUILD_DIR',str(ROOT/'dist'))).resolve()
@@ -267,10 +267,53 @@ def image(r,cls='',eager=False,priority=False,thumb=False):
 def image_dimensions(path):
  with Image.open(ROOT/'static'/path.lstrip('/')) as image:return image.size
 
-def editorial_byline():
+def editorial_byline(tag='p'):
  updated=PUBLICATION['contentModifiedAt']
  label=date.fromisoformat(updated[:10]).strftime('%B %d, %Y').replace(' 0',' ')
- return f'<p class="editorial-byline">Edited by <a href="/about/">Agent Swipe File</a> · Updated <time datetime="{updated}">{label}</time></p>'
+ inner=f'Edited by <a href="/about/">Agent Swipe File</a> · Updated <time datetime="{updated}">{label}</time>'
+ if tag=='span':return f'<span class="editorial-byline">{inner}</span>'
+ return f'<p class="editorial-byline">{inner}</p>'
+
+def first_sentence(text):
+ text=display.public_text(text).strip()
+ if not text:return ''
+ return re.split(r'(?<=[.!?])\s+',text,maxsplit=1)[0]
+
+def caveat_text(r):
+ return display.public_text(r.get('caveat') or '').strip()
+
+def caveat_html(r):
+ text=caveat_text(r)
+ return f'<p class="r-caveat">{E(text)}</p>' if text else ''
+
+def glance_values(r):
+ w=r.get('workflow') or {}
+ pricing=w.get('pricing') or {}
+ price=display.public_text(pricing.get('accessLabel') or '').strip() or 'Check the source'
+ access=' · '.join(a['label'] for a in r.get('access') or []) or 'Browser'
+ platforms=[p['platform'] for p in w.get('platforms') or [] if p.get('scope')=='resource']
+ if not platforms:works='Browser'
+ else:
+  shown=platforms[:4]
+  extra=len(platforms)-len(shown)
+  works=', '.join(shown)+(f' +{extra}' if extra else '')
+ return price,access,works
+
+def glance_html(r):
+ price,access,works=glance_values(r)
+ def cell(label,value):
+  return f'<div class="r-cell"><span class="r-label">{label}</span><span class="r-value">{E(value)}</span></div>'
+ return f'<section class="r-glance page-width" aria-label="At a glance">{cell("Price",price)}{cell("Access",access)}{cell("Works with",works)}</section>'
+
+def more_details(title,body,note=''):
+ small=f'<small>{E(note)}</small>' if note else ''
+ return f'<details class="r-more"><summary><span>{E(title)}</span>{small}</summary><div class="r-more-body">{body}</div></details>'
+
+def visible_article_body(r):
+ parts=[item for item in r['bestFor']]
+ caveat=caveat_text(r)
+ if caveat:parts.append(caveat)
+ return ' '.join(parts)
 
 def vendor_icon(r):
  return f'<img class="vendor-icon" src="{E(r["icon"])}" width="27" height="27" alt="" loading="lazy" decoding="async">' if r.get('icon') else f'<span class="vendor-initial">{E(r["name"][0])}</span>'
@@ -543,26 +586,45 @@ def workflow_markdown(r):
  return '\n'.join(lines)+'\n'
 
 def workflow_html(r):
+ """Collapsed pricing, access and client facts. Full records stay in the Markdown twin."""
  w=r.get('workflow',{})
- if not w:return ''
+ if not w:return '',''
  direct=[i for i in w['integrations'] if i['scope']=='resource']
  parent=[i for i in w['integrations'] if i['scope']!='resource']
  def entries(items):
   rows=[]
   for i in items:
-   note=display.public_text(i.get('requirements') or '')
-   rows.append(f'<li><div><strong>{E(i["label"])}</strong><span class="tag">{E(i["status"].replace("_"," "))}</span></div>{("<p>"+E(note)+"</p>") if note else ""}<a class="text-link" href="{E(i["url"])}" target="_blank" rel="noopener">Official documentation {icon("arrow",13)}</a></li>')
+   tag='' if i['status']=='documented' else f'<span class="tag">{E(i["status"].replace("_"," "))}</span>'
+   rows.append(f'<li><div><a href="{E(i["url"])}" target="_blank" rel="noopener"><strong>{E(i["label"])}</strong></a>{tag}</div></li>')
   return ''.join(rows)
- platforms=''.join(f'<a class="tag" href="{E(p["sourceUrl"])}" target="_blank" rel="noopener">{E(p["platform"])} {icon("arrow",11)}</a>' for p in w['platforms'] if p['scope']=='resource')
+ plats=[p for p in w['platforms'] if p.get('scope')=='resource']
+ shown,extra=plats[:4],max(0,len(plats)-4)
+ platforms=''.join(f'<a class="tag" href="{E(p["sourceUrl"])}" target="_blank" rel="noopener">{E(p["platform"])}</a>' for p in shown)
+ if extra:platforms+=f'<span class="tag">+{extra}</span>'
  p=w['pricing']
  def plan_article(plan):
   price=display.public_text(plan.get('price') or '')
   billing=display.public_text(plan.get('billing') or '')
-  limits=display.public_text(plan.get('limits') or '')
-  included=''.join('<li>'+E(display.public_text(x))+'</li>' for x in plan['included'] if display.public_text(x))
-  return f'<article class="plan-summary"><div><h3>{E(plan["name"])}</h3>{("<strong>"+E(price)+"</strong>") if price else ""}</div>{("<small>"+E(billing)+"</small>") if billing else ""}<ul>{included}</ul>{("<p>"+E(limits)+"</p>") if limits else ""}</article>'
+  kept=[]
+  for item in plan['included']:
+   text=display.public_text(item)
+   if not text:continue
+   kept.append(text)
+   if len(kept)==4:break
+  included=''.join(f'<li>{E(item)}</li>' for item in kept)
+  return f'<article class="plan-summary"><div><h3>{E(plan["name"])}</h3>{("<strong>"+E(price)+"</strong>") if price else ""}</div>{("<small>"+E(billing)+"</small>") if billing else ""}<ul>{included}</ul></article>'
  plans=''.join(plan_article(plan) for plan in p['plans'])
- return f'''<section class="detail-panel workflow-panel"><span class="eyebrow">BEFORE YOU ADD IT</span><h2>How it fits your workflow.</h2><p>{E(display.public_text(w['primaryJob']))}. {E(display.public_text(w['included']))}</p><h3>Connections & plugins</h3>{'<ul class="integration-list">'+entries(direct)+'</ul>' if direct else '<p>Start in the browser, and check the vendor for connectors.</p>'}{'<h3>Supported clients & platforms</h3><div class="resource-tags">'+platforms+'</div>' if platforms else ''}{'<details class="vendor-capabilities"><summary>Connections in the wider vendor product</summary><p>These belong to the broader product, separate from this gallery.</p><ul class="integration-list">'+entries(parent)+'</ul></details>' if parent else ''}</section><section class="detail-panel workflow-pricing"><span class="eyebrow">THE PLAN, IN CONTEXT</span><h2>Pricing & what you get.</h2><p>{E(display.public_text(p['summary']))}</p><div class="plan-summaries">{plans}</div><a class="text-link" href="{E(p['sourceUrl'])}" target="_blank" rel="noopener">Check official plans {icon('arrow',14)}</a><small>Confirm billing, regional pricing, taxes, and current allowances.</small></section><section class="detail-panel"><h3>A few things to check.</h3><ul class="workflow-limits">{''.join('<li>'+E(item)+'</li>' for item in [display.public_text(x) for x in w['limitations']] if item)}</ul></section>'''
+ summary=first_sentence(p.get('summary') or '')
+ connections='<ul class="integration-list">'+entries(direct)+'</ul>' if direct else '<p>Start in the browser, and check the vendor for connectors.</p>'
+ parent_block=f'<details class="vendor-capabilities"><summary>Connections in the wider vendor product</summary><p>These belong to the broader product, separate from this gallery.</p><ul class="integration-list">{entries(parent)}</ul></details>' if parent else ''
+ platform_block=f'<h3>Works with</h3><div class="resource-tags">{platforms}</div>' if platforms else ''
+ fit=f'<section class="r-plain workflow-panel"><h3>Connections & plugins</h3>{connections}{platform_block}{parent_block}</section>'
+ pricing=f'<section class="r-plain workflow-pricing"><h3>Pricing</h3>{("<p>"+E(summary)+"</p>") if summary else ""}<div class="plan-summaries">{plans}</div><a class="text-link" href="{E(p["sourceUrl"])}" target="_blank" rel="noopener">Check official plans</a></section>'
+ note=[]
+ label=display.public_text(p.get('accessLabel') or '').strip()
+ if label:note.append(label)
+ note+=[i['label'] for i in direct[:3]]
+ return fit+pricing,' · '.join(note)
 
 def apply_resource_seo(r,body):
  """Apply a search override without changing pages that are not in the map."""
@@ -585,19 +647,26 @@ def resource_pages():
  for r in RES:
   crumb=[('Home','/'),(CATEGORIES[r['categories'][0]][0],'/libraries/'+r['categories'][0]+'/'),(r['name'],None)]
   related=[s for s in RES if s['slug']!=r['slug'] and any(c in r['categories'] for c in s['categories'])][:3]
-  access=''.join(f'<div class="access-row"><span>{icon("terminal" if a["label"]!="Browser" else "globe",18)}<strong>{E(a["label"])}</strong></span><a href="{E(track_doc(a["url"],r["slug"]))}" target="_blank" rel="noopener">View source {icon("arrow",13)}</a></div>' for a in r['access'])
-  body=f'''<div class="page-width">{breadcrumbs(crumb)}</div><section class="resource-hero page-width"><div class="resource-intro"><div class="resource-type">{vendor_icon(r)}<span>{E(r['kind'])}</span>{'<span class="tag tag-blue">Featured</span>' if r['featured'] else ''}{install_review_tag(r)}</div><h1>{E(r['name'])}</h1><p>{E(r['description'])}</p>{editorial_byline()}{asset_tags(r,"resource-tags")}<div class="resource-actions"><a class="button button-dark" href="{E(r['outboundUrl'])}" target="_blank" rel="noopener">{'Join the waitlist' if is_waitlist(r) else 'Visit resource'}<span class="button-circle">{icon('arrow',15)}</span></a><button type="button" class="button button-white" data-copy-target="prompt-{r['slug']}">{icon('copy',17)} <span data-copy-label>Copy agent brief</span></button><button type="button" class="button button-white" data-save="{r['slug']}" aria-pressed="false">{icon('bookmark',17)} <span data-save-label>Save resource</span></button></div></div><a class="resource-main-preview" href="{E(r['outboundUrl'])}" target="_blank" rel="noopener" aria-label="Visit {E(r['name'])}"><div class="mini-browser"><i></i><i></i><i></i><span>{E(urlparse(r['url']).netloc.replace('www.',''))}</span>{icon('arrow',12)}</div>{image(r,'full-resource-image',eager=True,priority=True)}</a></section><div class="resource-detail-layout page-width"><div><section class="detail-panel"><span class="eyebrow">A GOOD FIT FOR</span><h2>Where it comes in handy.</h2><ul class="best-for">{''.join(f'<li>{icon("check",16)}{E(b)}</li>' for b in r['bestFor'])}</ul>{('<p>'+E(display.public_text(r['editorialNote']))+'</p>') if display.public_text(r['editorialNote']) else ''}</section><section class="detail-panel prompt-panel" id="agent-brief"><div class="panel-heading"><div><span class="eyebrow">BRING YOUR AGENT</span><h2>Start with a better brief.</h2></div>{icon('terminal',25)}</div><p class="small-muted">Add your brand and goal, then paste this into your preferred agent.</p><div class="prompt-copy" id="prompt-{r['slug']}">{E(display.public_text(r['agentPrompt']))}</div><div class="prompt-actions"><button class="button button-dark" data-copy-target="prompt-{r['slug']}">{icon('copy',16)} Copy research brief</button><a class="text-link" href="/resources/{r['slug']}.md" download>{icon('download',15)} Download Markdown</a></div></section><section class="detail-panel"><h2>Use the reference. Keep the work yours.</h2><p>Study the choices that make an example useful: its structure, visual hierarchy, opening, and next action. Adapt the pattern to your actual product and audience. The original creator's assets, wording, claims, and identity stay with them.</p></section></div><aside class="resource-facts"><div class="facts-card"><span class="eyebrow">THE PRACTICAL DETAILS</span><h2>How to explore.</h2>{access}<div class="facts-pricing"><span>Access / pricing</span>{pricing_context(r)}</div><a class="text-link" href="/removal/?resource={E(r['slug'])}">Suggest a correction {icon('arrow',13)}</a></div><div class="facts-card quiet-card"><strong>Prefer a machine-readable version?</strong><p>The same editorial context, in a simpler format.</p><a href="/resources/{r['slug']}.md">Read Markdown {icon('arrow',14)}</a><a href="/catalog.json">Explore the JSON catalog {icon('arrow',14)}</a></div></aside></div>{resource_badge_html(r)}{newsletter_block("page")}<section class="related-section page-width"><div class="section-heading"><div><span class="eyebrow">KEEP EXPLORING</span><h2>A few more worth a look.</h2></div></div><div class="resource-grid related-grid">{''.join(card(s) for s in related)}</div></section>'''
-  body=body.replace('<section class="detail-panel prompt-panel"',workflow_html(r)+'<section class="detail-panel prompt-panel"',1)
-  body=body.replace('<section class="detail-panel"><h2>Use the reference. Keep the work yours.</h2>',starter_prompts.section_html(r,icon('copy',16))+'<section class="detail-panel"><h2>Use the reference. Keep the work yours.</h2>',1)
+  access=''.join(f'<div class="access-row"><span>{icon("terminal" if a["label"]!="Browser" else "globe",18)}<strong>{E(a["label"])}</strong></span><a href="{E(track_doc(a["url"],r["slug"]))}" target="_blank" rel="noopener">View source</a></div>' for a in r['access'])
+  visit='Join the waitlist' if is_waitlist(r) else 'Visit resource'
+  featured='<span class="tag tag-blue">Featured</span>' if r['featured'] else ''
+  bullets=''.join(f'<li>{E(b)}</li>' for b in r['bestFor'])
+  hero=f'<section class="resource-hero page-width"><div class="resource-intro"><div class="resource-type">{vendor_icon(r)}<span>{E(r["kind"])}</span>{featured}{install_review_tag(r)}</div><h1>{E(r["name"])}</h1><p>{E(r["description"])}</p><div class="resource-actions"><a class="button button-dark" href="{E(r["outboundUrl"])}" target="_blank" rel="noopener">{visit}<span class="button-circle">{icon("arrow",15)}</span></a><button type="button" class="button button-white" data-copy-target="prompt-{r["slug"]}">{icon("copy",17)} <span data-copy-label>Copy agent brief</span></button><button type="button" class="button button-white" data-save="{r["slug"]}" aria-label="Save resource" aria-pressed="false">{icon("bookmark",17)} <span data-save-label>Save resource</span></button></div></div><a class="resource-main-preview" href="{E(r["outboundUrl"])}" target="_blank" rel="noopener" aria-label="Visit {E(r["name"])}"><div class="mini-browser"><i></i><i></i><i></i><span>{E(urlparse(r["url"]).netloc.replace("www.",""))}</span></div>{image(r,"full-resource-image",eager=True,priority=True)}</a></section>'
+  best=f'<section class="r-best"><h2>Best for</h2><ul class="best-for">{bullets}</ul>{caveat_html(r)}</section>'
+  workflow,note=workflow_html(r)
+  if r['slug']=='mobbin' and workflow:
+   workflow=workflow.replace('</section><section class="r-plain workflow-pricing">','<p><a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for Claude, Cursor, ChatGPT, and the other clients Mobbin documents.</p></section><section class="r-plain workflow-pricing">',1)
+  pricing=more_details('Pricing, access and clients',workflow,note) if workflow else ''
+  brief=more_details('Agent brief',f'<div class="prompt-actions"><button type="button" class="button button-dark" data-copy-target="prompt-{r["slug"]}">{icon("copy",16)} <span data-copy-label>Copy research brief</span></button><a class="text-link" href="/resources/{r["slug"]}.md" download>Download Markdown</a></div><div class="prompt-copy" id="prompt-{r["slug"]}">{E(display.public_text(r["agentPrompt"]))}</div>','Copy and paste into your agent')
+  sources=f'<aside class="resource-facts r-links"><div class="facts-card"><h2>Sources</h2>{access}<a class="text-link" href="/removal/?resource={E(r["slug"])}">Suggest a correction</a></div></aside>'
+  foot=f'<p class="r-foot page-width"><a href="/resources/{r["slug"]}.md">Markdown</a> · <a href="/catalog.json">JSON</a> · <a href="/removal/?resource={E(r["slug"])}">Suggest a correction</a> · {editorial_byline("span")}</p>'
+  body=f'<div class="page-width">{breadcrumbs(crumb)}</div>{hero}{glance_html(r)}<div class="resource-detail-layout r-main page-width"><div>{best}{pricing}{brief}{starter_prompts.section_html(r,icon("copy",16))}</div>{sources}</div>{foot}<section class="related-section page-width"><div class="section-heading"><div><h2>A few more worth a look.</h2></div></div><div class="resource-grid related-grid">{"".join(card(s) for s in related)}</div></section>'
   doc_title,meta,page_name,headline,body=apply_resource_seo(r,body)
-  if r['slug']=='mobbin':
-   setup='<section class="detail-panel page-width"><h2>Set up the Mobbin MCP</h2><p><a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for Claude, Cursor, ChatGPT, and the other clients Mobbin documents.</p></section>'
-   body=body.replace('<div class="resource-detail-layout page-width"><div>','<div class="resource-detail-layout page-width"><div>'+setup,1)
   if r['slug'] in mentioned:
    links=' '.join(f'<a href="{E(href)}">{E(label)}</a>' for href,label in mentioned[r['slug']])
-   body=body.replace('<section class="related-section',f'<section class="detail-panel page-width"><h2>Mentioned in</h2><p class="resource-actions">{links}</p></section><section class="related-section',1)
+   body=body.replace('<p class="r-foot page-width">',f'<p class="r-mentioned page-width">Mentioned in {links}</p><p class="r-foot page-width">',1)
   entity={'@type':'CreativeWork','@id':r['url'].rstrip('/')+'/#resource','name':r['name'],'url':r['url'],'description':r['description'],'genre':[CATEGORIES[c][0] for c in r['categories']]+[COLLECTIONS[c]['label'] for c in r.get('collections',[])]+[SECTION_TYPES[c] for c in r.get('sectionTypes',[])],'image':SITE+r['image'],'thumbnailUrl':SITE+r['icon']}
-  schema={'@context':'https://schema.org','@type':'WebPage','name':page_name,'url':SITE+'/resources/'+r['slug']+'/','description':r['description'],'dateModified':r['checkedAt'],'publisher':{'@id':SITE+'/#publisher'},'about':entity,'mainEntity':{'@type':'Article','headline':headline,'description':r['description'],'dateModified':r['checkedAt'],'author':{'@id':SITE+'/#publisher'},'articleBody':display.public_text(r['editorialNote']),'articleSection':[CATEGORIES[c][0] for c in r['categories']],'citation':list(dict.fromkeys([r['outboundUrl'],r['workflow']['pricing']['sourceUrl']]+[a['url'] for a in r['access']]))}}
+  schema={'@context':'https://schema.org','@type':'WebPage','name':page_name,'url':SITE+'/resources/'+r['slug']+'/','description':r['description'],'dateModified':r['checkedAt'],'publisher':{'@id':SITE+'/#publisher'},'about':entity,'mainEntity':{'@type':'Article','headline':headline,'description':r['description'],'dateModified':r['checkedAt'],'author':{'@id':SITE+'/#publisher'},'articleBody':visible_article_body(r),'articleSection':[CATEGORIES[c][0] for c in r['categories']],'citation':list(dict.fromkeys([r['outboundUrl'],r['workflow']['pricing']['sourceUrl']]+[a['url'] for a in r['access']]))}}
   write(f'/resources/{r["slug"]}/index.html',layout(r['name']+' Guide',meta,body,f'/resources/{r["slug"]}/',[crumb_schema(crumb),schema,starter_prompts.howto(r,SITE)],document_title=doc_title))
   guide=markdown(r).replace('## Research brief for an agent',workflow_markdown(r)+'\n## Research brief for an agent')
   guide=guide.replace('## Keep the work original',starter_prompts.markdown_block(r)+'\n## Keep the work original')

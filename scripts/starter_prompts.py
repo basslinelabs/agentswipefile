@@ -53,17 +53,28 @@ def public_entry(slug):
     found = entry(slug)
     return {'directAnswer': found['directAnswer'], 'intro': found['intro'], 'prompts': found['prompts']}
 
-def prompt_card(prompt, copy_id, copy_icon, heading, button_class, anchor=''):
+def prompt_card(prompt, copy_id, copy_icon, heading, button_class, anchor='', compact=False):
     anchor_attr = f' id="{anchor}"' if anchor else ''
-    return (
+    head = (
         f'<li class="starter-card"{anchor_attr}>'
         f'<div class="starter-card-head"><{heading}>{E(prompt["title"])}</{heading}>'
         f'<button type="button" class="button button-small {button_class}" data-copy-target="{copy_id}">{copy_icon} <span data-copy-label>Copy</span></button></div>'
-        f'<p class="starter-how">{E(prompt["howToUse"])}</p>'
-        f'<p class="starter-best-for">{E(prompt["bestFor"])}</p>'
-        f'<div class="starter-prompt-copy" id="{copy_id}">{E(prompt["prompt"])}</div>'
-        f'</li>'
     )
+    if compact:
+        return (
+            head
+            + f'<details class="r-prompt"><summary>Show prompt</summary>'
+            + f'<div class="starter-prompt-copy" id="{copy_id}">{E(prompt["prompt"])}</div></details></li>'
+        )
+    return (
+        head
+        + f'<p class="starter-how">{E(prompt["howToUse"])}</p>'
+        + f'<p class="starter-best-for">{E(prompt["bestFor"])}</p>'
+        + f'<div class="starter-prompt-copy" id="{copy_id}">{E(prompt["prompt"])}</div></li>'
+    )
+
+def prompt_note(found):
+    return ', '.join(prompt['title'] for prompt in found['prompts'])
 
 def section_html(resource, copy_icon):
     slug = resource['slug']
@@ -72,16 +83,16 @@ def section_html(resource, copy_icon):
     cards = []
     for index, prompt in enumerate(found['prompts'], 1):
         cards.append(prompt_card(
-            prompt, f'starter-copy-{slug}-{index}', copy_icon, 'h3', 'button-dark', f'make-it-yours-{slug}-{index}'
+            prompt, f'starter-copy-{slug}-{index}', copy_icon, 'h3', 'button-dark',
+            f'make-it-yours-{slug}-{index}', compact=True,
         ))
     return (
-        f'<section class="detail-panel make-it-yours" id="make-it-yours">'
-        f'<h2>Make it yours</h2>'
-        f'<p class="starter-answer">{E(found["directAnswer"])}</p>'
-        f'<p>{E(found["intro"])}</p>'
+        f'<details class="r-more" id="make-it-yours">'
+        f'<summary><span>3 starter prompts</span><small>{E(prompt_note(found))}</small></summary>'
+        f'<div class="r-more-body">'
         f'<ol class="starter-prompt-list">{"".join(cards)}</ol>'
         f'<p class="starter-more"><a href="/prompts/#{E(category)}">More {E(category)} prompts</a></p>'
-        f'</section>'
+        f'</div></details>'
     )
 
 def markdown_block(resource):
@@ -96,8 +107,8 @@ def howto(resource, site):
     found = entry(slug)
     return {
         '@type': 'HowTo',
-        'name': f'How to use {resource["name"]} for your brand',
-        'description': found['directAnswer'],
+        'name': '3 starter prompts',
+        'description': prompt_note(found),
         'step': [
             {
                 '@type': 'HowToStep',

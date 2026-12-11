@@ -209,14 +209,14 @@ def newsletter_block(placement='page'):
  url=beehiiv_url()
  heading='New on Agent Swipe File'
  if not url:
-  return f'''<aside class="newsletter-block newsletter-{E(placement)}" data-newsletter-state="rss"><div><h2>{heading}</h2><p>The weekly email is not connected yet. New and updated resources are listed in the feed, newest by the catalog check date.</p></div><a class="button button-dark" href="/feed.xml">RSS feed</a></aside>'''
+  return ''
  host=E(urlparse(url).hostname)
  return f'''<aside class="newsletter-block newsletter-{E(placement)}" data-newsletter-state="form"><div><h2>{heading}</h2><p>A weekly email of resources added or updated in the directory. Subscribe posts your email to {host}. This page does not add a tracker script. <a href="/privacy/">Privacy</a></p></div><form data-newsletter="beehiiv" method="post" action="{E(url)}"><label>Email<input type="email" name="email" required autocomplete="email" maxlength="254" placeholder="you@company.com"></label><button class="button button-dark" type="submit">Subscribe</button></form><a class="text-link" href="/feed.xml">RSS feed</a></aside>'''
 
 def privacy_newsletter_note():
  url=beehiiv_url()
  if not url:
-  return '<section><h2>Weekly email.</h2><p>The weekly email is not connected. The site does not show a signup form or collect an address for it. The <a href="/feed.xml">RSS feed</a> lists catalog resources by their check dates.</p></section>'
+  return ''
  host=E(urlparse(url).hostname)
  return f'<section><h2>Weekly email.</h2><p>Where the signup form is shown, it posts the email address you submit to {host}. The directory does not add a third-party analytics script to that form. The newsletter host has its own privacy terms. You can follow the same updates from the <a href="/feed.xml">RSS feed</a> without submitting an address.</p></section>'
 

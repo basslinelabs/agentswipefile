@@ -6,7 +6,7 @@
   "scripts": {
     "build": "python3 scripts/build.py",
     "dev": "python3 -m http.server 4173 --directory dist",
-    "check": "python3 scripts/test_starter_prompts.py && python3 scripts/check_site.py && python3 scripts/check_schema.py && python3 scripts/test_skill_matching.py && python3 scripts/test_pricing.py && python3 scripts/test_discovery.py && python3 scripts/test_landing_pages.py && python3 scripts/test_resource_seo.py && python3 scripts/test_page_seo.py && python3 scripts/test_expansion.py && python3 scripts/test_visual.py && python3 scripts/test_growth.py && node scripts/test_search.mjs && node scripts/test_analytics.mjs && node scripts/test_measure.mjs && node scripts/test_ui_actions.mjs && node scripts/test_mcp.mjs && node --test tests/tools.test.mjs && node scripts/test_agent_log.mjs && node scripts/test_indexnow.mjs"
+    "check": "python3 scripts/test_check_copy.py && python3 scripts/test_starter_prompts.py && python3 scripts/check_site.py && python3 scripts/check_schema.py && python3 scripts/test_skill_matching.py && python3 scripts/test_pricing.py && python3 scripts/test_discovery.py && python3 scripts/test_landing_pages.py && python3 scripts/test_resource_seo.py && python3 scripts/test_page_seo.py && python3 scripts/test_expansion.py && python3 scripts/test_visual.py && python3 scripts/test_growth.py && node scripts/test_search.mjs && node scripts/test_analytics.mjs && node scripts/test_measure.mjs && node scripts/test_ui_actions.mjs && node scripts/test_mcp.mjs && node --test tests/tools.test.mjs && node scripts/test_agent_log.mjs && node scripts/test_indexnow.mjs && python3 scripts/check_copy.py"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.30.0",

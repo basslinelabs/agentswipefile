@@ -147,7 +147,12 @@ class ExpansionTests(unittest.TestCase):
  def test_schema_topics_have_visible_labels(self):
   for r in RES:
    soup=BeautifulSoup((ROOT/'dist/resources'/r['slug']/'index.html').read_text(),'html.parser')
-   for key in r['collections']:self.assertIn(COLLECTIONS[key]['label'],soup.get_text(' ',strip=True))
+   self.assertIsNone(soup.select_one('.resource-hero .resource-topic-tags'), r['slug'])
+   self.assertIsNone(soup.select_one('.resource-hero .asset-tags'), r['slug'])
+   graph=json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+   work=next(node for node in graph if node.get('@type')=='CreativeWork' and node.get('name')==r['name'])
+   for key in r['collections']:
+    self.assertIn(COLLECTIONS[key]['label'], work['genre'], r['slug'])
  def test_connection_buttons_use_verified_setup_destinations(self):
   from urllib.parse import urlsplit
   reviews=json.loads((ROOT/'research/catalog-expansion-43/qa/vendor-review.json').read_text())

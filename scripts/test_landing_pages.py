@@ -339,5 +339,60 @@ class LandingTests(unittest.TestCase):
         mobbin = BY['mobbin']
         self.assertFalse(mobbin['workflow']['integrations'][0]['connectionTested'])
 
+    def test_resource_pages_keep_agent_facts_off_the_open_page(self):
+        import build as site_builder
+        self.assertEqual(site_builder.caveat_html({}), '')
+        self.assertEqual(site_builder.caveat_html({'caveat': '  '}), '')
+        shown = site_builder.caveat_html({'caveat': 'Footage stays with its owners. Link to posts; do not download them.'})
+        self.assertIn('class="r-caveat"', shown)
+        self.assertIn('Footage stays with its owners.', shown)
+        self.assertEqual(site_builder.glance_values(BY['ugc-formats']), (
+            'Free',
+            'Browser · MCP · API · Agent skill',
+            'Claude, ChatGPT, Cursor, Claude Code +3',
+        ))
+        removed = (
+            'A few things to check',
+            'Use the reference. Keep the work yours.',
+            'Confirm billing, regional pricing',
+            'A GOOD FIT FOR',
+            'BEFORE YOU ADD IT',
+            'THE PLAN, IN CONTEXT',
+            'Windsurf appears only',
+            'Filter by hook, style, or a nearby brand.',
+        )
+        for record in RES:
+            slug = record['slug']
+            soup = BeautifulSoup((OUT / 'resources' / slug / 'index.html').read_text(), 'html.parser')
+            text = soup.get_text(' ', strip=True)
+            self.assertEqual(len(soup.select('.r-glance .r-cell')), 3, slug)
+            self.assertEqual(len(soup.select('.r-best li')), 3, slug)
+            titles = [node.get_text(strip=True) for node in soup.select('details.r-more > summary > span')]
+            self.assertEqual(titles, ['Pricing, access and clients', 'Agent brief', '3 starter prompts'], slug)
+            self.assertTrue(all(not node.has_attr('open') for node in soup.select('details.r-more')), slug)
+            self.assertIsNone(soup.select_one('.workflow-limits'), slug)
+            self.assertIsNone(soup.select_one('.badge-snippet'), slug)
+            self.assertIsNone(soup.select_one('.facts-pricing'), slug)
+            self.assertIsNone(soup.select_one('.plan-summary p'), slug)
+            self.assertFalse(soup.select('.integration-list p'), slug)
+            if not record.get('caveat'):
+                self.assertIsNone(soup.select_one('.r-caveat'), slug)
+            prompt = soup.select_one('.prompt-copy')
+            self.assertIsNotNone(prompt, slug)
+            self.assertIn(record['name'], text, slug)
+            for phrase in removed:
+                if phrase in ('Windsurf appears only', 'Filter by hook, style, or a nearby brand.') and slug != 'ugc-formats':
+                    continue
+                self.assertNotIn(phrase, text, slug)
+            guide = (OUT / 'resources' / f'{slug}.md').read_text()
+            self.assertIn('## Practical limits', guide, slug)
+            self.assertIn('## Keep the work original', guide, slug)
+            self.assertIn('## Editorial note', guide, slug)
+        ugc_md = (OUT / 'resources/ugc-formats.md').read_text()
+        self.assertIn('Windsurf appears only', ugc_md)
+        self.assertIn('Filter by hook, style, or a nearby brand.', ugc_md)
+        catalog = json.loads((OUT / 'catalog.json').read_text())
+        self.assertTrue(all('caveat' not in record for record in catalog['resources']))
+
 if __name__ == '__main__':
     unittest.main()

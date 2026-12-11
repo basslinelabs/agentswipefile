@@ -123,19 +123,23 @@ for file in OUT.rglob('*.html'):
         howto=next(node for node in graph if node.get('@type')=='HowTo')
         assert page['hasPart']['@id']==howto['@id']==canonical+'#howto'
         assert page['mainEntity']['@id']==canonical+'#article'
-        assert howto['name']==f'How to use {resource["name"]} for your brand'
-        assert howto['description']==starter_prompts.public_entry(slug)['directAnswer']
+        assert howto['name']=='3 starter prompts'
         assert len(howto['step'])==3
         section=soup.select_one('#make-it-yours')
-        assert section and section.select_one('.starter-answer').get_text(strip=True)==howto['description']
-        assert not section.select('.prompt-copy')
+        assert section and section.name=='details' and not section.has_attr('open')
+        assert section.select_one('summary span').get_text(strip=True)=='3 starter prompts'
+        assert section.select_one('summary small').get_text(strip=True)==howto['description']
+        assert section.select_one('.starter-answer') is None
+        assert not section.select('.starter-how, .starter-best-for, .prompt-copy')
         buttons=section.select('button[data-copy-target]')
         assert len(buttons)==3
         visible=section.get_text()
         for step,button in zip(howto['step'],buttons):
             assert step['name'] in visible and step['text'] in visible
             target=section.select_one('#'+button['data-copy-target'])
-            assert target and target['class']==['starter-prompt-copy'] and step['text'] in target.get_text()
+            assert target and 'starter-prompt-copy' in target['class'] and step['text'] in target.get_text()
+        assert starter_prompts.public_entry(slug)['directAnswer'] in (OUT/'resources'/f'{slug}.md').read_text()
+        assert article['articleBody'] and article['articleBody'] in soup.get_text(' ',strip=True)
         assert not any(node.get('@type')=='FAQPage' for node in graph)
         counts['resources']+=1
     if canonical==SITE+'/guides/':
