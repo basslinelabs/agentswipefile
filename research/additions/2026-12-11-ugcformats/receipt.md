@@ -40,7 +40,9 @@ Local review of `/resources/ugc-formats/` at 1280×900 and 390×844: headline, i
 
 ## Preview
 
-Deploy preview is recorded on the pull request after Netlify publishes it.
+Deploy preview: https://deploy-preview-29--agentswipefile.netlify.app/resources/ugc-formats/
+
+Checked 2026-12-11. The page returned HTTP 200, the catalog count was 140, and the response header was `x-robots-tag: noindex`. Featured order on the preview catalog was Mobbin, Bassline, Refero. Netlify checks on the pull request completed successfully. Production was not changed.
 
 ## Rollback
 
