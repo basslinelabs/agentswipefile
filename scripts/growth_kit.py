@@ -267,10 +267,10 @@ def agents_page_body():
 </ul><p>The feeds are generated from the catalog when the site is built. They do not call vendor sites.</p></section>
 <section><h2>Read-only MCP server.</h2><p>The production endpoint is <a href="https://agentswipefile.com/mcp">https://agentswipefile.com/mcp</a>. It speaks Streamable HTTP, serves the catalog bundled at build time, and has no login, no write tools, and no outbound requests. A tool <code>limit</code> above 25 is capped at 25. Search text longer than 200 characters is rejected.</p>
 <ul>
-<li><code>search_resources</code> — query, optional category id, optional limit.</li>
-<li><code>get_resource</code> — id, the catalog slug.</li>
-<li><code>list_categories</code> — category and tag counts.</li>
-<li><code>list_recent</code> — newest catalog check dates, optional limit.</li>
+<li><code>search_resources</code>: query, optional category id, optional limit.</li>
+<li><code>get_resource</code>: id, the catalog slug.</li>
+<li><code>list_categories</code>: category and tag counts.</li>
+<li><code>list_recent</code>: newest catalog check dates, optional limit.</li>
 </ul>
 <p>Also listed on <a href="{E(glama)}">Glama</a>.</p>
 <p><a href="{E(glama)}"><img src="{E(glama_badge)}" width="110" height="20" alt="Agent Swipe File MCP connector on Glama"></a></p>
