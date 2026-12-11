@@ -3,7 +3,7 @@ from pathlib import Path
 from functools import lru_cache
 from PIL import Image
 from urllib.parse import urlparse
-from datetime import date
+from datetime import date, datetime
 import html
 import json
 import os
@@ -1151,12 +1151,15 @@ def pack_members(slug):
  return [by_slug[item] for step in DTC_PACK['steps'] for item in step['slugs'] if item in by_slug]
 
 def later_stamp(*values):
- """Latest W3C date. A full datetime wins over a bare day on the same day."""
+ """Latest W3C date. Offsets are compared, not string length."""
  best=''
+ best_at=None
  for value in values:
   if not isinstance(value,str) or not value:continue
-  if not best or value[:10]>best[:10] or (value[:10]==best[:10] and len(value)>len(best)):
-   best=value
+  text=value if len(value)>10 else value+'T00:00:00+00:00'
+  current=datetime.fromisoformat(text)
+  if best_at is None or current>best_at:
+   best,best_at=value,current
  return best
 
 def sitemap_lastmod(path):
