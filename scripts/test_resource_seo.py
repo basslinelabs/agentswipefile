@@ -111,6 +111,13 @@ class ResourceSeoTests(unittest.TestCase):
             'Mobbin is a library of real app screens and flows. It has a free plan, Pro at $10 a month billed yearly, and MCP access on paid plans.',
         )
         self.assertLessEqual(len(soup.title.get_text()), 60)
+        glance = soup.select_one('.r-glance').get_text(' ', strip=True)
+        self.assertIn('Free plan · Pro $10/mo yearly', glance)
+        self.assertNotIn('Check the source', glance)
+        self.assertIsNotNone(soup.select_one('a[href*="mobbin.com/pricing"]'))
+        mentioned = soup.select_one('.r-mentioned').get_text(' ', strip=True)
+        self.assertIn('Mentioned in', mentioned)
+        self.assertIn(', ', mentioned)
         head = soup.title.get_text() + '\n' + soup.h1.get_text() + '\n' + soup.select_one('meta[name="description"]')['content']
         self.assertIsNone(re.search(r'\bskills?\b', head, re.I))
         self.assertIn('MCP', soup.get_text())

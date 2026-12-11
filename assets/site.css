@@ -256,6 +256,9 @@ body{background:var(--paper) url('/images/beige-fine-grain-v2.webp') repeat;back
 .r-main>div{display:grid;gap:0}
 .r-best{padding:0 0 var(--sp-4)}
 .r-best h2{font:italic 400 var(--fs-h2)/var(--lh-h2) var(--script);margin:0 0 var(--sp-2)}
+.r-best p:not(.r-caveat){font-size:var(--fs-prose);line-height:var(--lh-prose);color:var(--ink);margin:0 0 var(--sp-3);max-width:44rem}
+.r-best p:not(.r-caveat):last-child{margin-bottom:0}
+.r-best p a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
 .r-best ul{list-style:none;margin:0;padding:0;display:grid;gap:var(--sp-1)}
 .r-best li{display:block;font-size:var(--fs-prose);line-height:var(--lh-prose);color:var(--ink);padding-left:var(--sp-4);position:relative}
 .r-best li::before{content:"";position:absolute;left:0;top:11px;width:5px;height:5px;border-radius:50%;background:var(--blue)}

@@ -366,6 +366,7 @@ def glance_values(r):
  w=r.get('workflow') or {}
  pricing=w.get('pricing') or {}
  price=display.human_plain(pricing.get('accessLabel') or '').strip() or 'Check the source'
+ if r.get('slug')=='mobbin':price='Free plan · Pro $10/mo yearly'
  access=' · '.join(a['label'] for a in r.get('access') or []) or 'Browser'
  platforms=[p['platform'] for p in w.get('platforms') or [] if p.get('scope')=='resource']
  if not platforms:works='Browser'
@@ -819,13 +820,13 @@ def mobbin_sections(r):
  """Visible definition and plan facts. Prices match mobbin.com/pricing."""
  pricing=r['workflow']['pricing']['sourceUrl']
  return (
-  '<section class="page-width">'
+  '<section class="r-best page-width">'
   '<h2>What is Mobbin</h2>'
   f'<p>Mobbin is a UI and UX library. {E(r["description"])}</p>'
   '<p><a href="/guides/mobbin-alternatives/">Compare Mobbin alternatives</a> for other UI libraries. '
   '<a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> on a plan that includes it.</p>'
   '</section>'
-  '<section class="page-width">'
+  '<section class="r-best page-width">'
   '<h2>Pricing and free plan</h2>'
   '<p>The free plan limits apps and sites, and it does not include flows or MCP. '
   'Pro is $10 per month billed yearly for one member, and Team is $16 per member per month billed yearly.</p>'
@@ -873,7 +874,7 @@ def resource_pages():
   body=f'<div class="page-width">{breadcrumbs(crumb)}</div>{hero}{explain}{glance_html(r)}<div class="resource-detail-layout r-main page-width"><div>{best}{pricing}{brief}{starter_prompts.section_html(r,icon("copy",16))}</div>{sources}</div>{foot}<section class="related-section page-width"><div class="section-heading"><div><h2>Related</h2></div></div><div class="resource-grid related-grid">{"".join(card(s) for s in related)}</div></section>'
   doc_title,meta,page_name,headline,body=apply_resource_seo(r,body)
   if r['slug'] in mentioned:
-   links=' '.join(f'<a href="{E(href)}">{E(label)}</a>' for href,label in mentioned[r['slug']])
+   links=', '.join(f'<a href="{E(href)}">{E(label)}</a>' for href,label in mentioned[r['slug']])
    body=body.replace('<p class="r-foot page-width">',f'<p class="r-mentioned page-width">Mentioned in {links}</p><p class="r-foot page-width">',1)
   entity={'@type':'CreativeWork','@id':r['url'].rstrip('/')+'/#resource','name':r['name'],'url':r['url'],'description':r['description'],'genre':[CATEGORIES[c][0] for c in r['categories']]+[COLLECTIONS[c]['label'] for c in r.get('collections',[])]+[SECTION_TYPES[c] for c in r.get('sectionTypes',[])],'image':SITE+r['image'],'thumbnailUrl':SITE+r['icon']}
   schema={'@context':'https://schema.org','@type':'WebPage','name':page_name,'url':SITE+'/resources/'+r['slug']+'/','description':r['description'],'dateModified':r['checkedAt'],'publisher':{'@id':SITE+'/#publisher'},'about':entity,'mainEntity':{'@type':'Article','headline':headline,'description':r['description'],'dateModified':r['checkedAt'],'author':{'@id':SITE+'/#publisher'},'articleBody':visible_article_body(r),'articleSection':[CATEGORIES[c][0] for c in r['categories']],'citation':list(dict.fromkeys([r['outboundUrl'],r['workflow']['pricing']['sourceUrl']]+[a['url'] for a in r['access']]))}}
