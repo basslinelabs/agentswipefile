@@ -41,17 +41,32 @@ def tags_for(resource):
   if key not in seen:seen.append(key)
  return seen
 
+def public_access(resource):
+ rows=[]
+ for item in resource.get('access') or []:
+  if not isinstance(item,dict):continue
+  row={key:item[key] for key in ('label','url','status') if item.get(key)}
+  if row:rows.append(row)
+ return rows
+
 def public_resource(resource):
+ pricing=(resource.get('workflow') or {}).get('pricing') or {}
  record={
   'id':resource['slug'],
   'name':resource['name'],
   'url':f'{SITE}/resources/{resource["slug"]}/',
   'officialUrl':resource['url'],
+  'markdownUrl':f'{SITE}/resources/{resource["slug"]}.md',
   'description':resource['description'],
   'kind':resource['kind'],
   'bestFor':list(resource['bestFor']),
   'categories':list(resource['categories']),
+  'subcategories':list(resource.get('subcategories') or []),
+  'collections':list(resource.get('collections') or []),
   'tags':tags_for(resource),
+  'pricing':resource.get('pricing') or '',
+  'pricingSourceUrl':pricing.get('sourceUrl') or '',
+  'access':public_access(resource),
   'reviewBeforeInstalling':bool(resource.get('reviewBeforeInstalling')),
   'lastChecked':resource['checkedAt'],
  }
@@ -105,7 +120,7 @@ def llms_guide_line(entry):
   path,title,desc=f'/guides/{entry[0]}/',entry[1],entry[2]
  return f'- [{title}]({SITE}{path}): {desc}'
 
-def llms_txt(resources,categories,collections,guides):
+def llms_txt(resources,categories,collections,guides,comparisons=None):
  by_slug={resource['slug']:resource for resource in resources}
  lines=[
   '# Agent Swipe File',
@@ -122,9 +137,10 @@ def llms_txt(resources,categories,collections,guides):
   f'- [Compare]({SITE}/compare/): side-by-side notes from catalog records.',
   f'- [Agent catalog]({SITE}/agents/): how to read the feeds and connect the read-only MCP server.',
   f'- [Full resource index]({SITE}/llms-full.txt): one compact entry per resource.',
-  f'- [JSON catalog]({SITE}/catalog.json): public catalog schema 2.0.',
-  f'- [Resource feed]({SITE}/api/resources.json): ids, page URLs, categories, tags, and last-checked dates.',
+  f'- [JSON catalog]({SITE}/catalog.json): public catalog schema 2.0. About 1.6 MB.',
+  f'- [Resource feed]({SITE}/api/resources.json): about 220 KB. Use this feed for agents. Ids, page URLs, pricing, access, categories, tags, and last-checked dates.',
   f'- [Categories and tags]({SITE}/api/categories.json): counts for the same feed.',
+  f'- [Category records]({SITE}/api/categories/ads.json): full catalog records for one category. Other category ids use the same folder.',
   f'- [RSS feed]({SITE}/feed.xml): resources newest first, dated from the catalog check date.',
   f'- [MCP server]({SITE}/mcp): read-only Streamable HTTP. No account. No writes.',
   f'- [Swipe packs]({SITE}/packs/): curated sequences of resources already in the catalog.',
@@ -136,6 +152,10 @@ def llms_txt(resources,categories,collections,guides):
  ]
  for entry in guides:
   lines.append(llms_guide_line(entry))
+ if comparisons:
+  lines+=['','## Comparisons','']
+  for entry in comparisons:
+   lines.append(llms_guide_line(entry))
  lines+=['','## Packs','',f'- [The DTC UGC ad stack]({SITE}/packs/dtc-ugc-ad-stack/): {DTC_PACK["description"]}','','## Categories','']
  for key,(label,_title,desc,_glyph) in categories.items():
   lines.append(f'- [{label}]({SITE}/libraries/{key}/): {desc}')
@@ -258,8 +278,9 @@ def agents_page_body():
  return f'''<section><h2>Read the catalog without an account.</h2><ul>
 <li><a href="/llms.txt">/llms.txt</a> is the short index: what the site is, where the sections are, and which feeds to open.</li>
 <li><a href="/llms-full.txt">/llms-full.txt</a> has one compact line per resource.</li>
-<li><a href="/api/resources.json">/api/resources.json</a> is the read-only JSON feed: stable id, directory URL, official URL, categories, tags, and the last-checked date.</li>
+<li><a href="/api/resources.json">/api/resources.json</a> is the read-only JSON feed. It includes the id, page URL, official URL, pricing, access, categories, tags, and last-checked date.</li>
 <li><a href="/api/categories.json">/api/categories.json</a> is the category and tag legend for that feed.</li>
+<li><a href="/api/categories/ads.json">/api/categories/ads.json</a> is the full catalog for ads. Every category id has a file in that folder.</li>
 <li><a href="/catalog.json">/catalog.json</a> remains the fuller public catalog.</li>
 <li><a href="/feed.xml">/feed.xml</a> is the RSS feed, newest catalog check date first.</li>
 <li><a href="/server.json">/server.json</a> is MCP registry-style metadata. It is not a registry publication.</li>
@@ -333,12 +354,30 @@ Sitemap: {SITE}/sitemap.xml
 # {SITE}/mcp
 '''
 
-def write_machine_files(write,root,resources,categories,subcategories,collections,updated_at,guides,supplement=''):
+def category_shard(key,label,records,updated_at):
+ matched=[record for record in records if key in (record.get('categories') or [])]
+ return {
+  'schemaVersion':'2.0',
+  'name':'Agent Swipe File',
+  'url':SITE,
+  'updatedAt':updated_at,
+  'category':{'id':key,'label':label,'url':f'{SITE}/libraries/{key}/'},
+  'resourceCount':len(matched),
+  'resources':matched,
+ }
+
+def write_category_shards(write,records,categories,updated_at):
+ for key,(label,_title,_desc,_glyph) in categories.items():
+  write(f'/api/categories/{key}.json',json.dumps(category_shard(key,label,records,updated_at),indent=2,ensure_ascii=False)+'\n')
+
+def write_machine_files(write,root,resources,categories,subcategories,collections,updated_at,guides,supplement='',comparisons=None,full_records=None):
  document=catalog_document(resources,categories,subcategories,collections,updated_at)
  payload=json.dumps(document,indent=2,ensure_ascii=False)+'\n'
  write('/api/resources.json',payload)
  write('/api/categories.json',json.dumps(categories_document(document),indent=2,ensure_ascii=False)+'\n')
- index=llms_txt(resources,categories,collections,guides).rstrip()+'\n'
+ if full_records is not None:
+  write_category_shards(write,full_records,categories,updated_at)
+ index=llms_txt(resources,categories,collections,guides,comparisons).rstrip()+'\n'
  if supplement.strip():
   index+=supplement.strip()+'\n'
  write('/llms.txt',index)

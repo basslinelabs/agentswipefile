@@ -60,7 +60,7 @@ export function createCatalogServer(document = catalog, observe = () => {}) {
   });
   server.registerTool('get_resource', {
     title: 'Get resource',
-    description: 'Fetch one catalog resource by its stable id (the directory slug). Includes the directory page URL.',
+    description: 'Fetch one catalog resource by its stable id (the directory slug). Includes the page URL, pricing, access, and Markdown URL.',
     inputSchema: {id: z.string().describe('Resource id, the catalog slug.')},
     annotations: READ_ONLY,
   }, async ({id}) => {

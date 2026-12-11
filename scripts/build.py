@@ -572,6 +572,31 @@ def resource_logo(r):
 def item_list(resources):
  return {'@type':'ItemList','numberOfItems':len(resources),'itemListElement':[{'@type':'ListItem','position':i+1,'url':SITE+'/resources/'+r['slug']+'/','name':r['name'],'image':resource_logo(r),**({'description':'Featured resource'} if r['featured'] else {})} for i,r in enumerate(resources)]}
 
+def library_markdown(key,h1,meta,items):
+ """Hub twin from the same guidance, figure, and resource list the page renders."""
+ import landing_pages
+ seo=PAGE_SEO.get(f'/libraries/{key}/') or {}
+ lines=[f'# {h1}','',meta,'']
+ figure=seo.get('figure') or {}
+ if figure.get('caption'):lines+=[figure['caption'],'']
+ if figure.get('alt'):lines+=[figure['alt'],'']
+ title,intro,points,guide=CATEGORY_GUIDANCE[key]
+ lines+=[f'## {title}','',intro,'']
+ lines+=[f'- {point}' for point in points]
+ lines.append('')
+ link='Explore the agent toolkit' if guide=='/for-agents/' else 'Read the related research guide'
+ lines.append(f'{link}: {SITE}{guide}')
+ lines.append('Ask the free agent skill for a shortlist: https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&utm_medium=referral&utm_campaign=skill')
+ for href,label in landing_pages.GUIDE_LINKS.get(key,[]):
+  lines.append(f'- [{label}]({SITE}{href})')
+ if key=='emails':
+  lines.append('DTC retention programs run email and SMS together. See SMS marketing examples: '+SITE+'/guides/sms-marketing-examples/')
+ lines+=['','## Resources','']
+ for resource in items:
+  lines.append(f'- [{resource["name"]}]({SITE}/resources/{resource["slug"]}/): {resource["description"]}')
+ lines.append('')
+ return '\n'.join(lines)
+
 def category_pages():
  for key,(label,title,desc,glyph) in CATEGORIES.items():
   seo=PAGE_SEO.get(f'/libraries/{key}/') or {}
@@ -580,7 +605,8 @@ def category_pages():
   schema_name=seo.get('title') or title
   items=[r for r in RES if key in r['categories']]
   schemas=[crumb_schema([('Home','/'),(label,None)]),{'@type':'CollectionPage','name':schema_name,'url':SITE+'/libraries/'+key+'/','description':meta,'about':{'@type':'DefinedTerm','@id':SITE+'/libraries/'+key+'/#topic','name':label,'description':meta,'url':SITE+'/libraries/'+key+'/'},'mainEntity':item_list(items)}]
-  write(f'/libraries/{key}/index.html',layout(h1,meta,collection(key,h1,summary=meta),f'/libraries/{key}/',schemas,catalog=True,document_title=seo.get('title'),share_image=seo.get('image'),share_alt=seo.get('imageAlt')))
+  write(f'/libraries/{key}/index.html',layout(h1,meta,collection(key,h1,summary=meta),f'/libraries/{key}/',schemas,catalog=True,markdown=True,document_title=seo.get('title'),share_image=seo.get('image'),share_alt=seo.get('imageAlt')))
+  write(f'/libraries/{key}.md',library_markdown(key,h1,meta,items))
 
 def collection_pages():
  for key,c in COLLECTIONS.items():
@@ -754,17 +780,20 @@ def frame_guide_content(content,label='In this guide'):
  main=content.replace(nav,'',1) if nav else content
  return guide_frame(nav,main,label)
 
-def simple_page(title,desc,content,path,eyebrow='FIELD NOTES',schemas=None,lead_html=None):
+def simple_page(title,desc,content,path,eyebrow='FIELD NOTES',schemas=None,lead_html=None,markdown_body=None):
  parents=[('Field notes','/guides/')] if path.startswith('/guides/') and path!='/guides/' else [('Swipe packs','/packs/')] if path.startswith('/packs/') and path!='/packs/' else []
  crumb=[('Home','/')]+parents+[(title,None)]
  byline=editorial_byline() if any(node.get('@type')=='Article' for node in schemas or []) else ''
  tldr=lead_html if lead_html is not None else E(desc)
  seo=PAGE_SEO.get(path) or {}
- guide=path.startswith('/guides/') and path!='/guides/'
+ guide=bool(markdown_body) or (path.startswith('/guides/') and path!='/guides/')
  hero='text-hero page-width guide-hero' if guide else 'text-hero page-width'
- inner=frame_guide_content(content) if guide else f'<div class="prose page-width">{content}</div>'
+ inner=frame_guide_content(content) if path.startswith('/guides/') and path!='/guides/' else f'<div class="prose page-width">{content}</div>'
  body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="{hero}"><span class="eyebrow">{E(eyebrow)}</span><h1>{E(title)}</h1><p class="tldr">{tldr}</p>{byline}</section>{inner}'
  write(path+'index.html',layout(title,desc,body,path,[crumb_schema(crumb)]+(schemas or []),markdown=guide,share_image=seo.get('image'),share_alt=seo.get('imageAlt')))
+ if markdown_body:
+  text=markdown_body if str(markdown_body).endswith('\n') else markdown_body+'\n'
+  write(path.rstrip('/')+'.md',text)
 
 def brand_page():
  tiles=[('stacked-color-transparent.png','Stacked display','Transparent PNG for square spaces.',''),('one-color-cobalt-transparent.png','Cobalt display','A tonal display reduction for light backgrounds.',''),('one-color-white-transparent.png','White display','Textured lettering for dark campaign backgrounds.','brand-stage-dark'),('utility-wordmark-cobalt.svg','Utility wordmark','Native outlined SVG, with cobalt, navy and white variants.','')]
@@ -821,6 +850,26 @@ def index_categories():
   out[key]=(label,seo.get('h1') or title,seo.get('description') or desc,glyph)
  return out
 
+def guide_markdown(title,meta,sections,related,cat,seo,sms=False):
+ """Guide twin from the same sections, figure, and source list the page renders."""
+ lines=[f'# {title}','',meta,'']
+ figure=(seo or {}).get('figure') or {}
+ if figure.get('caption'):lines+=[figure['caption'],'']
+ if figure.get('alt'):lines+=[figure['alt'],'']
+ for heading,paragraph in sections:
+  head=heading[:-1] if heading.endswith('.') else heading
+  lines+=[f'## {head}','',paragraph,'']
+ lines+=['## Sources worth exploring','']
+ for resource in related:
+  lines.append(f'- [{resource["name"]}]({SITE}/resources/{resource["slug"]}/): {resource["description"]}')
+ lines+=['','## Put it into practice','','Choose a source, then give your agent the context it needs.','']
+ if sms:
+  lines+=[f'For text messages, use [SMS marketing examples]({SITE}/guides/sms-marketing-examples/).','']
+ lines.append(f'Explore {CATEGORIES[cat][0]} libraries: {SITE}/libraries/{cat}/')
+ lines.append(f'Research brief template: {SITE}/briefs/creative-research.md')
+ lines.append('')
+ return '\n'.join(lines)
+
 def guide_pages():
  cards=[]
  for slug,title,desc,cat,sections in GUIDES:
@@ -836,7 +885,7 @@ def guide_pages():
   content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">Put it into practice</h2><p>Choose a source, then give your agent the context it needs.</p>{sms_note}<div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
   schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':meta,'datePublished':TODAY,'dateModified':TODAY,'author':{'@id':SITE+'/#publisher'},'publisher':{'@id':SITE+'/#publisher'},'mainEntityOfPage':SITE+'/guides/'+slug+'/'}
   if seo.get('image'):schema['image']=SITE+seo['image']
-  simple_page(title,meta,content,f'/guides/{slug}/',schemas=[schema],lead_html=lead)
+  simple_page(title,meta,content,f'/guides/{slug}/',schemas=[schema],lead_html=lead,markdown_body=guide_markdown(title,meta,sections,related,cat,seo,sms=slug=='email-inspiration-by-campaign'))
   cards.append((f'/guides/{slug}/',title,meta))
  return cards
 
@@ -1087,7 +1136,7 @@ def main():
   record['starterPrompts']=starter_prompts.public_entry(r['slug'])
   catalog_resources.append(record)
  write('/catalog.json',json.dumps({'schemaVersion':'2.0','name':'Agent Swipe File','url':SITE,'updatedAt':PUBLICATION['contentModifiedAt'][:10],'resourceCount':len(RES),'taxonomy':{'categories':{k:v[0] for k,v in CATEGORIES.items()},'subcategories':SUBCATEGORIES,'collections':{k:{'label':c['label'],'description':c['description'],'url':SITE+'/collections/'+k+'/'} for k,c in COLLECTIONS.items()},'sectionTypes':SECTION_TYPES},'resources':catalog_resources},indent=2,ensure_ascii=False))
- write_machine_files(write,ROOT,RES,index_categories(),SUBCATEGORIES,COLLECTIONS,PUBLICATION['contentModifiedAt'][:10],guide_cards,landing_pages.LLMS)
+ write_machine_files(write,ROOT,RES,index_categories(),SUBCATEGORIES,COLLECTIONS,PUBLICATION['contentModifiedAt'][:10],guide_cards,comparisons=landing_pages.COMPARISONS,full_records=catalog_resources)
  write('/robots.txt',robots_txt())
  add_homepage_browse_section()
  paths=['/']+['/'+str(p.relative_to(OUT)).replace('index.html','') for p in OUT.rglob('index.html') if p.parent!=OUT and p.parent.name!='thanks']

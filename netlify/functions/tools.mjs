@@ -11,6 +11,14 @@ export function clampLimit(limit) {
   return Math.min(MAX_LIMIT, Math.max(1, Math.floor(value)));
 }
 
+function accessShape(item) {
+  const row = {};
+  if (item && item.label) row.label = item.label;
+  if (item && item.url) row.url = item.url;
+  if (item && item.status) row.status = item.status;
+  return row;
+}
+
 function resultShape(record) {
   const result = {
     id: record.id,
@@ -24,6 +32,12 @@ function resultShape(record) {
     reviewBeforeInstalling: record.reviewBeforeInstalling === true,
     lastChecked: record.lastChecked,
   };
+  if (record.pricing !== undefined) result.pricing = record.pricing;
+  if (record.pricingSourceUrl !== undefined) result.pricingSourceUrl = record.pricingSourceUrl;
+  if (Array.isArray(record.access)) result.access = record.access.map(accessShape);
+  if (record.markdownUrl) result.markdownUrl = record.markdownUrl;
+  if (Array.isArray(record.collections)) result.collections = record.collections;
+  if (Array.isArray(record.subcategories)) result.subcategories = record.subcategories;
   return result;
 }
 
