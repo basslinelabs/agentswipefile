@@ -2,9 +2,9 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {searchResources} from './tools.mjs';
+import {searchResources} from '../netlify/functions/tools.mjs';
 
-const catalog = JSON.parse(readFileSync(new URL('./catalog.json', import.meta.url), 'utf8'));
+const catalog = JSON.parse(readFileSync(new URL('../netlify/functions/catalog.json', import.meta.url), 'utf8'));
 
 function ids(payload) {
   return payload.results.map(record => record.id);
