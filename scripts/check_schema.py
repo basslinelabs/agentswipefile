@@ -216,8 +216,11 @@ assert about.select_one('nav.top-nav a[href="/prompts/"]')
 assert about.select_one('footer.site-footer a[href="/prompts/"]')
 assert home.select_one('nav[aria-label=More] a[href="/prompts/"]')
 assert home.select_one('footer.studio-footer a[href="/prompts/"]')
-publication=json.loads((ROOT/'data/publication.json').read_text())
-assert {node.text for node in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod')}=={publication['contentModifiedAt']}
+lastmods=[node.text for node in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod')]
+assert len(lastmods)==len(locations)
+w3c_date=re.compile(r'^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2}))?$')
+assert all(value and w3c_date.fullmatch(value) for value in lastmods)
+assert len(set(lastmods))>1
 
 # The published branding must preserve genuine transparency and a clean bundle.
 from PIL import Image
