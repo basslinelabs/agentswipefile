@@ -50,6 +50,36 @@ def load_resource_seo():
    if key in entry and (not isinstance(entry[key],str) or not entry[key].strip()):raise SystemExit(f'data/resource-seo.json {slug} {key} must be text')
  return raw
 
+def load_page_seo(guides):
+ """Optional search title, meta description, and H1 for a library or guide path.
+ Paths absent from the file keep the built-in heading and description."""
+ path=ROOT/'data/page-seo.json'
+ if not path.exists():return {}
+ raw=json.loads(path.read_text())
+ if not isinstance(raw,dict):raise SystemExit('data/page-seo.json must be an object keyed by page path')
+ guide_slugs={item[0] for item in guides}
+ library_fields={'title','description','h1'}
+ guide_fields={'description'}
+ volume=re.compile(r'search volume|DataForSEO|searches/mo',re.I)
+ for page,entry in raw.items():
+  parts=page.strip('/').split('/')
+  if len(parts)==2 and parts[0]=='libraries' and parts[1] in CATEGORIES:
+   allowed=required=library_fields
+  elif len(parts)==2 and parts[0]=='guides' and parts[1] in guide_slugs:
+   allowed=required=guide_fields
+  else:raise SystemExit(f'data/page-seo.json has unsupported path {page}')
+  if not isinstance(entry,dict):raise SystemExit(f'data/page-seo.json {page} must be an object')
+  extra=sorted(set(entry)-allowed)
+  if extra:raise SystemExit(f'data/page-seo.json {page} has unsupported fields: {", ".join(extra)}')
+  missing=sorted(required-set(entry))
+  if missing:raise SystemExit(f'data/page-seo.json {page} needs {", ".join(missing)}')
+  for key,value in entry.items():
+   if not isinstance(value,str) or not value.strip():raise SystemExit(f'data/page-seo.json {page} {key} must be text')
+   if volume.search(value):raise SystemExit(f'data/page-seo.json {page} {key} contains a search-volume figure')
+  if 'title' in entry and 'Agent Swipe File' in entry['title']:raise SystemExit(f'data/page-seo.json {page} title should omit the site suffix')
+  if len(entry['description'])>155:raise SystemExit(f'data/page-seo.json {page} description is {len(entry["description"])} characters')
+ return raw
+
 RESOURCE_SEO=load_resource_seo()
 TODAY=date.today().isoformat()
 E=lambda x:html.escape(str(x),quote=True)
@@ -400,14 +430,15 @@ def category_guidance(key):
   return '<section class="category-guide"><h2>Choosing a useful reference</h2><p>'+E(display.public_text(c['description']))+'</p><ul>'+''.join('<li>'+E(display.public_text(x))+'</li>' for x in c['guidance'])+'</ul><p><a href="/for-agents/">Bring these references into your agent workflow.</a>'+extra+'</p></section>'
  title,intro,points,guide=CATEGORY_GUIDANCE[key]
  # Link to an existing guide or the agent toolkit, rather than inventing a thin landing page.
- return f'<section class="category-guide"><h2>{E(title)}</h2><p>{E(intro)}</p><ul>'+''.join(f'<li>{E(point)}</li>' for point in points)+f'</ul><p><a href="{guide}">{'Explore the agent toolkit' if guide=='/for-agents/' else 'Read the related research guide'}</a> or <a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">ask the free agent skill for a shortlist</a>.{extra}</p></section>'
+ paired=' DTC retention programs run email and SMS together. See <a href="/guides/sms-marketing-examples/">SMS marketing examples</a>.' if key=='emails' else ''
+ return f'<section class="category-guide"><h2>{E(title)}</h2><p>{E(intro)}</p><ul>'+''.join(f'<li>{E(point)}</li>' for point in points)+f'</ul><p><a href="{guide}">{'Explore the agent toolkit' if guide=='/for-agents/' else 'Read the related research guide'}</a> or <a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">ask the free agent skill for a shortlist</a>.{extra}{paired}</p></section>'
 
-def collection(active='all',heading='The collection'):
+def collection(active='all',heading='The collection',summary=None):
  selected=[r for r in RES if active=='all' or active in r['categories'] or active in r.get('collections',[])]
  initial=next((r for r in selected if r['slug']=='mobbin'),selected[0])
  options=[('all','All access'),('agent','Agent access'),('free','Free access'),('mcp','MCP'),('api','API'),('figmaPlugin','Figma plugin'),('browserExtension','Browser extension'),('markdown','Markdown context'),('claude','Works with Claude'),('cursor','Works with Cursor'),('chatgpt','Works with ChatGPT'),('codex','Works with Codex')]
  label=COLLECTIONS[active]['label'] if active in COLLECTIONS else CATEGORIES[active][0] if active!='all' else 'The collection'
- desc='Creative reference libraries for you and your agent.' if active=='all' else COLLECTIONS[active]['description'] if active in COLLECTIONS else CATEGORIES[active][2]
+ desc='Creative reference libraries for you and your agent.' if active=='all' else COLLECTIONS[active]['description'] if active in COLLECTIONS else (summary if summary is not None else CATEGORIES[active][2])
  masthead=f'''<section class="archive-masthead" aria-label="About Agent Swipe File"><div class="masthead-caption"><h1>Find your next creative reference.</h1><p>{len(RES)} creative libraries, with pricing, integrations and agent access.</p><div class="masthead-actions"><a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill" class="masthead-link">Get the free agent skill {icon('arrow',15)}</a><a href="/suggest/" class="masthead-link submission-link">List your product {icon('arrow',15)}</a></div></div></section>''' if active=='all' else '' 
 
  access_counts={'agent':sum(bool(resource_capabilities(r)) for r in selected),'free':sum(r['workflow']['pricing']['freeAccess'] is True for r in selected)}
@@ -438,9 +469,13 @@ def item_list(resources):
 
 def category_pages():
  for key,(label,title,desc,glyph) in CATEGORIES.items():
+  seo=PAGE_SEO.get(f'/libraries/{key}/')
+  h1=seo['h1'] if seo else title
+  meta=seo['description'] if seo else desc
+  schema_name=seo['title'] if seo else title
   items=[r for r in RES if key in r['categories']]
-  schemas=[crumb_schema([('Home','/'),(label,None)]),{'@type':'CollectionPage','name':title,'url':SITE+'/libraries/'+key+'/','description':desc,'about':{'@type':'DefinedTerm','@id':SITE+'/libraries/'+key+'/#topic','name':label,'description':desc,'url':SITE+'/libraries/'+key+'/'},'mainEntity':item_list(items)}]
-  write(f'/libraries/{key}/index.html',layout(title,desc,collection(key,title),f'/libraries/{key}/',schemas,catalog=True))
+  schemas=[crumb_schema([('Home','/'),(label,None)]),{'@type':'CollectionPage','name':schema_name,'url':SITE+'/libraries/'+key+'/','description':meta,'about':{'@type':'DefinedTerm','@id':SITE+'/libraries/'+key+'/#topic','name':label,'description':meta,'url':SITE+'/libraries/'+key+'/'},'mainEntity':item_list(items)}]
+  write(f'/libraries/{key}/index.html',layout(h1,meta,collection(key,h1,summary=meta),f'/libraries/{key}/',schemas,catalog=True,document_title=seo['title'] if seo else None))
 
 def collection_pages():
  for key,c in COLLECTIONS.items():
@@ -568,11 +603,17 @@ def track_doc(url,resource):
  from enrich_catalog import tracked
  return tracked(url,resource,'resource-docs')
 
-def simple_page(title,desc,content,path,eyebrow='FIELD NOTES',schemas=None):
+def link_phrase(sentence,phrase,href):
+ if sentence.count(phrase)!=1:raise SystemExit(f'expected {phrase!r} once in {sentence!r}')
+ before,after=sentence.split(phrase)
+ return f'{E(before)}<a href="{E(href)}">{E(phrase)}</a>{E(after)}'
+
+def simple_page(title,desc,content,path,eyebrow='FIELD NOTES',schemas=None,lead_html=None):
  parents=[('Field notes','/guides/')] if path.startswith('/guides/') and path!='/guides/' else [('Swipe packs','/packs/')] if path.startswith('/packs/') and path!='/packs/' else []
  crumb=[('Home','/')]+parents+[(title,None)]
  byline=editorial_byline() if any(node.get('@type')=='Article' for node in schemas or []) else ''
- body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="text-hero page-width"><span class="eyebrow">{E(eyebrow)}</span><h1>{E(title)}</h1><p class="tldr">{E(desc)}</p>{byline}</section><div class="prose page-width">{content}</div>'
+ tldr=lead_html if lead_html is not None else E(desc)
+ body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="text-hero page-width"><span class="eyebrow">{E(eyebrow)}</span><h1>{E(title)}</h1><p class="tldr">{tldr}</p>{byline}</section><div class="prose page-width">{content}</div>'
  write(path+'index.html',layout(title,desc,body,path,[crumb_schema(crumb)]+(schemas or [])))
 
 def brand_page():
@@ -616,23 +657,38 @@ GUIDES=[
  ('Write the brief around your own facts.','Give your agent the audience, goal, product facts, approved claims, and a few original source links. Ask for a new script and shot list, with assumptions marked. Review the proposed claims and execution before commissioning or producing it.')])
 ]
 
+PAGE_SEO=load_page_seo(GUIDES)
+
 def quick_pick_row(resources):
  if not resources:return ''
  items=''.join(f'<a class="quick-pick" href="/resources/{r["slug"]}/">{image(r,"quick-pick-shot",thumb=True)}<span class="quick-pick-meta">{vendor_icon(r)}<strong>{E(r["name"])}</strong><em>{E(r["description"])}</em></span></a>' for r in resources)
  return f'<section class="quick-picks"><h2>Quick picks</h2><div class="quick-pick-row">{items}</div></section>'
 
+def index_categories():
+ out={}
+ for key,(label,title,desc,glyph) in CATEGORIES.items():
+  seo=PAGE_SEO.get(f'/libraries/{key}/')
+  out[key]=(label,seo['h1'] if seo else title,seo['description'] if seo else desc,glyph)
+ return out
+
+def index_guides():
+ return [(slug,title,PAGE_SEO.get(f'/guides/{slug}/',{}).get('description',desc),cat,sections) for slug,title,desc,cat,sections in GUIDES]
+
 def guide_pages():
  cards=[]
  for slug,title,desc,cat,sections in GUIDES:
+  seo=PAGE_SEO.get(f'/guides/{slug}/',{})
+  meta=seo.get('description',desc)
+  lead=link_phrase(meta,'email design inspiration','/libraries/emails/') if slug=='email-inspiration-by-campaign' and seo else None
   related=[r for r in RES if cat in r['categories']][:3]
   picks=quick_pick_row(related)
   toc='<nav class="page-toc" aria-label="On this page">'+''.join(f'<a href="#note-{i}">{E(h)}</a>' for i,h in enumerate([h for h,_ in sections]+['Sources worth exploring','Put it into practice']))+'</nav>'
   content=picks+toc+''.join(f'<section><h2 id="note-{i}">{E(h)}</h2><p>{E(p)}</p></section>' for i,(h,p) in enumerate(sections))+f'<section><h2 id="note-{len(sections)}">Sources worth exploring.</h2><div class="resource-grid related-grid">'+''.join(card(r) for r in related)+'</div></section>'+newsletter_block('page')
   sms_note='<p>For text messages, use <a href="/guides/sms-marketing-examples/">SMS marketing examples</a>.</p>' if slug=='email-inspiration-by-campaign' else ''
   content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">Put it into practice.</h2><p>Choose a source, then give your agent the context it needs.</p>{sms_note}<div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries {icon("arrow",15)}</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
-  schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':desc,'datePublished':TODAY,'dateModified':TODAY,'author':{'@id':SITE+'/#publisher'},'publisher':{'@id':SITE+'/#publisher'},'mainEntityOfPage':SITE+'/guides/'+slug+'/'}
-  simple_page(title,desc,content,f'/guides/{slug}/',schemas=[schema])
-  cards.append((f'/guides/{slug}/',title,desc))
+  schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':meta,'datePublished':TODAY,'dateModified':TODAY,'author':{'@id':SITE+'/#publisher'},'publisher':{'@id':SITE+'/#publisher'},'mainEntityOfPage':SITE+'/guides/'+slug+'/'}
+  simple_page(title,meta,content,f'/guides/{slug}/',schemas=[schema],lead_html=lead)
+  cards.append((f'/guides/{slug}/',title,meta))
  return cards
 
 def write_guide_index(cards):
@@ -689,7 +745,7 @@ def main():
   record['starterPrompts']=starter_prompts.public_entry(r['slug'])
   catalog_resources.append(record)
  write('/catalog.json',json.dumps({'schemaVersion':'2.0','name':'Agent Swipe File','url':SITE,'updatedAt':PUBLICATION['contentModifiedAt'][:10],'resourceCount':len(RES),'taxonomy':{'categories':{k:v[0] for k,v in CATEGORIES.items()},'subcategories':SUBCATEGORIES,'collections':{k:{'label':c['label'],'description':c['description'],'url':SITE+'/collections/'+k+'/'} for k,c in COLLECTIONS.items()},'sectionTypes':SECTION_TYPES},'resources':catalog_resources},indent=2,ensure_ascii=False))
- write_machine_files(write,ROOT,RES,CATEGORIES,SUBCATEGORIES,COLLECTIONS,PUBLICATION['contentModifiedAt'][:10],GUIDES,landing_pages.LLMS)
+ write_machine_files(write,ROOT,RES,index_categories(),SUBCATEGORIES,COLLECTIONS,PUBLICATION['contentModifiedAt'][:10],index_guides(),landing_pages.LLMS)
  write('/robots.txt',robots_txt())
  modified=PUBLICATION['contentModifiedAt']
  paths=['/']+['/'+str(p.relative_to(OUT)).replace('index.html','') for p in OUT.rglob('index.html') if p.parent!=OUT and p.parent.name!='thanks']

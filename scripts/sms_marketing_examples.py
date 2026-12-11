@@ -135,7 +135,7 @@ def build(B):
 <p>{{{{mailcharts.description}}}} {{{{mailcharts.summary}}}} {legacy} The {pages["mailcharts"]} has curated collections of text-message examples. See {{{{mailcharts.link}}}}.</p></section>
 <section><h2>BFCM and launch texts</h2>
 <p>Black Friday in 2026 falls on November 27. The Attentive gallery has a BFCM category. MessageDuck includes Black Friday, Cyber Monday, and Christmas. Recart's library includes a flash sale and a product launch.</p>
-<p>Email sequences are a different shelf. See <a href="/guides/email-inspiration-by-campaign/">email inspiration by campaign</a>.</p></section>
+<p>Email sequences are a different shelf. DTC retention programs run email and SMS together. See <a href="/guides/email-inspiration-by-campaign/">email inspiration by campaign</a> and the <a href="/libraries/emails/">email libraries</a> for the same jobs.</p></section>
 <section><h2>From a saved text to an original brief</h2>
 <p>Save an example, then brief the agent on the pattern. Name the job, what the reference assumes the reader already knows, and the next action. Give your own offer and only claims you can support. Ask for a new message in your voice.</p>
 <p>Do not send another brand's wording, discount, or product claim. A saved text is not a consent record. Follow your own opt-in and TCPA rules, and the rules of the provider you send through.</p>
