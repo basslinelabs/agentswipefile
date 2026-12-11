@@ -161,8 +161,17 @@ def human_plain(text):
     """Prose for a human page: public_text, without stale result or quota sentences."""
     return _drop_stale(public_text(text))
 
+# Cited result counts stay. They are a fact with a check date, not a live stat.
+CITED_RESULT_SENTENCES = frozenset({
+    'A signed-out list from the public API returns 24 results.',
+    'A signed-out list returns 24 results.',
+})
+
 def _drop_stale(text):
-    kept = [part for part in _split_sentences(text) if not _STALE_SENTENCE.search(part)]
+    kept = []
+    for part in _split_sentences(text):
+        if part in CITED_RESULT_SENTENCES or not _STALE_SENTENCE.search(part):
+            kept.append(part)
     return ' '.join(kept).strip()
 
 def _wrap_dates(escaped):

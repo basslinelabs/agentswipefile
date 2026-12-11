@@ -25,6 +25,16 @@ RULES = (
 # A label or button name is not the boilerplate this rule is for.
 MIN_SENTENCE_WORDS = 6
 REPEAT_PAGE_LIMIT = 3
+# One shared starter-prompt instruction, applied on every resource page.
+SHARED_INSTRUCTIONS = frozenset({
+    'Use only facts from the source pages.',
+    "Don't invent features, integrations, prices or results.",
+})
+# A cited result count kept with its check date. Not a live stat to blank.
+CITED_RESULT_SENTENCES = (
+    'A signed-out list from the public API returns 24 results.',
+    'A signed-out list returns 24 results.',
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 EM_DASH = '\u2014'
@@ -94,7 +104,7 @@ def sentences_of(text):
             if not sentence or sentence[-1] not in '.!?':
                 continue
             # A [placeholder] is a fill-in blank, repeated because every brief asks for it.
-            if '[' in sentence:
+            if '[' in sentence or sentence in SHARED_INSTRUCTIONS:
                 continue
             words = re.findall(r"[A-Za-z0-9']+", sentence)
             if len(words) >= MIN_SENTENCE_WORDS:
@@ -201,6 +211,8 @@ def scan(dist, resources, prompts_by_slug):
                 tag.decompose()
             prose = collect_visible(soup)
             counts['dates_outside_time'] += len(MONTH_DATE.findall(prose)) + len(ISO_DATE.findall(prose))
+            for sentence in CITED_RESULT_SENTENCES:
+                prose = prose.replace(sentence, '')
             counts['stale_counts'] += sum(len(pattern.findall(prose)) for pattern in STALE)
     counts['process_words'] = count_process_words(resources, prompts_by_slug)
     counts['repeated_sentences'] = sum(

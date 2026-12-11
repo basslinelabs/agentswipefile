@@ -45,6 +45,18 @@ class SentenceSplitTests(unittest.TestCase):
             counts = check_copy.scan(dist, [], {})
         self.assertEqual(counts['repeated_sentences'], 0)
 
+    def test_the_shared_starter_instruction_is_not_counted(self):
+        sentence = "Use only facts from the source pages. Don't invent features, integrations, prices or results."
+        page = f'<html><body><p>{sentence}</p></body></html>'
+        with tempfile.TemporaryDirectory() as tmp:
+            dist = Path(tmp)
+            for name in ('one', 'two', 'three', 'four'):
+                path = dist / 'guides' / name / 'index.html'
+                path.parent.mkdir(parents=True)
+                path.write_text(page, encoding='utf-8')
+            counts = check_copy.scan(dist, [], {})
+        self.assertEqual(counts['repeated_sentences'], 0)
+
     def test_a_sentence_on_four_pages_still_counts(self):
         shared = 'Confirm billing, regional pricing, taxes, and current allowances.'
         with tempfile.TemporaryDirectory() as tmp:
@@ -62,11 +74,13 @@ class HumanProseTests(unittest.TestCase):
         text = (
             'Use Bassline as a reference for briefs. '
             'A signed-out list returns 24 results. '
+            'The API allows 3 requests per minute. '
             'Do not invent features, integrations, prices, or results.'
         )
         plain = display.human_plain(text)
         self.assertIn('Use Bassline as a reference for briefs.', plain)
-        self.assertNotIn('24 results', plain)
+        self.assertIn('A signed-out list returns 24 results.', plain)
+        self.assertNotIn('per minute', plain)
         self.assertNotIn('Do not invent', plain)
 
     def test_a_kept_date_is_inside_time(self):

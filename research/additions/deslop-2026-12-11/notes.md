@@ -12,7 +12,7 @@ Removed from `agentPrompt` (sample pages from the review):
 
 Removed from `workflow.limitations`: "Three posts were opened: an Ultimate Guitar TikTok tutorial, a Bath & Body Works photo carousel, and a Whatnot Instagram reel marked Paid partnership."
 
-"A signed-out list returns 24 results" in the prompt and editorial note is now "is capped." The number stays on the plan limits line, which is not rendered on the human page.
+The signed-out list still returns 24 results. That count stays in the editorial note and the agent brief, next to the December 7, 2026 check date in the brief.
 
 ## Labels
 
