@@ -79,10 +79,11 @@ class LandingTests(unittest.TestCase):
                 if not record or not record.get('reviewBeforeInstalling'):
                     continue
                 self.assertIn(record['name'], text)
-                if soup.select_one(f'h3[id="{slug}"]'):
+                record_row = soup.select_one(f'details.record[id="{slug}"]')
+                if record_row:
                     note = landing_pages.clean(record['editorialNote'])
                     self.assertGreater(len(note), 40)
-                    self.assertIn(note[:48], text)
+                    self.assertIn(note[:48], record_row.get_text(' ', strip=True))
             for amount in re.findall(r'\$\d[\d,]*(?:\.\d+)?', text):
                 self.assertIn(amount, catalog, (path, amount))
         penpot = (OUT / 'guides/design-inspiration-mcp/index.html').read_text()

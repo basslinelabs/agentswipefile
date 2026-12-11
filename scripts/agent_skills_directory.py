@@ -69,7 +69,7 @@ def icon_table(B):
                 '</tr>'
             )
     head = '<th scope="col">Name</th><th scope="col">Type</th><th scope="col">Best for</th>'
-    caption = 'Catalog records grouped by job. The order is a reading order, not a rank.'
+    caption = 'Catalog records grouped by job, in reading order.'
     return (
         '<div class="compare-wrap"><table class="compare-table icon-table">'
         f'<caption class="sr-only">{L.E(caption)}</caption>'
@@ -83,7 +83,7 @@ def build(B):
     mcp_note = L.E(sentences('awesome-mcp-servers', 2))
     cookbook = L.E(limitation('claude-cookbooks', 'skill marketplace'))
     intro = '''<section class="compare-section"><h2>Best agent skills, grouped by job</h2>
-<p>The groups are a reading order, not a quality rank.</p>
+<p>The groups follow the job, in reading order.</p>
 ''' + icon_table(B) + f'''<p>Claude Cookbooks is in its own group. {cookbook}</p></section>
 <section><h2>Awesome Claude Code</h2>
 <p>{{{{awesome-claude-code.description}}}}</p>
@@ -105,8 +105,8 @@ def build(B):
         raise SystemExit('agent skills directory rendered the install warning')
     entries = [(L.resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in SLUGS]
     faqs = [
-        ('What is an agent skills directory?', 'An agent skills directory is a catalog you browse before you add a skill. {{skills-sh.link}} and {{awesome-agent-skills.link}} are the browse records. {{anthropic-skills.link}} is the official examples repository. The groups on this page are a reading order, not a rank.'),
-        ('What are the best agent skills?', 'This page does not name a best skill. {{marketing-skills.link}} is the record for marketing instructions. {{impeccable.link}}, {{taste-skill.link}}, {{ui-ux-pro-max.link}}, and {{ui-skills.link}} are the design skill records. Licenses and clients stay on each resource page.'),
+        ('What is an agent skills directory?', 'An agent skills directory is a catalog you browse before you add a skill. {{skills-sh.link}} and {{awesome-agent-skills.link}} are the browse records. {{anthropic-skills.link}} is the official examples repository. The groups follow the job, in reading order.'),
+        ('What are the best agent skills?', '{{marketing-skills.link}} is the record for marketing instructions. {{impeccable.link}}, {{taste-skill.link}}, {{ui-ux-pro-max.link}}, and {{ui-skills.link}} are the design skill records. Licenses and clients stay on each resource page.'),
         ('What is Awesome Claude Code?', '{{awesome-claude-code.description}} ' + L.E(note_text('awesome-claude-code')) + ' {{awesome-claude-code.link}} is the resource page. {{awesome-claude-code-subagents.link}} is the separate subagent list.'),
         ('What are Awesome MCP Servers?', '{{awesome-mcp-servers.description}} ' + L.E(sentences('awesome-mcp-servers', 2)) + ' {{awesome-mcp-servers.summary}} {{awesome-mcp-servers.link}} is the resource page. {{inspo-mcp.link}} is a separate documented design server.'),
     ]
