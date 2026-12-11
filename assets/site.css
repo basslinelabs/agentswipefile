@@ -399,3 +399,23 @@ details.faq-item>p{padding-bottom:var(--sp-3);margin:0}
 .guide-main>section .page-figure{max-width:100%}
 .page-figure img{display:block;width:100%;height:auto}
 .page-figure figcaption{font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--muted);padding:var(--sp-2) var(--sp-4);border-top:1px solid var(--line)}
+
+.receipts{margin:var(--sp-8) 0 var(--sp-6);padding:var(--sp-4);border:1px solid var(--line);border-radius:var(--r-lg);background:var(--rail)}
+.receipts h2{font-size:var(--fs-h3);line-height:var(--lh-h3);margin-bottom:var(--sp-2)}
+.receipts p{max-width:65ch;font-size:var(--fs-md);line-height:var(--lh-prose)}
+.receipts ul{list-style:none;margin:var(--sp-4) 0;padding:0}
+.receipts li{display:grid;grid-template-columns:minmax(9rem,12rem) minmax(0,1fr);gap:var(--sp-3);align-items:baseline;padding:var(--sp-2) 0;border-top:1px solid var(--line);font-size:var(--fs-md);line-height:var(--lh-md)}
+.receipts li span,.built-with-item li span{color:var(--muted)}
+.receipts .text-link{font-size:var(--fs-md)}
+.built-with-intro{max-width:65ch;font-size:var(--fs-prose);line-height:var(--lh-prose);color:var(--ink)}
+.built-with-intro time{font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--muted)}
+.built-with-list{display:flex;flex-direction:column;gap:var(--sp-6);margin-top:var(--sp-4)}
+.built-with-item{padding-top:var(--sp-4);border-top:1px solid var(--line)}
+.built-with-thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3);margin-top:var(--sp-3)}
+.built-with-item img{width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r-md);background:var(--white)}
+.built-with-item h2{font-size:var(--fs-h3);line-height:var(--lh-h3);margin-bottom:0}
+.built-with-item ul{list-style:none;margin:var(--sp-3) 0 0;padding:0}
+.built-with-item li{display:grid;grid-template-columns:minmax(9rem,12rem) minmax(0,1fr);gap:var(--sp-3);align-items:baseline;margin:0;padding:var(--sp-2) 0;border-top:1px solid var(--line)}
+@media(max-width:700px){
+ .receipts li,.built-with-thumbs,.built-with-item li{grid-template-columns:minmax(0,1fr);gap:var(--sp-1)}
+}

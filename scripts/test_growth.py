@@ -44,7 +44,7 @@ def main():
  if categories['categories']!=document['categories'] or categories['tags']!=document['tags']:fail('Category legend drifted')
  if sum(row['count'] for row in categories['categories'])!=sum(len(resource['categories']) for resource in SOURCE):fail('Category counts')
  llms=(DIST/'llms.txt').read_text()
- for needle in ['# Agent Swipe File','> A curated directory','## Start here','## Guides','## Packs','## Categories','## Collections','## Featured resources',f'{SITE}/llms-full.txt',f'{SITE}/api/resources.json',f'{SITE}/api/categories.json',f'{SITE}/feed.xml',f'{SITE}/mcp',f'{SITE}/agents/',f'{SITE}/catalog.json',f'{SITE}/guides/ugc-reference-to-brief/',f'{SITE}/packs/dtc-ugc-ad-stack/']:
+ for needle in ['# Agent Swipe File','> A curated directory','## Start here','## Guides','## Packs','## Categories','## Collections','## Featured resources',f'{SITE}/llms-full.txt',f'{SITE}/api/resources.json',f'{SITE}/api/categories.json',f'{SITE}/feed.xml',f'{SITE}/mcp',f'{SITE}/agents/',f'{SITE}/catalog.json',f'{SITE}/guides/ugc-reference-to-brief/',f'{SITE}/packs/dtc-ugc-ad-stack/',f'- [Built with the catalog]({SITE}/built-with/): assets this site made from its own catalog, with the references used.',f'{SITE}/api/built-with.json']:
   if needle not in llms:fail(f'llms.txt missing {needle}')
  if llms.count('\n- [')>=len(SOURCE):fail('llms.txt should stay an index, with the full list in llms-full.txt')
  full=(DIST/'llms-full.txt').read_text().splitlines()
