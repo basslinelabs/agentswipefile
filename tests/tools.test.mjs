@@ -2,13 +2,32 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {searchResources} from '../netlify/functions/tools.mjs';
+import {getResource, searchResources} from '../netlify/functions/tools.mjs';
 
 const catalog = JSON.parse(readFileSync(new URL('../netlify/functions/catalog.json', import.meta.url), 'utf8'));
+const source = JSON.parse(readFileSync(new URL('../data/resources.json', import.meta.url), 'utf8'));
 
 function ids(payload) {
   return payload.results.map(record => record.id);
 }
+
+test('get_resource og-folio includes pricing and access copied from the record', () => {
+  const record = source.find(item => item.slug === 'og-folio');
+  const payload = getResource(catalog, {id: 'og-folio'});
+  const resource = payload.resource;
+  assert.equal(resource.pricing, record.pricing);
+  assert.equal(resource.pricingSourceUrl, record.workflow.pricing.sourceUrl);
+  assert.ok(Array.isArray(resource.access));
+  assert.ok(resource.access.length > 0);
+  assert.deepEqual(resource.access, record.access.map(item => ({
+    label: item.label,
+    url: item.url,
+    status: item.status,
+  })));
+  assert.equal(resource.markdownUrl, 'https://agentswipefile.com/resources/og-folio.md');
+  assert.deepEqual(resource.collections, record.collections);
+  assert.deepEqual(resource.subcategories, record.subcategories);
+});
 
 test('hero image includes unsection', () => {
   const payload = searchResources(catalog, {query: 'hero image', limit: 25});

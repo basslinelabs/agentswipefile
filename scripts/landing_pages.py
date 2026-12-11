@@ -36,6 +36,7 @@ GUIDE_LINKS = {
     'website-sections': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
 }
 LLMS = ''
+COMPARISONS = []
 BY_PATH = {}
 PICKS = {}
 
@@ -126,6 +127,42 @@ def external(page, url, label):
 
 def plain(value):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', value))).strip()
+
+def html_to_markdown(fragment):
+    """Markdown from a slice of page HTML. Same words, tags removed."""
+    blocks = []
+
+    def take_pre(match):
+        body = html.unescape(re.sub(r'<[^>]+>', '', match.group(1))).strip('\n')
+        blocks.append(body)
+        return f'\n\n@@PRE{len(blocks) - 1}@@\n\n'
+
+    def take_fig(match):
+        block = match.group(0)
+        parts = []
+        alt = re.search(r'\balt="([^"]*)"', block)
+        cap = re.search(r'<figcaption>([\s\S]*?)</figcaption>', block)
+        if alt:
+            parts.append(html.unescape(alt.group(1)))
+        if cap:
+            parts.append(plain(cap.group(1)))
+        return '\n\n' + '\n\n'.join(parts) + '\n\n'
+
+    text = re.sub(r'<pre[^>]*>([\s\S]*?)</pre>', take_pre, fragment)
+    text = re.sub(r'<figure[\s\S]*?</figure>', take_fig, text)
+    text = re.sub(r'<h2[^>]*>([\s\S]*?)</h2>', lambda match: '\n\n## ' + plain(match.group(1)) + '\n\n', text)
+    text = re.sub(r'<h3[^>]*>([\s\S]*?)</h3>', lambda match: '\n\n### ' + plain(match.group(1)) + '\n\n', text)
+    text = re.sub(
+        r'<a\b[^>]*href="([^"]*)"[^>]*>([\s\S]*?)</a>',
+        lambda match: plain(match.group(2)) + ' (' + html.unescape(match.group(1)) + ')',
+        text,
+    )
+    text = re.sub(r'<p[^>]*>([\s\S]*?)</p>', lambda match: plain(match.group(1)) + '\n\n', text)
+    text = re.sub(r'<li[^>]*>([\s\S]*?)</li>', lambda match: '- ' + plain(match.group(1)) + '\n', text)
+    text = html.unescape(re.sub(r'<[^>]+>', '', text))
+    text = re.sub(r'\n{3,}', '\n\n', text).strip()
+    text = re.sub(r'@@PRE(\d+)@@', lambda match: '```\n' + blocks[int(match.group(1))] + '\n```', text)
+    return text
 
 def saves_own(slug):
     r = resource(slug)
@@ -275,6 +312,19 @@ def table(slugs, columns):
     for slug in slugs:
         body.append('<tr>' + ''.join(f'<td>{cell(slug, column)}</td>' for column in columns) + '</tr>')
     return f'<div class="compare-wrap"><table class="compare-table"><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
+
+def table_markdown(slugs, columns):
+    def cell_text(slug, column):
+        raw = re.sub(
+            r'<details[^>]*><summary>More</summary><span>([\s\S]*?)</span></details>',
+            r' \1',
+            cell(slug, column),
+        )
+        return plain(raw).replace('|', '/')
+    header = '| ' + ' | '.join(HEADINGS[column] for column in columns) + ' |'
+    rule = '| ' + ' | '.join('---' for _column in columns) + ' |'
+    rows = ['| ' + ' | '.join(cell_text(slug, column) for column in columns) + ' |' for slug in slugs]
+    return '\n'.join([header, rule, *rows])
 
 def versus(left, right, rows):
     html_rows = [f'<tr><th scope="row">{E(label)}</th><td>{fill(a)}</td><td>{fill(b)}</td></tr>' for label, a, b in rows]
@@ -499,11 +549,11 @@ Do show the product name before the offer. Don't borrow another brand's label or
     mention = '''<section><h2>A similar file that is not DESIGN.md</h2>
 <p>UI UX Pro Max writes MASTER.md, and the record says that file is not a single published design system. See the <a href="/compare/impeccable-vs-ui-ux-pro-max/">Impeccable skill comparison</a>.</p></section>'''
     blocks = []
-    md = ['## Spec', 'Read from github.com/google-labs-code/design.md on 2026-10-27. Apache-2.0 LICENSE. Version alpha.', '']
+    records = []
     for slug in slugs:
         html_block, text = resource_block(slug)
         blocks.append(html_block)
-        md.append(text)
+        records.append(text)
     body = intro + '<section class="compare-section"><h2>Examples in the catalog</h2><p>getdesign.md and getdesign.ai are separate products.</p>' + table(slugs, columns) + '</section>' + mention + '<section><h2>Records</h2>' + ''.join(blocks) + '</section>'
     faqs = [
         ('What is a DESIGN.md file?', 'It is a plain-text design description for coding agents. The Google repository README, read on 2026-10-27, says it pairs YAML tokens with Markdown prose. The version comment says alpha. The LICENSE file begins with Apache License Version 2.0.'),
@@ -516,7 +566,18 @@ Do show the product name before the offer. Don't borrow another brand's label or
     ]
     faqs = [(q, fill(a)) for q, a in faqs]
     entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in slugs]
-    return body, [item_list('DESIGN.md examples in the catalog', entries), faq_schema(faqs)], '\n'.join(md), faq_html(faqs)
+    faq_md = '\n\n'.join(f'### {question}\n\n{html_to_markdown(answer)}' for question, answer in faqs)
+    markdown = '\n\n'.join([
+        '## Spec',
+        'Read from github.com/google-labs-code/design.md on 2026-10-27. Apache-2.0 LICENSE. Version alpha.',
+        html_to_markdown(intro),
+        '## Examples in the catalog\n\ngetdesign.md and getdesign.ai are separate products.\n\n' + table_markdown(slugs, columns),
+        html_to_markdown(mention),
+        '## Records\n\n' + '\n\n'.join(records),
+        '## FAQ\n\n' + faq_md,
+    ])
+    markdown = re.sub(r'\n{3,}', '\n\n', markdown).strip() + '\n'
+    return body, [item_list('DESIGN.md examples in the catalog', entries), faq_schema(faqs)], markdown, faq_html(faqs)
 
 def frontend(B):
     skill = external('frontend-design-skill', 'https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md', 'frontend-design SKILL.md')
@@ -639,28 +700,28 @@ def check_page(path, html_text):
         raise SystemExit(f'{path} breaks the voice rule: {", ".join(banned)}')
 
 def publish(B):
-    global RES, LLMS
+    global RES, LLMS, COMPARISONS
     RES = {r['slug']: r for r in B.RES}
-    lines = []
     cards = []
     compare = []
+    comparisons = []
     for page in PAGES:
         body, schemas, md, faqs = page['build'](B)
         page_shell(B, page, body + faqs, schemas, md)
         written = (B.OUT / page['path'].strip('/') / 'index.html').read_text()
         check_page(page['path'], written)
-        lines.append(f'- [{page["h1"]}]({B.SITE}{page["path"].rstrip("/")}.md): {page["meta"]}')
         if page['path'].startswith('/guides/'):
             cards.append((page['path'], page['nav'], page['deck']))
         else:
             compare.append(page)
+            comparisons.append((page['path'], page['h1'], page['meta']))
     # Compare index is a WebPage. Its ItemList is not a collection of resource cards.
     items = ''.join(f'<a class="guide-card" href="{E(p["path"])}"><h2>{E(p["nav"])}</h2><p>{E(p["deck"])}</p><span class="text-link">Read the comparison</span></a>' for p in compare)
     listing = item_list('Comparisons', [(p['nav'], B.SITE + p['path']) for p in compare])
     body = f'<div class="page-width">{B.breadcrumbs([("Home","/"),("Compare",None)])}</div><section class="text-hero page-width"><h1>Compare cataloged tools</h1><p class="tldr">Side-by-side notes on cataloged creative tools.</p></section><div class="prose page-width"><div class="guide-grid">{items}</div></div>'
     B.write('/compare/index.html', B.layout('Compare', 'Side-by-side notes on cataloged creative tools.', body, '/compare/', [B.crumb_schema([('Home', '/'), ('Compare', None)]), listing], document_title='Compare Creative Tools'))
-    lines.insert(0, f'- [Compare]({B.SITE}/compare/): Side-by-side notes on cataloged creative tools.')
-    LLMS = '\n## Guides and comparisons\n\n' + '\n'.join(lines) + '\n'
+    LLMS = ''
+    COMPARISONS = comparisons
     return cards
 
 # Registered after PAGES so this guide stays an appended entry.
