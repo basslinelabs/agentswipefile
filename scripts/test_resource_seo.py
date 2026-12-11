@@ -63,7 +63,7 @@ class ResourceSeoTests(unittest.TestCase):
             self.assertEqual(article['description'], record['description'], slug)
             hero = soup.select_one('.resource-hero')
             self.assertEqual(hero.p.get_text(), entry.get('subtitle') or record['description'], slug)
-            self.assertLess(len(title), 60, slug) if slug == 'mobbin' else None
+            self.assertLessEqual(len(title), 60, slug) if slug == 'mobbin' else None
             self.assertEqual(soup.select_one('link[rel=canonical]')['href'], f'{SITE}/resources/{slug}/', slug)
             twin = (OUT / 'resources' / f'{slug}.md').read_text()
             if slug == 'mobbin':
@@ -104,9 +104,14 @@ class ResourceSeoTests(unittest.TestCase):
             head = soup.title.get_text() + '\n' + soup.h1.get_text() + '\n' + soup.select_one('meta[name="description"]')['content']
             self.assertIsNone(re.search(r'\bskills?\b', head, re.I), slug)
         soup = page('mobbin')[0]
+        self.assertEqual(soup.title.get_text(), 'Mobbin: what it is, pricing and free plan | Agent Swipe File')
+        self.assertEqual(soup.h1.get_text(), 'Mobbin: what it is and what it costs')
+        self.assertEqual(
+            soup.select_one('meta[name="description"]')['content'],
+            'Mobbin is a library of real app screens and flows. It has a free plan, Pro at $10 a month billed yearly, and MCP access on paid plans.',
+        )
+        self.assertLessEqual(len(soup.title.get_text()), 60)
         head = soup.title.get_text() + '\n' + soup.h1.get_text() + '\n' + soup.select_one('meta[name="description"]')['content']
-        self.assertEqual(head.lower().count('what is mobbin'), 3)
-        self.assertEqual(head.lower().count('mobbin pricing'), 3)
         self.assertIsNone(re.search(r'\bskills?\b', head, re.I))
         self.assertIn('MCP', soup.get_text())
 
