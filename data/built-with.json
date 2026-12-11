@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-10",
+  "note": "took is the compositional choice from that catalog entry. The assets are original HTML and CSS.",
+  "items": [
+    {
+      "id": "explainer-libraries-design",
+      "page": "/libraries/design/",
+      "asset": "/images/built-with/explainer-libraries-design.webp",
+      "type": "Explainer",
+      "size": "1200x900",
+      "madeWith": "2026-12-10",
+      "references": [
+        {
+          "slug": "the-component-gallery",
+          "took": "Name chips on each job row, and a review-before-installing mark."
+        },
+        {
+          "slug": "unsection",
+          "took": "Grouped by the job."
+        }
+      ]
+    },
+    {
+      "id": "og-libraries-design",
+      "page": "/libraries/design/",
+      "asset": "/images/built-with/og-libraries-design.jpg",
+      "type": "Share image",
+      "size": "1200x630",
+      "madeWith": "2026-12-10",
+      "references": [
+        {
+          "slug": "the-component-gallery",
+          "took": "Five labelled jobs, each with one line."
+        },
+        {
+          "slug": "unsection",
+          "took": "Grouped by the job."
+        }
+      ]
+    },
+    {
+      "id": "explainer-design-md",
+      "page": "/guides/design-md/",
+      "asset": "/images/built-with/explainer-design-md.webp",
+      "type": "Explainer",
+      "size": "1200x760",
+      "madeWith": "2026-12-10",
+      "references": [
+        {
+          "slug": "getdesign-ai",
+          "took": "Four labelled notes, using the fictional Northwind Pantry."
+        },
+        {
+          "slug": "diagram-design",
+          "took": "Sections numbered 1 to 8, with one cobalt border on the order rule."
+        },
+        {
+          "slug": "the-component-gallery",
+          "took": "One file card on a paper field, with no photo and no gradient."
+        }
+      ]
+    },
+    {
+      "id": "og-design-md",
+      "page": "/guides/design-md/",
+      "asset": "/images/built-with/og-design-md.jpg",
+      "type": "Share image",
+      "size": "1200x630",
+      "madeWith": "2026-12-10",
+      "references": [
+        {
+          "slug": "getdesign-ai",
+          "took": "The fictional Northwind Pantry, as YAML on one file card."
+        },
+        {
+          "slug": "diagram-design",
+          "took": "Type weight sets the order: a headline, then one file card."
+        },
+        {
+          "slug": "the-component-gallery",
+          "took": "One file card on a paper field, with no photo and no gradient."
+        }
+      ]
+    },
+    {
+      "id": "explainer-choose-ad-inspiration",
+      "page": "/guides/choose-ad-inspiration/",
+      "asset": "/images/built-with/explainer-choose-ad-inspiration.webp",
+      "type": "Explainer",
+      "size": "1200x760",
+      "madeWith": "2026-12-10",
+      "references": [
+        {
+          "slug": "diagram-design",
+          "took": "Each lane has a question, examples, and a note, numbered in cobalt."
+        },
+        {
+          "slug": "posts-design",
+          "took": "A written pastel tag on each card."
+        }
+      ]
+    },
+    {
+      "id": "og-choose-ad-inspiration",
+      "page": "/guides/choose-ad-inspiration/",
+      "asset": "/images/built-with/og-choose-ad-inspiration.jpg",
+      "type": "Share image",
+      "size": "1200x630",
+      "madeWith": "2026-12-10",
+      "references": [
+        {
+          "slug": "diagram-design",
+          "took": "One cobalt border, on the brief card."
+        },
+        {
+          "slug": "posts-design",
+          "took": "A written pastel tag on each card."
+        },
+        {
+          "slug": "og-folio",
+          "took": "A fanned stack of three tilted cards."
+        }
+      ]
+    }
+  ]
+}

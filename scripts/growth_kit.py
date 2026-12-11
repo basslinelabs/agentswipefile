@@ -115,6 +115,8 @@ def llms_txt(resources,categories,collections,guides):
   '## Start here',
   '',
   f'- [Home]({SITE}/): browse the collection.',
+  f'- [Built with the catalog]({SITE}/built-with/): assets this site made from its own catalog, with the references used.',
+  f'- [Built-with feed]({SITE}/api/built-with.json): the same assets and references, with absolute URLs.',
   f'- [For agents]({SITE}/for-agents/): briefs, Markdown, and the difference between browser access and documented agent access.',
   f'- [Starter prompts]({SITE}/prompts/): starter prompts for applying a resource to your own brand.',
   f'- [Compare]({SITE}/compare/): side-by-side notes from catalog records.',

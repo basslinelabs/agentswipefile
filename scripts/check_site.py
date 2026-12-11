@@ -104,6 +104,16 @@ for p in DIST.rglob('*'):
             failures.append(f'{p.relative_to(DIST)}: private/internal content leaked')
 assert not (DIST/'research').exists()
 assert (DIST/'images/social-card.png').exists(),'Missing social image'
+import built_with
+source_resources=json.loads((ROOT/'data/resources.json').read_text())
+built_routes=set()
+for html_page in DIST.rglob('index.html'):
+    relative=html_page.relative_to(DIST).as_posix()
+    built_routes.add('/' if relative=='index.html' else '/'+relative[:-len('index.html')])
+try:
+    built_with.validate(built_with.load(), source_resources, ROOT/'static', built_routes)
+except SystemExit as error:
+    failures.append(str(error))
 if failures:
     print('\n'.join(failures))
     raise SystemExit(f'{len(failures)} release checks failed')

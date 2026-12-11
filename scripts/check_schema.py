@@ -67,7 +67,26 @@ for file in OUT.rglob('*.html'):
         visible=soup.select_one('nav[aria-label=Breadcrumb]')
         assert visible, f'Schema breadcrumb missing from visible HTML: {file}'
         for item in items:assert item['name'] in visible.get_text(' ',strip=True),file
-    if page['@type']=='CollectionPage' and canonical!=SITE+'/guides/':
+    if canonical==SITE+'/built-with/':
+        assert page['@type']=='CollectionPage'
+        listing=lookup[page['mainEntity']['@id']]
+        assert listing['@type']=='ItemList' and listing['numberOfItems']==len(listing['itemListElement'])
+        cards=soup.select('article.built-with-item')
+        assert listing['numberOfItems']==len(cards)
+        for item, card in zip(listing['itemListElement'], cards):
+            work=item['item']
+            assert item['@type']=='ListItem' and work['@type']=='CreativeWork'
+            assert work['creator']=={'@id':SITE+'/#publisher'}
+            assert work['name']==card.select_one('h2').get_text(strip=True)
+            assert work['url']==SITE+card.select_one('h2 a')['href']
+            images=card.select('.built-with-thumbs img')
+            assert work['image']==[SITE+image['src'] for image in images]
+            for image in images:
+                assert image.get('loading')=='lazy' and image.get('width') and image.get('height') and image.get('alt')
+            assert work['isBasedOn']==[SITE+a['href'] for a in card.select('ul a')]
+            visible=card.get_text(' ', strip=True)
+            assert '1200x' not in visible and 'Explainer' not in visible and 'Share image' not in visible
+    if page['@type']=='CollectionPage' and canonical not in {SITE+'/guides/', SITE+'/built-with/'}:
         listing=lookup[page['mainEntity']['@id']]
         cards=soup.select('[data-catalog] .resource-card')
         names=[card.select_one('.card-title').get_text(strip=True) for card in cards]
