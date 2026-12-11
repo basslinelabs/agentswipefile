@@ -40,7 +40,13 @@ class LandingTests(unittest.TestCase):
             article = next(node for node in graph if node.get('@type') == 'Article')
             self.assertEqual(article['headline'], soup.h1.get_text())
             publication = json.loads((ROOT / 'data/publication.json').read_text())
-            self.assertEqual(article['dateModified'], publication['contentModifiedAt'])
+            if path.startswith('/guides/'):
+                seo = json.loads((ROOT / 'data/page-seo.json').read_text())[path]
+                self.assertEqual(article['datePublished'], seo['published'] + 'T00:00:00Z')
+                self.assertEqual(article['dateModified'], seo['modified'] + 'T00:00:00Z')
+                self.assertNotEqual(article['datePublished'], publication['contentModifiedAt'])
+            else:
+                self.assertEqual(article['dateModified'], publication['contentModifiedAt'])
             answer = soup.select_one('.direct-answer').get_text(' ', strip=True)
             self.assertEqual(article['description'], answer)
             sentences = [part for part in re.split(r'(?<=[.!?])\s+', answer) if part.strip()]
