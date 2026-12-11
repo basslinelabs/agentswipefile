@@ -5,9 +5,10 @@
     "h1": "Impeccable skill"
   },
   "mobbin": {
-    "title": "Mobbin UI Library: App Screens and Flows with MCP Access",
-    "description": "Mobbin is a UI and UX library of real app screens and user journeys. Connect its MCP from the setup guide.",
-    "h1": "Mobbin library with MCP"
+    "title": "What is Mobbin pricing",
+    "description": "What is Mobbin? A library of app screens, and Mobbin pricing has a free plan plus Pro at $10 per month billed yearly.",
+    "h1": "What is Mobbin pricing",
+    "subtitle": "What is Mobbin? A library of app screens, and Mobbin pricing has a free plan plus Pro at $10 per month billed yearly."
   },
   "taste-skill": {
     "title": "Taste Skill for Claude: Frontend Design Skill for Claude Code and Codex",

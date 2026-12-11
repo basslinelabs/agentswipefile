@@ -31,7 +31,7 @@
     ]
   },
   "mobbin": {
-    "pricingSummary": "Pro is displayed at $10/month billed yearly for one member. Team is $16 per member/month billed yearly. Check the live billing toggle for monthly rates and current MCP limits.",
+    "pricingSummary": "Pro is $10 per month billed yearly for one member. Team is $16 per member per month billed yearly.",
     "plans": [
       {
         "name": "Pro",
@@ -41,7 +41,7 @@
           "App and website reference library",
           "MCP access listed in the plan comparison"
         ],
-        "limits": "MCP beta usage terms can change; API access is shown as forthcoming."
+        "limits": "MCP is included on Pro, Team, and Enterprise. The free plan does not include MCP."
       }
     ],
     "capabilityStatus": {

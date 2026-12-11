@@ -1,13 +1,18 @@
 {
   "/libraries/emails/": {
-    "title": "Email Design Inspiration: Libraries for DTC Brands",
-    "description": "Email design inspiration for DTC brands: campaign archives, lifecycle examples, and design collections, chosen by the job the message needs to do.",
-    "h1": "Email design inspiration"
+    "title": "Email design inspiration",
+    "description": "Email design inspiration is a set of campaign archives and lifecycle examples. Pick by the job the message does, from a welcome to a launch.",
+    "h1": "Email design inspiration for campaigns"
+  },
+  "/libraries/ugc/": {
+    "title": "UGC examples",
+    "description": "UGC examples are creator videos and posts you study before you write an original brief.",
+    "h1": "UGC examples"
   },
   "/guides/email-inspiration-by-campaign/": {
-    "description": "Choose email design inspiration by the job the message needs to do, not just the visual style.",
+    "description": "Start with email design inspiration for the campaign job, such as a welcome or a product launch.",
     "published": "2026-10-23",
-    "modified": "2026-10-23"
+    "modified": "2026-12-11"
   },
   "/guides/choose-ad-inspiration/": {
     "image": "/images/built-with/og-choose-ad-inspiration.jpg",
@@ -47,8 +52,9 @@
     }
   },
   "/guides/ugc-reference-to-brief/": {
+    "description": "UGC examples show the opening, product, and close so a new brief does not reuse the creator's footage.",
     "published": "2026-10-23",
-    "modified": "2026-10-23"
+    "modified": "2026-12-11"
   },
   "/guides/sms-marketing-examples/": {
     "published": "2026-11-13",
@@ -60,7 +66,7 @@
   },
   "/guides/mobbin-mcp/": {
     "published": "2026-12-10",
-    "modified": "2026-12-10"
+    "modified": "2026-12-11"
   },
   "/guides/claude-skills-for-marketing/": {
     "published": "2026-10-27",

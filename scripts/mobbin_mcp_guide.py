@@ -68,6 +68,7 @@ def setup_html():
         '<section><h2>What the Mobbin MCP is</h2>'
         '<p>The Mobbin MCP lets an AI tool search real screens, multi-step flows, and website sections, and manage collections on the signed-in Mobbin account. Results can include a preview image, a high-resolution image URL, the product name, and a link back to Mobbin.</p>'
         '<p>It uses Streamable HTTP and OAuth. The first connection opens a browser window so you can sign in. No API key is required. The server URL is ' + code('https://api.mobbin.com/mcp') + '.</p>'
+        '<p>The <a href="/resources/mobbin/">Mobbin library page</a> covers the product and the plan prices.</p>'
         '<p>Pro, Team, and Enterprise include it. The Free plan does not. Documented clients include Claude, Cursor, and ChatGPT, plus the longer list below. The '
         + link(docs + '/mcp/introduction', 'introduction') + ' and the '
         + link(docs + '/mcp/clients/overview', 'client list') + ' are the source for the steps.</p></section>'
@@ -430,10 +431,10 @@ def build(B):
 PAGE = {
     'path': PATH,
     'nav': 'Set up the Mobbin MCP',
-    'title': 'Mobbin MCP: How to Connect Mobbin to Claude, Cursor, and ChatGPT',
-    'h1': 'Mobbin MCP: how to connect it to Claude, Cursor, and ChatGPT',
-    'meta': 'Connect the Mobbin MCP to Claude, Cursor, ChatGPT, and the other clients Mobbin documents. Plans, server URL, and example prompts.',
-    'answer': 'The Mobbin MCP searches real app screens, flows, and website sections from Pro, Team, and Enterprise plans. Mobbin documents setup for Claude, Cursor, ChatGPT, and other clients.',
+    'title': 'Mobbin MCP setup guide',
+    'h1': 'Mobbin MCP: how to connect your agent',
+    'meta': 'Mobbin MCP searches real app screens, flows, and website sections on Pro, Team, and Enterprise. Setup is documented for Claude, Cursor, and ChatGPT.',
+    'answer': 'The Mobbin MCP searches real app screens, flows, and website sections from Pro, Team, and Enterprise. Setup is documented for Claude, Cursor, ChatGPT, and other clients.',
     'related': [
         ('/resources/mobbin/', 'Mobbin listing'),
         ('/guides/mobbin-alternatives/', 'Mobbin alternatives'),

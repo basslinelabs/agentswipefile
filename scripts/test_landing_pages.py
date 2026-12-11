@@ -282,11 +282,9 @@ class LandingTests(unittest.TestCase):
         self.assertTrue(page.is_file(), path)
         soup = BeautifulSoup(page.read_text(), 'html.parser')
         self.assertEqual(len(soup.find_all('h1')), 1)
-        self.assertEqual(soup.h1.get_text(), 'Mobbin MCP: how to connect it to Claude, Cursor, and ChatGPT')
-        self.assertEqual(
-            soup.title.get_text(),
-            'Mobbin MCP: How to Connect Mobbin to Claude, Cursor, and ChatGPT | Agent Swipe File',
-        )
+        self.assertEqual(soup.h1.get_text(), 'Mobbin MCP: how to connect your agent')
+        self.assertEqual(soup.title.get_text(), 'Mobbin MCP setup guide | Agent Swipe File')
+        self.assertLess(len(soup.title.get_text()), 60)
         meta = soup.select_one('meta[name="description"]')['content']
         self.assertLessEqual(len(meta), 155)
         self.assertIn('Mobbin MCP', meta)
@@ -337,7 +335,8 @@ class LandingTests(unittest.TestCase):
         setup = listing.select_one('a[href="/guides/mobbin-mcp/"]')
         self.assertIsNotNone(setup)
         self.assertEqual(setup.get_text(), 'Set up the Mobbin MCP')
-        self.assertIn('MCP', listing.title.get_text())
+        self.assertIn('What is Mobbin', listing.title.get_text())
+        self.assertIn('Mobbin pricing', listing.title.get_text())
         self.assertNotIn('How to Connect', listing.title.get_text())
         alternatives = BeautifulSoup((OUT / 'guides/mobbin-alternatives/index.html').read_text(), 'html.parser')
         self.assertIsNotNone(alternatives.select_one('a[href="/guides/mobbin-mcp/"]'))

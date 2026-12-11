@@ -62,9 +62,16 @@ class ResourceSeoTests(unittest.TestCase):
             self.assertEqual(about['name'], record['name'], slug)
             self.assertEqual(article['description'], record['description'], slug)
             hero = soup.select_one('.resource-hero')
-            self.assertEqual(hero.p.get_text(), record['description'], slug)
+            self.assertEqual(hero.p.get_text(), entry.get('subtitle') or record['description'], slug)
+            self.assertLess(len(title), 60, slug) if slug == 'mobbin' else None
             self.assertEqual(soup.select_one('link[rel=canonical]')['href'], f'{SITE}/resources/{slug}/', slug)
-            self.assertTrue((OUT / 'resources' / f'{slug}.md').read_text().startswith(f'# {record["name"]}\n'), slug)
+            twin = (OUT / 'resources' / f'{slug}.md').read_text()
+            if slug == 'mobbin':
+                self.assertTrue(twin.startswith(f'# {entry["h1"]}\n'), slug)
+                self.assertIn(entry['description'], twin, slug)
+                self.assertIn(record['description'], twin, slug)
+            else:
+                self.assertTrue(twin.startswith(f'# {record["name"]}\n'), slug)
             self.assertIsNone(VOLUME.search(title + '\n' + meta + '\n' + h1), slug)
             if slug == 'mcp-for-blender':
                 reviewed_title, reviewed_meta, reviewed_answer = landing_pages.blender_copy()
@@ -90,12 +97,18 @@ class ResourceSeoTests(unittest.TestCase):
             ])
             self.assertNotIn('MCP', head, slug)
             self.assertIn('Claude', head, slug)
-        for slug in ('mobbin', 'penpot', 'mcp-for-blender'):
+        for slug in ('penpot', 'mcp-for-blender'):
             soup = page(slug)[0]
             self.assertIn('MCP', soup.title.get_text(), slug)
             self.assertIn('MCP', soup.h1.get_text(), slug)
             head = soup.title.get_text() + '\n' + soup.h1.get_text() + '\n' + soup.select_one('meta[name="description"]')['content']
             self.assertIsNone(re.search(r'\bskills?\b', head, re.I), slug)
+        soup = page('mobbin')[0]
+        head = soup.title.get_text() + '\n' + soup.h1.get_text() + '\n' + soup.select_one('meta[name="description"]')['content']
+        self.assertEqual(head.lower().count('what is mobbin'), 3)
+        self.assertEqual(head.lower().count('mobbin pricing'), 3)
+        self.assertIsNone(re.search(r'\bskills?\b', head, re.I))
+        self.assertIn('MCP', soup.get_text())
 
     def test_other_resource_pages_keep_the_catalog_title(self):
         for slug in SAMPLE:
