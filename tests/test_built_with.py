@@ -18,7 +18,6 @@ BY = {resource['slug']: resource for resource in SOURCE}
 PAGES = (
     '/guides/choose-ad-inspiration/',
     '/guides/design-md/',
-    '/libraries/design/',
 )
 
 
@@ -135,9 +134,37 @@ def test_hub():
             if not (DIST / href.strip('/') / 'index.html').is_file():
                 fail(f'{path} reference does not resolve {href}')
     design = soup('/libraries/design/')
-    design_text = design.select_one('aside.receipts').get_text(' ', strip=True).casefold()
-    if 'count' in design_text or 'one page love' in design_text:
-        fail('design library receipts still describe a count or a missing reference')
+    if design.select_one('aside.receipts'):
+        fail('/libraries/design/ should not render the receipts block')
+    design_visible = design.get_text(' ', strip=True)
+    for phrase in (
+        'Made with these references',
+        'Name chips on each job row',
+        'Five labelled jobs',
+        'Grouped by the job',
+    ):
+        if phrase in design_visible:
+            fail(f'/libraries/design/ still shows the explainer receipt: {phrase}')
+    design_md = (DIST / 'libraries/design.md').read_text(encoding='utf-8')
+    if 'Made with these references' in design_md or 'Name chips on each job row' in design_md:
+        fail('libraries/design.md still includes the explainer receipt')
+    for path in PAGES:
+        twin = (DIST / (path.strip('/') + '.md')).read_text(encoding='utf-8')
+        if '## Made with these references' not in twin:
+            fail(f'{path} twin is missing the receipts section')
+    log = (DIST / 'built-with.md').read_text(encoding='utf-8')
+    api = json.loads((DIST / 'api/built-with.json').read_text(encoding='utf-8'))
+    design_items = [item for item in api['items'] if item['page'] == '/libraries/design/']
+    design_ids = [item['id'] for item in design_items]
+    if design_ids != ['explainer-libraries-design', 'og-libraries-design']:
+        fail(f'design built-with entries changed: {design_ids}')
+    tooks = [ref['took'] for item in design_items for ref in item['references']]
+    if 'Name chips on each job row, and a review-before-installing mark.' not in tooks:
+        fail('built-with API dropped the explainer receipt')
+    if 'Five labelled jobs, each with one line.' not in tooks:
+        fail('built-with API dropped the share-image receipt')
+    if '/images/built-with/explainer-libraries-design.webp' not in log or '/images/built-with/og-libraries-design.jpg' not in log:
+        fail('built-with.md dropped a design asset')
     alternate = page.select_one('link[rel="alternate"][type="text/markdown"]')
     if alternate is None or alternate['href'] != SITE + '/built-with.md':
         fail('built-with markdown alternate')
