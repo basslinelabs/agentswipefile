@@ -60,10 +60,20 @@ class VisualTests(unittest.TestCase):
             self.assertTrue(soup.select_one('.tldr'), path)
             self.assertTrue(soup.select_one('.quick-pick img[width][height]'), path)
             self.assertTrue(soup.select_one('.page-toc a[href^="#"]'), path)
+            self.assertTrue(soup.select_one('.guide-layout .guide-rail'), path)
+            label = 'In this guide' if path.startswith('guides/') else 'On this page'
+            self.assertEqual(soup.select_one('.rail-label').get_text(strip=True), label, path)
         ads = BeautifulSoup((DIST / 'guides/ad-swipe-file/index.html').read_text(), 'html.parser')
         self.assertTrue(ads.select_one('.compare-table .name-cell .vendor-icon'))
         self.assertTrue(ads.select_one('.mark-yes'))
         self.assertTrue(ads.select_one('.mark-no'))
+        self.assertTrue(ads.select_one('details.record'))
+        self.assertTrue(ads.select_one('details.faq-item[open] summary'))
+        self.assertNotIn('Current amounts, billing terms and plan entitlements were not established', ads.get_text(' ', strip=True))
+        twin = (DIST / 'guides/ad-swipe-file.md').read_text()
+        self.assertIn('Current amounts, billing terms and plan entitlements were not established', twin)
+        compare = BeautifulSoup((DIST / 'compare/remotion-vs-hyperframes/index.html').read_text(), 'html.parser')
+        self.assertEqual(compare.select_one('.rail-label').get_text(strip=True), 'On this page')
 
     def test_resource_page_is_a_decision_layout(self):
         soup = BeautifulSoup((DIST / 'resources/ugc-formats/index.html').read_text(), 'html.parser')

@@ -75,7 +75,7 @@ def icon_table(B):
                 '</tr>'
             )
     head = '<th scope="col">Name</th><th scope="col">Type</th><th scope="col">Best for</th>'
-    caption = 'Catalog records grouped by marketing job. The order is a reading order, not a rank.'
+    caption = 'Catalog records grouped by marketing job, in reading order.'
     return (
         '<div class="compare-wrap"><table class="compare-table icon-table">'
         f'<caption class="sr-only">{L.E(caption)}</caption>'
@@ -94,7 +94,7 @@ def build(B):
     remotion_free = L.E(limitation('remotion', 'eligibility test'))
     filed = L.E(filed_under(B, 'marketing-skills'))
     intro = f'''<section class="compare-section"><h2>Grouped by marketing job</h2>
-<p>The order is a reading order for a DTC brand team. It is not a rank.</p>
+<p>The groups follow the marketing job, in reading order for a DTC brand team.</p>
 {icon_table(B)}</section>
 <section><h2>Copy and content</h2>
 <p>{{{{marketing-skills.description}}}}</p>
@@ -130,7 +130,7 @@ def build(B):
         raise SystemExit('marketing guide rendered a star count, an install warning, or an empty-fact label')
     entries = [(L.resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in TABLE_SLUGS]
     faqs = [
-        ('What are Claude skills for marketing?', 'They are instruction folders a coding agent can read. This page groups them by job rather than treating them as one official DTC pack. {{marketing-skills.link}} is the record for marketing instructions. {{anthropic-skills.link}} is the official examples repository. The groups are a reading order, not a rank.'),
+        ('What are Claude skills for marketing?', 'They are instruction folders a coding agent can read. This page groups them by job: copy, landing pages, brand, email, ads, and product video. {{marketing-skills.link}} is the record for marketing instructions. {{anthropic-skills.link}} is the official examples repository.'),
         ('Does Anthropic publish a DTC marketing skill?', '{{anthropic-skills.link}} is the official examples repository, including brand-guidelines, frontend-design, and pdf among 19 skill folders. {{marketing-skills.description}}'),
         ('How do I add a marketing skill to Claude Code?', 'Read the skill folder and its license, then follow that repository\'s install notes. {{anthropic-skills.link}} names Claude Code and Claude. {{marketing-skills.link}} publishes the marketing instructions in a public GitHub repository.'),
         ('Which records cover landing pages, email, and ads?', '{{curated.description}} It names {{curated.clients}}. {{email-love.description}} It names {{email-love.clients}}. {{before-click.description}} {{gethookd.link}} and {{hookest.link}} publish an MCP for ad and hook research.'),

@@ -104,7 +104,7 @@ def icon_table(B):
             f'{body}</tr>'
         )
     head = '<th scope="col">Library</th>' + ''.join(f'<th scope="col">{L.E(job)}</th>' for job in JOBS)
-    caption = 'SMS jobs named for each library. The order is a reading order, not a rank.'
+    caption = 'SMS jobs named for each library, in reading order.'
     return (
         '<div class="compare-wrap"><table class="compare-table icon-table">'
         f'<caption class="sr-only">{L.E(caption)}</caption>'
@@ -118,7 +118,7 @@ def build(B):
     pages = {slug: official(slug) for slug in SLUGS}
     pages['postscript-flow-templates'] = official('postscript-flow-templates', 'help page')
     intro = f'''<section class="compare-section"><h2>Which library for which SMS job</h2>
-<p>Jobs named for each library. The order is a reading order, not a rank.</p>
+<p>Jobs named for each library, in reading order.</p>
 {icon_table(B)}
 <p>A price-drop reminder and a back-in-stock reminder are on the Klaviyo flows page. They are not a product launch.</p></section>
 <section><h2>Campaign galleries</h2>
@@ -150,7 +150,7 @@ If the offer or our opt-in status is missing, ask before you draft.</pre>
         raise SystemExit('sms guide rendered the install warning')
     entries = [(L.resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in PICKS]
     faqs = [
-        ('Where can I find SMS marketing examples for a DTC brand?', '{{attentive-texts-we-love.link}} is a curated collection of brand texts by vertical and marketing moment. {{recart-campaign-library.link}} browses real ecommerce texts. {{tiny-texts.link}} is a source of short campaign examples. {{messageduck.link}} compares real brand texts, offers, and cadence. The order is a reading order, not a rank.'),
+        ('Where can I find SMS marketing examples for a DTC brand?', '{{attentive-texts-we-love.link}} is a curated collection of brand texts by vertical and marketing moment. {{recart-campaign-library.link}} browses real ecommerce texts. {{tiny-texts.link}} is a source of short campaign examples. {{messageduck.link}} compares real brand texts, offers, and cadence. Pick the library whose jobs match the message.'),
         ('Which libraries include Black Friday or BFCM texts?', 'The Attentive texts-we-love gallery has a BFCM category. MessageDuck includes Black Friday, Cyber Monday, and Christmas. Recart\'s library includes a flash sale.'),
         ('Which records are flow templates rather than a gallery of sent texts?', '{{klaviyo-flow-library.description}} {{postscript-flow-templates.description}} The Postscript help page uses subscribing to texts and abandoning a cart as example triggers.'),
         ('Can I hand a saved SMS example to an agent?', 'Yes, as a pattern. Name the job, your own offer, and claims you can support, and ask for a new message. Do not reuse another brand\'s wording. A saved text is not a consent record. Follow your own opt-in and TCPA rules.'),

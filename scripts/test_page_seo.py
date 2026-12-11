@@ -100,7 +100,7 @@ class PageSeoTests(unittest.TestCase):
         link = tldr.select_one('a')
         self.assertEqual(link['href'], LIBRARY)
         self.assertEqual(link.get_text(), PHRASE)
-        for section in soup.select('.prose > section'):
+        for section in soup.select('.guide-main > section'):
             heading = section.find('h2')
             if heading and heading.get('id', '').startswith('note-') and heading.get_text().startswith(('Name', 'Look', 'Read', 'Turn')):
                 self.assertNotIn(PHRASE, section.get_text().lower())
@@ -140,3 +140,22 @@ class PageSeoTests(unittest.TestCase):
         self.assertIn(SITE + LIBRARY, sitemap)
         self.assertIn(SITE + GUIDE, sitemap)
         self.assertEqual(sitemap.count('/libraries/'), len(build.CATEGORIES))
+
+    def test_guide_faq_matches_jsonld_and_has_a_markdown_twin(self):
+        for path in ('/guides/ad-swipe-file/', '/guides/mobbin-alternatives/'):
+            soup, graph = graph_of(path)
+            alternate = soup.select_one('link[rel="alternate"][type="text/markdown"]')
+            self.assertIsNotNone(alternate, path)
+            self.assertEqual(alternate['href'], SITE + path.rstrip('/') + '.md', path)
+            twin = OUT / (path.strip('/') + '.md')
+            self.assertTrue(twin.is_file(), path)
+            faq = next(node for node in graph if node.get('@type') == 'FAQPage')
+            rows = soup.select('details.faq-item')
+            self.assertEqual(len(rows), len(faq['mainEntity']), path)
+            self.assertTrue(rows[0].has_attr('open'), path)
+            self.assertTrue(all(not row.has_attr('open') for row in rows[1:]), path)
+            for row, question in zip(rows, faq['mainEntity']):
+                self.assertEqual(row.select_one('summary').get_text(strip=True), question['name'], path)
+                visible = re.sub(r'\s+', ' ', row.select_one('p').get_text(' ', strip=True))
+                self.assertEqual(visible, question['acceptedAnswer']['text'], path)
+            self.assertIsNotNone(soup.select_one('.guide-rail .page-toc a[href^="#"]'), path)
