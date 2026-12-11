@@ -110,7 +110,7 @@ class PageSeoTests(unittest.TestCase):
         self.assertIsNone(VOLUME.search(soup.get_text(' ', strip=True)))
         index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
         card = index.select_one(f'a[href="{GUIDE}"]')
-        self.assertEqual(card.select_one('p').get_text(), meta)
+        self.assertEqual(card.select_one('.gi-desc').get_text(), meta)
         llms = (OUT / 'llms.txt').read_text()
         self.assertIn(SEO[LIBRARY]['description'], llms)
         self.assertIn(meta, llms)

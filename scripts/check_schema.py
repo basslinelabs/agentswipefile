@@ -90,7 +90,8 @@ for file in OUT.rglob('*.html'):
         if '/libraries/' in canonical or '/collections/' in canonical:
             topic=lookup[page['about']['@id']]
             assert topic['@type']=='DefinedTerm' and topic['url']==canonical
-            assert soup.select_one('.category-guide h2') and soup.select_one('.category-guide li')
+            guide=soup.select_one('.category-guide')
+            assert guide and guide.select_one('h2') and guide.select_one('a') and guide.select_one('li') is None
     if '/resources/' in canonical:
         slug=urlparse(canonical).path.strip('/').split('/')[-1]
         resource=source[slug]
@@ -145,12 +146,12 @@ for file in OUT.rglob('*.html'):
     if canonical==SITE+'/guides/':
         assert page['@type']=='CollectionPage'
         listing=lookup[page['mainEntity']['@id']]
-        cards=soup.select('.guide-card')
+        cards=soup.select('.guide-index .gi-row')
         entries=listing['itemListElement']
         assert listing['@type']=='ItemList' and listing['numberOfItems']==len(cards)==len(entries)
         assert [item['position'] for item in entries]==list(range(1,len(entries)+1))
         assert [item['url'] for item in entries]==[SITE+card['href'] for card in cards]
-        assert [item['name'] for item in entries]==[card.h2.get_text(strip=True) for card in cards]
+        assert [item['name'] for item in entries]==[card.select_one('.gi-title').get_text(strip=True) for card in cards]
         counts['collections']+=1
     if canonical==SITE+'/prompts/':
         assert soup.h1.get_text(strip=True)=='AI marketing prompts'
