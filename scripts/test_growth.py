@@ -96,6 +96,16 @@ def main():
  for needle in ['/llms.txt','/llms-full.txt','/api/resources.json','/api/categories.json','/feed.xml','search_resources','get_resource','list_categories','list_recent','https://agentswipefile.com/mcp','Claude Code','Cursor','Claude Desktop']:
   if needle not in agents.decode() and needle not in agent_text:fail(f'Agents page missing {needle}')
  if 'Review before installing' in agent_text or 'review-before-installing' in agent_text.lower():fail('Agents page surfaces the review label')
+ glama='https://glama.ai/mcp/connectors/com.agentswipefile/agent-swipe-file'
+ glama_links=[a for a in agents.select('a[href]') if a['href'].startswith(glama)]
+ if len(glama_links)!=2:fail(f'Agents page should link the Glama listing twice, found {len(glama_links)}')
+ for link in glama_links:
+  if 'utm_source=agentswipefile' not in link['href'] or 'utm_medium=referral' not in link['href']:fail('Glama link missing referral attribution')
+ badge=agents.select_one('img[alt="Agent Swipe File MCP connector on Glama"]')
+ if not badge or badge.get('width')!='110' or badge.get('height')!='20':fail('Glama badge missing dimensions or alt')
+ if badge.get('src')!=glama+'/badges/score.svg':fail('Glama badge src')
+ if badge.parent.name!='a' or not badge.parent['href'].startswith(glama):fail('Glama badge is not inside the listing link')
+ if 'Also listed on' not in agent_text:fail('Agents page missing the Glama listing line')
  pack=BeautifulSoup((DIST/'packs/dtc-ugc-ad-stack/index.html').read_text(),'html.parser')
  cited=[slug for step in growth_kit.DTC_PACK['steps'] for slug in step['slugs']]
  if len(cited)!=len(set(cited)):fail('Pack repeats a slug')
