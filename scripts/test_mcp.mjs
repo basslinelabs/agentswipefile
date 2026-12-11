@@ -16,7 +16,7 @@ const capped = searchResources(catalog, {query: 'a', limit: 100});
 assert.equal(capped.limit, 25);
 assert.ok(capped.results.length <= 25);
 
-const ads = searchResources(catalog, {query: 'ad', category: 'ads', limit: 10});
+const ads = searchResources(catalog, {query: 'ads', category: 'ads', limit: 10});
 assert.ok(ads.results.length > 0);
 assert.ok(ads.results.every(record => record.categories.includes('ads') && record.url.startsWith('https://agentswipefile.com/resources/')));
 
