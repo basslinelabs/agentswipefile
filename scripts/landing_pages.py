@@ -96,7 +96,11 @@ def field(slug, name):
     r = resource(slug)
     pricing = r['workflow']['pricing']
     if name == 'name': return r['name']
-    if name == 'summary': return clean(pricing['summary'])
+    if name == 'summary':
+        text = clean(pricing['summary'])
+        if text.startswith(PRICE_BOILER_PREFIX):
+            return ''
+        return text
     if name == 'checked': return r['checkedAt']
     if name == 'clients': return clients(slug)
     if name == 'count': return str(len([p for p in r['workflow']['platforms'] if p.get('status') == 'documented' and p.get('scope') == 'resource']))
@@ -137,6 +141,30 @@ def plans(slug):
         rows.append(f"{plan['name']}: {bits}." if bits else f"{plan['name']}.")
     return ' '.join(rows) if rows else 'No plan rows on the record.'
 
+CHIP_LABELS = {
+    'mcp': 'MCP', 'api': 'API', 'skills': 'Skills', 'markdown': 'Markdown',
+    'figmaPlugin': 'Figma', 'browserExtension': 'Extension',
+}
+PRICE_BOILER_PREFIX = 'Current amounts, billing terms and plan entitlements were not established'
+
+def shown_price(slug):
+    text = clean(resource(slug)['workflow']['pricing']['summary'])
+    if text.startswith(PRICE_BOILER_PREFIX):
+        return ''
+    return text
+
+def price_html(text):
+    """One sentence in the cell. A second sentence stays in the page, behind More."""
+    if not text:
+        return ''
+    parts = re.split(r'(?<=[.!?])\s+', text.strip(), maxsplit=1)
+    if len(parts) == 2:
+        return f'{E(parts[0])} <details class="cell-more"><summary>More</summary><span>{E(parts[1])}</span></details>'
+    return E(text)
+
+def rec_row(label, inner):
+    return f'<div class="rec-row"><span class="rec-label">{E(label)}</span><div class="rec-val">{inner}</div></div>'
+
 def limits(slug):
     kept = []
     for line in resource(slug)['workflow']['limitations']:
@@ -148,29 +176,71 @@ def limits(slug):
 
 def resource_block(slug):
     r = resource(slug)
-    caps = []
+    cap_items = []
+    chips = []
+    md_caps = []
     for key, fact in r['workflow']['capabilities'].items():
         if fact.get('status') == 'not_established': continue
-        caps.append(f"{key}: {cap_phrase(slug, key)}")
-    cap_html = ''.join(f'<li>{E(item)}</li>' for item in caps) or '<li>No documented connector on the record.</li>'
-    limit_html = ''.join(f'<li>{E(item)}</li>' for item in limits(slug))
+        label = CHIP_LABELS.get(key, key)
+        phrase = cap_phrase(slug, key)
+        cap_items.append(f'<li><strong>{E(label)}</strong> {E(phrase)}</li>')
+        md_caps.append(f'- {label}: {phrase}')
+        if fact.get('status') == 'documented':
+            chips.append(label)
+    limit_lines = limits(slug)
     ints = []
+    md_ints = []
     for item in r['workflow']['integrations']:
         if item.get('scope') == 'resource' and item.get('status') == 'documented':
-            ints.append(f"<li>{E(item['label'])}: {E(clean(item.get('requirements') or ''))}</li>")
+            requirement = clean(item.get('requirements') or '')
+            ints.append(f'<li><strong>{E(item["label"])}</strong> {E(requirement)}</li>')
+            md_ints.append(f'- {item["label"]}: {requirement}')
     price = r['workflow']['pricing']
-    icon = f'<img class="vendor-icon" src="{E(r["icon"])}" width="27" height="27" alt="">' if r.get('icon') else ''
-    body = f'''<h3 id="{E(slug)}">{icon}{E(r["name"])}</h3>
-<p>{E(clean(r["description"]))}</p>
-{('<p>'+E(clean(r["editorialNote"]))+'</p>') if clean(r["editorialNote"]) else ''}
-<p>{E(clean(price["summary"]))}</p>
-<p>{E(plans(slug))}</p>
-<ul>{cap_html}</ul>
-{('<p>Clients: '+E(clients(slug))+'.</p>') if clients(slug) != 'Not established' else ''}
-{('<ul>'+limit_html+'</ul>') if limit_html else ''}
-{('<ul>'+''.join(ints)+'</ul>') if ints else ''}
-<p><a href="/resources/{slug}/">Resource page</a> · <a href="{E(r["outboundUrl"])}" target="_blank" rel="noopener">Official source</a> · <a href="{E(price["sourceUrl"])}" target="_blank" rel="noopener">Pricing source</a></p>'''
-    text = f'### {r["name"]}\n\n{clean(r["description"])}\n\n{clean(r["editorialNote"])}\n\n{clean(price["summary"])}\n\nResource: /resources/{slug}/\n'
+    summary = shown_price(slug)
+    plan_text = plans(slug)
+    visible_plans = '' if plan_text.startswith('No plan rows') else plan_text
+    icon = f'<img class="vendor-icon" src="{E(r["icon"])}" width="32" height="32" alt="">' if r.get('icon') else '<span class="vendor-icon" aria-hidden="true"></span>'
+    chip_html = ''.join(f'<span class="rec-chip">{E(chip)}</span>' for chip in chips)
+    note = clean(r['editorialNote'])
+    desc = clean(r['description'])
+    rows = []
+    if note:
+        rows.append(rec_row('How to use it', f'<p>{E(note)}</p>'))
+    price_bits = []
+    if summary:
+        price_bits.append(f'<p>{price_html(summary)}</p>')
+    if visible_plans:
+        price_bits.append(f'<p>{E(visible_plans)}</p>')
+    if price_bits:
+        rows.append(rec_row('Pricing', ''.join(price_bits)))
+    access_bits = []
+    if cap_items:
+        access_bits.append('<ul>' + ''.join(cap_items) + '</ul>')
+    named_clients = clients(slug)
+    if named_clients != 'Not established':
+        access_bits.append(f'<p>Clients: {E(named_clients)}.</p>')
+    if ints:
+        access_bits.append('<ul>' + ''.join(ints) + '</ul>')
+    if access_bits:
+        rows.append(rec_row('Access', ''.join(access_bits)))
+    if limit_lines:
+        rows.append(rec_row('Limits', '<ul>' + ''.join(f'<li>{E(item)}</li>' for item in limit_lines) + '</ul>'))
+    links = (
+        f'<p class="rec-links"><a href="/resources/{slug}/">Resource page</a>'
+        f' · <a href="{E(r["outboundUrl"])}" target="_blank" rel="noopener">Official source</a>'
+        f' · <a href="{E(price["sourceUrl"])}" target="_blank" rel="noopener">Pricing source</a></p>'
+    )
+    body = (
+        f'<details class="record" id="{E(slug)}"><summary>{icon}'
+        f'<span class="rec-name">{E(r["name"])}</span><span class="rec-chips">{chip_html}</span>'
+        f'<span class="rec-desc">{E(desc)}</span></summary>'
+        f'<div class="rec-body">{"".join(rows)}{links}</div></details>'
+    )
+    text = (
+        f'### {r["name"]}\n\n{desc}\n\n{note}\n\n{clean(price["summary"])}\n\n{plan_text}\n\n'
+        f'{chr(10).join(md_caps)}\n\nClients: {named_clients}\n\n{chr(10).join(f"- {line}" for line in limit_lines)}\n\n'
+        f'{chr(10).join(md_ints)}\n\nResource: /resources/{slug}/\nOfficial: {r["outboundUrl"]}\nPricing source: {price["sourceUrl"]}\n'
+    )
     return body, text
 
 def cell(slug, column):
@@ -186,7 +256,7 @@ def cell(slug, column):
     if column == 'clients':
         names = clients(slug)
         return '' if names == 'Not established' else E(names)
-    if column == 'price': return E(clean(resource(slug)['workflow']['pricing']['summary']))
+    if column == 'price': return price_html(shown_price(slug))
     if column == 'save': return mark('Described on the record' if saves_own(slug) else '')
     if column == 'free':
         value = resource(slug)['workflow']['pricing'].get('freeAccess')
@@ -229,16 +299,16 @@ def article(B, h1, answer, image=None):
 def related_html(links):
     return '<section><h2>Related on this site</h2><ul>' + ''.join(f'<li><a href="{E(href)}">{E(label)}</a></li>' for href, label in links) + '</ul></section>'
 
-def with_toc(body):
+def toc_parts(body):
     titles = []
     def repl(match):
         titles.append(plain(match.group(1)))
         return f'<h2 id="s{len(titles)}">{match.group(1)}</h2>'
     body = re.sub(r'<h2>(.*?)</h2>', repl, body)
     if len(titles) < 2:
-        return body
+        return '', body
     nav = '<nav class="page-toc" aria-label="On this page">' + ''.join(f'<a href="#s{i}">{E(title)}</a>' for i, title in enumerate(titles, 1)) + '</nav>'
-    return nav + body
+    return nav, body
 
 def quick_picks(B, path):
     slugs = PICKS.get(path) or GROUPS.get(path, [])
@@ -257,8 +327,10 @@ def page_shell(B, page, body, schemas, md):
     image = seo.get('image')
     crumb = [('Home', '/'), ('Field notes', '/guides/'), (page['nav'], None)] if path.startswith('/guides/') else [('Home', '/'), ('Compare', '/compare/'), (page['nav'], None)]
     answer_ok(path, page['answer'])
-    hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p>{B.editorial_byline()}</section><div class="prose page-width">{with_toc(quick_picks(B, path) + body)}{related_html(page["related"])}</div>'''
-    B.write(path + 'index.html', B.layout(page['h1'], page['meta'], hero, path, [B.crumb_schema(crumb), article(B, page['h1'], page['answer'], image), *schemas], document_title=page['title'], share_image=image, share_alt=seo.get('imageAlt')))
+    label = 'In this guide' if path.startswith('/guides/') else 'On this page'
+    nav, main = toc_parts(quick_picks(B, path) + body + related_html(page['related']))
+    hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width guide-hero"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p>{B.editorial_byline()}</section>{B.guide_frame(nav, main, label)}'''
+    B.write(path + 'index.html', B.layout(page['h1'], page['meta'], hero, path, [B.crumb_schema(crumb), article(B, page['h1'], page['answer'], image), *schemas], document_title=page['title'], markdown=True, share_image=image, share_alt=seo.get('imageAlt')))
     md_path = path.rstrip('/') + '.md'
     B.write(md_path, f'# {page["h1"]}\n\n{page["answer"]}\n\n{md}\n')
     BY_PATH[path] = page
@@ -270,7 +342,11 @@ def claude(B):
     return build(B)
 
 def faq_html(faqs):
-    return '<section><h2>FAQ</h2>' + ''.join(f'<article class="faq-item"><h3>{E(q)}</h3><p>{a}</p></article>' for q, a in faqs) + '</section>'
+    rows = []
+    for index, (question, answer) in enumerate(faqs):
+        opened = ' open' if index == 0 else ''
+        rows.append(f'<details class="faq-item"{opened}><summary>{E(question)}</summary><p>{answer}</p></details>')
+    return '<section><h2>FAQ</h2>' + ''.join(rows) + '</section>'
 
 def ads(B):
     browse = ['the-artoo-swipe-file', 'sprites-ads-library', 'swipe-worthy', 'motion-creative-strategy-library', 'meta-ad-library', 'tiktok-creative-center-top-ads', 'billo-creative-insider']
@@ -292,8 +368,8 @@ def ads(B):
     ]
     faqs = [
         ('What is an ad swipe file?', 'An ad swipe file is a set of ads you study before writing a new brief. {{the-artoo-swipe-file.link}} describes DTC static ads by format, awareness level, and emotion. {{meta-ad-library.link}} is the official place to inspect ads a brand is running. Studying an ad is not permission to copy it.'),
-        ('Where can I find good DTC ad examples for free?', '{{the-artoo-swipe-file.link}} documents a free email-gated library. {{sprites-ads-library.link}} documents a free reference library, with the parent product priced separately. {{meta-ad-library.link}} and {{tiktok-creative-center-top-ads.link}} document free access, and the pricing scope is not established. This page does not rank the examples.'),
-        ('What is the best tool to save Facebook and Instagram ads?', 'There is no winner on this page. {{foreplay.link}} describes saving paid-social references, and its summary lists Basic at the price on the record. {{swipekit.link}} describes saving ads into boards, and its price is not established. {{gethookd.link}} describes organizing boards. Check the current plan before you rely on a connector.'),
+        ('Where can I find good DTC ad examples for free?', '{{the-artoo-swipe-file.link}} documents a free email-gated library. {{sprites-ads-library.link}} documents a free reference library, with the parent product priced separately. {{meta-ad-library.link}} and {{tiktok-creative-center-top-ads.link}} document free access, and the pricing scope is not established. Pick the library that matches the ad you need to study.'),
+        ('What is the best tool to save Facebook and Instagram ads?', '{{foreplay.link}} is the pick for saving paid-social references, and its summary lists Basic at the price on the record. {{swipekit.link}} is the pick for saving ads into boards, and its price is not established. {{gethookd.link}} is the pick for organizing boards. Check the current plan before you rely on a connector.'),
         ('Is there a free alternative to Foreplay for saving ads?', 'A free browse library is not the same as a tool that saves your own file. {{meta-ad-library.link}} documents free access for looking up ads. A free way to save and tag your own ads is not established on these records.'),
         ('Where can I find static ad examples for ecommerce brands?', '{{the-artoo-swipe-file.link}} is the DTC static-ad record. {{motion-creative-strategy-library.link}} is a creative-strategy library, and its pricing scope is the wider vendor product, so those prices are not a library fee. {{swipe-worthy.link}} is an annotated archive, and its price is not established.'),
         ('Can I connect my ad swipe file to ChatGPT or Claude?', 'Only where the record says so. {{foreplay.link}} names ChatGPT and Claude. {{gethookd.link}} names Claude, ChatGPT, Gemini, Cursor, and Perplexity. {{swipekit.link}} documents an MCP and an API and names no clients.'),
@@ -308,7 +384,7 @@ def design_mcp(B):
     penpot = external('design-inspiration-mcp', 'https://help.penpot.app/mcp/', 'Penpot MCP help')
     intro = f'''<section><h2>What a design inspiration MCP does</h2>
 <p>These servers are ways for an agent to reach references or a design file. A screen library, a DESIGN.md file, and an editable design file are different jobs.</p>
-<p>Mobbin MCP is the lead because the Mobbin record documents an MCP, and the Pro plan limits say MCP beta usage terms can change. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the client steps and the current plan. The order below groups jobs. It is not a quality rank.</p></section>
+<p>Mobbin MCP is the lead because the Mobbin record documents an MCP, and the Pro plan limits say MCP beta usage terms can change. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the client steps and the current plan. The order below groups jobs.</p></section>
 <section><h2>Penpot MCP</h2>
 <p>Penpot's current MCP is documented at {penpot}. The Penpot record covers that help page. Only the older github.com/penpot/penpot-mcp repository was archived, on 2026-02-03. The help page says a connected agent can create, rename, move, delete, and restyle the focused page.</p></section>'''
     blocks = []
@@ -319,7 +395,7 @@ def design_mcp(B):
         md.append(text)
     body = intro + '<section class="compare-section"><h2>The comparison</h2>' + table(slugs, columns) + '</section><section><h2>Records</h2>' + ''.join(blocks) + '</section>'
     faqs = [
-        ('What is the best MCP server for design inspiration?', 'There is no single best server on this page. {{mobbin.link}} documents an MCP for app screens, with beta usage terms that can change. {{inspo-mcp.link}} documents a free hosted MCP. {{refero.link}} documents MCP on paid plans. Pick by the reference you need.'),
+        ('What is the best MCP server for design inspiration?', 'Pick {{mobbin.link}} for app screens, with beta usage terms that can change. Pick {{inspo-mcp.link}} for a free hosted MCP. Pick {{refero.link}} for MCP on paid plans. The reference you need decides the server.'),
         ('Is there a free design inspiration MCP for Claude or Cursor?', '{{inspo-mcp.link}} documents a free hosted MCP with noauth, and it names Claude and Cursor. {{a1-gallery.link}} documents a free MCP allowance and a paid allowance. Free access for {{mobbin.link}} MCP is not on the record. Plan access is on the <a href="/guides/mobbin-mcp/">Mobbin MCP setup guide</a>.'),
         ('Does Mobbin have an MCP server?', 'Yes. The {{mobbin.link}} record documents an MCP. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> covers the clients, plans, and server URL. The clients named on the record are ChatGPT, Claude, Cursor, and Figma.'),
         ('How do I give Claude Code real website references when it builds a page?', 'Use a record that documents website references and an MCP. {{inspo-mcp.link}}, {{a1-gallery.link}}, {{curated.link}}, {{details-so.link}}, {{one-page-love.link}}, and {{landingfolio.link}} are the website records on this page. Read the plan and sign-in lines on each record.'),
@@ -356,8 +432,8 @@ def remotion(B):
         ('Is HyperFrames open source?', 'The {{hyperframes.link}} record describes an Apache-2.0 framework and says HeyGen publishes the repository. Studio and HeyGen media prices are not on the record. Apache-2.0 describes the framework license, not a hosted studio plan.'),
         ('Can Claude Code make videos with Remotion?', 'The Remotion record documents skills and names Claude Code among the clients on its skills material. The Remotion Claude skill repository is cited there.'),
         ('Does Remotion have an MCP server?', 'The record status is needs review, and a limitation says the MCP is deprecated. Do not treat it as a current connector. Use the documented skills path, and read it before installing.'),
-        ('What are the best open-source alternatives to Remotion?', 'This page does not rank alternatives. Cataloged projects are {{video-shotcraft.link}}, {{lemo-opuscar.link}}, and {{img2threejs.link}}. video-shotcraft is Apache-2.0 and uses Remotion under a separate license. Lemo-Opuscar documents MIT code and CC BY 4.0 demo media. img2threejs is Apache-2.0. Other names are not in the catalog, so they are not listed.'),
-        ('Which is better for making product videos with AI agents?', 'It depends on the authoring model, the team size, and the license. Choose Remotion when the team wants React and fits the free-license rules, or when it will pay. Choose HyperFrames when the team wants HTML and CSS under Apache-2.0. This page does not name a winner.'),
+        ('What are the best open-source alternatives to Remotion?', 'Cataloged projects are {{video-shotcraft.link}}, {{lemo-opuscar.link}}, and {{img2threejs.link}}. video-shotcraft is Apache-2.0 and uses Remotion under a separate license. Lemo-Opuscar documents MIT code and CC BY 4.0 demo media. img2threejs is Apache-2.0. Other names are not in the catalog, so they are not listed.'),
+        ('Which is better for making product videos with AI agents?', 'Choose Remotion when the team wants React and fits the free-license rules, or when it will pay. Choose HyperFrames when the team wants HTML and CSS under Apache-2.0. The authoring model, the team size, and the license decide it.'),
     ]
     faqs = [(q, fill(a)) for q, a in faqs]
     entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in skills]
@@ -383,10 +459,10 @@ def impeccable(B):
     body = intro + '<section class="compare-section"><h2>Side by side</h2>' + versus('impeccable', 'ui-ux-pro-max', rows) + '</section><section><h2>Other cataloged skills</h2>' + ''.join(blocks) + '</section>'
     faqs = [
         ('What is the difference between the Impeccable skill and UI UX Pro Max?', 'The {{impeccable.link}} skill gives shared design rules, a detector, and project setup, under Apache-2.0, with no subscription price on the record. {{ui-ux-pro-max.link}} is MIT and searches a style database. It can write MASTER.md. Its premium tier has no public price on the record.'),
-        ('Which design skill is best for Claude Code?', 'This page does not pick a best skill. Impeccable, UI UX Pro Max, and {{taste-skill.link}} all name Claude Code. Taste Skill names Claude Code and Codex only. Read the source and the license before installing.'),
+        ('Which design skill is best for Claude Code?', 'Pick Impeccable, UI UX Pro Max, or {{taste-skill.link}} when the record names Claude Code. Taste Skill names Claude Code and Codex only. Read the source and the license before installing.'),
         ('Is UI UX Pro Max free?', 'The repository is MIT, and the record says the Basic tier is the repository. A premium tier is described and no premium price was found. Treat the price as unknown.'),
         ('Does the Impeccable skill work with Cursor or Codex?', 'The Impeccable record names Cursor and Codex CLI among 17 clients. Install adds a hook on Cursor, Claude Code, Codex, GitHub Copilot, and Grok Build.'),
-        ('What are good alternatives to UI UX Pro Max?', 'Cataloged alternatives here are {{taste-skill.link}}, {{ui-skills.link}}, {{anthropic-skills.link}}, and {{curated.link}}. Taste Skill is MIT. UI Skills documents an MCP, and its paid price is not established. This is not a rank.'),
+        ('What are good alternatives to UI UX Pro Max?', 'Cataloged alternatives here are {{taste-skill.link}}, {{ui-skills.link}}, {{anthropic-skills.link}}, and {{curated.link}}. Taste Skill is MIT. UI Skills documents an MCP, and its paid price is not established. Pick the record whose license and connector match the job.'),
         ('Can I use the Impeccable skill and UI UX Pro Max together?', 'The two records do not document combined use. Check both READMEs before you install them together. This page does not say that the combination works.'),
         ('How do I make Claude Code frontend designs look less generic?', 'The <a href="/guides/frontend-design-skill/">frontend design skill</a> guide covers Anthropic\'s skill and these alternatives. A skill can add rules or a file. It does not prove the result is better. Keep your own brand facts in the brief.'),
     ]
@@ -466,7 +542,7 @@ def frontend(B):
         ('Is Anthropic\'s frontend-design skill free?', f'The folder\'s LICENSE.txt begins with Apache License Version 2.0, and the repository is public to read. The Anthropic Skills summary says example skills on Claude.ai are for paid plans, without prices. This page does not set a price for the file itself.'),
         ('How do I install the frontend-design skill in Claude Code?', 'The skills README documents a marketplace add command and install commands for document-skills and example-skills. Read the SKILL.md and install from the source you have checked.'),
         ('Does the frontend-design skill work in Cursor or Codex?', 'The SKILL.md read on 2026-10-27 does not name Cursor or Codex. This page does not add hosts the file does not name. Other skills on this page name their own clients. {{impeccable.link}} names both Cursor and Codex CLI. {{taste-skill.link}} names Claude Code and Codex, and does not name Cursor.'),
-        ('What is the best Claude skill for frontend design?', 'This page does not score skills. Read Anthropic\'s file, then compare {{impeccable.link}}, {{ui-ux-pro-max.link}}, and {{taste-skill.link}} by the job. Impeccable adds a detector. UI UX Pro Max writes MASTER.md. Taste Skill names a browser check and Node 22+.'),
+        ('What is the best Claude skill for frontend design?', 'Read Anthropic\'s file, then compare {{impeccable.link}}, {{ui-ux-pro-max.link}}, and {{taste-skill.link}} by the job. Impeccable adds a detector. UI UX Pro Max writes MASTER.md. Taste Skill names a browser check and Node 22+.'),
         ('What is the difference between frontend-design and the Impeccable skill?', 'Anthropic\'s file is guidance for visual direction, quoted above. The Impeccable skill adds rules, a detector, and hooks on named hosts. The detector is not an accessibility proof. They are separate projects.'),
         ('Can I use more than one design skill at a time?', 'The records and the SKILL.md that were read do not document a combined install. Check each README before you add a second skill. This page does not say the combination works.'),
     ]
@@ -490,12 +566,12 @@ def mobbin_alts(B):
         md.append(text)
     body = intro + '<section class="compare-section"><h2>Seven libraries, plus the Mobbin row</h2>' + table(['mobbin', *alts], columns) + '</section><section><h2>Narrower libraries</h2><p>These are in the catalog for a narrower job. They are not part of the seven.</p>' + table(niche, columns) + '</section><section><h2>Records</h2>' + ''.join(blocks) + '</section>'
     faqs = [
-        ('What is the best alternative to Mobbin?', 'It depends on the job. For web and iOS screens and flows, start with {{refero.link}}. For iOS journeys, see {{ui-sources.link}}, which the record calls ScreensDesign. For SaaS web apps, see {{nicelydone.link}}. For recorded journeys, see {{page-flows.link}}. This is not a winner.'),
+        ('What is the best alternative to Mobbin?', 'For web and iOS screens and flows, start with {{refero.link}}. For iOS journeys, see {{ui-sources.link}}, which the record calls ScreensDesign. For SaaS web apps, see {{nicelydone.link}}. For recorded journeys, see {{page-flows.link}}. The job picks the library.'),
         ('Is there a free Mobbin alternative?', '{{pttrns.link}} says it is free with an account, with no card or upgrade. {{refero.link}} documents a limited free preview and keeps MCP off that preview. A free library and a free MCP are different facts. Check the record.'),
-        ('Is Refero better than Mobbin?', 'This page does not say one is better. {{refero.link}} documents web and iOS flows, a limited free preview, and MCP on paid plans, plus a Refero Skill on the Pro included list. {{mobbin.link}} documents app and web references and an MCP whose beta terms can change. Choose by the platform and the connector you need.'),
+        ('Is Refero better than Mobbin?', '{{refero.link}} documents web and iOS flows, a limited free preview, and MCP on paid plans, plus a Refero Skill on the Pro included list. {{mobbin.link}} documents app and web references and an MCP whose beta terms can change. Choose by the platform and the connector you need.'),
         ('Which Mobbin alternatives have an MCP server?', 'The records that document an MCP are {{refero.link}}, {{ui-sources.link}}, {{nicelydone.link}}, and {{appllama.link}}. Refero and Appllama say the MCP is on paid plans. {{page-flows.link}}, {{appshots.link}}, and {{pttrns.link}} do not document an MCP.'),
         ('What happened to UI Sources?', 'The {{ui-sources.link}} record says the former UI Sources URL redirects to ScreensDesign. Use the current product name and read its MCP and plan notes. The Pro price on the record is the annual amount shown there.'),
-        ('Which Mobbin alternative is best for web apps?', 'For web-app UI and flows, {{nicelydone.link}} is the record that says so, and its price is not established. {{saasframe.link}} is a narrower SaaS marketing and product-UI library. {{page-flows.link}} is recorded journeys. Match the job, not a rank.'),
+        ('Which Mobbin alternative is best for web apps?', 'For web-app UI and flows, {{nicelydone.link}} is the record that says so, and its price is not established. {{saasframe.link}} is a narrower SaaS marketing and product-UI library. {{page-flows.link}} is recorded journeys. Pick the library whose record matches the job.'),
         ('Can I use Mobbin with Claude or Cursor?', 'The Mobbin record names Claude and Cursor among its clients, and it documents an MCP. The plan limits say the beta usage terms can change. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the client steps.'),
     ]
     faqs = [(q, fill(a)) for q, a in faqs]

@@ -79,10 +79,11 @@ class LandingTests(unittest.TestCase):
                 if not record or not record.get('reviewBeforeInstalling'):
                     continue
                 self.assertIn(record['name'], text)
-                if soup.select_one(f'h3[id="{slug}"]'):
+                record_row = soup.select_one(f'details.record[id="{slug}"]')
+                if record_row:
                     note = landing_pages.clean(record['editorialNote'])
                     self.assertGreater(len(note), 40)
-                    self.assertIn(note[:48], text)
+                    self.assertIn(note[:48], record_row.get_text(' ', strip=True))
             for amount in re.findall(r'\$\d[\d,]*(?:\.\d+)?', text):
                 self.assertIn(amount, catalog, (path, amount))
         penpot = (OUT / 'guides/design-inspiration-mcp/index.html').read_text()
@@ -404,7 +405,7 @@ class LandingTests(unittest.TestCase):
                 'figureAlt': 'Three research questions mapped to three source types (official ad libraries, swipe-file tools, creative-strategy collections), then one brief built from three comparable references.',
                 'width': '1200',
                 'height': '760',
-                'caption': 'Fig. 01 · Three questions, three source types, one brief.',
+                'caption': 'Three questions, three source types, one brief.',
             },
             '/guides/design-md/': {
                 'image': '/images/built-with/og-design-md.jpg',
@@ -413,16 +414,16 @@ class LandingTests(unittest.TestCase):
                 'figureAlt': "Anatomy of a DESIGN.md: YAML tokens, then eight sections in fixed order (Overview to Do's and Don'ts), with lint, export and status notes.",
                 'width': '1200',
                 'height': '760',
-                'caption': 'Fig. 01 · YAML tokens, then eight sections in order.',
+                'caption': 'YAML tokens, then eight sections in order.',
             },
             '/libraries/design/': {
                 'image': '/images/built-with/og-libraries-design.jpg',
-                'alt': 'Design and visual reference libraries: 27 resources grouped into five jobs, 10 tagged review before installing.',
+                'alt': 'Design and visual reference libraries, grouped by the job each one does.',
                 'figure': '/images/built-with/explainer-libraries-design.webp',
-                'figureAlt': 'The 27 design libraries grouped by job: galleries 9, systems 3, identity 3, agent context 4, code repos 8.',
+                'figureAlt': 'Design libraries grouped by job: galleries, systems, identity, agent context, and code repos. Code repos are marked review before installing.',
                 'width': '1200',
                 'height': '900',
-                'caption': 'Fig. 01 · Design libraries grouped by job.',
+                'caption': 'Design libraries grouped by job.',
             },
         }
         for path, expect in pages.items():
@@ -448,11 +449,17 @@ class LandingTests(unittest.TestCase):
                 article = next(node for node in graph if node.get('@type') == 'Article')
                 self.assertEqual(article['image'], SITE + expect['image'], path)
         choose = (OUT / 'guides/choose-ad-inspiration/index.html').read_text()
+        choose_soup = BeautifulSoup(choose, 'html.parser')
+        self.assertIsNotNone(choose_soup.select_one('.guide-layout .guide-rail .page-toc'))
+        self.assertIsNotNone(choose_soup.select_one('.guide-main .quick-picks'))
+        self.assertIsNotNone(choose_soup.select_one('.guide-main figure.page-figure'))
+        self.assertIsNone(choose_soup.select_one('.guide-rail figure'))
         self.assertLess(choose.index('class="quick-picks"'), choose.index('class="page-figure"'))
-        self.assertLess(choose.index('class="page-figure"'), choose.index('class="page-toc"'))
         design = BeautifulSoup((OUT / 'guides/design-md/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(design.select_one('.guide-rail .page-toc'))
         section = design.find('h2', string='What DESIGN.md is').find_parent('section')
         self.assertIsNotNone(section.select_one('figure.page-figure'))
+        self.assertIsNotNone(section.find_parent(class_='guide-main'))
         library_html = (OUT / 'libraries/design/index.html').read_text()
         self.assertLess(library_html.index('class="page-figure"'), library_html.index('Your research shortlist'))
         self.assertEqual(BeautifulSoup(library_html, 'html.parser').h1.get_text(), 'Design and visual reference libraries')

@@ -15,7 +15,7 @@
       "width": 1200,
       "height": 760,
       "alt": "Three research questions mapped to three source types (official ad libraries, swipe-file tools, creative-strategy collections), then one brief built from three comparable references.",
-      "caption": "Fig. 01 · Three questions, three source types, one brief."
+      "caption": "Three questions, three source types, one brief."
     }
   },
   "/guides/design-md/": {
@@ -26,18 +26,18 @@
       "width": 1200,
       "height": 760,
       "alt": "Anatomy of a DESIGN.md: YAML tokens, then eight sections in fixed order (Overview to Do's and Don'ts), with lint, export and status notes.",
-      "caption": "Fig. 01 · YAML tokens, then eight sections in order."
+      "caption": "YAML tokens, then eight sections in order."
     }
   },
   "/libraries/design/": {
     "image": "/images/built-with/og-libraries-design.jpg",
-    "imageAlt": "Design and visual reference libraries: 27 resources grouped into five jobs, 10 tagged review before installing.",
+    "imageAlt": "Design and visual reference libraries, grouped by the job each one does.",
     "figure": {
       "src": "/images/built-with/explainer-libraries-design.webp",
       "width": 1200,
       "height": 900,
-      "alt": "The 27 design libraries grouped by job: galleries 9, systems 3, identity 3, agent context 4, code repos 8.",
-      "caption": "Fig. 01 · Design libraries grouped by job."
+      "alt": "Design libraries grouped by job: galleries, systems, identity, agent context, and code repos. Code repos are marked review before installing.",
+      "caption": "Design libraries grouped by job."
     }
   }
 }

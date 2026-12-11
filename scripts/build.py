@@ -221,7 +221,7 @@ def page_graph(title,description,path,schemas):
  graph.append(page)
  return {'@context':'https://schema.org','@graph':graph}
 
-def layout(title,description,body,path='/',schemas=None,noindex=False,catalog=False,document_title=None,share_image=None,share_alt=None):
+def layout(title,description,body,path='/',schemas=None,noindex=False,catalog=False,document_title=None,markdown=False,share_image=None,share_alt=None):
  absolute=SITE+path
  graph=page_graph(title,description,path,schemas)
  schema='<script type="application/ld+json">'+json.dumps(graph,ensure_ascii=False).replace('<','\\u003c')+'</script>'
@@ -261,6 +261,8 @@ def layout(title,description,body,path='/',schemas=None,noindex=False,catalog=Fa
  alternate=''
  if path.startswith('/resources/') and path.endswith('/'):
   alternate=f'<link rel="alternate" type="text/markdown" href="{SITE}{path.rstrip("/")}.md" title="Markdown resource guide">'
+ elif markdown:
+  alternate=f'<link rel="alternate" type="text/markdown" href="{SITE}{path.rstrip("/")}.md" title="Markdown guide">'
  elif path=='/':alternate=f'<link rel="alternate" type="application/json" href="{SITE}/catalog.json" title="Structured resource catalog">'
  if path=='/':alternate+='<meta name="google-site-verification" content="7uxZNYcKQfVPm_XPs_vyyQZQEgUGGnPOor3-XGwOvxc">'
  alternate+=f'<link rel="alternate" type="application/rss+xml" href="{SITE}/feed.xml" title="New on Agent Swipe File">'
@@ -730,14 +732,29 @@ def link_phrase(sentence,phrase,href):
  before,after=sentence.split(phrase)
  return f'{E(before)}<a href="{E(href)}">{E(phrase)}</a>{E(after)}'
 
+def guide_frame(nav,main,label='In this guide'):
+ if not nav:
+  return f'<div class="guide-layout guide-layout-solo page-width"><div class="guide-main">{main}</div></div>'
+ rail=f'<aside class="guide-rail"><p class="rail-label">{E(label)}</p>{nav}</aside>'
+ return f'<div class="guide-layout page-width">{rail}<div class="guide-main">{main}</div></div>'
+
+def frame_guide_content(content,label='In this guide'):
+ match=re.search(r'<nav class="page-toc"[\s\S]*?</nav>',content)
+ nav=match.group(0) if match else ''
+ main=content.replace(nav,'',1) if nav else content
+ return guide_frame(nav,main,label)
+
 def simple_page(title,desc,content,path,eyebrow='FIELD NOTES',schemas=None,lead_html=None):
  parents=[('Field notes','/guides/')] if path.startswith('/guides/') and path!='/guides/' else [('Swipe packs','/packs/')] if path.startswith('/packs/') and path!='/packs/' else []
  crumb=[('Home','/')]+parents+[(title,None)]
  byline=editorial_byline() if any(node.get('@type')=='Article' for node in schemas or []) else ''
  tldr=lead_html if lead_html is not None else E(desc)
  seo=PAGE_SEO.get(path) or {}
- body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="text-hero page-width"><span class="eyebrow">{E(eyebrow)}</span><h1>{E(title)}</h1><p class="tldr">{tldr}</p>{byline}</section><div class="prose page-width">{content}</div>'
- write(path+'index.html',layout(title,desc,body,path,[crumb_schema(crumb)]+(schemas or []),share_image=seo.get('image'),share_alt=seo.get('imageAlt')))
+ guide=path.startswith('/guides/') and path!='/guides/'
+ hero='text-hero page-width guide-hero' if guide else 'text-hero page-width'
+ inner=frame_guide_content(content) if guide else f'<div class="prose page-width">{content}</div>'
+ body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="{hero}"><span class="eyebrow">{E(eyebrow)}</span><h1>{E(title)}</h1><p class="tldr">{tldr}</p>{byline}</section>{inner}'
+ write(path+'index.html',layout(title,desc,body,path,[crumb_schema(crumb)]+(schemas or []),markdown=guide,share_image=seo.get('image'),share_alt=seo.get('imageAlt')))
 
 def brand_page():
  tiles=[('stacked-color-transparent.png','Stacked display','Transparent PNG for square spaces.',''),('one-color-cobalt-transparent.png','Cobalt display','A tonal display reduction for light backgrounds.',''),('one-color-white-transparent.png','White display','Textured lettering for dark campaign backgrounds.','brand-stage-dark'),('utility-wordmark-cobalt.svg','Utility wordmark','Native outlined SVG, with cobalt, navy and white variants.','')]
@@ -802,10 +819,11 @@ def guide_pages():
   lead=link_phrase(meta,'email design inspiration','/libraries/emails/') if slug=='email-inspiration-by-campaign' and seo else None
   related=[r for r in RES if cat in r['categories']][:3]
   picks=quick_pick_row(related)
-  toc='<nav class="page-toc" aria-label="On this page">'+''.join(f'<a href="#note-{i}">{E(h)}</a>' for i,h in enumerate([h for h,_ in sections]+['Sources worth exploring','Put it into practice']))+'</nav>'
-  content=picks+page_figure(seo)+toc+''.join(f'<section><h2 id="note-{i}">{E(h)}</h2><p>{E(p)}</p></section>' for i,(h,p) in enumerate(sections))+f'<section><h2 id="note-{len(sections)}">Sources worth exploring.</h2><div class="resource-grid related-grid">'+''.join(card(r) for r in related)+'</div></section>'+newsletter_block('page')
+  heads=[h[:-1] if h.endswith('.') else h for h,_ in sections]+['Sources worth exploring','Put it into practice']
+  toc='<nav class="page-toc" aria-label="On this page">'+''.join(f'<a href="#note-{i}">{E(h)}</a>' for i,h in enumerate(heads))+'</nav>'
+  content=picks+page_figure(seo)+toc+''.join(f'<section><h2 id="note-{i}">{E(h[:-1] if h.endswith(".") else h)}</h2><p>{E(p)}</p></section>' for i,(h,p) in enumerate(sections))+f'<section><h2 id="note-{len(sections)}">Sources worth exploring</h2><div class="resource-grid related-grid">'+''.join(card(r) for r in related)+'</div></section>'+newsletter_block('page')
   sms_note='<p>For text messages, use <a href="/guides/sms-marketing-examples/">SMS marketing examples</a>.</p>' if slug=='email-inspiration-by-campaign' else ''
-  content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">Put it into practice.</h2><p>Choose a source, then give your agent the context it needs.</p>{sms_note}<div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries {icon("arrow",15)}</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
+  content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">Put it into practice</h2><p>Choose a source, then give your agent the context it needs.</p>{sms_note}<div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
   schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':meta,'datePublished':TODAY,'dateModified':TODAY,'author':{'@id':SITE+'/#publisher'},'publisher':{'@id':SITE+'/#publisher'},'mainEntityOfPage':SITE+'/guides/'+slug+'/'}
   if seo.get('image'):schema['image']=SITE+seo['image']
   simple_page(title,meta,content,f'/guides/{slug}/',schemas=[schema],lead_html=lead)
