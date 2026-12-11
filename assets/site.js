@@ -165,20 +165,29 @@
     placeInspector();
     updateShortlist();
   }
+  function reportSearch() {
+    const term = search?.value.trim() || '';
+    if (!term) return;
+    const count = cards.filter(card => !card.hidden).length;
+    track('search_results_view', {result_count: count});
+    globalThis.agentSwipeMeasure?.search(term, count);
+  }
   let searchTimer;
-  search?.addEventListener('input', () => { applyFilters(); clearTimeout(searchTimer); searchTimer=setTimeout(() => { if (search.value.trim()) track('search_results_view',{result_count:cards.filter(c=>!c.hidden).length}); },700); });
-  access?.addEventListener('change', () => {applyFilters();track('filter_apply',{access_filter:access.value,result_count:cards.filter(c=>!c.hidden).length});});
-  sort?.addEventListener('change', applyFilters);
-  section?.addEventListener('change', () => {applyFilters();track('filter_apply',{section_type:section.value,result_count:cards.filter(c=>!c.hidden).length});});
+  search?.addEventListener('input', () => { applyFilters(); clearTimeout(searchTimer); searchTimer=setTimeout(reportSearch, 700); });
+  access?.addEventListener('change', () => {applyFilters();track('filter_apply',{access_filter:access.value,result_count:cards.filter(c=>!c.hidden).length});globalThis.agentSwipeMeasure?.filterUsed('access', access.value);});
+  sort?.addEventListener('change', () => {applyFilters();globalThis.agentSwipeMeasure?.filterUsed('sort', sort.value);});
+  section?.addEventListener('change', () => {applyFilters();track('filter_apply',{section_type:section.value,result_count:cards.filter(c=>!c.hidden).length});globalThis.agentSwipeMeasure?.filterUsed('section', section.value);});
   collectionBrowser?.addEventListener('change', () => {
     const url=new URL(collectionBrowser.value,location.origin);
     if(search?.value.trim())url.searchParams.set('q',search.value.trim());
     if(access && access.value!=='all')url.searchParams.set('access',access.value);
-    track('collection_select',{collection_id:url.pathname.split('/')[2] || 'all',placement:'collection_picker',link_type:'collection'});
+    const collectionId = url.pathname.split('/')[2] || 'all';
+    track('collection_select',{collection_id:collectionId,placement:'collection_picker',link_type:'collection'});
+    globalThis.agentSwipeMeasure?.filterUsed('collection', collectionId);
     location.assign(url.href);
   });
   clearSearch?.addEventListener('click', () => {search.value='';applyFilters();search.focus();});
-  savedFilter?.addEventListener('click', () => { onlySaved = !onlySaved; applyFilters(); });
+  savedFilter?.addEventListener('click', () => { onlySaved = !onlySaved; applyFilters(); globalThis.agentSwipeMeasure?.filterUsed('saved', onlySaved ? 'on' : 'off'); });
   function resetFilters() {
     search.value = ''; access.value = 'all'; onlySaved = false; sort.value = 'curated';
     if (section) section.value = 'all';
@@ -206,7 +215,10 @@
     if (!text) return;
     try {
       await navigator.clipboard.writeText(text);
-      if (button.dataset.copyKind !== 'snippet') track('agent_brief_copy',{resource_id:button.dataset.copyTarget === 'shortlist-brief' ? 'shortlist' : inspector?.contains(button) ? inspector.dataset.selected : location.pathname.split('/')[2] || 'example'});
+      const resourceId = button.dataset.copyTarget === 'shortlist-brief' ? 'shortlist' : inspector?.contains(button) ? inspector.dataset.selected : location.pathname.split('/')[2] || 'example';
+      if (button.dataset.copyKind !== 'snippet') track('agent_brief_copy',{resource_id:resourceId});
+      const snippet = button.dataset.copyKind === 'snippet' || button.dataset.copyTarget?.startsWith('starter-copy-') || button.dataset.copyTarget?.startsWith('prompt-') || button.hasAttribute?.('data-copy-inspector');
+      if (snippet) globalThis.agentSwipeMeasure?.snippetCopy(globalThis.agentSwipeMeasure?.resourceIdFromCopy?.(button) || resourceId);
       let label = button.querySelector('[data-copy-label]');
       if (!label) {
         label = document.createElement('span');
@@ -252,10 +264,11 @@
     if (copy) copyBrief(copy.hasAttribute('data-copy-inspector') ? inspector.querySelector('.inspector-brief') : document.getElementById(copy.dataset.copyTarget), copy);
     const savedNav = event.target.closest('[data-saved-nav]');
     if (savedNav && location.pathname === '/' && !event.metaKey && !event.ctrlKey) {
-      event.preventDefault(); onlySaved = !onlySaved; applyFilters(); search.focus();
+      event.preventDefault(); onlySaved = !onlySaved; applyFilters(); globalThis.agentSwipeMeasure?.filterUsed('saved', onlySaved ? 'on' : 'off'); search.focus();
     }
   });
   syncSaved(); applyFilters();
+  if (search?.value.trim()) reportSearch();
   // Scroll only the category strip: the document stays at its initial position.
   const categories = document.querySelector('.studio-categories');
   const currentCategory = categories?.querySelector('[aria-current="page"]');
@@ -278,6 +291,9 @@
       const result = await fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:payload.toString()});
       if (!result.ok) throw new Error('Submission failed');
       track('generate_lead',{form_id:form.getAttribute('name') || 'directory_contact'});
+      const formName = form.getAttribute('name') || '';
+      if (formName === 'suggest-resource') globalThis.agentSwipeMeasure?.submitResource();
+      if (formName === 'sponsorship') globalThis.agentSwipeMeasure?.sponsorInquiry();
       location.assign(form.getAttribute('action') || '/thanks/');
     } catch { track('form_error',{form_id:form.getAttribute('name') || 'directory_contact',error_type:'submission_failed'}); status.textContent = 'Your request could not be sent. Please try again in a moment.'; button.disabled = false; }
   }));

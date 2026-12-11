@@ -133,6 +133,7 @@ def main():
  if 'packages' in server:fail('server.json must not publish a package')
  redirects=(DIST/'_redirects').read_text()
  if '/mcp /.netlify/functions/mcp 200!' not in redirects:fail('MCP rewrite missing')
+ if '/api/stats/agents /.netlify/functions/agent-stats 200!' not in redirects:fail('Agent stats rewrite missing')
  print(json.dumps({'resources':len(SOURCE),'llms':'index plus full file','feed':len(items),'badges':2,'pack':growth_kit.DTC_PACK['slug'],'newsletter':'rss fallback'},indent=2))
 
 def beehiiv_build():

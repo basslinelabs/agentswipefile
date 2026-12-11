@@ -261,6 +261,7 @@ def agents_page_body():
 <li><a href="/catalog.json">/catalog.json</a> remains the fuller public catalog.</li>
 <li><a href="/feed.xml">/feed.xml</a> is the RSS feed, newest catalog check date first.</li>
 <li><a href="/server.json">/server.json</a> is MCP registry-style metadata. It is not a registry publication.</li>
+<li><a href="https://agentswipefile.com/api/stats/agents">/api/stats/agents</a> is the public daily count of feed reads and MCP tool calls. It returns totals only.</li>
 </ul><p>The feeds are generated from the catalog when the site is built. They do not call vendor sites.</p></section>
 <section><h2>Read-only MCP server.</h2><p>The production endpoint is <a href="https://agentswipefile.com/mcp">https://agentswipefile.com/mcp</a>. It speaks Streamable HTTP, serves the catalog bundled at build time, and has no login, no write tools, and no outbound requests. A tool <code>limit</code> above 25 is capped at 25. Search text longer than 200 characters is rejected.</p>
 <ul>

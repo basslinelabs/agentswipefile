@@ -6,7 +6,13 @@
     'basslinelabs.com': ['G-H5KYBJGY51', 'labs'],
     'agentswipefile.com': ['G-BB0R42K5CP', 'swipefile'],
   };
-  const config = sites[location.hostname.replace(/^www\./, '')];
+  function resolveSite(hostname) {
+    const host = String(hostname || '').replace(/^www\./, '');
+    if (sites[host]) return sites[host];
+    if (host === 'agentswipefile.netlify.app' || host.endsWith('--agentswipefile.netlify.app')) return sites['agentswipefile.com'];
+    return null;
+  }
+  const config = resolveSite(location.hostname);
   if (!config) return;
   const [measurementId, site] = config;
   const key = 'bassline-analytics-consent-v1';
@@ -14,8 +20,13 @@
   try { consent = localStorage.getItem(key) || 'unknown'; } catch {}
   if (navigator.globalPrivacyControl === true) consent = 'denied';
   let initialized = false, lastPage = '', scrolled = false;
-  const allowed = new Set(['page_view','scroll','cta_click','beta_form_start','inquiry_start','generate_lead','form_error','booking_start','appointment_booked','view_service','view_case_study','resource_preview','resource_view','resource_save','resource_unsave','agent_brief_copy','resource_outbound_click','resource_documentation_click','agent_skill_click','collection_select','filter_apply','search_results_view','contact_click']);
+  const allowed = new Set(['page_view','scroll','cta_click','beta_form_start','inquiry_start','generate_lead','form_error','booking_start','appointment_booked','view_service','view_case_study','resource_preview','resource_view','resource_save','resource_unsave','agent_brief_copy','resource_outbound_click','resource_documentation_click','agent_skill_click','collection_select','filter_apply','search_results_view','contact_click','search','zero_result_search','filter_used','goal_selected','resource_open','outbound_click','snippet_copy','submit_resource','sponsor_inquiry']);
   const paramKeys = new Set(['form_id','placement','service_id','resource_id','resource_name','category','collection_id','section_type','destination_host','access_filter','result_count','error_type','percent_scrolled','link_type']);
+  const measurementParams = {search:['search_term'],zero_result_search:['search_term'],filter_used:['filter_name','value'],goal_selected:['goal'],resource_open:['resource_id','page'],outbound_click:['resource_id','link_domain','position','page_type'],snippet_copy:['resource_id'],submit_resource:[],sponsor_inquiry:[]};
+  function searchTerm(value) {
+    const stripped = String(value ?? '').replace(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi, ' ').replace(/[\u0000-\u001f]/g, ' ').replace(/\s+/g, ' ').trim();
+    return Array.from(stripped).slice(0, 100).join('');
+  }
   const clean = value => typeof value === 'number' ? value : String(value).replace(/[^a-zA-Z0-9_.\-/]/g, '_').slice(0,80);
   function safeUrl(raw, campaign = false) {
     try {
@@ -33,6 +44,21 @@
   try {resources=JSON.parse(document.getElementById('resource-metadata')?.textContent || '{}');} catch {}
   function track(name, params = {}) {
     if (consent !== 'granted' || !initialized || !allowed.has(name)) return;
+    if (measurementParams[name]) {
+      const safe = {send_to: measurementId, site_id: site, page_location: safeUrl(location.href), page_referrer: safeUrl(document.referrer)};
+      for (const key of measurementParams[name]) {
+        const value = params[key];
+        if (value == null || value === '') continue;
+        if (key === 'search_term') {
+          const term = searchTerm(value);
+          if (!term) return;
+          safe.search_term = term;
+        } else safe[key] = clean(value);
+      }
+      if ((name === 'search' || name === 'zero_result_search') && !safe.search_term) return;
+      gtag('event', name, safe);
+      return;
+    }
     const resource=resources[params.resource_id];
     params={...(resource?{resource_name:resource.name,category:resource.categories[0]}:{}),collection_id:location.pathname.startsWith('/collections/')?location.pathname.split('/')[2]:'all',...params};
     const safe = {send_to: measurementId, site_id: site, page_location: safeUrl(location.href), page_referrer: safeUrl(document.referrer)};
