@@ -72,11 +72,11 @@ def main():
             assert name in body and resource['url'] in body
             assert f'https://agentswipefile.com/resources/{slug}/' in body
             assert 'Based on my company, brand, or what you know about me' in body
-            assert 'I am ' in body
             for token in PLACEHOLDERS:
-                assert token in body
-            assert 'ask follow-up questions' in body.lower()
-            assert 'Do not invent features, integrations, prices, or results.' in body
+                assert token in body, (slug, token)
+            assert 'ask follow-up questions' not in body.lower()
+            assert 'Do not invent features, integrations, prices, or results.' not in body
+            assert 'Native connectors were not established' not in body
             assert lower_first(sentence(resource['bestFor'][index])).rstrip('.') in body
             assert len(sentences(how)) == 1 and '\n' not in how
             assert 'http' not in how and '[' not in how
@@ -97,7 +97,14 @@ def main():
     assert 'starter-answer' not in html and 'starter-how' not in html and 'starter-best-for' not in html
     assert 'id="make-it-yours"' in html and '3 starter prompts' in html and 'r-prompt' in html
     assert 'Show prompt' in html
+    assert html.count(f'<p class="starter-guard">{starter_prompts.E(starter_prompts.GUARDRAIL)}</p>') == 1
+    assert html.count(f'<span hidden>{starter_prompts.E(starter_prompts.GUARDRAIL)}</span>') == 3
+    assert starter_prompts.GUARDRAIL not in json.dumps(DOCUMENT)
+    for prompt in starter_prompts.entry(sample['slug'])['prompts']:
+        assert starter_prompts.GUARDRAIL not in prompt['prompt']
+    assert starter_prompts.public_entry(sample['slug'])['instruction'] == starter_prompts.GUARDRAIL
     markdown = starter_prompts.markdown_block(sample)
+    assert markdown.count(starter_prompts.GUARDRAIL) == 1
     assert starter_prompts.entry(sample['slug'])['directAnswer'] in markdown
     assert 'How to use:' in markdown and 'Best for:' in markdown
     note = starter_prompts.prompt_note(starter_prompts.entry(sample['slug']))

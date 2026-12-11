@@ -71,7 +71,7 @@ class VisualTests(unittest.TestCase):
         self.assertTrue(ads.select_one('details.faq-item[open] summary'))
         self.assertNotIn('Current amounts, billing terms and plan entitlements were not established', ads.get_text(' ', strip=True))
         twin = (DIST / 'guides/ad-swipe-file.md').read_text()
-        self.assertIn('Current amounts, billing terms and plan entitlements were not established', twin)
+        self.assertNotIn('Current amounts, billing terms and plan entitlements were not established', twin)
         compare = BeautifulSoup((DIST / 'compare/remotion-vs-hyperframes/index.html').read_text(), 'html.parser')
         self.assertEqual(compare.select_one('.rail-label').get_text(strip=True), 'On this page')
 

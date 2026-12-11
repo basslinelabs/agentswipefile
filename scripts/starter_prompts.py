@@ -8,10 +8,14 @@ import html
 import json
 import re
 
+import display
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data' / 'starter-prompts.json'
 LISTING = 'https://agentswipefile.com/resources/{slug}/'
 E = lambda value: html.escape(str(value), quote=True)
+# One instruction for every starter prompt. It is not stored inside each prompt.
+GUARDRAIL = "Use only facts from the source pages. Don't invent features, integrations, prices or results."
 CAP_LABELS = {
     'mcp': 'MCP',
     'api': 'an API',
@@ -51,7 +55,16 @@ def entry(slug):
 
 def public_entry(slug):
     found = entry(slug)
-    return {'directAnswer': found['directAnswer'], 'intro': found['intro'], 'prompts': found['prompts']}
+    return {
+        'directAnswer': found['directAnswer'],
+        'intro': found['intro'],
+        'instruction': GUARDRAIL,
+        'prompts': found['prompts'],
+    }
+
+def prompt_body(prompt):
+    """Prompt text plus the shared instruction, for the copy button."""
+    return f'{display.prompt_html(prompt["prompt"])}<span hidden>{E(GUARDRAIL)}</span>'
 
 def prompt_card(prompt, copy_id, copy_icon, heading, button_class, anchor='', compact=False):
     anchor_attr = f' id="{anchor}"' if anchor else ''
@@ -64,13 +77,13 @@ def prompt_card(prompt, copy_id, copy_icon, heading, button_class, anchor='', co
         return (
             head
             + f'<details class="r-prompt"><summary>Show prompt</summary>'
-            + f'<div class="starter-prompt-copy" id="{copy_id}">{E(prompt["prompt"])}</div></details></li>'
+            + f'<div class="starter-prompt-copy" id="{copy_id}">{prompt_body(prompt)}</div></details></li>'
         )
     return (
         head
         + f'<p class="starter-how">{E(prompt["howToUse"])}</p>'
         + f'<p class="starter-best-for">{E(prompt["bestFor"])}</p>'
-        + f'<div class="starter-prompt-copy" id="{copy_id}">{E(prompt["prompt"])}</div></li>'
+        + f'<div class="starter-prompt-copy" id="{copy_id}">{prompt_body(prompt)}</div></li>'
     )
 
 def prompt_note(found):
@@ -90,6 +103,7 @@ def section_html(resource, copy_icon):
         f'<details class="r-more" id="make-it-yours">'
         f'<summary><span>3 starter prompts</span><small>{E(prompt_note(found))}</small></summary>'
         f'<div class="r-more-body">'
+        f'<p class="starter-guard">{E(GUARDRAIL)}</p>'
         f'<ol class="starter-prompt-list">{"".join(cards)}</ol>'
         f'<p class="starter-more"><a href="/prompts/#{E(category)}">More {E(category)} prompts</a></p>'
         f'</div></details>'
@@ -97,7 +111,7 @@ def section_html(resource, copy_icon):
 
 def markdown_block(resource):
     found = entry(resource['slug'])
-    lines = ['## Make it yours', '', found['directAnswer'], '', found['intro'], '']
+    lines = ['## Make it yours', '', found['directAnswer'], '', GUARDRAIL, '', found['intro'], '']
     for prompt in found['prompts']:
         lines += [f'### {prompt["title"]}', '', f'Best for: {prompt["bestFor"]}', '', prompt['prompt'], '', f'How to use: {prompt["howToUse"]}', '']
     return '\n'.join(lines)
@@ -138,7 +152,7 @@ def publish_hub(write, layout, crumb_schema, breadcrumbs, resources, categories,
             articles.append(
                 f'<article class="prompt-hub-resource" id="{E(key)}-{E(resource["slug"])}">'
                 f'<h3><a href="/resources/{E(resource["slug"])}/#make-it-yours">{E(resource["name"])}</a></h3>'
-                f'<p>{E(found["directAnswer"])}</p><ol>{"".join(prompts)}</ol></article>'
+                f'<p>{E(found["directAnswer"])}</p><p class="starter-guard">{E(GUARDRAIL)}</p><ol>{"".join(prompts)}</ol></article>'
             )
         sections.append(f'<section class="prompt-group" id="{E(key)}"><h2>{E(label[0])} prompts</h2>{"".join(articles)}</section>')
     answer = 'The fastest way to use these AI marketing prompts for your brand is to copy one, add your product and audience, and keep the answer inside what that resource listing documents.'

@@ -1,7 +1,6 @@
-"""Warn on anti-slop copy in the build and in public fields.
+"""Fail the build on anti-slop copy in the build and in public fields.
 
-STRICT stays False until the data-cleanup PR. Warn mode prints a count per
-rule and exits 0. Fail mode exits 1 when any count is above zero.
+Fail mode prints a count per rule and exits 1 when any count is above zero.
 """
 from pathlib import Path
 import json
@@ -12,7 +11,7 @@ from collections import defaultdict
 
 from bs4 import BeautifulSoup
 
-STRICT = False
+STRICT = True
 
 RULES = (
     'dates_outside_time',
@@ -26,6 +25,16 @@ RULES = (
 # A label or button name is not the boilerplate this rule is for.
 MIN_SENTENCE_WORDS = 6
 REPEAT_PAGE_LIMIT = 3
+# One shared starter-prompt instruction, applied on every resource page.
+SHARED_INSTRUCTIONS = frozenset({
+    'Use only facts from the source pages.',
+    "Don't invent features, integrations, prices or results.",
+})
+# A cited result count kept with its check date. Not a live stat to blank.
+CITED_RESULT_SENTENCES = (
+    'A signed-out list from the public API returns 24 results.',
+    'A signed-out list returns 24 results.',
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 EM_DASH = '\u2014'
@@ -51,9 +60,6 @@ STALE = (
     re.compile(r'\ba day\b', re.I),
 )
 PROCESS = re.compile(r'\b(?:opened|sampled|reviewed)\b|\bthis review\b', re.I)
-SENTENCE = re.compile(r'[^.!?\n]+[.!?]')
-
-
 def empty_counts():
     return {rule: 0 for rule in RULES}
 
@@ -85,12 +91,24 @@ def collect_visible(soup):
 
 
 def sentences_of(text):
+    """Sentences of at least MIN_SENTENCE_WORDS.
+
+    A newline separates blocks, the way visible text is collected.
+    A dot inside a token (Deck.gallery, brandguidelines.com) is not a break.
+    A break is . ! or ? followed by whitespace.
+    """
     found = set()
-    for match in SENTENCE.finditer(text):
-        sentence = ' '.join(match.group(0).split())
-        words = re.findall(r"[A-Za-z0-9']+", sentence)
-        if len(words) >= MIN_SENTENCE_WORDS:
-            found.add(sentence)
+    for line in text.splitlines():
+        for part in re.split(r'(?<=[.!?])\s+', line.strip()):
+            sentence = ' '.join(part.split())
+            if not sentence or sentence[-1] not in '.!?':
+                continue
+            # A [placeholder] is a fill-in blank, repeated because every brief asks for it.
+            if '[' in sentence or sentence in SHARED_INSTRUCTIONS:
+                continue
+            words = re.findall(r"[A-Za-z0-9']+", sentence)
+            if len(words) >= MIN_SENTENCE_WORDS:
+                found.add(sentence)
     return found
 
 
@@ -158,9 +176,25 @@ def count_process_words(resources, prompts_by_slug):
     return total
 
 
+def single_resource_sentences(resources, prompts_by_slug):
+    """Sentences that belong to one record.
+
+    Home, category, and related cards reprint that record's own sentences.
+    Those reprints are one fact, not boilerplate copied across records.
+    """
+    owners = defaultdict(set)
+    for resource in resources:
+        slug = resource.get('slug')
+        for text in public_strings(resource, prompts_by_slug.get(slug)):
+            for sentence in sentences_of(text):
+                owners[sentence].add(slug)
+    return {sentence for sentence, slugs in owners.items() if len(slugs) == 1}
+
+
 def scan(dist, resources, prompts_by_slug):
     counts = empty_counts()
     sentence_pages = defaultdict(set)
+    owned_once = single_resource_sentences(resources, prompts_by_slug)
     pages = sorted(path for path in dist.rglob('*.html') if path.is_file())
     for path in pages:
         soup = BeautifulSoup(path.read_text(encoding='utf-8', errors='replace'), 'html.parser')
@@ -177,9 +211,14 @@ def scan(dist, resources, prompts_by_slug):
                 tag.decompose()
             prose = collect_visible(soup)
             counts['dates_outside_time'] += len(MONTH_DATE.findall(prose)) + len(ISO_DATE.findall(prose))
+            for sentence in CITED_RESULT_SENTENCES:
+                prose = prose.replace(sentence, '')
             counts['stale_counts'] += sum(len(pattern.findall(prose)) for pattern in STALE)
     counts['process_words'] = count_process_words(resources, prompts_by_slug)
-    counts['repeated_sentences'] = sum(1 for pages in sentence_pages.values() if len(pages) > REPEAT_PAGE_LIMIT)
+    counts['repeated_sentences'] = sum(
+        1 for sentence, pages in sentence_pages.items()
+        if len(pages) > REPEAT_PAGE_LIMIT and sentence not in owned_once
+    )
     return counts
 
 

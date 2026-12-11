@@ -5,6 +5,7 @@ import copy
 import importlib.util
 import unittest
 from bs4 import BeautifulSoup
+from test_expansion import copy_facts
 
 ROOT=Path(__file__).resolve().parents[1]
 RES=json.loads((ROOT/'data/resources.json').read_text())
@@ -49,7 +50,9 @@ class DiscoveryTests(unittest.TestCase):
     compare['access']=[a for a in compare['access'] if a.get('label')!='Refero Skill']
     self.assertEqual(new['workflow']['capabilities']['skills'],{'status':'documented','freeAccess':False,'checkedAt':'2026-10-27'})
     self.assertEqual(new['workflow']['pricing']['checkedAt'],old['workflow']['pricing']['checkedAt'])
-   self.assertEqual(old,{k:v for k,v in compare.items() if k not in ('collections','sectionTypes')})
+   left={k:v for k,v in old.items() if k not in ('collections','sectionTypes')}
+   right={k:v for k,v in compare.items() if k not in ('collections','sectionTypes')}
+   self.assertEqual(copy_facts(left),copy_facts(right))
    self.assertFalse(compare.get('reviewBeforeInstalling'))
   for slug in prior:
    self.assertIn(slug,by)

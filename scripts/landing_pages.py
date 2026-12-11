@@ -139,7 +139,7 @@ def plans(slug):
         billing = clean(re.sub(r'/mo\b', '/month', plan['billing']))
         bits = '. '.join(part for part in (price, billing) if part)
         rows.append(f"{plan['name']}: {bits}." if bits else f"{plan['name']}.")
-    return ' '.join(rows) if rows else 'No plan rows on the record.'
+    return ' '.join(rows)
 
 CHIP_LABELS = {
     'mcp': 'MCP', 'api': 'API', 'skills': 'Skills', 'markdown': 'Markdown',
