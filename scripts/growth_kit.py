@@ -274,7 +274,8 @@ def agents_page_body():
 <p><a href="{E(glama)}"><img src="{E(glama_badge)}" width="110" height="20" alt="Agent Swipe File MCP connector on Glama"></a></p>
 <p>Every result includes the resource page URL on agentswipefile.com. The local static server does not run this function. After <code>npm run build</code>, run <code>node scripts/mcp-local.mjs</code> and POST to <code>http://127.0.0.1:4174/mcp</code>.</p></section>
 <section><h2>Client setup.</h2>{blocks}</section>
-<section><h2>What the server will not do.</h2><p>It cannot add or edit listings, install a vendor’s code, or fetch a live vendor page. Open the resource page before you act on a result.</p></section>'''
+<section><h2>What the server will not do.</h2><p>It cannot add or edit listings, install a vendor’s code, or fetch a live vendor page. Open the resource page before you act on a result.</p></section>
+<section><h2>For tools that read the web.</h2><p>Resource pages are rendered as regular HTML, with descriptive headings, original editorial text, source links, and structured data. Each has a Markdown version at <code>/resources/slug.md</code>. The public <a href="/catalog.json">JSON catalog</a> contains the same approved listing information.</p><p>The directory can be read by crawlers and tools such as Firecrawl. A vendor's separate website may still require an account, a paid plan, or its own connector.</p><p><a href="/llms.txt">Read the agent index</a> for the available entry points. The <a href="/agents/">agent catalog</a> explains the JSON feed, RSS feed, and read-only MCP server.</p></section>'''
 
 def badges_page_body(resources):
  rows=[]

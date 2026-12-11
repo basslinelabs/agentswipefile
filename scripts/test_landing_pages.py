@@ -326,7 +326,7 @@ class LandingTests(unittest.TestCase):
         index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
         card = index.select_one(f'a[href="{path}"]')
         self.assertIsNotNone(card)
-        self.assertEqual(card.h2.get_text(), 'Set up the Mobbin MCP')
+        self.assertEqual(card.select_one('.gi-title').get_text(), 'Set up the Mobbin MCP')
         listing = BeautifulSoup((OUT / 'resources/mobbin/index.html').read_text(), 'html.parser')
         setup = listing.select_one('a[href="/guides/mobbin-mcp/"]')
         self.assertIsNotNone(setup)
