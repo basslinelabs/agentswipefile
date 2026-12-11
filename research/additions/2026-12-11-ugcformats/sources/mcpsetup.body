@@ -1,0 +1,43 @@
+# Connect UGC Formats to your AI
+
+You're setting up the UGC Formats MCP server for the person you're working with. It's a library of real brand UGC from TikTok – videos and photo carousels with their hooks, transcripts, creators and views – that you can search for them once it's connected. Read-only; it also sees their own bookmarks.
+
+- Server: https://www.ugcformats.com/api/mcp
+- Name: ugc-formats
+- Transport: Streamable HTTP, with an OAuth sign-in (a free UGC Formats account) the first time it connects. No API key.
+
+## 1. Add the server to the app you're running in
+
+- Claude Code: run `claude mcp add --transport http --scope user ugc-formats https://www.ugcformats.com/api/mcp`
+- Cursor: add `"ugc-formats": { "url": "https://www.ugcformats.com/api/mcp" }` under `"mcpServers"` in `~/.cursor/mcp.json`
+- VS Code: add `"ugc-formats": { "type": "http", "url": "https://www.ugcformats.com/api/mcp" }` under `"servers"` in `.vscode/mcp.json`
+- Any other app (Codex, Gemini CLI, Windsurf…): add it the way that app adds a remote HTTP MCP server. If it only runs local (stdio) servers, use the command `npx mcp-remote https://www.ugcformats.com/api/mcp`.
+
+If a config file already exists, merge into it – keep the servers that are already there.
+
+## 2. Install the ugc-formats skill
+
+The skill teaches you how to use the server well: how to find the closest examples when the library has nothing for the person's exact product, give four picks with what to borrow from each, and offer follow-ups. Install it next to the server – it's one SKILL.md file:
+
+- Claude Code: run `mkdir -p ~/.claude/skills/ugc-formats && curl -fsSL https://www.ugcformats.com/mcp/skill.md -o ~/.claude/skills/ugc-formats/SKILL.md`
+- Codex, Cursor, Gemini CLI, VS Code and other apps that load Agent Skills: save https://www.ugcformats.com/mcp/skill.md as `ugc-formats/SKILL.md` in the user-level skills folder that app reads (check its docs if you're not sure which).
+- An app without skills: skip this step. The server's own instructions carry the essentials, and apps that show a server's prompts get it as `find_ugc_examples`.
+
+If an older copy is there, replace it.
+
+## 3. If you can't change your own settings
+
+In claude.ai, ChatGPT or another chat app, don't guess – give the person the steps for their app:
+
+- Claude: Open Settings → Connectors. Choose Add custom connector. Name it UGC Formats, paste the server address and add it. Choose Connect and sign in with your UGC Formats account. In a chat, turn it on from the tools menu and ask away. For the skill: Download the skill's zip (https://www.ugcformats.com/mcp/ugc-formats-skill.zip), then open Settings → Capabilities → Skills, choose Upload skill and pick the zip.
+- ChatGPT: Open Settings → Apps & Connectors → Advanced settings and turn on Developer mode. Back in Apps & Connectors, choose Create. Name it UGC Formats, paste the server address, pick OAuth and create it. Sign in with your UGC Formats account when it asks. In a chat, add it from the + menu.
+
+## 4. Finish the sign-in
+
+Tell them exactly how to sign in (for example: run /mcp in Claude Code and pick ugc-formats, or choose Connect next to it in Cursor's MCP settings) and whether they need to restart the app.
+
+## 5. Check it works
+
+Once it's connected, call `list_filters` to check it answers. Tell them whether the skill is installed (a new session may be needed to load it), then suggest three questions they could ask – one about their own product, like "find UGC examples for my app".
+
+More: https://www.ugcformats.com/mcp

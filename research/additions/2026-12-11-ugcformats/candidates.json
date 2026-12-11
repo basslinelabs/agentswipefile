@@ -1,0 +1,48 @@
+{
+  "runId": "2026-12-11-ugcformats",
+  "candidates": [
+    {
+      "inputUrl": "https://www.ugcformats.com/",
+      "canonicalUrl": "https://www.ugcformats.com/",
+      "name": "UGC Formats",
+      "slug": "ugc-formats",
+      "aliases": ["ugcformats.com"],
+      "duplicate": false,
+      "outcome": "added",
+      "reason": "A public TikTok and Instagram brand-post library with hooks, styles, transcripts, a free MCP server, a public JSON API, and an installable skill. Not present in the current catalog or the live catalog of 139 records.",
+      "nearestExisting": ["darkugc", "hookest", "monroe", "foreplay"],
+      "whyItAdds": "DarkUGC is app UGC video without a documented connector in this catalog. Hookest is a hook library with a separate paid API and Pro MCP. Monroe is a creator-reference library. Foreplay is an ad workflow. UGC Formats is free to browse, covers TikTok and Instagram brand posts including carousels, and documents a free MCP server for this library.",
+      "gates": {
+        "inScope": "pass",
+        "identity": "pass",
+        "duplicate": "pass",
+        "minimumEvidence": "pass",
+        "hardRequirements": "pass",
+        "honestAccessAndMedia": "pass"
+      },
+      "usefulness": {
+        "taskFit": 3,
+        "contentDepth": 3,
+        "retrieval": 3,
+        "agentUsefulness": 3,
+        "distinctContribution": 3
+      },
+      "evidenceCompleteness": "complete for local acceptance",
+      "needsReview": [],
+      "notEstablished": [
+        "figmaPlugin",
+        "browserExtension",
+        "whether a paid plan exists outside the reviewed pages",
+        "client subscriptions for Claude, ChatGPT, Cursor, Claude Code, VS Code, Codex, and Gemini CLI",
+        "Windsurf as a client with its own setup steps"
+      ],
+      "samples": [
+        "https://www.ugcformats.com/formats/ultimate-guitar-misha-guitar2-7716345747968429326",
+        "https://www.ugcformats.com/formats/bath-body-works-jahleeb-7715476890932333837",
+        "https://www.ugcformats.com/formats/whatnot-mrbeast-4040001404185327078",
+        "https://www.ugcformats.com/hooks/tutorial",
+        "https://www.ugcformats.com/brands/canva"
+      ]
+    }
+  ]
+}

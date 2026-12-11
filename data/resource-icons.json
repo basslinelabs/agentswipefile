@@ -902,5 +902,15 @@
     "height": 80,
     "sha256": "1f57b1a5659d77e330b70d642d9b7d34e996a76eb1e05bde3f38b50f14725911",
     "note": "Official 180x180 PNG apple-touch icon linked from the homepage, resized to 80x80. It is the orange rounded square with a white P shown in the header. The same mark is the 32x32 and 16x16 favicons."
+  },
+  "ugc-formats": {
+    "icon": "/icons/ugc-formats-9077e083c5.webp",
+    "sourceUrl": "https://www.ugcformats.com/icon.svg?icon.17ast1dy2b9hn.svg",
+    "sourcePage": "https://www.ugcformats.com/",
+    "checkedAt": "2026-12-11T07:01:25Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "9077e083c5156aa476c68fd5130530d80250220998b082423829fcb2f6a876a1",
+    "note": "Official icon.svg linked from the homepage. The dark-mode media query was removed locally so the mark stays #09090b, then rasterized to 80×80 WebP. The SVG has no external references."
   }
 }

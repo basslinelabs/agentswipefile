@@ -3336,6 +3336,30 @@
           "bestFor": "A team lead tracking competitors across a client roster."
         }
       ]
+    },
+    "ugc-formats": {
+      "directAnswer": "The fastest way to use UGC Formats for your brand is to start with finding hooks for a product like yours, using only what this Brand UGC library listing documents.",
+      "intro": "How to use UGC Formats for your brand, with UGC Formats prompts for a first hook search, one post, and a weekly brand check. The three prompts cover finding hooks for a product like yours, reading one post before writing a script, and comparing one brand's formats each week.",
+      "prompts": [
+        {
+          "title": "Find hooks for your product",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply UGC Formats to finding hooks for a product like yours?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUGC Formats (https://www.ugcformats.com/) is a brand UGC library of TikTok and Instagram posts you can filter by hook, style, brand, and creator. Listing: https://agentswipefile.com/resources/ugc-formats/. Browsing is free. Bookmarks and the MCP server use a free account.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Do not install the skill or connect the MCP server. What should I open first for [brand], and which documented UGC Formats job does that use?",
+          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a first pass on hooks, plus questions if your context is missing.",
+          "bestFor": "Marketers choosing a first hook search in UGC Formats."
+        },
+        {
+          "title": "Read a post, then write",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply UGC Formats to reading one post before writing a script?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUGC Formats (https://www.ugcformats.com/) opens one post's hook, style, creator size, and transcript when the post has speech. Use it for reading one post before writing a script. Listing: https://agentswipefile.com/resources/ugc-formats/. A signed-out list returns 24 results. Opening one post still returns that post.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Do not install the skill or connect the MCP server. Give me one workflow for [brand]: which post to open, what to take from the hook and transcript, and a first version of [deliverable] in my own words.",
+          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect one workflow from a post to a script, plus questions if your context is missing.",
+          "bestFor": "A producer reading one post before writing a script."
+        },
+        {
+          "title": "Check one brand each week",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply UGC Formats to comparing one brand's formats each week?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal]. Team: [team].\n\nUGC Formats (https://www.ugcformats.com/) has a page for each brand's posts, hooks, and styles. Use it for comparing one brand's formats each week. Listing: https://agentswipefile.com/resources/ugc-formats/. Counts on the connect page were collected December 7, 2026 and are not live.\n\nAsk follow-up questions if you do not already know my brand, product, audience, channel, or goal. Do not invent features, integrations, prices, or results. Do not install the skill or connect the MCP server. Propose a weekly rhythm for [brand]: what to pull from UGC Formats each cycle, and what a person still checks before anything ships.",
+          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a weekly brand check, plus questions if your context is missing.",
+          "bestFor": "A team lead comparing one brand's formats each week."
+        }
+      ]
     }
   }
 }

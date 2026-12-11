@@ -1,0 +1,4 @@
+{"retrievedAt":"2026-12-11T06:42:23Z","tool":"curl","query":"https://www.ugcformats.com/","resultUrl":"https://www.ugcformats.com/","httpStatus":200,"note":"Supplied URL. No redirect. Title: UGC Formats."}
+{"retrievedAt":"2026-12-11T06:42:23Z","tool":"curl","query":"https://ugcformats.com/","resultUrl":"https://www.ugcformats.com/","httpStatus":200,"redirects":1,"note":"Apex host redirects to www."}
+{"retrievedAt":"2026-12-11T06:42:23Z","tool":"curl","query":"https://agentswipefile.com/catalog.json","resultUrl":"https://agentswipefile.com/catalog.json","httpStatus":200,"note":"Live catalog resourceCount 139. ugcformats absent."}
+{"retrievedAt":"2026-12-11T06:44:00Z","tool":"local catalog scan","query":"ugcformats|UGC Formats","note":"No match in data/resources.json. 17 existing UGC records, nearest DarkUGC, Hookest, Monroe, Foreplay."}

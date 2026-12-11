@@ -1,0 +1,118 @@
+{
+  "runId": "2026-12-11-ugcformats",
+  "retrievedAt": "2026-12-11T06:42:23Z",
+  "sources": [
+    {"id": "source-home", "requestedUrl": "https://www.ugcformats.com/", "finalUrl": "https://www.ugcformats.com/", "status": 200, "method": "curl", "path": "sources/home.body"},
+    {"id": "source-apex", "requestedUrl": "https://ugcformats.com/", "finalUrl": "https://www.ugcformats.com/", "status": 200, "method": "curl", "path": "sources/apex.headers"},
+    {"id": "source-mcp", "requestedUrl": "https://www.ugcformats.com/mcp", "finalUrl": "https://www.ugcformats.com/mcp", "status": 200, "method": "curl", "path": "sources/mcp.txt"},
+    {"id": "source-setup", "requestedUrl": "https://www.ugcformats.com/mcp/setup.md", "finalUrl": "https://www.ugcformats.com/mcp/setup.md", "status": 200, "method": "curl", "path": "sources/mcpsetup.body"},
+    {"id": "source-skill", "requestedUrl": "https://www.ugcformats.com/mcp/skill.md", "finalUrl": "https://www.ugcformats.com/mcp/skill.md", "status": 200, "method": "curl", "path": "sources/mcpskill.body"},
+    {"id": "source-terms", "requestedUrl": "https://www.ugcformats.com/terms", "finalUrl": "https://www.ugcformats.com/terms", "status": 200, "method": "curl", "path": "sources/terms.txt"},
+    {"id": "source-privacy", "requestedUrl": "https://www.ugcformats.com/privacy", "finalUrl": "https://www.ugcformats.com/privacy", "status": 200, "method": "curl", "path": "sources/privacy.txt"},
+    {"id": "source-llms", "requestedUrl": "https://www.ugcformats.com/llms.txt", "finalUrl": "https://www.ugcformats.com/llms.txt", "status": 200, "method": "curl", "path": "sources/llms.body"},
+    {"id": "source-api", "requestedUrl": "https://www.ugcformats.com/api/formats?limit=3&sort=newest", "finalUrl": "https://www.ugcformats.com/api/formats?limit=3&sort=newest", "status": 200, "method": "curl", "path": "sources/api.body"},
+    {"id": "source-api24", "requestedUrl": "https://www.ugcformats.com/api/formats?limit=1&offset=24&sort=newest", "finalUrl": "https://www.ugcformats.com/api/formats?limit=1&offset=24&sort=newest", "status": 401, "method": "curl", "path": "sources/api24.body"},
+    {"id": "source-pricing-guess", "requestedUrl": "https://www.ugcformats.com/pricing", "finalUrl": "https://www.ugcformats.com/pricing", "status": 404, "method": "curl", "path": "sources/pricingguess.headers", "note": "Guessed path. No pricing link was on the reviewed pages."}
+  ],
+  "claims": [
+    {
+      "id": "claim-name",
+      "slug": "ugc-formats",
+      "field": "name",
+      "sourceId": "source-home",
+      "excerpt": "Title: UGC Formats",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-12-11",
+      "rationale": "The homepage title, og:title, and visible wordmark are UGC Formats. The apex host redirects to https://www.ugcformats.com/."
+    },
+    {
+      "id": "claim-library",
+      "slug": "ugc-formats",
+      "field": "description",
+      "sourceId": "source-home",
+      "excerpt": "A library of real brand UGC from TikTok and Instagram – views, saves, hooks and transcripts, searchable by brand, creator, topic, hook and style.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-12-11",
+      "rationale": "Homepage meta description. The signed-out page showed 16,969 posts, 11,133 videos, 5,836 carousels, 394 brands, and 15,140 creators."
+    },
+    {
+      "id": "claim-browse-free",
+      "slug": "ugc-formats",
+      "field": "workflow.pricing.freeAccess",
+      "sourceId": "source-privacy",
+      "excerpt": "Without an account. You can browse everything without signing in.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-12-11",
+      "rationale": "Privacy policy, last updated November 28, 2026. The same page says an account is needed only to bookmark posts and to connect an AI assistant."
+    },
+    {
+      "id": "claim-api-mcp-free",
+      "slug": "ugc-formats",
+      "field": "workflow.pricing",
+      "sourceId": "source-terms",
+      "excerpt": "The public JSON API (under /api) is free and needs no key. The MCP server (/api/mcp) is free too, and needs you to sign in with a UGC Formats account.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-12-11",
+      "rationale": "Terms of Use, last updated November 28, 2026. No dollar price was on the homepage, connect page, terms, or privacy policy. A guessed /pricing URL returned 404 and is not an official pricing page."
+    },
+    {
+      "id": "claim-api-24",
+      "slug": "ugc-formats",
+      "field": "workflow.capabilities.api",
+      "sourceId": "source-api24",
+      "excerpt": "Signed out, every list shows its first 24 results.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-12-11",
+      "rationale": "offset=24 on the public list returned HTTP 401 with that note. A single post URL still returned the post, including a transcript when the post had speech."
+    },
+    {
+      "id": "claim-mcp",
+      "slug": "ugc-formats",
+      "field": "workflow.capabilities.mcp",
+      "sourceId": "source-mcp",
+      "excerpt": "An MCP server over Streamable HTTP. You sign in with a free UGC Formats account the first time you connect.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-12-11",
+      "rationale": "Connect page names Claude, ChatGPT, Cursor, Claude Code, and VS Code with setup steps, and Codex and Gemini CLI for the skill file. The server was not connected."
+    },
+    {
+      "id": "claim-quota",
+      "slug": "ugc-formats",
+      "field": "workflow.limitations",
+      "sourceId": "source-llms",
+      "excerpt": "Each account can see 100 different posts a day (seeing one again the same day is free) and make 120 requests a minute.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-12-11",
+      "rationale": "llms.txt and skill.md state the MCP quota. llms.txt also states 60 requests a minute for the public API. The connect page HTML does not repeat the daily cap."
+    },
+    {
+      "id": "claim-skill",
+      "slug": "ugc-formats",
+      "field": "workflow.capabilities.skills",
+      "sourceId": "source-skill",
+      "excerpt": "name: ugc-formats",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-12-11",
+      "rationale": "skill.md is public. The connect page also offers a zip. The file was read as text and was not installed. It tells an agent to stay inside the library."
+    },
+    {
+      "id": "claim-hooks",
+      "slug": "ugc-formats",
+      "field": "subcategories",
+      "sourceId": "source-home",
+      "excerpt": "UGC hooks How a post grabs attention in its first seconds.",
+      "scope": "resource",
+      "decision": "documented",
+      "reviewedAt": "2026-12-11",
+      "rationale": "The site has a hooks index and a tutorial hook page of 3,072 posts. Styles cover how a post is filmed, which is why Video & motion is also assigned. Agent skills is assigned because skill.md is installable. Prompts and Repos were not assigned."
+    }
+  ]
+}

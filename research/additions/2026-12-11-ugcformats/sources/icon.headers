@@ -1,0 +1,17 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 16791
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline; filename="icon.svg"
+content-type: image/svg+xml
+date: Fri, 11 Dec 2026 06:43:09 GMT
+etag: "cfce607c8e9fbd09268c177df2198444"
+last-modified: Fri, 11 Dec 2026 02:03:18 GMT
+server: Vercel
+strict-transport-security: max-age=63072000
+x-matched-path: /icon.svg
+x-vercel-cache: HIT
+x-vercel-id: iad1::wf5xn-1796971389839-4adb0c7473c5
+content-length: 2055
+
