@@ -1,0 +1,2003 @@
+<!DOCTYPE html><html data-dpl-id="dpl_2Kh7WUXDqQ9oe6WQ69VdLX6b7sNA" lang="en" class="dark T19VSG_variable _8Li5zG_variable h-full antialiased"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/_next/static/immutable/chunks/18c61ulh2b5r5.css" data-precedence="next"/><link rel="stylesheet" href="/_next/static/immutable/chunks/432qq_yf5165v.css" data-precedence="next"/><style data-precedence="default" data-href="ui-app-shell ugcf-404 ui-button ui-toaster">
+/* Design tokens – same values as the affectUI library components */
+.ui-as {
+  --tray: #f4f4f4;
+  --card: var(--aui-surface, #ffffff);
+  /* Like the affectUI library: gray page, the main area is a rounded panel on it */
+  --page: var(--aui-subtle, #f8f8f8);
+  /* The double sidebar's chats: between the page and the panel */
+  --side-tint: var(--aui-subtle, #fcfcfc);
+  --panel: var(--aui-surface, #ffffff);
+  --radius-panel: calc(var(--aui-radius-lg, 10px) + 2px);
+  --frame-gap: 8px;
+  /*
+   * One head row for the whole shell: every screen's top bar, the work area's tabs and the header across the app are
+   * this tall, and the corner icons (sidebar, work area) sit on its centerline. The heads start under the main panel's
+   * top border (--as-head-edge, 0 in the flat layout), so the line is frame gap + edge + half the head from the top.
+   */
+  --as-head-h: 48px;
+  --as-head-edge: 1px;
+  /* Clean: hairlines drawn with shadows, text in stepped opacities of black, Inter in 400 and 500 */
+  --line: var(--aui-border, rgba(0, 0, 0, 0.06));
+  --line-soft: var(--aui-border, rgba(0, 0, 0, 0.04));
+  --strong: var(--aui-ink, #000000);
+  --ink: var(--aui-ink, rgba(0, 0, 0, 0.88));
+  --text: var(--aui-muted, rgba(0, 0, 0, 0.61));
+  --muted: var(--aui-muted, rgba(0, 0, 0, 0.45));
+  --faint: var(--aui-placeholder, rgba(0, 0, 0, 0.27));
+  --placeholder: var(--aui-placeholder, rgba(0, 0, 0, 0.27));
+  --chip: var(--aui-subtle, rgba(0, 0, 0, 0.04));
+  --chip-hover: rgba(0, 0, 0, 0.06);
+  --hover: rgba(0, 0, 0, 0.03);
+  --accent: var(--aui-info, #0070d6);
+  --ui-as-focus: var(--aui-focus, rgba(0, 96, 226, 0.7));
+  --button: var(--aui-primary, rgba(0, 0, 0, 0.88));
+  --button-hover: rgba(0, 0, 0, 0.78);
+  --accent-soft: rgba(0, 96, 226, 0.08);
+  --shadow: 0 1px 1px -1px rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  /* A card: a 0.5px hairline and a soft drop; the frame around previews is a faint gray with the same hairline */
+  --card-shadow: var(--aui-shadow-card, 0 0 0 0.5px var(--aui-border, rgba(0, 0, 0, 0.06)), 0 1px 1px -1px rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.05));
+  --card-shadow-hover: 0 0 0 0.5px var(--aui-border-strong, rgba(0, 0, 0, 0.1)), 0 2px 6px -1px rgba(0, 0, 0, 0.08), 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --frame: rgba(0, 0, 0, 0.02);
+  --line-strong: var(--aui-border-strong, rgba(0, 0, 0, 0.1));
+  /* An edge you can drag, while the pointer is on it */
+  --edge-active: var(--aui-border-strong, rgba(0, 0, 0, 0.14));
+  --subtle: var(--aui-subtle, #fafafa);
+  --disabled: #dcdcdc;
+  --on-ink: #ffffff;
+  --ink-hover: #3a3a3a;
+  --select: rgba(0, 0, 0, 0.055);
+  --toggle-off: #e2e2e2;
+  --switch-on: #171717;
+  --logo-bg: #ffffff;
+  --ease: var(--aui-ease, cubic-bezier(0.22, 1, 0.36, 1));
+  --font: var(--aui-font, "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+}
+
+/* Library components inside a screen are their clean versions – same scale and hairlines as the shell; approval
+   actions stay at their natural width, at the end of the row */
+.ui-as .ui-apc__foot .ui-apc__actions { flex: 0 0 auto; margin-left: auto; }
+
+/* Dark mode: follows a .dark class or data-theme="dark" on any ancestor, e.g. <html>.
+   Every screen draws from these tokens, and the library parts inside switch on their own. */
+:where(.dark, [data-theme="dark"]) .ui-as {
+  --tray: #1d1d20;
+  --card: var(--aui-surface, #1b1b1e);
+  --page: var(--aui-subtle, #0e0e10);
+  --side-tint: var(--aui-subtle, #111113);
+  --panel: var(--aui-surface, #141416);
+  --line: var(--aui-border, rgba(255, 255, 255, 0.08));
+  --line-soft: var(--aui-border, rgba(255, 255, 255, 0.05));
+  --strong: var(--aui-ink, #ffffff);
+  --ink: var(--aui-ink, rgba(255, 255, 255, 0.9));
+  --text: var(--aui-muted, rgba(255, 255, 255, 0.62));
+  --muted: var(--aui-muted, rgba(255, 255, 255, 0.45));
+  --faint: var(--aui-placeholder, rgba(255, 255, 255, 0.28));
+  --placeholder: var(--aui-placeholder, rgba(255, 255, 255, 0.28));
+  --chip: var(--aui-subtle, rgba(255, 255, 255, 0.06));
+  --chip-hover: rgba(255, 255, 255, 0.09);
+  --hover: rgba(255, 255, 255, 0.05);
+  --accent: var(--aui-info, #4fb0fe);
+  --ui-as-focus: var(--aui-focus, rgba(77, 141, 255, 0.8));
+  --button: var(--aui-primary, #f4f4f5);
+  --button-hover: #ffffff;
+  --accent-soft: color-mix(in srgb, var(--aui-blue, #4fb0fe) 16%, transparent);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --card-shadow: var(--aui-shadow-card, 0 0 0 0.5px var(--aui-border, rgba(255, 255, 255, 0.1)), 0 1px 2px rgba(0, 0, 0, 0.4));
+  --card-shadow-hover: 0 0 0 0.5px var(--aui-border-strong, rgba(255, 255, 255, 0.16)), 0 2px 6px rgba(0, 0, 0, 0.4);
+  --frame: rgba(255, 255, 255, 0.03);
+  --line-strong: var(--aui-border-strong, rgba(255, 255, 255, 0.14));
+  --edge-active: var(--aui-border-strong, rgba(255, 255, 255, 0.18));
+  --subtle: var(--aui-subtle, #18181b);
+  --disabled: #3a3a3f;
+  --on-ink: #111113;
+  --ink-hover: #d4d4d8;
+  --select: rgba(255, 255, 255, 0.08);
+  --toggle-off: #3a3a3f;
+  --switch-on: var(--aui-blue, #4fb0fe);
+  --logo-bg: #2a2a2e;
+  color-scheme: dark;
+}
+
+.ui-as, .ui-as *, .ui-as *::before, .ui-as *::after { box-sizing: border-box; }
+.ui-as {
+  font-family: var(--font);
+  font-size: 13px;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+:where(.ui-as) button {
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+:where(.ui-as) svg { display: block; flex: none; }
+/* The shell's ring at the lowest weight that still beats a host page's bare :focus-visible – any screen rule
+   (.ui-x:focus-visible) wins by design, not by the order of the style tags */
+.ui-as :where(:focus-visible) { outline: 2px solid var(--ui-as-focus); outline-offset: 2px; }
+.ui-as textarea:focus-visible, .ui-as input:focus-visible { outline: none; }
+
+/* App frame shared by all screens: sidebar on the gray page, main area as a rounded white panel */
+
+.ui-as-app {
+  /* The layout answers to the app's own width (container queries), not the window – see the end of this file */
+  container: ui-as / inline-size;
+  position: relative;
+  display: grid;
+  /* Sidebar · main area · work area on the right (0 when there is none or it's closed); widths come from the drag handles */
+  --side-col: var(--side-w, 272px);
+  --panel-col: 0px;
+  grid-template-columns: var(--side-col) minmax(0, 1fr) var(--panel-col);
+  height: 100%;
+  min-height: 560px;
+  background: var(--page);
+  transition: grid-template-columns 420ms var(--ease);
+}
+.ui-as-app[data-panel="open"] { --panel-col: var(--panel-w, 360px); }
+/* Dragging an edge: the columns follow the pointer at once */
+.ui-as-app[data-resizing] { transition: none; cursor: col-resize; user-select: none; }
+.ui-as-app[data-resizing] :is(.ui-as-main, .ui-as-side, .ui-as-panel) { transition: none; }
+
+/* ---------- Sidebar ---------- */
+
+.ui-as-side {
+  display: flex;
+  flex-direction: column;
+  width: var(--side-w, 272px);
+  min-height: 0;
+  padding: 10px 8px 8px 10px;
+  transition: opacity 260ms ease, translate 420ms var(--ease), visibility 0s;
+}
+/* The rail: the sidebar keeps its layout and is only cut to the icons – every row stays where it was,
+   at its height, with its own fill. Words go; each row names itself on hover */
+.ui-as-app[data-collapsed] { --side-col: 48px; }
+.ui-as-app[data-collapsed] > .ui-as-side { width: 100%; overflow: hidden; }
+.ui-as-app[data-collapsed] > .ui-as-side > * { flex-shrink: 0; width: calc(var(--side-w, 272px) - 20px); }
+.ui-as-app[data-collapsed] :is(.ui-as-side__name, .ui-as-side__workspace > svg, .ui-as-side__text, .ui-as-side__count, .ui-as-user__name, .ui-as-user > svg, .ui-as-side__search > span, .ui-as-side__search > kbd) { display: none; }
+.ui-as-app[data-collapsed] :is(.ui-as-side__item, .ui-as-side__search, .ui-as-side__workspace, .ui-as-user-menu > .ui-as-user) { flex: none; width: fit-content; }
+.ui-as-app[data-collapsed] .ui-as-side__search { padding-right: 8px; }
+/* Group titles keep their room; a short hairline stands in for the words */
+.ui-as-app[data-collapsed] .ui-as-side__label { color: transparent; white-space: nowrap; overflow: hidden; background: linear-gradient(var(--line-strong), var(--line-strong)) 0 50% / 28px 0.5px no-repeat; }
+.ui-as-app[data-collapsed] .ui-as-side__empty { visibility: hidden; }
+.ui-as-app[data-collapsed] .ui-as-side__foot > :not(.ui-as-user-menu) { display: none; }
+/* The toggle lies over the workspace logo and takes its place while the pointer is on the sidebar; a settings sidebar drops its way back and shows the toggle */
+.ui-as-app[data-collapsed] :is(.ui-as-side__head, .ui-as-bar--side) { position: relative; }
+.ui-as-app[data-collapsed] .ui-as-side__tools,
+.ui-as-app[data-collapsed] > .ui-as-bar--side > .ui-as-icon-btn { position: absolute; top: 0; left: 0; opacity: 0; transition: opacity 140ms ease; }
+.ui-as-app[data-collapsed] > .ui-as-bar--side > .ui-as-icon-btn { top: 10px; left: 10px; margin: 0; }
+.ui-as-app[data-collapsed] :is(.ui-as-side__tools, .ui-as-bar--side) .ui-as-icon-btn { width: 30px; }
+.ui-as-app[data-collapsed]:has(> :is(.ui-as-side, .ui-as-bar--side):hover, :is(.ui-as-side__head, .ui-as-bar--side) :focus-visible) :is(.ui-as-side__tools, .ui-as-bar--side > .ui-as-icon-btn),
+.ui-as-app[data-collapsed] :is(.ui-as-side__head, .ui-as-bar--side):has(> .ui-as-side__back) :is(.ui-as-side__tools, .ui-as-icon-btn) { opacity: 1; }
+.ui-as-app[data-collapsed]:has(> :is(.ui-as-side, .ui-as-bar--side):hover, :is(.ui-as-side__head, .ui-as-bar--side) :focus-visible) .ui-as-side__logo { opacity: 0; }
+.ui-as-app[data-collapsed] .ui-as-side__logo { transition: opacity 140ms ease; }
+.ui-as-app[data-collapsed] .ui-as-side__back { visibility: hidden; }
+
+/* The icon to bring the sidebar back, in the top left corner of the main area */
+.ui-as-side-open {
+  position: fixed;
+  z-index: 20;
+  /* On the head row's centerline – the button is 28px tall */
+  top: calc(var(--frame-gap) + var(--as-head-edge) + (var(--as-head-h) - 28px) / 2);
+  left: calc(var(--frame-gap) + 9px);
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 200ms ease, visibility 0s 200ms;
+}
+
+
+.ui-as-side__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 28px;
+}
+/* The workspace's name takes what the tools leave and shortens with … – the full name on hover */
+.ui-as-side__head { gap: 4px; }
+.ui-as-side__head > .ui-as-anchor { display: flex; min-width: 0; }
+.ui-as-side__workspace {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  max-width: 100%;
+  text-align: left;
+  height: 30px;
+  padding: 0 6px;
+  border-radius: calc(var(--aui-radius-sm, 5px) + 3px);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.ui-as-side__workspace svg { color: var(--faint); }
+.ui-as-side__name { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ui-as-side__tools { flex: none; }
+.ui-as-side__workspace:hover { background: var(--hover); }
+/* Settings sidebar: "‹ Settings" in place of the workspace */
+.ui-as-side__back { display: flex; align-items: center; gap: 6px; min-width: 0; height: 30px; padding: 0 8px 0 4px; border-radius: calc(var(--aui-radius-sm, 5px) + 3px); font-size: 14px; font-weight: 500; color: var(--strong); }
+.ui-as-side__back svg { color: var(--muted); transition: translate 200ms var(--ease); }
+.ui-as-side__back:hover { background: var(--hover); }
+.ui-as-side__back:hover svg { translate: -2px 0; }
+.ui-as-user-menu { display: flex; }
+.ui-as-user-menu > .ui-as-user { flex: 1; min-width: 0; }
+.ui-as-user-menu .ui-as-menu { width: 100%; }
+/* The account menu's head: picture, name and email */
+.ui-as-account { display: flex; align-items: center; gap: 10px; padding: 8px 10px 10px; margin-bottom: 4px; border-bottom: 1px solid var(--line); }
+.ui-as-account img, .ui-as-account .ui-as-user__initials { flex: none; width: 30px; height: 30px; border-radius: 50%; font-size: 11px; }
+.ui-as-account__text { display: grid; min-width: 0; }
+.ui-as-account__text b { overflow: hidden; font-size: 13px; font-weight: 500; line-height: 18px; white-space: nowrap; text-overflow: ellipsis; color: var(--ink); }
+.ui-as-account__text small { overflow: hidden; font-size: 12px; line-height: 16px; white-space: nowrap; text-overflow: ellipsis; color: var(--muted); }
+/* The workspace menu runs as wide as the sidebar */
+.ui-as-ws-menu .ui-as-menu { width: 240px; }
+/* Workspace logo on a white tile with a small, tight shadow below */
+.ui-as-side__logo {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  margin-right: 1px;
+  border-radius: 5px;
+  background: var(--logo-bg);
+  box-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.08), 0 1px 1px rgba(0, 0, 0, 0.12);
+}
+.ui-as-side__logo svg { width: 11px; height: auto; }
+.ui-as-side__tools { display: flex; gap: 2px; }
+
+.ui-as-icon-btn {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: calc(var(--aui-radius-sm, 5px) + 3px);
+  color: var(--muted);
+  transition: background-color 140ms ease, color 140ms ease;
+}
+.ui-as-icon-btn:hover { background: var(--hover); color: var(--ink); }
+
+.ui-as-side__nav {
+  display: flex;
+  flex: 0 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  margin-top: 12px;
+  /* A long list scrolls under the head, the cards at the bottom stay */
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+.ui-as-side__nav::-webkit-scrollbar { display: none; }
+/* Rows keep their height – the list scrolls instead of squeezing them */
+.ui-as-side__nav > *, .ui-as-side__nav .ui-as-side__group > * { flex-shrink: 0; }
+.ui-as-side__foot { flex: none; }
+
+/* Chats: no icon – loose ones start at the rows' left edge, the ones in a folder line up with its name;
+   ⋯ and the pin show on hover */
+.ui-as-side { position: relative; }
+.ui-as-chats, .ui-as-chat-pinned { margin-top: 6px; }
+.ui-as-chats-skel .ui-as-side__label { display: flex; align-items: center; height: 16px; }
+.ui-as-chat-folder-row { position: relative; display: flex; flex: none; }
+.ui-as-chat-folder-row:is(:hover, :has(:focus-visible), [data-menu]) > .ui-as-chat-folder { padding-right: 56px; background: var(--hover); color: var(--ink); }
+.ui-as-chat-folder-row:is(:hover, :has(:focus-visible), [data-menu]) .ui-as-chat-row__tools { opacity: 1; }
+.ui-as-chat-folder__rename { padding-left: 29px; }
+.ui-as-chat-folder-row[draggable="true"] { cursor: grab; }
+.ui-as-chat-folder > .ui-as-side__text { flex: 0 1 auto; }
+.ui-as-chat-folder__arrow { display: grid; flex: none; place-items: center; margin-left: -4px; color: var(--faint); opacity: 0; transition: opacity 120ms ease, transform 200ms var(--ease); }
+.ui-as-chat-folder[aria-expanded="true"] .ui-as-chat-folder__arrow { transform: rotate(90deg); }
+.ui-as-chat-folder-row:is(:hover, :has(:focus-visible)) .ui-as-chat-folder__arrow { opacity: 1; }
+.ui-as-chat-folder-row[data-dragging] { opacity: 0.4; }
+.ui-as-chat-folder-row[data-drop]::after { content: ""; position: absolute; left: 6px; right: 6px; height: 2px; border-radius: 1px; background: var(--accent); pointer-events: none; }
+.ui-as-chat-folder-row[data-drop="before"]::after { top: -1px; }
+.ui-as-chat-folder-row[data-drop="after"]::after { bottom: -1px; }
+.ui-as-chat-row { position: relative; display: flex; flex: none; }
+.ui-as-chat-row > .ui-as-chat-row__link { padding-left: 6px; }
+.ui-as-chat-row[data-indent] > .ui-as-chat-row__link { padding-left: 30px; }
+.ui-as-chat-folder__chats { display: flex; flex-direction: column; }
+.ui-as-chat-folder__empty { padding-left: 30px; }
+/* A chat dragged over a folder: the folder lights up */
+.ui-as-chat-folder[data-drop] { background: var(--hover); box-shadow: inset 0 0 0 1px var(--accent); color: var(--ink); }
+.ui-as-chat-row__link .ui-as-side__text { flex: 1; }
+.ui-as-chat-row:is(:hover, :has(:focus-visible), [data-menu]) .ui-as-chat-row__link { padding-right: 56px; background: var(--hover); color: var(--ink); }
+/* The open chat: only the soft hover fill behind it, no heavier type */
+.ui-as-chat-row > .ui-as-chat-row__link[aria-current="page"] { background: var(--hover); font-weight: 400; color: var(--ink); }
+.ui-as-chat-row__dot { flex: none; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: var(--accent); }
+.ui-as-chat-row__tools { position: absolute; top: 3px; right: 4px; display: flex; gap: 2px; opacity: 0; transition: opacity 120ms ease; }
+.ui-as-chat-row:is(:hover, :has(:focus-visible), [data-menu]) .ui-as-chat-row__tools { opacity: 1; }
+.ui-as-chat-row__tool { display: grid; place-items: center; width: 24px; height: 24px; border-radius: calc(var(--aui-radius-sm, 5px) + 1px); color: var(--muted); transition: background-color 120ms ease, color 120ms ease; }
+.ui-as-chat-row__tool:hover, .ui-as-chat-row__tool[aria-expanded="true"] { background: var(--chip); color: var(--ink); }
+.ui-as-chat-row__rename { width: 100%; height: 30px; padding: 0 8px 0 5px; border: 0; border-radius: calc(var(--aui-radius-sm, 5px) + 3px); outline: 0; background: var(--card); box-shadow: inset 0 0 0 1px var(--line-strong); font: inherit; font-size: 13px; color: var(--ink); }
+/* Dragging: the row fades, a line shows where it lands */
+.ui-as-chat-row[data-indent] .ui-as-chat-row__rename { padding-left: 29px; }
+.ui-as-chat-row[draggable="true"] { cursor: grab; }
+.ui-as-chat-row[data-dragging] { opacity: 0.4; }
+.ui-as-chat-row[data-drop]::after { content: ""; position: absolute; left: 6px; right: 6px; height: 2px; border-radius: 1px; background: var(--accent); pointer-events: none; }
+.ui-as-chat-row[data-drop="before"]::after { top: -1px; }
+.ui-as-chat-row[data-drop="after"]::after { bottom: -1px; }
+.ui-as-chat-menu { position: absolute; z-index: 30; width: 232px; animation: ui-as-popover-up 160ms var(--ease) both; }
+.ui-as-chat-menu .ui-as-menu__subpanel { min-width: 180px; }
+/* The rail has no room for names */
+.ui-as-app[data-collapsed] :is(.ui-as-chats, .ui-as-chat-folder__chats, .ui-as-chat-row, .ui-as-chat-row__tools) { display: none; }
+.ui-as-app[data-collapsed] .ui-as-chat-pinned:not(:has(.ui-as-chat-folder)) { display: none; }
+.ui-as-app[data-collapsed] .ui-as-chat-folder__arrow { display: none; }
+/* Search opens the Command Menu over the app, near the top, on a soft scrim */
+.ui-as-cmd {
+  position: absolute;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: min(12vh, 96px) 16px 16px;
+  background: rgba(0, 0, 0, 0.12);
+  animation: ui-as-cmd-fade 200ms ease both;
+}
+.ui-as-cmd > * { width: 100%; max-width: 560px; animation: ui-as-cmd-in 260ms var(--ease) both; }
+@keyframes ui-as-cmd-fade { from { opacity: 0; } }
+@keyframes ui-as-cmd-in { from { opacity: 0; transform: translateY(-6px) scale(0.98); } }
+:where(.dark, [data-theme="dark"]) .ui-as-cmd { background: rgba(0, 0, 0, 0.45); }
+
+/* The search field under the workspace */
+.ui-as-side__search {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: 30px;
+  margin-top: 12px;
+  padding: 0 6px 0 8px;
+  border-radius: calc(var(--aui-radius, 7px) + 1px);
+  background: var(--card);
+  box-shadow: var(--card-shadow);
+  font-size: 13px;
+  color: var(--muted);
+  text-align: left;
+  transition: box-shadow 140ms ease, color 140ms ease;
+}
+.ui-as-side__search svg { color: var(--faint); }
+.ui-as-side__search:hover { box-shadow: var(--card-shadow-hover); color: var(--text); }
+.ui-as-side__search kbd { margin-left: auto; padding: 0 5px; border-radius: calc(var(--aui-radius-sm, 5px) - 1px); box-shadow: inset 0 0 0 0.5px var(--line-strong); font: inherit; font-size: 11px; line-height: 18px; color: var(--faint); }
+.ui-as-side__group { display: flex; flex-direction: column; }
+.ui-as-side__group + .ui-as-side__group { margin-top: 10px; }
+.ui-as-side__group + .ui-as-side__group > .ui-as-side__label:first-child { margin-top: 6px; }
+.ui-as-side__count { flex: none; margin-left: auto; font-size: 12px; color: var(--faint); font-variant-numeric: tabular-nums; }
+.ui-as-side__empty { padding: 4px 6px; font-size: 13px; color: var(--faint); }
+.ui-as-side__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: 30px;
+  padding: 0 6px;
+  border-radius: calc(var(--aui-radius-sm, 5px) + 3px);
+  font-size: 13px;
+  color: var(--text);
+  text-align: left;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+.ui-as-side__item svg { flex: none; color: var(--muted); }
+/* One line per row – long names shorten with …, the full name on hover */
+.ui-as-side__text { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ui-as-side__item:hover { background: var(--hover); color: var(--ink); }
+.ui-as-side__item[aria-current="page"] { background: var(--select); color: var(--ink); font-weight: 500; }
+.ui-as-side__item[aria-current="page"] svg { color: var(--ink); }
+a.ui-as-side__item { text-decoration: none; cursor: pointer; }
+.ui-as-side__label {
+  margin: 16px 0 4px;
+  padding: 0 6px;
+  font-size: 12.5px;
+  line-height: 16px;
+  color: var(--faint);
+}
+
+.ui-as-side__foot {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+}
+
+/* "What's new" – two cards stacked, the second one peeks out above */
+.ui-as-news { position: relative; padding-top: 30px; }
+.ui-as-news__card {
+  position: relative;
+  z-index: 1;
+  padding: 10px 10px 0;
+  border-radius: calc(var(--aui-radius-lg, 10px) + 2px);
+  background: var(--card);
+  box-shadow: var(--card-shadow);
+}
+.ui-as-news__card--back {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 10px;
+  right: 10px;
+  height: 48px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 9px 9px 0;
+  background: var(--card);
+  color: var(--faint);
+}
+.ui-as-news[data-count="1"] { padding-top: 0; }
+.ui-as-news[data-count="1"] .ui-as-news__card--back { display: none; }
+.ui-as-news__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ui-as-news__kicker { min-width: 0; overflow: hidden; font-size: 11.5px; line-height: 15px; font-weight: 500; color: var(--accent); white-space: nowrap; text-overflow: ellipsis; }
+.ui-as-news__card--back svg, .ui-as-news__close { flex: none; }
+.ui-as-news__close {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  margin: -2px -2px 0 0;
+  border-radius: calc(var(--aui-radius-sm, 5px) + 1px);
+  color: var(--faint);
+}
+.ui-as-news__close:hover { background: var(--hover); color: var(--ink); }
+.ui-as-news__title { display: block; margin-top: 4px; font-size: 13px; line-height: 18px; font-weight: 500; color: var(--ink); }
+.ui-as-news__more {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: calc(100% + 20px);
+  height: 34px;
+  margin: 10px -10px 0;
+  padding: 0 10px;
+  border-top: 1px solid var(--line-soft);
+  border-radius: 0 0 calc(var(--aui-radius-lg, 10px) + 2px) calc(var(--aui-radius-lg, 10px) + 2px);
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.ui-as-news__more:hover { background: var(--subtle); color: var(--ink); }
+
+/* Onboarding progress */
+/* Getting started: one card that morphs between the short summary and the full Setup Guide */
+.ui-as-guide-slot { position: relative; flex: none; }
+.ui-as-guide {
+  position: absolute;
+  z-index: 6;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  overflow: hidden;
+  border-radius: calc(var(--aui-radius-lg, 10px) + 2px);
+  background: var(--card);
+  box-shadow: var(--card-shadow);
+  transition: height 480ms var(--ease), border-radius 480ms var(--ease), box-shadow 200ms ease;
+}
+.ui-as-guide:not([data-open]):hover { box-shadow: 0 0 0 1px var(--line-strong), 0 2px 6px rgba(0, 0, 0, 0.05); }
+.ui-as-guide[data-open] { border-radius: calc(var(--aui-radius-lg, 10px) + 2px); box-shadow: 0 0 0 0.5px var(--line-strong), 0 8px 24px -10px rgba(0, 0, 0, 0.14); }
+.ui-as-guide__content { animation: ui-as-guide-in 360ms var(--ease) both; }
+/* Closing: the guide fades out while the card shrinks back to the summary's height */
+.ui-as-guide[data-state="closing"] .ui-as-guide__content { animation: ui-as-guide-out 260ms ease both; }
+.ui-as-guide[data-state="closing"] { border-radius: calc(var(--aui-radius-lg, 10px) + 2px); box-shadow: var(--card-shadow); }
+@keyframes ui-as-guide-out { to { opacity: 0; } }
+@keyframes ui-as-guide-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.ui-as-steps {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+  padding: 10px 10px 9px;
+  text-align: left;
+}
+/* The library's Setup Guide inside the card: its own frame drops away, the card is the frame */
+/* Opening and closing belong to the card, so the guide's own minimize button is left out */
+.ui-as-guide .ui-sgdc__icon-btn[aria-expanded] { display: none; }
+.ui-as-guide .ui-sgdc { zoom: 0.86; max-width: none; padding: 12px 4px 4px; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.ui-as-steps__title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.ui-as-steps__title svg { color: var(--faint); }
+.ui-as-steps__sub { font-size: 12.5px; line-height: 17px; color: var(--muted); }
+.ui-as-steps__cheer { color: var(--accent); }
+.ui-as-steps__bar {
+  height: 4px;
+  margin-top: 6px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--tray);
+}
+.ui-as-steps__bar i { display: block; min-width: 6px; height: 100%; border-radius: inherit; background: var(--accent); transition: width 600ms var(--ease); }
+
+.ui-as-user {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 6px;
+  border-radius: calc(var(--aui-radius-sm, 5px) + 3px);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.ui-as-user__name { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ui-as-user > :is(img, .ui-as-user__initials) { flex: none; }
+.ui-as-user img { width: 21px; height: 21px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06); }
+.ui-as-user svg { margin-left: auto; color: var(--faint); }
+.ui-as-user:hover { background: var(--hover); }
+
+/* ---------- Main ---------- */
+
+/* Main area as a rounded panel, like the affectUI library */
+.ui-as-main {
+  /* Screens reflow their content by the width of this panel */
+  container: ui-as-main / inline-size;
+  position: relative;
+  min-width: 0;
+  margin: var(--frame-gap) var(--frame-gap) var(--frame-gap) 0;
+  overflow-y: auto;
+  /* No rubber-band bounce at the ends – sticky headers stay put */
+  overscroll-behavior: none;
+  transition: margin-left 420ms var(--ease);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--panel);
+}
+
+
+/* Shared page parts: headings, toolbars, tabs, search, empty states – affectUI tokens */
+
+.ui-as-page {
+  padding: 46px 32px 56px;
+}
+.ui-as-page-title {
+  margin: 0;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 500;
+  letter-spacing: -0.24px;
+  color: var(--strong);
+}
+.ui-as-page-sub {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text);
+}
+.ui-as-page-sub a { color: var(--text); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+.ui-as-page-sub a:hover { color: var(--ink); text-decoration-color: currentColor; }
+
+.ui-as-section-head { margin-top: 36px; }
+/* Without tabs the tools sit on the same line as the title */
+.ui-as-section-head[data-inline] { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.ui-as-section-head[data-inline] .ui-as-toolbar { margin-top: 0; }
+/* A section's title: a small uppercase label */
+.ui-as-section-head__title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.ui-as-section-head__count { font-variant-numeric: tabular-nums; color: var(--faint); }
+.ui-as-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 12px;
+}
+.ui-as-toolbar__left, .ui-as-toolbar__right { display: flex; align-items: center; gap: 6px; }
+
+/* Tabs: small outlined buttons, the active one gets a soft gray fill */
+.ui-as-tabs { position: relative; display: flex; gap: 8px; }
+/* The gray pill glides under the active tab */
+.ui-as-tabs__pill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 28px;
+  border-radius: calc(var(--aui-radius, 7px) - 1px);
+  background: var(--select);
+  transition: transform 340ms var(--ease), width 340ms var(--ease);
+}
+.ui-as-tabs__tab {
+  position: relative;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: calc(var(--aui-radius, 7px) - 1px);
+  font-size: 13px;
+  color: var(--text);
+  box-shadow: inset 0 0 0 0.5px var(--line);
+  transition: background-color 140ms ease, color 140ms ease;
+}
+.ui-as-tabs__tab:hover { color: var(--ink); }
+.ui-as-tabs__tab[aria-selected="true"] { color: var(--ink); }
+
+/* Small outlined tools */
+.ui-as-tool {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 28px;
+  height: 28px;
+  border-radius: calc(var(--aui-radius, 7px) - 1px);
+  background: var(--card);
+  box-shadow: var(--card-shadow);
+  color: var(--text);
+  transition: box-shadow 140ms ease, color 140ms ease;
+}
+.ui-as-tool svg { color: var(--muted); }
+.ui-as-tool:hover { box-shadow: var(--card-shadow-hover); color: var(--ink); }
+.ui-as-tool--label { padding: 0 10px; font-size: 13px; }
+
+.ui-as-view {
+  position: relative;
+  display: flex;
+  gap: 2px;
+  height: 28px;
+  padding: 2px;
+  border-radius: calc(var(--aui-radius, 7px) - 1px);
+  background: var(--chip);
+}
+.ui-as-view__btn {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  border-radius: calc(var(--aui-radius, 7px) - 3px);
+  color: var(--faint);
+}
+.ui-as-view__btn:hover { color: var(--ink); }
+.ui-as-view__btn { position: relative; transition: color 160ms ease; }
+.ui-as-view__btn[aria-checked="true"] { color: var(--ink); }
+/* White pill that slides between grid and list */
+.ui-as-view__pill {
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  left: 2px;
+  width: 28px;
+  border-radius: calc(var(--aui-radius, 7px) - 3px);
+  background: var(--card);
+  box-shadow: var(--card-shadow);
+  transition: transform 320ms var(--ease);
+}
+.ui-as-view[data-view="list"] .ui-as-view__pill { transform: translateX(30px); }
+
+/* Search in a toolbar: the library's Text Field at the toolbar's width */
+.ui-as-search { display: block; min-width: 0; }
+
+/* Sort: the arrows turn half a circle for Z–A */
+.ui-as-sort svg { transition: transform 360ms var(--ease); }
+.ui-as-sort[data-dir="desc"] svg { transform: rotate(180deg); }
+.ui-as-tool[data-active] { box-shadow: var(--card-shadow-hover); color: var(--ink); }
+.ui-as-tool__count {
+  display: grid;
+  place-items: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--ink);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--on-ink);
+  animation: ui-as-pop 220ms var(--ease);
+}
+
+/* Popovers: attached to their trigger, they fade and scale in from that side */
+.ui-as-anchor { position: relative; display: inline-flex; }
+/* The Filter Menu at its own size – 13px rows like every other menu, no shrinking */
+.ui-as-popover--filter .ui-fmc { width: 300px; }
+.ui-as-popover--filter .ui-fmc__title { font-size: 13px; line-height: 20px; }
+
+.ui-as-menu {
+  min-width: 168px;
+  padding: 4px;
+  border-radius: calc(var(--aui-radius-lg, 10px) + 2px);
+  background: var(--aui-overlay, var(--card));
+  box-shadow: var(--aui-shadow-popover, 0 0 0 0.5px var(--line-strong), 0 12px 32px -8px rgba(0, 0, 0, 0.16));
+}
+.ui-as-menu__title { display: block; padding: 6px 10px 4px; font-size: 12px; font-weight: 500; color: var(--faint); }
+.ui-as-menu__list { display: grid; gap: 1px; }
+.ui-as-menu__item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 32px;
+  padding: 0 10px;
+  border-radius: calc(var(--aui-radius-sm, 5px) + 3px);
+  font-size: 13px;
+  color: var(--text);
+  text-align: left;
+  white-space: nowrap;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+.ui-as-menu__item[data-rich] { min-height: 44px; padding: 6px 10px; }
+.ui-as-menu__item > svg { flex: none; color: var(--muted); }
+.ui-as-menu__logo { display: grid; flex: none; place-items: center; width: 16px; height: 16px; }
+.ui-as-menu__logo > svg { width: 14px; height: 14px; }
+/* A flag: a small rounded rectangle with a hairline, so white stripes don't melt into the menu */
+.ui-as-flag, .ui-as-menu__logo > .ui-as-flag { flex: none; width: 16px; height: 11px; overflow: hidden; border-radius: 2.5px; box-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.14); }
+/* In the library's Dropdown Menu, whose logo slot draws marks square: a flag keeps its 16 × 11 */
+.ui-dmc__icon[data-logo] > svg.ui-as-flag { width: 16px; height: 11px; }
+.ui-as-menu__item > svg:last-child:not(:first-child) { margin-left: auto; color: var(--ink); }
+.ui-as-menu__label { display: grid; flex: 1; gap: 1px; min-width: 0; }
+.ui-as-menu__label small { font-size: 12px; line-height: 16px; color: var(--faint); }
+/* Long names in menus stay on one line – the full name on hover */
+.ui-as-menu__text, .ui-as-menu__label small { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ui-as-menu__item > svg { flex: none; }
+.ui-as-menu__empty { display: block; padding: 6px 8px; font-size: 13px; color: var(--faint); }
+.ui-as-menu__item:hover { background: var(--hover); color: var(--ink); }
+.ui-as-menu__item[aria-checked="true"] { color: var(--ink); font-weight: 500; }
+.ui-as-menu__item[aria-checked="true"] small { font-weight: 400; }
+.ui-as-menu__item[data-danger] { color: var(--aui-red, #f04438); }
+/* Shortcuts, dividers and menus that open to the side */
+.ui-as-menu__kbd { flex: none; margin-left: auto; padding-left: 16px; font: inherit; font-size: 12px; letter-spacing: 0.04em; color: var(--faint); }
+.ui-as-menu__item > .ui-as-menu__kbd + svg { margin-left: 8px; }
+.ui-as-menu__sep { display: block; height: 1px; margin: 4px 6px; background: var(--line); }
+.ui-as-menu__sub { position: relative; display: block; }
+.ui-as-menu__item > svg:last-child:not(:first-child):is(.ui-as-menu__sub svg) { color: var(--faint); }
+.ui-as-menu__subpanel {
+  position: absolute;
+  z-index: 1;
+  top: -4px;
+  left: calc(100% + 4px);
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 120ms ease, visibility 0s 120ms;
+}
+/* A bridge over the gap, so moving the pointer across doesn't close it */
+.ui-as-menu__subpanel::before { content: ""; position: absolute; top: 0; bottom: 0; left: -8px; width: 8px; }
+.ui-as-menu__sub:is(:hover, :focus-within, [data-open]) > .ui-as-menu__subpanel { visibility: visible; opacity: 1; transition: opacity 120ms ease; }
+.ui-as-menu__sub:is(:hover, :focus-within, [data-open]) > .ui-as-menu__item { background: var(--hover); color: var(--ink); }
+.ui-as-menu__item[data-danger] > svg { color: var(--aui-red, #f04438); }
+
+.ui-as-toast {
+  max-width: calc(100% - 32px);
+  position: absolute;
+  z-index: 40;
+  left: 50%;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 14px 0 12px;
+  border-radius: 999px;
+  background: var(--ink);
+  font-size: 13px;
+  color: var(--on-ink);
+  box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.35);
+  translate: -50% 0;
+  animation: ui-as-toast 2200ms var(--ease) both;
+}
+
+/* Shared motion: content that changes (tabs, filters, new messages) rises in; --i staggers a list */
+.ui-as-rise { animation: ui-as-rise 420ms var(--ease) both; animation-delay: calc(var(--i, 0) * 35ms); }
+/* The rise makes each row a layer of its own – a row with an open menu lifts above the rows after it */
+.ui-as-rise:has(.ui-as-popover) { position: relative; z-index: 10; }
+@keyframes ui-as-rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes ui-as-pop { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+@keyframes ui-as-toast {
+  0% { opacity: 0; transform: translateY(12px) scale(0.96); }
+  12%, 85% { opacity: 1; transform: none; }
+  100% { opacity: 0; transform: translateY(6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  /* One 1ms run – a looping pulse (a live dot, a listening mic) doesn't turn into a flicker */
+  .ui-as *, .ui-as *::before, .ui-as *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; scroll-behavior: auto !important; }
+}
+/* Rows in scrolling lists and menus: the focus ring sits inside the row, so the list's edge doesn't cut it off */
+.ui-as :is(.ui-as-side__nav, .ui-as-menu, .ui-as-panel__body) :is(button, [href], [tabindex]):focus-visible { outline-offset: -2px; }
+/* Keyboard focus on a menu item shows like the pointer's hover */
+.ui-as-menu__item:focus-visible { background: var(--hover); color: var(--ink); }
+
+/* Touch screens: no hover – the row tools stay in view (just ⋯; pinning is in its menu), and targets grow to a finger's size */
+@media (hover: none) {
+  .ui-as-chat-row__tools, .ui-as-chat-folder-row .ui-as-chat-row__tools { opacity: 1; }
+  .ui-as-chat-row__pin { display: none; }
+  .ui-as-chat-row .ui-as-chat-row__link, .ui-as-chat-folder-row > .ui-as-chat-folder { padding-right: 34px; }
+  .ui-as-chat-row:is(:hover, :has(:focus-visible), [data-menu]) .ui-as-chat-row__link,
+  .ui-as-chat-folder-row:is(:hover, :has(:focus-visible), [data-menu]) > .ui-as-chat-folder { padding-right: 34px; }
+  .ui-as-chat-row__tool { color: var(--faint); }
+}
+@media (pointer: coarse) {
+  /* Rows grow to a finger's height; small icon buttons keep their look and get an invisible ring that takes the tap */
+  .ui-as-side__item, .ui-as-side__search, .ui-as-side__workspace, .ui-as-side__back, .ui-as-chat-row__rename { height: 36px; }
+  .ui-as-chat-row__tools { top: 6px; }
+  .ui-as-user { height: 40px; }
+  .ui-as-menu__item { min-height: 40px; }
+  :is(.ui-as-chat-row__tool, .ui-as-news__close, .ui-as-tool, .ui-asw__more, .ui-as-bar__pick) { position: relative; }
+  .ui-as-icon-btn:not(.ui-as-side-open, .ui-as-panel-open) { position: relative; }
+  :is(.ui-as-icon-btn, .ui-as-chat-row__tool, .ui-as-tool, .ui-as-view__btn, .ui-as-tabs__tab, .ui-asw__more)::after { content: ""; position: absolute; inset: -4px; }
+  .ui-as-news__close::after { content: ""; position: absolute; inset: -7px; }
+}
+
+/* Empty state in a dashed drop area */
+
+/* The library's Empty State, Skeleton and Spinner in the shell's own colors */
+.ui-as .ui-as-empty {
+  --ui-estc-title: var(--strong);
+  --ui-estc-text: var(--muted);
+  --ui-estc-icon: var(--muted);
+  --ui-estc-tile: var(--chip);
+  --ui-estc-frame: var(--frame);
+  --ui-estc-line: var(--line);
+}
+/* div. – above the item (which has no margin), below a screen's own rule (e.g. margin-top: 0 in a grid) */
+div.ui-as-empty { margin-top: 16px; }
+div.ui-as-empty:where([data-bare]) { margin-top: 0; }
+.ui-as .ui-as-skel { --ui-sklc-fill: var(--chip-hover); }
+.ui-as-art-skel { display: flex; flex-direction: column; gap: 20px; padding: 14px 16px; }
+.ui-as-art-skel__head { display: flex; align-items: center; gap: 10px; }
+.ui-as-art-skel__name { display: flex; flex-direction: column; gap: 6px; }
+.ui-as-art-skel__body { display: flex; flex-direction: column; gap: 12px; }
+.ui-as-art-skel__gap { height: 4px; }
+
+/* Glass Folder from the library at icon size; hovering the whole card or row opens it like hovering the folder itself */
+.ui-as-folder-card__icon, .ui-as-folder-head__icon {
+  position: relative;
+  flex: none;
+  width: 30px;
+  height: 25px;
+}
+.ui-as-folder-card__icon .ui-fd, .ui-as-folder-head__icon .ui-fd {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 75px;
+  translate: -50% -50%;
+}
+:is(.ui-as-folder-card, .ui-as-folder-head):hover .ui-fd-icon { transform: translate(-50%, -48%) scale(1.03); }
+:is(.ui-as-folder-card, .ui-as-folder-head):hover .ui-fd-doc--left { transform: translate(32px, 70px) rotate(9deg); }
+:is(.ui-as-folder-card, .ui-as-folder-head):hover .ui-fd-doc--right { transform: translate(286px, 76px) rotate(5deg); }
+:is(.ui-as-folder-card, .ui-as-folder-head):hover .ui-fd-doc--middle { transform: translate(166px, 52px) rotate(-7deg); }
+:is(.ui-as-folder-card, .ui-as-folder-head):hover .ui-fd-front {
+  top: 24.8%;
+  border-radius: 3cqw 3cqw 6.333cqw 6.333cqw;
+  transform: translateZ(2.33cqw) rotateX(-9deg);
+}
+
+.ui-as-meta { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; line-height: 16px; color: var(--muted); }
+.ui-as-meta svg { color: var(--faint); }
+.ui-as-toast > svg { flex: none; }
+.ui-as-toast__text { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+
+
+/* File card – used for templates and for the files inside a folder */
+.ui-as-template { display: grid; grid-template-columns: minmax(0, 1fr); width: 239px; text-align: left; }
+.ui-as-template__preview {
+  display: block;
+  height: 152px;
+  padding: 3px;
+  border-radius: calc(var(--aui-radius-lg, 10px) + 2px);
+  background: var(--frame);
+  box-shadow: inset 0 0 0 0.5px var(--line);
+  transition: box-shadow 160ms ease;
+}
+.ui-as-template__preview .ui-as-doc { box-shadow: var(--card-shadow); }
+.ui-as-template:hover .ui-as-template__preview { box-shadow: inset 0 0 0 0.5px var(--line-strong); }
+/* One line at every width – the full name on hover */
+.ui-as-template__name { margin-top: 8px; overflow: hidden; font-size: 13px; line-height: 20px; font-weight: 500; color: var(--strong); white-space: nowrap; text-overflow: ellipsis; }
+.ui-as-template .ui-as-meta { margin-top: 0; }
+
+/* File illustration: a small white page with hairline rows, a colored type tag over its lower left corner */
+.ui-as-doc {
+  --doc-tag: var(--aui-blue, #4fb0fe);
+  --doc-tag-shade: 30, 64, 175;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  border-radius: var(--aui-radius-lg, 10px);
+  background: var(--card);
+}
+.ui-as-doc[data-color="rose"] { --doc-tag: var(--aui-red, #f04438); --doc-tag-shade: 159, 18, 57; }
+.ui-as-doc[data-color="emerald"] { --doc-tag: var(--aui-teal, #13b3a0); --doc-tag-shade: 6, 95, 70; }
+/* Moved right by what the tag adds on the left, so the drawing sits in the middle */
+.ui-as-doc__art { position: relative; display: block; width: 52px; translate: 4px 0; }
+
+/* The page: white with a hairline ring and a soft shadow; the top right corner is cut (rounded where cuts aren't supported) */
+.ui-as-doc__page {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  /* The lower room the closing stroke had stays, so the page keeps its height */
+  padding: 10px 10px 22px;
+  border-radius: 5px 9px 5px 5px;
+  corner-top-right-shape: bevel;
+  background: var(--card);
+  box-shadow: 0 0 0 1px var(--line-strong), 0 4px 8px -2px rgba(0, 0, 0, 0.065), 0 2px 3px -2px rgba(0, 0, 0, 0.065);
+  transition: transform 420ms var(--ease);
+}
+.ui-as-doc__rows { display: flex; flex-direction: column; gap: 5px; }
+.ui-as-doc__row { display: flex; gap: 3px; }
+.ui-as-doc__row i { display: block; height: 2px; border-radius: 1px; background: color-mix(in srgb, var(--ink) 10%, transparent); }
+/* A spreadsheet's first row is its header */
+.ui-as-doc__page[data-type="XLS"] .ui-as-doc__row:first-child i { background: color-mix(in srgb, var(--ink) 22%, transparent); }
+.ui-as-doc__image { display: block; height: 14px; border-radius: 2px; background: color-mix(in srgb, var(--ink) 6%, transparent); }
+/* The type tag overlaps the page's lower left corner; the box is trimmed to the capitals, so they sit in its
+   exact middle (a slightly deeper top padding stands in where trimming isn't supported) */
+.ui-as-doc__type {
+  position: absolute;
+  left: -8px;
+  bottom: 11px;
+  z-index: 2;
+  display: block;
+  padding: 3.5px 4px 2.5px;
+  border-radius: 3px;
+  background: var(--doc-tag);
+  box-shadow: 0 4px 8px -3px rgba(var(--doc-tag-shade), 0.3);
+  font-size: 9px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #fff;
+  transition: transform 420ms var(--ease);
+}
+@supports (text-box: trim-both cap alphabetic) {
+  .ui-as-doc__type { padding: 3.5px 4px; text-box: trim-both cap alphabetic; }
+}
+.ui-as-template:hover .ui-as-doc__page { transform: translateY(-2px); }
+.ui-as-template:hover .ui-as-doc__type { transform: translate(-1px, -3px); }
+
+/* Workspace initial and user initials */
+.ui-as-side__logo { font-size: 10.5px; font-weight: 500; color: var(--ink); }
+.ui-as-user__initials {
+  display: grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  font-size: 9.5px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+/* Scrim behind the drawer – only used on narrow screens */
+.ui-as-scrim { display: none; }
+
+/* ---------- Resizing ---------- */
+
+/* A 12px strip centred on the main area's edge; on hover a darker line runs along the page's edge, fading to nothing
+   at both ends – so it meets the rounded corners of the inset panel softly */
+.ui-as-resizer {
+  position: absolute;
+  z-index: 15;
+  top: calc(var(--bar-h, 0px) + var(--frame-gap));
+  bottom: var(--frame-gap);
+  width: 12px;
+  cursor: col-resize;
+  touch-action: none;
+  outline: none;
+}
+.ui-as-resizer[data-edge="left"] { left: calc(var(--side-w, 272px) - 6px); }
+/* Centred on the work area's left edge – inset it sits half a gap off the page, flat it touches it */
+.ui-as-resizer[data-edge="right"] { right: calc(var(--panel-w, 360px) - var(--frame-gap) / 2 - 6px); }
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-resizer[data-edge="right"] { right: calc(var(--panel-w, 360px) - 6px); }
+.ui-as-resizer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, var(--edge-active) 22%, var(--edge-active) 78%, transparent);
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+/* Exactly on a border: the page's left edge on the left, the work area's left edge on the right */
+.ui-as-resizer[data-edge="left"]::after { left: 6px; }
+.ui-as-resizer[data-edge="right"]::after { left: 6px; }
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-resizer[data-edge="right"]::after { left: 5px; }
+.ui-as-resizer:hover::after { opacity: 1; transition-delay: 100ms; }
+.ui-as-resizer:focus-visible::after, .ui-as-resizer[data-dragging]::after { opacity: 1; transition-delay: 0ms; }
+
+/* ---------- Work area on the right ---------- */
+
+/* Sits on the gray page like the sidebar, mirrored; the main area gives up its right gap to it */
+.ui-as-app[data-panel] > .ui-as-main { grid-column: 2; }
+.ui-as-app[data-panel="open"] > .ui-as-main { margin-right: 0; }
+/* Inset: the work area is a rounded white panel of its own, like the main area */
+.ui-as-panel {
+  grid-column: 3;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  /* Half the gap towards the main area, the full one to the window's edges */
+  width: calc(var(--panel-w, 360px) - 1.5 * var(--frame-gap));
+  min-height: 0;
+  margin: var(--frame-gap) var(--frame-gap) var(--frame-gap) calc(var(--frame-gap) / 2);
+  padding: 10px 10px 10px 12px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--panel);
+  transition: opacity 260ms ease, translate 420ms var(--ease), visibility 0s;
+}
+.ui-as-app[data-panel="closed"] > .ui-as-panel {
+  visibility: hidden;
+  opacity: 0;
+  translate: 16px 0;
+  transition: opacity 200ms ease, translate 420ms var(--ease), visibility 0s 420ms;
+}
+.ui-as-panel__head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  height: 28px;
+  padding-left: 6px;
+}
+.ui-as-panel__title { display: flex; align-items: center; gap: 8px; min-width: 0; overflow: hidden; font-size: 13px; font-weight: 500; color: var(--ink); white-space: nowrap; text-overflow: ellipsis; }
+/* A plain text heading needs a block box for its … */
+.ui-as-panel__title:not(:has(> *)) { display: block; }
+.ui-as-panel__body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; margin: 0 -2px; padding: 12px 2px 4px; }
+
+/* Its icon waits in the top right corner of the main area while it's closed */
+.ui-as-panel-open {
+  position: fixed;
+  z-index: 20;
+  top: calc(var(--frame-gap) + var(--as-head-edge) + (var(--as-head-h) - 28px) / 2);
+  right: calc(var(--frame-gap) + 9px);
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 200ms ease, visibility 0s 200ms;
+}
+.ui-as-app[data-panel="closed"] > .ui-as-panel-open {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 260ms ease 160ms, visibility 0s;
+}
+
+/* ---------- Header across the app ---------- */
+
+/* One bar over everything: a row of its own on top, split into the sidebar's, the page's and the work area's part */
+.ui-as-app[data-header] { --bar-h: var(--as-head-h); grid-template-rows: var(--bar-h) minmax(0, 1fr); }
+.ui-as-app[data-header] > .ui-as-bar--side { grid-area: 1 / 1; }
+.ui-as-app[data-header] > .ui-as-bar--main { grid-area: 1 / 2; }
+.ui-as-app[data-header] > .ui-as-bar--panel { grid-area: 1 / 3; }
+.ui-as-app[data-header] > .ui-as-side { grid-area: 2 / 1; }
+.ui-as-app[data-header] > .ui-as-main { grid-area: 2 / 2; margin-top: 0; }
+.ui-as-app[data-header] > .ui-as-panel { grid-area: 2 / 3; }
+.ui-as-bar {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+  height: var(--bar-h);
+  overflow: hidden;
+  transition: padding 420ms var(--ease), opacity 260ms ease;
+}
+.ui-as-bar--side { padding: 0 10px; }
+.ui-as-bar--side > :last-child { margin-left: auto; }
+.ui-as-bar--side > .ui-as-anchor { display: flex; min-width: 0; }
+.ui-as-app[data-header] > .ui-as-side > .ui-as-side__search { margin-top: 0; }
+.ui-as-bar--main { justify-content: space-between; gap: 12px; padding: 0 12px 0 18px; }
+.ui-as-bar--panel { justify-content: space-between; padding: 0 10px 0 16px; }
+.ui-as-bar__title { display: flex; align-items: center; gap: 6px; min-width: 0; font-size: 13px; font-weight: 500; color: var(--ink); white-space: nowrap; }
+.ui-as-bar__title > * { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.ui-as-bar__actions { display: flex; flex: none; align-items: center; gap: 2px; }
+.ui-as-bar__pick { display: flex; align-items: center; gap: 6px; min-width: 0; height: 30px; margin-left: -8px; padding: 0 8px; border-radius: calc(var(--aui-radius-sm, 5px) + 3px); color: var(--ink); }
+.ui-as-bar__pick > span { overflow: hidden; text-overflow: ellipsis; }
+.ui-as-bar__pick svg { color: var(--faint); }
+.ui-as-bar__pick:hover { background: var(--hover); }
+/* The sidebar's head – workspace and collapse – moves into the bar; the search field leads the sidebar */
+.ui-as-app[data-header] > .ui-as-side > .ui-as-side__head,
+.ui-as-app[data-header] > .ui-as-panel > .ui-as-panel__head { display: none; }
+.ui-as-app[data-header] > .ui-as-panel > .ui-as-panel__body { padding-top: 2px; }
+/* Folded away: the work area's part of the bar goes with it */
+.ui-as-app[data-header][data-panel="closed"] > .ui-as-bar--panel { opacity: 0; }
+.ui-as-app[data-header][data-panel="closed"] > .ui-as-bar--main { padding-right: 50px; }
+.ui-as-app[data-header] > :is(.ui-as-side-open, .ui-as-panel-open) { top: calc((var(--bar-h) - 28px) / 2); }
+
+/* A page that is just one centred block, e.g. an empty state */
+.ui-as-center { display: grid; place-items: center; min-height: 100%; padding: 48px 32px; }
+
+/* ---------- Double sidebar (rail), like Codex and ChatGPT ---------- */
+/* A column of icons on the gray page, and the chats in a light gray column inside the main area, split by a line */
+.ui-as-app[data-rail] { --rail-w: 52px; --side-col: calc(var(--rail-w) + var(--side-w, 272px)); }
+.ui-as-app[data-rail] > .ui-as-side { flex-direction: row; width: 100%; padding: 0; overflow: hidden; }
+.ui-as-app[data-rail] > .ui-as-resizer[data-edge="left"] { left: calc(var(--rail-w) + var(--side-w, 272px) - 6px); }
+.ui-as-rail { display: flex; flex: none; flex-direction: column; align-items: center; gap: 2px; width: var(--rail-w); min-height: 0; padding: calc(var(--frame-gap) + 4px) 0 calc(var(--frame-gap) + 2px); overflow-y: auto; scrollbar-width: none; }
+/* Many icons in a short window: the column scrolls, the account stays reachable at its end */
+.ui-as-rail::-webkit-scrollbar { display: none; }
+.ui-as-rail > .ui-as-anchor { display: flex; }
+.ui-as-rail__logo { display: grid; place-items: center; width: 30px; height: 30px; margin-bottom: 4px; border-radius: 9px; background: var(--panel); box-shadow: 0 0 0 0.5px var(--line-strong), 0 1px 2px rgba(0, 0, 0, 0.05); font-size: 12px; font-weight: 600; color: var(--ink); transition: box-shadow 140ms ease; }
+.ui-as-rail__logo:hover { box-shadow: 0 0 0 0.5px var(--line-strong), 0 2px 6px -2px rgba(0, 0, 0, 0.14); }
+/* [UGC Formats change] Minimal: the mark sits straight on the rail – no tile, no ring */
+.ui-as-rail :is(span, a).ui-as-rail__logo, .ui-as-rail :is(span, a).ui-as-rail__logo:hover { background: none; box-shadow: none; }
+.ui-as-rail a.ui-as-rail__logo { outline: none; }
+.ui-as-rail a.ui-as-rail__logo:focus-visible { box-shadow: 0 0 0 2px var(--aui-focus, rgba(77, 141, 255, 0.8)); }
+.ui-as-rail__item { position: relative; display: grid; flex: none; place-items: center; width: 34px; height: 34px; border-radius: calc(var(--aui-radius-sm, 5px) + 4px); color: var(--muted); transition: background-color 120ms ease, color 120ms ease; }
+.ui-as-rail__item:hover { background: var(--hover); color: var(--ink); }
+/* [UGC Formats change] Rail items can be links */
+a.ui-as-rail__item { text-decoration: none; outline-offset: 2px; }
+.ui-as-rail__item[aria-current="page"] { background: var(--select); color: var(--ink); }
+.ui-as-rail__dot { position: absolute; top: 7px; right: 7px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 2px var(--page); }
+.ui-as-rail__line { flex: none; width: 18px; height: 1px; margin: 6px 0; background: var(--line); }
+.ui-as-rail__spacer { flex: 1; }
+.ui-as-rail .ui-as-rail__account > .ui-as-user { flex: none; justify-content: center; width: 34px; height: 34px; padding: 0; }
+.ui-as-rail .ui-as-rail__account > .ui-as-user > svg, .ui-as-rail .ui-as-rail__account .ui-as-user__name { display: none; }
+.ui-as-rail .ui-as-rail__account > .ui-as-user > :is(img, .ui-as-user__initials) { width: 24px; height: 24px; }
+.ui-as-user-menu.ui-as-rail__account .ui-as-menu { width: 244px; }
+/* The chats: the main area's left part – between the gray page and the white page in tone, a line on their right */
+.ui-as-side__col {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  width: var(--side-w, 272px);
+  min-height: 0;
+  margin: var(--frame-gap) 0;
+  padding: 10px 8px 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel) 0 0 var(--radius-panel);
+  background: var(--side-tint);
+}
+.ui-as-app[data-rail] > .ui-as-main { border-left: 0; border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.ui-as-side__col > .ui-as-side__nav { margin-top: 12px; }
+.ui-as-project-menu .ui-as-menu { min-width: 220px; }
+
+/* ---------- Narrow: tablet and phone ---------- */
+/* Container queries on the app itself, so a scaled 1440 px preview keeps the desktop layout */
+
+@container ui-as (max-width: 900px) {
+  /* The main panel takes the whole width; the sidebar slides in over it as a drawer */
+  .ui-as-app > .ui-as-main { grid-row: 1; grid-column: 1 / -1; margin-left: var(--frame-gap); }
+  .ui-as-app > .ui-as-side {
+    position: absolute;
+    z-index: 50;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: min(264px, calc(100% - 56px));
+    padding: 10px 10px 10px 12px;
+    border-radius: 0 calc(var(--aui-radius-lg, 10px) + 8px) calc(var(--aui-radius-lg, 10px) + 8px) 0;
+    background: var(--page);
+    box-shadow: 0 0 0 0.5px var(--line-strong), 0 24px 48px -12px rgba(0, 0, 0, 0.28);
+  }
+  .ui-as-app:not([data-drawer]) > .ui-as-side {
+    visibility: hidden;
+    translate: calc(-100% - 24px) 0;
+    transition: translate 380ms var(--ease), visibility 0s 380ms;
+  }
+  .ui-as-app[data-drawer] > .ui-as-side {
+    visibility: visible;
+    opacity: 1;
+    translate: 0 0;
+    transition: translate 420ms var(--ease), visibility 0s;
+  }
+  /* The work area on the right becomes a drawer too, sliding in from the right */
+  .ui-as-app[data-panel] { --panel-col: 0px; }
+  .ui-as-app[data-panel] > .ui-as-main { grid-column: 1 / -1; margin-right: var(--frame-gap); }
+  .ui-as-app > .ui-as-panel {
+    /* Out of the grid: absolutely placed against the whole app, not the zero-width column it sits in on wide screens */
+    grid-area: auto;
+    position: absolute;
+    z-index: 50;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: min(360px, calc(100% - 56px));
+    margin: 0;
+    padding: 10px 12px 10px 12px;
+    border: 0;
+    border-radius: calc(var(--aui-radius-lg, 10px) + 8px) 0 0 calc(var(--aui-radius-lg, 10px) + 8px);
+    background: var(--panel);
+    box-shadow: 0 0 0 0.5px var(--line-strong), 0 24px 48px -12px rgba(0, 0, 0, 0.28);
+  }
+  .ui-as-app[data-panel="closed"] > .ui-as-panel {
+    translate: calc(100% + 24px) 0;
+    transition: translate 380ms var(--ease), visibility 0s 380ms;
+  }
+  .ui-as-app[data-panel="open"] > .ui-as-panel { visibility: visible; opacity: 1; translate: 0 0; transition: translate 420ms var(--ease), visibility 0s; }
+  .ui-as-app[data-panel="open"] > .ui-as-scrim { visibility: visible; opacity: 1; transition: opacity 300ms ease, visibility 0s; }
+  .ui-as-app > .ui-as-panel-open { right: calc(var(--frame-gap) + 9px); background: var(--panel); }
+  .ui-as-app > .ui-as-panel-open:hover { background: var(--chip); }
+  /* With the header: the page's part spans the bar; the sidebar's and work area's parts go into their drawers */
+  .ui-as-app[data-header] > .ui-as-main { grid-area: 2 / 1 / 3 / -1; }
+  .ui-as-app[data-header] > .ui-as-bar--main { grid-area: 1 / 1 / 2 / -1; padding-left: 50px; }
+  .ui-as-app[data-header][data-panel] > .ui-as-bar--main { padding-right: 50px; }
+  .ui-as-app[data-header] > :is(.ui-as-bar--side, .ui-as-bar--panel) { display: none; }
+  /* The drawers cover the full height, over the bar too – not just their grid row */
+  .ui-as-app[data-header] > :is(.ui-as-side, .ui-as-panel) { grid-area: auto; }
+  .ui-as-app[data-header] > .ui-as-side > .ui-as-side__head { display: flex; }
+  .ui-as-app[data-header] > .ui-as-side > .ui-as-side__search { margin-top: 12px; }
+  .ui-as-app[data-header] > .ui-as-panel > .ui-as-panel__head { display: flex; }
+  .ui-as-app[data-header] > .ui-as-panel > .ui-as-panel__body { padding-top: 12px; }
+  .ui-as-app > .ui-as-scrim {
+    display: block;
+    position: absolute;
+    z-index: 45;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.28);
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 300ms ease, visibility 0s 300ms;
+  }
+  .ui-as-app[data-drawer] > .ui-as-scrim { visibility: visible; opacity: 1; transition: opacity 300ms ease, visibility 0s; }
+  :where(.dark, [data-theme="dark"]) .ui-as-app > .ui-as-scrim { background: rgba(0, 0, 0, 0.55); }
+  /* The icon to open it always waits in the top left corner of the panel */
+  .ui-as-app:not([data-drawer]) > .ui-as-side-open {
+    visibility: visible;
+    opacity: 1;
+    transition: opacity 260ms ease 160ms, visibility 0s;
+  }
+  /* It stays put while the panel scrolls, so it gets the panel's color behind it */
+  .ui-as-app > .ui-as-side-open { left: calc(var(--frame-gap) + 9px); background: var(--panel); }
+  .ui-as-app > .ui-as-side-open:hover { background: var(--chip); }
+
+  /* Page parts: less padding, toolbars wrap */
+  .ui-as-page { padding: 46px 24px 48px; }
+  /* File cards fill the cells of the grids the screens switch to */
+  .ui-as-main .ui-as-file-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+  .ui-as-main .ui-as-file-grid .ui-as-template { width: 100%; }
+  .ui-as-main .ui-as-file-grid .ui-as-template__name { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .ui-as-main .ui-as-file-grid .ui-as-meta { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .ui-as-main .ui-as-file-grid .ui-as-meta svg { display: inline-block; vertical-align: -2px; }
+  .ui-as-toolbar { flex-wrap: wrap; row-gap: 10px; }
+  .ui-as-toolbar__right { flex-wrap: wrap; }
+  .ui-as-section-head[data-inline] { flex-wrap: wrap; row-gap: 12px; }
+}
+
+@container ui-as (max-width: 600px) {
+  .ui-as-app > * { --frame-gap: 6px; }
+  /* No room for a submenu beside its menu on a phone: it opens in place, under its item */
+  .ui-as-menu__subpanel { position: static; display: none; min-width: 0 !important; margin: 2px 0 4px; padding: 0 0 0 14px; border-radius: 0; background: none; box-shadow: none; }
+  .ui-as-menu__subpanel::before { display: none; }
+  .ui-as-menu__sub:is(:focus-within, [data-open]) > .ui-as-menu__subpanel { display: block; }
+  .ui-as-menu__sub:is(:focus-within, [data-open]) > .ui-as-menu__item > svg:last-child { transform: rotate(90deg); }
+  /* A short screen keeps the sidebar for its lists: What's new waits for a wider one */
+  .ui-as-news { display: none; }
+  .ui-as-app > .ui-as-main { border-radius: calc(var(--aui-radius-lg, 10px) + 1px); }
+  .ui-as-page { padding: 52px 16px 40px; }
+  .ui-as-page-title { font-size: 20px; line-height: 26px; }
+  .ui-as-section-head { margin-top: 32px; }
+  /* Toolbars: tabs on their own line, the tools below; search takes what is left */
+  .ui-as-toolbar__left, .ui-as-toolbar__right { width: 100%; }
+  .ui-as-toolbar__right .ui-as-search { order: 9; flex: 1 1 100%; width: auto !important; }
+  .ui-as-toolbar__right > .ui-buttonc:last-child { margin-left: auto; }
+  .ui-as-tabs { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .ui-as-tabs__tab { flex: none; }
+  /* div. – above the item's own padding, below a screen's own rule (e.g. Folder's) */
+  div.ui-as-empty { padding: 36px 18px 40px; }
+  .ui-as-popover--filter .ui-fmc { width: 300px; }
+  .ui-as-main .ui-as-file-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 10px; }
+  .ui-as-main .ui-as-file-grid .ui-as-template__preview { height: 128px; }
+}
+
+/* ----- Flat: no panel – the page runs edge to edge next to the sidebar, split by a hairline ----- */
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) { --frame-gap: 0px; --as-head-edge: 0px; }
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > * { --frame-gap: 0px; --as-head-edge: 0px; }
+
+/* Main area: no panel – it fills the rest of the app, a hairline on its left is the only edge */
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-main {
+  margin: 0;
+  border: 0;
+  border-left: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--panel);
+}
+/* Sidebar collapsed: nothing is left to divide */
+
+
+/* Work area on the right: flat too – a hairline on the main area's right is its edge */
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"]))[data-panel="open"] > .ui-as-main { border-right: 1px solid var(--line); }
+/* …and the same white as the main area – no frame of its own */
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-panel { width: var(--panel-w, 360px); margin: 0; padding: 10px 10px 10px 10px; border: 0; border-radius: 0; background: var(--panel); }
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-panel-open { right: 12px; }
+
+/* Header across the app: the page's and the work area's parts are white like the page, the sidebar's stays gray; no line under it –
+   only the page's side lines run on up through the bar */
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"]))[data-header] > .ui-as-bar--main { background: var(--panel); border-left: 1px solid var(--line); transition: padding 420ms var(--ease), border-color 260ms ease; }
+
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"]))[data-header][data-panel="open"] > .ui-as-bar--main { border-right: 1px solid var(--line); }
+/* The work area's part of the bar is white like the page's – only the sidebar's part stays gray */
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"]))[data-header] > .ui-as-bar--panel { background: var(--panel); }
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"]))[data-header] > .ui-as-side { padding-top: 2px; }
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"]))[data-header] > .ui-as-panel { padding-top: 12px; }
+
+/* The sidebar's rows line up with a page's 46px title on top */
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-side { padding: 10px 10px 10px 10px; }
+
+/* The icon that brings the sidebar back sits where the collapse icon was */
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-side-open { left: 12px; }
+
+@container ui-as (max-width: 900px) {
+  /* Narrow: the main area is the whole app; the drawer slides in flat with a hairline edge */
+  .ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-main { margin: 0; border-left: 0; }
+  .ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-side {
+    border-radius: 0;
+    box-shadow: 1px 0 0 var(--line), 0 24px 48px -12px rgba(0, 0, 0, 0.22);
+  }
+  .ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-side-open { left: 12px; }
+  .ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"]))[data-panel] > .ui-as-main { margin: 0; border-right: 0; }
+  .ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-panel {
+    border-radius: 0;
+    box-shadow: -1px 0 0 var(--line), 0 24px 48px -12px rgba(0, 0, 0, 0.22);
+  }
+  .ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-panel-open { right: 12px; }
+  .ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"]))[data-header] > .ui-as-bar--main { border-left: 0; border-right: 0; }
+}
+@container ui-as (max-width: 600px) {
+  .ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-main { border-radius: 0; }
+}
+
+/* ----- Work area with tabs, like Codex: a white work area extended upward in light gray – the tabs sit on the gray,
+   the active one a white pill, and the white sheet below runs to the panel's edges with only its top corners rounded ----- */
+.ui-as-app > .ui-as-panel[data-ws] {
+  --asw-tray: linear-gradient(rgba(0, 0, 0, 0.012), rgba(0, 0, 0, 0.012)), var(--panel);
+  padding: 0;
+  background: var(--asw-tray);
+}
+:where(.dark, [data-theme="dark"]) .ui-as-app > .ui-as-panel[data-ws] { --asw-tray: linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.12)), var(--panel); }
+.ui-as-app:is([data-layout="flat"], [data-shell="flat"] :not([data-layout="inset"])) > .ui-as-panel[data-ws] { padding: 0; background: var(--asw-tray); }
+.ui-as-app > .ui-as-panel[data-ws] > .ui-as-panel__head { display: flex; height: var(--as-head-h); padding: 0 6px 0 4px; }
+/* The white sheet runs to the panel's edges – only its top corners round off under the tabs; it scrolls up and down
+   only – wide content like a sheet scrolls sideways inside itself */
+.ui-as-app > .ui-as-panel[data-ws] > .ui-as-panel__body { overflow-x: hidden; overscroll-behavior: none; margin: 0; padding: 16px 14px 14px; border-radius: var(--aui-radius-lg, 10px) var(--aui-radius-lg, 10px) 0 0; background: var(--card); box-shadow: 0 -0.5px 0 var(--line), 0 -1px 2px rgba(0, 0, 0, 0.03); }
+/* With the header across the app the tabs stand in the bar's row, at the work area's top */
+@container ui-as (min-width: 901px) {
+  .ui-as-app[data-header] > .ui-as-panel[data-ws] { grid-area: 1 / 3 / 3 / 4; }
+}
+.ui-asw-bar { display: flex; flex: 0 1 auto; align-items: center; gap: 2px; min-width: 0; }
+.ui-asw-ptabs { display: flex; align-items: center; gap: 2px; min-width: 0; padding: 2px; overflow-x: auto; overscroll-behavior: none; scrollbar-width: none; font-weight: 400; }
+/* More tabs behind the end: it fades out */
+.ui-asw-ptabs[data-more] { mask-image: linear-gradient(90deg, #000 calc(100% - 16px), transparent); }
+.ui-asw-ptabs::-webkit-scrollbar { display: none; }
+.ui-asw-ptab-wrap { position: relative; display: flex; flex: 0 1 auto; min-width: 92px; border-radius: calc(var(--aui-radius-sm, 5px) + 2px); transition: background-color 140ms ease; }
+.ui-asw-ptab { display: inline-flex; flex: 0 1 auto; align-items: center; gap: 6px; width: 100%; min-width: 0; max-width: 156px; height: 28px; padding: 0 26px 0 10px; border-radius: calc(var(--aui-radius-sm, 5px) + 2px); font-size: 13px; color: var(--muted); transition: background-color 140ms ease, color 140ms ease; }
+.ui-asw-ptab > svg { flex: none; color: var(--muted); }
+.ui-asw-ptab-wrap:hover > .ui-asw-ptab { color: var(--ink); }
+.ui-asw-ptab-wrap:not([data-on]):hover { background: var(--hover); }
+/* The active tab: a white pill on the gray */
+.ui-asw-ptab-wrap[data-on] { background: var(--card); box-shadow: var(--card-shadow); }
+.ui-asw-ptab-wrap[data-on] > .ui-asw-ptab { color: var(--ink); }
+/* A faint vertical line between tabs, like Codex – it steps aside next to the active or hovered tab */
+.ui-asw-ptab-wrap + .ui-asw-ptab-wrap::before { content: ""; position: absolute; top: 8px; bottom: 8px; left: -1.5px; width: 1px; background: var(--line-strong); pointer-events: none; transition: opacity 140ms ease; }
+.ui-asw-ptab-wrap:is([data-on], :hover)::before, .ui-asw-ptab-wrap:is([data-on], :hover) + .ui-asw-ptab-wrap::before { opacity: 0; }
+.ui-asw-ptab:focus-visible { outline-offset: -2px; }
+/* A name that doesn't fit fades out at its end instead of an … – the fade sits in its right padding, so a name that
+   fits shows whole; the × has 28px of its own on the right, the name and its fade end before it */
+.ui-asw-ptab__name { min-width: 0; padding-right: 8px; overflow: hidden; white-space: nowrap; mask-image: linear-gradient(90deg, #000 calc(100% - 12px), transparent); }
+.ui-asw-ptab__name > * { display: inline; }
+.ui-asw-ptab__count { flex: none; margin-left: -6px; padding: 0 5px; border-radius: calc(var(--aui-radius-sm, 5px) - 1px); background: var(--chip); font-size: 11px; font-weight: 500; line-height: 16px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ui-asw-ptab__close { position: absolute; top: 6px; right: 5px; display: grid; place-items: center; width: 16px; height: 16px; border-radius: calc(var(--aui-radius-sm, 5px) - 1px); color: var(--muted); opacity: 0; transition: opacity 120ms ease, background-color 120ms ease; }
+.ui-asw-ptab-wrap:is(:hover, [data-on], :focus-within) > .ui-asw-ptab__close { opacity: 1; }
+.ui-asw-ptab__close:hover { background: var(--hover); color: var(--ink); }
+/* + at the end: a New tab */
+.ui-asw-ptab-new { display: grid; flex: none; place-items: center; width: 28px; height: 28px; border-radius: calc(var(--aui-radius-sm, 5px) + 2px); color: var(--muted); transition: background-color 140ms ease, color 140ms ease; }
+.ui-asw-ptab-new:hover { background: var(--hover); color: var(--ink); }
+.ui-asw-ptab-new:focus-visible { outline-offset: -2px; }
+@media (pointer: coarse) {
+  .ui-asw-ptab__close { opacity: 1; }
+  .ui-asw-ptab-new { width: 36px; height: 36px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ui-asw-ptab-wrap, .ui-asw-ptab, .ui-asw-ptab__close, .ui-asw-ptab-new { transition: none; }
+}
+
+/* Narrow: the icons and the chats slide in together as one drawer; the page is a whole panel again */
+@container ui-as (max-width: 900px) {
+  .ui-as-app[data-rail] > .ui-as-side { width: min(320px, calc(100% - 40px)); padding: 0; }
+  .ui-as-app[data-rail] .ui-as-side__col { flex: 1; width: auto; min-width: 0; margin: 0; padding: 10px 10px 10px 4px; border: 0; border-radius: 0; background: none; }
+  .ui-as-app[data-rail] > .ui-as-main { border-left: 1px solid var(--line); border-radius: var(--radius-panel); }
+}
+
+.ugcf-404-stack {
+  position: relative;
+  width: 148px;
+  height: 263px;
+}
+/* The tray: 3px of dark around the post, like the library's cards */
+.ugcf-404-card {
+  position: absolute;
+  inset: 0;
+  display: block;
+  padding: 3px;
+  border-radius: 21px;
+  background: #111113;
+  box-shadow: 0 18px 40px -12px rgb(0 0 0 / 0.7);
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms ease;
+}
+.ugcf-404-card__post {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid rgb(255 255 255 / 0.06);
+  background:
+    radial-gradient(120% 70% at 50% 0%, rgb(255 255 255 / 0.09), transparent 60%),
+    linear-gradient(180deg, #27272a, #131315 75%);
+}
+.ugcf-404-card__post--ghost { background: linear-gradient(180deg, #1f1f22, #131315); }
+
+/* Fanned out behind the front post; they spread a little more when you reach for it */
+.ugcf-404-card--left { transform: translateX(-46px) rotate(-11deg) scale(0.9); opacity: 0.55; }
+.ugcf-404-card--right { transform: translateX(46px) rotate(9deg) scale(0.9); opacity: 0.55; }
+.ugcf-404-stack:has(.ugcf-404-card--front:is(:hover, :focus-visible)) .ugcf-404-card--left {
+  transform: translateX(-62px) rotate(-15deg) scale(0.9);
+}
+.ugcf-404-stack:has(.ugcf-404-card--front:is(:hover, :focus-visible)) .ugcf-404-card--right {
+  transform: translateX(62px) rotate(13deg) scale(0.9);
+}
+
+.ugcf-404-card--front {
+  z-index: 1;
+  cursor: pointer;
+  outline: none;
+  transform: rotate(-2deg);
+  font: inherit;
+  border: 0;
+  animation: ugcf-404-bob 5s ease-in-out infinite;
+}
+.ugcf-404-card--front:hover { transform: rotate(0deg) translateY(-4px); animation-play-state: paused; }
+.ugcf-404-card--front:active { transform: rotate(0deg) translateY(-2px) scale(0.97); }
+.ugcf-404-card--front:focus-visible { box-shadow: 0 0 0 2px #0a0a0b, 0 0 0 4px rgb(255 255 255 / 0.5); }
+
+.ugcf-404-card__code {
+  margin-top: -14px;
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(180deg, #fafafa 30%, #71717a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+/* The hook as on-screen text: white boxes behind each line, the way creators caption their posts */
+.ugcf-404-card__hook {
+  position: absolute;
+  inset-inline: 10px;
+  bottom: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  animation: ugcf-404-hook 360ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.ugcf-404-card__hook > span {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: #fff;
+  color: #0a0a0b;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+@keyframes ugcf-404-bob {
+  0%, 100% { transform: rotate(-2deg) translateY(0); }
+  50% { transform: rotate(-1deg) translateY(-5px); }
+}
+@keyframes ugcf-404-hook {
+  from { opacity: 0; transform: translateY(6px) scale(0.96); filter: blur(3px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ugcf-404-card, .ugcf-404-card__hook { transition: none; animation: none; }
+}
+
+/* Colors and motion as variables – override them on .ui-button (see Theming in the docs) */
+.ui-button {
+  --ui-btn-ink: var(--aui-ink, #171717);
+  --ui-btn-on-ink: #fafafa;
+  --ui-btn-dark-top: #323137;
+  --ui-btn-dark-bottom: #201e25;
+  --ui-btn-dark-hover-top: #3c3b42;
+  --ui-btn-dark-hover-bottom: #29272f;
+  --ui-btn-edge-top: #4b4951;
+  --ui-btn-edge-mid: #31303a;
+  --ui-btn-edge-bottom: #18171b;
+  --ui-btn-ring: #0d0d0d;
+  --ui-btn-dark-shadow: rgba(0, 0, 0, 0.1);
+  --ui-btn-surface: var(--aui-surface, #ffffff);
+  --ui-btn-surface-hover: #fafafa;
+  --ui-btn-surface-shadow: rgba(0, 0, 0, 0.06);
+  --ui-btn-line: var(--aui-border, #e5e5e5);
+  --ui-btn-muted: var(--aui-muted, #737373);
+  --ui-btn-hover: #404040;
+  --ui-btn-fill: #f0f0f0;
+  --ui-btn-shine: rgba(255, 255, 255, 0.82);
+  --ui-btn-shine-on-ink: rgba(255, 255, 255, 0.95);
+  --ui-btn-danger: var(--aui-danger, #c4320a);
+  --ui-btn-danger-bg: #ffe9e6;
+  --ui-btn-focus: var(--aui-focus, rgba(0, 96, 226, 0.7));
+  --ui-btn-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ui-btn-load: 650ms;
+
+  --h: 40px;
+  --px: 16px;
+  --gap: 8px;
+  --fs: 14px;
+  --icon: 18px;
+  --radius: var(--aui-radius, 12px);
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap);
+  height: var(--h);
+  padding: 0 var(--px);
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  font-family: var(--aui-font, "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+  font-size: var(--fs);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  max-width: 100%;
+  min-width: 0;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms var(--ui-btn-ease),
+    opacity 160ms ease;
+}
+
+.ui-button[data-size="sm"] {
+  --h: 32px;
+  --px: 12px;
+  --gap: 6px;
+  --fs: 13px;
+  --icon: 16px;
+  --radius: calc(var(--aui-radius, 12px) - 2px);
+}
+.ui-button[data-size="lg"] {
+  --h: 48px;
+  --px: 20px;
+  --gap: 10px;
+  --fs: 15px;
+  --icon: 20px;
+  --radius: calc(var(--aui-radius, 12px) + 2px);
+}
+.ui-button[data-icon-only] {
+  width: var(--h);
+  padding: 0;
+}
+
+/* primary: like the send button */
+/* primary: a dark gradient with a light edge running down the border and a 1px ring */
+.ui-button[data-variant="primary"] {
+  background:
+    linear-gradient(var(--ui-btn-dark-top), var(--ui-btn-dark-bottom)) padding-box,
+    linear-gradient(var(--ui-btn-edge-top), var(--ui-btn-edge-mid), var(--ui-btn-edge-bottom)) border-box;
+  color: var(--ui-btn-on-ink);
+  box-shadow:
+    0 0 0 1px var(--ui-btn-ring),
+    0 2px 4px var(--ui-btn-dark-shadow);
+}
+.ui-button[data-variant="primary"]:hover:not(:disabled) {
+  background:
+    linear-gradient(var(--ui-btn-dark-hover-top), var(--ui-btn-dark-hover-bottom)) padding-box,
+    linear-gradient(var(--ui-btn-edge-top), var(--ui-btn-edge-mid), var(--ui-btn-edge-bottom)) border-box;
+}
+
+/* secondary: white with the card outline */
+.ui-button[data-variant="secondary"] {
+  background: var(--ui-btn-surface);
+  border-color: var(--ui-btn-line);
+  color: var(--ui-btn-ink);
+  box-shadow: 0 1px 2px var(--ui-btn-surface-shadow);
+}
+.ui-button[data-variant="secondary"]:hover:not(:disabled) {
+  background: var(--ui-btn-surface-hover);
+}
+
+/* ghost: a muted label, the gray layer appears on hover */
+.ui-button[data-variant="ghost"] {
+  background: transparent;
+  color: var(--ui-btn-muted);
+}
+.ui-button[data-variant="ghost"]:hover:not(:disabled) {
+  background: var(--ui-btn-fill);
+  color: var(--ui-btn-hover);
+}
+
+/* destructive: red label on a light red fill */
+.ui-button[data-variant="destructive"] {
+  background: var(--ui-btn-danger-bg);
+  color: var(--ui-btn-danger);
+}
+.ui-button[data-variant="destructive"]:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--ui-btn-danger-bg) 88%, var(--ui-btn-danger));
+}
+.ui-button[data-variant="destructive"] .ui-button__label::after {
+  --ui-btn-shine: rgba(255, 255, 255, 0.82);
+}
+
+.ui-button:active:not(:disabled):not([data-loading]) {
+  transform: scale(0.97);
+}
+.ui-button:focus-visible {
+  outline: 2px solid var(--ui-btn-focus);
+  outline-offset: 2px;
+}
+.ui-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.ui-button[data-loading] {
+  cursor: default;
+}
+
+.ui-button__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--icon);
+  height: var(--icon);
+}
+.ui-button__icon {
+  overflow: hidden;
+}
+.ui-button__icon > svg,
+.ui-button__icon > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.ui-button__icon > img {
+  object-fit: contain;
+}
+
+/* Morph: the button clips while its width glides; changed parts blur in */
+.ui-button {
+  overflow: clip;
+}
+.ui-button[data-ready] .ui-button__label {
+  animation: ui-button-label-in 480ms cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+.ui-button[data-ready] .ui-button__icon {
+  animation: ui-button-icon-in 520ms cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+
+/* Loading: a band sweeps across a copy of the label, like "Request approval" in the Chat Composer */
+/* A label too long for its parent ends in "…" – the full text shows on hover */
+.ui-button__label {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  /* Room for descenders now that the label clips */
+  line-height: normal;
+}
+.ui-button__label::after {
+  content: attr(data-text);
+  content: attr(data-text) / "";
+  position: absolute;
+  inset: 0;
+  white-space: nowrap;
+  color: transparent;
+  background: linear-gradient(90deg, transparent 38%, var(--ui-btn-shine) 50%, transparent 62%) 100% 0 / 300% 100%
+    no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  opacity: 0;
+  pointer-events: none;
+}
+.ui-button[data-variant="primary"] .ui-button__label::after {
+  --ui-btn-shine: var(--ui-btn-shine-on-ink);
+}
+.ui-button[data-loading] .ui-button__label {
+  color: color-mix(in srgb, currentColor 55%, transparent);
+}
+.ui-button[data-loading] .ui-button__label::after {
+  opacity: 1;
+  animation: ui-button-sweep calc(var(--ui-btn-load) * 1.6) linear infinite;
+}
+.ui-button__spinner {
+  animation: ui-button-spin 900ms linear infinite;
+}
+
+@keyframes ui-button-label-in {
+  from {
+    opacity: 0;
+    filter: blur(3px);
+    transform: translateY(25%);
+  }
+}
+@keyframes ui-button-icon-in {
+  from {
+    opacity: 0;
+    filter: blur(2px);
+    transform: scale(0.7);
+  }
+}
+
+@keyframes ui-button-spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes ui-button-sweep {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-button[data-ready] .ui-button__label,
+  .ui-button[data-ready] .ui-button__icon {
+    animation: none;
+  }
+  .ui-button {
+    transition-duration: 1ms;
+  }
+  .ui-button[data-loading] .ui-button__label::after {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* Dark mode: follows a .dark class or data-theme="dark" on any ancestor, e.g. <html> */
+:where(.dark, [data-theme="dark"]) .ui-button {
+  /* primary inverts: a light gradient with dark text */
+  --ui-btn-on-ink: #121213;
+  --ui-btn-dark-top: #f4f4f5;
+  --ui-btn-dark-bottom: #e4e4e7;
+  --ui-btn-dark-hover-top: #ffffff;
+  --ui-btn-dark-hover-bottom: #ececef;
+  --ui-btn-edge-top: #ffffff;
+  --ui-btn-edge-mid: #ececef;
+  --ui-btn-edge-bottom: #d4d4d8;
+  --ui-btn-ring: rgba(0, 0, 0, 0.6);
+  --ui-btn-dark-shadow: rgba(0, 0, 0, 0.4);
+  --ui-btn-shine-on-ink: rgba(255, 255, 255, 0.9);
+
+  --ui-btn-ink: var(--aui-ink, #ededed);
+  --ui-btn-surface: var(--aui-surface, #232326);
+  --ui-btn-surface-hover: #2a2a2d;
+  --ui-btn-surface-shadow: rgba(0, 0, 0, 0.4);
+  --ui-btn-line: var(--aui-border, rgba(255, 255, 255, 0.1));
+  --ui-btn-muted: var(--aui-muted, #8f8f8f);
+  --ui-btn-hover: #ededed;
+  --ui-btn-fill: rgba(255, 255, 255, 0.06);
+  --ui-btn-shine: rgba(237, 237, 237, 0.95);
+  --ui-btn-danger: var(--aui-danger, #ff8a7a);
+  --ui-btn-danger-bg: color-mix(in srgb, var(--aui-red, #ff6b5f) 16%, transparent);
+  --ui-btn-focus: var(--aui-focus, rgba(77, 141, 255, 0.8));
+}
+
+/* Colors and motion as variables – override them on .ui-ts */
+.ui-ts {
+  --ui-ts-card: var(--aui-overlay, #ffffff);
+  --ui-ts-line: var(--aui-border, #ececec);
+  --ui-ts-ink: var(--aui-ink, #171717);
+  --ui-ts-text: var(--aui-ink, #404040);
+  --ui-ts-muted: var(--aui-muted, #8f8f8f);
+  --ui-ts-faint: var(--aui-placeholder, #b5b5b5);
+  --ui-ts-button: var(--aui-subtle, #f0f0f0);
+  --ui-ts-button-hover: #e6e6e7;
+  --ui-ts-hairline: rgba(23, 23, 23, 0.14);
+  --ui-ts-success: var(--aui-success, #1e8a4f);
+  --ui-ts-danger: var(--aui-red, #f04438);
+  --ui-ts-shadow: var(--aui-shadow-popover, 0 0 0 1px var(--ui-ts-line), 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px -6px rgba(0, 0, 0, 0.1));
+  --ui-ts-focus: var(--aui-focus, rgba(0, 96, 226, 0.7));
+  --ui-ts-ease: var(--aui-ease, cubic-bezier(0.22, 1, 0.36, 1));
+  --ui-ts-width: 356px;
+  --ui-ts-offset: 24px;
+  position: fixed;
+  z-index: 9999;
+  box-sizing: border-box;
+  width: var(--ui-ts-width);
+  max-width: calc(100% - 2 * var(--ui-ts-offset));
+  margin: 0;
+  padding: 0;
+  font-family: var(--aui-font, "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--ui-ts-text);
+  -webkit-font-smoothing: antialiased;
+  outline: none;
+}
+.ui-ts[data-inline] { position: absolute; z-index: 20; --ui-ts-offset: 20px; }
+.ui-ts[data-empty] { pointer-events: none; }
+.ui-ts *, .ui-ts *::before, .ui-ts *::after { box-sizing: border-box; }
+:where(.ui-ts) button { margin: 0; padding: 0; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; }
+:where(.ui-ts) svg { display: block; flex: none; }
+.ui-ts button:focus-visible { outline: 2px solid var(--ui-ts-focus); outline-offset: 2px; }
+
+/* Corners and edge centers */
+.ui-ts[data-y="bottom"] { bottom: var(--ui-ts-offset); }
+.ui-ts[data-y="top"] { top: var(--ui-ts-offset); }
+.ui-ts[data-x="right"] { right: var(--ui-ts-offset); }
+.ui-ts[data-x="left"] { left: var(--ui-ts-offset); }
+.ui-ts[data-x="center"] { left: 50%; transform: translateX(-50%); }
+.ui-ts:not([data-inline])[data-y="bottom"] { bottom: max(var(--ui-ts-offset), env(safe-area-inset-bottom)); }
+
+.ui-ts__list { position: relative; margin: 0; padding: 0; list-style: none; }
+
+/* A toast: positioned by transform, sized by height – both glide */
+.ui-ts__toast {
+  position: absolute;
+  left: 0;
+  right: 0;
+  outline: none;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  transition: transform 440ms var(--ui-ts-ease), opacity 320ms ease, height 380ms var(--ui-ts-ease);
+}
+.ui-ts[data-y="bottom"] .ui-ts__toast { bottom: 0; transform-origin: 50% 0; }
+.ui-ts[data-y="top"] .ui-ts__toast { top: 0; transform-origin: 50% 100%; }
+.ui-ts__toast[data-removing] { pointer-events: none; transition: transform 380ms var(--ui-ts-ease), opacity 260ms ease, height 380ms var(--ui-ts-ease); }
+
+/* The swipe layer moves on its own, so the stack's transform never fights the finger */
+.ui-ts__swipe { position: relative; height: 100%; transition: transform 460ms cubic-bezier(0.34, 1.3, 0.64, 1), opacity 260ms ease; }
+.ui-ts__toast[data-swiping] { cursor: grabbing; }
+
+.ui-ts__card { position: relative; height: 100%; overflow: hidden; border-radius: calc(var(--aui-radius-lg, 16px) - 2px); background: var(--ui-ts-card); box-shadow: var(--ui-ts-shadow); }
+.ui-ts__toast:focus-visible .ui-ts__card { outline: 2px solid var(--ui-ts-focus); outline-offset: 2px; }
+
+/* Content is measured; the card clips it while it grows or shrinks */
+.ui-ts__content { display: flex; align-items: flex-start; gap: 10px; padding: 14px; transition: opacity 260ms ease; }
+.ui-ts__content[data-action] { padding-right: 10px; }
+/* Toasts behind the front one only show their edge */
+.ui-ts__toast[data-behind] .ui-ts__content,
+.ui-ts__toast[data-behind] .ui-ts__timer { opacity: 0; }
+
+.ui-ts__text { position: relative; flex: 1; min-width: 0; }
+.ui-ts__title { color: var(--ui-ts-ink); font-weight: 500; line-height: 20px; overflow-wrap: anywhere; }
+.ui-ts__desc { margin-top: 1px; font-size: 13px; line-height: 18px; color: var(--ui-ts-muted); overflow-wrap: anywhere; }
+/* Changed text slides in with a soft blur; the old text fades out on top */
+.ui-ts__copy[data-changed] { animation: ui-ts-text-in 300ms var(--ui-ts-ease) both; }
+.ui-ts__ghost { position: absolute; top: 0; left: 0; right: 0; pointer-events: none; animation: ui-ts-text-out 220ms ease both; }
+
+/* Status icon: one drawing that morphs from spinner to check or cross */
+.ui-ts__icon { display: grid; place-items: center; flex: none; width: 20px; height: 20px; color: var(--ui-ts-muted); transition: color 300ms ease; }
+.ui-ts__icon[data-type="success"] { color: var(--ui-ts-success); }
+.ui-ts__icon[data-type="error"] { color: var(--ui-ts-danger); }
+.ui-ts__icon[data-type="info"] { color: var(--ui-ts-ink); }
+.ui-ts__icon[data-type="custom"] { overflow: hidden; }
+.ui-ts__icon[data-type="custom"] > * { width: 18px; height: 18px; object-fit: contain; }
+.ui-ts__status { width: 18px; height: 18px; overflow: visible; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ui-ts__icon[data-type="success"] .ui-ts__status,
+.ui-ts__icon[data-type="error"] .ui-ts__status { animation: ui-ts-pop 460ms cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.ui-ts__spin { transform-box: fill-box; transform-origin: center; animation: ui-ts-spin 760ms linear infinite; animation-play-state: paused; }
+.ui-ts__icon[data-type="loading"] .ui-ts__spin { animation-play-state: running; }
+/* The arc closes into a quiet ring; the spin freezes where it is, so nothing jumps */
+.ui-ts__ring { stroke-dasharray: 1 0; stroke-opacity: 0.28; transition: stroke-dasharray 560ms var(--ui-ts-ease), stroke-opacity 360ms ease; }
+.ui-ts__icon[data-type="loading"] .ui-ts__ring { stroke-dasharray: 0.28 0.72; stroke-opacity: 1; }
+.ui-ts__mark { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; }
+.ui-ts__info { opacity: 0; transition: opacity 240ms ease; }
+.ui-ts__icon[data-type="success"] .ui-ts__check,
+.ui-ts__icon[data-type="error"] .ui-ts__x1,
+.ui-ts__icon[data-type="error"] .ui-ts__x2 { opacity: 1; stroke-dashoffset: 0; animation: ui-ts-draw 340ms var(--ui-ts-ease) 160ms both; }
+.ui-ts__icon[data-type="error"] .ui-ts__x2 { animation-delay: 260ms; }
+.ui-ts__icon[data-type="info"] .ui-ts__info { opacity: 1; }
+
+.ui-ts__action {
+  flex: none;
+  align-self: center;
+  height: 28px;
+  margin: -4px 0;
+  padding: 0 10px;
+  border-radius: calc(var(--aui-radius-sm, 7px) + 1px);
+  background: var(--ui-ts-button);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ui-ts-ink);
+  white-space: nowrap;
+  transition: background-color 160ms ease;
+}
+/* A long label shortens instead of squeezing the text or leaving the card */
+.ui-ts__action { flex: 0 1 auto; min-width: 0; max-width: 50%; }
+.ui-ts__action-label { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ui-ts__action:hover { background: var(--ui-ts-button-hover); }
+
+/* Close: a small round button on the corner, shown on hover and focus */
+.ui-ts__close {
+  position: absolute;
+  top: -7px;
+  left: -7px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--ui-ts-card);
+  box-shadow: 0 0 0 1px var(--ui-ts-line), 0 1px 3px rgba(0, 0, 0, 0.08);
+  color: var(--ui-ts-muted);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 160ms ease, transform 200ms var(--ui-ts-ease), color 160ms ease;
+}
+.ui-ts__close::before { content: ""; position: absolute; inset: -6px; }
+.ui-ts__close:hover { color: var(--ui-ts-ink); }
+.ui-ts__toast:not([data-behind]):hover .ui-ts__close,
+.ui-ts__toast:not([data-behind]):focus-within .ui-ts__close { opacity: 1; transform: none; }
+.ui-ts__glyph { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+
+/* The timer as a hairline – it stops whenever the timer does */
+.ui-ts__timer {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 0;
+  height: 1px;
+  background: var(--ui-ts-hairline);
+  transform-origin: left;
+  animation-name: ui-ts-timer;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+  transition: opacity 260ms ease;
+}
+
+.ui-ts__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@keyframes ui-ts-spin { to { transform: rotate(360deg); } }
+@keyframes ui-ts-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes ui-ts-pop { 0% { transform: scale(0.82); } 55% { transform: scale(1.08); } 100% { transform: scale(1); } }
+@keyframes ui-ts-timer { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+@keyframes ui-ts-text-in { from { opacity: 0; transform: translateY(4px); filter: blur(3px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes ui-ts-text-out { from { opacity: 1; } to { opacity: 0; transform: translateY(-4px); filter: blur(3px); } }
+
+/* Phones: full width along the edge with 12px gutters */
+@media (max-width: 600px) {
+  .ui-ts, .ui-ts[data-x] { left: 12px; right: 12px; width: auto; max-width: none; transform: none; }
+  .ui-ts[data-y="bottom"] { bottom: 12px; }
+  .ui-ts:not([data-inline])[data-y="bottom"] { bottom: max(12px, env(safe-area-inset-bottom)); }
+  .ui-ts[data-y="top"] { top: 12px; }
+}
+/* Touch screens: a visible close button with a big hit area, a taller action button */
+@media (hover: none) and (pointer: coarse) {
+  .ui-ts__toast:not([data-behind]) .ui-ts__close { opacity: 1; transform: none; }
+  .ui-ts__close { width: 24px; height: 24px; top: -8px; left: -8px; }
+  .ui-ts__close::before { inset: -8px; }
+  .ui-ts__action { height: 36px; margin: -8px -2px -8px 0; padding: 0 14px; border-radius: calc(var(--aui-radius-sm, 7px) + 3px); font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ui-ts *:not(.ui-ts__spin):not(.ui-ts__timer), .ui-ts *::before, .ui-ts *::after { animation: none !important; transition: none !important; }
+}
+
+/* Dark mode: follows a .dark class or data-theme="dark" on any ancestor, e.g. <html> */
+:where(.dark, [data-theme="dark"]) .ui-ts {
+  --ui-ts-card: var(--aui-overlay, #19191b);
+  --ui-ts-line: var(--aui-border, #2a2a2e);
+  --ui-ts-ink: var(--aui-ink, #ededed);
+  --ui-ts-text: var(--aui-ink, #c8c8cc);
+  --ui-ts-muted: var(--aui-muted, #8b8b92);
+  --ui-ts-faint: var(--aui-placeholder, #5c5c63);
+  --ui-ts-button: var(--aui-subtle, #26262a);
+  --ui-ts-button-hover: #2e2e33;
+  --ui-ts-hairline: rgba(255, 255, 255, 0.16);
+  --ui-ts-success: var(--aui-green, #5fc88a);
+  --ui-ts-danger: var(--aui-red, #ff6b5f);
+  --ui-ts-shadow: var(--aui-shadow-popover, 0 0 0 1px var(--ui-ts-line), 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 28px -6px rgba(0, 0, 0, 0.5));
+  --ui-ts-focus: var(--aui-focus, rgba(77, 141, 255, 0.8));
+}
+</style><link rel="preload" as="script" fetchPriority="low" href="/_next/static/immutable/chunks/2q37nf8k2iu2_.js"/><script src="/_next/static/immutable/chunks/311epy70r87fr.js" async=""></script><script src="/_next/static/immutable/chunks/3keucgnavi44l.js" async=""></script><script src="/_next/static/immutable/chunks/16n9e3l83wsh1.js" async=""></script><script src="/_next/static/immutable/chunks/0v-fhfk3imu-4.js" async=""></script><script src="/_next/static/immutable/chunks/38xk67t5thtet.js" async=""></script><script src="/_next/static/immutable/chunks/turbopack-3h_ctkfaeun7f.js" async=""></script><script src="/_next/static/immutable/chunks/42ths9sruvffu.js" async=""></script><script src="/_next/static/immutable/chunks/06vxc9e5-63jz.js" async=""></script><script src="/_next/static/immutable/chunks/3a6p8rytnvutf.js" async=""></script><script src="/_next/static/immutable/chunks/0mad2jq_iozzr.js" async=""></script><script src="/_next/static/immutable/chunks/2q7o0zh6o6vh2.js" async=""></script><script src="/_next/static/immutable/chunks/21ld2dzjerokt.js" async=""></script><script src="/_next/static/immutable/chunks/0amm-15r7hu1h.js" async=""></script><script src="/_next/static/immutable/chunks/3-f32tixv9mv7.js" async=""></script><script src="/_next/static/immutable/chunks/2rgejbqoxuw33.js" async=""></script><script src="https://clerk.ugcformats.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js" data-clerk-js-script="true" async="" crossorigin="anonymous" data-clerk-publishable-key="pk_live_Y2xlcmsudWdjZm9ybWF0cy5jb20k"></script><meta name="robots" content="noindex"/><meta name="next-size-adjust" content=""/><link rel="preload" href="https://clerk.ugcformats.com/npm/@clerk/ui@1/dist/ui.browser.js" as="script" crossorigin="anonymous"/><title>Page not found · UGC Formats</title><meta name="description" content="A library of real brand UGC from TikTok and Instagram – views, saves, hooks and transcripts, searchable by brand, creator, topic, hook and style."/><meta name="robots" content="noindex, follow"/><meta property="og:title" content="Page not found · UGC Formats"/><meta property="og:description" content="A library of real brand UGC from TikTok and Instagram – views, saves, hooks and transcripts, searchable by brand, creator, topic, hook and style."/><meta property="og:image" content="https://www.ugcformats.com/opengraph-image.jpg?opengraph-image.1v9kr2eh4qn13.jpg"/><meta property="og:image:type" content="image/jpeg"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="UGC Formats – steal the hooks behind billions of views: a library of real brand UGC posts from TikTok and Instagram"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Page not found · UGC Formats"/><meta name="twitter:description" content="A library of real brand UGC from TikTok and Instagram – views, saves, hooks and transcripts, searchable by brand, creator, topic, hook and style."/><meta name="twitter:image" content="https://www.ugcformats.com/twitter-image.jpg?twitter-image.1v9kr2eh4qn13.jpg"/><meta name="twitter:image:alt" content="UGC Formats – steal the hooks behind billions of views: a library of real brand UGC posts from TikTok and Instagram"/><meta name="twitter:image:type" content="image/jpeg"/><meta name="twitter:image:width" content="1200"/><meta name="twitter:image:height" content="630"/><link rel="icon" href="/icon.svg?icon.17ast1dy2b9hn.svg" sizes="any" type="image/svg+xml"/><script>try{if(localStorage.getItem("ugcf-mcp-hidden")&&/(?:^|; )__client_uat(?:_[^=]*)?=[1-9]/.test(document.cookie))document.documentElement.setAttribute("data-mcp-hidden","")}catch(e){}</script><script src="/_next/static/immutable/chunks/0c0hxoamwjsbw.js" noModule=""></script></head><body class="h-screen overflow-hidden bg-zinc-950 text-zinc-100"><div hidden=""><!--$--><!--/$--></div><!--&--><!--&--><div class="ui-as ui-as-app" style="--side-w:min(380px, max(240px, calc(180px + 4.166666666666666vw)));--panel-w:360px" data-rail=""><button class="ui-as-icon-btn ui-as-side-open" type="button" aria-label="Open sidebar" tabindex="-1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" color="currentColor" class="" stroke-width="1.9" stroke="currentColor" aria-hidden="true"><path d="M2 12C2 8.31087 2 6.4663 2.81382 5.15877C3.1149 4.67502 3.48891 4.25427 3.91891 3.91554C5.08116 3 6.72077 3 10 3H14C17.2792 3 18.9188 3 20.0811 3.91554C20.5111 4.25427 20.8851 4.67502 21.1862 5.15877C22 6.4663 22 8.31087 22 12C22 15.6891 22 17.5337 21.1862 18.8412C20.8851 19.325 20.5111 19.7457 20.0811 20.0845C18.9188 21 17.2792 21 14 21H10C6.72077 21 5.08116 21 3.91891 20.0845C3.48891 19.7457 3.1149 19.325 2.81382 18.8412C2 17.5337 2 15.6891 2 12Z" stroke="currentColor" stroke-width="1.9"></path><path d="M9.5 3L9.5 21" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"></path><path d="M5 7H6M5 10H6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"></path></svg></button><div class="ui-as-scrim" aria-hidden="true"></div><aside class="ui-as-side"><nav class="ui-as-rail" aria-label="Apps"><span class="ui-as-rail__ws"><a class="ui-as-rail__logo" aria-label="UGC Formats – home" title="UGC Formats" href="/"><svg class="h-5 w-auto" viewBox="0 0 88 97" fill="currentColor" aria-hidden="true" focusable="false"><path d="M72.784 19.1182C66.2386 8.11079 54.3917 0.591909 40.7363 0.0369979V0.10839C39.5905 -0.0441291 38.4903 -0.0279036 37.4718 0.10839V0.0369979C23.8196 0.591909 11.9727 8.11079 5.42738 19.1182C-0.48791 29.0676 -0.0471999 38.6309 0.0442063 40.4871H78.1672C78.1998 39.8121 78.967 29.5154 72.784 19.1182ZM17.147 37.242H3.31198C3.5764 31.4268 5.26415 25.7641 8.23812 20.7699C8.28709 20.6855 8.33932 20.6044 8.38829 20.52C11.3002 21.7175 14.8618 22.7397 18.9033 23.5347C17.875 27.7696 17.258 32.3906 17.147 37.242ZM10.236 17.7682C13.1414 13.8481 16.8401 10.5316 21.084 8.07185C23.4214 6.71865 25.8991 5.63803 28.4715 4.84623C24.7957 8.44504 21.763 13.8579 19.7618 20.3967C16.1513 19.7055 12.9194 18.8164 10.236 17.7682ZM37.4718 37.242H20.4147C20.5257 32.6372 21.1068 28.1979 22.1155 24.0961C26.7903 24.8328 31.9842 25.2709 37.4718 25.3422V37.242ZM37.4718 22.0972C32.3857 22.029 27.4693 21.6299 23.0002 20.9516C23.911 18.057 25.0536 15.3733 26.4084 12.9752C29.539 7.43906 33.4173 4.09986 37.4718 3.39243V22.0972ZM51.7997 12.9752C53.1578 15.3733 54.3003 18.057 55.2111 20.9516C50.742 21.6299 45.8257 22.029 40.7363 22.0972V3.39243C44.7908 4.09986 48.6691 7.43906 51.7997 12.9752ZM40.7363 37.242V25.3422C46.2239 25.2709 51.4178 24.8328 56.0925 24.0994C57.1045 28.2012 57.6889 32.6405 57.7966 37.242H40.7363ZM49.7366 4.84623C52.309 5.63803 54.7867 6.71865 57.1241 8.07185C61.3713 10.5316 65.0667 13.8449 67.9721 17.7682C65.2887 18.8164 62.0568 19.7055 58.4463 20.3967C56.4484 13.8579 53.4157 8.44504 49.7366 4.84623ZM61.0644 37.242C60.9501 32.3906 60.3364 27.7696 59.3081 23.5347C63.3496 22.7429 66.9079 21.7175 69.8198 20.52C69.872 20.6044 69.9243 20.6888 69.9732 20.7732C72.9472 25.7641 74.635 31.4268 74.8994 37.242H61.0644Z"></path><path d="M0.460144 44.1677C1.88078 55.4971 8.16286 65.3154 17.1526 71.4702V96.6169H60.5504V76.8825H78.2008V55.9888H87.4154L79.0545 44.1677H0.460144Z"></path></svg></a></span><span class="ui-as-rail__line" aria-hidden="true"></span><a class="ui-as-rail__item" aria-label="Viral formats" title="Viral formats" aria-current="page" href="/"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" color="currentColor" class="" stroke-width="1.9" stroke="currentColor" aria-hidden="true"><path d="M3.88884 9.66294C4.39329 10 5.09552 10 6.49998 10C7.90445 10 8.60668 10 9.11113 9.66294C9.32951 9.51702 9.51701 9.32952 9.66292 9.11114C9.99998 8.60669 9.99998 7.90446 9.99998 6.5C9.99998 5.09554 9.99998 4.39331 9.66292 3.88886C9.51701 3.67048 9.32951 3.48298 9.11113 3.33706C8.60668 3 7.90445 3 6.49998 3C5.09552 3 4.39329 3 3.88884 3.33706C3.67046 3.48298 3.48296 3.67048 3.33705 3.88886C2.99998 4.39331 2.99998 5.09554 2.99998 6.5C2.99998 7.90446 2.99998 8.60669 3.33705 9.11114C3.48296 9.32952 3.67046 9.51702 3.88884 9.66294Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"></path><path d="M14.8888 9.66294C15.3933 10 16.0955 10 17.5 10C18.9044 10 19.6067 10 20.1111 9.66294C20.3295 9.51702 20.517 9.32952 20.6629 9.11114C21 8.60669 21 7.90446 21 6.5C21 5.09554 21 4.39331 20.6629 3.88886C20.517 3.67048 20.3295 3.48298 20.1111 3.33706C19.6067 3 18.9044 3 17.5 3C16.0955 3 15.3933 3 14.8888 3.33706C14.6705 3.48298 14.483 3.67048 14.337 3.88886C14 4.39331 14 5.09554 14 6.5C14 7.90446 14 8.60669 14.337 9.11114C14.483 9.32952 14.6705 9.51702 14.8888 9.66294Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"></path><path d="M3.88884 20.6629C4.39329 21 5.09552 21 6.49998 21C7.90445 21 8.60668 21 9.11113 20.6629C9.32951 20.517 9.51701 20.3295 9.66292 20.1111C9.99998 19.6067 9.99998 18.9045 9.99998 17.5C9.99998 16.0955 9.99998 15.3933 9.66292 14.8889C9.51701 14.6705 9.32951 14.483 9.11113 14.3371C8.60668 14 7.90445 14 6.49998 14C5.09552 14 4.39329 14 3.88884 14.3371C3.67046 14.483 3.48296 14.6705 3.33705 14.8889C2.99998 15.3933 2.99998 16.0955 2.99998 17.5C2.99998 18.9045 2.99998 19.6067 3.33705 20.1111C3.48296 20.3295 3.67046 20.517 3.88884 20.6629Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"></path><path d="M14.8888 20.6629C15.3933 21 16.0955 21 17.5 21C18.9044 21 19.6067 21 20.1111 20.6629C20.3295 20.517 20.517 20.3295 20.6629 20.1111C21 19.6067 21 18.9045 21 17.5C21 16.0955 21 15.3933 20.6629 14.8889C20.517 14.6705 20.3295 14.483 20.1111 14.3371C19.6067 14 18.9044 14 17.5 14C16.0955 14 15.3933 14 14.8888 14.3371C14.6705 14.483 14.483 14.6705 14.337 14.8889C14 15.3933 14 16.0955 14 17.5C14 18.9045 14 19.6067 14.337 20.1111C14.483 20.3295 14.6705 20.517 14.8888 20.6629Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"></path></svg></a><a class="ui-as-rail__item" aria-label="Resources" title="Resources" href="/resources"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" color="currentColor" class="" stroke-width="1.9" stroke="currentColor" aria-hidden="true"><path d="M7.99978 3.5H6.60021C4.43183 3.5 3.34764 3.5 2.67399 4.17362C2.00034 4.84724 2.00029 5.93144 2.00021 8.09982L2 13.3998C1.99992 15.5684 1.99987 16.6526 2.67353 17.3263C3.34719 18 4.43146 18 6.6 18H8.95042C10.4329 18 11.7092 19.0464 11.9999 20.5V5.5C11.0556 4.24097 9.99989 3.5 7.99978 3.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"></path><path d="M16.0001 3.5H17.3997C19.5681 3.5 20.6523 3.5 21.3259 4.17362C21.9996 4.84724 21.9996 5.93144 21.9997 8.09982L21.9999 13.3998C22 15.5684 22 16.6526 21.3264 17.3263C20.6527 18 19.5684 18 17.3999 18H15.0495C13.567 18 12.2907 19.0464 12 20.5V5.5C12.9443 4.24097 14 3.5 16.0001 3.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"></path></svg></a><a class="ui-as-rail__item" aria-label="Bookmarks" title="Bookmarks" href="/saved"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" color="currentColor" class="" stroke-width="1.9" stroke="currentColor" aria-hidden="true"><path d="M4.5 18.212V8.23515C4.5 5.53157 4.5 4.17979 5.32376 3.33989C6.14752 2.5 7.47335 2.5 10.125 2.5H13.875C16.5267 2.5 17.8525 2.5 18.6762 3.33989C19.5 4.17979 19.5 5.53158 19.5 8.23515V18.212C19.5 20.1274 19.5 21.0852 18.8987 21.4076C18.2975 21.7301 17.5234 21.1875 15.9753 20.1024L14.1245 18.805C13.0964 18.0843 12.5824 17.724 12 17.724C11.4176 17.724 10.9036 18.0843 9.87552 18.805L8.02469 20.1024C6.47657 21.1875 5.70252 21.7301 5.10126 21.4076C4.5 21.0852 4.5 20.1274 4.5 18.212Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"></path><path d="M10 7H14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"></path></svg></a><span class="ui-as-rail__spacer"></span><span class="ugcf-rail-account" aria-hidden="true"></span></nav><div class="ui-as-side__col"><header class="ui-as-side__head"><span class="ui-as-side__workspace" style="cursor:default"><span class="ui-as-side__name">Not found</span></span><span class="ui-as-side__tools"></span></header><nav class="ui-as-side__nav ugcf-fade-more" aria-label="Not found"><nav aria-label="Try instead" class="ugcf-sidenav"><a class="ui-as-side__item" href="/"><span class="ui-as-side__text">Viral formats</span></a><a class="ui-as-side__item" href="/brands"><span class="ui-as-side__text">Brands</span></a><a class="ui-as-side__item" href="/creators"><span class="ui-as-side__text">Creators</span></a><a class="ui-as-side__item" href="/resources"><span class="ui-as-side__text">Resources</span></a><a class="ui-as-side__item" href="/saved"><span class="ui-as-side__text">Bookmarks</span></a></nav></nav></div></aside><div class="ui-as-resizer" data-edge="left" role="separator" aria-orientation="vertical" aria-label="Resize sidebar" aria-valuenow="240" aria-valuemin="220" aria-valuemax="380" tabindex="0"></div><main class="ui-as-main"><div class="flex h-full min-h-0 flex-col"><div class="ugcf-scroller ugcf-fade-more min-h-0 flex-1 overflow-x-hidden overflow-y-auto overscroll-none"><div class="ui-as-page flex min-h-full flex-col"><div class="flex flex-1 flex-col items-center justify-center px-2 pb-16 pt-6 text-center"><div class="ugcf-404-stack"><span class="ugcf-404-card ugcf-404-card--left" aria-hidden="true"><span class="ugcf-404-card__post ugcf-404-card__post--ghost"><span class="absolute left-3 top-3 h-2 w-7 rounded-full bg-white/10"></span><span class="absolute inset-x-3 bottom-7 h-2 rounded-full bg-white/[0.07]"></span><span class="absolute bottom-3 left-3 h-2 w-14 rounded-full bg-white/[0.07]"></span></span></span><span class="ugcf-404-card ugcf-404-card--right" aria-hidden="true"><span class="ugcf-404-card__post ugcf-404-card__post--ghost"><span class="absolute left-3 top-3 h-2 w-7 rounded-full bg-white/10"></span><span class="absolute inset-x-3 bottom-7 h-2 rounded-full bg-white/[0.07]"></span><span class="absolute bottom-3 left-3 h-2 w-14 rounded-full bg-white/[0.07]"></span></span></span><button type="button" class="ugcf-404-card ugcf-404-card--front" aria-label="Another hook for this post" title="Try another hook"><span class="ugcf-404-card__post"><span class="absolute left-3 top-2.5 flex items-center gap-1 text-[13px] font-bold tabular-nums text-white [text-shadow:0_1px_3px_rgb(0_0_0/0.6)]"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" color="currentColor" class="" stroke-width="2.4" stroke="currentColor" aria-hidden="true"><path d="M2 8C2 8 6.47715 3 12 3C17.5228 3 22 8 22 8" stroke="currentColor" stroke-linecap="round" stroke-width="2.4"></path><path d="M21.544 13.045C21.848 13.4713 22 13.6845 22 14C22 14.3155 21.848 14.5287 21.544 14.955C20.1779 16.8706 16.6892 21 12 21C7.31078 21 3.8221 16.8706 2.45604 14.955C2.15201 14.5287 2 14.3155 2 14C2 13.6845 2.15201 13.4713 2.45604 13.045C3.8221 11.1294 7.31078 7 12 7C16.6892 7 20.1779 11.1294 21.544 13.045Z" stroke="currentColor" stroke-width="2.4"></path><path d="M15 14C15 12.3431 13.6569 11 12 11C10.3431 11 9 12.3431 9 14C9 15.6569 10.3431 17 12 17C13.6569 17 15 15.6569 15 14Z" stroke="currentColor" stroke-width="2.4"></path></svg>0</span><span class="ugcf-404-card__code">404</span><span class="ugcf-404-card__hook"><span>POV: you followed a link to nowhere</span></span><span class="absolute inset-x-3 bottom-2.5 truncate text-left text-[11px] font-medium text-white/60">@nowhere · original sound</span></span></button></div><h1 class="mt-9 text-[15px] font-medium text-zinc-100">This one didn&#x27;t go viral</h1><p class="mt-1.5 max-w-[400px] text-[13px] leading-5 text-zinc-400 [text-wrap:balance]">There&#x27;s no page at this address – the link may be broken, or the post was taken down. Thousands of formats that did take off are one click away.</p><div class="mt-5 flex flex-wrap justify-center gap-2"><button type="button" class="ui-button" data-variant="primary" data-size="sm"><span class="ui-button__icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" color="currentColor" class="" stroke-width="1.9" stroke="currentColor"><path d="M3.88884 9.66294C4.39329 10 5.09552 10 6.49998 10C7.90445 10 8.60668 10 9.11113 9.66294C9.32951 9.51702 9.51701 9.32952 9.66292 9.11114C9.99998 8.60669 9.99998 7.90446 9.99998 6.5C9.99998 5.09554 9.99998 4.39331 9.66292 3.88886C9.51701 3.67048 9.32951 3.48298 9.11113 3.33706C8.60668 3 7.90445 3 6.49998 3C5.09552 3 4.39329 3 3.88884 3.33706C3.67046 3.48298 3.48296 3.67048 3.33705 3.88886C2.99998 4.39331 2.99998 5.09554 2.99998 6.5C2.99998 7.90446 2.99998 8.60669 3.33705 9.11114C3.48296 9.32952 3.67046 9.51702 3.88884 9.66294Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"></path><path d="M14.8888 9.66294C15.3933 10 16.0955 10 17.5 10C18.9044 10 19.6067 10 20.1111 9.66294C20.3295 9.51702 20.517 9.32952 20.6629 9.11114C21 8.60669 21 7.90446 21 6.5C21 5.09554 21 4.39331 20.6629 3.88886C20.517 3.67048 20.3295 3.48298 20.1111 3.33706C19.6067 3 18.9044 3 17.5 3C16.0955 3 15.3933 3 14.8888 3.33706C14.6705 3.48298 14.483 3.67048 14.337 3.88886C14 4.39331 14 5.09554 14 6.5C14 7.90446 14 8.60669 14.337 9.11114C14.483 9.32952 14.6705 9.51702 14.8888 9.66294Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"></path><path d="M3.88884 20.6629C4.39329 21 5.09552 21 6.49998 21C7.90445 21 8.60668 21 9.11113 20.6629C9.32951 20.517 9.51701 20.3295 9.66292 20.1111C9.99998 19.6067 9.99998 18.9045 9.99998 17.5C9.99998 16.0955 9.99998 15.3933 9.66292 14.8889C9.51701 14.6705 9.32951 14.483 9.11113 14.3371C8.60668 14 7.90445 14 6.49998 14C5.09552 14 4.39329 14 3.88884 14.3371C3.67046 14.483 3.48296 14.6705 3.33705 14.8889C2.99998 15.3933 2.99998 16.0955 2.99998 17.5C2.99998 18.9045 2.99998 19.6067 3.33705 20.1111C3.48296 20.3295 3.67046 20.517 3.88884 20.6629Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"></path><path d="M14.8888 20.6629C15.3933 21 16.0955 21 17.5 21C18.9044 21 19.6067 21 20.1111 20.6629C20.3295 20.517 20.517 20.3295 20.6629 20.1111C21 19.6067 21 18.9045 21 17.5C21 16.0955 21 15.3933 20.6629 14.8889C20.517 14.6705 20.3295 14.483 20.1111 14.3371C19.6067 14 18.9044 14 17.5 14C16.0955 14 15.3933 14 14.8888 14.3371C14.6705 14.483 14.483 14.6705 14.337 14.8889C14 15.3933 14 16.0955 14 17.5C14 18.9045 14 19.6067 14.337 20.1111C14.483 20.3295 14.6705 20.517 14.8888 20.6629Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"></path></svg></span><span class="ui-button__label" data-text="Browse viral formats" dir="auto">Browse viral formats</span></button><button type="button" class="ui-button" data-variant="secondary" data-size="sm"><span class="ui-button__label" data-text="Go back" dir="auto">Go back</span></button></div></div><footer class="ugcf-footer mt-16 border-t border-white/[0.08] pt-10 pb-5 text-xs text-zinc-500"><div class="grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 lg:grid-cols-[minmax(0,1.4fr)_repeat(4,minmax(0,1fr))]"><div class="col-span-2 max-w-xs sm:col-span-3 lg:col-span-1"><a class="inline-flex items-center gap-2.5 text-sm font-medium text-zinc-200 transition-colors hover:text-zinc-50" href="/"><svg class="h-5 w-auto" viewBox="0 0 88 97" fill="currentColor" aria-hidden="true" focusable="false"><path d="M72.784 19.1182C66.2386 8.11079 54.3917 0.591909 40.7363 0.0369979V0.10839C39.5905 -0.0441291 38.4903 -0.0279036 37.4718 0.10839V0.0369979C23.8196 0.591909 11.9727 8.11079 5.42738 19.1182C-0.48791 29.0676 -0.0471999 38.6309 0.0442063 40.4871H78.1672C78.1998 39.8121 78.967 29.5154 72.784 19.1182ZM17.147 37.242H3.31198C3.5764 31.4268 5.26415 25.7641 8.23812 20.7699C8.28709 20.6855 8.33932 20.6044 8.38829 20.52C11.3002 21.7175 14.8618 22.7397 18.9033 23.5347C17.875 27.7696 17.258 32.3906 17.147 37.242ZM10.236 17.7682C13.1414 13.8481 16.8401 10.5316 21.084 8.07185C23.4214 6.71865 25.8991 5.63803 28.4715 4.84623C24.7957 8.44504 21.763 13.8579 19.7618 20.3967C16.1513 19.7055 12.9194 18.8164 10.236 17.7682ZM37.4718 37.242H20.4147C20.5257 32.6372 21.1068 28.1979 22.1155 24.0961C26.7903 24.8328 31.9842 25.2709 37.4718 25.3422V37.242ZM37.4718 22.0972C32.3857 22.029 27.4693 21.6299 23.0002 20.9516C23.911 18.057 25.0536 15.3733 26.4084 12.9752C29.539 7.43906 33.4173 4.09986 37.4718 3.39243V22.0972ZM51.7997 12.9752C53.1578 15.3733 54.3003 18.057 55.2111 20.9516C50.742 21.6299 45.8257 22.029 40.7363 22.0972V3.39243C44.7908 4.09986 48.6691 7.43906 51.7997 12.9752ZM40.7363 37.242V25.3422C46.2239 25.2709 51.4178 24.8328 56.0925 24.0994C57.1045 28.2012 57.6889 32.6405 57.7966 37.242H40.7363ZM49.7366 4.84623C52.309 5.63803 54.7867 6.71865 57.1241 8.07185C61.3713 10.5316 65.0667 13.8449 67.9721 17.7682C65.2887 18.8164 62.0568 19.7055 58.4463 20.3967C56.4484 13.8579 53.4157 8.44504 49.7366 4.84623ZM61.0644 37.242C60.9501 32.3906 60.3364 27.7696 59.3081 23.5347C63.3496 22.7429 66.9079 21.7175 69.8198 20.52C69.872 20.6044 69.9243 20.6888 69.9732 20.7732C72.9472 25.7641 74.635 31.4268 74.8994 37.242H61.0644Z"></path><path d="M0.460144 44.1677C1.88078 55.4971 8.16286 65.3154 17.1526 71.4702V96.6169H60.5504V76.8825H78.2008V55.9888H87.4154L79.0545 44.1677H0.460144Z"></path></svg>UGC Formats</a><p class="mt-3 leading-relaxed">Real brand UGC – views, saves, hooks and transcripts, by brand, creator, topic, hook and style.</p></div><nav aria-label="Library" class="min-w-0"><h2 class="text-xs font-medium text-zinc-300">Library</h2><ul class="mt-3 flex flex-col gap-2"><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/">Viral formats</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/brands">Brands</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/creators">Creators</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/resources">Resources</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/blog">Articles</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/mcp">Connect to AI</a></li></ul></nav><nav aria-label="Topics" class="min-w-0"><h2 class="text-xs font-medium text-zinc-300">Topics</h2><ul class="mt-3 flex flex-col gap-2"><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/topics/shopping">Shopping</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/topics/study-tools">Study tools</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/topics/skincare">Skincare</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/topics/home-kitchen">Home &amp; kitchen</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/topics/haircare">Haircare</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/topics/photo-editing">Photo editing</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/topics/makeup">Makeup</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/topics/social">Social</a></li><li><a class="text-zinc-400 transition-colors hover:text-zinc-200" href="/topics">All topics<!-- --> →</a></li></ul></nav><nav aria-label="Hooks" class="min-w-0"><h2 class="text-xs font-medium text-zinc-300">Hooks</h2><ul class="mt-3 flex flex-col gap-2"><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/hooks/showcase">Showcase</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/hooks/tutorial">Tutorial</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/hooks/relatable-meme">Relatable meme</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/hooks/listicle">Listicle</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/hooks/review">Review</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/hooks/skit">Skit</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/hooks/unboxing">Unboxing</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/hooks/routine">Routine</a></li><li><a class="text-zinc-400 transition-colors hover:text-zinc-200" href="/hooks">All hooks<!-- --> →</a></li></ul></nav><nav aria-label="Styles" class="min-w-0"><h2 class="text-xs font-medium text-zinc-300">Styles</h2><ul class="mt-3 flex flex-col gap-2"><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/styles/photo-carousel">Photo carousel</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/styles/talking-head">Talking head</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/styles/text-overlay">Text overlay</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/styles/trending-audio">Trending audio</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/styles/screen-recording">Screen recording</a></li><li class="truncate"><a class="transition-colors hover:text-zinc-200" href="/styles/voiceover-b-roll">Voiceover + B-roll</a></li><li><a class="text-zinc-400 transition-colors hover:text-zinc-200" href="/styles">All styles<!-- --> →</a></li></ul></nav></div><div class="ugcf-footer__legal mt-10 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-t border-white/[0.06] pt-5"><p>UGC Formats<!-- --> · Public TikTok and Instagram data · Not affiliated with TikTok or Instagram</p><nav aria-label="Legal" class="flex flex-wrap items-center gap-x-4 gap-y-1"><a class="transition-colors hover:text-zinc-200" href="/privacy">Privacy</a><a class="transition-colors hover:text-zinc-200" href="/terms">Terms</a><a class="transition-colors hover:text-zinc-200" href="/cookies">Cookies</a><button type="button" class="transition-colors hover:text-zinc-200 cursor-pointer">Cookie settings</button><a href="mailto:hello@ugcformats.com" class="transition-colors hover:text-zinc-200">Contact</a></nav></div></footer></div></div></div></main></div><!--$--><!--/$--><!--/&--><!--/&--><section class="ui-ts" data-y="bottom" data-x="center" data-empty="true" aria-label="Notifications (F8)" tabindex="-1"><ol class="ui-ts__list" style="height:0px"></ol><div class="ui-ts__sr" role="status" aria-live="polite"></div><div class="ui-ts__sr" role="alert"></div></section><script src="/_next/static/immutable/chunks/2q37nf8k2iu2_.js" id="_R_" async=""></script><script>(globalThis["TURBOPACK"] || (globalThis["TURBOPACK"] = [])).push({"otherChunks":["static/immutable/chunks/2q37nf8k2iu2_.js","static/immutable/chunks/311epy70r87fr.js","static/immutable/chunks/3keucgnavi44l.js","static/immutable/chunks/16n9e3l83wsh1.js","static/immutable/chunks/0v-fhfk3imu-4.js","static/immutable/chunks/38xk67t5thtet.js"],"runtimeModuleIds":[494553]});</script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n5:\"/_next/static/immutable/chunks/42ths9sruvffu.js\"\n6:I[339756,[\"$5\"],\"default\"]\n7:I[837457,[\"$5\"],\"default\"]\na:\"/_next/static/immutable/chunks/06vxc9e5-63jz.js\"\nb:\"/_next/static/immutable/chunks/3a6p8rytnvutf.js\"\nc:\"/_next/static/immutable/chunks/0mad2jq_iozzr.js\"\nd:\"/_next/static/immutable/chunks/2q7o0zh6o6vh2.js\"\ne:\"/_next/static/immutable/chunks/21ld2dzjerokt.js\"\nf:\"/_next/static/immutable/chunks/0amm-15r7hu1h.js\"\n10:\"/_next/static/immutable/chunks/3-f32tixv9mv7.js\"\n11:\"/_next/static/immutable/chunks/2rgejbqoxuw33.js\"\n12:I[604121,[\"$a\",\"$b\",\"$c\",\"$d\",\"$e\",\"$f\",\"$10\",\"$11\"],\"Shell\"]\n13:I[522016,[\"$a\",\"$b\",\"$c\",\"$d\",\"$e\",\"$f\",\"$10\",\"$11\"],\"\"]\n14:I[603258,[\"$a\",\"$b\",\"$c\",\"$d\",\"$e\",\"$f\",\"$10\",\"$11\"],\"NotFoundView\"]\n15:I[897367,[\"$5\"],\"OutletBoundary\"]\n16:\"$Sreact.suspense\"\n19:\"ViewportBoundary\"\n1a:I[897367,[\"$5\"],\"$19\"]\n1c:\"MetadataBoundary\"\n1d:I[897367,[\"$5\"],\"$1c\"]\n20:I[168027,[\"$a\",\"$b\",\"$c\",\"$d\"],\"default\",1]\n:HL[\"/_next/static/immutable/chunks/18c61ulh2b5r5.css\",\"style\"]\n:HL[\"/_next/static/immutable/chunks/432qq_yf5165v.css\",\"style\"]\n3:X\n8:X\n18:X\n"])</script><script>self.__next_f.push([1,"9:[[\"children\",{\"s\":\"__PAGE__\",\"h\":514,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[[\"$\",\"$L12\",null,{\"sideTitle\":\"Not found\",\"side\":[\"$\",\"nav\",null,{\"aria-label\":\"Try instead\",\"className\":\"ugcf-sidenav\",\"children\":[[\"$\",\"$L13\",\"/\",{\"href\":\"/\",\"className\":\"ui-as-side__item\",\"children\":[\"$\",\"span\",null,{\"className\":\"ui-as-side__text\",\"children\":\"Viral formats\"}]}],[\"$\",\"$L13\",\"/brands\",{\"href\":\"/brands\",\"className\":\"ui-as-side__item\",\"children\":[\"$\",\"span\",null,{\"className\":\"ui-as-side__text\",\"children\":\"Brands\"}]}],[\"$\",\"$L13\",\"/creators\",{\"href\":\"/creators\",\"className\":\"ui-as-side__item\",\"children\":[\"$\",\"span\",null,{\"className\":\"ui-as-side__text\",\"children\":\"Creators\"}]}],[\"$\",\"$L13\",\"/resources\",{\"href\":\"/resources\",\"className\":\"ui-as-side__item\",\"children\":[\"$\",\"span\",null,{\"className\":\"ui-as-side__text\",\"children\":\"Resources\"}]}],[\"$\",\"$L13\",\"/saved\",{\"href\":\"/saved\",\"className\":\"ui-as-side__item\",\"children\":[\"$\",\"span\",null,{\"className\":\"ui-as-side__text\",\"children\":\"Bookmarks\"}]}]]}],\"children\":[\"$\",\"$L14\",null,{}]}],[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/immutable/chunks/21ld2dzjerokt.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"/_next/static/immutable/chunks/0amm-15r7hu1h.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-2\",{\"src\":\"/_next/static/immutable/chunks/3-f32tixv9mv7.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-3\",{\"src\":\"/_next/static/immutable/chunks/2rgejbqoxuw33.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$L15\",null,{\"children\":[\"$\",\"$16\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@17\"}]}]]}],\"p\":true,\"v\":\"$18\"}}]]\n"])</script><script>self.__next_f.push([1,"4:[[\"children\",{\"s\":\"/_not-found\",\"h\":514,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L6\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L7\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":true,\"v\":\"$8\"},\"c\":\"$Q9\"}]]\n1f:X\n21:X\n22:X\n"])</script><script>self.__next_f.push([1,"0:{\"P\":null,\"c\":[\"\",\"_not-found\"],\"q\":\"\",\"i\":false,\"t\":{\"t\":{\"s\":\"\",\"h\":530,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/immutable/chunks/18c61ulh2b5r5.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/immutable/chunks/432qq_yf5165v.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/immutable/chunks/06vxc9e5-63jz.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"/_next/static/immutable/chunks/3a6p8rytnvutf.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-2\",{\"src\":\"/_next/static/immutable/chunks/0mad2jq_iozzr.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-3\",{\"src\":\"/_next/static/immutable/chunks/2q7o0zh6o6vh2.js\",\"async\":true,\"nonce\":\"$undefined\"}]],\"$L2\"]}],\"p\":true,\"v\":\"$3\"},\"c\":\"$Q4\"},\"h\":{\"r\":[\"$\",\"$1\",\"h\",{\"children\":[[\"$\",\"meta\",null,{\"name\":\"robots\",\"content\":\"noindex\"}],[\"$\",\"$L1a\",null,{\"children\":\"$L1b\"}],[\"$\",\"$L1d\",null,{\"children\":[[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$16\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L1e\"}]}],null]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}],\"p\":true,\"v\":\"$1f\"}},\"m\":\"$undefined\",\"G\":[\"$20\",[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/immutable/chunks/18c61ulh2b5r5.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/immutable/chunks/432qq_yf5165v.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]]],\"S\":true,\"r\":\"$21\",\"s\":\"$22\",\"a\":\"$@23\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\",\"u\":\"$@24\"}\n"])</script><script>self.__next_f.push([1,"8:C\n22:300\n22:300\n2:[\"$\",\"html\",null,{\"lang\":\"en\",\"className\":\"dark T19VSG_variable _8Li5zG_variable h-full antialiased\",\"suppressHydrationWarning\":true,\"children\":[[\"$\",\"head\",null,{\"children\":[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"try{if(localStorage.getItem(\\\"ugcf-mcp-hidden\\\")\u0026\u0026/(?:^|; )__client_uat(?:_[^=]*)?=[1-9]/.test(document.cookie))document.documentElement.setAttribute(\\\"data-mcp-hidden\\\",\\\"\\\")}catch(e){}\"}}]}],[\"$\",\"body\",null,{\"className\":\"h-screen overflow-hidden bg-zinc-950 text-zinc-100\",\"children\":\"$L25\"}]]}]\n"])</script><script>self.__next_f.push([1,"26:\"ClientClerkProvider\"\n27:I[441895,[\"$a\",\"$b\",\"$c\",\"$d\"],\"$26\"]\n28:\"FooterLinksProvider\"\n29:I[713410,[\"$a\",\"$b\",\"$c\",\"$d\"],\"$28\"]\n2a:I[377855,[\"$a\",\"$b\",\"$c\",\"$d\"],\"Toaster\"]\n2b:I[940244,[\"$a\",\"$b\",\"$c\",\"$d\"],\"CookieBanner\"]\n2c:I[169594,[\"$a\",\"$b\",\"$c\",\"$d\"],\"BookmarksSync\"]\n"])</script><script>self.__next_f.push([1,"25:[\"$\",\"$L27\",null,{\"appearance\":{\"theme\":{\"name\":\"dark\",\"variables\":{\"colorBackground\":\"#212126\",\"colorNeutral\":\"white\",\"colorPrimary\":\"#ffffff\",\"colorPrimaryForeground\":\"black\",\"colorForeground\":\"white\",\"colorInputForeground\":\"white\",\"colorInput\":\"#26262B\"},\"elements\":{\"activeDeviceIcon\":{\"--cl-chassis-bottom\":\"#d2d2d2\",\"--cl-chassis-back\":\"#e6e6e6\",\"--cl-chassis-screen\":\"#e6e6e6\",\"--cl-screen\":\"#111111\"}},\"__type\":\"prebuilt_appearance\"}},\"signInUrl\":\"/sign-in\",\"signUpUrl\":\"/sign-up\",\"initialState\":\"$undefined\",\"publishableKey\":\"pk_live_Y2xlcmsudWdjZm9ybWF0cy5jb20k\",\"__internal_clerkJSUrl\":\"$undefined\",\"__internal_clerkJSVersion\":\"$undefined\",\"__internal_clerkUIUrl\":\"$undefined\",\"__internal_clerkUIVersion\":\"$undefined\",\"prefetchUI\":\"$undefined\",\"proxyUrl\":\"\",\"domain\":\"\",\"isSatellite\":false,\"signInForceRedirectUrl\":\"\",\"signUpForceRedirectUrl\":\"\",\"signInFallbackRedirectUrl\":\"\",\"signUpFallbackRedirectUrl\":\"\",\"newSubscriptionRedirectUrl\":\"\",\"telemetry\":{\"disabled\":false,\"debug\":false},\"sdkMetadata\":{\"name\":\"@clerk/nextjs\",\"version\":\"7.10.7\",\"environment\":\"production\"},\"unsafe_disableDevelopmentModeConsoleWarning\":false,\"__internal_scriptsSlot\":\"$undefined\",\"children\":[[\"$\",\"$L29\",null,{\"value\":{\"topics\":[{\"name\":\"Shopping\",\"href\":\"/topics/shopping\"},{\"name\":\"Study tools\",\"href\":\"/topics/study-tools\"},{\"name\":\"Skincare\",\"href\":\"/topics/skincare\"},{\"name\":\"Home \u0026 kitchen\",\"href\":\"/topics/home-kitchen\"},{\"name\":\"Haircare\",\"href\":\"/topics/haircare\"},{\"name\":\"Photo editing\",\"href\":\"/topics/photo-editing\"},{\"name\":\"Makeup\",\"href\":\"/topics/makeup\"},{\"name\":\"Social\",\"href\":\"/topics/social\"}],\"hooks\":[{\"name\":\"Showcase\",\"href\":\"/hooks/showcase\"},{\"name\":\"Tutorial\",\"href\":\"/hooks/tutorial\"},{\"name\":\"Relatable meme\",\"href\":\"/hooks/relatable-meme\"},{\"name\":\"Listicle\",\"href\":\"/hooks/listicle\"},{\"name\":\"Review\",\"href\":\"/hooks/review\"},{\"name\":\"Skit\",\"href\":\"/hooks/skit\"},{\"name\":\"Unboxing\",\"href\":\"/hooks/unboxing\"},{\"name\":\"Routine\",\"href\":\"/hooks/routine\"}],\"styles\":[{\"name\":\"Photo carousel\",\"href\":\"/styles/photo-carousel\"},{\"name\":\"Talking head\",\"href\":\"/styles/talking-head\"},{\"name\":\"Text overlay\",\"href\":\"/styles/text-overlay\"},{\"name\":\"Trending audio\",\"href\":\"/styles/trending-audio\"},{\"name\":\"Screen recording\",\"href\":\"/styles/screen-recording\"},{\"name\":\"Voiceover + B-roll\",\"href\":\"/styles/voiceover-b-roll\"}]},\"children\":[\"$\",\"$L6\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L7\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[\"$\",\"$L12\",null,{\"sideTitle\":\"Not found\",\"side\":[\"$\",\"nav\",null,{\"aria-label\":\"Try instead\",\"className\":\"ugcf-sidenav\",\"children\":[[\"$\",\"$L13\",\"/\",{\"href\":\"/\",\"className\":\"ui-as-side__item\",\"children\":[\"$\",\"span\",null,{\"className\":\"ui-as-side__text\",\"children\":\"Viral formats\"}]}],[\"$\",\"$L13\",\"/brands\",{\"href\":\"/brands\",\"className\":\"ui-as-side__item\",\"children\":[\"$\",\"span\",null,{\"className\":\"ui-as-side__text\",\"children\":\"Brands\"}]}],[\"$\",\"$L13\",\"/creators\",{\"href\":\"/creators\",\"className\":\"ui-as-side__item\",\"children\":[\"$\",\"span\",null,{\"className\":\"ui-as-side__text\",\"children\":\"Creators\"}]}],[\"$\",\"$L13\",\"/resources\",{\"href\":\"/resources\",\"className\":\"ui-as-side__item\",\"children\":[\"$\",\"span\",null,{\"className\":\"ui-as-side__text\",\"children\":\"Resources\"}]}],[\"$\",\"$L13\",\"/saved\",{\"href\":\"/saved\",\"className\":\"ui-as-side__item\",\"children\":[\"$\",\"span\",null,{\"className\":\"ui-as-side__text\",\"children\":\"Bookmarks\"}]}]]}],\"children\":[\"$\",\"$L14\",null,{}]}],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}],[\"$\",\"$L2a\",null,{\"position\":\"bottom-center\"}],[\"$\",\"$L2b\",null,{}],[\"$\",\"$L2c\",null,{}]]}]\n"])</script><script>self.__next_f.push([1,"1b:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]]\n"])</script><script>self.__next_f.push([1,"2d:I[27201,[\"$5\"],\"IconMark\"]\n17:null\n"])</script><script>self.__next_f.push([1,"1e:[[\"$\",\"title\",\"0\",{\"children\":\"Page not found · UGC Formats\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"A library of real brand UGC from TikTok and Instagram – views, saves, hooks and transcripts, searchable by brand, creator, topic, hook and style.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"robots\",\"content\":\"noindex, follow\"}],[\"$\",\"meta\",\"3\",{\"property\":\"og:title\",\"content\":\"Page not found · UGC Formats\"}],[\"$\",\"meta\",\"4\",{\"property\":\"og:description\",\"content\":\"A library of real brand UGC from TikTok and Instagram – views, saves, hooks and transcripts, searchable by brand, creator, topic, hook and style.\"}],[\"$\",\"meta\",\"5\",{\"property\":\"og:image\",\"content\":\"https://www.ugcformats.com/opengraph-image.jpg?opengraph-image.1v9kr2eh4qn13.jpg\"}],[\"$\",\"meta\",\"6\",{\"property\":\"og:image:type\",\"content\":\"image/jpeg\"}],[\"$\",\"meta\",\"7\",{\"property\":\"og:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"8\",{\"property\":\"og:image:height\",\"content\":\"630\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:image:alt\",\"content\":\"UGC Formats – steal the hooks behind billions of views: a library of real brand UGC posts from TikTok and Instagram\"}],[\"$\",\"meta\",\"10\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"11\",{\"name\":\"twitter:title\",\"content\":\"Page not found · UGC Formats\"}],[\"$\",\"meta\",\"12\",{\"name\":\"twitter:description\",\"content\":\"A library of real brand UGC from TikTok and Instagram – views, saves, hooks and transcripts, searchable by brand, creator, topic, hook and style.\"}],[\"$\",\"meta\",\"13\",{\"name\":\"twitter:image\",\"content\":\"https://www.ugcformats.com/twitter-image.jpg?twitter-image.1v9kr2eh4qn13.jpg\"}],[\"$\",\"meta\",\"14\",{\"name\":\"twitter:image:alt\",\"content\":\"UGC Formats – steal the hooks behind billions of views: a library of real brand UGC posts from TikTok and Instagram\"}],[\"$\",\"meta\",\"15\",{\"name\":\"twitter:image:type\",\"content\":\"image/jpeg\"}],[\"$\",\"meta\",\"16\",{\"name\":\"twitter:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"17\",{\"name\":\"twitter:image:height\",\"content\":\"630\"}],[\"$\",\"link\",\"18\",{\"rel\":\"icon\",\"href\":\"/icon.svg?icon.17ast1dy2b9hn.svg\",\"sizes\":\"any\",\"type\":\"image/svg+xml\"}],[\"$\",\"$L2d\",\"19\",{}]]\n"])</script><script>self.__next_f.push([1,"22:C\n1f:C\n21:C\n18:C\n3:C\n"])</script><script>self.__next_f.push([1,"24:false\n23:null\n"])</script></body></html>

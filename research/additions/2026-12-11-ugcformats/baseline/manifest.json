@@ -1,0 +1,52 @@
+{
+  "retrievedAt": "2026-12-11",
+  "commit": "b9f5e6c9a7752a8e3ea19f8a05ebe97988779efc",
+  "files": {
+    "data/resources.json": {
+      "sha256": "61dcfe8e6147ab309a25e28c024697d3e5b21fb36f887db07ad52163033eba23",
+      "bytes": 970617
+    },
+    "data/starter-prompts.json": {
+      "sha256": "8abc38590a3a20b04669c291a8df1d9df67d2fc934bf08ddec0527e81d0ffad8",
+      "bytes": 605308
+    },
+    "data/editorial.json": {
+      "sha256": "f6d2b903ee1fe248455bf27bb8f69ef320863c181aca6b5f616a3dd1975b6ec7",
+      "bytes": 32990
+    },
+    "data/workflow-review.json": {
+      "sha256": "29d822d374eddbc2a044a1074ccb4ca70224a3ad1de0d5e482320fc702024643",
+      "bytes": 28959
+    },
+    "data/collection-review.json": {
+      "sha256": "ddf2dd58f8db3bb978c2d97e206e808358636bf5ed9f5b1abf05e94f56d22ff1",
+      "bytes": 10795
+    },
+    "data/collections.json": {
+      "sha256": "777d357deb8c8a3d85e1f52b4569a68a66db25319cbb8ffb4457955bd131ccfa",
+      "bytes": 7693
+    },
+    "data/resource-icons.json": {
+      "sha256": "261e3f1dc401d3317116733187de2bb295a89e82449d47a86fc44f60552c6028",
+      "bytes": 39441
+    },
+    "data/publication.json": {
+      "sha256": "4ff25365f0ce603a4328f95b0f9e41e1e9828cc548e125da7b8932c78318f308",
+      "bytes": 2120
+    },
+    "data/subcategories.json": {
+      "sha256": "87dfcd64244e3e96053b4da074b6c9b0aab954f6adc1cde1a83102e44c90b0e1",
+      "bytes": 333
+    },
+    "data/section-types.json": {
+      "sha256": "2206a0789bafc5afdf632a3f42ebddedc7d050349ee9415599dd5760974434fa",
+      "bytes": 182
+    }
+  },
+  "resourceCount": 139,
+  "featured": [
+    "bassline",
+    "mobbin",
+    "refero"
+  ]
+}

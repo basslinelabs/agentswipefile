@@ -85,7 +85,7 @@ class ExpansionTests(unittest.TestCase):
  def test_all_candidates_have_evidence_and_local_media(self):
   manifest=json.loads((ROOT/'research/catalog-expansion-43/manifest.json').read_text())
   prior,repos_batch,design_batch=3,15,9
-  inbound=['adspy','cinematic-ui','provenhits']
+  inbound=['adspy','cinematic-ui','provenhits','ugc-formats']
   self.assertEqual(len(manifest),43);self.assertEqual(len(RES),len(BASE)+43+prior+repos_batch+design_batch+len(inbound))
   self.assertEqual(BY['adspy']['url'],'https://www.adspy.sh')
   self.assertEqual(BY['provenhits']['url'],'https://provenhits.com/')
@@ -114,6 +114,18 @@ class ExpansionTests(unittest.TestCase):
   self.assertIs(BY['cinematic-ui']['workflow']['integrations'][0]['connectionTested'],False)
   self.assertNotIn('Review before installing',BY['cinematic-ui']['editorialNote'])
   self.assertTrue(BY['cinematic-ui']['reviewBeforeInstalling'])
+  self.assertEqual(BY['ugc-formats']['url'],'https://www.ugcformats.com/')
+  self.assertEqual(BY['ugc-formats']['categories'],['ugc','social','context'])
+  self.assertEqual(BY['ugc-formats']['collections'],['agent-skills'])
+  self.assertEqual(BY['ugc-formats']['subcategories'],['hooks','video-motion'])
+  self.assertEqual(BY['ugc-formats']['sectionTypes'],[])
+  self.assertEqual(BY['ugc-formats']['workflow']['capabilities']['mcp']['status'],'documented')
+  self.assertEqual(BY['ugc-formats']['workflow']['capabilities']['figmaPlugin']['status'],'not_established')
+  self.assertIs(BY['ugc-formats']['workflow']['integrations'][0]['connectionTested'],False)
+  self.assertIs(BY['ugc-formats']['workflow']['pricing']['freeAccess'],True)
+  self.assertNotIn('paidPlansAvailable',BY['ugc-formats']['workflow']['pricing'])
+  self.assertTrue(BY['ugc-formats']['reviewBeforeInstalling'])
+  self.assertNotIn('Review before installing',BY['ugc-formats']['editorialNote'])
   for e in manifest:
    r=BY[e['slug']]
    self.assertEqual(e['home']['status'],200)

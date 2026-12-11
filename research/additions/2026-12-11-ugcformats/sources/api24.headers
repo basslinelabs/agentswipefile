@@ -1,0 +1,13 @@
+HTTP/2 401 
+age: 0
+cache-control: private, no-store
+content-type: application/json
+date: Fri, 11 Dec 2026 06:43:10 GMT
+server: Vercel
+strict-transport-security: max-age=63072000
+x-clerk-auth-reason: session-token-and-uat-missing
+x-clerk-auth-status: signed-out
+x-matched-path: /api/formats
+x-vercel-cache: MISS
+x-vercel-id: iad1::iad1::b67rm-1796971390219-74c663ed6a58
+

@@ -1378,5 +1378,45 @@
     "source": "diagram-design.webp",
     "width": 800,
     "bytes": 29624
+  },
+  {
+    "source": "adspy.webp",
+    "width": 400,
+    "bytes": 14116
+  },
+  {
+    "source": "adspy.webp",
+    "width": 800,
+    "bytes": 43318
+  },
+  {
+    "source": "cinematic-ui.webp",
+    "width": 400,
+    "bytes": 5508
+  },
+  {
+    "source": "cinematic-ui.webp",
+    "width": 800,
+    "bytes": 13682
+  },
+  {
+    "source": "provenhits.webp",
+    "width": 400,
+    "bytes": 9698
+  },
+  {
+    "source": "provenhits.webp",
+    "width": 800,
+    "bytes": 25838
+  },
+  {
+    "source": "ugc-formats.webp",
+    "width": 400,
+    "bytes": 12038
+  },
+  {
+    "source": "ugc-formats.webp",
+    "width": 800,
+    "bytes": 35998
   }
 ]

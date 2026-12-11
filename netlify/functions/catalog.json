@@ -3,8 +3,8 @@
   "name": "Agent Swipe File",
   "url": "https://agentswipefile.com",
   "generatedFrom": "data/resources.json",
-  "updatedAt": "2026-12-09",
-  "resourceCount": 139,
+  "updatedAt": "2026-12-11",
+  "resourceCount": 140,
   "maxLimit": 25,
   "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
   "categories": [
@@ -18,7 +18,7 @@
       "id": "ugc",
       "label": "UGC",
       "url": "https://agentswipefile.com/libraries/ugc/",
-      "count": 17
+      "count": 18
     },
     {
       "id": "emails",
@@ -48,7 +48,7 @@
       "id": "social",
       "label": "Social",
       "url": "https://agentswipefile.com/libraries/social/",
-      "count": 12
+      "count": 13
     },
     {
       "id": "presentations",
@@ -60,7 +60,7 @@
       "id": "context",
       "label": "Agent context",
       "url": "https://agentswipefile.com/libraries/context/",
-      "count": 48
+      "count": 49
     },
     {
       "id": "design",
@@ -87,7 +87,7 @@
         "subcategory",
         "collection"
       ],
-      "count": 24,
+      "count": 25,
       "url": "https://agentswipefile.com/collections/agent-skills/"
     },
     {
@@ -106,7 +106,7 @@
       "kinds": [
         "subcategory"
       ],
-      "count": 17
+      "count": 18
     },
     {
       "id": "hooks",
@@ -114,7 +114,7 @@
       "kinds": [
         "subcategory"
       ],
-      "count": 12
+      "count": 13
     },
     {
       "id": "branding-type",
@@ -3256,6 +3256,31 @@
       ],
       "reviewBeforeInstalling": false,
       "lastChecked": "2026-11-19"
+    },
+    {
+      "id": "ugc-formats",
+      "name": "UGC Formats",
+      "url": "https://agentswipefile.com/resources/ugc-formats/",
+      "officialUrl": "https://www.ugcformats.com/",
+      "description": "Search TikTok and Instagram brand posts by hook, style, brand, and creator, with view counts and transcripts.",
+      "kind": "Brand UGC library",
+      "bestFor": [
+        "Finding hooks for a product like yours",
+        "Reading one post before writing a script",
+        "Comparing one brand's formats each week"
+      ],
+      "categories": [
+        "ugc",
+        "social",
+        "context"
+      ],
+      "tags": [
+        "hooks",
+        "video-motion",
+        "agent-skills"
+      ],
+      "reviewBeforeInstalling": true,
+      "lastChecked": "2026-12-11"
     }
   ]
 }

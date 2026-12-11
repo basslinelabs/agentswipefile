@@ -1,0 +1,18 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /saved
+Disallow: /sign-in
+Disallow: /sign-up
+Disallow: /sso-callback
+Disallow: /@
+Disallow: /*?
+
+User-Agent: GoogleOther
+User-Agent: GoogleOther-Image
+User-Agent: GoogleOther-Video
+User-Agent: Bytespider
+Disallow: /
+
+Sitemap: https://www.ugcformats.com/sitemap.xml

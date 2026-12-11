@@ -1,0 +1,27 @@
+{
+  "runId": "2026-12-11-ugcformats",
+  "date": "2026-12-11",
+  "task": "Add UGC Formats to the current catalog, in the UGC library and any other section it clearly fits.",
+  "inputs": [
+    {
+      "suppliedUrl": "https://www.ugcformats.com/",
+      "targetSection": "/libraries/ugc/",
+      "ownerApproved": true
+    }
+  ],
+  "hardRequirements": [
+    "Resolve the official name and URL from the site",
+    "Check duplicates in the current data/resources.json before writing",
+    "Merge only this reviewed addition",
+    "Do not replay old batch compilers",
+    "Unknown stays unknown",
+    "connectionTested stays false",
+    "Do not install or run anything from the site",
+    "Real screenshot of the official public page and the official icon",
+    "Exactly three starter prompts",
+    "No paid APIs, sign-ups, or vendor logins",
+    "Open a pull request and do not merge"
+  ],
+  "actionScope": "Local catalog addition, checks, deploy preview. No production publish.",
+  "paidBudget": null
+}

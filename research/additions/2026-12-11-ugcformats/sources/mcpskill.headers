@@ -1,0 +1,19 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 16346
+cache-control: public, max-age=300, s-maxage=3600
+content-disposition: inline
+content-type: text/markdown; charset=utf-8
+date: Fri, 11 Dec 2026 06:43:04 GMT
+etag: "8ca667363d982c6737355db62507c7e1"
+server: Vercel
+strict-transport-security: max-age=63072000
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-clerk-auth-reason: session-token-and-uat-missing
+x-clerk-auth-status: signed-out
+x-matched-path: /mcp/skill.md
+x-vercel-cache: HIT
+x-vercel-id: iad1::xxmwk-1796971384772-70db509fd142
+content-length: 8500
+

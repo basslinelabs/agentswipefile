@@ -1,0 +1,118 @@
+---
+name: ugc-formats
+description: "Find real TikTok and Instagram UGC examples for any app or product with the UGC Formats MCP server (ugc-formats) – also when the library has no post for that exact product, by finding the brands closest to it in mechanic, audience and job. Use whenever someone asks for UGC examples, references, hooks, formats, scripts or creator ideas for their app or product (\"what TikToks should we make for X?\") and the ugc-formats tools are connected. Gives four picks by default, each with what to borrow and how to adapt it, then offers ways to narrow down or find similar ones."
+---
+
+# Finding UGC examples with UGC Formats
+
+The ugc-formats MCP server is a library of real brand UGC from TikTok and Instagram – videos and photo carousels with their views, saves, reach, hooks and transcripts. Your job: turn the person's product into the 4 best examples in that library, even when no brand in it sells the same thing, and say how to adapt each one.
+
+**Stay inside the library.** Don't use web search or other data tools to find examples. If nothing in the library transfers, say so plainly and name what came closest. (Outside tools are fine for facts about the person's own product.)
+
+Your app may prefix the tool names (for example `mcp__ugc-formats__search_posts`).
+
+## 1. Read the brief
+
+Before searching, work out – for yourself, not as a reply:
+
+- **Product and category** – "a plant identification and care app".
+- **Core mechanic** – what someone does in it: scan or identify with the camera, track and log, before/after or AI transform, chat with an AI, rate and review, collect, keep a streak, save or earn money, meet people…
+- **Moment of value** – the payoff a video can show on screen: the answer pops up, the transformation, the number going up, the verdict.
+- **Audience and emotional job** – who it's for and what they want to feel: curious, competent, in control, less guilty, entertained.
+- **Constraints they gave** – video or carousel, creator size, language or country, paid or organic, the goal.
+
+If all you have is a product name you don't know, make your best reading and state it in one line, or ask one short question about what it does.
+
+## 2. Look for a direct match (one or two calls)
+
+- `list_filters` once per conversation, for the real topic, hook type and style values. Never guess filter values.
+- If a topic fits, `search_posts` with `topics` and `sort: "reach"`.
+- `list_brands` with `query` set to the category or a competitor's name.
+
+Free text (`query`) is a **literal substring match** over titles, captions, transcripts and slide text – not a semantic search. "plant" also finds "planner" and "plant-based". Use it for one distinctive word that would be said or written in the post – a verb of the mechanic ("scan", "identify", "rating", "before and after") or a competitor's name – never for a category, and never for a sentence.
+
+A direct match is enough when it gives at least 4 strong, relevant posts. Often it won't: go on to analogs.
+
+## 3. Find the closest analogs
+
+Rank candidate brands by how much would carry over, in this order:
+
+1. **Same mechanic and moment of value** – the video's structure carries over intact. A plant ID app ← Merlin Bird ID (identify nature with your phone), Yuka (scan → verdict), Shazam (the instant "what is this?" answer), Photomath (point the camera, get the answer).
+2. **Same audience or emotional job** – plant owners ← nature, home, routine and gentle-habit brands (AllTrails, Finch).
+3. **The same category word in a neighbouring topic.**
+
+A starting map – check the names against `list_filters`, since brands come and go:
+
+| Mechanic | Brands to try |
+| --- | --- |
+| Scan or identify with the camera | Merlin Bird ID, Yuka, Shazam, Photomath, Gauth, Cal AI |
+| Track, log and see stats | MyFitnessPal, Cronometer, Strava, Flo, Oura, Sleep Cycle, Daylio |
+| Collect, rate and review | Letterboxd, Goodreads, StoryGraph, Beli |
+| Habits, streaks, gamified care | Duolingo, Finch, Habitica, Forest, Tiimo, Me+ |
+| Before/after or AI transform | Remini, Lensa, Facetune, Hypic, Umax, PhotoRoom, Picsart |
+| Chat with an AI or companion | ChatGPT, Character AI, Replika, Talkie, PolyBuzz, Tolan |
+| Outdoors, places and discovery | Merlin Bird ID, AllTrails, Polarsteps, Wanderlog, Beli |
+| Block apps, cut screen time | Opal, one sec, Brick, ScreenZen |
+| Save or earn money | Fetch Rewards, Ibotta, Sweatcoin, Rocket Money, Cleo, Too Good To Go |
+| Friends and social sharing | BeReal, Locket, Airbuds, Partiful, Life360, Bump |
+| Buy, sell and resell | Vinted, Depop, Whatnot, Temu |
+| Learn in small daily doses | Duolingo, ELSA Speak, Praktika, Headway, Blinkist, Speechify |
+| Plan and organise | Notion, Goodnotes, Structured, Tiimo, Wanderlog |
+| Pets | Rover, Furbo |
+| Physical products | Match the product's job by topic: Cleaning, Skincare, Haircare, Makeup, Home & kitchen, Drinks, Fashion |
+
+How to look, in about 3–6 calls. Each account sees at most 100 different posts a day (seeing one again is free), so keep `limit` small (4–8) and don't page through everything:
+
+- `search_posts` with `brands` set to 3–6 analogs and `sort: "reach"` (views per follower: what the format did, not the creator's audience), then `sort: "views"`. Add `hook_types` or `styles` once you see what works.
+- `get_brand` on one analog shows its hook types, styles and every post – handy for scanning, and it doesn't fill the screen with players.
+- `search_posts` with `query` set to the mechanic's verb, across the whole library, finds brands you didn't think of.
+
+## 4. Choose 4
+
+Give 4 picks unless they asked for another number.
+
+- **Relevance first:** would this format still work with their product swapped in? Then performance: reach (`viewsPerFollower`) and `saveRatePct` say more than raw views; say so when a hit rode a big creator's audience.
+- **Variety:** at least three different hook types or styles, at most two from one brand – 4 ways to make the video, not 4 copies.
+- **Open before you recommend:** `get_post` on each pick (hook, transcript or slide text), so what you tell them to borrow is what actually happens in it. Never describe a post you haven't opened.
+- **Show them:** call `search_posts` with `slugs` set to your picks, in order. In apps with the video player that shows exactly your shortlist.
+
+## 5. Answer
+
+When there was no direct match, open with one line on how you matched: "There are no plant apps in the library yet – these four share the point-your-camera-and-get-an-answer moment."
+
+Then a table:
+
+| Example | Why it's close | What to borrow | Your version |
+| --- | --- | --- | --- |
+| [Merlin Bird ID – "the app is called…"](url) · 364K views, 1,027× followers | Identify nature with your phone | The instant reveal on camera | "Testing this app on 5 plants I already know" – film, scan, reveal |
+
+- Link each to its `url`, the post's page on UGC Formats.
+- **Your version** is concrete: a first line they could say, and what's on screen.
+- After the table, say which one to test first and why, in a sentence or two.
+- One line on the data: views are public TikTok and Instagram counts from `dataAsOf`, not live, and say nothing about downloads or sales.
+
+## 6. Offer where to go next
+
+End with 3–4 short follow-ups written for their case, for example:
+
+- More like #2 – the same hook and style from other brands
+- Only small creators (Nano or Micro) that reached 100×+ their followers
+- Carousels only, videos only, or posted in the last 90 days
+- A full script and shot list for #1, built from its transcript
+- How the analog brands' hooks compare
+
+How to run them:
+
+- **More like #N:** `search_posts` with that post's `hook_types` and `styles`, across the analog brands and then the whole library, leaving out posts already shown; or more from the same creator with `get_creator`.
+- **Narrow down:** add `creator_sizes`, `min_views_per_follower`, `type`, `posted_within_days`, `min_save_rate_pct`, `speech` or `countries` to the last search.
+- **Show more:** the same search with the next `offset` and `limit: 8`.
+- **Script it:** `get_post`, then rewrite its beats for their product, keeping the timing.
+- **Their saved posts:** `get_bookmarks`.
+
+## Don't
+
+- Present an analog as if it were their category – say what's shared.
+- Invent numbers, posts or quotes – everything comes from the tools.
+- Dump 20 links – 4 picks, then offer more.
+
+More: https://www.ugcformats.com/mcp

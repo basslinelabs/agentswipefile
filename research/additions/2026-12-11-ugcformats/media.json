@@ -1,0 +1,24 @@
+{
+  "runId": "2026-12-11-ugcformats",
+  "screenshot": {
+    "sourceUrl": "https://www.ugcformats.com/",
+    "capturedAt": "2026-12-11",
+    "viewport": "1280x800",
+    "method": "headless Chrome",
+    "kind": "source-page preview",
+    "localPath": "static/images/ugc-formats.webp",
+    "thumbnail": "static/images/thumbs/ugc-formats.webp",
+    "dimensions": "1280x800",
+    "sha256": "358a9726872c2df72060b1baa0e94223485a084aa9179264acbac9f28f26f2cc",
+    "note": "Signed-out homepage after fonts loaded. Shows the post grid, hook and style filters, and the counts 16,969 posts, 394 brands, and 15,140 creators."
+  },
+  "icon": {
+    "sourceUrl": "https://www.ugcformats.com/icon.svg?icon.17ast1dy2b9hn.svg",
+    "sourcePage": "https://www.ugcformats.com/",
+    "checkedAt": "2026-12-11T07:01:25Z",
+    "localPath": "static/icons/ugc-formats-9077e083c5.webp",
+    "dimensions": "80x80",
+    "sha256": "9077e083c5156aa476c68fd5130530d80250220998b082423829fcb2f6a876a1",
+    "note": "Official homepage icon.svg. The dark-mode media query was removed locally so the mark stays #09090b on the light catalog tile. Rasterized with headless Chrome. No external references."
+  }
+}

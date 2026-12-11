@@ -1,0 +1,17 @@
+HTTP/2 404 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 20908
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline; filename="404"
+content-type: text/html; charset=utf-8
+date: Fri, 11 Dec 2026 06:43:09 GMT
+etag: "e647a718f4a140d9fc10d2e7c6226563"
+last-modified: Fri, 11 Dec 2026 00:54:40 GMT
+server: Vercel
+strict-transport-security: max-age=63072000
+x-matched-path: /404
+x-vercel-cache: HIT
+x-vercel-id: iad1::wfvkc-1796971389940-f8b882860695
+content-length: 136796
+
