@@ -48,7 +48,7 @@ endpoints=['/catalog.json','/resources/mobbin.md','/llms.txt','/robots.txt','/si
 endpoints+=['/'+file.relative_to(artifact).as_posix() for file in sorted((artifact/'images/responsive').glob('*.webp'))]
 endpoints+=['/'+file.relative_to(artifact).as_posix() for file in sorted((artifact/'fonts').glob('*.woff2'))]
 endpoints+=['/sitemap.xml.gz','/favicon.ico','/favicon-16x16.png','/favicon-32x32.png','/favicon-48x48.png','/apple-touch-icon.png','/android-chrome-192x192.png','/android-chrome-512x512.png','/site.webmanifest','/brand-assets/icons/logo-icon.svg','/brand-assets/icons/app-icon-cobalt.svg']
-endpoints+=['/assets/search.js','/site-analytics.js']
+endpoints+=['/assets/search.js','/assets/measure.js','/site-analytics.js']
 def verify_asset(path):
  raw,mime=fetch(path)
  assert digest(raw)==digest((artifact/path.lstrip('/')).read_bytes()),path
