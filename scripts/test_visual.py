@@ -65,5 +65,24 @@ class VisualTests(unittest.TestCase):
         self.assertTrue(ads.select_one('.mark-yes'))
         self.assertTrue(ads.select_one('.mark-no'))
 
+    def test_resource_page_is_a_decision_layout(self):
+        soup = BeautifulSoup((DIST / 'resources/ugc-formats/index.html').read_text(), 'html.parser')
+        self.assertEqual(soup.select_one('.resource-hero h1').get_text(), 'UGC Formats')
+        self.assertEqual(len(soup.select('.r-glance .r-cell')), 3)
+        self.assertEqual([cell.select_one('.r-label').get_text() for cell in soup.select('.r-cell')], ['Price', 'Access', 'Works with'])
+        self.assertEqual(soup.select_one('.r-best h2').get_text(), 'Best for')
+        self.assertEqual(len(soup.select('.r-best li')), 3)
+        titles = [node.get_text(strip=True) for node in soup.select('details.r-more > summary > span')]
+        self.assertEqual(titles, ['Pricing, access and clients', 'Agent brief', '3 starter prompts'])
+        self.assertTrue(all(not node.has_attr('open') for node in soup.select('details.r-more')))
+        self.assertIsNone(soup.select_one('.r-caveat'))
+        self.assertIsNone(soup.select_one('.workflow-limits'))
+        self.assertIsNone(soup.select_one('.badge-snippet'))
+        self.assertIsNone(soup.select_one('.facts-pricing'))
+        text = soup.get_text(' ', strip=True)
+        self.assertNotIn('A few things to check', text)
+        self.assertNotIn('Use the reference. Keep the work yours.', text)
+        self.assertNotIn('Confirm billing, regional pricing', text)
+
 if __name__ == '__main__':
     unittest.main()

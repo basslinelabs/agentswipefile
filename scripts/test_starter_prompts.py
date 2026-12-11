@@ -92,6 +92,17 @@ def main():
             else:
                 assert 'Claude Project' in how
         assert len(set(titles)) == 3
+    sample = RESOURCES[0]
+    html = starter_prompts.section_html(sample, '')
+    assert 'starter-answer' not in html and 'starter-how' not in html and 'starter-best-for' not in html
+    assert 'id="make-it-yours"' in html and '3 starter prompts' in html and 'r-prompt' in html
+    assert 'Show prompt' in html
+    markdown = starter_prompts.markdown_block(sample)
+    assert starter_prompts.entry(sample['slug'])['directAnswer'] in markdown
+    assert 'How to use:' in markdown and 'Best for:' in markdown
+    note = starter_prompts.prompt_note(starter_prompts.entry(sample['slug']))
+    assert starter_prompts.howto(sample, 'https://agentswipefile.com')['description'] == note
+    assert starter_prompts.howto(sample, 'https://agentswipefile.com')['name'] == '3 starter prompts'
     print(json.dumps({'resources': len(slugs), 'prompts': len(slugs) * 3, 'sourceSidePaste': len(source_side)}, indent=2))
 
 if __name__ == '__main__':
