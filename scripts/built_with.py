@@ -32,6 +32,9 @@ HUB_INTRO = (
     'We build original HTML and CSS from these references, and we do not reproduce another site\'s images.'
 )
 HUB_META = HUB_INTRO
+# The design hub no longer shows the explainer, so it does not repeat the receipt.
+# The assets stay on /built-with/.
+RECEIPT_PAGES_HIDDEN = frozenset({'/libraries/design/'})
 
 
 @lru_cache(maxsize=1)
@@ -190,6 +193,8 @@ def attach_citations(graph, path, site):
 
 
 def receipts_html(path, resources):
+    if path in RECEIPT_PAGES_HIDDEN:
+        return ''
     document = load()
     rows = page_references(document, path, resources)
     if not rows:
@@ -381,6 +386,8 @@ def append_guide_notes(out, resources, site):
     """Add the visible receipts to a guide twin that already exists."""
     pages = {item['page'] for item in load()['items']}
     for path in sorted(pages):
+        if path in RECEIPT_PAGES_HIDDEN:
+            continue
         md = out / (path.strip('/') + '.md')
         if not md.is_file():
             continue

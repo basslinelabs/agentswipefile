@@ -401,6 +401,10 @@ details.faq-item>p{padding-bottom:var(--sp-3);margin:0}
 .guide-main>section .page-figure{max-width:100%}
 .page-figure img{display:block;width:100%;height:auto}
 .page-figure figcaption{font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--muted);padding:var(--sp-2) var(--sp-4);border-top:1px solid var(--line)}
+.job-filters{display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-2);margin:0 0 var(--sp-2)}
+.job-chip{display:inline-flex;align-items:center;min-height:24px;padding:var(--pad-chip);border:0;border-radius:var(--r-sm);background:#e8e2d6;color:#344460;font:600 var(--fs-xs)/var(--lh-xs) Manrope,system-ui,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.job-chip[aria-pressed="true"]{background:var(--butter);color:#103781}
+@media(max-width:700px){.job-chip{min-height:32px}}
 
 .receipts{margin:var(--sp-8) 0 var(--sp-6);padding:var(--sp-4);border:1px solid var(--line);border-radius:var(--r-lg);background:var(--rail)}
 .receipts h2{font-size:var(--fs-h3);line-height:var(--lh-h3);margin-bottom:var(--sp-2)}

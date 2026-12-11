@@ -425,12 +425,61 @@ def hub_review_tag(r):
  if not r.get('reviewBeforeInstalling'):return ''
  return '<span class="tag tag-context">Review before installing</span>'
 
-def studio_card(r,index=0,show_review=False):
+def load_library_jobs():
+ """Job chips for a library hub. Each catalog slug in that category has one job."""
+ path=ROOT/'data/library-jobs.json'
+ raw=json.loads(path.read_text())
+ if not isinstance(raw,dict) or set(raw)!={'hubs'}:raise SystemExit('data/library-jobs.json needs one hubs object')
+ hubs=raw['hubs']
+ if not isinstance(hubs,dict) or not hubs:raise SystemExit('data/library-jobs.json hubs must be a non-empty object')
+ known={r['slug']:r for r in RES}
+ job_id=re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
+ for hub,entry in hubs.items():
+  parts=hub.strip('/').split('/')
+  if len(parts)!=2 or parts[0]!='libraries' or parts[1] not in CATEGORIES:raise SystemExit(f'data/library-jobs.json has unsupported hub {hub}')
+  if not isinstance(entry,dict) or set(entry)!={'jobs'}:raise SystemExit(f'{hub} needs a jobs list')
+  jobs=entry['jobs']
+  if not isinstance(jobs,list) or not jobs:raise SystemExit(f'{hub} jobs must be a non-empty list')
+  seen_ids=set();seen_slugs=set();category=parts[1]
+  members={r['slug'] for r in RES if category in r['categories']}
+  for job in jobs:
+   if not isinstance(job,dict) or set(job)!={'id','label','resources'}:raise SystemExit(f'{hub} each job needs id, label, and resources')
+   jid,label,resources=job['id'],job['label'],job['resources']
+   if not isinstance(jid,str) or not job_id.fullmatch(jid) or jid in seen_ids or jid=='all':raise SystemExit(f'{hub} job id {jid!r} is invalid or repeated')
+   seen_ids.add(jid)
+   if not isinstance(label,str) or not label.strip() or '\u2014' in label:raise SystemExit(f'{hub} job {jid} label must be text')
+   if not isinstance(resources,list) or not resources:raise SystemExit(f'{hub} job {jid} needs resources')
+   for slug in resources:
+    if not isinstance(slug,str) or slug not in known:raise SystemExit(f'{hub} job {jid} has unknown slug {slug!r}')
+    if category not in known[slug]['categories']:raise SystemExit(f'{hub} job {jid} slug {slug} is not in {category}')
+    if slug in seen_slugs:raise SystemExit(f'{hub} slug {slug} is in more than one job')
+    seen_slugs.add(slug)
+  missing=sorted(members-seen_slugs)
+  extra=sorted(seen_slugs-members)
+  if missing or extra:raise SystemExit(f'{hub} job list does not match the {category} catalog: missing {missing} extra {extra}')
+ return hubs
+
+LIBRARY_JOBS=load_library_jobs()
+
+def job_filter_row(key):
+ """One chip row for a hub that has jobs. Empty on every other collection."""
+ entry=LIBRARY_JOBS.get(f'/libraries/{key}/') if key in CATEGORIES else None
+ if not entry:return '',{}
+ jobs=entry['jobs']
+ job_of={slug:job['id'] for job in jobs for slug in job['resources']}
+ total=len(job_of)
+ chips=[f'<button type="button" class="job-chip" data-job="" aria-pressed="true">All {total}</button>']
+ for job in jobs:
+  chips.append(f'<button type="button" class="job-chip" data-job="{E(job["id"])}" aria-pressed="false">{E(job["label"])} {len(job["resources"])}</button>')
+ return f'<div class="job-filters" role="group" aria-label="Job">{"".join(chips)}</div>',job_of
+
+def studio_card(r,index=0,show_review=False,job=''):
  caps=resource_capabilities(r)
  w=r.get('workflow',{})
  clients=[p['platform'].lower() for p in w.get('platforms',[]) if p.get('scope')=='resource' and p.get('status')=='documented']
  search=' '.join([r['name'],r['description'],r['kind']]+r['bestFor']+[CATEGORIES[c][0] for c in r['categories']]+[SUBCATEGORIES[c] for c in r.get('subcategories',[])]+[COLLECTIONS[c]['label'] for c in r.get('collections',[])]+[SECTION_TYPES[c] for c in r.get('sectionTypes',[])]+caps+clients).lower()
- return f'''<article class="resource-card studio-card asset-{r["categories"][0]} {'featured-card' if r['featured'] else ''}" data-resource="{r['slug']}" data-search="{E(search)}" data-collections="{E(' '.join(r.get('collections',[])))}" data-sections="{E(' '.join(r.get('sectionTypes',[])))}" data-subcategories="{E(' '.join(r.get('subcategories',[])))}" data-access="{'agent' if caps else 'browser'}" data-free="{'true' if w.get('pricing',{}).get('freeAccess') is True else 'false'}" data-capabilities="{' '.join(caps)}" data-platforms="{' '.join(clients)}" data-name="{E(r['name'].lower())}"><a class="card-open" href="/resources/{r['slug']}/" data-inspect="{r['slug']}" aria-label="Preview {E(r['name'])}"><span class="card-preview">{image(r,eager=index<2,priority=index==0,thumb=True)}{'<span class="feature-label">'+icon('spark',12)+' Featured</span>' if r['featured'] else ''}</span><span class="card-body"><span class="card-name-row"><span class="card-identity">{vendor_icon(r)}</span><span class="card-title"><h2>{E(r['name'])}</h2></span></span><p class="card-kind">{E(r['description'])}</p>{hub_review_tag(r) if show_review else ''}</span></a><button class="save-button" type="button" data-save="{r['slug']}" data-name="{E(r['name'])}" aria-label="Save {E(r['name'])}" aria-pressed="false">{icon('bookmark',18)}</button></article>'''
+ job_attr=f' data-job="{E(job)}"' if job else ''
+ return f'''<article class="resource-card studio-card asset-{r["categories"][0]} {'featured-card' if r['featured'] else ''}" data-resource="{r['slug']}"{job_attr} data-search="{E(search)}" data-collections="{E(' '.join(r.get('collections',[])))}" data-sections="{E(' '.join(r.get('sectionTypes',[])))}" data-subcategories="{E(' '.join(r.get('subcategories',[])))}" data-access="{'agent' if caps else 'browser'}" data-free="{'true' if w.get('pricing',{}).get('freeAccess') is True else 'false'}" data-capabilities="{' '.join(caps)}" data-platforms="{' '.join(clients)}" data-name="{E(r['name'].lower())}"><a class="card-open" href="/resources/{r['slug']}/" data-inspect="{r['slug']}" aria-label="Preview {E(r['name'])}"><span class="card-preview">{image(r,eager=index<2,priority=index==0,thumb=True)}{'<span class="feature-label">'+icon('spark',12)+' Featured</span>' if r['featured'] else ''}</span><span class="card-body"><span class="card-name-row"><span class="card-identity">{vendor_icon(r)}</span><span class="card-title"><h2>{E(r['name'])}</h2></span></span><p class="card-kind">{E(r['description'])}</p>{hub_review_tag(r) if show_review else ''}</span></a><button class="save-button" type="button" data-save="{r['slug']}" data-name="{E(r['name'])}" aria-label="Save {E(r['name'])}" aria-pressed="false">{icon('bookmark',18)}</button></article>'''
 
 def studio_rail(active):
  counts={c:sum(c in r['categories'] for r in RES) for c in CATEGORIES}
@@ -585,7 +634,9 @@ def collection(active='all',heading='The collection',summary=None,show_review=Fa
  figure=page_figure(PAGE_SEO.get(figure_path) or {}) if figure_path else ''
  shortlist=f'''<section class="shortlist-panel" data-shortlist hidden aria-label="Your saved shortlist"><div class="shortlist-heading"><div><h2>Your research shortlist</h2><p data-shortlist-count></p></div><div class="shortlist-actions"><button type="button" class="button button-white" data-copy-target="shortlist-brief">{icon('copy',16)} Copy shortlist for my agent</button></div></div><details><summary>Compare saved resources</summary><p data-comparison-note></p><div class="comparison-grid" data-comparison></div></details><pre id="shortlist-brief" hidden></pre></section>'''
  templates=''.join(f'<template data-inspector-template="{r["slug"]}">{inspector_content(r)}</template>' for r in selected)
- return f'''{studio_rail(active)}<section class="studio-main" id="collection" data-catalog><div class="studio-toolbar finder"><div class="search-control"><label class="search-box">{icon('search',19)}<span class="sr-only">Search resources</span><input type="search" id="resource-search" aria-label="Search resources" placeholder="Search names, tasks or tools…" autocomplete="off"><kbd>/</kbd></label><button type="button" class="search-clear" id="clear-search" aria-label="Clear search" hidden>{icon("close",16)}</button></div><label class="access-filter"><span class="sr-only">Filter access</span><select id="access-filter" aria-label="Filter access">{''.join(f'<option value="{k}">{v}</option>' for k,v in options)}</select></label><label class="sort-label">{icon('grid',17)}<span class="sr-only">Sort resources</span><select id="resource-sort" aria-label="Sort resources"><option value="curated">Curated</option><option value="relevance">Best match</option><option value="az">Name A–Z</option></select></label>{topic_filter}</div>{masthead}<header class="studio-collection-heading {'collection-summary' if active=='all' else ''}">{breadcrumbs([("Home","/"),(label,None)]) if active!="all" else ""}{('<h1>'+E(heading)+'</h1>') if active!='all' else ''}<div><p id="result-count" aria-live="polite">{len(selected)} resources to explore</p><button type="button" class="saved-filter" id="saved-filter" aria-pressed="false">{icon('bookmark',15)} Saved</button></div>{'<p class="category-description">'+E(desc)+'</p>' if active!='all' else ''}</header><div class="active-filters" id="active-filters" hidden aria-label="Applied filters"><span id="filter-summary"></span><button type="button" id="reset-filters">Clear all</button></div>{figure}{shortlist}<div class="studio-mobile-inspector-slot"></div><div class="resource-grid studio-grid">{''.join(studio_card(r,i,show_review) for i,r in enumerate(selected))}</div><div class="empty-state" hidden>{icon('search',30)}<h2>No matching resources.</h2><p>Try another search.</p><button class="button button-blue" type="button" id="clear-filters">Clear filters</button></div>{category_guidance(active)}<noscript><p class="noscript-note">Open any resource title for its complete guide. Enable JavaScript for search, filters and quick previews.</p></noscript><footer class="studio-footer">{newsletter_block("compact")}<p>{E(desc)}</p><nav aria-label="Directory information"><a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">Free agent skill</a><a href="/for-agents/">Agent toolkit</a><a href="/agents/">Agent catalog</a><a href="/catalog.json">JSON catalog</a><a href="/api/resources.json">Resource feed</a><a href="/feed.xml">RSS</a><a href="/packs/">Swipe packs</a><a href="/guides/">Field notes</a><a href="/compare/">Compare</a><a href="/prompts/">Prompts</a><a href="/built-with/">Built with the catalog</a><a href="/suggest/">List your product</a><a href="/sponsor/">Sponsorship</a><a href="/brand/">Brand assets</a><a href="/about/">How we curate</a><a href="/removal/">Corrections & removal</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav><small>© {date.today().year} Agent Swipe File</small></footer></section><div class="studio-inspector-slot"><aside class="studio-inspector" aria-label="Resource preview" data-selected="{initial['slug']}">{inspector_content(initial)}</aside></div>{templates}{compare_templates}'''
+ job_row,job_of=job_filter_row(active)
+ if job_row:figure=''
+ return f'''{studio_rail(active)}<section class="studio-main" id="collection" data-catalog><div class="studio-toolbar finder"><div class="search-control"><label class="search-box">{icon('search',19)}<span class="sr-only">Search resources</span><input type="search" id="resource-search" aria-label="Search resources" placeholder="Search names, tasks or tools…" autocomplete="off"><kbd>/</kbd></label><button type="button" class="search-clear" id="clear-search" aria-label="Clear search" hidden>{icon("close",16)}</button></div><label class="access-filter"><span class="sr-only">Filter access</span><select id="access-filter" aria-label="Filter access">{''.join(f'<option value="{k}">{v}</option>' for k,v in options)}</select></label><label class="sort-label">{icon('grid',17)}<span class="sr-only">Sort resources</span><select id="resource-sort" aria-label="Sort resources"><option value="curated">Curated</option><option value="relevance">Best match</option><option value="az">Name A–Z</option></select></label>{topic_filter}</div>{masthead}<header class="studio-collection-heading {'collection-summary' if active=='all' else ''}">{breadcrumbs([("Home","/"),(label,None)]) if active!="all" else ""}{('<h1>'+E(heading)+'</h1>') if active!='all' else ''}<div><p id="result-count" aria-live="polite">{len(selected)} resources to explore</p><button type="button" class="saved-filter" id="saved-filter" aria-pressed="false">{icon('bookmark',15)} Saved</button></div>{'<p class="category-description">'+E(desc)+'</p>' if active!='all' else ''}</header><div class="active-filters" id="active-filters" hidden aria-label="Applied filters"><span id="filter-summary"></span><button type="button" id="reset-filters">Clear all</button></div>{figure}{shortlist}<div class="studio-mobile-inspector-slot"></div>{job_row}<div class="resource-grid studio-grid">{''.join(studio_card(r,i,show_review,job_of.get(r['slug'],'')) for i,r in enumerate(selected))}</div><div class="empty-state" hidden>{icon('search',30)}<h2>No matching resources.</h2><p>Try another search.</p><button class="button button-blue" type="button" id="clear-filters">Clear filters</button></div>{category_guidance(active)}<noscript><p class="noscript-note">Open any resource title for its complete guide. Enable JavaScript for search, filters and quick previews.</p></noscript><footer class="studio-footer">{newsletter_block("compact")}<p>{E(desc)}</p><nav aria-label="Directory information"><a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">Free agent skill</a><a href="/for-agents/">Agent toolkit</a><a href="/agents/">Agent catalog</a><a href="/catalog.json">JSON catalog</a><a href="/api/resources.json">Resource feed</a><a href="/feed.xml">RSS</a><a href="/packs/">Swipe packs</a><a href="/guides/">Field notes</a><a href="/compare/">Compare</a><a href="/prompts/">Prompts</a><a href="/built-with/">Built with the catalog</a><a href="/suggest/">List your product</a><a href="/sponsor/">Sponsorship</a><a href="/brand/">Brand assets</a><a href="/about/">How we curate</a><a href="/removal/">Corrections & removal</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav><small>© {date.today().year} Agent Swipe File</small></footer></section><div class="studio-inspector-slot"><aside class="studio-inspector" aria-label="Resource preview" data-selected="{initial['slug']}">{inspector_content(initial)}</aside></div>{templates}{compare_templates}'''
 def home():
  schema={'@type':'CollectionPage','name':'Creative reference libraries for people and AI agents','url':SITE+'/','description':'Find curated reference libraries for ads, UGC, emails, SMS, websites, apps, presentations, and agent context.','mainEntity':item_list(RES)}
  write('/index.html',layout('Agent Swipe File | Creative Reference Libraries','Find curated ad libraries, UGC references, email inspiration, SMS examples, website galleries, app screens, and creative context for AI agents.',collection(heading='Creative reference libraries'),schemas=[schema],catalog=True))
@@ -598,13 +649,22 @@ def item_list(resources):
  return {'@type':'ItemList','numberOfItems':len(resources),'itemListElement':[{'@type':'ListItem','position':i+1,'url':SITE+'/resources/'+r['slug']+'/','name':r['name'],'image':resource_logo(r),**({'description':'Featured resource'} if r['featured'] else {})} for i,r in enumerate(resources)]}
 
 def library_markdown(key,h1,meta,items):
- """Hub twin from the same guidance, figure, and resource list the page renders."""
+ """Hub twin from the same guidance, figure, jobs, and resource list the page renders."""
  import landing_pages
  seo=PAGE_SEO.get(f'/libraries/{key}/') or {}
  lines=[f'# {h1}','',meta,'']
  figure=seo.get('figure') or {}
- if figure.get('caption'):lines+=[figure['caption'],'']
- if figure.get('alt'):lines+=[figure['alt'],'']
+ jobs=(LIBRARY_JOBS.get(f'/libraries/{key}/') or {}).get('jobs') or []
+ if not jobs:
+  if figure.get('caption'):lines+=[figure['caption'],'']
+  if figure.get('alt'):lines+=[figure['alt'],'']
+ if jobs:
+  by_slug={resource['slug']:resource['name'] for resource in items}
+  lines+=['## Jobs','']
+  for job in jobs:
+   names=', '.join(by_slug[slug] for slug in job['resources'])
+   lines.append(f'- {job["label"]}: {names}')
+  lines.append('')
  title,intro,points,guide=CATEGORY_GUIDANCE[key]
  lines+=[f'## {title}','',intro,'']
  lines+=[f'- {point}' for point in points]

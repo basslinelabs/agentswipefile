@@ -45,6 +45,10 @@
   const sort = document.querySelector('#resource-sort');
   const savedFilter = document.querySelector('#saved-filter');
   const cards = [...document.querySelectorAll('[data-catalog] .resource-card')];
+  const jobChips = [...document.querySelectorAll('.job-filters [data-job]')];
+  let job = '';
+  const requestedJob = params.get('job') || '';
+  if (requestedJob && requestedJob !== 'all' && jobChips.some(chip => chip.dataset.job === requestedJob)) job = requestedJob;
   const shortlist = document.querySelector('[data-shortlist]');
   const comparison = document.querySelector('[data-comparison]');
   const compareTemplates = [...document.querySelectorAll('template[data-compare-template]')];
@@ -128,10 +132,12 @@
       const accessMatch = mode === 'all' || (mode === 'agent' && card.dataset.access === 'agent') || (mode === 'free' && card.dataset.free === 'true') || capabilities.includes(mode) || platforms.includes(mode);
       const topicMatch = !legacyTopic || (card.dataset.subcategories || '').split(' ').includes(legacyTopic);
       const sectionMatch = !section || section.value === 'all' || (card.dataset.sections || '').split(' ').includes(section.value);
+      const jobMatch = !job || card.dataset.job === job;
       const score = searchEngine ? searchEngine.score(resourceMetadata[card.dataset.resource] || {}, query, collectionLabels) : (query ? (card.dataset.search.includes(query.toLowerCase()) ? 1 : -1) : 0);
       scores.set(card,score);
-      card.hidden = !(score >= 0 && (!onlySaved || saved.has(card.dataset.resource)) && accessMatch && topicMatch && sectionMatch);
+      card.hidden = !(score >= 0 && (!onlySaved || saved.has(card.dataset.resource)) && accessMatch && topicMatch && sectionMatch && jobMatch);
     }
+    for (const chip of jobChips) chip.setAttribute('aria-pressed', String((chip.dataset.job || '') === job));
     const visible = cards.filter(card => !card.hidden);
     const count = catalog.querySelector('#result-count');
     if (count) count.textContent = `${visible.length} ${onlySaved ? 'saved ' : ''}resource${visible.length === 1 ? '' : 's'} to explore`;
@@ -156,7 +162,7 @@
     const filterBar=document.querySelector('#active-filters');
     if (filterBar) {filterBar.hidden=!active.length;filterBar.querySelector('#filter-summary').textContent=active.join(' · ');}
     const url = new URL(location.href);
-    for(const [key,value] of [['q',query],['access',mode==='all'?'':mode],['section',section?.value==='all'?'':section?.value || ''],['saved',onlySaved?'1':'']]) {
+    for(const [key,value] of [['q',query],['access',mode==='all'?'':mode],['section',section?.value==='all'?'':section?.value || ''],['saved',onlySaved?'1':''],['job',job]]) {
       if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);
     }
     if(!legacyTopic)url.searchParams.delete('topic');
@@ -188,12 +194,19 @@
   });
   clearSearch?.addEventListener('click', () => {search.value='';applyFilters();search.focus();});
   savedFilter?.addEventListener('click', () => { onlySaved = !onlySaved; applyFilters(); globalThis.agentSwipeMeasure?.filterUsed('saved', onlySaved ? 'on' : 'off'); });
+  document.querySelector('.job-filters')?.addEventListener('click', event => {
+    const chip = event.target.closest('[data-job]');
+    if (!chip) return;
+    job = chip.dataset.job || '';
+    applyFilters();
+  });
   function resetFilters() {
     search.value = ''; access.value = 'all'; onlySaved = false; sort.value = 'curated';
     if (section) section.value = 'all';
     legacyTopic = '';
+    job = '';
     const url = new URL(location.href);
-    for (const key of ['topic', 'q', 'saved','access','section']) url.searchParams.delete(key);
+    for (const key of ['topic', 'q', 'saved','access','section','job']) url.searchParams.delete(key);
     history.replaceState(null, '', url);
     applyFilters(); search.focus();
   }
