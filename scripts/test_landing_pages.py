@@ -394,5 +394,72 @@ class LandingTests(unittest.TestCase):
         catalog = json.loads((OUT / 'catalog.json').read_text())
         self.assertTrue(all('caveat' not in record for record in catalog['resources']))
 
+    def test_share_images_and_explainers(self):
+        masthead = SITE + '/images/social-masthead-v1.png'
+        pages = {
+            '/guides/choose-ad-inspiration/': {
+                'image': '/images/built-with/og-choose-ad-inspiration.jpg',
+                'alt': 'Where to find your next ad reference: official ad libraries, swipe-file tools and creative-strategy collections.',
+                'figure': '/images/built-with/explainer-choose-ad-inspiration.webp',
+                'figureAlt': 'Three research questions mapped to three source types (official ad libraries, swipe-file tools, creative-strategy collections), then one brief built from three comparable references.',
+                'width': '1200',
+                'height': '760',
+                'caption': 'Fig. 01 · Three questions, three source types, one brief.',
+            },
+            '/guides/design-md/': {
+                'image': '/images/built-with/og-design-md.jpg',
+                'alt': 'DESIGN.md: a YAML token block and Markdown sections for the fictional Northwind Pantry brand.',
+                'figure': '/images/built-with/explainer-design-md.webp',
+                'figureAlt': "Anatomy of a DESIGN.md: YAML tokens, then eight sections in fixed order (Overview to Do's and Don'ts), with lint, export and status notes.",
+                'width': '1200',
+                'height': '760',
+                'caption': 'Fig. 01 · YAML tokens, then eight sections in order.',
+            },
+            '/libraries/design/': {
+                'image': '/images/built-with/og-libraries-design.jpg',
+                'alt': 'Design and visual reference libraries: 27 resources grouped into five jobs, 10 tagged review before installing.',
+                'figure': '/images/built-with/explainer-libraries-design.webp',
+                'figureAlt': 'The 27 design libraries grouped by job: galleries 9, systems 3, identity 3, agent context 4, code repos 8.',
+                'width': '1200',
+                'height': '900',
+                'caption': 'Fig. 01 · Design libraries grouped by job.',
+            },
+        }
+        for path, expect in pages.items():
+            soup = BeautifulSoup((OUT / path.strip('/') / 'index.html').read_text(), 'html.parser')
+            graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+            self.assertEqual(soup.select_one('meta[property="og:image"]')['content'], SITE + expect['image'], path)
+            self.assertEqual(soup.select_one('meta[property="og:image:width"]')['content'], '1200', path)
+            self.assertEqual(soup.select_one('meta[property="og:image:height"]')['content'], '630', path)
+            self.assertEqual(soup.select_one('meta[property="og:image:alt"]')['content'], expect['alt'], path)
+            self.assertEqual(soup.select_one('meta[name="twitter:image"]')['content'], SITE + expect['image'], path)
+            figure = soup.select_one('figure.page-figure')
+            self.assertIsNotNone(figure, path)
+            image = figure.select_one('img')
+            self.assertEqual(image['src'], expect['figure'], path)
+            self.assertEqual(image['loading'], 'lazy', path)
+            self.assertEqual(image['decoding'], 'async', path)
+            self.assertEqual(image['width'], expect['width'], path)
+            self.assertEqual(image['height'], expect['height'], path)
+            self.assertEqual(image['alt'], expect['figureAlt'], path)
+            self.assertNotIn('—', image['alt'] + figure.figcaption.get_text())
+            self.assertEqual(figure.figcaption.get_text(strip=True), expect['caption'], path)
+            if path.startswith('/guides/'):
+                article = next(node for node in graph if node.get('@type') == 'Article')
+                self.assertEqual(article['image'], SITE + expect['image'], path)
+        choose = (OUT / 'guides/choose-ad-inspiration/index.html').read_text()
+        self.assertLess(choose.index('class="quick-picks"'), choose.index('class="page-figure"'))
+        self.assertLess(choose.index('class="page-figure"'), choose.index('class="page-toc"'))
+        design = BeautifulSoup((OUT / 'guides/design-md/index.html').read_text(), 'html.parser')
+        section = design.find('h2', string='What DESIGN.md is').find_parent('section')
+        self.assertIsNotNone(section.select_one('figure.page-figure'))
+        library_html = (OUT / 'libraries/design/index.html').read_text()
+        self.assertLess(library_html.index('class="page-figure"'), library_html.index('Your research shortlist'))
+        self.assertEqual(BeautifulSoup(library_html, 'html.parser').h1.get_text(), 'Design and visual reference libraries')
+        for path in ['/libraries/ads/', '/guides/ad-swipe-file/', '/about/']:
+            soup = BeautifulSoup((OUT / path.strip('/') / 'index.html').read_text(), 'html.parser')
+            self.assertEqual(soup.select_one('meta[property="og:image"]')['content'], masthead, path)
+            self.assertIsNone(soup.select_one('figure.page-figure'), path)
+
 if __name__ == '__main__':
     unittest.main()

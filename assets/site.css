@@ -303,3 +303,7 @@ details.r-more[open]>summary::after{content:"–"}
 
 .r-mentioned{font-size:var(--fs-sm,13px);line-height:var(--lh-sm,18px);color:var(--muted,#49546b);margin:var(--sp-5,20px) auto 0}
 .r-mentioned a{color:var(--blue,#1646ac);text-decoration:underline;text-underline-offset:2px}
+
+.page-figure{margin:28px 0;max-width:100%;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#FFFEFA}
+.page-figure img{display:block;width:100%;height:auto}
+.page-figure figcaption{font-size:12px;color:#49546B;padding:10px 16px;border-top:1px solid var(--line)}

@@ -220,8 +220,11 @@ def faq_schema(pairs):
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}} for q, a in pairs
     ]}
 
-def article(B, h1, answer):
-    return {'@type': 'Article', 'headline': h1, 'description': answer, 'author': {'@id': B.SITE + '/#publisher'}, 'publisher': {'@id': B.SITE + '/#publisher'}}
+def article(B, h1, answer, image=None):
+    node = {'@type': 'Article', 'headline': h1, 'description': answer, 'author': {'@id': B.SITE + '/#publisher'}, 'publisher': {'@id': B.SITE + '/#publisher'}}
+    if image:
+        node['image'] = image if str(image).startswith('http') else B.SITE + image
+    return node
 
 def related_html(links):
     return '<section><h2>Related on this site</h2><ul>' + ''.join(f'<li><a href="{E(href)}">{E(label)}</a></li>' for href, label in links) + '</ul></section>'
@@ -250,10 +253,12 @@ def quick_picks(B, path):
 
 def page_shell(B, page, body, schemas, md):
     path = page['path']
+    seo = B.PAGE_SEO.get(path, {})
+    image = seo.get('image')
     crumb = [('Home', '/'), ('Field notes', '/guides/'), (page['nav'], None)] if path.startswith('/guides/') else [('Home', '/'), ('Compare', '/compare/'), (page['nav'], None)]
     answer_ok(path, page['answer'])
     hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p>{B.editorial_byline()}</section><div class="prose page-width">{with_toc(quick_picks(B, path) + body)}{related_html(page["related"])}</div>'''
-    B.write(path + 'index.html', B.layout(page['h1'], page['meta'], hero, path, [B.crumb_schema(crumb), article(B, page['h1'], page['answer']), *schemas], document_title=page['title']))
+    B.write(path + 'index.html', B.layout(page['h1'], page['meta'], hero, path, [B.crumb_schema(crumb), article(B, page['h1'], page['answer'], image), *schemas], document_title=page['title'], share_image=image, share_alt=seo.get('imageAlt')))
     md_path = path.rstrip('/') + '.md'
     B.write(md_path, f'# {page["h1"]}\n\n{page["answer"]}\n\n{md}\n')
     BY_PATH[path] = page
@@ -393,12 +398,14 @@ def design_md(B):
     spec = external('design-md', 'https://github.com/google-labs-code/design.md', "Google's DESIGN.md repository")
     slugs = ['getdesign-md', 'getdesign-ai', 'devault-design-md', 'inspo-mcp', 'curated', 'katagami']
     columns = ['name', 'job', 'free', 'mcp', 'skill', 'clients', 'price']
+    figure = B.page_figure(B.PAGE_SEO.get('/guides/design-md/', {}))
     intro = f'''<section><h2>What DESIGN.md is</h2>
 <p>The format below is from {spec}. The LICENSE file is Apache 2.0.</p>
 <p>The README describes DESIGN.md as YAML tokens plus Markdown prose. The token schema comment says the current version is alpha, and the Status section says the format is at version alpha. The LICENSE file begins with Apache License Version 2.0.</p>
 <p>Token types named in the README are Color, Dimension, Token Reference, and Typography. Sections may be omitted. Sections that are present must follow this order: Overview (alias Brand and Style), Colors, Typography, Layout (alias Layout and Spacing), Elevation and Depth (alias Elevation), Shapes, Components, and Do's and Don'ts.</p>
 <p>The README documents <code>npx @google/design.md lint DESIGN.md</code>, a diff command, and export formats json-tailwind, css-tailwind, tailwind, and dtcg.</p>
-<p>DESIGN.md is a design-system file. A project README, CLAUDE.md, or AGENTS.md has a different job. It is not a standard this catalog says every agent vendor has adopted.</p></section>
+<p>DESIGN.md is a design-system file. A project README, CLAUDE.md, or AGENTS.md has a different job. It is not a standard this catalog says every agent vendor has adopted.</p>
+{figure}</section>
 <section><h2>An original example for a fictional brand</h2>
 <p>Northwind Pantry is fictional. This fragment shows the kind of sections the spec names.</p>
 <pre class="prompt-copy">## Overview

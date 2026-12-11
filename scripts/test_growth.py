@@ -132,6 +132,9 @@ def main():
  if server['remotes']!=[{'type':'streamable-http','url':f'{SITE}/mcp'}]:fail('server.json remote')
  if len(server['description'])>100:fail('server.json description is over the registry limit')
  if 'packages' in server:fail('server.json must not publish a package')
+ design=[resource for resource in SOURCE if 'design' in resource['categories']]
+ marked=sum(1 for resource in design if resource.get('reviewBeforeInstalling'))
+ if len(design)!=27 or marked!=10:fail(f'Design library figures are stale ({len(design)} resources, {marked} tagged review before installing; expected 27 and 10). Re-render static/images/built-with/og-libraries-design.jpg and explainer-libraries-design.webp.')
  redirects=(DIST/'_redirects').read_text()
  if '/mcp /.netlify/functions/mcp 200!' not in redirects:fail('MCP rewrite missing')
  if '/api/stats/agents /.netlify/functions/agent-stats 200!' not in redirects:fail('Agent stats rewrite missing')
