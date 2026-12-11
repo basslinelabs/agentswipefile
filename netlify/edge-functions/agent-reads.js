@@ -9,6 +9,6 @@ import {openStore} from '../agent-store.mjs';
 export default createAgentReadHandler(openStore);
 
 export const config = {
-  pattern: '^/(?:llms\\.txt|llms-full\\.txt|catalog\\.json|api/resources\\.json|api/categories\\.json|server\\.json|resources/[a-z0-9-]+\\.md|mcp/?)$',
+  pattern: '^/(?:llms\\.txt|llms-full\\.txt|catalog\\.json|api/resources\\.json|api/categories\\.json|server\\.json|resources/[a-z0-9-]+\\.md)$',
   onError: 'bypass',
 };

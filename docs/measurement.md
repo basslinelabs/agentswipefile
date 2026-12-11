@@ -45,7 +45,8 @@ Paths:
 - `/api/categories.json`
 - `/server.json`
 - `/resources/{slug}.md`
-- `/mcp`
+
+`/mcp` is counted by the MCP function after it builds the response, using the same counter and the same `waitUntil` handoff. The rewrite to that function is the request the edge would otherwise sit in front of. HTML pages are not in the path list.
 
 Each counter stores:
 

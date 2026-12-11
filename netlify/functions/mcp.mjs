@@ -8,8 +8,8 @@ import {McpServer} from '@modelcontextprotocol/sdk/server/mcp.js';
 import {WebStandardStreamableHTTPServerTransport} from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js';
 import {z} from 'zod';
 import catalog from './catalog.json' with {type: 'json'};
-import {classifyToolCall, normalizeContext} from '../agent-measure.mjs';
-import {recordQueuedTools} from '../agent-store.mjs';
+import {botFamily, classifyToolCall, normalizeContext} from '../agent-measure.mjs';
+import {recordMcpRead, recordQueuedTools} from '../agent-store.mjs';
 import {getResource, listCategories, listRecent, searchResources, toolText} from './tools.mjs';
 
 const CORS = {
@@ -90,10 +90,25 @@ export function createCatalogServer(document = catalog, observe = () => {}) {
   return server;
 }
 
+function scheduleMcpRead(request, status, context) {
+  if (request.method === 'OPTIONS') return;
+  const job = recordMcpRead({
+    path: '/mcp',
+    family: botFamily(request.headers.get('user-agent')),
+    status,
+    context: normalizeContext(context?.deployContext || process.env.CONTEXT),
+    now: new Date(),
+  }).catch(() => {});
+  if (typeof context?.waitUntil === 'function') context.waitUntil(job);
+  else job.catch(() => {});
+}
+
 export async function handleMcp(request, context, document = catalog) {
   if (request.method === 'OPTIONS') return new Response(null, {status: 204, headers: CORS});
   if (request.method === 'GET') {
-    return jsonRpcError(405, 'This read-only server does not offer a standalone SSE stream. Use POST.');
+    const response = jsonRpcError(405, 'This read-only server does not offer a standalone SSE stream. Use POST.');
+    scheduleMcpRead(request, response.status, context);
+    return response;
   }
   const queued = [];
   const server = createCatalogServer(document, entry => { queued.push(entry); });
@@ -108,6 +123,7 @@ export async function handleMcp(request, context, document = catalog) {
     const headers = new Headers(response.headers);
     for (const [key, value] of Object.entries(CORS)) headers.set(key, value);
     const job = recordQueuedTools(queued, {context: normalizeContext(context?.deployContext || process.env.CONTEXT)}).catch(() => {});
+    scheduleMcpRead(request, response.status, context);
     if (typeof context?.waitUntil === 'function') context.waitUntil(job);
     return new Response(body, {status: response.status, statusText: response.statusText, headers});
   } finally {

@@ -1,6 +1,6 @@
 /** Opens the site-wide Netlify Blobs store. No API token is read from the repo. */
 import {getStore} from '@netlify/blobs';
-import {recordTool, STORE_NAME} from './agent-measure.mjs';
+import {recordRead, recordTool, STORE_NAME} from './agent-measure.mjs';
 
 export function openStore() {
   try {
@@ -8,6 +8,12 @@ export function openStore() {
   } catch {
     return null;
   }
+}
+
+export async function recordMcpRead(entry) {
+  const store = openStore();
+  if (!store) return;
+  await recordRead(store, entry);
 }
 
 export async function recordQueuedTools(entries, meta = {}) {
