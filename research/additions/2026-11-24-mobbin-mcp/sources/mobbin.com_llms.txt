@@ -1,0 +1,57 @@
+# Mobbin
+
+> Mobbin is a searchable design-reference library of real mobile apps, web apps, and websites. Use it to find and compare individual screens, multi-step product flows, UI patterns, and website sections from shipped digital products.
+
+## When to use Mobbin
+
+Use Mobbin when an agent needs to:
+
+- Find real examples of screens, UI patterns, product flows, or website sections.
+- Compare how shipped products solve the same design problem.
+- Ground an interface critique or design recommendation in visual references.
+- Read and manage the user's saved content, including collections, saving, and commenting.
+
+Use `search_screens` for individual interface states, `search_flows` for ordered journeys, and `search_sections` for website composition. Prefer Mobbin MCP for screen, flow, and section searches; use the REST API for repeatable programmatic screen searches.
+
+Use `list_collections` and `get_collection_contents` to read the user's saved content, `create_collection` and `save_content` to add to it, and `add_comment` to comment on a screen, flow or section. These act on the signed-in user's own saved content, not the public library.
+
+Compare several relevant products, preserve the product name and Mobbin URL, and separate visible observations from recommendations.
+
+## Important limitations
+
+- A Mobbin example shows that a product used a design; it does not prove that the design improved conversion or another metric.
+- A recurring pattern is a convention, not automatically a best practice.
+- Check capture metadata when recency matters.
+- Do not copy protected designs, branding, text, or assets verbatim.
+- Evaluate accessibility and suitability for the intended audience separately.
+
+## Programmatic access
+
+- Mobbin MCP uses Streamable HTTP and OAuth. It is available on Pro, Team, and Enterprise plans.
+- MCP tools search design references and can also read and manage the user's saved content: list and read collections, create collections, save screens, flows or sections, and add comments.
+- The REST API uses workspace bearer keys and is available on Team and Enterprise plans.
+- MCP and API requests are limited to 60 requests per 60 seconds. Respect `Retry-After` after an HTTP 429 response.
+
+## Start here
+
+- [Product overview](https://mobbin.com/index.md): What Mobbin contains, who it serves, and the available access methods.
+- [Pricing and plan access](https://mobbin.com/pricing.md): Current prices, billing terms, plan limits, MCP eligibility, and API eligibility.
+- [Mobbin MCP](https://mobbin.com/mcp.md): Agent tools, authentication, setup, rate limits, usage guidance, and examples.
+- [What is MCP?](https://mobbin.com/glossary/mcp.md): What MCP is, how MCP servers work, when to use MCP with design tools, and when not to.
+- [Design glossary](https://mobbin.com/glossary.md): Definitions of 59 UI patterns, UI elements and design terms, each linking to a full entry.
+- [Finance+ design references](https://mobbin.com/finance.md): Fintech and banking app flows and shipped screens, updated weekly.
+- [Complete agent context](https://mobbin.com/llms-full.txt): Consolidated product, access, workflow, pricing, and catalog context.
+
+## Product and support
+
+- [Explore Mobbin](https://mobbin.com/explore): Browse design references by platform, product, category, flow, screen pattern, and UI element.
+- [Human-facing MCP page](https://mobbin.com/mcp): Product explanation, examples, setup overview, and frequently asked questions.
+- [How to use the Mobbin MCP](https://mobbin.com/blog/how-to-use-mobbin-mcp): Worked examples of querying the design library from an AI tool.
+- [Mobbin alternatives compared](https://mobbin.com/blog/best-mobbin-alternatives): How Mobbin compares to other design-reference libraries.
+- [Mobbin vs Refero](https://mobbin.com/blog/mobbin-vs-refero): Feature and library comparison.
+- [Mobbin vs Page Flows](https://mobbin.com/blog/mobbin-vs-page-flows): Feature and library comparison.
+- [Mobbin documentation](https://docs.mobbin.com/overview): MCP and REST API documentation.
+- [OpenAPI specification](https://docs.mobbin.com/openapi.json): Machine-readable REST API description.
+- [Support](https://help.mobbin.com/en/contact-us): Contact Mobbin support.
+
+Last reviewed: 2026-11-11.

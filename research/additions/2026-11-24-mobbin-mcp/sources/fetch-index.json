@@ -1,0 +1,514 @@
+[
+  {
+    "requestedUrl": "https://docs.mobbin.com/llms.txt",
+    "finalUrl": "https://docs.mobbin.com/llms.txt",
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "bytes": 3239,
+    "sha256": "cb9004f62a087589d50c55e4335da21c327edde3abce73fe7d6751c6a9d0e85c",
+    "path": "docs.mobbin.com_llms.txt",
+    "retrievedAt": "2026-11-24T18:03:59.309347+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/introduction",
+    "finalUrl": "https://docs.mobbin.com/mcp/introduction",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 116351,
+    "sha256": "7393f611030e9cf17647dc8c0b1ec5da4b1da96250b523f5ddcff3a95ec1995d",
+    "path": "docs.mobbin.com_mcp_introduction",
+    "retrievedAt": "2026-11-24T18:03:59.374657+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/overview",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/overview",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 117662,
+    "sha256": "4ab44fffd96f783ede6234201d1f062cc72555309a192d9181bc3311aafd8bbf",
+    "path": "docs.mobbin.com_mcp_clients_overview",
+    "retrievedAt": "2026-11-24T18:03:59.451184+00:00"
+  },
+  {
+    "requestedUrl": "https://mobbin.com/mcp",
+    "finalUrl": "https://mobbin.com/mcp",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 5338,
+    "sha256": "9357513c5f25ab5b7df3a76831ef51df64eeba7f7b6bf1167595e7885c170391",
+    "path": "mobbin.com_mcp",
+    "retrievedAt": "2026-11-24T18:03:59.529706+00:00"
+  },
+  {
+    "requestedUrl": "https://mobbin.com/pricing",
+    "finalUrl": "https://mobbin.com/pricing",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 4997,
+    "sha256": "f2483261f7157d2f21c86f451e1c9b440e62eb17721752f18e8193266ad29b41",
+    "path": "mobbin.com_pricing",
+    "retrievedAt": "2026-11-24T18:03:59.579097+00:00"
+  },
+  {
+    "requestedUrl": "https://mobbin.com/pricing.md",
+    "finalUrl": "https://mobbin.com/pricing.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 4997,
+    "sha256": "f2483261f7157d2f21c86f451e1c9b440e62eb17721752f18e8193266ad29b41",
+    "path": "mobbin.com_pricing.md",
+    "retrievedAt": "2026-11-24T18:03:59.687567+00:00"
+  },
+  {
+    "requestedUrl": "https://mobbin.com/llms.txt",
+    "finalUrl": "https://mobbin.com/llms.txt",
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "bytes": 4257,
+    "sha256": "f7184a2cc7b6a32ab3cbd3a70d7397e408af32c74ee01bd876cdce37c92dae06",
+    "path": "mobbin.com_llms.txt",
+    "retrievedAt": "2026-11-24T18:03:59.776455+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/overview.md",
+    "finalUrl": "https://docs.mobbin.com/overview.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1329,
+    "sha256": "8a244e464cca61e2c34f903030e7b2d4b3151b27aeb369a343e80067d07f3441",
+    "path": "md_docs.mobbin.com_overview.md",
+    "retrievedAt": "2026-11-24T18:04:12.783668+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/ai-credits.md",
+    "finalUrl": "https://docs.mobbin.com/ai-credits.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 15978,
+    "sha256": "af96fa6694574917e7e4820a18e7de230e50d7a29eba2bd0ff0ef443a8691622",
+    "path": "md_docs.mobbin.com_ai-credits.md",
+    "retrievedAt": "2026-11-24T18:04:12.856963+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/rate-limits.md",
+    "finalUrl": "https://docs.mobbin.com/rate-limits.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1263,
+    "sha256": "09479825a46be6dd34bd8f519bbf911e465258386b5930383274799bc0d52066",
+    "path": "md_docs.mobbin.com_rate-limits.md",
+    "retrievedAt": "2026-11-24T18:04:12.922517+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/introduction.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/introduction.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1329,
+    "sha256": "a5cb7fc709b784b55c89d1d75fb9ee3983bd6b4ac77824082f4de1f1fe4185e6",
+    "path": "md_docs.mobbin.com_mcp_introduction.md",
+    "retrievedAt": "2026-11-24T18:04:12.973436+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/features.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/features.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1976,
+    "sha256": "01d76feacb9c0e1cb244494122229ae2cd620f3a306c8937c9278ffdac6d0d98",
+    "path": "md_docs.mobbin.com_mcp_features.md",
+    "retrievedAt": "2026-11-24T18:04:13.023784+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/overview.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/overview.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 2580,
+    "sha256": "d4ec9f92fb9cc29c1c58acae5d80d7e3ab30c3b7198e6f9ea7c96d79cbc132f7",
+    "path": "md_docs.mobbin.com_mcp_clients_overview.md",
+    "retrievedAt": "2026-11-24T18:04:13.091016+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/build-an-integration.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/build-an-integration.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 2245,
+    "sha256": "d7dcf627e2057802d0b98511d7b8cabbd71542b5bccdc0f01c1cdda0979e8c76",
+    "path": "md_docs.mobbin.com_mcp_build-an-integration.md",
+    "retrievedAt": "2026-11-24T18:04:13.143928+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/disconnect.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/disconnect.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 744,
+    "sha256": "a069763914f208f96c894aee91c4adc02091fc9ad9b7e888a20b5eefda0f7d57",
+    "path": "md_docs.mobbin.com_mcp_disconnect.md",
+    "retrievedAt": "2026-11-24T18:04:13.236870+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/privacy-and-data.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/privacy-and-data.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 2041,
+    "sha256": "ba9a88082dcab0d947438642996787da4fd9712e8edeb2a244cb27e86b356d23",
+    "path": "md_docs.mobbin.com_mcp_privacy-and-data.md",
+    "retrievedAt": "2026-11-24T18:04:13.285914+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/api/quickstart.md",
+    "finalUrl": "https://docs.mobbin.com/api/quickstart.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1437,
+    "sha256": "1cf3e7a58f91f8040a2918b9e66820a52edac3883c55c1f3699cdbc567b2c97f",
+    "path": "md_docs.mobbin.com_api_quickstart.md",
+    "retrievedAt": "2026-11-24T18:04:13.339789+00:00"
+  },
+  {
+    "requestedUrl": "https://mobbin.com/index.md",
+    "finalUrl": "https://mobbin.com/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 4480,
+    "sha256": "f9c2860172561c71037d902aeee83b1c51f8233248d1baeb1ab37e439b78a3bc",
+    "path": "md_mobbin.com_index.md",
+    "retrievedAt": "2026-11-24T18:04:13.515253+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/antigravity-app.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/antigravity-app.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1063,
+    "sha256": "55b5652c4b4e5fb54aa283ceb1df857c257367f17dec66efc7ff295f5773326e",
+    "path": "md_docs.mobbin.com_mcp_clients_antigravity-app.md",
+    "retrievedAt": "2026-11-24T18:04:13.572699+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/antigravity-cli.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/antigravity-cli.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1341,
+    "sha256": "bb884a3c0f37c26445f3c78d536d0f41bc34dcea9d03175590f1a27ca26c550d",
+    "path": "md_docs.mobbin.com_mcp_clients_antigravity-cli.md",
+    "retrievedAt": "2026-11-24T18:04:13.634349+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/antigravity-ide.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/antigravity-ide.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1225,
+    "sha256": "ea32c93cd35834020a85eae27caaabe3e4e701ba19b69e0c87eede04d54bdd2a",
+    "path": "md_docs.mobbin.com_mcp_clients_antigravity-ide.md",
+    "retrievedAt": "2026-11-24T18:04:13.688191+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/chatgpt.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/chatgpt.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 712,
+    "sha256": "2c4e328abc5fb7b58d47de450634867f32d36a4d6470bf45401a4c390812687a",
+    "path": "md_docs.mobbin.com_mcp_clients_chatgpt.md",
+    "retrievedAt": "2026-11-24T18:04:13.747129+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/claude-code-cli.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/claude-code-cli.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1852,
+    "sha256": "e09cb0d3fe2cb21d04e49b8b601365576ec03adc8c7c6262fa97c5780a003777",
+    "path": "md_docs.mobbin.com_mcp_clients_claude-code-cli.md",
+    "retrievedAt": "2026-11-24T18:04:13.797481+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/claude-design.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/claude-design.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 723,
+    "sha256": "b1e38ea2e5fcad8118f383cf597d52ba42a369f5f51c34a15439315c6fbb03d6",
+    "path": "md_docs.mobbin.com_mcp_clients_claude-design.md",
+    "retrievedAt": "2026-11-24T18:04:13.855761+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/claude-desktop-web.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/claude-desktop-web.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1721,
+    "sha256": "ef1361f084ed2d8d0e238debc2e207b955226eb27d799efedcab1be91b875f27",
+    "path": "md_docs.mobbin.com_mcp_clients_claude-desktop-web.md",
+    "retrievedAt": "2026-11-24T18:04:13.917189+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/codex-app.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/codex-app.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 645,
+    "sha256": "d80fed9b77845b5f5ecb581f02328ad93118ee82a160d6b9734237363e259f40",
+    "path": "md_docs.mobbin.com_mcp_clients_codex-app.md",
+    "retrievedAt": "2026-11-24T18:04:13.971677+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/codex-cli.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/codex-cli.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1184,
+    "sha256": "c5e838bd07005bc5d01af5a6cdfe4d95569e27f00856262bddb78347b6999ac6",
+    "path": "md_docs.mobbin.com_mcp_clients_codex-cli.md",
+    "retrievedAt": "2026-11-24T18:04:14.031747+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/cursor.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/cursor.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 984,
+    "sha256": "52bcb7fdb961814cafe72b4b90b401644e1aaf3885cdedbcd8710bb12e68ebfd",
+    "path": "md_docs.mobbin.com_mcp_clients_cursor.md",
+    "retrievedAt": "2026-11-24T18:04:14.084974+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/devin.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/devin.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 957,
+    "sha256": "90c84d2f54a2a539a69a8b542b54f6eeca853f605bded30a967b9262562b7eab",
+    "path": "md_docs.mobbin.com_mcp_clients_devin.md",
+    "retrievedAt": "2026-11-24T18:04:14.246805+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/figma.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/figma.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 896,
+    "sha256": "e7f35495f2122d5d2d59dccfc04c854f82d4d43fd512ed1112e79cfde5610c61",
+    "path": "md_docs.mobbin.com_mcp_clients_figma.md",
+    "retrievedAt": "2026-11-24T18:04:14.299583+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/gemini-cli.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/gemini-cli.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1056,
+    "sha256": "c7d179f03bb4f7a49aca1b494314ea571b3390f8aa811a5ff3371f8f93d8dd21",
+    "path": "md_docs.mobbin.com_mcp_clients_gemini-cli.md",
+    "retrievedAt": "2026-11-24T18:04:14.357402+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/github-copilot-cli.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/github-copilot-cli.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 851,
+    "sha256": "f1fed698103028a6839ac13b19894e3a6cbc0b9b6e1840be2cf303d5693e43b8",
+    "path": "md_docs.mobbin.com_mcp_clients_github-copilot-cli.md",
+    "retrievedAt": "2026-11-24T18:04:14.417848+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/grok-bot.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/grok-bot.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1181,
+    "sha256": "f46906ffd3246ab5024bb35f67f74cb7aacd20f2ca536cbbc3413642a5e74a4c",
+    "path": "md_docs.mobbin.com_mcp_clients_grok-bot.md",
+    "retrievedAt": "2026-11-24T18:04:14.577792+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/kimi-code-cli.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/kimi-code-cli.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 994,
+    "sha256": "8c126d01ca25d15be4fa7fba6d27f99baa6c695451bab2e2e203a2945a5d7eeb",
+    "path": "md_docs.mobbin.com_mcp_clients_kimi-code-cli.md",
+    "retrievedAt": "2026-11-24T18:04:14.731708+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/kiro-ide.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/kiro-ide.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 887,
+    "sha256": "da591d9c9927eabb2ce486dfb03ca45d5bc775a864d77fcc7b98b6824eaa0f88",
+    "path": "md_docs.mobbin.com_mcp_clients_kiro-ide.md",
+    "retrievedAt": "2026-11-24T18:04:14.921503+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/kiro-cli.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/kiro-cli.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1004,
+    "sha256": "49c45d1a93831fe187344d6b71199d6ff059b2606976f68b1cd1f71f75d66833",
+    "path": "md_docs.mobbin.com_mcp_clients_kiro-cli.md",
+    "retrievedAt": "2026-11-24T18:04:15.160545+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/langdock.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/langdock.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1601,
+    "sha256": "d447161f0ddbb19060b9e6d78bdd3c7f0920e234deb077794148ebdeff41b99b",
+    "path": "md_docs.mobbin.com_mcp_clients_langdock.md",
+    "retrievedAt": "2026-11-24T18:04:15.213215+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/lovable.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/lovable.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 844,
+    "sha256": "89dff8b78797886785467a58fce685e576d8dddf342b6c2133163e12fe5824aa",
+    "path": "md_docs.mobbin.com_mcp_clients_lovable.md",
+    "retrievedAt": "2026-11-24T18:04:15.266059+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/magic-patterns.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/magic-patterns.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 911,
+    "sha256": "d17349b41412259d03a0c0a2d3e73d98336231450a532def168b79459790f3a3",
+    "path": "md_docs.mobbin.com_mcp_clients_magic-patterns.md",
+    "retrievedAt": "2026-11-24T18:04:15.504062+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/manus.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/manus.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 705,
+    "sha256": "7ae6b3e8dd42661ab5816e25d76f17c72bc17d15404b9cafb58d37274e9276c7",
+    "path": "md_docs.mobbin.com_mcp_clients_manus.md",
+    "retrievedAt": "2026-11-24T18:04:15.765673+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/pen-dev.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/pen-dev.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 873,
+    "sha256": "918a6138a0190f7cd0eb779fc5a32a42896acdeeeecc824e139b2ab0e91036fc",
+    "path": "md_docs.mobbin.com_mcp_clients_pen-dev.md",
+    "retrievedAt": "2026-11-24T18:04:15.823908+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/perplexity.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/perplexity.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 978,
+    "sha256": "3f8291bdb1016947e1c051fa0c07f8862194cdee0bff31d7b6c2a1a0a0f3833f",
+    "path": "md_docs.mobbin.com_mcp_clients_perplexity.md",
+    "retrievedAt": "2026-11-24T18:04:15.857012+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/replit.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/replit.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1031,
+    "sha256": "70e3f4cbbf6f8a41652bc9891e1e410fc454cb5af0812fcf38dcaefd46a19e15",
+    "path": "md_docs.mobbin.com_mcp_clients_replit.md",
+    "retrievedAt": "2026-11-24T18:04:15.960940+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/rork.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/rork.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 913,
+    "sha256": "ce41881675b924b0862744e4f5a5be5f61eb48f4235212bd0620f365ac904ff2",
+    "path": "md_docs.mobbin.com_mcp_clients_rork.md",
+    "retrievedAt": "2026-11-24T18:04:16.146377+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/silt.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/silt.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 888,
+    "sha256": "a2a3b8de94e535416bdc58f85922bfc874a59df2e8e878a3e5cecf9383895137",
+    "path": "md_docs.mobbin.com_mcp_clients_silt.md",
+    "retrievedAt": "2026-11-24T18:04:16.421780+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/v0.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/v0.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1020,
+    "sha256": "27dfbfdc7904f91d4927b89ec32cb0d9b6e6fbaab73292856b19af37fc444884",
+    "path": "md_docs.mobbin.com_mcp_clients_v0.md",
+    "retrievedAt": "2026-11-24T18:04:16.469350+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/vscode.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/vscode.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1199,
+    "sha256": "2c5081c9a678e29dcbdfd9a9e5fb9dd0f7237964801c3d83b5906184b6b27255",
+    "path": "md_docs.mobbin.com_mcp_clients_vscode.md",
+    "retrievedAt": "2026-11-24T18:04:16.731064+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/zed.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/zed.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 1122,
+    "sha256": "58426c9f248222f05acde27b2802837633a60b0b1e20cdbe6996ba098fe62654",
+    "path": "md_docs.mobbin.com_mcp_clients_zed.md",
+    "retrievedAt": "2026-11-24T18:04:16.941086+00:00"
+  },
+  {
+    "requestedUrl": "https://docs.mobbin.com/mcp/clients/other.md",
+    "finalUrl": "https://docs.mobbin.com/mcp/clients/other.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 918,
+    "sha256": "e7bb58dc32bc69d6e6f63093e43dbd7e725c3c02567b2bbdc067b39ccc1a855f",
+    "path": "md_docs.mobbin.com_mcp_clients_other.md",
+    "retrievedAt": "2026-11-24T18:04:16.998245+00:00"
+  },
+  {
+    "requestedUrl": "https://mobbin.com/pricing",
+    "finalUrl": "https://mobbin.com/pricing",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 582970,
+    "sha256": "d19fb0814a2057fa1d580ce87caa3fa66894f41b2ba37a8146fc0ca7d888a34f",
+    "path": "html_mobbin.com_pricing",
+    "accept": "text/html",
+    "retrievedAt": "2026-11-24T18:04:17.227390+00:00"
+  },
+  {
+    "requestedUrl": "https://mobbin.com/mcp",
+    "finalUrl": "https://mobbin.com/mcp",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 346424,
+    "sha256": "fa136e9cb3a74cd9dd76a0a831ff8c6316d726deaa996528d1ff64f578c69e15",
+    "path": "html_mobbin.com_mcp",
+    "accept": "text/html",
+    "retrievedAt": "2026-11-24T18:04:17.515602+00:00"
+  }
+]
