@@ -26,7 +26,26 @@ def graph_of(path):
 
 class PageSeoTests(unittest.TestCase):
     def test_override_file_is_the_email_hub_and_the_campaign_guide(self):
-        self.assertEqual(set(SEO), {LIBRARY, GUIDE, '/guides/choose-ad-inspiration/', '/guides/design-md/', '/libraries/design/'})
+        guides = {
+            GUIDE,
+            '/guides/choose-ad-inspiration/',
+            '/guides/design-md/',
+            '/guides/ugc-reference-to-brief/',
+            '/guides/sms-marketing-examples/',
+            '/guides/agent-skills-directory/',
+            '/guides/mobbin-mcp/',
+            '/guides/claude-skills-for-marketing/',
+            '/guides/ad-swipe-file/',
+            '/guides/design-inspiration-mcp/',
+            '/guides/frontend-design-skill/',
+            '/guides/mobbin-alternatives/',
+        }
+        self.assertEqual(set(SEO), {LIBRARY, '/libraries/design/'} | guides)
+        for path in guides:
+            entry = SEO[path]
+            self.assertRegex(entry['published'], r'^\d{4}-\d{2}-\d{2}$', path)
+            self.assertRegex(entry['modified'], r'^\d{4}-\d{2}-\d{2}$', path)
+            self.assertLessEqual(entry['published'], entry['modified'], path)
         library = SEO[LIBRARY]
         self.assertEqual(set(library), {'title', 'description', 'h1'})
         self.assertLessEqual(len(library['description']), 155)
@@ -35,7 +54,7 @@ class PageSeoTests(unittest.TestCase):
         self.assertEqual(library['h1'].lower().count(PHRASE), 1)
         self.assertEqual(library['description'].lower().count(PHRASE), 1)
         guide = SEO[GUIDE]
-        self.assertEqual(set(guide), {'description'})
+        self.assertEqual(set(guide), {'description', 'published', 'modified'})
         self.assertEqual(guide['description'].lower().count(PHRASE), 1)
         self.assertLessEqual(len(guide['description']), 155)
         self.assertEqual(build.CATEGORIES['emails'][1], 'Email inspiration libraries')

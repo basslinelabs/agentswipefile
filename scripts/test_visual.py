@@ -27,6 +27,10 @@ class VisualTests(unittest.TestCase):
                 self.assertNotIn('Review before installing', script.string or '', path)
             for tag in soup.select('style, script'):
                 tag.decompose()
+            rel = path.relative_to(DIST)
+            if len(rel.parts) == 3 and rel.parts[0] == 'libraries' and rel.name == 'index.html':
+                for chip in soup.select('.studio-card .tag.tag-context'):
+                    chip.decompose()
             self.assertNotIn('Review before installing', soup.get_text(' ', strip=True), path)
 
     def test_catalog_search_leads_and_cards_carry_facts(self):
