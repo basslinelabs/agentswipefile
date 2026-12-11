@@ -51,34 +51,71 @@ def load_resource_seo():
    if key in entry and (not isinstance(entry[key],str) or not entry[key].strip()):raise SystemExit(f'data/resource-seo.json {slug} {key} must be text')
  return raw
 
+def known_guide_slugs(guides):
+ """Short notes plus the longer guide pages. Landing pages are imported lazily."""
+ slugs={item[0] for item in guides}
+ import landing_pages
+ for page in landing_pages.PAGES:
+  parts=page['path'].strip('/').split('/')
+  if len(parts)==2 and parts[0]=='guides':slugs.add(parts[1])
+ return slugs
+
+def validate_page_figure(page,figure):
+ keys={'src','width','height','alt','caption'}
+ if not isinstance(figure,dict):raise SystemExit(f'data/page-seo.json {page} figure must be an object')
+ extra=sorted(set(figure)-keys)
+ missing=sorted(keys-set(figure))
+ if extra or missing:raise SystemExit(f'data/page-seo.json {page} figure needs src, width, height, alt, and caption')
+ src=figure['src']
+ if not isinstance(src,str) or not src.startswith('/images/'):raise SystemExit(f'data/page-seo.json {page} figure src must be an /images/ path')
+ for key in ('alt','caption'):
+  value=figure[key]
+  if not isinstance(value,str) or not value.strip():raise SystemExit(f'data/page-seo.json {page} figure {key} must be text')
+  if '\u2014' in value:raise SystemExit(f'data/page-seo.json {page} figure {key} contains an em dash')
+ for key in ('width','height'):
+  value=figure[key]
+  if isinstance(value,bool) or not isinstance(value,int) or value<=0:raise SystemExit(f'data/page-seo.json {page} figure {key} must be a positive integer')
+ actual=image_dimensions(src)
+ if (figure['width'],figure['height'])!=actual:raise SystemExit(f'data/page-seo.json {page} figure is {figure["width"]}x{figure["height"]} but the file is {actual[0]}x{actual[1]}')
+
 def load_page_seo(guides):
- """Optional search title, meta description, and H1 for a library or guide path.
- Paths absent from the file keep the built-in heading and description."""
+ """Optional search title, meta description, H1, share image, and explainer figure.
+ Paths absent from the file keep the built-in heading and description.
+ Image fields can stand alone. Text fields stay required together when any one is set."""
  path=ROOT/'data/page-seo.json'
  if not path.exists():return {}
  raw=json.loads(path.read_text())
  if not isinstance(raw,dict):raise SystemExit('data/page-seo.json must be an object keyed by page path')
- guide_slugs={item[0] for item in guides}
+ guide_slugs=known_guide_slugs(guides)
  library_fields={'title','description','h1'}
  guide_fields={'description'}
+ asset_fields={'image','imageAlt','figure'}
  volume=re.compile(r'search volume|DataForSEO|searches/mo',re.I)
  for page,entry in raw.items():
   parts=page.strip('/').split('/')
-  if len(parts)==2 and parts[0]=='libraries' and parts[1] in CATEGORIES:
-   allowed=required=library_fields
-  elif len(parts)==2 and parts[0]=='guides' and parts[1] in guide_slugs:
-   allowed=required=guide_fields
+  if len(parts)==2 and parts[0]=='libraries' and parts[1] in CATEGORIES:text_fields=library_fields
+  elif len(parts)==2 and parts[0]=='guides' and parts[1] in guide_slugs:text_fields=guide_fields
   else:raise SystemExit(f'data/page-seo.json has unsupported path {page}')
   if not isinstance(entry,dict):raise SystemExit(f'data/page-seo.json {page} must be an object')
-  extra=sorted(set(entry)-allowed)
+  extra=sorted(set(entry)-(text_fields|asset_fields))
   if extra:raise SystemExit(f'data/page-seo.json {page} has unsupported fields: {", ".join(extra)}')
-  missing=sorted(required-set(entry))
-  if missing:raise SystemExit(f'data/page-seo.json {page} needs {", ".join(missing)}')
+  present=text_fields & set(entry)
+  if present and present!=text_fields:raise SystemExit(f'data/page-seo.json {page} needs {", ".join(sorted(text_fields-present))}')
+  if not present and not (asset_fields & set(entry)):raise SystemExit(f'data/page-seo.json {page} needs text or an image')
   for key,value in entry.items():
+   if key=='figure':
+    validate_page_figure(page,value)
+    continue
    if not isinstance(value,str) or not value.strip():raise SystemExit(f'data/page-seo.json {page} {key} must be text')
    if volume.search(value):raise SystemExit(f'data/page-seo.json {page} {key} contains a search-volume figure')
+   if '\u2014' in value:raise SystemExit(f'data/page-seo.json {page} {key} contains an em dash')
+  if ('image' in entry)!=('imageAlt' in entry):raise SystemExit(f'data/page-seo.json {page} image and imageAlt are a pair')
+  if 'image' in entry:
+   if not entry['image'].startswith('/images/'):raise SystemExit(f'data/page-seo.json {page} image must be an /images/ path')
+   width,height=image_dimensions(entry['image'])
+   if (width,height)!=(1200,630):raise SystemExit(f'data/page-seo.json {page} image must be 1200 by 630, got {width} by {height}')
   if 'title' in entry and 'Agent Swipe File' in entry['title']:raise SystemExit(f'data/page-seo.json {page} title should omit the site suffix')
-  if len(entry['description'])>155:raise SystemExit(f'data/page-seo.json {page} description is {len(entry["description"])} characters')
+  if 'description' in entry and len(entry['description'])>155:raise SystemExit(f'data/page-seo.json {page} description is {len(entry["description"])} characters')
  return raw
 
 RESOURCE_SEO=load_resource_seo()
@@ -167,7 +204,9 @@ def page_graph(title,description,path,schemas):
   else:
    node['@id']=absolute+('#source-code' if kind=='SoftwareSourceCode' else '#article')
    node['mainEntityOfPage']={'@id':absolute+'#webpage'}
-   if kind=='Article':node.update(image=SITE+'/images/social-masthead-v1.png',publisher={'@id':SITE+'/#publisher'},url=absolute,inLanguage='en')
+   if kind=='Article':
+    node['image']=node.get('image') or SITE+'/images/social-masthead-v1.png'
+    node.update(publisher={'@id':SITE+'/#publisher'},url=absolute,inLanguage='en')
    graph.append(node);page['mainEntity']={'@id':node['@id']}
  if path=='/about/':
   page.update({'@type':'AboutPage','about':{'@id':SITE+'/#publisher'},'mainEntity':{'@id':SITE+'/#publisher'}})
@@ -182,7 +221,7 @@ def page_graph(title,description,path,schemas):
  graph.append(page)
  return {'@context':'https://schema.org','@graph':graph}
 
-def layout(title,description,body,path='/',schemas=None,noindex=False,catalog=False,document_title=None,markdown=False):
+def layout(title,description,body,path='/',schemas=None,noindex=False,catalog=False,document_title=None,markdown=False,share_image=None,share_alt=None):
  absolute=SITE+path
  graph=page_graph(title,description,path,schemas)
  schema='<script type="application/ld+json">'+json.dumps(graph,ensure_ascii=False).replace('<','\\u003c')+'</script>'
@@ -190,9 +229,11 @@ def layout(title,description,body,path='/',schemas=None,noindex=False,catalog=Fa
  if document_title and 'Agent Swipe File' not in document_title:page_title=document_title+' | Agent Swipe File'
  if path=='/guides/email-inspiration-by-campaign/' and not document_title:page_title='Email Inspiration by Campaign | Agent Swipe File'
  article=next((n for n in graph['@graph'] if n.get('@type')=='Article'),None)
- share_path=article['image'].removeprefix(SITE) if article else '/images/social-masthead-v1.png'
+ if share_image:share_path=share_image
+ elif article and article.get('image'):share_path=article['image'].removeprefix(SITE)
+ else:share_path='/images/social-masthead-v1.png'
  share_width,share_height=image_dimensions(share_path)
- share_alt=title if article else 'Agent Swipe File, cobalt lettering and written asset labels on a quiet ivory background'
+ if not share_alt:share_alt=title if article else 'Agent Swipe File, cobalt lettering and written asset labels on a quiet ivory background'
  document=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{E(page_title)}</title><meta name="description" content="{E(description)}"><meta name="robots" content="{'noindex,follow' if noindex else 'index,follow,max-image-preview:large'}"><link rel="canonical" href="{E(absolute)}"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#1646AC"><meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:site_name" content="Agent Swipe File"><meta property="og:title" content="{E(page_title)}"><meta property="og:description" content="{E(description)}"><meta property="og:url" content="{E(absolute)}"><meta property="og:image" content="{SITE}{share_path}"><meta property="og:image:width" content="{share_width}"><meta property="og:image:height" content="{share_height}"><meta property="og:image:alt" content="{E(share_alt)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}{share_path}"><link rel="preload" href="/fonts/manrope-400-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/barlow-condensed-800-italic-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/site.css"><script src="/site-analytics.js" defer></script><script src="/assets/measure.js" defer></script><script src="/assets/search.js" defer></script><script src="/assets/site.js" defer></script>{schema}</head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="header-inner">{brand()}<nav class="top-nav" aria-label="Main"><a href="/#collection">The collection</a><a href="/for-agents/">For agents</a><a href="/guides/">Field notes</a><a href="/compare/">Compare</a><a href="/prompts/">Prompts</a></nav><div class="header-actions"><a class="save-nav" href="/?saved=1#collection" aria-label="View saved resources">{icon('bookmark',18)}<span>Saved</span><span class="saved-count" aria-label="Saved resource count">0</span></a><a class="button button-small button-dark" href="/suggest/">List your product <span class="button-circle">+</span></a></div></div></header><main id="main">{body}</main><footer class="site-footer">{newsletter_block("compact")}<div class="footer-main"><div>{brand()}<p>Good references. Better starting points.<br>A little more context for your next great idea.</p></div><div class="footer-links"><div><span>Explore</span><a href="/#collection">The collection</a><a href="/for-agents/">For agents</a><a href="/agents/">Agent catalog</a><a href="/guides/">Field notes</a><a href="/compare/">Compare</a><a href="/prompts/">Prompts</a><a href="/packs/">Swipe packs</a><a href="/badges/">Badges</a></div><div><span>Contribute</span><a href="/suggest/">List your product</a><a href="/sponsor/">Sponsorship</a><a href="/removal/">Corrections & removal</a></div><div><span>The small print</span><a href="/brand/">Brand assets</a><a href="/about/">How we curate</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div></div></div><div class="footer-bottom"><span>© {date.today().year} Agent Swipe File</span><span>Curated for curious minds. And their agents.</span><a href="/catalog.json">JSON catalog {icon('arrow',13)}</a></div></footer><div class="toast" role="status" aria-live="polite"></div></body></html>'''
 
  # Public, bounded resource metadata powers local search and consent-gated reporting.
@@ -268,6 +309,12 @@ def image(r,cls='',eager=False,priority=False,thumb=False):
 @lru_cache(maxsize=None)
 def image_dimensions(path):
  with Image.open(ROOT/'static'/path.lstrip('/')) as image:return image.size
+
+def page_figure(seo):
+ """One explainer under the page's own share image. Absent when the page has none."""
+ fig=(seo or {}).get('figure')
+ if not fig:return ''
+ return f'<figure class="page-figure"><img src="{E(fig["src"])}" loading="lazy" decoding="async" width="{fig["width"]}" height="{fig["height"]}" alt="{E(fig["alt"])}"><figcaption>{E(fig["caption"])}</figcaption></figure>'
 
 def editorial_byline(tag='p'):
  updated=PUBLICATION['contentModifiedAt']
@@ -499,9 +546,11 @@ def collection(active='all',heading='The collection',summary=None):
   useful=[(key,name,count) for key,name,count in section_options if 3<=count<len(selected)]
   if useful:topic_filter+='<label class="section-picker"><span class="sr-only">Section type</span><select id="section-filter" aria-label="Section type"><option value="all">All section types</option>'+''.join(f'<option value="{key}">{E(name)} ({count})</option>' for key,name,count in useful)+'</select></label>'
  compare_templates=''.join(f'<template data-compare-template="{r["slug"]}">{comparison_card(r)}</template>' for r in selected)
+ figure_path=f'/libraries/{active}/' if active in CATEGORIES else f'/collections/{active}/' if active in COLLECTIONS else ''
+ figure=page_figure(PAGE_SEO.get(figure_path) or {}) if figure_path else ''
  shortlist=f'''<section class="shortlist-panel" data-shortlist hidden aria-label="Your saved shortlist"><div class="shortlist-heading"><div><h2>Your research shortlist</h2><p data-shortlist-count></p></div><div class="shortlist-actions"><button type="button" class="button button-white" data-copy-target="shortlist-brief">{icon('copy',16)} Copy shortlist for my agent</button></div></div><details><summary>Compare saved resources</summary><p data-comparison-note></p><div class="comparison-grid" data-comparison></div></details><pre id="shortlist-brief" hidden></pre></section>'''
  templates=''.join(f'<template data-inspector-template="{r["slug"]}">{inspector_content(r)}</template>' for r in selected)
- return f'''{studio_rail(active)}<section class="studio-main" id="collection" data-catalog><div class="studio-toolbar finder"><div class="search-control"><label class="search-box">{icon('search',19)}<span class="sr-only">Search resources</span><input type="search" id="resource-search" aria-label="Search resources" placeholder="Search names, tasks or tools…" autocomplete="off"><kbd>/</kbd></label><button type="button" class="search-clear" id="clear-search" aria-label="Clear search" hidden>{icon("close",16)}</button></div><label class="access-filter"><span class="sr-only">Filter access</span><select id="access-filter" aria-label="Filter access">{''.join(f'<option value="{k}">{v}</option>' for k,v in options)}</select></label><label class="sort-label">{icon('grid',17)}<span class="sr-only">Sort resources</span><select id="resource-sort" aria-label="Sort resources"><option value="curated">Curated</option><option value="relevance">Best match</option><option value="az">Name A–Z</option></select></label>{topic_filter}</div>{masthead}<header class="studio-collection-heading {'collection-summary' if active=='all' else ''}">{breadcrumbs([("Home","/"),(label,None)]) if active!="all" else ""}{('<h1>'+E(heading)+'</h1>') if active!='all' else ''}<div><p id="result-count" aria-live="polite">{len(selected)} resources to explore</p><button type="button" class="saved-filter" id="saved-filter" aria-pressed="false">{icon('bookmark',15)} Saved</button></div>{'<p class="category-description">'+E(desc)+'</p>' if active!='all' else ''}</header><div class="active-filters" id="active-filters" hidden aria-label="Applied filters"><span id="filter-summary"></span><button type="button" id="reset-filters">Clear all</button></div>{shortlist}<div class="studio-mobile-inspector-slot"></div><div class="resource-grid studio-grid">{''.join(studio_card(r,i) for i,r in enumerate(selected))}</div><div class="empty-state" hidden>{icon('search',30)}<h2>No matching resources.</h2><p>Try another search or clear your filters.</p><button class="button button-blue" type="button" id="clear-filters">Clear filters</button></div>{category_guidance(active)}<noscript><p class="noscript-note">Open any resource title for its complete guide. Enable JavaScript for search, filters and quick previews.</p></noscript><footer class="studio-footer">{newsletter_block("compact")}<p>{E(desc)} Source previews belong to their respective creators.</p><nav aria-label="Directory information"><a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">Free agent skill</a><a href="/for-agents/">Agent toolkit</a><a href="/agents/">Agent catalog</a><a href="/catalog.json">JSON catalog</a><a href="/api/resources.json">Resource feed</a><a href="/feed.xml">RSS</a><a href="/packs/">Swipe packs</a><a href="/guides/">Field notes</a><a href="/compare/">Compare</a><a href="/prompts/">Prompts</a><a href="/suggest/">List your product</a><a href="/sponsor/">Sponsorship</a><a href="/brand/">Brand assets</a><a href="/about/">How we curate</a><a href="/removal/">Corrections & removal</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav><small>© {date.today().year} Agent Swipe File</small></footer></section><div class="studio-inspector-slot"><aside class="studio-inspector" aria-label="Resource preview" data-selected="{initial['slug']}">{inspector_content(initial)}</aside></div>{templates}{compare_templates}'''
+ return f'''{studio_rail(active)}<section class="studio-main" id="collection" data-catalog><div class="studio-toolbar finder"><div class="search-control"><label class="search-box">{icon('search',19)}<span class="sr-only">Search resources</span><input type="search" id="resource-search" aria-label="Search resources" placeholder="Search names, tasks or tools…" autocomplete="off"><kbd>/</kbd></label><button type="button" class="search-clear" id="clear-search" aria-label="Clear search" hidden>{icon("close",16)}</button></div><label class="access-filter"><span class="sr-only">Filter access</span><select id="access-filter" aria-label="Filter access">{''.join(f'<option value="{k}">{v}</option>' for k,v in options)}</select></label><label class="sort-label">{icon('grid',17)}<span class="sr-only">Sort resources</span><select id="resource-sort" aria-label="Sort resources"><option value="curated">Curated</option><option value="relevance">Best match</option><option value="az">Name A–Z</option></select></label>{topic_filter}</div>{masthead}<header class="studio-collection-heading {'collection-summary' if active=='all' else ''}">{breadcrumbs([("Home","/"),(label,None)]) if active!="all" else ""}{('<h1>'+E(heading)+'</h1>') if active!='all' else ''}<div><p id="result-count" aria-live="polite">{len(selected)} resources to explore</p><button type="button" class="saved-filter" id="saved-filter" aria-pressed="false">{icon('bookmark',15)} Saved</button></div>{'<p class="category-description">'+E(desc)+'</p>' if active!='all' else ''}</header><div class="active-filters" id="active-filters" hidden aria-label="Applied filters"><span id="filter-summary"></span><button type="button" id="reset-filters">Clear all</button></div>{figure}{shortlist}<div class="studio-mobile-inspector-slot"></div><div class="resource-grid studio-grid">{''.join(studio_card(r,i) for i,r in enumerate(selected))}</div><div class="empty-state" hidden>{icon('search',30)}<h2>No matching resources.</h2><p>Try another search or clear your filters.</p><button class="button button-blue" type="button" id="clear-filters">Clear filters</button></div>{category_guidance(active)}<noscript><p class="noscript-note">Open any resource title for its complete guide. Enable JavaScript for search, filters and quick previews.</p></noscript><footer class="studio-footer">{newsletter_block("compact")}<p>{E(desc)} Source previews belong to their respective creators.</p><nav aria-label="Directory information"><a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">Free agent skill</a><a href="/for-agents/">Agent toolkit</a><a href="/agents/">Agent catalog</a><a href="/catalog.json">JSON catalog</a><a href="/api/resources.json">Resource feed</a><a href="/feed.xml">RSS</a><a href="/packs/">Swipe packs</a><a href="/guides/">Field notes</a><a href="/compare/">Compare</a><a href="/prompts/">Prompts</a><a href="/suggest/">List your product</a><a href="/sponsor/">Sponsorship</a><a href="/brand/">Brand assets</a><a href="/about/">How we curate</a><a href="/removal/">Corrections & removal</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav><small>© {date.today().year} Agent Swipe File</small></footer></section><div class="studio-inspector-slot"><aside class="studio-inspector" aria-label="Resource preview" data-selected="{initial['slug']}">{inspector_content(initial)}</aside></div>{templates}{compare_templates}'''
 def home():
  schema={'@type':'CollectionPage','name':'Creative reference libraries for people and AI agents','url':SITE+'/','description':'Find curated reference libraries for ads, UGC, emails, SMS, websites, apps, presentations, and agent context.','mainEntity':item_list(RES)}
  write('/index.html',layout('Agent Swipe File | Creative Reference Libraries','Find curated ad libraries, UGC references, email inspiration, SMS examples, website galleries, app screens, and creative context for AI agents.',collection(heading='Creative reference libraries'),schemas=[schema],catalog=True))
@@ -515,13 +564,13 @@ def item_list(resources):
 
 def category_pages():
  for key,(label,title,desc,glyph) in CATEGORIES.items():
-  seo=PAGE_SEO.get(f'/libraries/{key}/')
-  h1=seo['h1'] if seo else title
-  meta=seo['description'] if seo else desc
-  schema_name=seo['title'] if seo else title
+  seo=PAGE_SEO.get(f'/libraries/{key}/') or {}
+  h1=seo.get('h1') or title
+  meta=seo.get('description') or desc
+  schema_name=seo.get('title') or title
   items=[r for r in RES if key in r['categories']]
   schemas=[crumb_schema([('Home','/'),(label,None)]),{'@type':'CollectionPage','name':schema_name,'url':SITE+'/libraries/'+key+'/','description':meta,'about':{'@type':'DefinedTerm','@id':SITE+'/libraries/'+key+'/#topic','name':label,'description':meta,'url':SITE+'/libraries/'+key+'/'},'mainEntity':item_list(items)}]
-  write(f'/libraries/{key}/index.html',layout(h1,meta,collection(key,h1,summary=meta),f'/libraries/{key}/',schemas,catalog=True,document_title=seo['title'] if seo else None))
+  write(f'/libraries/{key}/index.html',layout(h1,meta,collection(key,h1,summary=meta),f'/libraries/{key}/',schemas,catalog=True,document_title=seo.get('title'),share_image=seo.get('image'),share_alt=seo.get('imageAlt')))
 
 def collection_pages():
  for key,c in COLLECTIONS.items():
@@ -700,11 +749,12 @@ def simple_page(title,desc,content,path,eyebrow='FIELD NOTES',schemas=None,lead_
  crumb=[('Home','/')]+parents+[(title,None)]
  byline=editorial_byline() if any(node.get('@type')=='Article' for node in schemas or []) else ''
  tldr=lead_html if lead_html is not None else E(desc)
+ seo=PAGE_SEO.get(path) or {}
  guide=path.startswith('/guides/') and path!='/guides/'
  hero='text-hero page-width guide-hero' if guide else 'text-hero page-width'
  inner=frame_guide_content(content) if guide else f'<div class="prose page-width">{content}</div>'
  body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="{hero}"><span class="eyebrow">{E(eyebrow)}</span><h1>{E(title)}</h1><p class="tldr">{tldr}</p>{byline}</section>{inner}'
- write(path+'index.html',layout(title,desc,body,path,[crumb_schema(crumb)]+(schemas or [])))
+ write(path+'index.html',layout(title,desc,body,path,[crumb_schema(crumb)]+(schemas or []),markdown=guide,share_image=seo.get('image'),share_alt=seo.get('imageAlt')))
 
 def brand_page():
  tiles=[('stacked-color-transparent.png','Stacked display','Transparent PNG for square spaces.',''),('one-color-cobalt-transparent.png','Cobalt display','A tonal display reduction for light backgrounds.',''),('one-color-white-transparent.png','White display','Textured lettering for dark campaign backgrounds.','brand-stage-dark'),('utility-wordmark-cobalt.svg','Utility wordmark','Native outlined SVG, with cobalt, navy and white variants.','')]
@@ -757,8 +807,8 @@ def quick_pick_row(resources):
 def index_categories():
  out={}
  for key,(label,title,desc,glyph) in CATEGORIES.items():
-  seo=PAGE_SEO.get(f'/libraries/{key}/')
-  out[key]=(label,seo['h1'] if seo else title,seo['description'] if seo else desc,glyph)
+  seo=PAGE_SEO.get(f'/libraries/{key}/') or {}
+  out[key]=(label,seo.get('h1') or title,seo.get('description') or desc,glyph)
  return out
 
 def guide_pages():
@@ -771,10 +821,11 @@ def guide_pages():
   picks=quick_pick_row(related)
   heads=[h[:-1] if h.endswith('.') else h for h,_ in sections]+['Sources worth exploring','Put it into practice']
   toc='<nav class="page-toc" aria-label="On this page">'+''.join(f'<a href="#note-{i}">{E(h)}</a>' for i,h in enumerate(heads))+'</nav>'
-  content=picks+toc+''.join(f'<section><h2 id="note-{i}">{E(h[:-1] if h.endswith(".") else h)}</h2><p>{E(p)}</p></section>' for i,(h,p) in enumerate(sections))+f'<section><h2 id="note-{len(sections)}">Sources worth exploring</h2><div class="resource-grid related-grid">'+''.join(card(r) for r in related)+'</div></section>'+newsletter_block('page')
+  content=picks+page_figure(seo)+toc+''.join(f'<section><h2 id="note-{i}">{E(h[:-1] if h.endswith(".") else h)}</h2><p>{E(p)}</p></section>' for i,(h,p) in enumerate(sections))+f'<section><h2 id="note-{len(sections)}">Sources worth exploring</h2><div class="resource-grid related-grid">'+''.join(card(r) for r in related)+'</div></section>'+newsletter_block('page')
   sms_note='<p>For text messages, use <a href="/guides/sms-marketing-examples/">SMS marketing examples</a>.</p>' if slug=='email-inspiration-by-campaign' else ''
   content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">Put it into practice</h2><p>Choose a source, then give your agent the context it needs.</p>{sms_note}<div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
   schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':meta,'datePublished':TODAY,'dateModified':TODAY,'author':{'@id':SITE+'/#publisher'},'publisher':{'@id':SITE+'/#publisher'},'mainEntityOfPage':SITE+'/guides/'+slug+'/'}
+  if seo.get('image'):schema['image']=SITE+seo['image']
   simple_page(title,meta,content,f'/guides/{slug}/',schemas=[schema],lead_html=lead)
   cards.append((f'/guides/{slug}/',title,meta))
  return cards

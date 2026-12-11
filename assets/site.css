@@ -376,3 +376,7 @@ details.faq-item>p{padding-bottom:var(--sp-3);margin:0}
  details.record .rec-desc{grid-column:2;grid-row:2}
 }
 
+.page-figure{margin:var(--sp-6) 0;max-width:min(100%,44rem);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:var(--white)}
+.guide-main>section .page-figure{max-width:100%}
+.page-figure img{display:block;width:100%;height:auto}
+.page-figure figcaption{font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--muted);padding:var(--sp-2) var(--sp-4);border-top:1px solid var(--line)}

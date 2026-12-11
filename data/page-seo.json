@@ -6,5 +6,38 @@
   },
   "/guides/email-inspiration-by-campaign/": {
     "description": "Choose email design inspiration by the job the message needs to do, not just the visual style."
+  },
+  "/guides/choose-ad-inspiration/": {
+    "image": "/images/built-with/og-choose-ad-inspiration.jpg",
+    "imageAlt": "Where to find your next ad reference: official ad libraries, swipe-file tools and creative-strategy collections.",
+    "figure": {
+      "src": "/images/built-with/explainer-choose-ad-inspiration.webp",
+      "width": 1200,
+      "height": 760,
+      "alt": "Three research questions mapped to three source types (official ad libraries, swipe-file tools, creative-strategy collections), then one brief built from three comparable references.",
+      "caption": "Three questions, three source types, one brief."
+    }
+  },
+  "/guides/design-md/": {
+    "image": "/images/built-with/og-design-md.jpg",
+    "imageAlt": "DESIGN.md: a YAML token block and Markdown sections for the fictional Northwind Pantry brand.",
+    "figure": {
+      "src": "/images/built-with/explainer-design-md.webp",
+      "width": 1200,
+      "height": 760,
+      "alt": "Anatomy of a DESIGN.md: YAML tokens, then eight sections in fixed order (Overview to Do's and Don'ts), with lint, export and status notes.",
+      "caption": "YAML tokens, then eight sections in order."
+    }
+  },
+  "/libraries/design/": {
+    "image": "/images/built-with/og-libraries-design.jpg",
+    "imageAlt": "Design and visual reference libraries, grouped by the job each one does.",
+    "figure": {
+      "src": "/images/built-with/explainer-libraries-design.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Design libraries grouped by job: galleries, systems, identity, agent context, and code repos. Code repos are marked review before installing.",
+      "caption": "Design libraries grouped by job."
+    }
   }
 }

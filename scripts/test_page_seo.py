@@ -26,7 +26,7 @@ def graph_of(path):
 
 class PageSeoTests(unittest.TestCase):
     def test_override_file_is_the_email_hub_and_the_campaign_guide(self):
-        self.assertEqual(set(SEO), {LIBRARY, GUIDE})
+        self.assertEqual(set(SEO), {LIBRARY, GUIDE, '/guides/choose-ad-inspiration/', '/guides/design-md/', '/libraries/design/'})
         library = SEO[LIBRARY]
         self.assertEqual(set(library), {'title', 'description', 'h1'})
         self.assertLessEqual(len(library['description']), 155)
