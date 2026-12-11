@@ -90,15 +90,22 @@ export function createCatalogServer(document = catalog, observe = () => {}) {
   return server;
 }
 
-function scheduleMcpRead(request, status, context) {
+function scheduleMcpLog(request, status, context, queued = []) {
   if (request.method === 'OPTIONS') return;
-  const job = recordMcpRead({
-    path: '/mcp',
-    family: botFamily(request.headers.get('user-agent')),
-    status,
-    context: normalizeContext(context?.deployContext || process.env.CONTEXT),
-    now: new Date(),
-  }).catch(() => {});
+  const deploy = normalizeContext(context?.deployContext || process.env.CONTEXT);
+  const job = (async () => {
+    try { await recordQueuedTools(queued, {context: deploy}); }
+    catch { /* fail open */ }
+    try {
+      await recordMcpRead({
+        path: '/mcp',
+        family: botFamily(request.headers.get('user-agent')),
+        status,
+        context: deploy,
+        now: new Date(),
+      });
+    } catch { /* fail open */ }
+  })();
   if (typeof context?.waitUntil === 'function') context.waitUntil(job);
   else job.catch(() => {});
 }
@@ -107,7 +114,7 @@ export async function handleMcp(request, context, document = catalog) {
   if (request.method === 'OPTIONS') return new Response(null, {status: 204, headers: CORS});
   if (request.method === 'GET') {
     const response = jsonRpcError(405, 'This read-only server does not offer a standalone SSE stream. Use POST.');
-    scheduleMcpRead(request, response.status, context);
+    scheduleMcpLog(request, response.status, context);
     return response;
   }
   const queued = [];
@@ -122,9 +129,7 @@ export async function handleMcp(request, context, document = catalog) {
     const body = await response.text();
     const headers = new Headers(response.headers);
     for (const [key, value] of Object.entries(CORS)) headers.set(key, value);
-    const job = recordQueuedTools(queued, {context: normalizeContext(context?.deployContext || process.env.CONTEXT)}).catch(() => {});
-    scheduleMcpRead(request, response.status, context);
-    if (typeof context?.waitUntil === 'function') context.waitUntil(job);
+    scheduleMcpLog(request, response.status, context, queued);
     return new Response(body, {status: response.status, statusText: response.statusText, headers});
   } finally {
     await server.close();
