@@ -1,0 +1,65 @@
+{
+  "hubs": {
+    "/libraries/design/": {
+      "jobs": [
+        {
+          "id": "galleries",
+          "label": "Galleries",
+          "resources": [
+            "awwwards",
+            "godly",
+            "a1-gallery",
+            "maxibestof",
+            "detail",
+            "savee",
+            "inspora-design",
+            "recent-design",
+            "backgrounds-supply-freebies"
+          ]
+        },
+        {
+          "id": "systems",
+          "label": "Systems",
+          "resources": [
+            "the-component-gallery",
+            "design-systems-surf",
+            "penpot"
+          ]
+        },
+        {
+          "id": "identity",
+          "label": "Identity",
+          "resources": [
+            "brand-guidelines-brandguidelines-net",
+            "brand-new-underconsideration",
+            "rebrand-gallery"
+          ]
+        },
+        {
+          "id": "agent-context",
+          "label": "Agent context",
+          "resources": [
+            "devault-design-md",
+            "katagami",
+            "ui-skills",
+            "ui-ux-pro-max"
+          ]
+        },
+        {
+          "id": "code-repos",
+          "label": "Code repos",
+          "resources": [
+            "diagram-design",
+            "cinematic-ui",
+            "remotion",
+            "hyperframes",
+            "video-shotcraft",
+            "img2threejs",
+            "lemo-opuscar",
+            "mcp-for-blender"
+          ]
+        }
+      ]
+    }
+  }
+}

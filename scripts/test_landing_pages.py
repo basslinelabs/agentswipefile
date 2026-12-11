@@ -422,15 +422,6 @@ class LandingTests(unittest.TestCase):
                 'height': '760',
                 'caption': 'YAML tokens, then eight sections in order.',
             },
-            '/libraries/design/': {
-                'image': '/images/built-with/og-libraries-design.jpg',
-                'alt': 'Design and visual reference libraries, grouped by the job each one does.',
-                'figure': '/images/built-with/explainer-libraries-design.webp',
-                'figureAlt': 'Design libraries grouped by job: galleries, systems, identity, agent context, and code repos. Code repos are marked review before installing.',
-                'width': '1200',
-                'height': '900',
-                'caption': 'Design libraries grouped by job.',
-            },
         }
         for path, expect in pages.items():
             soup = BeautifulSoup((OUT / path.strip('/') / 'index.html').read_text(), 'html.parser')
@@ -467,12 +458,92 @@ class LandingTests(unittest.TestCase):
         self.assertIsNotNone(section.select_one('figure.page-figure'))
         self.assertIsNotNone(section.find_parent(class_='guide-main'))
         library_html = (OUT / 'libraries/design/index.html').read_text()
-        self.assertLess(library_html.index('class="page-figure"'), library_html.index('Your research shortlist'))
-        self.assertEqual(BeautifulSoup(library_html, 'html.parser').h1.get_text(), 'Design and visual reference libraries')
+        library = BeautifulSoup(library_html, 'html.parser')
+        design_image = '/images/built-with/og-libraries-design.jpg'
+        design_alt = 'Design and visual reference libraries, grouped by the job each one does.'
+        self.assertEqual(library.select_one('meta[property="og:image"]')['content'], SITE + design_image)
+        self.assertEqual(library.select_one('meta[property="og:image:width"]')['content'], '1200')
+        self.assertEqual(library.select_one('meta[property="og:image:height"]')['content'], '630')
+        self.assertEqual(library.select_one('meta[property="og:image:alt"]')['content'], design_alt)
+        self.assertEqual(library.select_one('meta[name="twitter:image"]')['content'], SITE + design_image)
+        self.assertIsNone(library.select_one('figure.page-figure'))
+        self.assertNotIn('explainer-libraries-design.webp', library_html)
+        self.assertEqual(library.h1.get_text(), 'Design and visual reference libraries')
+        built = (OUT / 'built-with/index.html').read_text()
+        self.assertIn('/images/built-with/explainer-libraries-design.webp', built)
+        self.assertTrue((ROOT / 'static/images/built-with/explainer-libraries-design.webp').is_file())
         for path in ['/libraries/ads/', '/guides/ad-swipe-file/', '/about/']:
             soup = BeautifulSoup((OUT / path.strip('/') / 'index.html').read_text(), 'html.parser')
             self.assertEqual(soup.select_one('meta[property="og:image"]')['content'], masthead, path)
             self.assertIsNone(soup.select_one('figure.page-figure'), path)
+
+    def test_design_hub_filters_by_job(self):
+        jobs = [
+            ('galleries', 'Galleries', [
+                'awwwards', 'godly', 'a1-gallery', 'maxibestof', 'detail', 'savee',
+                'inspora-design', 'recent-design', 'backgrounds-supply-freebies',
+            ]),
+            ('systems', 'Systems', ['the-component-gallery', 'design-systems-surf', 'penpot']),
+            ('identity', 'Identity', [
+                'brand-guidelines-brandguidelines-net', 'brand-new-underconsideration', 'rebrand-gallery',
+            ]),
+            ('agent-context', 'Agent context', ['devault-design-md', 'katagami', 'ui-skills', 'ui-ux-pro-max']),
+            ('code-repos', 'Code repos', [
+                'diagram-design', 'cinematic-ui', 'remotion', 'hyperframes',
+                'video-shotcraft', 'img2threejs', 'lemo-opuscar', 'mcp-for-blender',
+            ]),
+        ]
+        html = (OUT / 'libraries/design/index.html').read_text()
+        soup = BeautifulSoup(html, 'html.parser')
+        self.assertLess(html.index('category-description'), html.index('job-filters'))
+        self.assertLess(html.index('job-filters'), html.index('class="resource-grid'))
+        row = soup.select_one('.job-filters')
+        self.assertEqual(row['role'], 'group')
+        self.assertEqual(row['aria-label'], 'Job')
+        self.assertFalse(row.find(['h2', 'h3', 'p']))
+        chips = row.find_all('button')
+        labels = [chip.get_text(strip=True) for chip in chips]
+        self.assertEqual(labels, ['All 27'] + [f'{label} {len(slugs)}' for _job, label, slugs in jobs])
+        self.assertEqual(chips[0]['data-job'], '')
+        self.assertEqual(chips[0]['aria-pressed'], 'true')
+        for chip, (job_id, _label, _slugs) in zip(chips[1:], jobs):
+            self.assertEqual(chip['data-job'], job_id)
+            self.assertEqual(chip['aria-pressed'], 'false')
+            self.assertEqual(chip['type'], 'button')
+        code = row.select_one('[data-job="code-repos"]')
+        self.assertEqual(code.get_text(strip=True), 'Code repos 8')
+        self.assertNotIn('review', code.get_text(' ', strip=True).casefold())
+        self.assertNotIn('install', code.get_text(' ', strip=True).casefold())
+        cards = soup.select('.resource-grid .resource-card')
+        self.assertEqual(len(cards), 27)
+        by_job = {job_id: slugs for job_id, _label, slugs in jobs}
+        seen = []
+        for card in cards:
+            self.assertFalse(card.has_attr('hidden'))
+            job_id = card['data-job']
+            slug = card['data-resource']
+            self.assertIn(slug, by_job[job_id])
+            seen.append(slug)
+        self.assertEqual(sorted(seen), sorted(slug for _job, _label, slugs in jobs for slug in slugs))
+        remotion = soup.select_one('.resource-grid [data-resource="remotion"]')
+        self.assertIn('Review before installing', remotion.get_text(' ', strip=True))
+        ads = BeautifulSoup((OUT / 'libraries/ads/index.html').read_text(), 'html.parser')
+        self.assertIsNone(ads.select_one('.job-filters'))
+        self.assertFalse(ads.select_one('.resource-grid .resource-card').has_attr('data-job'))
+        guide = (OUT / 'libraries/design.md').read_text()
+        self.assertIn('## Jobs\n', guide)
+        self.assertNotIn('Design libraries grouped by job.', guide)
+        names = {slug: BY[slug]['name'] for _job, _label, slugs in jobs for slug in slugs}
+        for job_id, label, slugs in jobs:
+            self.assertIn(f'- {label}: {", ".join(names[slug] for slug in slugs)}', guide)
+        script = (ROOT / 'assets/site.js').read_text()
+        handler = script.split("document.querySelector('.job-filters')", 1)[1].split('function resetFilters', 1)[0]
+        self.assertNotIn('track(', handler)
+        self.assertNotIn('filterUsed', handler)
+        self.assertNotIn('basslineAnalytics', handler)
+        self.assertIn('card.dataset.job === job', script)
+        self.assertIn("params.get('job')", script)
+        self.assertIn("['job',job]", script.replace(' ', ''))
 
 if __name__ == '__main__':
     unittest.main()
