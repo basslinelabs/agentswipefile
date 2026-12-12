@@ -12,10 +12,11 @@ OUT = Path(os.environ.get('BUILD_DIR', str(ROOT / 'dist')))
 SITE = 'https://agentswipefile.com'
 SEO = json.loads((ROOT / 'data/page-seo.json').read_text())
 LIBRARY = '/libraries/emails/'
+UGC = '/libraries/ugc/'
 GUIDE = '/guides/email-inspiration-by-campaign/'
 PHRASE = 'email design inspiration'
 VOLUME = re.compile(r'search volume|DataForSEO|searches/mo|\bCPC\b')
-UNCHANGED = ('ads', 'sms', 'ugc', 'apps')
+UNCHANGED = ('ads', 'sms', 'apps')
 
 
 def graph_of(path):
@@ -40,7 +41,7 @@ class PageSeoTests(unittest.TestCase):
             '/guides/frontend-design-skill/',
             '/guides/mobbin-alternatives/',
         }
-        self.assertEqual(set(SEO), {LIBRARY, '/libraries/design/'} | guides)
+        self.assertEqual(set(SEO), {LIBRARY, UGC, '/libraries/design/'} | guides)
         for path in guides:
             entry = SEO[path]
             self.assertRegex(entry['published'], r'^\d{4}-\d{2}-\d{2}$', path)
@@ -49,10 +50,18 @@ class PageSeoTests(unittest.TestCase):
         library = SEO[LIBRARY]
         self.assertEqual(set(library), {'title', 'description', 'h1'})
         self.assertLessEqual(len(library['description']), 155)
+        self.assertLess(len(library['title'] + ' | Agent Swipe File'), 60)
         self.assertNotIn('Agent Swipe File', library['title'])
         self.assertEqual(library['title'].lower().count(PHRASE), 1)
         self.assertEqual(library['h1'].lower().count(PHRASE), 1)
         self.assertEqual(library['description'].lower().count(PHRASE), 1)
+        ugc = SEO[UGC]
+        self.assertEqual(set(ugc), {'title', 'description', 'h1'})
+        self.assertLessEqual(len(ugc['description']), 155)
+        self.assertLess(len(ugc['title'] + ' | Agent Swipe File'), 60)
+        self.assertEqual(ugc['title'].lower().count('ugc examples'), 1)
+        self.assertEqual(ugc['h1'].lower().count('ugc examples'), 1)
+        self.assertEqual(ugc['description'].lower().count('ugc examples'), 1)
         guide = SEO[GUIDE]
         self.assertEqual(set(guide), {'description', 'published', 'modified'})
         self.assertEqual(guide['description'].lower().count(PHRASE), 1)
@@ -60,7 +69,7 @@ class PageSeoTests(unittest.TestCase):
         self.assertEqual(build.CATEGORIES['emails'][1], 'Email inspiration libraries')
         self.assertTrue(build.CATEGORIES['emails'][2].startswith('Explore campaign archives'))
         builtin = next(item for item in build.GUIDES if item[0] == 'email-inspiration-by-campaign')
-        self.assertEqual(builtin[1], 'Better email references start with the campaign.')
+        self.assertEqual(builtin[1], 'Email design inspiration by campaign')
         self.assertEqual(builtin[2], 'Choose email inspiration by the job the message needs to do, not just the visual style.')
 
     def test_email_library_uses_the_search_title(self):
@@ -104,8 +113,9 @@ class PageSeoTests(unittest.TestCase):
         soup, graph = graph_of(GUIDE)
         webpage = next(node for node in graph if node.get('@id', '').endswith('#webpage'))
         article = next(node for node in graph if node.get('@type') == 'Article')
-        self.assertEqual(soup.title.get_text(), 'Email Inspiration by Campaign | Agent Swipe File')
-        self.assertEqual(soup.h1.get_text(), 'Better email references start with the campaign.')
+        self.assertEqual(soup.title.get_text(), 'Email design inspiration by campaign | Agent Swipe File')
+        self.assertEqual(soup.h1.get_text(), 'Email design inspiration by campaign')
+        self.assertLess(len(soup.title.get_text()), 60)
         self.assertEqual(article['headline'], soup.h1.get_text())
         meta = soup.select_one('meta[name="description"]')['content']
         self.assertEqual(meta, entry['description'])

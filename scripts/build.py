@@ -3,7 +3,7 @@ from pathlib import Path
 from functools import lru_cache
 from PIL import Image
 from urllib.parse import urlparse
-from datetime import date
+from datetime import date, datetime
 import html
 import json
 import os
@@ -250,7 +250,6 @@ def layout(title,description,body,path='/',schemas=None,noindex=False,catalog=Fa
  schema='<script type="application/ld+json">'+json.dumps(graph,ensure_ascii=False).replace('<','\\u003c')+'</script>'
  page_title=document_title or (title if 'Agent Swipe File' in title else title+' | Agent Swipe File')
  if document_title and 'Agent Swipe File' not in document_title:page_title=document_title+' | Agent Swipe File'
- if path=='/guides/email-inspiration-by-campaign/' and not document_title:page_title='Email Inspiration by Campaign | Agent Swipe File'
  article=next((n for n in graph['@graph'] if n.get('@type')=='Article'),None)
  if share_image:share_path=share_image
  elif article and article.get('image'):share_path=article['image'].removeprefix(SITE)
@@ -367,6 +366,7 @@ def glance_values(r):
  w=r.get('workflow') or {}
  pricing=w.get('pricing') or {}
  price=display.human_plain(pricing.get('accessLabel') or '').strip() or 'Check the source'
+ if r.get('slug')=='mobbin':price='Free plan · Pro $10/mo yearly'
  access=' · '.join(a['label'] for a in r.get('access') or []) or 'Browser'
  platforms=[p['platform'] for p in w.get('platforms') or [] if p.get('scope')=='resource']
  if not platforms:works='Browser'
@@ -562,7 +562,7 @@ CATEGORY_GUIDANCE={
  'ugc':('Choosing UGC references','Look for creator-led examples that match the communication job: demonstrating a product, explaining an objection, or showing a real use case. Study the sequence and delivery as well as the opening hook.',[
  'Separate a public inspiration gallery from a creator marketplace or content-production platform; access to one does not imply access to the other.',
  'Compare examples by format, audience and production constraints. A reference that needs a studio may not fit a phone-shot brief.',
- 'Keep creator permissions, product claims and asset ownership separate from inspiration. Build a new script around your own evidence.' ],'/guides/choose-ad-inspiration/'),
+ 'Keep creator permissions, product claims and asset ownership separate from inspiration. Build a new script around your own evidence.' ],'/guides/ugc-reference-to-brief/'),
  'emails':('Choosing an email inspiration library','Start with the campaign you are building: welcome, product launch, promotion or re-engagement. A full email and its surrounding sequence tell you more than a subject line alone.',[
  'Compare campaign archives with lifecycle and design libraries. Check whether the source includes the message type, brand and surrounding context you need.',
  'If you work in Figma or an email platform, confirm the documented plugin and export scope. Browser access is different from a native integration.',
@@ -608,7 +608,10 @@ def category_guidance(key):
  # Link to an existing guide or the agent toolkit, rather than inventing a thin landing page.
  # The bullet lists stay in CATEGORY_GUIDANCE and collections.json. Hubs show the intro and the guide link.
  paired=' DTC retention programs run email and SMS together. See <a href="/guides/sms-marketing-examples/">SMS marketing examples</a>.' if key=='emails' else ''
- return f'<section class="category-guide"><h2>{E(title)}</h2><p>{E(intro)}</p><p><a href="{guide}">{'Explore the agent toolkit' if guide=='/for-agents/' else 'Read the related research guide'}</a> or <a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">ask the free agent skill for a shortlist</a>.{extra}{paired}</p></section>'
+ if key=='ugc':action='Turn a UGC reference into a brief'
+ elif guide=='/for-agents/':action='Explore the agent toolkit'
+ else:action='Read the related research guide'
+ return f'<section class="category-guide"><h2>{E(title)}</h2><p>{E(intro)}</p><p><a href="{guide}">{action}</a> or <a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">ask the free agent skill for a shortlist</a>.{extra}{paired}</p></section>'
 
 def collection(active='all',heading='The collection',summary=None,show_review=False):
  selected=[r for r in RES if active=='all' or active in r['categories'] or active in r.get('collections',[])]
@@ -669,7 +672,7 @@ def library_markdown(key,h1,meta,items):
  lines+=[f'## {title}','',intro,'']
  lines+=[f'- {point}' for point in points]
  lines.append('')
- link='Explore the agent toolkit' if guide=='/for-agents/' else 'Read the related research guide'
+ link='Turn a UGC reference into a brief' if key=='ugc' else 'Explore the agent toolkit' if guide=='/for-agents/' else 'Read the related research guide'
  lines.append(f'{link}: {SITE}{guide}')
  lines.append('Ask the free agent skill for a shortlist: https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&utm_medium=referral&utm_campaign=skill')
  for href,label in landing_pages.GUIDE_LINKS.get(key,[]):
@@ -813,6 +816,41 @@ def apply_resource_seo(r,body):
  if lead not in body:raise SystemExit(f'resource SEO could not find the hero heading for {r["slug"]}')
  return seo['title'],seo['description'],seo['title'],seo['title'],body.replace(lead,replacement,1)
 
+def mobbin_sections(r):
+ """Visible definition and plan facts. Prices match mobbin.com/pricing."""
+ pricing=r['workflow']['pricing']['sourceUrl']
+ return (
+  '<section class="r-best page-width">'
+  '<h2>What is Mobbin</h2>'
+  f'<p>Mobbin is a UI and UX library. {E(r["description"])}</p>'
+  '<p><a href="/guides/mobbin-alternatives/">Compare Mobbin alternatives</a> for other UI libraries. '
+  '<a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> on a plan that includes it.</p>'
+  '</section>'
+  '<section class="r-best page-width">'
+  '<h2>Pricing and free plan</h2>'
+  '<p>The free plan limits apps and sites, and it does not include flows or MCP. '
+  'Pro is $10 per month billed yearly for one member, and Team is $16 per member per month billed yearly.</p>'
+  f'<p>Enterprise is custom. <a href="{E(pricing)}" target="_blank" rel="noopener">See the pricing page</a>.</p>'
+  '</section>'
+ )
+
+def mobbin_markdown(r, guide):
+ seo=RESOURCE_SEO['mobbin']
+ old=f"# {r['name']}\n\n{r['description']}\n"
+ new=(
+  f"# {seo['h1']}\n\n{seo['subtitle']}\n\n{r['description']}\n\n"
+  '## What is Mobbin\n\n'
+  f"Mobbin is a UI and UX library. {r['description']}\n\n"
+  f"Compare Mobbin alternatives: {SITE}/guides/mobbin-alternatives/\n\n"
+  f"Set up the Mobbin MCP: {SITE}/guides/mobbin-mcp/\n\n"
+  '## Pricing and free plan\n\n'
+  'The free plan limits apps and sites, and it does not include flows or MCP. '
+  'Pro is $10 per month billed yearly for one member, and Team is $16 per member per month billed yearly.\n\n'
+  f"Enterprise is custom. Pricing page: {r['workflow']['pricing']['sourceUrl']}\n\n"
+ )
+ if old not in guide:raise SystemExit('mobbin markdown lead missing')
+ return guide.replace(old, new, 1)
+
 def resource_pages():
  import landing_pages
  mentioned=landing_pages.mentions()
@@ -832,16 +870,18 @@ def resource_pages():
   brief=more_details('Agent brief',f'<div class="prompt-actions"><button type="button" class="button button-dark" data-copy-target="prompt-{r["slug"]}">{icon("copy",16)} <span data-copy-label>Copy research brief</span></button><a class="text-link" href="/resources/{r["slug"]}.md" download>Download Markdown</a></div><div class="prompt-copy" id="prompt-{r["slug"]}">{display.human_html(r["agentPrompt"])}</div>','Copy and paste into your agent')
   sources=f'<aside class="resource-facts r-links"><div class="facts-card"><h2>Sources</h2>{access}<a class="text-link" href="/removal/?resource={E(r["slug"])}">Suggest a correction</a></div></aside>'
   foot=f'<p class="r-foot page-width"><a href="/resources/{r["slug"]}.md">Markdown</a> · <a href="/catalog.json">JSON</a> · <a href="/removal/?resource={E(r["slug"])}">Suggest a correction</a> · {editorial_byline("span")}</p>'
-  body=f'<div class="page-width">{breadcrumbs(crumb)}</div>{hero}{glance_html(r)}<div class="resource-detail-layout r-main page-width"><div>{best}{pricing}{brief}{starter_prompts.section_html(r,icon("copy",16))}</div>{sources}</div>{foot}<section class="related-section page-width"><div class="section-heading"><div><h2>Related</h2></div></div><div class="resource-grid related-grid">{"".join(card(s) for s in related)}</div></section>'
+  explain=mobbin_sections(r) if r['slug']=='mobbin' else ''
+  body=f'<div class="page-width">{breadcrumbs(crumb)}</div>{hero}{explain}{glance_html(r)}<div class="resource-detail-layout r-main page-width"><div>{best}{pricing}{brief}{starter_prompts.section_html(r,icon("copy",16))}</div>{sources}</div>{foot}<section class="related-section page-width"><div class="section-heading"><div><h2>Related</h2></div></div><div class="resource-grid related-grid">{"".join(card(s) for s in related)}</div></section>'
   doc_title,meta,page_name,headline,body=apply_resource_seo(r,body)
   if r['slug'] in mentioned:
-   links=' '.join(f'<a href="{E(href)}">{E(label)}</a>' for href,label in mentioned[r['slug']])
+   links=', '.join(f'<a href="{E(href)}">{E(label)}</a>' for href,label in mentioned[r['slug']])
    body=body.replace('<p class="r-foot page-width">',f'<p class="r-mentioned page-width">Mentioned in {links}</p><p class="r-foot page-width">',1)
   entity={'@type':'CreativeWork','@id':r['url'].rstrip('/')+'/#resource','name':r['name'],'url':r['url'],'description':r['description'],'genre':[CATEGORIES[c][0] for c in r['categories']]+[COLLECTIONS[c]['label'] for c in r.get('collections',[])]+[SECTION_TYPES[c] for c in r.get('sectionTypes',[])],'image':SITE+r['image'],'thumbnailUrl':SITE+r['icon']}
   schema={'@context':'https://schema.org','@type':'WebPage','name':page_name,'url':SITE+'/resources/'+r['slug']+'/','description':r['description'],'dateModified':r['checkedAt'],'publisher':{'@id':SITE+'/#publisher'},'about':entity,'mainEntity':{'@type':'Article','headline':headline,'description':r['description'],'dateModified':r['checkedAt'],'author':{'@id':SITE+'/#publisher'},'articleBody':visible_article_body(r),'articleSection':[CATEGORIES[c][0] for c in r['categories']],'citation':list(dict.fromkeys([r['outboundUrl'],r['workflow']['pricing']['sourceUrl']]+[a['url'] for a in r['access']]))}}
   write(f'/resources/{r["slug"]}/index.html',layout(r['name']+' Guide',meta,body,f'/resources/{r["slug"]}/',[crumb_schema(crumb),schema,starter_prompts.howto(r,SITE)],document_title=doc_title))
   guide=markdown(r).replace('## Research brief for an agent',workflow_markdown(r)+'\n## Research brief for an agent')
   guide=guide.replace('## Keep the work original',starter_prompts.markdown_block(r)+'\n## Keep the work original')
+  if r['slug']=='mobbin':guide=mobbin_markdown(r, guide)
   write(f'/resources/{r["slug"]}.md',guide)
 
 def track_doc(url,resource):
@@ -909,12 +949,12 @@ GUIDES=[
  ('Use official sources for the original ad.','Meta Ad Library and TikTok’s commercial-content and creative resources help you inspect what the platform publishes. Their market coverage, date windows, and available metrics differ. An active ad does not establish that it is profitable.'),
  ('Use a workflow tool when retrieval is the problem.','Foreplay and Swipekit help organize references around boards and projects. A useful board needs a reason for saving each example: the hook, format, promise, demonstration, or call to action.'),
  ('Give your agent something to compare.','Choose three references serving a similar job. Ask for the original links and an explanation of their structure. Then develop new directions around your actual product facts. Keep research and original production as distinct steps.')]),
- ('email-inspiration-by-campaign','Better email references start with the campaign.','Choose email inspiration by the job the message needs to do, not just the visual style.','emails',[
+ ('email-inspiration-by-campaign','Email design inspiration by campaign','Choose email inspiration by the job the message needs to do, not just the visual style.','emails',[
  ('Name the lifecycle moment.','A welcome email, an abandoned-cart reminder, a product announcement, and a newsletter answer different questions. Start with the recipient’s context and the next action the message should support.'),
  ('Look at more than the hero image.','Study the subject, opening, information hierarchy, proof, and primary action. Email Love, Really Good Emails, Milled, and other archives give you different ways to explore those choices.'),
  ('Read a sequence as a sequence.','If the message belongs to onboarding or a post-purchase journey, the surrounding emails matter. Record the trigger, delay, and purpose of each step. A beautiful isolated message may be a poor fit for the customer’s actual stage.'),
  ('Turn the research into a useful brief.','Ask your agent to compare three examples for the same lifecycle job. Have it explain the structural choices, then draft original versions in your brand voice. Do not import unsupported claims, discounts, or product details from the reference.')]),
- ('ugc-reference-to-brief','From a UGC reference to an original brief.','Use creator examples to explain execution without copying a creator’s identity or footage.','ugc',[
+ ('ugc-reference-to-brief','Turn UGC examples into an original brief','Use creator examples to explain execution without copying a creator’s identity or footage.','ugc',[
  ('Break the video into decisions.','What happens in the first seconds? When does the product appear? Is the proof a demonstration, a story, or an explanation? Note the shot sequence and how the creator moves toward the close.'),
  ('Choose a relevant source.','Monroe connects creator posts to brands. Platform libraries show their own commercial-content collections. Billo’s Creative Insider offers creator-ad resources. Check what each source actually includes and whether your account can access it.'),
  ('Separate a pattern from an asset.','A hook structure or shot sequence can help communicate a new idea. The original creator’s recording, voice, likeness, copy, and licensed usage are separate. Viewing content does not automatically authorize commercial reuse.'),
@@ -960,7 +1000,9 @@ def guide_pages():
  for slug,title,desc,cat,sections in GUIDES:
   seo=PAGE_SEO.get(f'/guides/{slug}/',{})
   meta=seo.get('description',desc)
-  lead=link_phrase(meta,'email design inspiration','/libraries/emails/') if slug=='email-inspiration-by-campaign' and seo else None
+  if slug=='email-inspiration-by-campaign' and seo:lead=link_phrase(meta,'email design inspiration','/libraries/emails/')
+  elif slug=='ugc-reference-to-brief' and seo.get('description'):lead=link_phrase(meta,'UGC examples','/libraries/ugc/')
+  else:lead=None
   related=[r for r in RES if cat in r['categories']][:3]
   picks=quick_pick_row(related)
   heads=[h[:-1] if h.endswith('.') else h for h,_ in sections]+['Sources worth exploring','Put it into practice']
@@ -1109,23 +1151,47 @@ def pack_members(slug):
  by_slug={resource['slug']:resource for resource in RES}
  return [by_slug[item] for step in DTC_PACK['steps'] for item in step['slugs'] if item in by_slug]
 
+def later_stamp(*values):
+ """Latest W3C date. Offsets are compared, not string length."""
+ best=''
+ best_at=None
+ for value in values:
+  if not isinstance(value,str) or not value:continue
+  text=value if len(value)>10 else value+'T00:00:00+00:00'
+  current=datetime.fromisoformat(text)
+  if best_at is None or current>best_at:
+   best,best_at=value,current
+ return best
+
 def sitemap_lastmod(path):
- """Per-URL lastmod. Build day is only the fallback when the page has no earlier date."""
+ """Per-URL lastmod. Build day is only the fallback when the page has no earlier date.
+ Search-title files count, so a copy edit moves lastmod on the next commit."""
  if path=='/built-with/':return built_with.load()['updatedAt']
  parts=[part for part in path.strip('/').split('/') if part]
  if len(parts)==2 and parts[0]=='resources':
-  return resource_stamp(next((resource for resource in RES if resource['slug']==parts[1]),None)) or TODAY
+  stamp=resource_stamp(next((resource for resource in RES if resource['slug']==parts[1]),None))
+  extra=git_committed_at(ROOT/'data'/'resource-seo.json') if parts[1] in RESOURCE_SEO else ''
+  return later_stamp(stamp, extra) or TODAY
  if len(parts)==2 and parts[0]=='libraries':
-  return newest_stamp([resource for resource in RES if parts[1] in resource['categories']]) or TODAY
+  stamp=newest_stamp([resource for resource in RES if parts[1] in resource['categories']])
+  entry=PAGE_SEO.get(path) or {}
+  extra=git_committed_at(ROOT/'data'/'page-seo.json') if {'title','description','h1'}<=set(entry) else ''
+  return later_stamp(stamp, extra) or TODAY
  if len(parts)==2 and parts[0]=='collections':
   return newest_stamp([resource for resource in RES if parts[1] in resource.get('collections',[])]) or TODAY
  if len(parts)==2 and parts[0]=='packs':
   return newest_stamp(pack_members(parts[1])) or TODAY
  if len(parts)==2 and parts[0]=='guides':
+  dates=[]
   source=guide_source(parts[1])
-  if source:
-   committed=git_committed_at(source)
-   if committed:return committed
+  if source:dates.append(git_committed_at(source))
+  # Title and answer for several guides live in landing_pages.py even when PATH is elsewhere.
+  landing=ROOT/'scripts'/'landing_pages.py'
+  if f"'path': '/guides/{parts[1]}/'" in landing.read_text(encoding='utf-8'):
+   dates.append(git_committed_at(landing))
+  if (PAGE_SEO.get(path) or {}).get('description'):
+   dates.append(git_committed_at(ROOT/'data'/'page-seo.json'))
+  return later_stamp(*dates) or TODAY
  return TODAY
 
 def section_pages(folder):
