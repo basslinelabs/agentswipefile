@@ -321,6 +321,25 @@ def table(slugs, columns):
         body.append('<tr>' + ''.join(f'<td>{cell(slug, column)}</td>' for column in columns) + '</tr>')
     return f'<div class="compare-wrap"><table class="compare-table"><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
 
+def reader_cell(slug, column):
+    """Yes, No, or Not listed for the human table. Twins keep cell()."""
+    if column == 'free':
+        value = resource(slug)['workflow']['pricing'].get('freeAccess')
+        return {True: 'Yes', False: 'No'}.get(value, 'Not listed')
+    if column == 'save':
+        return 'Yes' if saves_own(slug) else 'Not listed'
+    rendered = cell(slug, column)
+    if column == 'price' and not plain(rendered):
+        return 'Not listed'
+    return rendered
+
+def reader_table(slugs, columns):
+    head = ''.join(f'<th scope="col">{E(HEADINGS[column])}</th>' for column in columns)
+    body = []
+    for slug in slugs:
+        body.append('<tr>' + ''.join(f'<td>{reader_cell(slug, column)}</td>' for column in columns) + '</tr>')
+    return f'<div class="compare-wrap"><table class="compare-table"><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
+
 def table_markdown(slugs, columns):
     def cell_text(slug, column):
         raw = re.sub(
@@ -392,7 +411,12 @@ def page_shell(B, page, body, schemas, md):
             raise SystemExit(f'{path} title is {len(full_title)} characters')
         if len(page['meta']) >= 155:
             raise SystemExit(f'{path} meta is {len(page["meta"])} characters')
-        for label, text in (('title', page['title']), ('h1', page['h1']), ('opening', page['answer'])):
+        fields = [('title', page['title']), ('h1', page['h1'])]
+        if page.get('phrase_in_opening', True):
+            fields.append(('opening', page['answer']))
+        elif phrase in page['answer'].lower():
+            raise SystemExit(f'{path} opening should not contain {phrase!r}')
+        for label, text in fields:
             count = text.lower().count(phrase)
             if count != 1:
                 raise SystemExit(f'{path} {label} contains {phrase!r} {count} times')
@@ -722,11 +746,10 @@ def swipe_file(B):
     columns = ['name', 'job', 'free', 'save', 'price']
     intro = f'''<section><h2>The habit</h2>
 <p>{wiki} says copywriters and creative directors keep a swipe file as a reference of ideas for projects.</p>
-<p>Agent Swipe File is this directory of creative libraries. You open a library, save the examples you want to study, and write the next piece from your own facts.</p></section>
+<p>Agent Swipe File lists these libraries in one place. You open a library, save the examples you want to study, and write the next piece from your own facts.</p></section>
 <section class="compare-section"><h2>Which library for which job</h2>
 <p>Pick the Meta Ad Library when you need the live ad. Pick a save tool when you need a board.</p>
-<p>Save is filled when the record describes saving or organizing.</p>
-{table(SWIPE_SLUGS, columns)}</section>'''
+{reader_table(SWIPE_SLUGS, columns)}</section>'''
     faqs = [
         ('What should I save?', 'Save the source link and the part you want to study, such as the hook or the offer. The original wording and footage stay with their owners.'),
         ('Which library should I open first?', 'Open {{meta-ad-library.link}} for a brand\'s live Meta ads, or {{the-artoo-swipe-file.link}} for DTC static ads. Use {{foreplay.link}} or {{swipekit.link}} when you want a board of saved ads.'),
@@ -738,10 +761,9 @@ def swipe_file(B):
     markdown = '\n\n'.join([
         '## The habit',
         "Wikipedia's swipe file article (https://en.wikipedia.org/wiki/Swipe_file) says copywriters and creative directors keep a swipe file as a reference of ideas for projects.",
-        'Agent Swipe File is this directory of creative libraries. You open a library, save the examples you want to study, and write the next piece from your own facts.',
+        'Agent Swipe File lists these libraries in one place. You open a library, save the examples you want to study, and write the next piece from your own facts.',
         '## Which library for which job',
         'Pick the Meta Ad Library when you need the live ad. Pick a save tool when you need a board.',
-        'Save is filled when the record describes saving or organizing.',
         table_markdown(SWIPE_SLUGS, columns),
         '## FAQ',
         faq_markdown(faqs),
@@ -763,7 +785,7 @@ def facebook_ads(B):
 <p>{E(profit)} Use a specific advertiser and market to keep the research manageable.</p></section>
 <section class="compare-section"><h2>Catalog libraries</h2>
 <p>These records name Facebook, Instagram, or Meta ads, or a way to save paid-social ads. The full ads list is the <a href="/libraries/ads/">ads library</a>.</p>
-{table(FACEBOOK_SLUGS, columns)}
+{reader_table(FACEBOOK_SLUGS, columns)}
 <p>{{{{tiktok-creative-center-top-ads.link}}}} is the official library for TikTok ads. The <a href="/guides/ad-swipe-file/">ad swipe file</a> guide compares more libraries.</p></section>'''
     faqs = [
         ('Where do I see a brand\'s current Facebook ads?', 'Use {{meta-ad-library.link}} and search the advertiser. ' + profit),
@@ -861,9 +883,10 @@ SWIPE_PAGE = {
     'nav': 'What is a swipe file',
     'title': 'What is a swipe file',
     'h1': 'What is a swipe file',
-    'meta': 'What is a swipe file? On Agent Swipe File, it is a saved set of examples you study before new work.',
-    'answer': 'What is a swipe file? On Agent Swipe File, it is a saved set of examples you study before new work.',
+    'meta': 'A swipe file is a saved collection of ads, emails and pages you study before you make new work.',
+    'answer': 'A swipe file is a saved collection of ads, emails and pages you study before you make new work. Agent Swipe File is a directory of the libraries you build one from.',
     'phrase': 'what is a swipe file',
+    'phrase_in_opening': False,
     'related': [
         ('/guides/ad-swipe-file/', 'Ad swipe file'),
         ('/guides/facebook-ad-examples/', 'Facebook ad examples'),
