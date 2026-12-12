@@ -975,7 +975,7 @@ def index_categories():
   out[key]=(label,seo.get('h1') or title,seo.get('description') or desc,glyph)
  return out
 
-def guide_markdown(title,meta,sections,related,cat,seo,sms=False):
+def guide_markdown(title,meta,sections,related,cat,seo,sms=False,extra_lines=None):
  """Guide twin from the same sections, figure, and source list the page renders."""
  lines=[f'# {title}','',meta,'']
  figure=(seo or {}).get('figure') or {}
@@ -990,6 +990,9 @@ def guide_markdown(title,meta,sections,related,cat,seo,sms=False):
  lines+=['','## Put it into practice','','Choose a source, then give your agent the context it needs.','']
  if sms:
   lines+=[f'For text messages, use [SMS marketing examples]({SITE}/guides/sms-marketing-examples/).','']
+ if extra_lines:
+  lines+=extra_lines
+  lines.append('')
  lines.append(f'Explore {CATEGORIES[cat][0]} libraries: {SITE}/libraries/{cat}/')
  lines.append(f'Research brief template: {SITE}/briefs/creative-research.md')
  lines.append('')
@@ -1009,10 +1012,18 @@ def guide_pages():
   toc='<nav class="page-toc" aria-label="On this page">'+''.join(f'<a href="#note-{i}">{E(h)}</a>' for i,h in enumerate(heads))+'</nav>'
   content=picks+page_figure(seo)+toc+''.join(f'<section><h2 id="note-{i}">{E(h[:-1] if h.endswith(".") else h)}</h2><p>{E(p)}</p></section>' for i,(h,p) in enumerate(sections))+f'<section><h2 id="note-{len(sections)}">Sources worth exploring</h2><div class="resource-grid related-grid">'+''.join(card(r) for r in related)+'</div></section>'+newsletter_block('page')
   sms_note='<p>For text messages, use <a href="/guides/sms-marketing-examples/">SMS marketing examples</a>.</p>' if slug=='email-inspiration-by-campaign' else ''
-  content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">Put it into practice</h2><p>Choose a source, then give your agent the context it needs.</p>{sms_note}<div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
+  extra_html=''
+  extra_lines=None
+  if slug=='choose-ad-inspiration':
+   extra_html='<p>Read <a href="/guides/what-is-a-swipe-file/">what a swipe file is</a>, where to see <a href="/guides/facebook-ad-examples/">Facebook ad examples</a>, and a <a href="/guides/creative-brief-template/">creative brief template for ads</a>.</p>'
+   extra_lines=['Read what a swipe file is: '+SITE+'/guides/what-is-a-swipe-file/','Where to see Facebook ad examples: '+SITE+'/guides/facebook-ad-examples/','A creative brief template for ads: '+SITE+'/guides/creative-brief-template/']
+  elif slug=='ugc-reference-to-brief':
+   extra_html='<p>When the reference becomes an ad, fill in a <a href="/guides/creative-brief-template/">creative brief template</a>.</p>'
+   extra_lines=['When the reference becomes an ad, fill in a creative brief template: '+SITE+'/guides/creative-brief-template/']
+  content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">Put it into practice</h2><p>Choose a source, then give your agent the context it needs.</p>{sms_note}{extra_html}<div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
   schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':meta,'author':{'@id':SITE+'/#publisher'},'publisher':{'@id':SITE+'/#publisher'},'mainEntityOfPage':SITE+'/guides/'+slug+'/'}
   if seo.get('image'):schema['image']=SITE+seo['image']
-  simple_page(title,meta,content,f'/guides/{slug}/',schemas=[schema],lead_html=lead,markdown_body=guide_markdown(title,meta,sections,related,cat,seo,sms=slug=='email-inspiration-by-campaign'))
+  simple_page(title,meta,content,f'/guides/{slug}/',schemas=[schema],lead_html=lead,markdown_body=guide_markdown(title,meta,sections,related,cat,seo,sms=slug=='email-inspiration-by-campaign',extra_lines=extra_lines))
   cards.append((f'/guides/{slug}/',title,meta))
  return cards
 
@@ -1028,6 +1039,9 @@ GUIDE_GROUPS=(
   '/guides/email-inspiration-by-campaign/',
   '/guides/sms-marketing-examples/',
   '/guides/ugc-reference-to-brief/',
+  '/guides/what-is-a-swipe-file/',
+  '/guides/facebook-ad-examples/',
+  '/guides/creative-brief-template/',
  )),
  ('Connect your agent',(
   '/guides/design-inspiration-mcp/',

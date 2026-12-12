@@ -21,8 +21,16 @@ DEFERRED = [
     'snapcn', 'oxframe', 'videoflow', 'wireflow', 'Bassline', 'DataForSEO', 'CPC',
 ]
 GUIDE_LINKS = {
-    'ads': [('/guides/ad-swipe-file/', 'Compare ad swipe files')],
-    'ugc': [('/guides/ad-swipe-file/', 'Compare ad swipe files')],
+    'ads': [
+        ('/guides/ad-swipe-file/', 'Compare ad swipe files'),
+        ('/guides/what-is-a-swipe-file/', 'What is a swipe file'),
+        ('/guides/facebook-ad-examples/', 'Facebook ad examples'),
+        ('/guides/creative-brief-template/', 'Creative brief template for ads'),
+    ],
+    'ugc': [
+        ('/guides/ad-swipe-file/', 'Compare ad swipe files'),
+        ('/guides/creative-brief-template/', 'Creative brief template for ads'),
+    ],
     'websites': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
     'apps': [('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
     'context': [('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md')],
@@ -377,12 +385,38 @@ def page_shell(B, page, body, schemas, md):
     image = seo.get('image')
     crumb = [('Home', '/'), ('Field notes', '/guides/'), (page['nav'], None)] if path.startswith('/guides/') else [('Home', '/'), ('Compare', '/compare/'), (page['nav'], None)]
     answer_ok(path, page['answer'])
+    phrase = page.get('phrase')
+    if phrase:
+        full_title = page['title'] if 'Agent Swipe File' in page['title'] else page['title'] + ' | Agent Swipe File'
+        if len(full_title) >= 60:
+            raise SystemExit(f'{path} title is {len(full_title)} characters')
+        if len(page['meta']) >= 155:
+            raise SystemExit(f'{path} meta is {len(page["meta"])} characters')
+        for label, text in (('title', page['title']), ('h1', page['h1']), ('opening', page['answer'])):
+            count = text.lower().count(phrase)
+            if count != 1:
+                raise SystemExit(f'{path} {label} contains {phrase!r} {count} times')
     label = 'In this guide' if path.startswith('/guides/') else 'On this page'
     nav, main = toc_parts(quick_picks(B, path) + body + related_html(page['related']))
     hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width guide-hero"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p>{B.editorial_byline()}</section>{B.guide_frame(nav, main, label)}'''
     B.write(path + 'index.html', B.layout(page['h1'], page['meta'], hero, path, [B.crumb_schema(crumb), article(B, page['h1'], page['answer'], image), *schemas], document_title=page['title'], markdown=True, share_image=image, share_alt=seo.get('imageAlt')))
     md_path = path.rstrip('/') + '.md'
-    B.write(md_path, f'# {page["h1"]}\n\n{page["answer"]}\n\n{md}\n')
+    markdown = f'# {page["h1"]}\n\n{page["answer"]}\n\n{md}\n'
+    B.write(md_path, markdown)
+    if page.get('json'):
+        document = {
+            'url': B.SITE + path,
+            'title': page['title'],
+            'h1': page['h1'],
+            'description': page['meta'],
+            'answer': page['answer'],
+            'markdown': markdown,
+            'markdownUrl': B.SITE + md_path,
+        }
+        extra = page['json']
+        if isinstance(extra, dict):
+            document.update(extra)
+        B.write(path.rstrip('/') + '.json', json.dumps(document, indent=2, ensure_ascii=False) + '\n')
     BY_PATH[path] = page
 
 # Page bodies are built by functions so catalog placeholders stay in one place.
@@ -404,7 +438,8 @@ def ads(B):
     columns = ['name', 'free', 'save', 'mcp', 'api', 'clients', 'price']
     intro = '''<section><h2>Browse a library, or save your own</h2>
 <p>Official libraries show what a platform publishes. Other records are study libraries. A save-or-organize cell is filled when the record describes saving or organizing.</p>
-<p>The <a href="/libraries/ads/">ads library</a> is the full catalog list. <a href="/guides/choose-ad-inspiration/">Choosing an ad reference</a> is the research method. This page is the swipe-file job.</p></section>'''
+<p>The <a href="/libraries/ads/">ads library</a> is the full catalog list. <a href="/guides/choose-ad-inspiration/">Choosing an ad reference</a> is the research method. This page is the swipe-file job.</p>
+<p>Next, read <a href="/guides/what-is-a-swipe-file/">what a swipe file is</a>, see <a href="/guides/facebook-ad-examples/">Facebook ad examples</a>, or fill a <a href="/guides/creative-brief-template/">creative brief template</a>.</p></section>'''
     blocks = []
     md = []
     for slug in browse + tools:
@@ -641,9 +676,247 @@ def mobbin_alts(B):
     entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in alts]
     return body, [item_list('Mobbin alternatives in reading order', entries), faq_schema(faqs)], '\n'.join(md), faq_html(faqs)
 
+SWIPE_SLUGS = ['meta-ad-library', 'the-artoo-swipe-file', 'foreplay', 'swipekit', 'gethookd', 'adspy']
+FACEBOOK_SLUGS = ['meta-ad-library', 'provenhits', 'adspy', 'gethookd', 'foreplay']
+BRIEF_MD_URL = '/briefs/ad-creative-brief.md'
+BRIEF_TXT_URL = '/briefs/ad-creative-brief.txt'
+BRIEF_TITLE = 'Creative brief for an ad'
+BRIEF_BLOCKS = [
+    ('Job', ['Product:', 'Who it is for:', 'One job for this ad:', 'Primary action:']),
+    ('Facts you can use', ['Offer:', 'Claims you can support:', 'Claims you will not make:', 'Brand rules that stay fixed:']),
+    ('Reference', ['Example URL:', 'What to study:', 'What to leave out of the draft:']),
+    ('Deliverable', ['Format:', 'Length:', 'Where it will run:']),
+    ('Check before you ship', [
+        'The draft uses only the claims above.',
+        "Another brand's wording, footage, and likeness stay out of the draft.",
+    ]),
+]
+
+
+def brief_files():
+    md_lines = [f'# {BRIEF_TITLE}', '']
+    text_lines = [BRIEF_TITLE, '']
+    for heading, rows in BRIEF_BLOCKS:
+        md_lines += [f'## {heading}', '']
+        md_lines += rows
+        md_lines.append('')
+        text_lines.append(heading)
+        text_lines += rows
+        text_lines.append('')
+    markdown = '\n'.join(md_lines).rstrip() + '\n'
+    text = '\n'.join(text_lines).rstrip() + '\n'
+    return markdown, text
+
+
+def twin_links(path):
+    stem = path.rstrip('/')
+    return f'<p><a href="{stem}.md">Markdown for this page</a>. <a href="{stem}.json">JSON for this page</a>.</p>'
+
+
+def faq_markdown(faqs):
+    return '\n\n'.join(f'### {question}\n\n{html_to_markdown("<p>" + answer + "</p>")}' for question, answer in faqs)
+
+
+def swipe_file(B):
+    wiki = external('what-is-a-swipe-file', 'https://en.wikipedia.org/wiki/Swipe_file', "Wikipedia's swipe file article")
+    columns = ['name', 'job', 'free', 'save', 'price']
+    intro = f'''<section><h2>The habit</h2>
+<p>{wiki} says copywriters and creative directors keep a swipe file as a reference of ideas for projects.</p>
+<p>Agent Swipe File is this directory of creative libraries. You open a library, save the examples you want to study, and write the next piece from your own facts.</p></section>
+<section class="compare-section"><h2>Which library for which job</h2>
+<p>Pick the Meta Ad Library when you need the live ad. Pick a save tool when you need a board.</p>
+<p>Save is filled when the record describes saving or organizing.</p>
+{table(SWIPE_SLUGS, columns)}</section>'''
+    faqs = [
+        ('What should I save?', 'Save the source link and the part you want to study, such as the hook or the offer. The original wording and footage stay with their owners.'),
+        ('Which library should I open first?', 'Open {{meta-ad-library.link}} for a brand\'s live Meta ads, or {{the-artoo-swipe-file.link}} for DTC static ads. Use {{foreplay.link}} or {{swipekit.link}} when you want a board of saved ads.'),
+        ('Is Agent Swipe File a swipe file?', 'Agent Swipe File is a directory of creative libraries. A swipe file is the set of examples you save from those libraries.'),
+    ]
+    faqs = [(question, fill(answer)) for question, answer in faqs]
+    body = intro + twin_links('/guides/what-is-a-swipe-file/')
+    entries = [(resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in SWIPE_SLUGS]
+    markdown = '\n\n'.join([
+        '## The habit',
+        "Wikipedia's swipe file article (https://en.wikipedia.org/wiki/Swipe_file) says copywriters and creative directors keep a swipe file as a reference of ideas for projects.",
+        'Agent Swipe File is this directory of creative libraries. You open a library, save the examples you want to study, and write the next piece from your own facts.',
+        '## Which library for which job',
+        'Pick the Meta Ad Library when you need the live ad. Pick a save tool when you need a board.',
+        'Save is filled when the record describes saving or organizing.',
+        table_markdown(SWIPE_SLUGS, columns),
+        '## FAQ',
+        faq_markdown(faqs),
+    ]) + '\n'
+    return body, [item_list('Libraries for building a swipe file', entries), faq_schema(faqs)], markdown, faq_html(faqs)
+
+
+def facebook_ads(B):
+    tools = external('facebook-ad-examples', 'https://transparency.meta.com/researchtools/ad-library-tools/', 'Ad Library tools')
+    columns = ['name', 'job', 'free', 'save', 'price']
+    profit = 'Active status does not tell you an ad\'s profitability.'
+    note = clean(resource('meta-ad-library')['editorialNote'])
+    if profit not in note:
+        raise SystemExit('Meta Ad Library caveat moved')
+    intro = f'''<section><h2>The official library</h2>
+<p>{{{{meta-ad-library.link}}}} is the official library. {{{{meta-ad-library.description}}}}</p>
+<p>Meta's {tools} page describes ads with an impression in the EU or associated territories. Those ads stay in the library while active, then for one year after the last impression.</p>
+<p>The same page lists a search for active public branded content on Facebook and Instagram with a paid partnership label.</p>
+<p>{E(profit)} Use a specific advertiser and market to keep the research manageable.</p></section>
+<section class="compare-section"><h2>Catalog libraries</h2>
+<p>These records name Facebook, Instagram, or Meta ads, or a way to save paid-social ads. The full ads list is the <a href="/libraries/ads/">ads library</a>.</p>
+{table(FACEBOOK_SLUGS, columns)}
+<p>{{{{tiktok-creative-center-top-ads.link}}}} is the official library for TikTok ads. The <a href="/guides/ad-swipe-file/">ad swipe file</a> guide compares more libraries.</p></section>'''
+    faqs = [
+        ('Where do I see a brand\'s current Facebook ads?', 'Use {{meta-ad-library.link}} and search the advertiser. ' + profit),
+        ('Which catalog libraries name Facebook or Meta ads?', '{{provenhits.link}} ranks Facebook, Instagram, and Google ads, and {{adspy.link}} researches public Meta and Google ads. {{gethookd.link}} lists Meta ad references.'),
+        ('Where do I put what I learn?', 'Fill a <a href="/guides/creative-brief-template/">creative brief template</a> with your product, your offer, and claims you can support.'),
+    ]
+    faqs = [(question, fill(answer)) for question, answer in faqs]
+    body = fill(intro.replace('{{{{', '{{').replace('}}}}', '}}')) + twin_links('/guides/facebook-ad-examples/')
+    entries = [(resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in FACEBOOK_SLUGS]
+    markdown = '\n\n'.join([
+        '## The official library',
+        resource('meta-ad-library')['name'] + ': ' + clean(resource('meta-ad-library')['description']),
+        'Record: /resources/meta-ad-library/',
+        'Meta Ad Library tools: https://transparency.meta.com/researchtools/ad-library-tools/',
+        'Ads with an impression in the EU or associated territories stay in the library while active, then for one year after the last impression.',
+        'The same page lists a search for active public branded content on Facebook and Instagram with a paid partnership label.',
+        profit + ' Use a specific advertiser and market to keep the research manageable.',
+        '## Catalog libraries',
+        table_markdown(FACEBOOK_SLUGS, columns),
+        'TikTok Creative Center Top Ads is the official library for TikTok ads: /resources/tiktok-creative-center-top-ads/',
+        '## FAQ',
+        faq_markdown(faqs),
+    ]) + '\n'
+    return body, [item_list('Places to see Facebook and Meta ad examples', entries), faq_schema(faqs)], markdown, faq_html(faqs)
+
+
+def creative_brief(B):
+    markdown_file, text_file = brief_files()
+    B.write(BRIEF_MD_URL, markdown_file)
+    B.write(BRIEF_TXT_URL, text_file)
+    BRIEF_PAGE['json'] = {
+        'template': {
+            'title': BRIEF_TITLE,
+            'markdown': markdown_file,
+            'text': text_file,
+            'markdownUrl': B.SITE + BRIEF_MD_URL,
+            'textUrl': B.SITE + BRIEF_TXT_URL,
+        },
+    }
+    rows = [
+        ('Audience', 'Who the ad is for', 'The reference brand\'s customer'),
+        ('Offer', 'The offer you can make', 'The offer in the reference'),
+        ('Claims', 'Claims you can support', 'Claims in the reference'),
+        ('Reference', 'The URL and what to study', 'Wording, footage, and likeness'),
+    ]
+    body_rows = ''.join(
+        f'<tr><th scope="row">{E(field)}</th><td>{E(yours)}</td><td>{E(reference)}</td></tr>'
+        for field, yours, reference in rows
+    )
+    table_html = (
+        '<div class="compare-wrap"><table class="compare-table"><thead><tr>'
+        '<th scope="col">Field</th><th scope="col">In your brief</th><th scope="col">Leave in the reference</th>'
+        f'</tr></thead><tbody>{body_rows}</tbody></table></div>'
+    )
+    shown = E(markdown_file)
+    intro = f'''<section class="compare-section"><h2>What you write</h2>
+<p>Write your audience, your offer, and claims you can support. The reference keeps its wording, footage, and likeness.</p>
+{table_html}</section>
+<section><h2>The file</h2>
+<p>This file is original to Agent Swipe File. Fill the blanks with your product facts.</p>
+<div class="resource-actions"><a class="button button-dark" href="{BRIEF_MD_URL}" download>Download Markdown</a><a class="button button-white" href="{BRIEF_TXT_URL}" download>Download plain text</a></div>
+<pre class="prompt-copy">{shown}</pre>
+<p>The <a href="/briefs/creative-research.md">research brief</a> is a separate file for comparing sources. See <a href="/guides/facebook-ad-examples/">Facebook ad examples</a> and <a href="/guides/what-is-a-swipe-file/">what a swipe file is</a> when you pick a reference.</p></section>'''
+    faqs = [
+        ('What do I write in the brief?', 'Write the audience, the offer, and claims you can support. Add the reference URL and the part you want to study.'),
+        ('Can I paste a reference ad into the brief?', 'Put the URL and what to study. Leave the reference\'s wording, footage, and likeness out of the draft.'),
+        ('Where do the examples come from?', 'Start with the <a href="/libraries/ads/">ads library</a> or the <a href="/libraries/ugc/">UGC examples</a> hub, then open the record that matches the ad.'),
+    ]
+    body = intro + twin_links('/guides/creative-brief-template/')
+    md_table = [
+        '| Field | In your brief | Leave in the reference |',
+        '| --- | --- | --- |',
+    ]
+    md_table += [f'| {field} | {yours} | {reference} |' for field, yours, reference in rows]
+    markdown = '\n\n'.join([
+        '## What you write',
+        'Write your audience, your offer, and claims you can support. The reference keeps its wording, footage, and likeness.',
+        '\n'.join(md_table),
+        '## The file',
+        'This file is original to Agent Swipe File. Fill the blanks with your product facts.',
+        f'Markdown: {BRIEF_MD_URL}',
+        f'Plain text: {BRIEF_TXT_URL}',
+        '```',
+        markdown_file.rstrip('\n'),
+        '```',
+        'Research brief: /briefs/creative-research.md',
+        '## FAQ',
+        faq_markdown([(question, answer) for question, answer in faqs]),
+    ]) + '\n'
+    return body, [faq_schema(faqs)], markdown, faq_html(faqs)
+
+
+SWIPE_PAGE = {
+    'path': '/guides/what-is-a-swipe-file/',
+    'nav': 'What is a swipe file',
+    'title': 'What is a swipe file',
+    'h1': 'What is a swipe file',
+    'meta': 'What is a swipe file? On Agent Swipe File, it is a saved set of examples you study before new work.',
+    'answer': 'What is a swipe file? On Agent Swipe File, it is a saved set of examples you study before new work.',
+    'phrase': 'what is a swipe file',
+    'related': [
+        ('/guides/ad-swipe-file/', 'Ad swipe file'),
+        ('/guides/facebook-ad-examples/', 'Facebook ad examples'),
+        ('/guides/creative-brief-template/', 'Creative brief template'),
+        ('/libraries/ads/', 'Ads library'),
+    ],
+    'build': swipe_file,
+    'deck': 'How a swipe file is used, and which catalog libraries help you keep one.',
+    'json': True,
+}
+
+FACEBOOK_PAGE = {
+    'path': '/guides/facebook-ad-examples/',
+    'nav': 'Facebook ad examples',
+    'title': 'Facebook ad examples',
+    'h1': 'Facebook ad examples to study',
+    'meta': 'Facebook ad examples are live ads you can look up in the Meta Ad Library. Other catalog libraries also keep Meta ads you can study.',
+    'answer': 'Facebook ad examples are live ads you can look up in the Meta Ad Library. Other catalog libraries also keep Meta ads you can study.',
+    'phrase': 'facebook ad examples',
+    'related': [
+        ('/guides/what-is-a-swipe-file/', 'What is a swipe file'),
+        ('/guides/ad-swipe-file/', 'Ad swipe file'),
+        ('/guides/creative-brief-template/', 'Creative brief template'),
+        ('/libraries/ads/', 'Ads library'),
+    ],
+    'build': facebook_ads,
+    'deck': 'Where to see Meta ads, from the official library to catalog records.',
+    'json': True,
+}
+
+BRIEF_PAGE = {
+    'path': '/guides/creative-brief-template/',
+    'nav': 'Creative brief template',
+    'title': 'Creative brief template',
+    'h1': 'Creative brief template for ads',
+    'meta': 'A creative brief template for an ad names the product, the offer, and claims you can support. Download the original file and fill it in.',
+    'answer': 'A creative brief template for an ad names the product, the offer, and claims you can support. Download the original file and fill it in.',
+    'phrase': 'creative brief template',
+    'related': [
+        ('/guides/what-is-a-swipe-file/', 'What is a swipe file'),
+        ('/guides/facebook-ad-examples/', 'Facebook ad examples'),
+        ('/guides/ugc-reference-to-brief/', 'Turn UGC examples into an original brief'),
+        ('/libraries/ads/', 'Ads library'),
+        ('/libraries/ugc/', 'UGC examples'),
+    ],
+    'build': creative_brief,
+    'deck': 'An original ad brief you can download as Markdown or plain text.',
+    'json': True,
+}
+
 PAGES = [
     {'path': '/guides/claude-skills-for-marketing/', 'nav': 'Claude skills for marketing', 'title': 'Claude Skills for Marketing', 'h1': 'Claude skills for marketing, by job', 'meta': 'Claude skills for marketing are instruction folders grouped by job: copy, pages, brand, email, ads, and product video.', 'answer': 'Claude skills for marketing are instruction folders, not one official DTC pack. This page groups catalog records by the job, from copy to product video.', 'related': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/email-inspiration-by-campaign/', 'Email inspiration by campaign'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/skill/', 'The directory skill')], 'build': claude, 'deck': 'A DTC reading order of catalog records for copy, landing pages, brand design, email, ads, and product video.'},
-    {'path': '/guides/ad-swipe-file/', 'nav': 'Ad swipe file', 'title': 'Ad Swipe File: Static and DTC Ad Libraries Compared', 'h1': 'Ad swipe file: where to find DTC ad examples and how to keep your own', 'meta': 'Where to find DTC and static ad examples, and which swipe file tools let you save, tag and hand ads to an AI agent. Free and paid options compared.', 'answer': 'An ad swipe file is a set of ads you study before a new brief. This page compares DTC libraries, official ad libraries, and tools for saving your own.', 'related': [('/libraries/ads/', 'Ads library'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': ads, 'deck': 'Browse official and curated ad libraries, and see which records describe saving your own.'},
+    {'path': '/guides/ad-swipe-file/', 'nav': 'Ad swipe file', 'title': 'Ad Swipe File: Static and DTC Ad Libraries Compared', 'h1': 'Ad swipe file: where to find DTC ad examples and how to keep your own', 'meta': 'Where to find DTC and static ad examples, and which swipe file tools let you save, tag and hand ads to an AI agent. Free and paid options compared.', 'answer': 'An ad swipe file is a set of ads you study before a new brief. This page compares DTC libraries, official ad libraries, and tools for saving your own.', 'related': [('/libraries/ads/', 'Ads library'), ('/guides/what-is-a-swipe-file/', 'What is a swipe file'), ('/guides/facebook-ad-examples/', 'Facebook ad examples'), ('/guides/creative-brief-template/', 'Creative brief template'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': ads, 'deck': 'Browse official and curated ad libraries, and see which records describe saving your own.'},
     {'path': '/guides/design-inspiration-mcp/', 'nav': 'Mobbin MCP', 'title': 'Mobbin MCP and Design Inspiration MCP Servers Compared', 'h1': 'Mobbin MCP and other design inspiration MCP servers', 'meta': 'Mobbin MCP and other design inspiration MCP servers for Claude, Cursor, or Codex, including what is free, what needs a plan, and Penpot MCP.', 'answer': 'Mobbin MCP is a connector for Mobbin\'s app and web references. This page compares the other design MCP servers in the catalog, including Penpot.', 'related': [('/guides/design-md/', 'DESIGN.md'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': design_mcp, 'deck': 'Mobbin MCP and other cataloged design MCP servers, including Penpot.'},
     {'path': '/compare/remotion-vs-hyperframes/', 'nav': 'Remotion vs HyperFrames', 'title': 'Remotion vs HyperFrames: Code-to-Video for AI Agents', 'h1': 'Remotion vs HyperFrames: which code-to-video framework should your agent use?', 'meta': 'Remotion vs HyperFrames for AI video: how each works, license and pricing facts, the Remotion Claude skill, and which fits your team.', 'answer': 'Remotion and HyperFrames both turn code into video and publish agent skills. HyperFrames is Apache-2.0 from HeyGen, and Remotion\'s MCP is marked needs review.', 'related': [('/collections/repos/', 'Repos'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': remotion, 'deck': 'A side-by-side of Remotion and HyperFrames from catalog records.'},
     {'path': '/compare/impeccable-vs-ui-ux-pro-max/', 'nav': 'Impeccable skill', 'title': 'Impeccable Skill vs UI UX Pro Max: Design Skills Compared', 'h1': 'Impeccable skill vs UI UX Pro Max for coding agents', 'meta': 'The Impeccable skill vs UI UX Pro Max for Claude Code, Cursor, and Codex, plus Taste Skill and other cataloged design skills.', 'answer': 'The Impeccable skill is a free Apache-2.0 frontend design skill, and its detector is not an accessibility proof. UI UX Pro Max is an MIT skill that can write a MASTER.md file.', 'related': [('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md'), ('/collections/agent-skills/', 'Agent skills'), ('/collections/design-systems/', 'Design systems')], 'build': impeccable, 'deck': 'The Impeccable skill beside UI UX Pro Max and other cataloged design skills.'},
@@ -661,6 +934,9 @@ GROUPS = {
     '/guides/design-md/': ['getdesign-md', 'getdesign-ai', 'devault-design-md', 'inspo-mcp', 'curated', 'katagami', 'ui-ux-pro-max'],
     '/guides/frontend-design-skill/': ['anthropic-skills', 'impeccable', 'ui-ux-pro-max', 'taste-skill', 'ui-skills', 'curated', 'skills-sh', 'awesome-agent-skills'],
     '/guides/mobbin-alternatives/': ['mobbin', 'refero', 'ui-sources', 'nicelydone', 'page-flows', 'appshots', 'pttrns', 'appllama', 'saasframe', '60fps-design', 'detail', 'adapty-paywall-library', 'paywall-screens-superwall', 'paywallpro', 'before-click'],
+    '/guides/what-is-a-swipe-file/': list(SWIPE_SLUGS),
+    '/guides/facebook-ad-examples/': list(FACEBOOK_SLUGS) + ['tiktok-creative-center-top-ads'],
+    '/guides/creative-brief-template/': ['meta-ad-library', 'the-artoo-swipe-file', 'foreplay'],
 }
 
 def mentions():
@@ -733,13 +1009,18 @@ from claude_skills_marketing import MENTION_SLUGS as MARKETING_SLUGS, PICKS as M
 from mobbin_mcp_guide import PAGE as MOBBIN_MCP_PAGE, LIBRARY_SLUGS as MOBBIN_MCP_LIBRARIES
 PAGES.append(AGENT_SKILLS_PAGE)
 PAGES.append(MOBBIN_MCP_PAGE)
+PAGES.append(SWIPE_PAGE)
+PAGES.append(FACEBOOK_PAGE)
+PAGES.append(BRIEF_PAGE)
 GROUPS[AGENT_SKILLS_PAGE['path']] = list(AGENT_SKILLS_SLUGS)
 GROUPS[MOBBIN_MCP_PAGE['path']] = list(MOBBIN_MCP_LIBRARIES)
 _quick_picks = quick_picks
 
 def quick_picks(B, path):
-    if path == MOBBIN_MCP_PAGE['path']:
+    if path in (MOBBIN_MCP_PAGE['path'], BRIEF_PAGE['path']):
         return ''
     return _quick_picks(B, path)
 GROUPS['/guides/claude-skills-for-marketing/'] = list(MARKETING_SLUGS)
 PICKS['/guides/claude-skills-for-marketing/'] = [slug for slug, _job in MARKETING_PICKS]
+PICKS['/guides/what-is-a-swipe-file/'] = list(SWIPE_SLUGS)
+PICKS['/guides/facebook-ad-examples/'] = list(FACEBOOK_SLUGS)

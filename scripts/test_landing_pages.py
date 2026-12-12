@@ -543,5 +543,47 @@ class LandingTests(unittest.TestCase):
         self.assertIn("params.get('job')", script)
         self.assertIn("['job',job]", script.replace(' ', ''))
 
+    def test_keyword_guides(self):
+        pages = {
+            '/guides/what-is-a-swipe-file/': 'what is a swipe file',
+            '/guides/creative-brief-template/': 'creative brief template',
+            '/guides/facebook-ad-examples/': 'facebook ad examples',
+        }
+        ads = BeautifulSoup((OUT / 'libraries/ads/index.html').read_text(), 'html.parser')
+        ugc = BeautifulSoup((OUT / 'libraries/ugc/index.html').read_text(), 'html.parser')
+        swipe = BeautifulSoup((OUT / 'guides/ad-swipe-file/index.html').read_text(), 'html.parser')
+        choose = BeautifulSoup((OUT / 'guides/choose-ad-inspiration/index.html').read_text(), 'html.parser')
+        brief_guide = BeautifulSoup((OUT / 'guides/ugc-reference-to-brief/index.html').read_text(), 'html.parser')
+        for path in pages:
+            self.assertIsNotNone(ads.select_one(f'a[href="{path}"]'), path)
+            self.assertIsNotNone(swipe.select_one(f'a[href="{path}"]'), path)
+            self.assertIsNotNone(choose.select_one(f'a[href="{path}"]'), path)
+        self.assertIsNotNone(ugc.select_one('a[href="/guides/creative-brief-template/"]'))
+        self.assertIsNotNone(brief_guide.select_one('a[href="/guides/creative-brief-template/"]'))
+        template = (OUT / 'briefs/ad-creative-brief.md').read_text()
+        self.assertIn('# Creative brief for an ad', template)
+        self.assertTrue((OUT / 'briefs/ad-creative-brief.txt').is_file())
+        for path, phrase in pages.items():
+            soup = BeautifulSoup((OUT / path.strip('/') / 'index.html').read_text(), 'html.parser')
+            title = soup.title.get_text()
+            h1 = soup.h1.get_text()
+            opening = soup.select_one('.direct-answer').get_text(' ', strip=True)
+            self.assertLess(len(title), 60, title)
+            meta = soup.select_one('meta[name="description"]')['content']
+            self.assertLess(len(meta), 155, meta)
+            self.assertEqual(title.lower().count(phrase), 1, title)
+            self.assertEqual(h1.lower().count(phrase), 1, h1)
+            self.assertEqual(opening.lower().count(phrase), 1, opening)
+            self.assertTrue((OUT / (path.strip('/') + '.md')).is_file(), path)
+            self.assertTrue((OUT / (path.strip('/') + '.json')).is_file(), path)
+            self.assertIsNotNone(soup.select_one('link[rel="alternate"][type="text/markdown"]'), path)
+            self.assertIn('Agent Swipe File', opening if path.endswith('what-is-a-swipe-file/') else title)
+        brief = BeautifulSoup((OUT / 'guides/creative-brief-template/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(brief.select_one('a[href="/briefs/ad-creative-brief.md"]'))
+        self.assertIsNotNone(brief.select_one('a[href="/briefs/ad-creative-brief.txt"]'))
+        self.assertIn('Agent Swipe File', BeautifulSoup((OUT / 'guides/what-is-a-swipe-file/index.html').read_text(), 'html.parser').get_text())
+        self.assertNotIn('adswipefile.com', (OUT / 'guides/what-is-a-swipe-file/index.html').read_text().lower())
+
+
 if __name__ == '__main__':
     unittest.main()
