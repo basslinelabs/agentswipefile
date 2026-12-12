@@ -40,6 +40,9 @@ class PageSeoTests(unittest.TestCase):
             '/guides/design-inspiration-mcp/',
             '/guides/frontend-design-skill/',
             '/guides/mobbin-alternatives/',
+            '/guides/what-is-a-swipe-file/',
+            '/guides/facebook-ad-examples/',
+            '/guides/creative-brief-template/',
         }
         self.assertEqual(set(SEO), {LIBRARY, UGC, '/libraries/design/'} | guides)
         for path in guides:
