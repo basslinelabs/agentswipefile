@@ -1,0 +1,210 @@
+# After a push to main, wait until that commit is the live production deploy,
+# then submit https://agentswipefile.com/sitemap.xml to IndexNow.
+# A failed ping is logged and does not fail the job.
+name: IndexNow
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-production
+  cancel-in-progress: true
+
+jobs:
+  ping:
+    name: Ping IndexNow
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      HOST: agentswipefile.com
+      KEY: 6fa34ac2e31a88970c96d6ef638cd260
+      SHA: ${{ github.sha }}
+    steps:
+      - name: Wait until the production deploy is live
+        run: |
+          set +e
+          set -u
+
+          sha="${SHA:?}"
+          api="https://api.netlify.com/api/v1/sites/agentswipefile.netlify.app"
+          interval=20
+          max_wait=900
+          fallback_wait=180
+          deadline=$((SECONDS + max_wait))
+          failures=0
+          saw_api=0
+
+          echo "Waiting up to 15 minutes for https://agentswipefile.com to publish ${sha}."
+
+          while (( SECONDS < deadline )); do
+            body="$(mktemp)"
+            http="$(curl -sS --max-time 20 -o "$body" -w "%{http_code}" "$api" || true)"
+            verdict="$(HTTP_STATUS="$http" SITE_JSON="$body" SHA="$sha" node --input-type=module -e '
+              import {readFileSync} from "node:fs";
+              const http = process.env.HTTP_STATUS || "";
+              if (http !== "200") {
+                process.stdout.write("api-error");
+              } else {
+                try {
+                  const site = JSON.parse(readFileSync(process.env.SITE_JSON, "utf8"));
+                  const deploy = site.published_deploy && typeof site.published_deploy === "object" ? site.published_deploy : {};
+                  const ready = deploy.state === "ready" && deploy.context === "production" && deploy.branch === "main" && deploy.commit_ref === process.env.SHA;
+                  if (ready) {
+                    process.stdout.write("ready");
+                  } else {
+                    const ref = String(deploy.commit_ref || "").slice(0, 12);
+                    process.stdout.write(`waiting state=${deploy.state || "none"} context=${deploy.context || "none"} branch=${deploy.branch || "none"} commit=${ref || "none"}`);
+                  }
+                } catch {
+                  process.stdout.write("parse-error");
+                }
+              }
+            ')"
+            rm -f "$body"
+
+            if [[ "$verdict" == "ready" ]]; then
+              live="$(curl -sS --max-time 20 -H "Cache-Control: no-cache" -o /dev/null -w "%{http_code}" "https://agentswipefile.com/sitemap.xml" || true)"
+              if [[ "$live" == "200" ]]; then
+                echo "Production deploy ${sha} is live."
+                exit 0
+              fi
+              echo "Published deploy matches, but sitemap returned ${live:-000}. Retrying."
+              saw_api=1
+              failures=0
+            elif [[ "$verdict" == "api-error" || "$verdict" == "parse-error" || -z "$verdict" ]]; then
+              failures=$((failures + 1))
+              echo "Deploy status unreadable (HTTP ${http:-000}, ${verdict:-empty}, failure ${failures})."
+              if (( saw_api == 0 && failures >= 3 && SECONDS >= fallback_wait )); then
+                echo "Deploy status stayed unavailable. Continuing after a ${fallback_wait}-second wait."
+                exit 0
+              fi
+            else
+              saw_api=1
+              failures=0
+              echo "$verdict"
+            fi
+
+            remaining=$((deadline - SECONDS))
+            if (( remaining <= 0 )); then
+              break
+            fi
+            sleep_for=$interval
+            if (( sleep_for > remaining )); then
+              sleep_for=$remaining
+            fi
+            sleep "$sleep_for"
+          done
+
+          echo "Timed out after 15 minutes without a live production deploy of ${sha}. Submitting the sitemap that is live now."
+          exit 0
+
+      - name: Submit the live sitemap
+        run: |
+          set +e
+          set -u
+
+          host="${HOST:?}"
+          key="${KEY:?}"
+          # Default is the public IndexNow API. Override only to point a local check at a mock.
+          endpoint="${INDEXNOW_ENDPOINT:-https://api.indexnow.org/indexnow}"
+          workdir="${RUNNER_TEMP:-/tmp}/indexnow-$$"
+          mkdir -p "$workdir"
+          key_file="$workdir/key.txt"
+          sitemap_file="$workdir/sitemap.xml"
+
+          key_http="$(curl -sS --max-time 20 -H "Cache-Control: no-cache" -o "$key_file" -w "%{http_code}" "https://${host}/${key}.txt" || true)"
+          key_body="$(tr -d "\r\n" < "$key_file" 2>/dev/null || true)"
+          if [[ "$key_http" != "200" || "$key_body" != "$key" ]]; then
+            echo "IndexNow warning: https://${host}/${key}.txt returned ${key_http:-000}. Skipping ping."
+            exit 0
+          fi
+
+          sitemap_http="$(curl -sS --max-time 30 -H "Cache-Control: no-cache" -o "$sitemap_file" -w "%{http_code}" "https://${host}/sitemap.xml" || true)"
+          if [[ "$sitemap_http" != "200" ]]; then
+            echo "IndexNow warning: https://${host}/sitemap.xml returned ${sitemap_http:-000}. Skipping ping."
+            exit 0
+          fi
+
+          SITEMAP_FILE="$sitemap_file" PAYLOAD_DIR="$workdir" HOST="$host" KEY="$key" node --input-type=module -e '
+            import {readFileSync, writeFileSync} from "node:fs";
+            import {join} from "node:path";
+            const host = process.env.HOST;
+            const key = process.env.KEY;
+            const xml = readFileSync(process.env.SITEMAP_FILE, "utf8");
+            const urls = [];
+            const seen = new Set();
+            let dropped = 0;
+            const decode = (value) => value
+              .replaceAll("&amp;", "&")
+              .replaceAll("&lt;", "<")
+              .replaceAll("&gt;", ">")
+              .replaceAll("&quot;", "\"")
+              .replaceAll("&apos;", "\u0027");
+            for (const match of xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)) {
+              let parsed;
+              try {
+                parsed = new URL(decode(match[1]));
+              } catch {
+                dropped += 1;
+                continue;
+              }
+              if (parsed.protocol !== "https:" || parsed.hostname !== host) {
+                dropped += 1;
+                continue;
+              }
+              if (seen.has(parsed.href)) continue;
+              seen.add(parsed.href);
+              urls.push(parsed.href);
+            }
+            const dir = process.env.PAYLOAD_DIR;
+            if (dropped > 0) console.warn(`IndexNow warning: skipped ${dropped} sitemap URL${dropped === 1 ? "" : "s"} outside https://${host}.`);
+            if (urls.length === 0) {
+              console.warn(`IndexNow warning: sitemap has no https://${host} URLs.`);
+              writeFileSync(join(dir, "count"), "0");
+              process.exit(0);
+            }
+            let batch = 0;
+            for (let index = 0; index < urls.length; index += 10000) {
+              const urlList = urls.slice(index, index + 10000);
+              writeFileSync(join(dir, `batch-${batch}.json`), JSON.stringify({
+                host,
+                key,
+                keyLocation: `https://${host}/${key}.txt`,
+                urlList,
+              }));
+              batch += 1;
+            }
+            writeFileSync(join(dir, "count"), String(urls.length));
+            console.log(`IndexNow submitting ${urls.length} URL${urls.length === 1 ? "" : "s"} for ${host}.`);
+          '
+          node_status=$?
+          if [[ "$node_status" -ne 0 ]]; then
+            echo "IndexNow warning: could not read the sitemap. Skipping ping."
+            exit 0
+          fi
+
+          count="$(cat "$workdir/count" 2>/dev/null || echo 0)"
+          if [[ "$count" == "0" ]]; then
+            exit 0
+          fi
+
+          shopt -s nullglob
+          for payload in "$workdir"/batch-*.json; do
+            response="$workdir/response.txt"
+            status="$(curl -sS --max-time 60 -o "$response" -w "%{http_code}" \
+              -X POST "$endpoint" \
+              -H "Content-Type: application/json; charset=utf-8" \
+              --data-binary @"$payload" || true)"
+            echo "IndexNow response ${status:-000}"
+            if [[ "$status" != "200" && "$status" != "202" ]]; then
+              snippet="$(tr "\n" " " < "$response" 2>/dev/null | cut -c1-240 || true)"
+              echo "IndexNow warning: ping returned ${status:-000}${snippet:+: ${snippet}}"
+            fi
+          done
+          exit 0
