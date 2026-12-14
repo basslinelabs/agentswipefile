@@ -6,6 +6,7 @@ import importlib.util
 import unittest
 from bs4 import BeautifulSoup
 from test_expansion import copy_facts
+import build as site
 
 ROOT=Path(__file__).resolve().parents[1]
 RES=json.loads((ROOT/'data/resources.json').read_text())
@@ -20,7 +21,7 @@ class DiscoveryTests(unittest.TestCase):
   prior=['awesome-mcp-servers','impeccable','taste-skill']
   batch=['awesome-claude-code','awesome-agent-skills','anthropic-skills','awesome-selfhosted','free-for-dev','public-apis','awesome-llm-apps','openalternative','awesome-copilot','mcp-reference-servers','awesome-claude-code-subagents','openai-cookbook','claude-cookbooks','fabric-patterns','raycast-prompt-explorer']
   design=['ui-ux-pro-max','mcp-for-blender','img2threejs','video-shotcraft','hyperframes','penpot','remotion','lemo-opuscar','diagram-design']
-  inbound=['adspy','cinematic-ui','provenhits','ugc-formats']
+  inbound=['adspy','cinematic-ui','provenhits','ugc-formats','inspicado']
   additions=prior+batch+design+inbound
   intentional={'prompts-chat'}
   self.assertEqual(len(RES),len(BASE)+len(additions))
@@ -76,8 +77,9 @@ class DiscoveryTests(unittest.TestCase):
    if r['sectionTypes']:self.assertIn('website-sections',r['collections'])
 
  def test_collection_pages_and_facets_match_the_catalog(self):
+  studio={slug: index for index, slug in enumerate(site.STUDIO_ORDER)}
   for key in COLLECTIONS:
-   members=[r for r in RES if key in r['collections']]
+   members=sorted([r for r in RES if key in r['collections']], key=lambda r: studio.get(r['slug'], len(studio)))
    self.assertGreaterEqual(len(members),3)
    soup=BeautifulSoup((ROOT/f'dist/collections/{key}/index.html').read_text(),'html.parser')
    self.assertEqual([x['data-resource'] for x in soup.select('.studio-card')],[r['slug'] for r in members])

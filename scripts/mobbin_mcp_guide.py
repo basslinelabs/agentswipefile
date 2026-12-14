@@ -8,7 +8,7 @@ from pathlib import Path
 
 PATH = '/guides/mobbin-mcp/'
 # Product-UI libraries whose catalog record documents an MCP. Mobbin is the subject, not a second card.
-LIBRARY_SLUGS = ['refero', 'ui-sources', 'nicelydone', 'appllama']
+LIBRARY_SLUGS = ['inspicado', 'refero', 'ui-sources', 'nicelydone', 'appllama']
 ROOT = Path(__file__).resolve().parents[1]
 
 

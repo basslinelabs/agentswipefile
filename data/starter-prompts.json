@@ -3360,6 +3360,30 @@
           "bestFor": "A team lead comparing one brand's formats each week."
         }
       ]
+    },
+    "inspicado": {
+      "directAnswer": "The fastest way to use Inspicado for your brand is to start with comparing onboarding flows across apps, using only what this Screen, flow, and ad library listing documents.",
+      "intro": "How to use Inspicado for your brand, with Inspicado prompts for an onboarding pass, a creator-ad workflow, and a weekly screen check. The three prompts cover comparing onboarding flows across apps, studying creator ads for a similar app, and looking up screens with the free MCP.",
+      "prompts": [
+        {
+          "title": "Compare onboarding flows",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Inspicado to comparing onboarding flows across apps?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nInspicado (https://inspicado.com/) lists app screens, flows, websites, and creator ads. Listing: https://agentswipefile.com/resources/inspicado/. Browsing is free. The MCP needs a free account and no API key.\n\nWhat should I try first for [brand]?",
+          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a first pass, plus questions if your context is missing.",
+          "bestFor": "Someone comparing onboarding flows for their own app."
+        },
+        {
+          "title": "Study creator ads for an app",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Inspicado to studying creator ads for a similar app?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nInspicado (https://inspicado.com/) keeps creator videos for apps, with hooks and scripts. Listing: https://agentswipefile.com/resources/inspicado/. Browsing is free.\n\nGive me one workflow and a first version of [deliverable] in my own words.",
+          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect one concrete workflow, plus questions if your context is missing.",
+          "bestFor": "Someone turning a creator ad into their own script."
+        },
+        {
+          "title": "Look up screens each week",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Inspicado to looking up screens with the free MCP?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nInspicado (https://inspicado.com/) documents a free read-only MCP for screens and flows. Listing: https://agentswipefile.com/resources/inspicado/. It needs a free account.\n\nPropose a weekly rhythm for [brand], and what a person still checks.",
+          "howToUse": "Paste this into Claude Code or Cursor, next to the source; expect a small weekly routine, plus questions if your context is missing.",
+          "bestFor": "A team lead setting a weekly screen check."
+        }
+      ]
     }
   }
 }

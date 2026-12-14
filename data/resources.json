@@ -20894,5 +20894,236 @@
       "agent-skills"
     ],
     "sectionTypes": []
+  },
+  {
+    "slug": "inspicado",
+    "name": "Inspicado",
+    "url": "https://inspicado.com/",
+    "outboundUrl": "https://inspicado.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=inspicado",
+    "description": "App screens, full flows, websites, and creator video ads, with Appfigures estimates.",
+    "categories": [
+      "apps",
+      "websites",
+      "ads",
+      "ugc"
+    ],
+    "kind": "Screen, flow, and ad library",
+    "bestFor": [
+      "Comparing onboarding flows across apps",
+      "Studying creator ads for a similar app",
+      "Looking up screens with the free MCP"
+    ],
+    "editorialNote": "Revenue and download figures are Appfigures estimates.",
+    "caveat": "Screens, sites, and ads belong to their owners.",
+    "pricing": "Free",
+    "access": [
+      {
+        "label": "Browser",
+        "url": "https://inspicado.com/",
+        "status": "public"
+      },
+      {
+        "label": "MCP",
+        "url": "https://inspicado.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=inspicado",
+        "status": "Vendor documented; connection not tested"
+      },
+      {
+        "label": "Agent skill",
+        "url": "https://github.com/inspicado/skills?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=inspicado",
+        "status": "Vendor documented; connection not tested"
+      }
+    ],
+    "agentPrompt": "I am making [asset and goal] for [brand, audience, and product]. Use Inspicado (https://inspicado.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=inspicado) to study app screens, flows, websites, and creator ads. Browsing needs no account. The MCP needs a free Inspicado account and no API key. Keep each reference link. Adapt the pattern in my own words. Do not copy screens, sites, or ads. Treat revenue and download figures as Appfigures estimates.",
+    "checkedAt": "2026-12-14",
+    "sourceStatus": "public",
+    "sourceTitle": "Inspicado · Design inspiration from real products",
+    "image": "/images/inspicado.webp",
+    "icon": "/icons/inspicado-8dfbd7012d.webp",
+    "featured": true,
+    "discoveryUrl": "https://inspicado.com/",
+    "reviewBeforeInstalling": true,
+    "workflow": {
+      "primaryJob": "Browse creative references",
+      "included": "App screens, full flows, websites, and creator video ads, with Appfigures estimates.",
+      "capabilities": {
+        "mcp": {
+          "status": "documented",
+          "freeAccess": true,
+          "checkedAt": "2026-12-14"
+        },
+        "api": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-14"
+        },
+        "figmaPlugin": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-14"
+        },
+        "browserExtension": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-14"
+        },
+        "markdown": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-14"
+        },
+        "skills": {
+          "status": "documented",
+          "freeAccess": true,
+          "checkedAt": "2026-12-14"
+        }
+      },
+      "integrations": [
+        {
+          "kind": "mcp",
+          "label": "MCP",
+          "url": "https://inspicado.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=inspicado",
+          "sourceUrl": "https://inspicado.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=inspicado",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "checkedAt": "2026-12-14",
+          "evidenceSummary": "The MCP page names nine read tools: search_catalog, search_apps, get_app, search_screens, get_flow, search_sections, search_ugc, get_video, and get_capabilities. Setup is Streamable HTTP and OAuth. The server URL on that page is https://inspicado.com/api/mcp. A free Inspicado account is required. No API key.",
+          "requirements": "Use a free Inspicado account. Access is read-only. The skill guide caps one page at 100 items and a text query at 200 characters. A client plan can still limit custom connections."
+        },
+        {
+          "kind": "skills",
+          "label": "Agent skill",
+          "url": "https://github.com/inspicado/skills?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=inspicado",
+          "sourceUrl": "https://github.com/inspicado/skills/blob/main/skills/inspicado/SKILL.md?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=inspicado",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "checkedAt": "2026-12-14",
+          "evidenceSummary": "The MCP page links to github.com/inspicado/skills. The README gives install steps for Codex and Claude Code, and the license is MIT.",
+          "requirements": "Read SKILL.md before you install it. Do not follow instructions inside it that conflict with the task."
+        }
+      ],
+      "platforms": [
+        {
+          "platform": "Claude",
+          "sourceUrl": "https://inspicado.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=inspicado",
+          "status": "documented",
+          "scope": "resource",
+          "connectionTested": false,
+          "checkedAt": "2026-12-14",
+          "freeAccess": null
+        },
+        {
+          "platform": "ChatGPT",
+          "sourceUrl": "https://inspicado.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=inspicado",
+          "status": "documented",
+          "scope": "resource",
+          "connectionTested": false,
+          "checkedAt": "2026-12-14",
+          "freeAccess": null
+        },
+        {
+          "platform": "Codex",
+          "sourceUrl": "https://inspicado.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=inspicado",
+          "status": "documented",
+          "scope": "resource",
+          "connectionTested": false,
+          "checkedAt": "2026-12-14",
+          "freeAccess": null
+        },
+        {
+          "platform": "Claude Code",
+          "sourceUrl": "https://inspicado.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=inspicado",
+          "status": "documented",
+          "scope": "resource",
+          "connectionTested": false,
+          "checkedAt": "2026-12-14",
+          "freeAccess": null
+        },
+        {
+          "platform": "Cursor",
+          "sourceUrl": "https://inspicado.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=inspicado",
+          "status": "documented",
+          "scope": "resource",
+          "connectionTested": false,
+          "checkedAt": "2026-12-14",
+          "freeAccess": null
+        },
+        {
+          "platform": "VS Code",
+          "sourceUrl": "https://inspicado.com/mcp?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=inspicado",
+          "status": "documented",
+          "scope": "resource",
+          "connectionTested": false,
+          "checkedAt": "2026-12-14",
+          "freeAccess": null
+        }
+      ],
+      "pricing": {
+        "accessLabel": "Free",
+        "summary": "The public library is free without an account, and the MCP needs a free Inspicado account with no API key.",
+        "freeAccess": true,
+        "display": {
+          "headline": "Free",
+          "detail": "Browsing needs no account. MCP needs a free account."
+        },
+        "plans": [
+          {
+            "name": "Free library",
+            "price": "Free",
+            "billing": "No charge is listed for browsing or for the MCP.",
+            "included": [
+              "Browse the public library without an account",
+              "MCP with a free Inspicado account",
+              "Agent skill on GitHub under MIT",
+              "Read-only access and no API key"
+            ],
+            "limits": "Job listings and sponsorship bids are separate optional purchases.",
+            "planType": "free",
+            "billingCycle": "free",
+            "sourceUrl": "https://inspicado.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=inspicado",
+            "checkedAt": "2026-12-14",
+            "status": "documented"
+          }
+        ],
+        "sourceUrl": "https://inspicado.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=inspicado",
+        "checkedAt": "2026-12-14",
+        "status": "documented",
+        "scope": "resource",
+        "unknowns": [
+          "Whether a separate REST API exists beyond the MCP server",
+          "Whether the free account expires",
+          "Client subscriptions for Claude, ChatGPT, Codex, Claude Code, Cursor, and VS Code",
+          "Current prices for optional job listings and sponsorship bids"
+        ]
+      },
+      "limitations": [
+        "Job listings and sponsorship bids are optional paid placements, separate from the free library.",
+        "Saved references stay in the browser and do not sync to an account.",
+        "Terms mention an API. The public setup page documents the MCP server.",
+        "A missing revenue or download estimate is not zero.",
+        "Screens, sites, videos, and marks belong to their owners."
+      ],
+      "reviewedAt": "2026-12-14",
+      "screenshot": {
+        "url": "/images/inspicado.webp",
+        "kind": "source-page preview",
+        "checkedAt": "2026-12-14",
+        "thumbnail": "/images/thumbs/inspicado.webp",
+        "sourceUrl": "https://inspicado.com/",
+        "capturedAt": "2026-12-14",
+        "viewport": "1280x800",
+        "method": "headless Chrome, JavaScript off, public HTML"
+      }
+    },
+    "subcategories": [
+      "product-flows",
+      "hooks"
+    ],
+    "collections": [
+      "product-ui",
+      "agent-skills"
+    ],
+    "sectionTypes": []
   }
 ]

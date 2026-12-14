@@ -1,0 +1,15 @@
+{
+  "runId": "2026-12-14-inspicado",
+  "date": "2026-12-14",
+  "task": "Add owner-approved Inspicado and feature it above Mobbin.",
+  "inputs": [
+    {
+      "name": "Inspicado",
+      "url": "https://inspicado.com/",
+      "approvedBy": "Ramon",
+      "approvedOn": "2026-12-13"
+    }
+  ],
+  "actionScope": "Local catalog merge, build, checks, and a pull request. No production deploy. No paid APIs, sign-ups, or vendor logins.",
+  "paidBudget": null
+}

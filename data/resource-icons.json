@@ -912,5 +912,15 @@
     "height": 80,
     "sha256": "9077e083c5156aa476c68fd5130530d80250220998b082423829fcb2f6a876a1",
     "note": "Official icon.svg linked from the homepage. The dark-mode media query was removed locally so the mark stays #09090b, then rasterized to 80×80 WebP. The SVG has no external references."
+  },
+  "inspicado": {
+    "icon": "/icons/inspicado-8dfbd7012d.webp",
+    "sourceUrl": "https://inspicado.com/icon.svg?b10e28bdf7f297a3",
+    "sourcePage": "https://inspicado.com/",
+    "checkedAt": "2026-12-14T00:38:00Z",
+    "width": 80,
+    "height": 80,
+    "sha256": "8dfbd7012dd0fee0b90b1566b6f42131339a573f193d744641779fcd5e5c3f0c",
+    "note": "Official icon.svg linked from the homepage. The dark-mode media query was removed locally so the tile stays #121212 and the mark stays white, then rasterized to 80x80 WebP. The SVG has no external references."
   }
 }

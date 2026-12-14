@@ -88,8 +88,8 @@ assert len(canonicals)==len(set(canonicals)),'Duplicate canonical pages'
 catalog=json.loads((DIST/'catalog.json').read_text())
 resources=catalog['resources']
 assert catalog['resourceCount']==len(resources)
-assert [r['slug'] for r in resources[:3]]==['mobbin','bassline','refero']
-assert {r['slug'] for r in resources if r['featured']}=={'mobbin','bassline','refero'}
+assert [r['slug'] for r in resources[:4]]==['inspicado','mobbin','bassline','refero']
+assert {r['slug'] for r in resources if r['featured']}=={'inspicado','mobbin','bassline','refero'}
 assert len({r['slug'] for r in resources})==len(resources)
 for r in resources:
     assert (DIST/'resources'/r['slug']/'index.html').exists()
