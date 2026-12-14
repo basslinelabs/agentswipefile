@@ -35,6 +35,8 @@ class DiscoveryTests(unittest.TestCase):
     self.assertIn('prompts',new['collections'])
     continue
    compare=copy.deepcopy(new)
+   self.assertIn('lastChecked', compare)
+   compare.pop('lastChecked')
    shot=compare['workflow']['screenshot']
    extra=set(shot)-{'url','kind','checkedAt'}
    self.assertTrue(extra<= {'thumbnail','sourceUrl','capturedAt','viewport','method'})

@@ -4,7 +4,7 @@ Contents: project map; intake; discovery; scrape matrix; evidence and evaluation
 
 ## 1. Locate and baseline the owning project
 
-Known local root: `/Users/ramonchanco/Repos/AgentSwipeFile`. Public origin: `https://agentswipefile.com`. Public visitor skill repository: `https://github.com/ramon-chanco/agentswipefile-skill`. These are pointers to verify, not proof of current release state.
+Known local root: `/Users/ramonchanco/Repos/AgentSwipeFile`. Public origin: `https://agentswipefile.com`. Public visitor skill repository: `https://github.com/basslinelabs/agentswipefile-skill`. These are pointers to verify, not proof of current release state.
 
 Read applicable AGENTS.md, `PRODUCT.md`, `DESIGN.md`, current `package.json`, `scripts/build.py`, and relevant checkers. README contains launch-era facts alongside later changes. Resolve disagreements using current source and live evidence, not the oldest count in prose.
 

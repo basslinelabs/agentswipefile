@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {getResource, searchResources} from '../netlify/functions/tools.mjs';
+import {getResource, listRecent, searchResources} from '../netlify/functions/tools.mjs';
 
 const catalog = JSON.parse(readFileSync(new URL('../netlify/functions/catalog.json', import.meta.url), 'utf8'));
 const source = JSON.parse(readFileSync(new URL('../data/resources.json', import.meta.url), 'utf8'));
@@ -132,4 +132,23 @@ test('added fields match when the record has them', () => {
     assert.equal(payload.total, 1, query);
     assert.equal(payload.results[0].id, 'only-extra', query);
   }
+});
+
+test('unavailable fixture is flagged and null dates sort last', () => {
+  const sample = {
+    categories: [],
+    tags: [],
+    resources: [
+      {id: 'old', name: 'Old', url: 'https://agentswipefile.com/resources/old/', lastChecked: null, status: 'unavailable', unavailableSince: '2026-01-02', reason: 'The site no longer resolves.'},
+      {id: 'new', name: 'New', url: 'https://agentswipefile.com/resources/new/', lastChecked: '2026-12-14'},
+      {id: 'mid', name: 'Mid', url: 'https://agentswipefile.com/resources/mid/', lastChecked: '2026-01-01'},
+    ],
+  };
+  const recent = listRecent(sample, {limit: 10});
+  assert.deepEqual(recent.results.map(record => record.id), ['new', 'mid', 'old']);
+  const gone = getResource(sample, {id: 'old'}).resource;
+  assert.equal(gone.status, 'unavailable');
+  assert.equal(gone.unavailableSince, '2026-01-02');
+  assert.equal(gone.reason, 'The site no longer resolves.');
+  assert.equal(gone.lastChecked, null);
 });

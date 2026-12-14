@@ -38,6 +38,9 @@ function resultShape(record) {
   if (record.markdownUrl) result.markdownUrl = record.markdownUrl;
   if (Array.isArray(record.collections)) result.collections = record.collections;
   if (Array.isArray(record.subcategories)) result.subcategories = record.subcategories;
+  if (record.status) result.status = record.status;
+  if (record.unavailableSince) result.unavailableSince = record.unavailableSince;
+  if (record.reason) result.reason = record.reason;
   return result;
 }
 
@@ -197,8 +200,15 @@ export function listCategories(catalog) {
 
 export function listRecent(catalog, {limit} = {}) {
   const capped = clampLimit(limit);
+  const rank = value => (typeof value === 'string' && value ? value : '');
   const ordered = [...catalog.resources].sort((a, b) => {
-    if (a.lastChecked !== b.lastChecked) return a.lastChecked < b.lastChecked ? 1 : -1;
+    const left = rank(a.lastChecked);
+    const right = rank(b.lastChecked);
+    if (left !== right) {
+      if (!left) return 1;
+      if (!right) return -1;
+      return left < right ? 1 : -1;
+    }
     return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
   });
   return {results: ordered.slice(0, capped).map(resultShape), limit: capped};

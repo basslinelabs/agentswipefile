@@ -79,7 +79,7 @@ export function createCatalogServer(document = catalog, observe = () => {}) {
   });
   server.registerTool('list_recent', {
     title: 'List recent resources',
-    description: 'List catalog resources newest by lastChecked. The date is the catalog check date. limit is capped at 25.',
+    description: 'List catalog resources newest by lastChecked. The date is the record evidence date, and records without one sort last. limit is capped at 25.',
     inputSchema: {limit: z.number().int().optional().describe('Maximum results. Values above 25 are capped at 25.')},
     annotations: READ_ONLY,
   }, async (args = {}) => {

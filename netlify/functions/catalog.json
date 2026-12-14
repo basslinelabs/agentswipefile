@@ -6,7 +6,7 @@
   "updatedAt": "2026-12-14",
   "resourceCount": 141,
   "maxLimit": 25,
-  "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
+  "dateNote": "lastChecked is the capture or verification date stored on the record. It is null when the record has no such date. It is not the catalog checkedAt date.",
   "categories": [
     {
       "id": "ads",
@@ -304,7 +304,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "bassline",
@@ -336,7 +336,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "refero",
@@ -395,7 +395,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "posts-design",
@@ -437,7 +437,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "foreplay",
@@ -484,7 +484,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "really-good-emails",
@@ -515,7 +515,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "email-love",
@@ -561,7 +561,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "deck-gallery",
@@ -599,7 +599,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "getdesign-ai",
@@ -646,7 +646,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "monroe",
@@ -692,7 +692,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "recart-campaign-library",
@@ -723,7 +723,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "motion-creative-strategy-library",
@@ -755,7 +755,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "60fps-design",
@@ -800,7 +800,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "adcreative-ai-ad-library",
@@ -831,7 +831,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "appkittie",
@@ -867,7 +867,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "appshots",
@@ -905,7 +905,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "aspire-content-hub",
@@ -937,7 +937,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "attentive-texts-we-love",
@@ -968,7 +968,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "awwwards",
@@ -1007,7 +1007,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": null
     },
     {
       "id": "backgrounds-supply-freebies",
@@ -1040,7 +1040,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "bigspy",
@@ -1071,7 +1071,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "billo-creative-insider",
@@ -1109,7 +1109,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "cohley",
@@ -1140,7 +1140,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": null
     },
     {
       "id": "collect-ui",
@@ -1181,7 +1181,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "cta-gallery",
@@ -1219,7 +1219,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "email-inspire",
@@ -1250,7 +1250,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "getdesign-md",
@@ -1295,7 +1295,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "inboox-ai",
@@ -1326,7 +1326,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "insense",
@@ -1357,7 +1357,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "inspora-design",
@@ -1389,7 +1389,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "jiro",
@@ -1441,7 +1441,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "kage",
@@ -1488,7 +1488,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "klaviyo-flow-library",
@@ -1520,7 +1520,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "land-book",
@@ -1555,7 +1555,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "landingfolio",
@@ -1606,7 +1606,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "lapa-ninja",
@@ -1641,7 +1641,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": null
     },
     {
       "id": "loadmo-re",
@@ -1677,7 +1677,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "mailcharts",
@@ -1709,7 +1709,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "marketing-mcp",
@@ -1747,7 +1747,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "marketing-skills",
@@ -1791,7 +1791,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "messageduck",
@@ -1822,7 +1822,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "meta-ad-library",
@@ -1859,7 +1859,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": null
     },
     {
       "id": "milled",
@@ -1890,7 +1890,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": null
     },
     {
       "id": "minea",
@@ -1922,7 +1922,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "navbar-gallery",
@@ -1961,7 +1961,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "nicelydone",
@@ -2005,7 +2005,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "og-folio",
@@ -2037,7 +2037,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "one-page-love",
@@ -2084,7 +2084,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "page-flows",
@@ -2128,7 +2128,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "panoramata",
@@ -2171,7 +2171,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "panoramata-sms",
@@ -2202,7 +2202,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "pipiads",
@@ -2234,7 +2234,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "pitch-deck-hunt",
@@ -2265,7 +2265,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "postscript-flow-templates",
@@ -2296,7 +2296,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "recent-design",
@@ -2332,7 +2332,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "saasframe",
@@ -2373,7 +2373,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "saasframe-email-flows",
@@ -2404,7 +2404,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "ui-sources",
@@ -2450,7 +2450,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "seesaw",
@@ -2485,7 +2485,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "supahero-io",
@@ -2523,7 +2523,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "swipe-worthy",
@@ -2555,7 +2555,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "swipekit",
@@ -2597,7 +2597,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "tiktok-commercial-content-library",
@@ -2634,7 +2634,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "tiktok-creative-center-top-ads",
@@ -2672,7 +2672,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "tiktok-one-content-suite",
@@ -2703,7 +2703,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "tiny-texts",
@@ -2739,7 +2739,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "godly",
@@ -2790,7 +2790,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "curated",
@@ -2858,7 +2858,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "unsection",
@@ -2903,7 +2903,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "calltoinspiration",
@@ -2946,7 +2946,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "a1-gallery",
@@ -3001,7 +3001,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "prettysites",
@@ -3043,7 +3043,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "landing-love",
@@ -3083,7 +3083,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": null
     },
     {
       "id": "oversight-supply-sections",
@@ -3122,7 +3122,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "detail",
@@ -3166,7 +3166,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "the-component-gallery",
@@ -3208,7 +3208,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "design-systems-surf",
@@ -3249,7 +3249,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "details-so",
@@ -3297,7 +3297,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "before-click",
@@ -3344,7 +3344,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "launch-videos-gallery",
@@ -3382,7 +3382,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "savee",
@@ -3438,7 +3438,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "what-ships",
@@ -3476,7 +3476,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "appllama",
@@ -3530,7 +3530,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "maxibestof",
@@ -3585,7 +3585,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": null
     },
     {
       "id": "devault-design-md",
@@ -3642,7 +3642,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": null
     },
     {
       "id": "katagami",
@@ -3695,7 +3695,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "inspo-mcp",
@@ -3751,7 +3751,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "ui-skills",
@@ -3804,7 +3804,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "skills-sh",
@@ -3856,7 +3856,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "prompts-chat",
@@ -3941,7 +3941,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "brand-guidelines-brandguidelines-net",
@@ -3980,7 +3980,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "brand-new-underconsideration",
@@ -4018,7 +4018,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "rebrand-gallery",
@@ -4064,7 +4064,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "adsee-ai",
@@ -4111,7 +4111,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "darkugc",
@@ -4149,7 +4149,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "the-artoo-swipe-file",
@@ -4180,7 +4180,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "sprites-ads-library",
@@ -4215,7 +4215,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "hookest",
@@ -4264,7 +4264,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "trendtrack",
@@ -4315,7 +4315,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "gethookd",
@@ -4366,7 +4366,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "best-pitch-deck",
@@ -4397,7 +4397,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "pttrns",
@@ -4435,7 +4435,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "pricingsaas",
@@ -4471,7 +4471,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "saas-landing-page",
@@ -4513,7 +4513,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "paywall-screens-superwall",
@@ -4551,7 +4551,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "adapty-paywall-library",
@@ -4589,7 +4589,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "paywallpro",
@@ -4636,7 +4636,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "sendfolio",
@@ -4667,7 +4667,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-10-27"
     },
     {
       "id": "awesome-mcp-servers",
