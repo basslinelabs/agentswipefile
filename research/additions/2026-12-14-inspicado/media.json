@@ -1,0 +1,18 @@
+{
+  "screenshot": {
+    "path": "static/images/inspicado.webp",
+    "sourceUrl": "https://inspicado.com/",
+    "capturedAt": "2026-12-14",
+    "viewport": "1280x800",
+    "dimensions": "1280x800",
+    "method": "Headless Chrome rendered the public HTML fetched by curl, with JavaScript disabled so the bot detector could not replace the page. CSS, fonts, and images loaded from inspicado.com and media.inspicado.com. Two live headless visits were redirected to the page titled This visit looks automated.",
+    "kind": "source-page preview"
+  },
+  "icon": {
+    "path": "static/icons/inspicado-8dfbd7012d.webp",
+    "sourceUrl": "https://inspicado.com/icon.svg?b10e28bdf7f297a3",
+    "sourcePage": "https://inspicado.com/",
+    "sha256": "8dfbd7012dd0fee0b90b1566b6f42131339a573f193d744641779fcd5e5c3f0c",
+    "note": "Official favicon SVG. Dark-mode color flip removed before rasterizing so the tile stays #121212."
+  }
+}

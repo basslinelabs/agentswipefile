@@ -23,7 +23,7 @@ OUT=Path(os.environ.get('BUILD_DIR',str(ROOT/'dist'))).resolve()
 SITE=os.environ.get('SITE_URL','https://agentswipefile.com').rstrip('/')
 RES=json.loads((ROOT/'data/resources.json').read_text())
 PUBLICATION=json.loads((ROOT/'data/publication.json').read_text())
-STUDIO_ORDER=['mobbin','bassline','refero','posts-design','foreplay','really-good-emails','email-love','deck-gallery','getdesign-ai']
+STUDIO_ORDER=['inspicado','mobbin','bassline','refero','posts-design','foreplay','really-good-emails','email-love','deck-gallery','getdesign-ai']
 RES=sorted(RES,key=lambda r:STUDIO_ORDER.index(r['slug']) if r['slug'] in STUDIO_ORDER else len(STUDIO_ORDER))
 SUBCATEGORIES=json.loads((ROOT/'data/subcategories.json').read_text())
 COLLECTIONS=json.loads((ROOT/'data/collections.json').read_text())
@@ -615,7 +615,7 @@ def category_guidance(key):
 
 def collection(active='all',heading='The collection',summary=None,show_review=False):
  selected=[r for r in RES if active=='all' or active in r['categories'] or active in r.get('collections',[])]
- initial=next((r for r in selected if r['slug']=='mobbin'),selected[0])
+ initial=selected[0]
  options=[('all','All access'),('agent','Agent access'),('free','Free access'),('mcp','MCP'),('api','API'),('figmaPlugin','Figma plugin'),('browserExtension','Browser extension'),('markdown','Markdown context'),('claude','Works with Claude'),('cursor','Works with Cursor'),('chatgpt','Works with ChatGPT'),('codex','Works with Codex')]
  label=COLLECTIONS[active]['label'] if active in COLLECTIONS else CATEGORIES[active][0] if active!='all' else 'The collection'
  desc='Creative reference libraries for you and your agent.' if active=='all' else COLLECTIONS[active]['description'] if active in COLLECTIONS else (summary if summary is not None else CATEGORIES[active][2])

@@ -1,0 +1,17 @@
+{
+  "candidates": [
+    {
+      "slug": "inspicado",
+      "outcome": "added",
+      "reason": "Owner-approved library of app screens, flows, websites, and creator ads. Distinct from Mobbin. Featured above Mobbin by request.",
+      "usefulness": {
+        "taskFit": 3,
+        "depth": 2,
+        "retrieval": 2,
+        "agentUse": 2,
+        "distinct": 3
+      },
+      "confidence": "high for purpose, pricing, and MCP setup page; API left not_established"
+    }
+  ]
+}

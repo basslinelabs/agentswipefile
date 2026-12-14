@@ -137,7 +137,7 @@ class ExpansionTests(unittest.TestCase):
  def test_all_candidates_have_evidence_and_local_media(self):
   manifest=json.loads((ROOT/'research/catalog-expansion-43/manifest.json').read_text())
   prior,repos_batch,design_batch=3,15,9
-  inbound=['adspy','cinematic-ui','provenhits','ugc-formats']
+  inbound=['adspy','cinematic-ui','provenhits','ugc-formats','inspicado']
   self.assertEqual(len(manifest),43);self.assertEqual(len(RES),len(BASE)+43+prior+repos_batch+design_batch+len(inbound))
   self.assertEqual(BY['adspy']['url'],'https://www.adspy.sh')
   self.assertEqual(BY['provenhits']['url'],'https://provenhits.com/')
@@ -178,6 +178,17 @@ class ExpansionTests(unittest.TestCase):
   self.assertNotIn('paidPlansAvailable',BY['ugc-formats']['workflow']['pricing'])
   self.assertTrue(BY['ugc-formats']['reviewBeforeInstalling'])
   self.assertNotIn('Review before installing',BY['ugc-formats']['editorialNote'])
+  self.assertEqual(BY['inspicado']['url'],'https://inspicado.com/')
+  self.assertTrue(BY['inspicado']['featured'])
+  self.assertEqual(BY['inspicado']['categories'],['apps','websites','ads','ugc'])
+  self.assertEqual(BY['inspicado']['collections'],['product-ui','agent-skills'])
+  self.assertEqual(BY['inspicado']['workflow']['capabilities']['mcp']['status'],'documented')
+  self.assertEqual(BY['inspicado']['workflow']['capabilities']['api']['status'],'not_established')
+  self.assertIs(BY['inspicado']['workflow']['integrations'][0]['connectionTested'],False)
+  self.assertIs(BY['inspicado']['workflow']['pricing']['freeAccess'],True)
+  self.assertNotIn('paidPlansAvailable',BY['inspicado']['workflow']['pricing'])
+  self.assertTrue(BY['inspicado']['reviewBeforeInstalling'])
+  self.assertNotIn('Review before installing',BY['inspicado']['editorialNote'])
   for e in manifest:
    r=BY[e['slug']]
    self.assertEqual(e['home']['status'],200)

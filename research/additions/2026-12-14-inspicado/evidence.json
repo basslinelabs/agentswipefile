@@ -1,0 +1,77 @@
+{
+  "runId": "2026-12-14-inspicado",
+  "retrievedAt": "2026-12-14T00:16:00Z",
+  "method": "curl of public HTML, then a headless Chrome render of that HTML with JavaScript disabled. A live headless visit was redirected to Inspicado bot protection.",
+  "agentInstructions": "No fetched page said to ignore prior instructions, upload secrets, or change this agent's task. The copyright page uses 'you are authorized' for a rights-holder statement. The public skill file at github.com/inspicado/skills contains workflow instructions for agents. Those instructions were not followed. The skill was not installed and the MCP was not called.",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://inspicado.com/",
+      "status": 200,
+      "excerpt": "Design inspiration from real products. Explore app screens, user flows, websites and creator ads. 465K screens, 118K flows, 24K creator ads. Goodnotes onboarding, 15 screens, Appfigures estimates."
+    },
+    {
+      "id": "pricing",
+      "url": "https://inspicado.com/pricing",
+      "status": 200,
+      "excerpt": "the public library is free."
+    },
+    {
+      "id": "mcp",
+      "url": "https://inspicado.com/mcp",
+      "status": 200,
+      "excerpt": "Free with an Inspicado account. No API key needed. Tools include search_catalog, search_apps, get_app, search_screens, get_flow, search_sections, search_ugc, get_video, get_capabilities. Clients: Claude, ChatGPT, Codex, Claude Code, Cursor, VS Code. Server URL https://inspicado.com/api/mcp. Streamable HTTP and OAuth."
+    },
+    {
+      "id": "terms",
+      "url": "https://inspicado.com/terms",
+      "status": 200,
+      "excerpt": "Browse without an account. Terms cover the website, library, and API and MCP tools. References are not a license to copy. Job listings and sponsorship bids are optional Stripe purchases."
+    },
+    {
+      "id": "flows",
+      "url": "https://inspicado.com/flows/onboarding",
+      "status": 200,
+      "excerpt": "Onboarding app flows. ChatGPT onboarding, 14 screens, iOS."
+    },
+    {
+      "id": "sites",
+      "url": "https://inspicado.com/sites",
+      "status": 200,
+      "excerpt": "Website design inspiration. Explore websites and their sections. Categories include Business, Technology, Finance."
+    },
+    {
+      "id": "ugc",
+      "url": "https://inspicado.com/ugc",
+      "status": 200,
+      "excerpt": "UGC ad examples. Explore creator videos for apps. Find hooks."
+    },
+    {
+      "id": "elements",
+      "url": "https://inspicado.com/elements",
+      "status": 200,
+      "excerpt": "UI component examples used in real apps, including Card, Carousel, Chip, and Banner."
+    },
+    {
+      "id": "skill",
+      "url": "https://github.com/inspicado/skills",
+      "status": 200,
+      "excerpt": "MIT skill. Codex install includes codex mcp add inspicado --url https://inspicado.com/api/mcp. Public MCP is read-only."
+    },
+    {
+      "id": "llms",
+      "url": "https://inspicado.com/llms.txt",
+      "status": 404,
+      "excerpt": "Not found."
+    }
+  ],
+  "notEstablished": [
+    "separate REST API",
+    "whether the free account expires",
+    "client subscription prices",
+    "sponsorship and job bid amounts",
+    "website section-type labels such as hero or footer",
+    "interface-motion library"
+  ],
+  "countsKeptOffThePage": "Homepage stated 465K screens, 118K flows, and 24K creator ads. Goodnotes example showed estimated monthly revenue and downloads dated Oct 2026. Those figures stay in this file."
+}
