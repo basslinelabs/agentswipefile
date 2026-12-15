@@ -136,6 +136,7 @@ PAGE = {
     'related': [
         ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'),
         ('/guides/frontend-design-skill/', 'Frontend design skill'),
+        ('/guides/claude-design/', 'Claude Design'),
         ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'),
         ('/collections/agent-skills/', 'Agent skills'),
         ('/skill/', 'The directory skill'),

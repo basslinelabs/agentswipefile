@@ -1049,6 +1049,7 @@ GUIDE_GROUPS=(
   '/guides/agent-skills-directory/',
  )),
  ('Design systems and comparisons',(
+  '/guides/claude-design/',
   '/guides/frontend-design-skill/',
   '/guides/mobbin-alternatives/',
  )),
