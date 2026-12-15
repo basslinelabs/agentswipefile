@@ -1,0 +1,18 @@
+{
+  "runId": "2026-12-15-claude-design",
+  "date": "2026-12-15",
+  "task": "Add one guide at /guides/claude-design/. Do not add catalog records.",
+  "outcome": "added",
+  "inputs": [
+    "https://claude.com/changelog/claude-design-built-into-claude",
+    "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
+    "https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design",
+    "https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma",
+    "https://www.figma.com/release-notes/",
+    "https://www.framer.com/updates",
+    "https://www.framer.com/blog/skills/",
+    "https://www.framer.com/academy/lessons/framer-project-skills",
+    "https://www.framer.com/skills",
+    "https://x.com/nateparrott/status/2132527775705932024"
+  ]
+}

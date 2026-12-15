@@ -19,6 +19,7 @@ PATHS = [
     '/compare/impeccable-vs-ui-ux-pro-max/',
     '/guides/design-md/',
     '/guides/frontend-design-skill/',
+    '/guides/claude-design/',
     '/guides/mobbin-alternatives/',
 ]
 DEFERRED = ['Revideo', 'Motion Canvas', 'adswipefile.com', 'Atria', 'designtaste', 'inspoai', 'Banani', 'Screenlane', 'designmd.co', 'designmd.sh', 'md-design.io']
@@ -600,6 +601,89 @@ class LandingTests(unittest.TestCase):
         self.assertIsNotNone(brief.select_one('a[href="/briefs/ad-creative-brief.txt"]'))
         self.assertIn('Agent Swipe File', BeautifulSoup((OUT / 'guides/what-is-a-swipe-file/index.html').read_text(), 'html.parser').get_text())
         self.assertNotIn('adswipefile.com', (OUT / 'guides/what-is-a-swipe-file/index.html').read_text().lower())
+
+    def test_claude_design_guide(self):
+        path = '/guides/claude-design/'
+        page = OUT / 'guides/claude-design/index.html'
+        self.assertTrue(page.is_file(), path)
+        html = page.read_text()
+        soup = BeautifulSoup(html, 'html.parser')
+        self.assertEqual(soup.h1.get_text(), 'Claude Design moved into Claude')
+        self.assertEqual(soup.title.get_text(), 'Claude Design moved into Claude | Agent Swipe File')
+        self.assertLess(len(soup.title.get_text()), 60)
+        meta = soup.select_one('meta[name="description"]')['content']
+        self.assertLess(len(meta), 155)
+        answer = soup.select_one('.direct-answer.tldr').get_text(' ', strip=True)
+        self.assertTrue(answer.startswith('Claude Design now lives inside Claude.'))
+        byline = soup.select_one('.editorial-byline')
+        self.assertIn('Updated', byline.get_text())
+        self.assertEqual(byline.select_one('time').get_text(), 'Dec 15, 2026')
+        self.assertEqual(byline.select_one('time')['datetime'], '2026-12-15T00:00:00Z')
+        self.assertGreaterEqual(len(soup.select('.quick-pick')), 6)
+        self.assertGreaterEqual(len(soup.select('.icon-table')), 2)
+        headers = [header.get_text(strip=True) for header in soup.select('.icon-table')[0].select('thead th')]
+        self.assertEqual(headers, ['Tool', 'Format', 'Invoke', 'Scope', 'Plans'])
+        framer = soup.select('.icon-table')[0].find('th', string='Framer Agent').find_parent('tr')
+        self.assertEqual(framer.find_all('td')[-1].get_text(strip=True), '')
+        text = soup.get_text(' ', strip=True)
+        for phrase in (
+            'December 14, 2026',
+            'Output, then Design',
+            '/design-sync',
+            '2.1.329',
+            'Owner or Primary Owner',
+            'Agent Skills specification',
+            'not available on Government plans',
+            'November 30, 2026',
+            'December 8, 2026',
+            'Content field',
+            'Move to Claude',
+            'HIPAA-ready',
+        ):
+            self.assertIn(phrase, text, phrase)
+        self.assertNotIn('Not stated', text)
+        self.assertNotIn('nateparrott', html)
+        self.assertNotIn('\u2014', text)
+        for href in (
+            '/guides/design-md/',
+            '/guides/frontend-design-skill/',
+            '/compare/impeccable-vs-ui-ux-pro-max/',
+            '/guides/agent-skills-directory/',
+            '/collections/agent-skills/',
+            '/collections/design-systems/',
+            '/collections/design-context/',
+        ):
+            self.assertIsNotNone(soup.select_one(f'a[href="{href}"]'), href)
+        linked = {anchor['href'].strip('/').split('/')[-1] for anchor in soup.select('a[href^="/resources/"]')}
+        self.assertEqual(linked, {
+            'anthropic-skills', 'impeccable', 'ui-ux-pro-max', 'taste-skill', 'getdesign-md', 'devault-design-md',
+        })
+        for anchor in soup.select('a[href^="http"]'):
+            if 'agentswipefile.' in anchor['href']:
+                continue
+            self.assertIn('utm_source=agentswipefile', anchor['href'], anchor['href'])
+        alternate = soup.select_one('link[rel="alternate"][type="text/markdown"]')
+        self.assertEqual(alternate['href'], SITE + '/guides/claude-design.md')
+        graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+        article = next(node for node in graph if node.get('@type') == 'Article')
+        self.assertEqual(article['dateModified'], '2026-12-15T00:00:00Z')
+        self.assertEqual(article['datePublished'], '2026-12-15T00:00:00Z')
+        twin = (OUT / 'guides/claude-design.md').read_text()
+        self.assertIn('https://x.com/nateparrott/status/2132527775705932024', twin)
+        self.assertIn('| Framer Agent |', twin)
+        document = json.loads((OUT / 'guides/claude-design.json').read_text())
+        self.assertEqual(document['h1'], soup.h1.get_text())
+        self.assertEqual(len(document['comparison']), 3)
+        self.assertEqual(document['comparison'][2]['plans'], '')
+        self.assertTrue(any(source['url'].endswith('2132527775705932024') for source in document['sources']))
+        self.assertIn(SITE + path, (OUT / 'sitemap.xml').read_text())
+        self.assertIn(path.rstrip('/'), (OUT / 'llms.txt').read_text())
+        index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        card = index.select_one(f'a[href="{path}"]')
+        self.assertIsNotNone(card)
+        self.assertEqual(card.select_one('.gi-title').get_text(), 'Claude Design')
+        self.assertNotIn('claude-design', BY)
+        self.assertNotIn('framer-agent', BY)
 
 
 if __name__ == '__main__':
