@@ -81,6 +81,11 @@ body{background:var(--paper) url('/images/beige-fine-grain-v2.webp') repeat;back
 @media(max-width:700px){.masthead-assets{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.masthead-assets .asset-tag{flex-shrink:0}}
 
 .editorial-byline{font-size:12px;line-height:1.7;color:var(--muted);margin-top:14px}.editorial-byline a{text-decoration:underline}.category-guide{border-top:1px solid var(--line);padding-top:28px;margin-top:40px}.category-guide h2{font:italic 400 30px/1.15 var(--script);color:var(--blue);margin-bottom:14px}.category-guide p,.category-guide li{font-size:13px;line-height:1.8;color:var(--muted)}.category-guide p{max-width:75ch}.category-guide ul{padding-left:18px;margin:14px 0}.category-guide a{text-decoration:underline}
+.directory-pages{border-top:1px solid var(--line);margin-top:40px;padding-top:28px}
+.directory-pages h2{font:italic 400 30px/1.15 var(--script);color:var(--blue);margin:0 0 14px}
+.directory-pages ul{margin:0;padding-left:18px}
+.directory-pages li{font-size:13px;line-height:1.8}
+.directory-pages a{color:var(--ink);text-decoration:underline}
 
 /* The identity belongs in navigation; the introduction leads into the collection. */
 .archive-brand{display:block;width:180px;max-width:100%;flex-shrink:0}
