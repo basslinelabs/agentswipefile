@@ -340,6 +340,14 @@ class LandingTests(unittest.TestCase):
         self.assertNotIn('How to Connect', listing.title.get_text())
         alternatives = BeautifulSoup((OUT / 'guides/mobbin-alternatives/index.html').read_text(), 'html.parser')
         self.assertIsNotNone(alternatives.select_one('a[href="/guides/mobbin-mcp/"]'))
+        alt_meta = alternatives.select_one('meta[name="description"]')['content']
+        self.assertIn('Mobbin alternatives', alt_meta)
+        self.assertLessEqual(len(alt_meta), 155)
+        self.assertLess(len(alternatives.title.get_text()), 60)
+        self.assertEqual(alternatives.select_one('meta[property="og:description"]')['content'], alt_meta)
+        alt_graph = json.loads(alternatives.select_one('script[type="application/ld+json"]').string)['@graph']
+        alt_page = next(node for node in alt_graph if node.get('@id', '').endswith('#webpage'))
+        self.assertEqual(alt_page['description'], alt_meta)
         comparison = BeautifulSoup((OUT / 'guides/design-inspiration-mcp/index.html').read_text(), 'html.parser')
         self.assertIsNotNone(comparison.select_one('a[href="/guides/mobbin-mcp/"]'))
         mobbin = BY['mobbin']
