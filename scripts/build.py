@@ -1069,6 +1069,7 @@ GUIDE_GROUPS=(
  )),
  ('Design systems and comparisons',(
   '/guides/claude-design/',
+  '/guides/stitch-cli-design-skills/',
   '/guides/frontend-design-skill/',
   '/guides/mobbin-alternatives/',
  )),
