@@ -19,6 +19,8 @@ PATHS = [
     '/compare/impeccable-vs-ui-ux-pro-max/',
     '/guides/design-md/',
     '/guides/frontend-design-skill/',
+    '/guides/claude-design/',
+    '/guides/stitch-cli-design-skills/',
     '/guides/mobbin-alternatives/',
 ]
 DEFERRED = ['Revideo', 'Motion Canvas', 'adswipefile.com', 'Atria', 'designtaste', 'inspoai', 'Banani', 'Screenlane', 'designmd.co', 'designmd.sh', 'md-design.io']
@@ -100,7 +102,9 @@ class LandingTests(unittest.TestCase):
         design = (OUT / 'guides/design-md/index.html').read_text()
         self.assertIn('github.com/google-labs-code/design.md', design)
         self.assertIn('utm_source=agentswipefile', design)
-        self.assertNotIn('Stitch', design)
+        self.assertIn('href="/guides/stitch-cli-design-skills/"', design)
+        self.assertNotIn('stitch login', design)
+        self.assertNotIn('VALIDATION_ERROR', design)
         front = (OUT / 'guides/frontend-design-skill/index.html').read_text()
         self.assertIn('skills/frontend-design/SKILL.md', front)
         front_text = BeautifulSoup(front, 'html.parser').get_text()
@@ -339,6 +343,14 @@ class LandingTests(unittest.TestCase):
         self.assertNotIn('How to Connect', listing.title.get_text())
         alternatives = BeautifulSoup((OUT / 'guides/mobbin-alternatives/index.html').read_text(), 'html.parser')
         self.assertIsNotNone(alternatives.select_one('a[href="/guides/mobbin-mcp/"]'))
+        alt_meta = alternatives.select_one('meta[name="description"]')['content']
+        self.assertIn('Mobbin alternatives', alt_meta)
+        self.assertLessEqual(len(alt_meta), 155)
+        self.assertLess(len(alternatives.title.get_text()), 60)
+        self.assertEqual(alternatives.select_one('meta[property="og:description"]')['content'], alt_meta)
+        alt_graph = json.loads(alternatives.select_one('script[type="application/ld+json"]').string)['@graph']
+        alt_page = next(node for node in alt_graph if node.get('@id', '').endswith('#webpage'))
+        self.assertEqual(alt_page['description'], alt_meta)
         comparison = BeautifulSoup((OUT / 'guides/design-inspiration-mcp/index.html').read_text(), 'html.parser')
         self.assertIsNotNone(comparison.select_one('a[href="/guides/mobbin-mcp/"]'))
         mobbin = BY['mobbin']
@@ -600,6 +612,196 @@ class LandingTests(unittest.TestCase):
         self.assertIsNotNone(brief.select_one('a[href="/briefs/ad-creative-brief.txt"]'))
         self.assertIn('Agent Swipe File', BeautifulSoup((OUT / 'guides/what-is-a-swipe-file/index.html').read_text(), 'html.parser').get_text())
         self.assertNotIn('adswipefile.com', (OUT / 'guides/what-is-a-swipe-file/index.html').read_text().lower())
+
+    def test_claude_design_guide(self):
+        path = '/guides/claude-design/'
+        page = OUT / 'guides/claude-design/index.html'
+        self.assertTrue(page.is_file(), path)
+        html = page.read_text()
+        soup = BeautifulSoup(html, 'html.parser')
+        self.assertEqual(soup.h1.get_text(), 'Claude Design moved into Claude')
+        self.assertEqual(soup.title.get_text(), 'Claude Design moved into Claude | Agent Swipe File')
+        self.assertLess(len(soup.title.get_text()), 60)
+        meta = soup.select_one('meta[name="description"]')['content']
+        self.assertLess(len(meta), 155)
+        answer = soup.select_one('.direct-answer.tldr').get_text(' ', strip=True)
+        self.assertTrue(answer.startswith('Claude Design now lives inside Claude.'))
+        byline = soup.select_one('.editorial-byline')
+        self.assertIn('Updated', byline.get_text())
+        self.assertEqual(byline.select_one('time').get_text(), 'Dec 15, 2026')
+        self.assertEqual(byline.select_one('time')['datetime'], '2026-12-15T00:00:00Z')
+        self.assertGreaterEqual(len(soup.select('.quick-pick')), 6)
+        self.assertGreaterEqual(len(soup.select('.icon-table')), 2)
+        headers = [header.get_text(strip=True) for header in soup.select('.icon-table')[0].select('thead th')]
+        self.assertEqual(headers, ['Tool', 'Format', 'Invoke', 'Scope', 'Plans'])
+        framer = soup.select('.icon-table')[0].find('th', string='Framer Agent').find_parent('tr')
+        self.assertEqual(framer.find_all('td')[-1].get_text(strip=True), '')
+        text = soup.get_text(' ', strip=True)
+        for phrase in (
+            'December 14, 2026',
+            'Output, then Design',
+            '/design-sync',
+            '2.1.329',
+            'Owner or Primary Owner',
+            'Agent Skills specification',
+            'not available on Government plans',
+            'November 30, 2026',
+            'December 8, 2026',
+            'Content field',
+            'Move to Claude',
+            'HIPAA-ready',
+        ):
+            self.assertIn(phrase, text, phrase)
+        self.assertNotIn('Not stated', text)
+        self.assertNotIn('nateparrott', html)
+        self.assertNotIn('\u2014', text)
+        for href in (
+            '/guides/design-md/',
+            '/guides/frontend-design-skill/',
+            '/compare/impeccable-vs-ui-ux-pro-max/',
+            '/guides/agent-skills-directory/',
+            '/collections/agent-skills/',
+            '/collections/design-systems/',
+            '/collections/design-context/',
+        ):
+            self.assertIsNotNone(soup.select_one(f'a[href="{href}"]'), href)
+        linked = {anchor['href'].strip('/').split('/')[-1] for anchor in soup.select('a[href^="/resources/"]')}
+        self.assertEqual(linked, {
+            'anthropic-skills', 'impeccable', 'ui-ux-pro-max', 'taste-skill', 'getdesign-md', 'devault-design-md',
+        })
+        for anchor in soup.select('a[href^="http"]'):
+            if 'agentswipefile.' in anchor['href']:
+                continue
+            self.assertIn('utm_source=agentswipefile', anchor['href'], anchor['href'])
+        alternate = soup.select_one('link[rel="alternate"][type="text/markdown"]')
+        self.assertEqual(alternate['href'], SITE + '/guides/claude-design.md')
+        graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+        article = next(node for node in graph if node.get('@type') == 'Article')
+        self.assertEqual(article['dateModified'], '2026-12-15T00:00:00Z')
+        self.assertEqual(article['datePublished'], '2026-12-15T00:00:00Z')
+        twin = (OUT / 'guides/claude-design.md').read_text()
+        self.assertIn('https://x.com/nateparrott/status/2132527775705932024', twin)
+        self.assertIn('| Framer Agent |', twin)
+        document = json.loads((OUT / 'guides/claude-design.json').read_text())
+        self.assertEqual(document['h1'], soup.h1.get_text())
+        self.assertEqual(len(document['comparison']), 3)
+        self.assertEqual(document['comparison'][2]['plans'], '')
+        self.assertTrue(any(source['url'].endswith('2132527775705932024') for source in document['sources']))
+        self.assertIn(SITE + path, (OUT / 'sitemap.xml').read_text())
+        self.assertIn(path.rstrip('/'), (OUT / 'llms.txt').read_text())
+        index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        card = index.select_one(f'a[href="{path}"]')
+        self.assertIsNotNone(card)
+        self.assertEqual(card.select_one('.gi-title').get_text(), 'Claude Design')
+        self.assertNotIn('claude-design', BY)
+        self.assertNotIn('framer-agent', BY)
+
+    def test_stitch_cli_design_skills_guide(self):
+        path = '/guides/stitch-cli-design-skills/'
+        page = OUT / 'guides/stitch-cli-design-skills/index.html'
+        self.assertTrue(page.is_file(), path)
+        html = page.read_text()
+        soup = BeautifulSoup(html, 'html.parser')
+        self.assertEqual(soup.h1.get_text(), 'Stitch CLI design skills use Google sign-in')
+        self.assertEqual(soup.title.get_text(), 'Stitch CLI design skills | Agent Swipe File')
+        self.assertLess(len(soup.title.get_text()), 60)
+        meta = soup.select_one('meta[name="description"]')['content']
+        self.assertLess(len(meta), 155)
+        answer = soup.select_one('.direct-answer.tldr').get_text(' ', strip=True)
+        self.assertTrue(answer.startswith('Stitch CLI design skills now use one Google sign-in.'))
+        self.assertIn('/stitch skill', answer)
+        self.assertIn('Stitch MCP', answer)
+        byline = soup.select_one('.editorial-byline')
+        self.assertIn('Updated', byline.get_text())
+        self.assertEqual(byline.select_one('time').get_text(), 'Dec 18, 2026')
+        self.assertEqual(byline.select_one('time')['datetime'], '2026-12-18T00:00:00Z')
+        self.assertGreaterEqual(len(soup.select('.quick-pick')), 6)
+        self.assertGreaterEqual(len(soup.select('.icon-table')), 2)
+        headers = [header.get_text(strip=True) for header in soup.select('.icon-table')[0].select('thead th')]
+        self.assertEqual(headers, ['Path', 'Auth', 'Canvas', 'Design system'])
+        non_canvas = soup.select('.icon-table')[0].find('th', string='Non-Canvas MCP').find_parent('tr')
+        self.assertEqual([cell.get_text(strip=True) for cell in non_canvas.find_all('td')], ['stitch mcp start', 'Off', 'After disable canvas'])
+        text = soup.get_text(' ', strip=True)
+        for phrase in (
+            'December 17, 2026',
+            'stitch login',
+            'one Google OAuth sign-in',
+            'one-click agent handoff',
+            'Agent on behalf of',
+            '@google/stitch',
+            'Node.js 20',
+            'v0.14.1',
+            'VALIDATION_ERROR',
+            'stitch disable canvas',
+            'design_system',
+            'experiments.canvas',
+            'stitch_find',
+            'stitch_url',
+            'flows/review.md',
+            'flows/prototype.md',
+            'OpenCode',
+            'Antigravity',
+        ):
+            self.assertIn(phrase, text, phrase)
+        self.assertNotIn('Not stated', text)
+        self.assertNotIn('Ramon', text)
+        self.assertNotIn('x.com', html)
+        self.assertNotIn('\u2014', text)
+        self.assertNotIn('\u2013', text)
+        for href in (
+            '/guides/design-md/',
+            '/guides/design-inspiration-mcp/',
+            '/guides/agent-skills-directory/',
+            '/collections/design-systems/',
+            '/collections/design-context/',
+            '/collections/agent-skills/',
+        ):
+            self.assertIsNotNone(soup.select_one(f'a[href="{href}"]'), href)
+        linked = {anchor['href'].strip('/').split('/')[-1] for anchor in soup.select('a[href^="/resources/"]')}
+        self.assertEqual(linked, {
+            'getdesign-md', 'devault-design-md', 'anthropic-skills', 'impeccable', 'inspo-mcp', 'inspicado',
+        })
+        for anchor in soup.select('a[href^="http"]'):
+            if 'agentswipefile.' in anchor['href']:
+                continue
+            self.assertIn('utm_source=agentswipefile', anchor['href'], anchor['href'])
+        alternate = soup.select_one('link[rel="alternate"][type="text/markdown"]')
+        self.assertEqual(alternate['href'], SITE + '/guides/stitch-cli-design-skills.md')
+        graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+        article = next(node for node in graph if node.get('@type') == 'Article')
+        self.assertEqual(article['dateModified'], '2026-12-18T00:00:00Z')
+        self.assertEqual(article['datePublished'], '2026-12-18T00:00:00Z')
+        twin = (OUT / 'guides/stitch-cli-design-skills.md').read_text()
+        self.assertIn('https://x.com/stitchbygoogle/status/2133637083197776317', twin)
+        self.assertIn('https://x.com/stitchbygoogle/status/2133637084443447655', twin)
+        self.assertIn('| Non-Canvas MCP |', twin)
+        document = json.loads((OUT / 'guides/stitch-cli-design-skills.json').read_text())
+        self.assertEqual(document['h1'], soup.h1.get_text())
+        self.assertEqual(document['answer'], answer)
+        self.assertEqual(len(document['comparison']), 3)
+        self.assertEqual(document['comparison'][2]['designSystem'], 'After disable canvas')
+        self.assertEqual(document['comparison'][2]['canvas'], 'Off')
+        self.assertTrue(any(source['url'].endswith('2133637083197776317') for source in document['sources']))
+        self.assertTrue(any(source['url'].endswith('2133637084443447655') for source in document['sources']))
+        self.assertIn('stitch login', document['markdown'])
+        self.assertIn('VALIDATION_ERROR', document['markdown'])
+        self.assertIn(SITE + path, (OUT / 'sitemap.xml').read_text())
+        llms = (OUT / 'llms.txt').read_text()
+        self.assertIn(path.rstrip('/'), llms)
+        full = (OUT / 'llms-full.txt').read_text()
+        self.assertNotIn('/guides/stitch-cli-design-skills', full)
+        self.assertEqual(len([line for line in full.splitlines() if line.startswith('- [')]), len(BY))
+        index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        card = index.select_one(f'a[href="{path}"]')
+        self.assertIsNotNone(card)
+        self.assertEqual(card.select_one('.gi-title').get_text(), 'Stitch CLI')
+        group = next(section for section in index.select('.gi-group') if section.h2.get_text(strip=True) == 'Design systems and comparisons')
+        self.assertIsNotNone(group.select_one(f'a[href="{path}"]'))
+        for other in ('/guides/design-md/', '/guides/design-inspiration-mcp/', '/guides/agent-skills-directory/'):
+            page = BeautifulSoup((OUT / other.strip('/') / 'index.html').read_text(), 'html.parser')
+            self.assertIsNotNone(page.select_one(f'a[href="{path}"]'), other)
+        self.assertNotIn('stitch-cli-design-skills', BY)
+        self.assertNotIn('google-stitch', BY)
 
 
 if __name__ == '__main__':

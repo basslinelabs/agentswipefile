@@ -39,6 +39,8 @@ class PageSeoTests(unittest.TestCase):
             '/guides/ad-swipe-file/',
             '/guides/design-inspiration-mcp/',
             '/guides/frontend-design-skill/',
+            '/guides/claude-design/',
+            '/guides/stitch-cli-design-skills/',
             '/guides/mobbin-alternatives/',
             '/guides/what-is-a-swipe-file/',
             '/guides/facebook-ad-examples/',
@@ -191,3 +193,41 @@ class PageSeoTests(unittest.TestCase):
                 visible = re.sub(r'\s+', ' ', row.select_one('p').get_text(' ', strip=True))
                 self.assertEqual(visible, question['acceptedAnswer']['text'], path)
             self.assertIsNotNone(soup.select_one('.guide-rail .page-toc a[href^="#"]'), path)
+
+    def test_homepage_links_priority_pages_from_main_content(self):
+        soup = BeautifulSoup((OUT / 'index.html').read_text(), 'html.parser')
+        main = soup.select_one('main')
+        section = main.select_one('section.directory-pages')
+        self.assertIsNotNone(section)
+        self.assertIsNone(section.find_parent('footer'))
+        self.assertIsNone(section.find_parent('nav'))
+        self.assertIsNone(section.find_parent('header'))
+        self.assertLess(str(main).find('directory-pages'), str(main).find('studio-footer'))
+        expected = [
+            ('/libraries/presentations/', 'Presentation inspiration libraries'),
+            ('/agents/', 'The catalog, for agents'),
+            ('/guides/mobbin-alternatives/', 'Mobbin alternatives for screens and flows'),
+            ('/guides/design-inspiration-mcp/', 'Mobbin MCP and other design inspiration MCP servers'),
+            ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing, by job'),
+            ('/guides/ad-swipe-file/', 'Ad swipe file: where to find DTC ad examples and how to keep your own'),
+            ('/guides/agent-skills-directory/', 'Agent skills directory: browse skills, Claude Code lists, and MCP servers'),
+            ('/guides/email-inspiration-by-campaign/', 'Email design inspiration by campaign'),
+            ('/guides/frontend-design-skill/', 'Frontend design skill for interface work'),
+            ('/guides/design-md/', 'DESIGN.md examples and the spec'),
+            ('/guides/claude-design/', 'Claude Design moved into Claude'),
+        ]
+        links = [(anchor['href'], anchor.get_text(strip=True)) for anchor in section.select('a')]
+        self.assertEqual(links, expected)
+        for anchor in section.select('a'):
+            self.assertIsNone(anchor.find('svg'))
+            self.assertNotIn('→', anchor.get_text())
+        guides = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        guide_main = guides.select_one('main')
+        slugs = sorted(path.parent.name for path in (OUT / 'guides').glob('*/index.html'))
+        self.assertGreaterEqual(len(slugs), 16)
+        for slug in slugs:
+            anchor = guide_main.select_one(f'a[href="/guides/{slug}/"]')
+            self.assertIsNotNone(anchor, slug)
+            self.assertIsNone(anchor.find_parent('footer'), slug)
+            self.assertIsNone(anchor.find_parent('header'), slug)
+        self.assertIsNone(guide_main.select_one('a[href="/libraries/presentations/"]'))

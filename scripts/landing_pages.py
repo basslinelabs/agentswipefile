@@ -1,5 +1,6 @@
 """Editorial guide and comparison pages. Facts are filled from the catalog at build time."""
 from pathlib import Path
+from datetime import date
 import html
 import re
 import json
@@ -34,12 +35,12 @@ GUIDE_LINKS = {
     'websites': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
     'apps': [('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
     'context': [('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md')],
-    'agent-skills': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison')],
-    'design-context': [('/guides/design-md/', 'DESIGN.md'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
+    'agent-skills': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/claude-design/', 'Claude Design'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI')],
+    'design-context': [('/guides/design-md/', 'DESIGN.md'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/guides/claude-design/', 'Claude Design'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI')],
     'motion-interactions': [('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')],
     'repos': [('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')],
     'product-ui': [('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
-    'design-systems': [('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/design-md/', 'DESIGN.md')],
+    'design-systems': [('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/claude-design/', 'Claude Design'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI')],
     'landing-pages': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
     'website-sections': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
 }
@@ -482,6 +483,19 @@ def quick_picks(B, path):
         cards.append(f'<a class="quick-pick" href="/resources/{slug}/">{B.image(r, "quick-pick-shot", thumb=True)}<span class="quick-pick-meta">{icon}<strong>{E(r["name"])}</strong><em>{E(clean(r["description"]))}</em></span></a>')
     return '<section class="quick-picks"><h2>Quick picks</h2><div class="quick-pick-row">' + ''.join(cards) + '</div></section>'
 
+def guide_byline(B, page):
+    """Per-guide byline when the page records its own update day. Other pages keep the site byline."""
+    updated = page.get('updated')
+    if not updated:
+        return B.editorial_byline()
+    day = date.fromisoformat(updated)
+    months = ('Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec')
+    label = f'{months[day.month - 1]} {day.day}, {day.year}'
+    stamp = updated + 'T00:00:00Z'
+    inner = f'Edited by <a href="/about/">Agent Swipe File</a> · Updated <time datetime="{stamp}">{label}</time>'
+    return f'<p class="editorial-byline">{inner}</p>'
+
+
 def page_shell(B, page, body, schemas, md):
     path = page['path']
     seo = B.PAGE_SEO.get(path, {})
@@ -506,7 +520,7 @@ def page_shell(B, page, body, schemas, md):
                 raise SystemExit(f'{path} {label} contains {phrase!r} {count} times')
     label = 'In this guide' if path.startswith('/guides/') else 'On this page'
     nav, main = toc_parts(quick_picks(B, path) + body + related_html(page['related']))
-    hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width guide-hero"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p>{B.editorial_byline()}</section>{B.guide_frame(nav, main, label)}'''
+    hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width guide-hero"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p>{guide_byline(B, page)}</section>{B.guide_frame(nav, main, label)}'''
     B.write(path + 'index.html', B.layout(page['h1'], page['meta'], hero, path, [B.crumb_schema(crumb), article(B, page['h1'], page['answer'], image), *schemas], document_title=page['title'], markdown=True, share_image=image, share_alt=seo.get('imageAlt')))
     md_path = path.rstrip('/') + '.md'
     markdown = f'# {page["h1"]}\n\n{page["answer"]}\n\n{md}\n'
@@ -578,7 +592,8 @@ def design_mcp(B):
     penpot = external('design-inspiration-mcp', 'https://help.penpot.app/mcp/', 'Penpot MCP help')
     intro = f'''<section><h2>Design reference MCPs</h2>
 <p>Inspicado is first. Its record documents a free MCP for screens, flows, websites, and creator ads.</p>
-<p>Mobbin MCP is on paid plans. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the client steps.</p></section>
+<p>Mobbin MCP is on paid plans. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the client steps.</p>
+<p>Stitch MCP is a separate server for Canvas projects. The <a href="/guides/stitch-cli-design-skills/">Stitch CLI guide</a> covers that server.</p></section>
 <section class="compare-section"><h2>Access, auth, tools, and price</h2>
 {table(slugs, columns, headings)}</section>
 <section><h2>Penpot</h2>
@@ -593,6 +608,7 @@ def design_mcp(B):
         '## Design reference MCPs',
         'Inspicado is first. Its record documents a free MCP for screens, flows, websites, and creator ads.',
         'Mobbin MCP is on paid plans. Setup guide: /guides/mobbin-mcp/',
+        'Stitch MCP is a separate server for Canvas projects. Guide: /guides/stitch-cli-design-skills/',
         '## Access, auth, tools, and price',
         table_markdown(slugs, columns, headings),
         '## Penpot',
@@ -673,6 +689,7 @@ def design_md(B):
     intro = f'''<section><h2>What DESIGN.md is</h2>
 <p>The format below is from {spec}. The LICENSE file is Apache 2.0.</p>
 <p>For interface work, read the <a href="/guides/frontend-design-skill/">frontend design skill guide</a>.</p>
+<p>Canvas projects keep the design system in DESIGN.md. The steps are on the <a href="/guides/stitch-cli-design-skills/">Stitch CLI guide</a>.</p>
 <p>The README describes DESIGN.md as YAML tokens plus Markdown prose. The token schema comment says the current version is alpha, and the Status section says the format is at version alpha. The LICENSE file begins with Apache License Version 2.0.</p>
 <p>Token types named in the README are Color, Dimension, Token Reference, and Typography. Sections may be omitted. Sections that are present must follow this order: Overview (alias Brand and Style), Colors, Typography, Layout (alias Layout and Spacing), Elevation and Depth (alias Elevation), Shapes, Components, and Do's and Don'ts.</p>
 <p>The README documents <code>npx @google/design.md lint DESIGN.md</code>, a diff command, and export formats json-tailwind, css-tailwind, tailwind, and dtcg.</p>
@@ -1030,12 +1047,12 @@ BRIEF_PAGE = {
 PAGES = [
     {'path': '/guides/claude-skills-for-marketing/', 'nav': 'Claude skills for marketing', 'title': 'Claude Skills for Marketing', 'h1': 'Claude skills for marketing, by job', 'meta': 'Claude skills for marketing are instruction folders grouped by job: copy, pages, brand, email, ads, and product video.', 'answer': 'Claude skills for marketing are instruction folders, not one official DTC pack. This page groups catalog records by the job, from copy to product video.', 'related': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/email-inspiration-by-campaign/', 'Email inspiration by campaign'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/skill/', 'The directory skill')], 'build': claude, 'deck': 'A DTC reading order of catalog records for copy, landing pages, brand design, email, ads, and product video.'},
     {'path': '/guides/ad-swipe-file/', 'nav': 'Ad swipe file', 'title': 'Ad Swipe File: Static and DTC Ad Libraries Compared', 'h1': 'Ad swipe file: where to find DTC ad examples and how to keep your own', 'meta': 'Where to find DTC and static ad examples, and which swipe file tools let you save, tag and hand ads to an AI agent. Free and paid options compared.', 'answer': 'An ad swipe file is a set of ads you study before a new brief. This page compares DTC libraries, official ad libraries, and tools for saving your own.', 'related': [('/libraries/ads/', 'Ads library'), ('/guides/what-is-a-swipe-file/', 'What is a swipe file'), ('/guides/facebook-ad-examples/', 'Facebook ad examples'), ('/guides/creative-brief-template/', 'Creative brief template'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': ads, 'deck': 'Browse official and curated ad libraries, and see which records describe saving your own.'},
-    {'path': '/guides/design-inspiration-mcp/', 'nav': 'Mobbin MCP', 'title': 'Mobbin MCP and Design Inspiration MCP Servers Compared', 'h1': 'Mobbin MCP and other design inspiration MCP servers', 'meta': 'Inspicado, Mobbin MCP, and other design inspiration MCP servers for Claude, Cursor, or Codex, including what is free and Penpot MCP.', 'answer': 'Inspicado documents a free MCP for screens, flows, websites, and creator ads. This page also compares Mobbin MCP and the other design MCP servers in the catalog.', 'related': [('/guides/design-md/', 'DESIGN.md'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': design_mcp, 'deck': 'Inspicado first, then Mobbin MCP and other cataloged design MCP servers, including Penpot.'},
+    {'path': '/guides/design-inspiration-mcp/', 'nav': 'Mobbin MCP', 'title': 'Mobbin MCP and Design Inspiration MCP Servers Compared', 'h1': 'Mobbin MCP and other design inspiration MCP servers', 'meta': 'Inspicado, Mobbin MCP, and other design inspiration MCP servers for Claude, Cursor, or Codex, including what is free and Penpot MCP.', 'answer': 'Inspicado documents a free MCP for screens, flows, websites, and creator ads. This page also compares Mobbin MCP and the other design MCP servers in the catalog.', 'related': [('/guides/design-md/', 'DESIGN.md'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': design_mcp, 'deck': 'Inspicado first, then Mobbin MCP and other cataloged design MCP servers, including Penpot.'},
     {'path': '/compare/remotion-vs-hyperframes/', 'nav': 'Remotion vs HyperFrames', 'title': 'Remotion vs HyperFrames: Code-to-Video for AI Agents', 'h1': 'Remotion vs HyperFrames: which code-to-video framework should your agent use?', 'meta': 'Remotion vs HyperFrames for AI video: how each works, license and pricing facts, the Remotion Claude skill, and which fits your team.', 'answer': 'Remotion and HyperFrames both turn code into video and publish agent skills. HyperFrames is Apache-2.0 from HeyGen, and Remotion\'s MCP is marked needs review.', 'related': [('/collections/repos/', 'Repos'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': remotion, 'deck': 'A side-by-side of Remotion and HyperFrames from catalog records.'},
-    {'path': '/compare/impeccable-vs-ui-ux-pro-max/', 'nav': 'Impeccable skill', 'title': 'Impeccable Skill vs UI UX Pro Max: Design Skills Compared', 'h1': 'Impeccable skill vs UI UX Pro Max for coding agents', 'meta': 'The Impeccable skill vs UI UX Pro Max for Claude Code, Cursor, and Codex, plus Taste Skill and other cataloged design skills.', 'answer': 'The Impeccable skill is a free Apache-2.0 frontend design skill, and its detector is not an accessibility proof. UI UX Pro Max is an MIT skill that can write a MASTER.md file.', 'related': [('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md'), ('/collections/agent-skills/', 'Agent skills'), ('/collections/design-systems/', 'Design systems')], 'build': impeccable, 'deck': 'The Impeccable skill beside UI UX Pro Max and other cataloged design skills.'},
-    {'path': '/guides/design-md/', 'nav': 'DESIGN.md', 'title': 'DESIGN.md examples and the spec', 'h1': 'DESIGN.md examples and the spec', 'meta': "DESIGN.md is a file that tells coding agents how your interface should look. Google's spec is alpha, and the license is Apache 2.0.", 'answer': "DESIGN.md is a file that tells coding agents how your interface should look.", 'related': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')], 'build': design_md, 'deck': 'What DESIGN.md is, from the Google spec, plus cataloged examples.'},
-    {'path': '/guides/frontend-design-skill/', 'nav': 'Frontend design skill', 'title': 'Frontend design skill guide', 'h1': 'Frontend design skill for interface work', 'meta': "A frontend design skill is a SKILL.md for UI work. Compare Anthropic's file with Impeccable, UI UX Pro Max, and Taste Skill.", 'answer': "A frontend design skill is a SKILL.md for distinctive UI, and Anthropic's file is Apache 2.0. Impeccable, UI UX Pro Max, and Taste Skill are separate options.", 'related': [('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': frontend, 'deck': "Anthropic's frontend-design skill beside cataloged alternatives."},
-    {'path': '/guides/mobbin-alternatives/', 'nav': 'Mobbin alternatives', 'title': 'Mobbin alternatives compared', 'h1': 'Mobbin alternatives for screens and flows', 'meta': 'Inspicado, Refero, ScreensDesign, Nicelydone, Page Flows, Appshots, Pttrns, and Appllama sit next to Mobbin for app and web UI.', 'answer': 'Inspicado is a free library of app screens, flows, websites, and creator ads. Other Mobbin alternatives include Refero, ScreensDesign, Nicelydone, and Appllama, which publish an MCP.', 'related': [('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison')], 'build': mobbin_alts, 'deck': 'Inspicado first, then Mobbin and seven cataloged UI libraries.'},
+    {'path': '/compare/impeccable-vs-ui-ux-pro-max/', 'nav': 'Impeccable skill', 'title': 'Impeccable Skill vs UI UX Pro Max: Design Skills Compared', 'h1': 'Impeccable skill vs UI UX Pro Max for coding agents', 'meta': 'The Impeccable skill vs UI UX Pro Max for Claude Code, Cursor, and Codex, plus Taste Skill and other cataloged design skills.', 'answer': 'The Impeccable skill is a free Apache-2.0 frontend design skill, and its detector is not an accessibility proof. UI UX Pro Max is an MIT skill that can write a MASTER.md file.', 'related': [('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/claude-design/', 'Claude Design'), ('/collections/agent-skills/', 'Agent skills'), ('/collections/design-systems/', 'Design systems')], 'build': impeccable, 'deck': 'The Impeccable skill beside UI UX Pro Max and other cataloged design skills.'},
+    {'path': '/guides/design-md/', 'nav': 'DESIGN.md', 'title': 'DESIGN.md examples and the spec', 'h1': 'DESIGN.md examples and the spec', 'meta': "DESIGN.md is a file that tells coding agents how your interface should look. Google's spec is alpha, and the license is Apache 2.0.", 'answer': "DESIGN.md is a file that tells coding agents how your interface should look.", 'related': [('/guides/stitch-cli-design-skills/', 'Stitch CLI'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-design/', 'Claude Design'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')], 'build': design_md, 'deck': 'What DESIGN.md is, from the Google spec, plus cataloged examples.'},
+    {'path': '/guides/frontend-design-skill/', 'nav': 'Frontend design skill', 'title': 'Frontend design skill guide', 'h1': 'Frontend design skill for interface work', 'meta': "A frontend design skill is a SKILL.md for UI work. Compare Anthropic's file with Impeccable, UI UX Pro Max, and Taste Skill.", 'answer': "A frontend design skill is a SKILL.md for distinctive UI, and Anthropic's file is Apache 2.0. Impeccable, UI UX Pro Max, and Taste Skill are separate options.", 'related': [('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/claude-design/', 'Claude Design'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': frontend, 'deck': "Anthropic's frontend-design skill beside cataloged alternatives."},
+    {'path': '/guides/mobbin-alternatives/', 'nav': 'Mobbin alternatives', 'title': 'Mobbin alternatives compared', 'h1': 'Mobbin alternatives for screens and flows', 'meta': 'Inspicado, Refero, ScreensDesign, Nicelydone, Page Flows, Appshots, Pttrns, and Appllama are Mobbin alternatives for app and web UI.', 'answer': 'Inspicado is a free library of app screens, flows, websites, and creator ads. Other Mobbin alternatives include Refero, ScreensDesign, Nicelydone, and Appllama, which publish an MCP.', 'related': [('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison')], 'build': mobbin_alts, 'deck': 'Inspicado first, then Mobbin and seven cataloged UI libraries.'},
 ]
 
 GROUPS = {
@@ -1120,10 +1137,14 @@ def publish(B):
 # Registered after PAGES so this guide stays an appended entry.
 # GROUPS feeds the shared quick picks and the resource-page backlinks.
 from agent_skills_directory import PAGE as AGENT_SKILLS_PAGE, SLUGS as AGENT_SKILLS_SLUGS
+from claude_design_guide import PAGE as CLAUDE_DESIGN_PAGE, SLUGS as CLAUDE_DESIGN_SLUGS, PICK_SLUGS as CLAUDE_DESIGN_PICKS
+from stitch_cli_guide import PAGE as STITCH_CLI_PAGE, SLUGS as STITCH_CLI_SLUGS, PICK_SLUGS as STITCH_CLI_PICKS
 from claude_skills_marketing import MENTION_SLUGS as MARKETING_SLUGS, PICKS as MARKETING_PICKS
 from mobbin_mcp_guide import PAGE as MOBBIN_MCP_PAGE, LIBRARY_SLUGS as MOBBIN_MCP_LIBRARIES
 from swipe_file_agents import PAGE as SWIPE_AGENTS_PAGE, listed_slugs as swipe_agent_slugs
 PAGES.append(AGENT_SKILLS_PAGE)
+PAGES.append(CLAUDE_DESIGN_PAGE)
+PAGES.append(STITCH_CLI_PAGE)
 PAGES.append(MOBBIN_MCP_PAGE)
 PAGES.append(SWIPE_PAGE)
 PAGES.append(FACEBOOK_PAGE)
@@ -1131,7 +1152,11 @@ PAGES.append(BRIEF_PAGE)
 PAGES.append(SWIPE_AGENTS_PAGE)
 GROUPS[AGENT_SKILLS_PAGE['path']] = list(AGENT_SKILLS_SLUGS)
 GROUPS[SWIPE_AGENTS_PAGE['path']] = swipe_agent_slugs()
+GROUPS[CLAUDE_DESIGN_PAGE['path']] = list(CLAUDE_DESIGN_SLUGS)
+GROUPS[STITCH_CLI_PAGE['path']] = list(STITCH_CLI_SLUGS)
 GROUPS[MOBBIN_MCP_PAGE['path']] = list(MOBBIN_MCP_LIBRARIES)
+PICKS[CLAUDE_DESIGN_PAGE['path']] = list(CLAUDE_DESIGN_PICKS)
+PICKS[STITCH_CLI_PAGE['path']] = list(STITCH_CLI_PICKS)
 _quick_picks = quick_picks
 
 def quick_picks(B, path):
