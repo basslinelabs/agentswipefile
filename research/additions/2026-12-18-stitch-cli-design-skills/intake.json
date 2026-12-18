@@ -1,0 +1,20 @@
+{
+  "runId": "2026-12-18-stitch-cli-design-skills",
+  "date": "2026-12-18",
+  "task": "Add one guide at /guides/stitch-cli-design-skills/. Do not add catalog records.",
+  "outcome": "added",
+  "inputs": [
+    "https://x.com/stitchbygoogle/status/2133637083197776317",
+    "https://x.com/stitchbygoogle/status/2133637084443447655",
+    "https://stitch.withgoogle.com/docs/cli/overview/",
+    "https://stitch.withgoogle.com/docs/cli/overview.md",
+    "https://www.npmjs.com/package/@google/stitch",
+    "https://github.com/google-labs-code/stitch-sdk",
+    "https://stitch.withgoogle.com/docs/cli/mcp-and-skills/",
+    "https://stitch.withgoogle.com/docs/cli/mcp-and-skills.md",
+    "https://stitch.withgoogle.com/docs/cli/reference/mcp-tools/",
+    "https://stitch.withgoogle.com/docs/cli/reference/mcp-tools.md",
+    "https://stitch.withgoogle.com/docs/cli/design-systems/",
+    "https://stitch.withgoogle.com/docs/cli/design-systems.md"
+  ]
+}

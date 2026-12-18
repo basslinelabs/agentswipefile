@@ -97,7 +97,8 @@ def build(B):
 <section><h2>For a DTC brand team</h2>
 <p>{{{{marketing-skills.link}}}} is the marketing record. {{{{marketing-skills.description}}}}</p>
 <p>The design skill records are {{{{ui-skills.link}}}}, {{{{impeccable.link}}}}, {{{{taste-skill.link}}}}, and {{{{ui-ux-pro-max.link}}}}.</p>
-<p>Use those records when the job is copy, content, or interface direction. The <a href="/guides/claude-skills-for-marketing/">Claude skills for marketing</a> guide groups the DTC jobs.</p></section>'''
+<p>Use those records when the job is copy, content, or interface direction. The <a href="/guides/claude-skills-for-marketing/">Claude skills for marketing</a> guide groups the DTC jobs.</p>
+<p>Google Stitch ships a bundled /stitch skill for Canvas projects. Read the <a href="/guides/stitch-cli-design-skills/">Stitch CLI guide</a>.</p></section>'''
     # The shared guide shell adds the short answer, quick picks, and contents row.
     # Doubled braces keep catalog placeholders intact until fill().
     body = L.fill(intro.replace('{{{{', '{{').replace('}}}}', '}}'))
@@ -122,7 +123,7 @@ def build(B):
             record = L.resource(slug)
             md_lines.append(f'- {record["name"]}: {L.clean(record["description"])} /resources/{slug}/')
         md_lines.append('')
-    md_lines += ['## Awesome Claude Code', '', L.clean(L.resource('awesome-claude-code')['description']), '', note_text('awesome-claude-code'), '', '## Awesome MCP Servers', '', L.clean(L.resource('awesome-mcp-servers')['description']), '', sentences('awesome-mcp-servers', 2), '']
+    md_lines += ['## Awesome Claude Code', '', L.clean(L.resource('awesome-claude-code')['description']), '', note_text('awesome-claude-code'), '', '## Awesome MCP Servers', '', L.clean(L.resource('awesome-mcp-servers')['description']), '', sentences('awesome-mcp-servers', 2), '', 'Google Stitch ships a bundled /stitch skill for Canvas projects. Read the Stitch CLI guide: /guides/stitch-cli-design-skills/', '']
     return body, [L.item_list('Agent skills directory, grouped by job, not ranked', entries), L.faq_schema(faqs)], '\n'.join(md_lines), L.faq_html(faqs)
 
 
@@ -137,6 +138,7 @@ PAGE = {
         ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'),
         ('/guides/frontend-design-skill/', 'Frontend design skill'),
         ('/guides/claude-design/', 'Claude Design'),
+        ('/guides/stitch-cli-design-skills/', 'Stitch CLI'),
         ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'),
         ('/collections/agent-skills/', 'Agent skills'),
         ('/skill/', 'The directory skill'),
