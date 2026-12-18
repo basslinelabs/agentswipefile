@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>goodstatics | static ads library</title>
+<!-- Link preview (2026-09-30): this is the link people paste to each other, so it carries a card. -->
+<meta name="description" content="Search and filter thousands of unique live Facebook &amp; Instagram static ads from hundreds of brands, by landing page, awareness level and category.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoodStatics">
+<meta property="og:title" content="GoodStatics: a free library of real Facebook &amp; Instagram static ads">
+<meta property="og:description" content="Search and filter thousands of unique live Facebook &amp; Instagram static ads from hundreds of brands, by landing page, awareness level and category.">
+<meta property="og:url" content="https://goodstatics.com/ads/">
+<meta property="og:image" content="https://goodstatics.com/ads/og-home-1005.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://goodstatics.com/ads/og-home-1005.png">
+<meta name="robots" content="index, follow">
+<!-- agent-readable-1020: the grid below is drawn by app.js, so a reader without JavaScript (most AI crawlers) saw
+     410 characters and no h1. The canonical, the JSON-LD and the .nojs-intro block in #content give it the page's
+     facts as text. With JavaScript on, the class below hides the block before first paint and resetGrid() removes it. -->
+<link rel="canonical" href="https://goodstatics.com/ads/">
+<script>document.documentElement.className += " js";</script>
+<style>.js .nojs-intro{display:none}.nojs-intro h1{font-size:28px;margin-bottom:12px}.nojs-intro p{margin-bottom:12px;color:rgba(255,255,255,.7)}.nojs-intro a{text-decoration:underline}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Static ads library","url":"https://goodstatics.com/ads/","description":"Search and filter live Facebook & Instagram static ads by landing page type, awareness level, category, running time and brand.","isPartOf":{"@type":"WebSite","@id":"https://goodstatics.com/#site","name":"GoodStatics","url":"https://goodstatics.com/"}},{"@type":"WebSite","@id":"https://goodstatics.com/#site","name":"GoodStatics","url":"https://goodstatics.com/","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://goodstatics.com/ads/?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
+<link rel="icon" href="/favicon.ico">
+<style>
+/* ============================================================
+   TOKENS — lifted verbatim from goodstatics.com (builds/goodstatics/landing/index.html).
+   Nothing plain gets in: every surface below is the site's own glass, lime, grain, motion.
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+:root{
+  --bg:#0c0c0c;
+  --lime:#d2f546; --lime-2:#edffb8; --lime-dk:#2a3608; --lime-ink:#0e1104;
+  --fg:#fff; --fg-70:rgba(255,255,255,.7); --fg-60:rgba(255,255,255,.6); --fg-55:rgba(255,255,255,.55);
+  --fg-50:rgba(255,255,255,.5); --fg-40:rgba(255,255,255,.4); --fg-35:rgba(255,255,255,.35);
+  --line:rgba(255,255,255,.1); --line-15:rgba(255,255,255,.15); --line-08:rgba(255,255,255,.08);
+  --fill-03:rgba(255,255,255,.03); --fill-05:rgba(255,255,255,.05);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --rail:264px; --nav:64px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html{height:100%}
+body{min-height:100%} /* 2026-09-25: was height:100%, which capped the sticky header's range at one screen */
+body{background:var(--bg);color:var(--fg);overflow-x:hidden}
+::selection{background:rgba(210,245,70,.3)}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:none}
+img,svg{display:block}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:rgba(255,255,255,.12);border-radius:9999px;border:3px solid var(--bg)}
+::-webkit-scrollbar-track{background:transparent}
+
+/* ---------- background treatment: the site's dark plate + lime bloom + headline grain ---------- */
+.bgplate{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.bgplate .bloom{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+.bgplate .b1{width:60vw;height:60vw;left:-20vw;top:-30vw;background:radial-gradient(closest-side,rgba(210,245,70,.16),transparent 70%)}
+.bgplate .b2{width:50vw;height:50vw;right:-18vw;bottom:-22vw;background:radial-gradient(closest-side,rgba(237,255,184,.10),transparent 70%)}
+.bgplate .b3{width:36vw;height:36vw;left:38vw;top:30vh;background:radial-gradient(closest-side,rgba(255,255,255,.05),transparent 70%)}
+.bgplate .grain{position:absolute;inset:-50%;width:200%;height:200%;opacity:.045;filter:url(#c3-noise-bg);background:#fff;mix-blend-mode:overlay;animation:grain 8s steps(10) infinite}
+@keyframes grain{0%{transform:translate(0,0)}50%{transform:translate(-3%,2%)}100%{transform:translate(2%,-3%)}}
+
+/* ---------- liquid glass (verbatim) ---------- */
+.liquid-glass{
+  background:rgba(255,255,255,0.01);background-blend-mode:luminosity;
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border:none;
+  box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden;
+}
+.liquid-glass::before{
+  content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;
+  background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;
+}
+
+/* ---------- shiny headline (verbatim) ---------- */
+.shiny{
+  background-image:linear-gradient(to right,#0e1104 0%,#2a3608 12.5%,#edffb8 32.5%,#d2f546 50%,#2a3608 67.5%,#0e1104 87.5%,#0e1104 100%);
+  background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+  filter:url(#c3-noise);animation:shiny 6s linear infinite;
+}
+@keyframes shiny{0%{background-position:-200% center}100%{background-position:200% center}}
+
+/* ---------- motion (verbatim curves) ---------- */
+@keyframes fadeDown{from{opacity:1;transform:translateY(-10px)}to{opacity:1;transform:none}}
+@keyframes fadeUp{from{opacity:1;transform:translateY(16px)}to{opacity:1;transform:none}}
+.a-nav{animation:fadeDown .6s ease-out both}
+.a-rail{animation:fadeUp .8s var(--ease) both;animation-delay:.15s}
+.card{animation:fadeUp .6s var(--ease) both}
+@media(prefers-reduced-motion:reduce){.a-nav,.a-rail,.card,.shiny,.grain{animation:none}}
+/* 2026-09-29: phones get a still background. The animated, blend-mode grain layer and the 90px
+   blurred blooms repaint the whole screen and flashed black tiles on fast scroll (iPhone). */
+@media(max-width:760px),(hover:none){.bgplate .grain{display:none}.bgplate .bloom{filter:none}}
+
+/* ---------- buttons / chips (verbatim) ---------- */
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:9999px;background:#fff;color:#000;font-weight:500;font-size:14px;padding:12px 20px;border:none;cursor:pointer;transition:background .2s,transform .1s;white-space:nowrap}
+.pill:hover{background:rgba(255,255,255,.9)}.pill:active{transform:scale(.98)}
+.pill.sm{padding:8px 14px;font-size:13px}
+.pill.lime{background:var(--lime);color:var(--lime-ink);font-weight:600}
+.pill.lime:hover{background:var(--lime-2)}
+.pill svg.bolt{width:12px;height:16px}
+.ghost{display:inline-flex;align-items:center;gap:8px;border-radius:9999px;border:1px solid var(--line-15);color:#fff;font-size:14px;font-weight:500;padding:12px 20px;background:transparent;cursor:pointer;transition:background .2s;white-space:nowrap}
+.ghost:hover{background:var(--fill-05)}
+.ghost.sm{padding:8px 14px;font-size:13px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--fg-70);padding:6px 12px;border-radius:9999px;border:1px solid var(--line);background:var(--fill-03);cursor:pointer;transition:background .2s,border-color .2s,color .2s;white-space:nowrap;max-width:100%}
+.chip:hover{background:var(--fill-05);color:#fff}
+.chip.on{border-color:rgba(210,245,70,.7);color:var(--lime);background:rgba(210,245,70,.06)}
+.chip .n{font-size:11px;color:var(--fg-40);font-weight:500}
+.chip.on .n{color:rgba(210,245,70,.6)}
+.chip .lbl{overflow:hidden;text-overflow:ellipsis}
+.tag{font-size:11px;color:var(--lime);border:1px solid rgba(210,245,70,.3);border-radius:9999px;padding:2px 10px;white-space:nowrap}
+.tag.mute{color:var(--fg-55);border-color:var(--line)}
+.kick{font-size:12px;text-transform:uppercase;letter-spacing:.2em;color:var(--fg-40)}
+.t{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-35)}
+
+/* ---------- nav (site's nav, made an app bar) ---------- */
+.nav{position:sticky;top:0;z-index:40;height:var(--nav);border-bottom:1px solid var(--line-08);backdrop-filter:blur(14px) brightness(.91);-webkit-backdrop-filter:blur(14px) brightness(.91);background:rgba(12,12,12,.6)}
+.nav-in{height:100%;display:flex;align-items:center;gap:24px;padding:0 24px}
+.wordmark{display:flex;align-items:center;gap:12px;flex:none}
+.wordmark img{height:22px;width:auto}
+.wordmark .app{font-size:13px;color:var(--fg-50);font-weight:500;padding-left:12px;border-left:1px solid var(--line-15);letter-spacing:-.01em}
+.views{display:flex;gap:4px;padding:3px;border-radius:9999px;border:1px solid var(--line);background:var(--fill-03)}
+.views button{white-space:nowrap;border-radius:9999px;padding:7px 14px;font-size:13px;font-weight:500;color:var(--fg-60);transition:color .2s,background .2s}
+.views button:hover{color:#fff}
+.views button.on{background:#fff;color:#000}
+.search{flex:1;max-width:560px;display:flex;align-items:center;gap:10px;padding:0 16px;height:40px;border-radius:9999px;border:1px solid var(--line-15);background:var(--fill-03);transition:border-color .2s,background .2s}
+.search:focus-within{border-color:rgba(210,245,70,.6);background:rgba(210,245,70,.04)}
+.search svg{width:15px;height:15px;color:var(--fg-40);flex:none}
+.search input{flex:1;background:none;border:none;outline:none;font-size:14px;color:#fff;min-width:0}
+.search input::placeholder{color:var(--fg-35)}
+.search input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+.search kbd{font-size:10px;color:var(--fg-35);border:1px solid var(--line);border-radius:6px;padding:2px 6px;font-family:inherit}
+.q-clear{display:none;flex:none;width:20px;height:20px;border-radius:50%;align-items:center;justify-content:center;color:var(--fg-40);font-size:15px;line-height:1}
+.q-clear:hover{color:#fff}
+.q-clear.on{display:flex}
+.count{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--fg-60);white-space:nowrap}
+.count b{color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
+/* lane A (2026-09-30): no "— creatives" placeholder; the count stays invisible until app.js fills it */
+.count.pending{visibility:hidden}
+.nl-getads{display:none;font-size:13px;font-weight:500;color:var(--fg-60);white-space:nowrap;flex:none;transition:color .2s}
+.nl-getads:hover{color:var(--lime)}
+.nl-board{display:inline-flex;align-items:center;gap:6px}
+.nl-board svg{width:14px;height:14px;flex:none;color:var(--lime)}
+.count .dot{width:6px;height:6px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px rgba(210,245,70,.8)}
+.refresh-note{font-size:11px;color:var(--fg-40,var(--fg-50));white-space:nowrap}
+.filters-btn{display:none}
+.search-btn{display:none}
+/* 2026-09-25 (build queue item 4): desktop-only header CTA, next to All ads/Winners. Hidden on
+   phones (the header row is already full there) — .get-statics-mobile below is its phone-only
+   twin, shown at the bottom of the filters sheet instead. */
+.get-statics{font-size:13px;font-weight:500;color:var(--fg-60);white-space:nowrap;flex:none;transition:color .2s;padding:6px 2px}
+.get-statics:hover{color:var(--lime)}
+.get-statics-mobile{display:none}
+/* card ux-nav (2026-09-29): the site bar (same as brand.css) + the view switch's new home + the
+   "back to <category>" link the bar shows when a category filter is on. */
+.navlink{font-size:13px;font-weight:500;color:var(--fg-60);transition:color .2s;white-space:nowrap;flex:none}
+.navlink:hover{color:var(--lime)}
+.nl-lib{padding-left:12px;border-left:1px solid var(--line-15);margin-left:-12px;letter-spacing:-.01em}
+.navlink[aria-current="page"]{color:#fff;text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:2px;text-underline-offset:8px}
+.viewbar{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.viewbar .views{display:inline-flex}
+.viewbar[hidden],.refresh-note[hidden]{display:none}
+.catback{flex-basis:100%;font-size:13px;font-weight:500;color:var(--fg-60);transition:color .2s;margin-bottom:-2px}
+.catback:hover{color:var(--lime)}
+.catback b{color:#fff;font-weight:600}
+/* a long format tag used to push a phone card (and the whole grid) past the screen edge */
+.card{min-width:0}
+.card .tags .tag{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.search-cancel{display:none;flex:none;background:none;border:none;color:var(--lime);font-size:14px;font-weight:500;padding:0 4px}
+
+/* ---------- shell ---------- */
+.shell{position:relative;z-index:10;display:grid;grid-template-columns:var(--rail) 1fr;min-height:calc(100vh - var(--nav))}
+
+/* ---------- rail ---------- */
+.rail{position:sticky;top:var(--nav);height:calc(100vh - var(--nav));overflow-y:auto;padding:20px 16px 40px 24px;border-right:1px solid var(--line-08)}
+.rail-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.rail-head .kick{letter-spacing:.14em}
+.rail-head button{font-size:12px;color:var(--fg-50);transition:color .2s}
+.rail-head button:hover{color:var(--lime)}
+.sec{padding:16px 0;border-top:1px solid var(--line-08)}
+.sec:first-of-type{border-top:none}
+.sec .t{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sec .t .clr{font-size:10px;color:var(--lime);letter-spacing:0;text-transform:none;opacity:0;transition:opacity .2s}
+.sec.has .t .clr{opacity:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:3px;border-radius:9999px;border:1px solid var(--line);background:var(--fill-03)}
+.seg button{border-radius:9999px;padding:6px 0;font-size:12px;font-weight:500;color:var(--fg-60);transition:all .2s}
+.seg button:hover{color:#fff}
+.seg button.on{background:#fff;color:#000}
+.seg button.hot{color:var(--lime)}
+.seg button.on.hot{background:var(--lime);color:#000}
+.seg button .n{display:block;font-size:10px;color:var(--fg-35);font-weight:400;margin-top:1px}
+.seg button.on .n{color:rgba(0,0,0,.5)}
+.brand-search{display:flex;align-items:center;gap:8px;height:34px;padding:0 12px;border-radius:9999px;border:1px solid var(--line);background:var(--fill-03);margin-bottom:8px}
+.brand-search input{flex:1;background:none;border:none;outline:none;font-size:12.5px;min-width:0}
+.brand-search input::placeholder{color:var(--fg-35)}
+.blist{display:flex;flex-direction:column;gap:2px;max-height:228px;overflow-y:auto;margin:0 -6px;padding:0 6px}
+.brow{display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:8px;font-size:12.5px;color:var(--fg-60);transition:background .2s,color .2s;text-align:left;width:100%}
+.brow:hover{background:var(--fill-05);color:#fff}
+.brow.on{color:var(--lime);background:rgba(210,245,70,.06)}
+.brow .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.brow .n{font-size:11px;color:var(--fg-35);font-variant-numeric:tabular-nums}
+.brow .sw{width:8px;height:8px;border-radius:50%;background:var(--fill-05);border:1px solid var(--line-15);flex:none}
+.brow.on .sw{background:var(--lime);border-color:var(--lime);box-shadow:0 0 8px rgba(210,245,70,.6)}
+.tog{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;color:var(--fg-60);padding:6px 0;cursor:pointer}
+.tog .sw{width:34px;height:20px;border-radius:9999px;border:1px solid var(--line-15);background:var(--fill-03);position:relative;transition:background .2s,border-color .2s}
+.tog .sw::after{content:'';position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff;opacity:.5;transition:transform .2s var(--ease),opacity .2s}
+.tog.on .sw{background:rgba(210,245,70,.15);border-color:rgba(210,245,70,.6)}
+.tog.on .sw::after{transform:translateX(14px);background:var(--lime);opacity:1}
+
+/* ---------- main ---------- */
+.main{padding:24px 24px 80px;min-width:0}
+.bar{display:flex;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.bar h1{font-size:22px;font-weight:600;letter-spacing:-0.025em;line-height:1}
+.bar h1 .shiny{font-weight:700;background-image:linear-gradient(to right,#d2f546 0%,#edffb8 30%,#fff 50%,#edffb8 70%,#d2f546 100%);filter:none}
+.bar .sub{font-size:13px;color:var(--fg-50)}
+.active{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+/* copy_1001: first-screen category row (app.js catRow): the biggest categories, each with a 28px thumbnail of its
+   first ad. Desktop wraps; on a phone it scrolls sideways inside its own box, never the page. */
+.catrow{display:flex;flex-wrap:wrap;gap:8px;flex:0 0 100%;min-width:0;max-width:100%}
+.chip.cc{padding:4px 12px 4px 4px;gap:8px;font-size:12.5px;color:var(--fg-70)}
+.chip.cc .n{font-size:11.5px}
+.chip.cc .cthumb{width:28px;height:28px;border-radius:6px;object-fit:cover;flex:none;background:var(--fill-05)}
+.chip.cc.all{padding:0 14px;min-height:38px;color:var(--lime);border-color:rgba(210,245,70,.35);text-decoration:none}
+.chip.cc.all:hover{background:rgba(210,245,70,.08);color:var(--lime)}
+.active .chip{padding:5px 10px}
+.active .chip .x{font-size:13px;line-height:1;color:var(--fg-40)}
+.active .chip:hover .x{color:#fff}
+.sort{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12px;color:var(--fg-50)}
+.sort button{font-size:12px;color:var(--fg-60);padding:4px 8px;border-radius:9999px;border:1px solid transparent;transition:all .2s}
+.sort button.on{color:var(--lime);border-color:rgba(210,245,70,.3)}
+
+/* ---------- grid (masonry via JS columns) ---------- */
+.cols{display:grid;gap:14px;align-items:start}
+.col{display:flex;flex-direction:column;gap:14px;min-width:0}
+.card{border-radius:16px;cursor:pointer;transition:transform .6s var(--ease),border-color .3s,box-shadow .3s;border:1px solid var(--line-08);background:rgba(15,15,15,.55)}
+.card:hover{transform:translateY(-4px);border-color:rgba(210,245,70,.55);box-shadow:0 12px 40px rgba(0,0,0,.5),0 0 0 1px rgba(210,245,70,.15)}
+.card .im{position:relative;background:linear-gradient(160deg,#1c2410,#0f120a);min-height:120px;border-radius:16px 16px 0 0;overflow:hidden}
+.card .im img{width:100%;height:auto;opacity:0;transition:opacity .5s ease}
+.card .im img.ld{opacity:1}
+/* lane A (2026-09-30, walk finding 13): badges + Save in a strip under the image, never on the ad */
+.card .cbar{display:flex;align-items:center;gap:8px;padding:6px 4px 0 12px;min-height:40px;min-width:0}
+.card .days{flex:none;font-size:11px;font-weight:600;padding:2px 8px;border-radius:9999px;background:var(--fill-03);border:1px solid var(--line-15);color:var(--fg-70);white-space:nowrap}
+.card .days.hot{color:#000;background:var(--lime);border-color:var(--lime)}
+.card .live{flex:none;width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px rgba(210,245,70,.8)}
+.card .versions{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px;font-weight:600;color:var(--lime)}
+.card .meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px}
+.card .brand{font-size:13px;font-weight:600;color:rgba(255,255,255,.85);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
+.card .via{font-size:11px;color:rgba(255,255,255,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+.card .hl{font-size:12px;color:var(--fg-55);line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .tags{display:flex;gap:6px;flex-wrap:wrap}
+.sentinel{height:1px}
+.more{display:flex;justify-content:center;padding:36px 0;color:var(--fg-40);font-size:13px;gap:10px;align-items:center}
+/* 2026-09-24 (Astra UX audit F4 "spinner never finishing"): .more{display:flex} above was
+   unconditionally beating the browser's built-in [hidden]{display:none} rule (author CSS always
+   wins over the UA stylesheet at equal specificity), so toggling the `hidden` attribute from JS
+   never actually hid the spinner. This raises specificity to make [hidden] win again. */
+.more[hidden]{display:none}
+.spin{width:14px;height:14px;border-radius:50%;border:2px solid var(--line-15);border-top-color:var(--lime);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.empty{padding:80px 24px;text-align:center;color:var(--fg-50);font-size:14px;border-radius:24px}
+.empty h3{font-size:24px;font-weight:600;letter-spacing:-.025em;color:#fff;margin-bottom:10px}
+/* card brandreq_1001: "Request <query>" under a 0-result search (app.js requestBox) */
+.rq{margin-top:18px}
+.rq-form{max-width:420px;margin:0 auto;text-align:left}
+.rq-l{display:block;font-size:13px;color:var(--fg-70);margin-bottom:8px}
+.rq-row{display:flex;gap:8px}
+.rq-row input{flex:1;min-width:0;height:44px;padding:0 16px;border-radius:9999px;border:1px solid var(--line-15);background:var(--fill-03);font:inherit;font-size:16px;color:#fff;outline:none;transition:border-color .2s,background .2s}
+.rq-row input:focus{border-color:rgba(210,245,70,.6);background:rgba(210,245,70,.04)}
+.rq-row .pill{height:44px;padding:0 20px;font-size:14px}
+.rq-row .pill:disabled{opacity:.6;cursor:default}
+.rq-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.rq-msg{margin-top:8px;font-size:13px;color:var(--fg-70);min-height:1em}
+.rq-done{color:var(--lime);font-size:15px;font-weight:500}
+/* Lane B 2026-09-30: the gate card in a signed-out search that matched locked ads (app.js searchLockedCard) */
+.sl-card p{max-width:520px;margin:0 auto 18px;line-height:1.5}
+.sl-card h3{overflow-wrap:anywhere}
+.sl-card .sl-open{background:var(--lime);color:var(--lime-ink);font-weight:600}
+.sl-card .sl-open:hover{background:var(--lime-2)}
+.sl-card.sl-top{padding:22px 20px;margin-bottom:16px;border:1px solid rgba(210,245,70,.25);background:rgba(210,245,70,.05)}
+.sl-card.sl-top h3{font-size:18px;margin-bottom:6px}
+.sl-card.sl-top p{margin-bottom:14px}
+
+/* ---------- winners ---------- */
+.wgroup{margin-bottom:34px}
+.whead{display:flex;align-items:baseline;gap:14px;margin-bottom:12px;flex-wrap:wrap}
+.whead h2{font-size:20px;font-weight:600;letter-spacing:-.025em}
+.whead .n{font-size:13px;color:var(--fg-50)}
+.whead .see{margin-left:auto}
+.wrow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 12px;scrollbar-width:none;margin:0 -4px}
+.wrow::-webkit-scrollbar{display:none}
+.wrow .card{flex:0 0 220px;scroll-snap-align:start}
+.wnote{font-size:13px;color:var(--fg-50);margin:-6px 0 24px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.wnote .tag{font-size:11px}
+
+/* ---------- detail panel ---------- */
+.veil{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s}
+.veil.on{opacity:1;pointer-events:auto}
+.panel{position:fixed;top:12px;right:12px;bottom:12px;width:min(920px,calc(100vw - 24px));z-index:60;border-radius:24px;transform:translateX(calc(100% + 24px));transition:transform .6s var(--ease);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);background:linear-gradient(135deg,rgba(0,0,0,.85),rgba(0,0,0,.6));backdrop-filter:blur(14px) brightness(.91);-webkit-backdrop-filter:blur(14px) brightness(.91);border:1px solid rgba(255,255,255,.18);overflow:hidden}
+.panel::before{content:'';position:absolute;inset:0;border-radius:inherit;background:linear-gradient(135deg,rgba(255,255,255,.08) 0%,rgba(255,255,255,0) 50%);pointer-events:none}
+.panel.on{transform:none}
+.panel .glow{position:absolute;inset:0;background:radial-gradient(600px circle at 50% 0%,rgba(255,255,255,.15),transparent 70%);opacity:.3;pointer-events:none}
+.pimg{position:relative;overflow-y:auto;padding:24px;display:flex;flex-direction:column;gap:14px;align-items:center;background:rgba(0,0,0,.25)}
+.pimg img{width:100%;max-width:560px;height:auto;border-radius:12px;border:1px solid var(--line)}
+.pimg .ph{width:100%;max-width:560px;aspect-ratio:1;border-radius:12px;background:linear-gradient(160deg,#1c2410,#0f120a);display:flex;align-items:center;justify-content:center;color:var(--fg-40);font-size:13px}
+.pbody{position:relative;overflow-y:auto;padding:24px 24px 32px;display:flex;flex-direction:column;gap:20px}
+.pclose{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:9999px;border:1px solid var(--line);background:var(--fill-05);display:flex;align-items:center;justify-content:center;transition:background .2s;z-index:5}
+.pclose:hover{background:rgba(255,255,255,.12)}
+.pclose svg{width:16px;height:16px}
+.pback{display:none}
+.pbrand{display:flex;align-items:center;gap:10px;padding-right:44px}
+.pbrand .nm{font-size:18px;font-weight:600;letter-spacing:-.02em}
+.pbrand .pg{font-size:12px;color:var(--fg-50)}
+.pstat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pstat .s{border-radius:12px;padding:12px;border:1px solid var(--line);background:var(--fill-03)}
+.pstat .s .v{font-size:20px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.pstat .s .v.lime{color:var(--lime)}
+.pstat .s .k{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-35);margin-top:4px}
+.phl{font-size:17px;font-weight:600;line-height:1.3;letter-spacing:-.015em}
+.card .why{font-size:12px;color:var(--fg-55);line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pwhy-t{font-size:14px;line-height:1.55;color:rgba(255,255,255,.88)}
+.pcopy{font-size:13px;line-height:1.6;color:rgba(255,255,255,.75);white-space:pre-wrap;word-break:break-word}
+.pcopy.clamp{display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden}
+.pmore{font-size:12px;color:var(--lime);align-self:flex-start}
+.psec .t{margin-bottom:8px}
+.ptags{display:flex;flex-wrap:wrap;gap:6px}
+.pkv{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12.5px}
+.pkv .k{color:var(--fg-40)}.pkv .v{color:rgba(255,255,255,.8);text-transform:capitalize}
+.pland{display:flex;flex-direction:column;gap:10px}
+.pland a.url{font-size:12.5px;color:var(--lime);word-break:break-all;line-height:1.4}
+.vlist{display:flex;flex-direction:column;gap:6px}
+.vrow{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;text-align:left;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--fill-03);cursor:pointer;transition:border-color .2s,background .2s}
+.vrow:not([disabled]):hover{border-color:rgba(210,245,70,.4)}
+.vrow[disabled]{cursor:default;border-color:rgba(210,245,70,.5);background:rgba(210,245,70,.06)}
+.vrow .vrange{font-size:12px;font-weight:600;color:rgba(255,255,255,.85);font-variant-numeric:tabular-nums}
+.vrow .vurl{font-size:11.5px;color:var(--fg-45);word-break:break-all;line-height:1.4}
+.vrow .tag{margin-top:2px}
+.pland a.url:hover{text-decoration:underline}
+.plread{display:flex;flex-direction:column;gap:10px}
+.plr-offer{font-size:13.5px;line-height:1.45;color:rgba(255,255,255,.88)}
+.plr-k{display:block;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--fg-50);margin-bottom:2px}
+.plr-usps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;font-size:13.5px;line-height:1.45;color:rgba(255,255,255,.8)}
+.plr-story{align-self:flex-start;font-size:11.5px;color:var(--fg-60);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:3px 9px}
+.pland img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.pland .none{font-size:12px;color:var(--fg-40)}
+/* 2026-09-24 (NEXT #0 fix): a landing page is shot as a stack of 780x<=1500 tiles now (dest/
+   shots.py), not one tall image -- rendered as one seamless column, radius/border only on the
+   outer edges of the stack so the tile seams don't show. */
+.pland .shots{display:flex;flex-direction:column;border-radius:12px;border:1px solid var(--line);overflow:hidden}
+.pland .shots img{width:100%;display:block;border-radius:0}
+.pland .shots-more{display:block;padding:14px 16px;text-align:center;font-size:13px;color:var(--fg-60);border-top:1px solid var(--line);background:var(--fill-03);transition:color .2s}
+.pland a.shots-more:hover{color:#fff}
+.pcta{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+/* 2026-09-25 (build queue item 3): "Make this for my brand" — a clear secondary action in the
+   page's own .ghost token, lime-accented (same treatment as .chip.on/.tag) to read as a CTA
+   without inventing a new button shape. */
+.cta-brand{border-color:rgba(210,245,70,.4);color:var(--lime)}
+.cta-brand:hover{background:rgba(210,245,70,.08)}
+
+/* ---------- more-from-brand strip (detail panel) ---------- */
+.pmorebrand-strip{display:flex;flex-direction:column;gap:10px}
+.pmorebrand-strip .row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -2px;padding:2px}
+.pmorebrand-strip .row::-webkit-scrollbar{display:none}
+.pmorebrand-strip .th{flex:0 0 84px;width:84px;height:84px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(160deg,#1c2410,#0f120a);cursor:pointer;transition:border-color .2s}
+.pmorebrand-strip .th:hover{border-color:rgba(210,245,70,.55)}
+.pmorebrand-strip .th img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s}
+.pmorebrand-strip .th img.ld{opacity:1}
+.pmorebrand-strip .seeall{font-size:12.5px;color:var(--lime);align-self:flex-start}
+
+/* ---------- sign-up gate (card signup-gate, 09-24) ---------- */
+.sgveil{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.65);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s}
+.sgveil.on{opacity:1;pointer-events:auto}
+.sgmodal{position:fixed;top:50%;left:50%;transform:translate(-50%,-46%);z-index:71;width:min(420px,calc(100vw - 32px));border-radius:20px;padding:28px 26px 24px;background:linear-gradient(135deg,rgba(18,18,18,.96),rgba(10,10,10,.92));border:1px solid rgba(255,255,255,.18);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s var(--ease)}
+.sgmodal.on{opacity:1;pointer-events:auto;transform:translate(-50%,-50%)}
+.sgmodal h2{font-size:19px;font-weight:600;letter-spacing:-.02em;line-height:1.3;margin-bottom:8px}
+.sgmodal .sgbody-copy{font-size:13.5px;color:var(--fg-60);line-height:1.5;margin-bottom:18px}
+.sgmodal form{display:flex;flex-direction:column;gap:10px}
+/* 2026-09-25 (card gate-step-2-cloudflare-email, screenshot-proof fix): ".sgmodal form" above
+   has higher CSS specificity than the `[hidden]` attribute's UA display:none, so app.js's
+   `$("#sgform").hidden = true` (used when the sign-in mini-flow opens) silently did nothing —
+   #sgform stayed visually flex and rendered on top of #sgsigninbox (seen in
+   desktop_signin_code.png before this fix: email/website inputs + "Keep browsing" bled through
+   under the sign-in code box). This selector out-specifies the base rule so [hidden] wins again. */
+.sgmodal form[hidden]{display:none}
+.sgmodal input[type="email"],.sgmodal input#sgwebsite{height:44px;padding:0 16px;border-radius:9999px;border:1px solid var(--line-15);background:var(--fill-03);font-size:14px;color:#fff;outline:none;transition:border-color .2s,background .2s}
+.sgmodal input[type="email"]:focus,.sgmodal input#sgwebsite:focus{border-color:rgba(210,245,70,.6);background:rgba(210,245,70,.04)}
+.sgmodal input[type="email"]::placeholder,.sgmodal input#sgwebsite::placeholder{color:var(--fg-35)}
+.sgmodal .sghp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.sgmodal .sgerr{font-size:12px;color:#ff8a8a;min-height:14px}
+.sgmodal .pill{width:100%}
+.sgmodal .sgfine{font-size:11px;color:var(--fg-40);line-height:1.4;margin-top:2px}
+.sgmodal .sgmaybe{align-self:center;font-size:12.5px;color:var(--fg-50);margin-top:4px;transition:color .2s}
+.sgmodal .sgmaybe:hover{color:#fff}
+/* 2026-09-25 (card gate-step-2-cloudflare-email): "Already signed up? Sign in" toggle + its
+   email->code mini-flow — same visual language as .sgmaybe/.sgform, kept as separate rules since
+   .sgsigninbox is a sibling of <form id="sgform"> (its own inputs/button/back link), not inside it. */
+.sgmodal .sgsignin{align-self:center;font-size:12.5px;color:var(--fg-50);margin-top:14px;transition:color .2s;background:none;border:none;cursor:pointer;padding:0}
+.sgmodal .sgsignin:hover{color:#fff}
+.sgmodal .sgsigninbox{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+/* same specificity bug as ".sgmodal form" above — #sgsigninbox is shown/hidden with the [hidden]
+   attribute from app.js and needs an equal-or-higher-specificity override to actually take effect. */
+.sgmodal .sgsigninbox[hidden]{display:none}
+.sgmodal .sgsigninbox input{height:44px;padding:0 16px;border-radius:9999px;border:1px solid var(--line-15);background:var(--fill-03);font-size:14px;color:#fff;outline:none;transition:border-color .2s,background .2s}
+.sgmodal .sgsigninbox input:focus{border-color:rgba(210,245,70,.6);background:rgba(210,245,70,.04)}
+.sgmodal .sgsigninbox input::placeholder{color:var(--fg-35)}
+/* Confirm-email toast (brief item 3, "Email confirmed") — top-center, auto-dismiss; reuses the
+   modal's dark-glass look rather than inventing a second visual language on this page. */
+.toast{position:fixed;top:18px;left:50%;transform:translateX(-50%) translateY(-12px);z-index:80;padding:12px 20px;border-radius:9999px;background:linear-gradient(135deg,rgba(18,18,18,.96),rgba(10,10,10,.92));border:1px solid rgba(210,245,70,.35);color:#fff;font-size:13.5px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s var(--ease)}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.gated{filter:blur(6px);pointer-events:none;user-select:none}
+.linklike{background:none;border:none;color:var(--lime);text-decoration:underline;font:inherit;padding:0;margin-left:6px;cursor:pointer}
+/* 2026-09-28 (card categories-pages): newsletter opt-in under the "see all categories" gate —
+   its own unticked box, only shown for that gate (app.js sgShow). */
+.sgnl{display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.4;color:var(--fg-60);cursor:pointer;padding:2px 4px}
+.sgnl[hidden]{display:none}
+.sgnl input{width:16px;height:16px;margin-top:1px;flex:none;accent-color:var(--lime);cursor:pointer}
+
+/* ---------- category filter (card categories-pages, 2026-09-28) ---------- */
+.subchips{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line-08)}
+.subchips:empty{display:none}
+.chip.sub{font-size:11.5px;padding:5px 10px}
+/* locked = the "see all categories" gate, a UX overlay only: the chip still shows its name and
+   count; a click opens the email gate instead of filtering. */
+.chip.locked{color:var(--fg-40);border-style:dashed;background:transparent}
+.chip.locked:hover{color:var(--fg-70)}
+.chip .lk{width:11px;height:11px;flex:none;opacity:.7}
+/* facet_counts_1006: an option with 0 ads for this search + filters stays in place, greyed, not clickable (disabled). */
+.chip.zero,.seg button.zero,.brow.zero{opacity:.4;cursor:default;pointer-events:none}
+.catlinks{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:10px}
+.catunlock{font-size:12px;color:var(--lime);text-align:left;padding:0}
+.catunlock[hidden]{display:none}
+.catunlock:hover{text-decoration:underline}
+/* launch_ui_1001: "More" toggle after the first 8 categories; the closed "More filters" group; the filters button count;
+   the page-type pill on a card; the phone's first-screen row of landing page types (scrolls inside its own box). */
+.chip.more-t{color:var(--lime);border-color:rgba(210,245,70,.35);background:transparent}
+details.moref{padding:12px 0 0}
+details.moref > summary{list-style:none;cursor:pointer;margin-bottom:0;font-size:10px}
+details.moref > summary::-webkit-details-marker{display:none}
+details.moref > summary .mf-arrow::after{content:"+";font-size:14px;color:var(--fg-50);letter-spacing:0}
+details.moref[open] > summary .mf-arrow::after{content:"\2212"}
+details.moref[open] > summary{margin-bottom:4px}
+details.moref > .sec{border-top:none;padding-top:8px}
+#fcount{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;border-radius:9999px;background:var(--lime);color:#000;font-size:11px;font-weight:600;padding:0 5px}
+#fcount:empty{display:none}
+.card .tag.pt{color:var(--fg-70);border-color:var(--line-15)}
+.ptrow{display:flex;flex-wrap:wrap;gap:8px;flex:0 0 100%;min-width:0;max-width:100%}
+.ptrow .chip{font-size:13px;padding:8px 14px}
+
+/* ---------- responsive ---------- */
+@media(max-width:1100px){:root{--rail:236px}}
+@media(max-width:860px){
+  .shell{grid-template-columns:1fr}
+  .rail{position:fixed;left:0;right:0;bottom:0;top:auto;height:min(78vh,640px);z-index:45;border-right:none;border-top:1px solid var(--line-15);border-radius:24px 24px 0 0;background:rgba(12,12,12,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transform:translateY(105%);transition:transform .5s var(--ease);padding:16px 20px 32px}
+  .rail{animation:none}
+  .rail.on{transform:none}
+  .filters-btn{display:inline-flex}
+  #filters-btn{position:relative;padding:0 14px;height:40px;justify-content:center;flex:none;gap:6px;font-size:14px}
+  .wordmark img{height:18px}
+  .nav-in{position:relative}
+  .views button{padding:7px 10px;font-size:12px}
+  .wordmark .app{display:none}
+  .nav-in{gap:10px;padding:0 14px}
+  /* 2026-09-25 (Marcin: "search on mobile on the top - main thing to interact with"): on phones the
+     search box is always visible as a full-width second row of the sticky header, instead of a
+     magnifier icon that opened an overlay. The first-screen headline + hint line are hidden (.m-hide). */
+  .nav{height:auto}
+  .nav-in{flex-wrap:wrap;row-gap:10px;padding-top:10px;padding-bottom:12px}
+  /* lane A (2026-09-30): the filters button sits beside the search box on row 2, so row 1 has room
+     for Ad library · Categories · Board · Get ads → at 360px */
+  #filters-btn{margin-left:0;order:11;height:46px}
+  .nl-getads{display:inline;margin-left:auto;font-size:12.5px}
+  .nav .nl-saved{display:none}
+  .search{order:10;flex:1 1 calc(100% - 130px);min-width:0;max-width:none;height:46px;padding:0 14px}
+  .search input{font-size:16px}
+  .m-hide{display:none}
+  .count{display:none}
+  .refresh-note{display:none}
+  .search kbd{display:none}
+  .main{padding:16px 14px 100px}
+  .cols{gap:10px}.col{gap:10px}
+  /* 2026-09-29 (Marcin on iPhone: "the image shouldnt be sticky... not much space to read"):
+     on phones the whole panel scrolls as one page (image, then details) instead of a fixed
+     52vh image pane over a small scrolling body. The X gives way to the sticky "Back to ads" bar. */
+  .panel{top:0;right:0;bottom:0;left:0;width:100%;border-radius:0;display:block;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;transform:translateY(100%);border:none}
+  .pimg{padding:16px;max-height:none;overflow:visible}
+  .pbody{padding:16px 16px 32px;overflow:visible}
+  .pclose{display:none}
+  .pback{display:flex;align-items:center;gap:6px;position:sticky;top:0;z-index:6;width:100%;min-height:52px;padding:calc(8px + env(safe-area-inset-top,0px)) 16px 8px 10px;background:rgba(10,10,10,.94);border-bottom:1px solid var(--line-08);color:#fff;font-size:16px;font-weight:600;text-align:left}
+  .pback svg{width:22px;height:22px;color:var(--lime);flex:none}
+  .pstat .s .v{font-size:16px}
+  .wrow .card{flex-basis:170px}
+  .bar h1{font-size:18px}
+  .sort{margin-left:0}
+  /* copy_1001: the category row scrolls inside its own box (no page-wide sideways scroll) */
+  .catrow{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px;margin-right:-14px;padding-right:14px}
+  .catrow::-webkit-scrollbar{display:none}
+  .chip.cc{flex:none}
+  .ptrow{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px;margin-right:-14px;padding-right:14px}
+  .ptrow::-webkit-scrollbar{display:none}
+  .ptrow .chip{flex:none}
+  /* build queue item 4: header CTA hidden on phones (row is full); its filters-sheet twin shows
+     instead, at the bottom of the sheet next to the existing "Show N creatives" pill. */
+  .get-statics{display:none}
+  /* ux-nav: phone bar = wordmark | Ad library · Categories + the filters button (All brands stays
+     in the footer of the category/brand pages and in the filters sheet's links) */
+  .nl-brands{display:none}
+  .nl-lib{margin-left:0}
+  .viewbar{margin-bottom:12px}
+  .get-statics-mobile{display:flex;align-items:center;justify-content:center;width:100%;margin-top:8px}
+}
+@media(max-width:1320px) and (min-width:861px){.refresh-note{display:none}.nav .nl-saved .gsg-bl{display:none}}
+/* lane A (2026-09-30): the signed-out "Saved" link is icon-only below 1320px and gone below 1100px
+   on the library, whose bar also carries the search box and count */
+@media(max-width:1100px){.nav .nl-saved{display:none}}
+@media(max-width:1000px) and (min-width:861px){.count{display:none}}
+@media(max-width:360px){
+  .nav-in{gap:8px;padding-left:12px;padding-right:12px}
+  .wordmark img{height:17px}
+  .navlink{font-size:12.5px}
+  .nl-lib{padding-left:8px;margin-left:-2px}
+}
+/* card boards (2026-09-29): Save on every tile (top-right of the image, 44px hit area so a thumb
+   can hit it at 390px; a tap saves and never opens the ad) and in the ad panel, next to the
+   "Get ads like this for your brand" link. Saved = lime. */
+.card .savebtn{position:relative;flex:none;margin-left:auto;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;-webkit-tap-highlight-color:transparent}
+.card .savebtn::before{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--fill-05);border:1px solid var(--line-15);transition:background .2s,border-color .2s}
+.card .savebtn svg{position:relative;width:14px;height:14px;fill:none}
+.card .savebtn:hover::before{background:rgba(255,255,255,.1);border-color:rgba(210,245,70,.6)}
+.card .savebtn.on{color:var(--lime-ink)}
+.card .savebtn.on::before{background:var(--lime);border-color:var(--lime)}
+.card .savebtn.on svg{fill:currentColor}
+.card .savebtn:focus-visible{outline:2px solid var(--lime);outline-offset:-4px}
+.psave{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;margin-top:-8px}
+.psavebtn{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 16px;border-radius:9999px;border:1px solid var(--line-15);font-size:13.5px;font-weight:600;color:#fff;transition:background .2s,border-color .2s}
+.psavebtn svg{width:15px;height:15px;fill:none;color:var(--lime)}
+.psavebtn:hover{background:var(--fill-05);border-color:rgba(210,245,70,.5)}
+.psavebtn.on{background:var(--lime);border-color:var(--lime);color:var(--lime-ink)}
+.psavebtn.on svg{fill:currentColor;color:var(--lime-ink)}
+/* lane A (2026-09-30, walk finding 3): "Make this for my brand" = the primary, beside Save; gs_1002: the only CTA
+   (the free brief moved to the starter page). On phones the pair is a bar pinned to the panel's bottom. */
+.pmake{background:var(--lime);color:var(--lime-ink);font-weight:600;min-height:40px;border:none}
+.pmake:hover{background:#dcf86a;color:var(--lime-ink)}
+.pcat{color:var(--fg-60)}
+.pwrong{font-size:12px;color:var(--fg-40);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.2);padding:0}
+.pwrong:hover{color:#fff}
+.pwrong-ok{color:var(--lime)}
+.pbrand{flex-wrap:wrap;row-gap:4px}
+@media(max-width:860px){
+  .panel > .psave{position:sticky;bottom:0;z-index:7;margin:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(10,10,10,.96);border-top:1px solid var(--line-08);flex-wrap:nowrap}
+  .panel > .psave .pmake{flex:1}
+}
+/* brandq_1008: a search that names a brand ("native pet") gets the brand on top, its ads first, the rest under .bdiv */
+.bhit{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-bottom:16px;padding:14px 18px;border:1px solid rgba(210,245,70,.3);background:rgba(210,245,70,.05);border-radius:2px}
+.bhit-main{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;color:#fff;min-width:0}
+.bhit-k{font-size:11px;font-weight:600;color:var(--lime);letter-spacing:.06em;text-transform:uppercase}
+.bhit-name{font-size:20px;font-weight:600;letter-spacing:-.02em;overflow-wrap:anywhere}
+.bhit-n{font-size:14px;color:var(--fg-60)}
+.bhit-go{font-size:14px;font-weight:600;color:var(--lime)}
+.bhit-main:hover .bhit-go{text-decoration:underline;text-underline-offset:4px}
+.bhit-note,.bhit-also{font-size:13px;color:var(--fg-50)}
+.bhit-also a{color:var(--fg-70);text-decoration:underline;text-decoration-color:rgba(255,255,255,.25);text-underline-offset:3px}
+.bhit-also a:hover{color:var(--lime)}
+.bdiv{display:flex;align-items:center;gap:14px;margin:28px 0 16px;font-size:13px;font-weight:600;color:var(--fg-60)}
+.bdiv::before,.bdiv::after{content:"";flex:1;height:1px;background:var(--line-15)}
+.bdiv span{flex:none;max-width:80%;overflow-wrap:anywhere;text-align:center}
+@media(max-width:860px){.bhit{padding:12px 14px}.bhit-name{font-size:18px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="c3-noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.35 0"/>
+    <feComposite in2="SourceGraphic" operator="in" result="noise"/>
+    <feBlend in="SourceGraphic" in2="noise" mode="multiply"/>
+  </filter>
+  <filter id="c3-noise-bg"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/></filter>
+</svg>
+<div class="bgplate" aria-hidden="true"><div class="bloom b1"></div><div class="bloom b2"></div><div class="bloom b3"></div><div class="grain"></div></div>
+
+<header class="nav a-nav">
+  <div class="nav-in">
+    <!-- card ux-nav (2026-09-29): the same bar every page has (brand_pages.js siteNav) — keep the two
+         in step. The All ads / Winners switch moved down into .viewbar at the top of <main>. -->
+    <a class="wordmark" href="/" aria-label="goodstatics home"><img src="/ads/wordmark.svg" alt="goodstatics"></a>
+    <a class="navlink nl-lib" href="/ads/" aria-current="page">Ad library</a>
+    <a class="navlink nl-cats" href="/ads/categories">Categories</a>
+    <a class="navlink nl-brands" href="/ads/brands">All brands</a>
+    <!-- lane A (2026-09-30): the same "Saved" board link + phone "Get ads →" as brand_pages.js siteNav() -->
+    <a class="navlink nl-board nl-saved" id="gs-board-link" data-static="1" href="/ads/board" aria-label="Your saved ads"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span class="gsg-bl">Saved</span></a>
+    <a class="get-statics" href="/pricing?utm_source=statics-library&amp;utm_medium=header&amp;utm_campaign=get-statics">Get statics for your brand →</a>
+    <button type="button" class="search-btn" id="search-btn" aria-label="Open search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <label class="search" id="search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search headlines, copy, brands…" autocomplete="off" aria-label="Search headlines, copy, brands">
+      <button type="button" id="q-clear" class="q-clear" aria-label="Clear search">&times;</button>
+      <kbd>/</kbd>
+      <button type="button" class="search-cancel" id="search-cancel">Cancel</button>
+    </label>
+    <a class="nl-getads" href="/pricing?utm_source=statics-library&amp;utm_medium=phone-nav&amp;utm_campaign=get-statics&amp;utm_content=library">Get ads →</a>
+    <button class="ghost sm filters-btn" id="filters-btn" aria-label="Filters"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="txt">Filters</span><span id="fcount"></span></button>
+    <div class="count pending" id="count"><span class="dot"></span><b id="total"></b> unique ads</div>
+    <div class="refresh-note" id="refresh-note" title="The day of our last check of these ads" hidden></div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="rail a-rail" id="rail">
+    <div class="rail-head"><span class="kick">Filters</span><button id="clear-all">Clear all</button></div>
+
+    <!-- launch_ui_1001 (filter audit 1 Oct, tab 8baa8a7a): landing page type and awareness lead, then category (8 + More),
+         running for, brand (search only) and a closed "More filters" (format). Funnel stage, hook, native vs designed, the
+         image and template switches (?show_templates=1 still works) and the two "Browse all" links are gone. -->
+    <div class="sec" data-f="page_type"><div class="t"><span>Landing page type</span><button class="clr" data-clr="page_type">clear</button></div><div class="chips" id="c-page_type"></div></div>
+    <div class="sec" data-f="awareness"><div class="t"><span>Awareness</span><button class="clr" data-clr="awareness">clear</button></div><div class="chips" id="c-awareness"></div></div>
+
+    <div class="sec" data-f="category">
+      <div class="t"><span>Category</span><button class="clr" id="clr-cat">clear</button></div>
+      <div class="chips" id="c-vertical"></div>
+      <div class="chips subchips" id="c-topic"></div>
+      <div class="catlinks">
+        <button type="button" class="catunlock" id="cat-unlock" hidden>All categories are free. Add your email to open them →</button>
+      </div>
+    </div>
+
+    <div class="sec" data-f="days_band">
+      <div class="t"><span>Running for</span><button class="clr" data-clr="days_band">clear</button></div>
+      <div class="seg" id="seg-days"></div>
+    </div>
+
+    <div class="sec" data-f="brand">
+      <div class="t"><span>Brand</span><button class="clr" data-clr="brand">clear</button></div>
+      <div class="brand-search"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="color:rgba(255,255,255,.35)"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="bq" placeholder="Find a brand" autocomplete="off" aria-label="Find a brand"></div>
+      <div class="blist" id="blist"></div>
+    </div>
+
+    <details class="sec moref" id="more-filters">
+      <summary class="t"><span>More filters</span><span class="mf-arrow" aria-hidden="true"></span></summary>
+      <div class="sec" data-f="format_family"><div class="t"><span>Format family</span><button class="clr" data-clr="format_family">clear</button></div><div class="chips" id="c-format_family"></div></div>
+    </details>
+    <div style="padding-top:12px"><button class="pill sm filters-btn" id="filters-done" style="width:100%">Show <span id="fdone-n"></span> ads</button></div>
+    <a class="ghost sm cta-brand get-statics-mobile" href="/pricing?utm_source=statics-library&amp;utm_medium=header&amp;utm_campaign=get-statics">Get statics for your brand →</a>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="viewbar" hidden>
+      <div class="views" role="tablist">
+        <button id="v-grid" class="on" role="tab">All ads</button>
+        <button id="v-win" role="tab">Winners</button>
+      </div>
+    </div>
+    <div class="bar" id="bar"></div>
+    <div id="content">
+      <section class="nojs-intro" style="padding:24px 4px;max-width:720px;line-height:1.6">
+        <h1>Static ads running now</h1>
+        <p>A free library of real Facebook and Instagram static ads that brands are running now. Each ad shows the brand, how long it has been running, its awareness level and the landing page it sends people to. Filter by landing page type (product page, collection, brand landing page, advertorial or listicle, quiz, homepage), awareness level, category, running time and brand, or search headlines, copy and brands.</p>
+        <p><a href="/ads/categories">Browse every category</a> · <a href="/ads/lp">Browse by landing page type</a> · <a href="/ads/brands">All brands, A to Z</a> · <a href="/pricing">Get static ads made for your brand</a> · <a href="/llms.txt">A plain-text guide to this site</a></p>
+      </section>
+    </div>
+    <div class="sentinel" id="sentinel"></div>
+    <div class="more" id="more" hidden><span class="spin"></span> loading more</div>
+  </main>
+</div>
+
+<div class="veil" id="veil"></div>
+<!-- 2026-09-25 (Astra prelaunch review finding 7): `inert` starts on BOTH dialogs below — a
+     closed dialog's buttons/inputs (the review found the hidden #sgemail field reachable via
+     Tab from the open detail panel) are removed from the tab order and hit-testing in one step;
+     app.js's openDialog()/closeDialog() toggle it off/on as each one opens/closes. -->
+<aside class="panel" id="panel" aria-hidden="true" role="dialog" aria-modal="true" tabindex="-1" inert>
+  <div class="glow"></div>
+  <!-- 2026-09-25 (finding 7): moved OUT of #pbody's innerHTML (was regenerated top-of-scroll-
+       content on every openAd() call, `position:absolute` relative to #pbody which itself
+       `overflow-y:auto`s — so scrolling the detail body carried the X off-screen with it,
+       measured -459px phone / -829px desktop in the review). As a sibling of #pimg/#pbody here,
+       its nearest positioned ancestor is .panel (fixed, never scrolls), so it stays put; wired
+       once in app.js instead of per-open. -->
+  <button class="pclose" id="pclose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <!-- 2026-09-29 (Marcin, iPhone via LinkedIn: "hard to go back to previous ads... clicked the back
+       arrow and turns out it was to go back to linkedin"): in-app browsers put THEIR back/close arrow
+       top-left, so phones get our own bar that stays on top while the ad scrolls. Desktop keeps the X. -->
+  <button type="button" class="pback" id="pback"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Back to ads</button>
+  <div class="pimg" id="pimg"></div>
+  <div class="pbody" id="pbody"></div>
+</aside>
+
+<div class="sgveil" id="sgveil"></div>
+<!-- 2026-09-29 (card gate): gate.js draws this dialog's contents (join Worth Copying -> confirm ->
+     signed in, or sign in with a code). The old signup form + sign-in mini-flow markup is gone. -->
+<div class="sgmodal liquid-glass" id="sgmodal" role="dialog" aria-modal="true" aria-label="Join Worth Copying" aria-hidden="true" inert></div>
+
+<div class="toast" id="toast"></div>
+<script src="/ads/track.js" defer></script>
+<script src="/ads/clarity.js" defer></script>
+<script src="/ads/gate.js"></script>
+<script src="/ads/formats.js"></script>
+<script src="/ads/app.js"></script>
+</body>
+</html>

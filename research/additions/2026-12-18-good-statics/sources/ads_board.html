@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your board | goodstatics</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/ads/brand.css">
+<!-- card boards (2026-09-29): a signed-in person's saved ads (GET /ads/api/saved), with remove
+     buttons and "Get these made for my brand" (-> /ads/starter/brief?from=board). A static page:
+     the assets layer serves it at /ads/board, so wrangler.toml's run_worker_first needs no entry. -->
+<style>
+.bhead{padding:40px 0 8px;display:flex;flex-direction:column;gap:12px}
+.bhead .sub{font-size:14.5px;color:var(--fg-60);line-height:1.5;max-width:640px}
+.bmoney{margin:22px 0 28px}
+.bmoney[hidden],.bempty[hidden],.bsignin[hidden],#bgrid[hidden]{display:none}
+.bmoney .pill{flex:none}
+.bmoney .fine{font-size:12.5px;color:var(--fg-50);margin-top:6px}
+.bcard .im a{display:block}
+.bcard .im .ph{aspect-ratio:1;display:flex;align-items:center;justify-content:center;padding:16px;text-align:center;font-size:12px;color:var(--fg-50)}
+.bcard .meta{gap:8px}
+.bcard .rm{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;min-height:40px;margin-top:2px;padding:0 14px;border-radius:9999px;border:1px solid var(--line-15);font-size:12.5px;font-weight:500;color:var(--fg-70);transition:border-color .2s,color .2s,background .2s}
+.bcard .rm:hover{border-color:#ff8a8a;color:#ffb3b3;background:rgba(255,120,120,.06)}
+.bcard .rm svg{width:12px;height:12px}
+.bcard.removing{opacity:.4;pointer-events:none;transition:opacity .2s}
+.bempty,.bsignin{margin:28px 0;padding:32px 28px;border-radius:20px;border:1px solid var(--line-08);background:rgba(15,15,15,.55);display:flex;flex-direction:column;gap:14px;align-items:flex-start;max-width:640px}
+.bempty h2,.bsignin h2{font-size:22px}
+.bempty p,.bsignin p{font-size:14.5px;line-height:1.6;color:var(--fg-60)}
+.bempty .how{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--fg-70)}
+.bempty .how .ic{flex:none;width:32px;height:32px;border-radius:50%;background:rgba(0,0,0,.55);border:1px solid var(--line-15);display:flex;align-items:center;justify-content:center}
+.bempty .how .ic svg{width:14px;height:14px}
+.bload{padding:40px 0;color:var(--fg-50);font-size:14px}
+/* gs_1002: share your board (owner) + the read-only shared board (/ads/b/<token>) */
+.bshare[hidden],.bsharebtn[hidden],.bsharebox[hidden],.bshared[hidden]{display:none}
+.bshare{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.bsharebtn{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:9999px;border:1px solid var(--line-15);font-size:13.5px;font-weight:500;color:var(--fg);background:transparent;cursor:pointer}
+.bsharebtn:hover{border-color:rgba(210,245,70,.5);color:var(--lime)}
+.bsharebtn svg{width:14px;height:14px}
+.bsharebox{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:640px;width:100%}
+.bsharebox input{flex:1 1 260px;min-width:0;min-height:40px;padding:0 14px;border-radius:12px;border:1px solid var(--line-15);background:rgba(0,0,0,.4);color:var(--fg);font:inherit;font-size:13.5px}
+.bsharebox .pill{min-height:40px}
+.bshareoff{font-size:12.5px;color:var(--fg-50);text-decoration:underline;text-underline-offset:3px;background:none;border:none;padding:6px 0;cursor:pointer}
+.bshared{margin:22px 0 28px}
+.bshared .acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+/* gs_1004: a members'-category ad on a shared board seen signed out: a placeholder (no image is requested) + the
+   offer; and the in-page view of a saved ad that is no longer running */
+.bcard .im button{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;color:inherit;font:inherit;text-align:inherit}
+.lockt{position:relative;aspect-ratio:4/5;overflow:hidden;isolation:isolate}
+.lockbg{position:absolute;inset:-20%;background:radial-gradient(40% 35% at 30% 30%,hsla(var(--h),55%,62%,.75),transparent 70%),radial-gradient(45% 40% at 72% 62%,hsla(calc(var(--h) + 50),50%,55%,.65),transparent 70%),radial-gradient(35% 30% at 40% 85%,hsla(calc(var(--h) + 180),40%,70%,.45),transparent 70%),#1a1a1a;filter:blur(18px)}
+.lockov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;text-align:center;background:rgba(0,0,0,.28)}
+.lockov b{font-size:15px;font-weight:600;color:var(--fg)}
+.lockov span:last-child{font-size:12.5px;line-height:1.4;color:var(--fg-70)}
+.lockic{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.55);border:1px solid rgba(210,245,70,.5);color:var(--lime)}
+.lockic svg{width:17px;height:17px}
+.lockt:hover .lockic,.lockt:focus-visible .lockic{background:var(--lime);color:#0b0b0b}
+.bview{max-width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:0;border-radius:18px;border:1px solid var(--line-15);background:#111;color:var(--fg);overflow:auto}
+.bview::backdrop{background:rgba(0,0,0,.72)}
+.bview .bvimg img{display:block;width:100%;height:auto}
+.bview .bvimg .ph{padding:48px 16px;text-align:center;font-size:13px;color:var(--fg-50)}
+.bview .bvtxt{padding:14px 18px 18px;display:flex;flex-direction:column;gap:6px}
+.bview .bvname{font-weight:600;font-size:15px}
+.bview .bvhl{font-size:14px;color:var(--fg-70);line-height:1.45}
+.bview .bvhl:empty{display:none}
+.bview .bvnote{font-size:13px;color:var(--fg-50);line-height:1.5}
+.bview .bvnote b{color:var(--fg-70);font-weight:600}
+.bview .bvx{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-15);background:rgba(0,0,0,.6);color:var(--fg);font-size:20px;line-height:1;cursor:pointer}
+@media(max-width:860px){.bhead{padding:24px 0 4px}.bmoney{margin:16px 0 20px}.bmoney .pill{width:100%}.bempty,.bsignin{padding:24px 20px}}
+</style>
+<script src="/ads/track.js" defer></script>
+<script src="/ads/clarity.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="c3-noise-bg"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/></filter>
+</svg>
+<div class="bgplate" aria-hidden="true"><div class="bloom b1"></div><div class="bloom b2"></div><div class="grain"></div></div>
+<header class="nav a-nav">
+  <div class="nav-in">
+    <!-- same bar as brand_pages.js siteNav(); gate.js adds "Board (N)" after All brands -->
+    <a class="wordmark" href="/" aria-label="goodstatics home"><img src="/ads/wordmark.svg" alt="goodstatics"></a>
+    <a class="navlink nl-lib" href="/ads/">Ad library</a>
+    <a class="navlink nl-cats" href="/ads/categories">Categories</a>
+    <a class="navlink nl-brands" href="/ads/brands">All brands</a>
+    <!-- lane A (2026-09-30): same "Saved" link + phone "Get ads →" as brand_pages.js siteNav() -->
+    <a class="navlink nl-board nl-saved" id="gs-board-link" data-static="1" href="/ads/board" aria-label="Your saved ads" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span class="gsg-bl">Saved</span></a>
+    <a class="back nl-getads" href="/pricing?utm_source=statics-library&amp;utm_medium=phone-nav&amp;utm_campaign=get-statics&amp;utm_content=board">Get ads →</a>
+  </div>
+</header>
+<main class="a-up">
+  <div class="bhead">
+    <h1>Your board</h1>
+    <p class="sub" id="bsub">The ads you saved from the library, on every device you sign in on.</p>
+    <div class="bshare" id="bshare" hidden>
+      <button type="button" class="bsharebtn" id="bsharebtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Share board</button>
+      <div class="bsharebox" id="bsharebox" hidden>
+        <input type="text" id="bshareurl" readonly aria-label="Your board's share link">
+        <button type="button" class="pill lime sm" id="bsharecopy">Copy link</button>
+        <button type="button" class="bshareoff" id="bshareoff">Stop sharing</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="bload" id="bload">Loading your board…</div>
+
+  <div class="ctabar bmoney" id="bmoney" hidden>
+    <p><b>Like these? We can make ads like them for your brand.</b> Send us these ads with a short brief. We'll email you back with what we'd make and the price: 10 ads for $497, or 100 a month for $1,997.</p>
+    <a class="pill lime" id="bgetmade" href="/ads/starter/brief?from=board&amp;utm_source=statics-library&amp;utm_medium=board&amp;utm_campaign=get-these-made">Get these made for my brand</a>
+  </div>
+
+  <div class="ctabar bshared" id="bshared" hidden>
+    <p><b>Like these? We make ads like them for your brand.</b> 10 static ads for $497, within 72 hours of your brief. Or save your own board of ads, free with your email.</p>
+    <div class="acts">
+      <a class="pill lime" id="bsharedmake" href="/ads/starter/?utm_source=statics-library&amp;utm_medium=shared-board&amp;utm_campaign=make-for-brand">Make these for my brand</a>
+      <button type="button" class="ghost sm" id="bsharedjoin">Start your own board</button>
+    </div>
+  </div>
+
+  <div class="grid" id="bgrid" hidden></div>
+
+  <div class="bempty" id="bempty" hidden>
+    <h2>Nothing saved yet</h2>
+    <div class="how"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></span><span>Tap the bookmark on any ad in the library, or <b>Save</b> when you open an ad.</span></div>
+    <p>Saved ads land here. Your board goes with your email, so it looks the same on your phone and your laptop.</p>
+    <a class="pill lime" href="/ads/">Browse the library</a>
+  </div>
+
+  <div class="bsignin" id="bsignin" hidden>
+    <h2>Sign in to see your board</h2>
+    <p>Save any ad in the library to your own board. It's free with your email, and it's the same board on every device you sign in on.</p>
+    <button type="button" class="pill lime" id="bsigninbtn">Sign in or join free</button>
+    <a class="ghost sm" href="/ads/">Browse the library</a>
+  </div>
+</main>
+<footer class="sitefoot">
+  <span>© goodstatics. A library of real Facebook &amp; Instagram static ads.</span>
+  <a href="/ads">Search the library</a>
+  <a href="/ads/categories">All categories</a>
+  <a href="/ads/brands">All brands</a>
+  <a href="/privacy">Privacy</a>
+  <nav class="sf-sections" aria-label="More from Good Statics"><a href="/ab-tests">A/B tests by brand</a><a href="/ad-formats">Ads by format</a><a href="/ad-awareness">Ads by awareness stage</a><a href="/landing-pages">Landing pages by brand</a><a href="/page-examples">Advertorials, listicles and quizzes</a><a href="/glp-1">GLP-1 seller ads</a><a href="/store-tech">Shopify themes by brand</a><a href="/worth-copying">Worth Copying</a><a href="/guides">Guides</a><a href="/static-ad-statistics">Static ad statistics</a><a href="/faq">FAQ</a><a href="/about">About</a></nav>
+</footer>
+
+<dialog class="bview" id="bview" aria-label="A saved ad that is no longer running">
+  <div class="bvimg"></div>
+  <div class="bvtxt"><div class="bvname"></div><div class="bvhl"></div>
+    <div class="bvnote"><b>No longer running.</b> The brand switched this ad off after it was saved, so it has no page in the library. This is the saved picture.</div></div>
+  <button type="button" class="bvx" aria-label="Close">×</button>
+</dialog>
+<div class="sgveil" id="sgveil"></div>
+<div class="sgmodal liquid-glass" id="sgmodal" role="dialog" aria-modal="true" aria-label="Join Worth Copying" aria-hidden="true" inert></div>
+<script src="/ads/gate.js"></script>
+<script src="/ads/formats.js"></script>
+<script src="/ads/board.js"></script>
+</body>
+</html>

@@ -3384,6 +3384,30 @@
           "bestFor": "A team lead setting a weekly screen check."
         }
       ]
+    },
+    "good-statics": {
+      "directAnswer": "The fastest way to use Good Statics for your brand is to start with ad and landing-page pairs, using only what this Static ad library listing documents.",
+      "intro": "How to use Good Statics for your brand, with Good Statics prompts for an ad and landing-page pass, a brand or format workflow, and a weekly offer check. The three prompts cover ad and landing-page pairs, static ads by brand or format, and offer changes after the click.",
+      "prompts": [
+        {
+          "title": "Ad and landing-page pairs",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Good Statics to ad and landing-page pairs?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nGood Statics (https://goodstatics.com/) pairs each static ad with its landing page. Listing: https://agentswipefile.com/resources/good-statics/. Some lists need a free email.\n\nWhat should I try first for [brand]?",
+          "howToUse": "Paste this into a Claude Project with your brand docs, or ChatGPT with memory; expect a first pass, plus questions if your context is missing.",
+          "bestFor": "DTC marketers choosing a first use of Good Statics."
+        },
+        {
+          "title": "Static ads by brand or format",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Good Statics to static ads by brand or format?\n\nI am making a [deliverable] for [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nGood Statics (https://goodstatics.com/) lets you browse static ads by brand or format. Listing: https://agentswipefile.com/resources/good-statics/. Browsing is free.\n\nGive me one workflow and a first version of [deliverable] in my words.",
+          "howToUse": "Paste this into a Claude Project with your brand docs, or ChatGPT with memory; expect one concrete workflow, plus questions if your context is missing.",
+          "bestFor": "A producer turning Good Statics into one asset for their brand."
+        },
+        {
+          "title": "Offer changes after the click",
+          "prompt": "Based on my company, brand, or what you know about me, how can I best apply Good Statics to offer changes after the click?\n\nI am [role] at [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nGood Statics (https://goodstatics.com/) shows the ad and the first screen after the click. Listing: https://agentswipefile.com/resources/good-statics/. A saved board needs a free email.\n\nPropose a weekly rhythm for [brand], and what a person checks.",
+          "howToUse": "Paste this into a Claude Project with your brand docs, or ChatGPT with memory; expect a small weekly routine, plus questions if your context is missing.",
+          "bestFor": "A marketing lead building a repeating Good Statics practice."
+        }
+      ]
     }
   }
 }

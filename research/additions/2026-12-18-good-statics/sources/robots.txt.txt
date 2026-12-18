@@ -1,0 +1,6 @@
+# A plain-text guide for AI agents: https://goodstatics.com/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://goodstatics.com/sitemap.xml
+Sitemap: https://goodstatics.com/sitemap-sections.xml

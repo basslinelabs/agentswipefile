@@ -1,0 +1,29 @@
+{
+  "screenshot": {
+    "sourceUrl": "https://goodstatics.com/",
+    "capturedAt": "2026-12-18",
+    "viewport": "1280x800",
+    "method": "headless Chrome",
+    "png": "media/good-statics-home-1280x800.png",
+    "pngSha256": "713374b6101fec6f3d479b73288acc5c6421a3f7be9a6d9c3ef118764907078c",
+    "webp": "/images/good-statics.webp",
+    "webpSha256": "81e0ff6b2638bcd1e6bee954bc57b20bcd6dece73fe802b8dd7c1313418d4f9f",
+    "webpBytes": 89840,
+    "thumbnail": "/images/thumbs/good-statics.webp",
+    "thumbnailSha256": "fd2d0c84f06a1148e4bd5ca3834abbda2f718ac34cb2d2f3de2444cd48e89503",
+    "width": 1280,
+    "height": 800,
+    "kind": "source-page preview"
+  },
+  "icon": {
+    "sourceUrl": "https://goodstatics.com/apple-touch-icon.png",
+    "sourcePage": "https://goodstatics.com/",
+    "alsoLinked": "https://goodstatics.com/favicon.ico",
+    "checkedAt": "2026-12-18T21:51:06.438693+00:00",
+    "icon": "/icons/good-statics-a37a3bc129.webp",
+    "width": 80,
+    "height": 80,
+    "sha256": "a37a3bc1298d0aa99b89715e550a6111e89779ca7d3a2e841c316df81be4f3b7",
+    "sourceSha256": "fbadede40d6dc38b163c350d35321bf5b6cbad039139cfdf10dac9f9452111fb"
+  }
+}

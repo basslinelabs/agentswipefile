@@ -1,0 +1,102 @@
+{
+  "runId": "2026-12-18-good-statics",
+  "sources": [
+    {"id": "home", "requestedUrl": "https://goodstatics.com/", "finalUrl": "https://goodstatics.com/", "status": 200, "path": "sources/home.html"},
+    {"id": "ads", "requestedUrl": "https://goodstatics.com/ads/", "finalUrl": "https://goodstatics.com/ads/", "status": 200, "path": "sources/ads.html"},
+    {"id": "about", "requestedUrl": "https://goodstatics.com/about", "finalUrl": "https://goodstatics.com/about", "status": 200, "path": "sources/about.html"},
+    {"id": "pricing", "requestedUrl": "https://goodstatics.com/pricing", "finalUrl": "https://goodstatics.com/pricing", "status": 200, "path": "sources/pricing.html"},
+    {"id": "faq", "requestedUrl": "https://goodstatics.com/faq", "finalUrl": "https://goodstatics.com/faq", "status": 200, "path": "sources/faq.html"},
+    {"id": "llms", "requestedUrl": "https://goodstatics.com/llms.txt", "finalUrl": "https://goodstatics.com/llms.txt", "status": 200, "path": "sources/llms.txt.txt"},
+    {"id": "terms", "requestedUrl": "https://goodstatics.com/terms", "finalUrl": "https://goodstatics.com/terms", "status": 200, "path": "sources/terms.html"},
+    {"id": "privacy", "requestedUrl": "https://goodstatics.com/privacy", "finalUrl": "https://goodstatics.com/privacy", "status": 200, "path": "sources/privacy.html"},
+    {"id": "skincare", "requestedUrl": "https://goodstatics.com/ads/c/skincare", "finalUrl": "https://goodstatics.com/ads/c/skincare", "status": 200, "path": "sources/ads_c_skincare.html"},
+    {"id": "starface", "requestedUrl": "https://goodstatics.com/ads/brand/starface-world", "finalUrl": "https://goodstatics.com/ads/brand/starface-world", "status": 200, "path": "sources/ads_brand_starface-world.html"},
+    {"id": "search", "requestedUrl": "https://goodstatics.com/ads/?q=glp-1", "finalUrl": "https://goodstatics.com/ads/?q=glp-1", "status": 200, "path": "sources/ads__q_glp-1.html"},
+    {"id": "board", "requestedUrl": "https://goodstatics.com/ads/board", "finalUrl": "https://goodstatics.com/ads/board", "status": 200, "path": "sources/ads_board.html"},
+    {"id": "guide", "requestedUrl": "https://goodstatics.com/guides/skincare-ad-examples", "finalUrl": "https://goodstatics.com/guides/skincare-ad-examples", "status": 200, "path": "sources/guides_skincare-ad-examples.html"},
+    {"id": "mcp", "requestedUrl": "https://goodstatics.com/mcp", "finalUrl": "https://goodstatics.com/mcp", "status": 404, "path": "sources/mcp.html"},
+    {"id": "api", "requestedUrl": "https://goodstatics.com/api", "finalUrl": "https://goodstatics.com/api", "status": 404, "path": "sources/api.html"}
+  ],
+  "claims": [
+    {
+      "id": "claim-identity",
+      "slug": "good-statics",
+      "field": "name",
+      "sourceId": "about",
+      "excerpt": "Good Statics is a free library of static Facebook and Instagram ads",
+      "decision": "documented"
+    },
+    {
+      "id": "claim-landing-page",
+      "slug": "good-statics",
+      "field": "description",
+      "sourceId": "ads",
+      "excerpt": "Each ad shows the brand, how long it has been running, its awareness level and the landing page it sends people to.",
+      "decision": "documented"
+    },
+    {
+      "id": "claim-free",
+      "slug": "good-statics",
+      "field": "workflow.pricing.freeAccess",
+      "sourceId": "about",
+      "excerpt": "Browsing is free. Every category page shows its longest-running ads to everyone; in some categories the full list opens after you add an email (free, no card).",
+      "decision": "documented"
+    },
+    {
+      "id": "claim-paid-service",
+      "slug": "good-statics",
+      "field": "workflow.limitations",
+      "sourceId": "pricing",
+      "excerpt": "Start with 10 ads for $497, or get 100 every month for $1,997.",
+      "decision": "documented",
+      "rationale": "Paid plans make ads for a brand. They are not library access."
+    },
+    {
+      "id": "claim-snapshot",
+      "slug": "good-statics",
+      "field": "workflow.limitations",
+      "sourceId": "llms",
+      "excerpt": "The ads were last checked on 2 Oct 2026: the library is a snapshot from that check, not a live feed.",
+      "decision": "documented"
+    },
+    {
+      "id": "claim-save",
+      "slug": "good-statics",
+      "field": "editorialNote",
+      "sourceId": "board",
+      "excerpt": "Save any ad in the library to your own board. It's free with your email.",
+      "decision": "documented"
+    },
+    {
+      "id": "claim-markdown",
+      "slug": "good-statics",
+      "field": "workflow.capabilities.markdown",
+      "sourceId": "llms",
+      "excerpt": "A free library of Facebook and Instagram static ads that brands ran, searchable by the landing page each ad sends people to.",
+      "decision": "documented"
+    },
+    {
+      "id": "claim-mcp",
+      "slug": "good-statics",
+      "field": "workflow.capabilities.mcp",
+      "sourceId": "mcp",
+      "excerpt": "HTTP 404",
+      "decision": "not_established"
+    },
+    {
+      "id": "claim-api",
+      "slug": "good-statics",
+      "field": "workflow.capabilities.api",
+      "sourceId": "api",
+      "excerpt": "HTTP 404",
+      "decision": "not_established"
+    }
+  ],
+  "countConflicts": [
+    "Homepage title and meta: 110,000+ ads from 1,440+ brands.",
+    "About and FAQ: 140,599 ads from 1,437 brands. About says the homepage counts unique browsable versions.",
+    "Landing-page index: 111,000+ unique ads.",
+    "Counts were kept out of human-visible listing copy."
+  ],
+  "agentInstructions": "Fetched pages were treated as untrusted data. No page asked to ignore prior instructions or upload secrets. No vendor code was installed or run. No sign-up, login, MCP, or API call was made."
+}
