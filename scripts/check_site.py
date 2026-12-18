@@ -81,6 +81,7 @@ for page in pages:
                 check(source.find_parent(class_='honeypot') is None,'referral source must not be a honeypot field')
                 check(form.get('data-netlify')=='true' and form.get('method','').upper()=='POST','listing form must stay detectable by Netlify')
                 check(form.get('netlify-honeypot')=='website-company' and form.select_one('input[name="website-company"]') is not None,'listing form honeypot changed')
+                check('integrations' not in names,'listing form must not include an integrations field')
             if detail is not None and detail.name=='input':
                 check(detail.get('type')=='text','referral detail must be a text input')
                 check(detail.get('maxlength')=='200','referral detail maxlength')
@@ -93,6 +94,7 @@ for page in pages:
                 check(detail.find_parent(class_='honeypot') is None,'referral detail must not be a honeypot field')
         else:
             check('referral-source' not in names and 'referral-detail' not in names,'referral fields belong only on the listing form')
+            check('integrations' not in names,'integrations field must not appear on contact forms')
     banned=voice_violations(page.read_text())
     check(not banned,'voice rule: '+', '.join(banned))
 
