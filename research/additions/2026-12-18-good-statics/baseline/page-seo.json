@@ -1,0 +1,111 @@
+{
+  "/libraries/emails/": {
+    "title": "Email design inspiration",
+    "description": "Email design inspiration is a set of campaign archives and lifecycle examples. Pick by the job the message does, from a welcome to a launch.",
+    "h1": "Email design inspiration for campaigns"
+  },
+  "/libraries/ugc/": {
+    "title": "UGC examples",
+    "description": "UGC examples are creator videos and posts you study before you write an original brief.",
+    "h1": "UGC examples"
+  },
+  "/guides/email-inspiration-by-campaign/": {
+    "description": "Start with email design inspiration for the campaign job, such as a welcome or a product launch.",
+    "published": "2026-10-23",
+    "modified": "2026-12-11"
+  },
+  "/guides/choose-ad-inspiration/": {
+    "image": "/images/built-with/og-choose-ad-inspiration.jpg",
+    "imageAlt": "Where to find your next ad reference: official ad libraries, swipe-file tools and creative-strategy collections.",
+    "figure": {
+      "src": "/images/built-with/explainer-choose-ad-inspiration.webp",
+      "width": 1200,
+      "height": 760,
+      "alt": "Three research questions mapped to three source types (official ad libraries, swipe-file tools, creative-strategy collections), then one brief built from three comparable references.",
+      "caption": "Three questions, three source types, one brief."
+    },
+    "published": "2026-10-23",
+    "modified": "2026-10-23"
+  },
+  "/guides/design-md/": {
+    "image": "/images/built-with/og-design-md.jpg",
+    "imageAlt": "DESIGN.md: a YAML token block and Markdown sections for the fictional Northwind Pantry brand.",
+    "figure": {
+      "src": "/images/built-with/explainer-design-md.webp",
+      "width": 1200,
+      "height": 760,
+      "alt": "Anatomy of a DESIGN.md: YAML tokens, then eight sections in fixed order (Overview to Do's and Don'ts), with lint, export and status notes.",
+      "caption": "YAML tokens, then eight sections in order."
+    },
+    "published": "2026-10-27",
+    "modified": "2026-12-11"
+  },
+  "/libraries/design/": {
+    "image": "/images/built-with/og-libraries-design.jpg",
+    "imageAlt": "Design and visual reference libraries, grouped by the job each one does.",
+    "figure": {
+      "src": "/images/built-with/explainer-libraries-design.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Design libraries grouped by job: galleries, systems, identity, agent context, and code repos. Code repos are marked review before installing.",
+      "caption": "Design libraries grouped by job."
+    }
+  },
+  "/guides/ugc-reference-to-brief/": {
+    "description": "UGC examples show the opening, product, and close so a new brief does not reuse the creator's footage.",
+    "published": "2026-10-23",
+    "modified": "2026-12-11"
+  },
+  "/guides/sms-marketing-examples/": {
+    "published": "2026-11-13",
+    "modified": "2026-12-11"
+  },
+  "/guides/agent-skills-directory/": {
+    "published": "2026-10-29",
+    "modified": "2026-12-11"
+  },
+  "/guides/mobbin-mcp/": {
+    "published": "2026-12-10",
+    "modified": "2026-12-14"
+  },
+  "/guides/claude-skills-for-marketing/": {
+    "published": "2026-10-27",
+    "modified": "2026-12-11"
+  },
+  "/guides/ad-swipe-file/": {
+    "published": "2026-10-27",
+    "modified": "2026-12-11"
+  },
+  "/guides/design-inspiration-mcp/": {
+    "published": "2026-10-27",
+    "modified": "2026-12-14"
+  },
+  "/guides/frontend-design-skill/": {
+    "published": "2026-10-27",
+    "modified": "2026-12-11"
+  },
+  "/guides/claude-design/": {
+    "published": "2026-12-15",
+    "modified": "2026-12-15"
+  },
+  "/guides/stitch-cli-design-skills/": {
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
+  },
+  "/guides/mobbin-alternatives/": {
+    "published": "2026-10-27",
+    "modified": "2026-12-14"
+  },
+  "/guides/what-is-a-swipe-file/": {
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "/guides/facebook-ad-examples/": {
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "/guides/creative-brief-template/": {
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  }
+}

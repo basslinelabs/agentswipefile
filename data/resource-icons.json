@@ -922,5 +922,14 @@
     "height": 80,
     "sha256": "8dfbd7012dd0fee0b90b1566b6f42131339a573f193d744641779fcd5e5c3f0c",
     "note": "Official icon.svg linked from the homepage. The dark-mode media query was removed locally so the tile stays #121212 and the mark stays white, then rasterized to 80x80 WebP. The SVG has no external references."
+  },
+  "good-statics": {
+    "icon": "/icons/good-statics-a37a3bc129.webp",
+    "sourceUrl": "https://goodstatics.com/apple-touch-icon.png",
+    "sourcePage": "https://goodstatics.com/",
+    "checkedAt": "2026-12-18T21:51:06.438693+00:00",
+    "width": 80,
+    "height": 80,
+    "sha256": "a37a3bc1298d0aa99b89715e550a6111e89779ca7d3a2e841c316df81be4f3b7"
   }
 }

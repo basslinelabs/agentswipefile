@@ -1,0 +1,72 @@
+# GoodStatics
+
+> A free library of Facebook and Instagram static ads that brands ran, searchable by the landing page each ad sends people to, awareness level, category and topic. The ads were last checked on 2 Oct 2026: the library is a snapshot from that check, not a live feed. We also make static ads for brands: 10 ads for $497, or 100 a month for $1,997.
+
+The library shows each ad with the brand, how long it has been running, its awareness level and the page it links to. Browsing is free. Every category page shows its longest-running ads to everyone; in some categories the full list opens after you add an email (free, no card). Ads belong to the brands named on them; we show them for research.
+
+## The library
+- [Search the ad library](https://goodstatics.com/ads/): every ad, with filters for landing page type, awareness level, category, running time and brand. Add `?q=<words>` to search headlines, copy and brands.
+- Search as plain HTML: `https://goodstatics.com/ads/?q=<words>` (for example [GLP-1 ads](https://goodstatics.com/ads/?q=glp-1)) returns "N results for <words>" and the first 60 matching ads (brand, headline, format, days running, the page each ad sends people to), no JavaScript needed. Each ad links to its brand's page at `https://goodstatics.com/ads/brand/<brand>`.
+- [All categories](https://goodstatics.com/ads/categories): every category and topic, longest-running ads first.
+- [Ads by landing page type](https://goodstatics.com/ads/lp): product pages, collections, advertorials and listicles, quizzes, homepages.
+- [All brands, A to Z](https://goodstatics.com/ads/brands)
+
+## More on goodstatics.com
+- [A/B tests by brand](https://goodstatics.com/ab-tests): the A/B tests brands run on their own sites, with the before and after screens, by brand and by topic.
+- [Ads by format](https://goodstatics.com/ad-formats): static ad examples sorted by format, such as before and after, comparison chart, meme and testimonial card.
+- [Ads by awareness stage](https://goodstatics.com/ad-awareness): ad examples for each awareness stage, from unaware to most aware.
+- [Landing pages by brand](https://goodstatics.com/landing-pages): the pages each brand's ads send people to, with the first screen of each page.
+- [Advertorials, listicles and quizzes](https://goodstatics.com/page-examples): advertorials, listicles and quiz funnels that ads send people to, and what makes each one that kind of page.
+- [GLP-1 seller ads](https://goodstatics.com/glp-1): how GLP-1 and weight-loss telehealth sellers advertise: their ads counted by angle, and their sign-up quizzes screen by screen.
+- [Shopify themes by brand](https://goodstatics.com/store-tech): the Shopify theme each brand's store runs, read from the store's own page source, by brand and by theme.
+- [Worth Copying](https://goodstatics.com/worth-copying): short teardowns of ads, landing pages and A/B tests, each with the move to copy.
+- [Guides](https://goodstatics.com/guides): plain guides to finding ad examples, landing pages and long-running Facebook ads.
+- [Static ad statistics](https://goodstatics.com/static-ad-statistics): numbers counted from the library: formats, offers, proof, how long ads run and where they send people.
+- [FAQ](https://goodstatics.com/faq): answers about the library: categories, awareness levels, landing pages, how old the ads are and what is free.
+- [About](https://goodstatics.com/about): who runs Good Statics, where the ads come from and how old they are.
+
+## Categories
+- [Womenswear](https://goodstatics.com/ads/c/womenswear)
+- [Skincare](https://goodstatics.com/ads/c/skincare)
+- [Supplements & Vitamins](https://goodstatics.com/ads/c/supplements-general)
+- [Tech Accessories](https://goodstatics.com/ads/c/tech-accessories)
+- [Home](https://goodstatics.com/ads/c/home)
+- [Coffee & Tea](https://goodstatics.com/ads/c/coffee-tea)
+- [Activewear](https://goodstatics.com/ads/c/activewear)
+- [Pet](https://goodstatics.com/ads/c/pet)
+- [Menswear](https://goodstatics.com/ads/c/menswear)
+- [Baby & Kids](https://goodstatics.com/ads/c/baby-kids)
+- [Sports Nutrition](https://goodstatics.com/ads/c/sports-nutrition)
+- [Footwear](https://goodstatics.com/ads/c/footwear)
+- [Fitness Equipment](https://goodstatics.com/ads/c/fitness-equipment)
+- [Vision & Hearing](https://goodstatics.com/ads/c/vision-hearing)
+- [Sleep](https://goodstatics.com/ads/c/sleep)
+- [Women's Health](https://goodstatics.com/ads/c/womens-health)
+- [Jewelry & Accessories](https://goodstatics.com/ads/c/jewelry-accessories)
+- [Makeup & Cosmetics](https://goodstatics.com/ads/c/makeup)
+- [Hair Care](https://goodstatics.com/ads/c/haircare)
+- [Furniture & Decor](https://goodstatics.com/ads/c/furniture-decor)
+- [Luggage & Travel](https://goodstatics.com/ads/c/luggage-travel)
+- [Gut Health](https://goodstatics.com/ads/c/gut-health)
+- [Fragrance](https://goodstatics.com/ads/c/fragrance)
+- [Men's Grooming](https://goodstatics.com/ads/c/mens-grooming)
+- [Drinkware & Coolers](https://goodstatics.com/ads/c/drinkware)
+- [Food & Snacks](https://goodstatics.com/ads/c/food-snacks)
+- [Telehealth](https://goodstatics.com/ads/c/telehealth)
+- [Meal Kits & Delivery](https://goodstatics.com/ads/c/meal-kits)
+- [Weight Loss & GLP-1](https://goodstatics.com/ads/c/weight-loss-glp1)
+- [Beverages](https://goodstatics.com/ads/c/beverages)
+- [Oral Care](https://goodstatics.com/ads/c/oral-care)
+- [Sexual Wellness](https://goodstatics.com/ads/c/sexual-wellness)
+
+## Static ads made for your brand
+- [Pricing](https://goodstatics.com/pricing): pick ads you like in the library and we build yours on the same ideas.
+- Starter pack: $497, one payment. 10 static ads for your brand, delivered within 72 hours of your brief, one round of changes. Nothing renews.
+- Monthly: $1,997 a month. 100 static ads a month in weekly batches of about 25, one brief at a time, cancel anytime.
+- If you upgrade to the monthly plan within 30 days, the $497 starter pack counts toward your first month.
+- More than 100 ads a month: email marcin@goodadvertorials.com.
+- [Start the starter pack](https://goodstatics.com/ads/starter/)
+
+## Related
+- [Worth Copying](https://www.worthcopying.com/): our free weekly email. One ad that's working, the page behind it, and what's worth taking.
+- [Good Advertorials](https://www.goodadvertorials.com/): our agency for presell pages (advertorials and listicles) with matched static ads.

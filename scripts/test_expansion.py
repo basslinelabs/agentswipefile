@@ -137,7 +137,7 @@ class ExpansionTests(unittest.TestCase):
  def test_all_candidates_have_evidence_and_local_media(self):
   manifest=json.loads((ROOT/'research/catalog-expansion-43/manifest.json').read_text())
   prior,repos_batch,design_batch=3,15,9
-  inbound=['adspy','cinematic-ui','provenhits','ugc-formats','inspicado']
+  inbound=['adspy','cinematic-ui','provenhits','ugc-formats','inspicado','good-statics']
   self.assertEqual(len(manifest),43);self.assertEqual(len(RES),len(BASE)+43+prior+repos_batch+design_batch+len(inbound))
   self.assertEqual(BY['adspy']['url'],'https://www.adspy.sh')
   self.assertEqual(BY['provenhits']['url'],'https://provenhits.com/')
@@ -189,6 +189,16 @@ class ExpansionTests(unittest.TestCase):
   self.assertNotIn('paidPlansAvailable',BY['inspicado']['workflow']['pricing'])
   self.assertTrue(BY['inspicado']['reviewBeforeInstalling'])
   self.assertNotIn('Review before installing',BY['inspicado']['editorialNote'])
+  self.assertEqual(BY['good-statics']['url'],'https://goodstatics.com/')
+  self.assertEqual(BY['good-statics']['categories'],['ads'])
+  self.assertEqual(BY['good-statics']['collections'],[])
+  self.assertEqual(BY['good-statics']['workflow']['capabilities']['mcp']['status'],'not_established')
+  self.assertEqual(BY['good-statics']['workflow']['capabilities']['api']['status'],'not_established')
+  self.assertEqual(BY['good-statics']['workflow']['capabilities']['markdown']['status'],'documented')
+  self.assertIs(BY['good-statics']['workflow']['integrations'][0]['connectionTested'],False)
+  self.assertIs(BY['good-statics']['workflow']['pricing']['freeAccess'],True)
+  self.assertFalse(BY['good-statics'].get('reviewBeforeInstalling',False))
+  self.assertNotIn('Review before installing',BY['good-statics']['editorialNote'])
   for e in manifest:
    r=BY[e['slug']]
    self.assertEqual(e['home']['status'],200)

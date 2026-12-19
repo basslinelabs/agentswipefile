@@ -471,7 +471,7 @@ def faq_html(faqs):
     return '<section><h2>FAQ</h2>' + ''.join(rows) + '</section>'
 
 def ads(B):
-    browse = ['the-artoo-swipe-file', 'sprites-ads-library', 'swipe-worthy', 'motion-creative-strategy-library', 'meta-ad-library', 'tiktok-creative-center-top-ads', 'billo-creative-insider']
+    browse = ['the-artoo-swipe-file', 'good-statics', 'sprites-ads-library', 'swipe-worthy', 'motion-creative-strategy-library', 'meta-ad-library', 'tiktok-creative-center-top-ads', 'billo-creative-insider']
     tools = ['foreplay', 'swipekit', 'gethookd', 'trendtrack']
     columns = ['name', 'free', 'save', 'mcp', 'api', 'clients', 'price']
     intro = '''<section><h2>Browse a library, or save your own</h2>
@@ -493,8 +493,8 @@ def ads(B):
         ('What is an ad swipe file?', 'An ad swipe file is a set of ads you study before writing a new brief. {{the-artoo-swipe-file.link}} describes DTC static ads by format, awareness level, and emotion. {{meta-ad-library.link}} is the official place to inspect ads a brand is running. Studying an ad is not permission to copy it.'),
         ('Where can I find good DTC ad examples for free?', '{{the-artoo-swipe-file.link}} documents a free email-gated library. {{sprites-ads-library.link}} documents a free reference library, with the parent product priced separately. {{meta-ad-library.link}} and {{tiktok-creative-center-top-ads.link}} document free access, and the pricing scope is not established. Pick the library that matches the ad you need to study.'),
         ('What is the best tool to save Facebook and Instagram ads?', '{{foreplay.link}} is the pick for saving paid-social references, and its summary lists Basic at the price on the record. {{swipekit.link}} is the pick for saving ads into boards, and its price is not established. {{gethookd.link}} is the pick for organizing boards. Check the current plan before you rely on a connector.'),
-        ('Is there a free alternative to Foreplay for saving ads?', 'A free browse library is not the same as a tool that saves your own file. {{meta-ad-library.link}} documents free access for looking up ads. A free way to save and tag your own ads is not established on these records.'),
-        ('Where can I find static ad examples for ecommerce brands?', '{{the-artoo-swipe-file.link}} is the DTC static-ad record. {{motion-creative-strategy-library.link}} is a creative-strategy library, and its pricing scope is the wider vendor product, so those prices are not a library fee. {{swipe-worthy.link}} is an annotated archive, and its price is not established.'),
+        ('Is there a free alternative to Foreplay for saving ads?', '{{good-statics.link}} saves ads to a board with a free email. {{meta-ad-library.link}} documents free access for looking up ads. A free browse library is not the same as a paid team swipe file.'),
+        ('Where can I find static ad examples for ecommerce brands?', '{{good-statics.link}} pairs Facebook and Instagram static ads with the landing page each ad opens. {{the-artoo-swipe-file.link}} studies DTC static ads by format and awareness level. {{swipe-worthy.link}} is an annotated archive.'),
         ('Can I connect my ad swipe file to ChatGPT or Claude?', 'Only where the record says so. {{foreplay.link}} names ChatGPT and Claude. {{gethookd.link}} names Claude, ChatGPT, Gemini, Cursor, and Perplexity. {{swipekit.link}} documents an MCP and an API and names no clients.'),
         ('Is it OK to copy ads from a swipe file?', 'No. Use a reference to study the structure, then write from your own product facts. The original advertiser keeps the copy, claims, and assets. An active ad does not show that it was profitable.'),
     ]
@@ -967,7 +967,7 @@ PAGES = [
 
 GROUPS = {
     '/guides/claude-skills-for-marketing/': [],
-    '/guides/ad-swipe-file/': ['the-artoo-swipe-file', 'sprites-ads-library', 'swipe-worthy', 'motion-creative-strategy-library', 'meta-ad-library', 'tiktok-creative-center-top-ads', 'billo-creative-insider', 'foreplay', 'swipekit', 'gethookd', 'trendtrack'],
+    '/guides/ad-swipe-file/': ['the-artoo-swipe-file', 'good-statics', 'sprites-ads-library', 'swipe-worthy', 'motion-creative-strategy-library', 'meta-ad-library', 'tiktok-creative-center-top-ads', 'billo-creative-insider', 'foreplay', 'swipekit', 'gethookd', 'trendtrack'],
     '/guides/design-inspiration-mcp/': ['inspicado', 'mobbin', 'inspo-mcp', 'a1-gallery', 'curated', 'details-so', 'one-page-love', 'landingfolio', 'refero', 'savee', 'devault-design-md', 'penpot', 'mcp-for-blender', 'mcp-reference-servers'],
     '/compare/remotion-vs-hyperframes/': ['remotion', 'hyperframes', 'video-shotcraft', 'lemo-opuscar', 'img2threejs'],
     '/compare/impeccable-vs-ui-ux-pro-max/': ['impeccable', 'ui-ux-pro-max', 'taste-skill', 'ui-skills', 'anthropic-skills', 'curated'],

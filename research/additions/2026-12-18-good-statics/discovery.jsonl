@@ -1,0 +1,3 @@
+{"tool":"direct fetch","query":"https://goodstatics.com/","retrievedAt":"2026-12-18","note":"Owner-supplied official URL. No discovery search was required."}
+{"tool":"web search","query":"site:goodstatics.com pricing OR MCP OR API OR about OR terms","retrievedAt":"2026-12-18","note":"Found pricing, about, and guides. No MCP or API docs."}
+{"tool":"direct fetch","query":"https://agentswipefile.com/catalog.json","retrievedAt":"2026-12-18","note":"Live catalog reachable. Good Statics absent."}

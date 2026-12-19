@@ -1,0 +1,30 @@
+{
+  "runId": "2026-12-18-good-statics",
+  "candidates": [
+    {
+      "name": "Good Statics",
+      "slug": "good-statics",
+      "canonicalUrl": "https://goodstatics.com/",
+      "aliases": ["GoodStatics", "goodstatics"],
+      "dedupe": "Not present in data/resources.json or the live catalog by name, slug, or host.",
+      "outcome": "added",
+      "reason": "Owner-approved inbound submission. Public pages show a free Facebook and Instagram static-ad library that pairs ads with landing pages. Distinct from The Artoo Swipe File, Sprites Ads Library, and Meta Ad Library.",
+      "guide": "Added to /guides/ad-swipe-file/ comparison, quick picks, and records.",
+      "evaluation": {
+        "taskFit": 3,
+        "contentDepth": 3,
+        "retrieval": 3,
+        "agentUsefulness": 2,
+        "distinctContribution": 3,
+        "notes": "Strong ads-library fit. llms.txt is public. No MCP or API."
+      },
+      "gates": {
+        "inScope": "pass",
+        "identity": "pass",
+        "duplicate": "pass",
+        "minimumEvidence": "pass",
+        "honestAccessAndMedia": "pass"
+      }
+    }
+  ]
+}
