@@ -24,7 +24,18 @@ SITE=os.environ.get('SITE_URL','https://agentswipefile.com').rstrip('/')
 RES=json.loads((ROOT/'data/resources.json').read_text())
 PUBLICATION=json.loads((ROOT/'data/publication.json').read_text())
 STUDIO_ORDER=['inspicado','mobbin','bassline','refero','posts-design','foreplay','really-good-emails','email-love','deck-gallery','getdesign-ai']
-RES=sorted(RES,key=lambda r:STUDIO_ORDER.index(r['slug']) if r['slug'] in STUDIO_ORDER else len(STUDIO_ORDER))
+
+def is_unavailable(record):
+ return record.get('status')=='unavailable'
+
+def show_featured(record):
+ return bool(record.get('featured')) and not is_unavailable(record)
+
+def listing_key(record):
+ order=STUDIO_ORDER.index(record['slug']) if record['slug'] in STUDIO_ORDER else len(STUDIO_ORDER)
+ return (1 if is_unavailable(record) else 0, order)
+
+RES=sorted(RES,key=listing_key)
 SUBCATEGORIES=json.loads((ROOT/'data/subcategories.json').read_text())
 COLLECTIONS=json.loads((ROOT/'data/collections.json').read_text())
 SECTION_TYPES=json.loads((ROOT/'data/section-types.json').read_text())
@@ -181,6 +192,28 @@ def write(path,content):
  p.parent.mkdir(parents=True,exist_ok=True)
  p.write_text(content,encoding='utf-8')
 
+TWINS=[]
+
+def publish_twin(stem, markdown, title, description, extra=None):
+ """Write the Markdown twin and a JSON twin with the same facts."""
+ text=markdown if str(markdown).endswith('\n') else markdown+'\n'
+ write(stem+'.md', text)
+ document={'url':SITE+stem+'/','title':title,'description':description,'markdownUrl':SITE+stem+'.md','jsonUrl':SITE+stem+'.json','markdown':text}
+ if extra:document.update(extra)
+ write(stem+'.json', json.dumps(document, indent=2, ensure_ascii=False)+'\n')
+ TWINS.append((stem+'.json', title))
+
+def checked_html(record):
+ day_value=record.get('lastChecked')
+ if not isinstance(day_value, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', day_value):return ''
+ label=date.fromisoformat(day_value).strftime('%b %d, %Y').replace(' 0',' ')
+ return f'<p class="r-checked">Checked <time datetime="{day_value}">{label}</time></p>'
+
+def unavailable_note(record):
+ if not is_unavailable(record):return ''
+ reason=display.public_text(record.get('reason') or '').strip() or 'This listing is unavailable.'
+ return f'<p class="r-unavailable">{E(reason)}</p>'
+
 def breadcrumbs(items):
  return '<nav class="breadcrumbs" aria-label="Breadcrumb">'+''.join((f'<a href="{E(url)}">{E(label)}</a>' if url else f'<span aria-current="page">{E(label)}</span>')+(icon('chevron',12) if i<len(items)-1 else '') for i,(label,url) in enumerate(items))+'</nav>'
 
@@ -286,11 +319,15 @@ def layout(title,description,body,path='/',schemas=None,noindex=False,catalog=Fa
   digest=hashlib.sha256((ROOT/'assets'/asset).read_bytes()).hexdigest()[:12]
   document=document.replace('/assets/'+asset,'/assets/'+asset+'?v='+digest)
  alternate=''
+ twin=''
  if path.startswith('/resources/') and path.endswith('/'):
-  alternate=f'<link rel="alternate" type="text/markdown" href="{SITE}{path.rstrip("/")}.md" title="Markdown resource guide">'
- elif markdown:
-  alternate=f'<link rel="alternate" type="text/markdown" href="{SITE}{path.rstrip("/")}.md" title="Markdown guide">'
+  twin=path.rstrip('/')
+  alternate=f'<link rel="alternate" type="text/markdown" href="{SITE}{twin}.md" title="Markdown resource guide">'
+ elif markdown and path.endswith('/'):
+  twin=path.rstrip('/')
+  alternate=f'<link rel="alternate" type="text/markdown" href="{SITE}{twin}.md" title="Markdown guide">'
  elif path=='/':alternate=f'<link rel="alternate" type="application/json" href="{SITE}/catalog.json" title="Structured resource catalog">'
+ if twin:alternate+=f'<link rel="alternate" type="application/json" href="{SITE}{twin}.json" title="JSON version">'
  if path=='/':alternate+='<meta name="google-site-verification" content="7uxZNYcKQfVPm_XPs_vyyQZQEgUGGnPOor3-XGwOvxc">'
  alternate+=f'<link rel="alternate" type="application/rss+xml" href="{SITE}/feed.xml" title="New on Agent Swipe File">'
  document=document.replace('</head>',alternate+'</head>')
@@ -407,7 +444,7 @@ def card(r,index=0):
  supported=[k for k,v in workflow.get('capabilities',{}).items() if v['status']=='documented']
  clients=[p['platform'].lower() for p in workflow.get('platforms',[]) if p.get('scope')=='resource']
  search=' '.join([r['name'],r['description'],r['kind']]+r['bestFor']+[CATEGORIES[c][0] for c in r['categories']]+supported+clients).lower()
- return f'''<article class="resource-card {'featured-card' if r['featured'] else ''}" data-resource="{r['slug']}" data-categories="{E(cat)}" data-search="{E(search)}" data-access="{'agent' if badges else 'browser'}" data-free="{'true' if workflow.get('pricing',{}).get('freeAccess') is True else 'false'}" data-capabilities="{E(chr(32).join(supported))}" data-platforms="{E(chr(32).join(clients))}" data-name="{E(r['name'].lower())}"><a class="card-open" href="/resources/{r['slug']}/" aria-label="Explore {E(r['name'])}"><span class="card-preview">{image(r,eager=index<2,priority=index==0,thumb=True)}{'<span class="feature-label">'+icon('spark',12)+' Featured</span>' if r['featured'] else ''}</span><span class="card-body"><span class="card-name-row"><span class="card-identity">{vendor_icon(r)}</span><span class="card-title"><h3>{E(r['name'])}</h3></span></span><p class="card-line">{E(r['description'])}</p></span></a><button class="save-button" type="button" data-save="{r['slug']}" aria-label="Save {E(r['name'])}" aria-pressed="false">{icon('bookmark',18)}</button></article>'''
+ return f'''<article class="resource-card {'featured-card' if show_featured(r) else ''}" data-resource="{r['slug']}" data-categories="{E(cat)}" data-search="{E(search)}" data-access="{'agent' if badges else 'browser'}" data-free="{'true' if workflow.get('pricing',{}).get('freeAccess') is True else 'false'}" data-capabilities="{E(chr(32).join(supported))}" data-platforms="{E(chr(32).join(clients))}" data-name="{E(r['name'].lower())}"><a class="card-open" href="/resources/{r['slug']}/" aria-label="Explore {E(r['name'])}"><span class="card-preview">{image(r,eager=index<2,priority=index==0,thumb=True)}{'<span class="feature-label">'+icon('spark',12)+' Featured</span>' if show_featured(r) else ''}</span><span class="card-body"><span class="card-name-row"><span class="card-identity">{vendor_icon(r)}</span><span class="card-title"><h3>{E(r['name'])}</h3></span></span><p class="card-line">{E(r['description'])}</p></span></a><button class="save-button" type="button" data-save="{r['slug']}" aria-label="Save {E(r['name'])}" aria-pressed="false">{icon('bookmark',18)}</button></article>'''
 
 CAP_LABELS={'mcp':'MCP','api':'API','figmaPlugin':'Figma','browserExtension':'Extension','markdown':'Markdown','skills':'Skills'}
 
@@ -479,7 +516,7 @@ def studio_card(r,index=0,show_review=False,job=''):
  clients=[p['platform'].lower() for p in w.get('platforms',[]) if p.get('scope')=='resource' and p.get('status')=='documented']
  search=' '.join([r['name'],r['description'],r['kind']]+r['bestFor']+[CATEGORIES[c][0] for c in r['categories']]+[SUBCATEGORIES[c] for c in r.get('subcategories',[])]+[COLLECTIONS[c]['label'] for c in r.get('collections',[])]+[SECTION_TYPES[c] for c in r.get('sectionTypes',[])]+caps+clients).lower()
  job_attr=f' data-job="{E(job)}"' if job else ''
- return f'''<article class="resource-card studio-card asset-{r["categories"][0]} {'featured-card' if r['featured'] else ''}" data-resource="{r['slug']}"{job_attr} data-search="{E(search)}" data-collections="{E(' '.join(r.get('collections',[])))}" data-sections="{E(' '.join(r.get('sectionTypes',[])))}" data-subcategories="{E(' '.join(r.get('subcategories',[])))}" data-access="{'agent' if caps else 'browser'}" data-free="{'true' if w.get('pricing',{}).get('freeAccess') is True else 'false'}" data-capabilities="{' '.join(caps)}" data-platforms="{' '.join(clients)}" data-name="{E(r['name'].lower())}"><a class="card-open" href="/resources/{r['slug']}/" data-inspect="{r['slug']}" aria-label="Preview {E(r['name'])}"><span class="card-preview">{image(r,eager=index<2,priority=index==0,thumb=True)}{'<span class="feature-label">'+icon('spark',12)+' Featured</span>' if r['featured'] else ''}</span><span class="card-body"><span class="card-name-row"><span class="card-identity">{vendor_icon(r)}</span><span class="card-title"><h2>{E(r['name'])}</h2></span></span><p class="card-kind">{E(r['description'])}</p>{hub_review_tag(r) if show_review else ''}</span></a><button class="save-button" type="button" data-save="{r['slug']}" data-name="{E(r['name'])}" aria-label="Save {E(r['name'])}" aria-pressed="false">{icon('bookmark',18)}</button></article>'''
+ return f'''<article class="resource-card studio-card asset-{r["categories"][0]} {'featured-card' if show_featured(r) else ''}" data-resource="{r['slug']}"{job_attr} data-search="{E(search)}" data-collections="{E(' '.join(r.get('collections',[])))}" data-sections="{E(' '.join(r.get('sectionTypes',[])))}" data-subcategories="{E(' '.join(r.get('subcategories',[])))}" data-access="{'agent' if caps else 'browser'}" data-free="{'true' if w.get('pricing',{}).get('freeAccess') is True else 'false'}" data-capabilities="{' '.join(caps)}" data-platforms="{' '.join(clients)}" data-name="{E(r['name'].lower())}"><a class="card-open" href="/resources/{r['slug']}/" data-inspect="{r['slug']}" aria-label="Preview {E(r['name'])}"><span class="card-preview">{image(r,eager=index<2,priority=index==0,thumb=True)}{'<span class="feature-label">'+icon('spark',12)+' Featured</span>' if show_featured(r) else ''}</span><span class="card-body"><span class="card-name-row"><span class="card-identity">{vendor_icon(r)}</span><span class="card-title"><h2>{E(r['name'])}</h2></span></span><p class="card-kind">{E(r['description'])}</p>{hub_review_tag(r) if show_review else ''}</span></a><button class="save-button" type="button" data-save="{r['slug']}" data-name="{E(r['name'])}" aria-label="Save {E(r['name'])}" aria-pressed="false">{icon('bookmark',18)}</button></article>'''
 
 def studio_rail(active):
  counts={c:sum(c in r['categories'] for r in RES) for c in CATEGORIES}
@@ -496,7 +533,7 @@ def studio_rail(active):
    nav+=f'<details class="collection-nav" {"open" if current or active=="all" and group=="web" else ""}><summary>{icon(v[3],18)}<span>{"Web & product design" if group=="web" else "For your agent"}</span>{icon("chevron",12)}</summary><div>{links}</div></details>'
    nav+=f'<span class="mobile-asset-link">{link(k,v[0],f"/libraries/{k}/",v[3],counts[k])}</span>'
   else:nav+=link(k,v[0],f'/libraries/{k}/',v[3],counts[k])
- return f'''<aside class="studio-rail"><div class="rail-identity"><a class="archive-brand" href="/" aria-label="Agent Swipe File home"><img src="/images/brand-banner-transparent-v1.webp" srcset="/images/responsive/brand-banner-transparent-v1-320.webp 320w, /images/responsive/brand-banner-transparent-v1-480.webp 480w" sizes="180px" width="1600" height="533" alt="Agent Swipe File. Good references. Better starting points."></a></div><nav class="studio-categories" aria-label="Asset types">{nav}</nav><a class="rail-saved" href="/?saved=1" data-saved-nav>{icon('bookmark',18)}<span>Saved</span><span class="saved-count">0</span></a><div class="rail-bottom"><a class="rail-skill" href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">{icon('terminal',18)} Get the free skill {icon('arrow',15)}</a><nav aria-label="More"><a href="/for-agents/">For agents</a><a href="/agents/">Agent catalog</a><a href="/packs/">Swipe packs</a><a href="/guides/">Field notes</a><a href="/compare/">Compare</a><a href="/prompts/">Prompts</a><a href="/built-with/">Built with the catalog</a><a href="/suggest/">List your product</a><a href="/sponsor/">Sponsorship</a><a href="/brand/">Brand assets</a><a href="/about/">How we curate</a></nav></div></aside>'''
+ return f'''<aside class="studio-rail"><div class="rail-identity"><a class="archive-brand" href="/" aria-label="Agent Swipe File home"><img src="/images/brand-banner-transparent-v1.webp" srcset="/images/responsive/brand-banner-transparent-v1-320.webp 320w, /images/responsive/brand-banner-transparent-v1-480.webp 480w" sizes="180px" width="1600" height="533" alt="Agent Swipe File. Good references. Better starting points."></a></div><nav class="studio-categories" aria-label="Asset types">{nav}</nav><a class="rail-saved" href="/?saved=1" data-saved-nav>{icon('bookmark',18)}<span>Saved</span><span class="saved-count">0</span></a><div class="rail-bottom"><a class="rail-skill" href="https://github.com/basslinelabs/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">{icon('terminal',18)} Get the free skill {icon('arrow',15)}</a><nav aria-label="More"><a href="/for-agents/">For agents</a><a href="/agents/">Agent catalog</a><a href="/packs/">Swipe packs</a><a href="/guides/">Field notes</a><a href="/compare/">Compare</a><a href="/prompts/">Prompts</a><a href="/built-with/">Built with the catalog</a><a href="/suggest/">List your product</a><a href="/sponsor/">Sponsorship</a><a href="/brand/">Brand assets</a><a href="/about/">How we curate</a></nav></div></aside>'''
 def comparison_card(r):
  w=r.get('workflow',{})
  price=w.get('pricing',{}).get('summary') or r.get('pricing','Check official plans.')
@@ -611,7 +648,7 @@ def category_guidance(key):
  if key=='ugc':action='Turn a UGC reference into a brief'
  elif guide=='/for-agents/':action='Explore the agent toolkit'
  else:action='Read the related research guide'
- return f'<section class="category-guide"><h2>{E(title)}</h2><p>{E(intro)}</p><p><a href="{guide}">{action}</a> or <a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">ask the free agent skill for a shortlist</a>.{extra}{paired}</p></section>'
+ return f'<section class="category-guide"><h2>{E(title)}</h2><p>{E(intro)}</p><p><a href="{guide}">{action}</a> or <a href="https://github.com/basslinelabs/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">ask the free agent skill for a shortlist</a>.{extra}{paired}</p></section>'
 
 def priority_pages():
  """Links in the homepage main column, before the footer."""
@@ -637,7 +674,7 @@ def collection(active='all',heading='The collection',summary=None,show_review=Fa
  options=[('all','All access'),('agent','Agent access'),('free','Free access'),('mcp','MCP'),('api','API'),('figmaPlugin','Figma plugin'),('browserExtension','Browser extension'),('markdown','Markdown context'),('claude','Works with Claude'),('cursor','Works with Cursor'),('chatgpt','Works with ChatGPT'),('codex','Works with Codex')]
  label=COLLECTIONS[active]['label'] if active in COLLECTIONS else CATEGORIES[active][0] if active!='all' else 'The collection'
  desc='Creative reference libraries for you and your agent.' if active=='all' else COLLECTIONS[active]['description'] if active in COLLECTIONS else (summary if summary is not None else CATEGORIES[active][2])
- masthead=f'''<section class="archive-masthead" aria-label="About Agent Swipe File"><div class="masthead-caption"><h1>Find your next creative reference.</h1><p>{len(RES)} creative libraries, with pricing, integrations and agent access.</p><div class="masthead-actions"><a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill" class="masthead-link">Get the free agent skill {icon('arrow',15)}</a><a href="/suggest/" class="masthead-link submission-link">List your product {icon('arrow',15)}</a></div></div></section>''' if active=='all' else '' 
+ masthead=f'''<section class="archive-masthead" aria-label="About Agent Swipe File"><div class="masthead-caption"><h1>Find your next creative reference.</h1><p>{len(RES)} creative libraries, with pricing, integrations and agent access.</p><div class="masthead-actions"><a href="https://github.com/basslinelabs/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill" class="masthead-link">Get the free agent skill {icon('arrow',15)}</a><a href="/suggest/" class="masthead-link submission-link">List your product {icon('arrow',15)}</a></div></div></section>''' if active=='all' else '' 
 
  access_counts={'agent':sum(bool(resource_capabilities(r)) for r in selected),'free':sum(r['workflow']['pricing']['freeAccess'] is True for r in selected)}
  for key in CAP_LABELS:access_counts[key]=sum(key in resource_capabilities(r) for r in selected)
@@ -658,7 +695,7 @@ def collection(active='all',heading='The collection',summary=None,show_review=Fa
  job_row,job_of=job_filter_row(active)
  if job_row:figure=''
  home_links=priority_pages() if active=='all' else ''
- return f'''{studio_rail(active)}<section class="studio-main" id="collection" data-catalog><div class="studio-toolbar finder"><div class="search-control"><label class="search-box">{icon('search',19)}<span class="sr-only">Search resources</span><input type="search" id="resource-search" aria-label="Search resources" placeholder="Search names, tasks or tools…" autocomplete="off"><kbd>/</kbd></label><button type="button" class="search-clear" id="clear-search" aria-label="Clear search" hidden>{icon("close",16)}</button></div><label class="access-filter"><span class="sr-only">Filter access</span><select id="access-filter" aria-label="Filter access">{''.join(f'<option value="{k}">{v}</option>' for k,v in options)}</select></label><label class="sort-label">{icon('grid',17)}<span class="sr-only">Sort resources</span><select id="resource-sort" aria-label="Sort resources"><option value="curated">Curated</option><option value="relevance">Best match</option><option value="az">Name A–Z</option></select></label>{topic_filter}</div>{masthead}<header class="studio-collection-heading {'collection-summary' if active=='all' else ''}">{breadcrumbs([("Home","/"),(label,None)]) if active!="all" else ""}{('<h1>'+E(heading)+'</h1>') if active!='all' else ''}<div><p id="result-count" aria-live="polite">{len(selected)} resources to explore</p><button type="button" class="saved-filter" id="saved-filter" aria-pressed="false">{icon('bookmark',15)} Saved</button></div>{'<p class="category-description">'+E(desc)+'</p>' if active!='all' else ''}</header><div class="active-filters" id="active-filters" hidden aria-label="Applied filters"><span id="filter-summary"></span><button type="button" id="reset-filters">Clear all</button></div>{figure}{shortlist}<div class="studio-mobile-inspector-slot"></div>{job_row}<div class="resource-grid studio-grid">{''.join(studio_card(r,i,show_review,job_of.get(r['slug'],'')) for i,r in enumerate(selected))}</div><div class="empty-state" hidden>{icon('search',30)}<h2>No matching resources.</h2><p>Try another search.</p><button class="button button-blue" type="button" id="clear-filters">Clear filters</button></div>{category_guidance(active)}<noscript><p class="noscript-note">Open any resource title for its complete guide. Enable JavaScript for search, filters and quick previews.</p></noscript>{home_links}<footer class="studio-footer">{newsletter_block("compact")}<p>{E(desc)}</p><nav aria-label="Directory information"><a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">Free agent skill</a><a href="/for-agents/">Agent toolkit</a><a href="/agents/">Agent catalog</a><a href="/catalog.json">JSON catalog</a><a href="/api/resources.json">Resource feed</a><a href="/feed.xml">RSS</a><a href="/packs/">Swipe packs</a><a href="/guides/">Field notes</a><a href="/compare/">Compare</a><a href="/prompts/">Prompts</a><a href="/built-with/">Built with the catalog</a><a href="/suggest/">List your product</a><a href="/sponsor/">Sponsorship</a><a href="/brand/">Brand assets</a><a href="/about/">How we curate</a><a href="/removal/">Corrections & removal</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav><small>© {date.today().year} Agent Swipe File</small></footer></section><div class="studio-inspector-slot"><aside class="studio-inspector" aria-label="Resource preview" data-selected="{initial['slug']}">{inspector_content(initial)}</aside></div>{templates}{compare_templates}'''
+ return f'''{studio_rail(active)}<section class="studio-main" id="collection" data-catalog><div class="studio-toolbar finder"><div class="search-control"><label class="search-box">{icon('search',19)}<span class="sr-only">Search resources</span><input type="search" id="resource-search" aria-label="Search resources" placeholder="Search names, tasks or tools…" autocomplete="off"><kbd>/</kbd></label><button type="button" class="search-clear" id="clear-search" aria-label="Clear search" hidden>{icon("close",16)}</button></div><label class="access-filter"><span class="sr-only">Filter access</span><select id="access-filter" aria-label="Filter access">{''.join(f'<option value="{k}">{v}</option>' for k,v in options)}</select></label><label class="sort-label">{icon('grid',17)}<span class="sr-only">Sort resources</span><select id="resource-sort" aria-label="Sort resources"><option value="curated">Curated</option><option value="relevance">Best match</option><option value="az">Name A–Z</option></select></label>{topic_filter}</div>{masthead}<header class="studio-collection-heading {'collection-summary' if active=='all' else ''}">{breadcrumbs([("Home","/"),(label,None)]) if active!="all" else ""}{('<h1>'+E(heading)+'</h1>') if active!='all' else ''}<div><p id="result-count" aria-live="polite">{len(selected)} resources to explore</p><button type="button" class="saved-filter" id="saved-filter" aria-pressed="false">{icon('bookmark',15)} Saved</button></div>{'<p class="category-description">'+E(desc)+'</p>' if active!='all' else ''}</header><div class="active-filters" id="active-filters" hidden aria-label="Applied filters"><span id="filter-summary"></span><button type="button" id="reset-filters">Clear all</button></div>{figure}{shortlist}<div class="studio-mobile-inspector-slot"></div>{job_row}<div class="resource-grid studio-grid">{''.join(studio_card(r,i,show_review,job_of.get(r['slug'],'')) for i,r in enumerate(selected))}</div><div class="empty-state" hidden>{icon('search',30)}<h2>No matching resources.</h2><p>Try another search.</p><button class="button button-blue" type="button" id="clear-filters">Clear filters</button></div>{category_guidance(active)}<noscript><p class="noscript-note">Open any resource title for its complete guide. Enable JavaScript for search, filters and quick previews.</p></noscript>{home_links}<footer class="studio-footer">{newsletter_block("compact")}<p>{E(desc)}</p><nav aria-label="Directory information"><a href="https://github.com/basslinelabs/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">Free agent skill</a><a href="/for-agents/">Agent toolkit</a><a href="/agents/">Agent catalog</a><a href="/catalog.json">JSON catalog</a><a href="/api/resources.json">Resource feed</a><a href="/feed.xml">RSS</a><a href="/packs/">Swipe packs</a><a href="/guides/">Field notes</a><a href="/compare/">Compare</a><a href="/prompts/">Prompts</a><a href="/built-with/">Built with the catalog</a><a href="/suggest/">List your product</a><a href="/sponsor/">Sponsorship</a><a href="/brand/">Brand assets</a><a href="/about/">How we curate</a><a href="/removal/">Corrections & removal</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav><small>© {date.today().year} Agent Swipe File</small></footer></section><div class="studio-inspector-slot"><aside class="studio-inspector" aria-label="Resource preview" data-selected="{initial['slug']}">{inspector_content(initial)}</aside></div>{templates}{compare_templates}'''
 def home():
  schema={'@type':'CollectionPage','name':'Creative reference libraries for people and AI agents','url':SITE+'/','description':'Find curated reference libraries for ads, UGC, emails, SMS, websites, apps, presentations, and agent context.','mainEntity':item_list(RES)}
  write('/index.html',layout('Agent Swipe File | Creative Reference Libraries','Find curated ad libraries, UGC references, email inspiration, SMS examples, website galleries, app screens, and creative context for AI agents.',collection(heading='Creative reference libraries'),schemas=[schema],catalog=True))
@@ -668,7 +705,7 @@ def resource_logo(r):
  return {'@type':'ImageObject','url':SITE+r['icon'],'contentUrl':SITE+r['icon'],'width':width,'height':height,'caption':r['name']+' logo'}
 
 def item_list(resources):
- return {'@type':'ItemList','numberOfItems':len(resources),'itemListElement':[{'@type':'ListItem','position':i+1,'url':SITE+'/resources/'+r['slug']+'/','name':r['name'],'image':resource_logo(r),**({'description':'Featured resource'} if r['featured'] else {})} for i,r in enumerate(resources)]}
+ return {'@type':'ItemList','numberOfItems':len(resources),'itemListElement':[{'@type':'ListItem','position':i+1,'url':SITE+'/resources/'+r['slug']+'/','name':r['name'],'image':resource_logo(r),**({'description':'Featured resource'} if show_featured(r) else {})} for i,r in enumerate(resources)]}
 
 def library_markdown(key,h1,meta,items):
  """Hub twin from the same guidance, figure, jobs, and resource list the page renders."""
@@ -693,7 +730,7 @@ def library_markdown(key,h1,meta,items):
  lines.append('')
  link='Turn a UGC reference into a brief' if key=='ugc' else 'Explore the agent toolkit' if guide=='/for-agents/' else 'Read the related research guide'
  lines.append(f'{link}: {SITE}{guide}')
- lines.append('Ask the free agent skill for a shortlist: https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&utm_medium=referral&utm_campaign=skill')
+ lines.append('Ask the free agent skill for a shortlist: https://github.com/basslinelabs/agentswipefile-skill?utm_source=agentswipefile&utm_medium=referral&utm_campaign=skill')
  for href,label in landing_pages.GUIDE_LINKS.get(key,[]):
   lines.append(f'- [{label}]({SITE}{href})')
  if key=='emails':
@@ -713,7 +750,7 @@ def category_pages():
   items=[r for r in RES if key in r['categories']]
   schemas=[crumb_schema([('Home','/'),(label,None)]),{'@type':'CollectionPage','name':schema_name,'url':SITE+'/libraries/'+key+'/','description':meta,'about':{'@type':'DefinedTerm','@id':SITE+'/libraries/'+key+'/#topic','name':label,'description':meta,'url':SITE+'/libraries/'+key+'/'},'mainEntity':item_list(items)}]
   write(f'/libraries/{key}/index.html',layout(h1,meta,collection(key,h1,summary=meta,show_review=True),f'/libraries/{key}/',schemas,catalog=True,markdown=True,document_title=seo.get('title'),share_image=seo.get('image'),share_alt=seo.get('imageAlt')))
-  write(f'/libraries/{key}.md',library_markdown(key,h1,meta,items))
+  publish_twin(f'/libraries/{key}', library_markdown(key,h1,meta,items), h1, meta)
 
 def collection_pages():
  for key,c in COLLECTIONS.items():
@@ -721,16 +758,29 @@ def collection_pages():
   assert len(items)>=3, f'Insufficient coverage for an indexable collection: {key}'
   path=f'/collections/{key}/';title=c['label']+' reference libraries'
   schemas=[crumb_schema([('Home','/'),(c['label'],None)]),{'@type':'CollectionPage','name':title,'url':SITE+path,'description':c['description'],'about':{'@type':'DefinedTerm','@id':SITE+path+'#topic','name':c['label'],'description':c['description'],'url':SITE+path},'mainEntity':item_list(items)}]
-  write(path+'index.html',layout(title,c['description'],collection(key,title),path,schemas,catalog=True))
+  write(path+'index.html',layout(title,c['description'],collection(key,title),path,schemas,catalog=True,markdown=True))
+  lines=[f'# {title}','',c['description'],'','## Resources','']
+  for resource in items:
+    lines.append(f'- [{resource["name"]}]({SITE}/resources/{resource["slug"]}/): {resource["description"]}')
+  lines.append('')
+  publish_twin(path.rstrip('/'), '\n'.join(lines), title, c['description'])
 
 def markdown(r):
  access='\n'.join(f'- {a["label"]}: {a["url"]}' for a in r['access'])
+ status=''
+ if is_unavailable(r):
+  status='Status: unavailable\n'
+  if r.get('unavailableSince'):status+=f'Unavailable since: {r["unavailableSince"]}\n'
+  if r.get('reason'):status+=display.public_text(r['reason'])+'\n'
+  status+='\n'
+ checked=f'Checked: {r["lastChecked"]}\n\n' if r.get('lastChecked') else ''
+ official='' if is_unavailable(r) else f'Official resource: {r["outboundUrl"]}\n'
  return f'''# {r['name']}
 
 {r['description']}
 
-Canonical listing: {SITE}/resources/{r['slug']}/
-Official resource: {r['outboundUrl']}
+{status}{checked}Canonical listing: {SITE}/resources/{r['slug']}/
+{official}
 Asset types: {', '.join(CATEGORIES[c][0] for c in r['categories'])}
 Collections: {', '.join(COLLECTIONS[c]['label'] for c in r.get('collections',[])) or 'Browse by asset type'}
 {('Section coverage: '+', '.join(SECTION_TYPES[c] for c in r.get('sectionTypes',[]))+chr(10)) if r.get('sectionTypes') else ''}
@@ -878,9 +928,16 @@ def resource_pages():
   related=[s for s in RES if s['slug']!=r['slug'] and any(c in r['categories'] for c in s['categories'])][:3]
   access=''.join(f'<div class="access-row"><span>{icon("terminal" if a["label"]!="Browser" else "globe",18)}<strong>{E(a["label"])}</strong></span><a href="{E(track_doc(a["url"],r["slug"]))}" target="_blank" rel="noopener">View source</a></div>' for a in r['access'])
   visit='Join the waitlist' if is_waitlist(r) else 'Visit resource'
-  featured='<span class="tag tag-blue">Featured</span>' if r['featured'] else ''
+  featured='<span class="tag tag-blue">Featured</span>' if show_featured(r) else ''
   bullets=''.join(f'<li>{E(b)}</li>' for b in r['bestFor'])
-  hero=f'<section class="resource-hero page-width"><div class="resource-intro"><div class="resource-type">{vendor_icon(r)}<span>{E(r["kind"])}</span>{featured}{install_review_tag(r)}</div><h1>{E(r["name"])}</h1><p>{E(r["description"])}</p><div class="resource-actions"><a class="button button-dark" href="{E(r["outboundUrl"])}" target="_blank" rel="noopener">{visit}<span class="button-circle">{icon("arrow",15)}</span></a><button type="button" class="button button-white" data-copy-target="prompt-{r["slug"]}">{icon("copy",17)} <span data-copy-label>Copy agent brief</span></button><button type="button" class="button button-white" data-save="{r["slug"]}" aria-label="Save resource" aria-pressed="false">{icon("bookmark",17)} <span data-save-label>Save resource</span></button></div></div><a class="resource-main-preview" href="{E(r["outboundUrl"])}" target="_blank" rel="noopener" aria-label="Visit {E(r["name"])}"><div class="mini-browser"><i></i><i></i><i></i><span>{E(urlparse(r["url"]).netloc.replace("www.",""))}</span></div>{image(r,"full-resource-image",eager=True,priority=True)}</a></section>'
+  shot=f'<div class="mini-browser"><i></i><i></i><i></i><span>{E(urlparse(r["url"]).netloc.replace("www.",""))}</span></div>{image(r,"full-resource-image",eager=True,priority=True)}'
+  if is_unavailable(r):
+    primary=unavailable_note(r)
+    preview=f'<div class="resource-main-preview">{shot}</div>'
+  else:
+    primary=f'<a class="button button-dark" href="{E(r["outboundUrl"])}" target="_blank" rel="noopener">{visit}<span class="button-circle">{icon("arrow",15)}</span></a>'
+    preview=f'<a class="resource-main-preview" href="{E(r["outboundUrl"])}" target="_blank" rel="noopener" aria-label="Visit {E(r["name"])}">{shot}</a>'
+  hero=f'<section class="resource-hero page-width"><div class="resource-intro"><div class="resource-type">{vendor_icon(r)}<span>{E(r["kind"])}</span>{featured}{install_review_tag(r)}</div><h1>{E(r["name"])}</h1><p>{E(r["description"])}</p>{checked_html(r)}<div class="resource-actions">{primary}<button type="button" class="button button-white" data-copy-target="prompt-{r["slug"]}">{icon("copy",17)} <span data-copy-label>Copy agent brief</span></button><button type="button" class="button button-white" data-save="{r["slug"]}" aria-label="Save resource" aria-pressed="false">{icon("bookmark",17)} <span data-save-label>Save resource</span></button></div></div>{preview}</section>'
   best=f'<section class="r-best"><h2>Best for</h2><ul class="best-for">{bullets}</ul>{caveat_html(r)}</section>'
   workflow,note=workflow_html(r)
   if r['slug']=='mobbin' and workflow:
@@ -888,7 +945,7 @@ def resource_pages():
   pricing=more_details('Pricing, access and clients',workflow,note) if workflow else ''
   brief=more_details('Agent brief',f'<div class="prompt-actions"><button type="button" class="button button-dark" data-copy-target="prompt-{r["slug"]}">{icon("copy",16)} <span data-copy-label>Copy research brief</span></button><a class="text-link" href="/resources/{r["slug"]}.md" download>Download Markdown</a></div><div class="prompt-copy" id="prompt-{r["slug"]}">{display.human_html(r["agentPrompt"])}</div>','Copy and paste into your agent')
   sources=f'<aside class="resource-facts r-links"><div class="facts-card"><h2>Sources</h2>{access}<a class="text-link" href="/removal/?resource={E(r["slug"])}">Suggest a correction</a></div></aside>'
-  foot=f'<p class="r-foot page-width"><a href="/resources/{r["slug"]}.md">Markdown</a> · <a href="/catalog.json">JSON</a> · <a href="/removal/?resource={E(r["slug"])}">Suggest a correction</a> · {editorial_byline("span")}</p>'
+  foot=f'<p class="r-foot page-width"><a href="/resources/{r["slug"]}.md">Markdown</a> · <a href="/resources/{r["slug"]}.json">JSON</a> · <a href="/catalog.json">Catalog</a> · <a href="/removal/?resource={E(r["slug"])}">Suggest a correction</a> · {editorial_byline("span")}</p>'
   explain=mobbin_sections(r) if r['slug']=='mobbin' else ''
   body=f'<div class="page-width">{breadcrumbs(crumb)}</div>{hero}{explain}{glance_html(r)}<div class="resource-detail-layout r-main page-width"><div>{best}{pricing}{brief}{starter_prompts.section_html(r,icon("copy",16))}</div>{sources}</div>{foot}<section class="related-section page-width"><div class="section-heading"><div><h2>Related</h2></div></div><div class="resource-grid related-grid">{"".join(card(s) for s in related)}</div></section>'
   doc_title,meta,page_name,headline,body=apply_resource_seo(r,body)
@@ -901,7 +958,11 @@ def resource_pages():
   guide=markdown(r).replace('## Research brief for an agent',workflow_markdown(r)+'\n## Research brief for an agent')
   guide=guide.replace('## Keep the work original',starter_prompts.markdown_block(r)+'\n## Keep the work original')
   if r['slug']=='mobbin':guide=mobbin_markdown(r, guide)
-  write(f'/resources/{r["slug"]}.md',guide)
+  extra={'lastChecked':r.get('lastChecked')}
+  if r.get('status'):extra['status']=r['status']
+  if r.get('unavailableSince'):extra['unavailableSince']=r['unavailableSince']
+  if is_unavailable(r) and r.get('reason'):extra['reason']=r['reason']
+  publish_twin(f'/resources/{r["slug"]}', guide, r['name'], r['description'], extra)
 
 def track_doc(url,resource):
  from enrich_catalog import tracked
@@ -936,8 +997,7 @@ def simple_page(title,desc,content,path,eyebrow='FIELD NOTES',schemas=None,lead_
  body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="{hero}"><span class="eyebrow">{E(eyebrow)}</span><h1>{E(title)}</h1><p class="tldr">{tldr}</p>{byline}</section>{inner}'
  write(path+'index.html',layout(title,desc,body,path,[crumb_schema(crumb)]+(schemas or []),markdown=guide,share_image=seo.get('image'),share_alt=seo.get('imageAlt')))
  if markdown_body:
-  text=markdown_body if str(markdown_body).endswith('\n') else markdown_body+'\n'
-  write(path.rstrip('/')+'.md',text)
+  publish_twin(path.rstrip('/'), markdown_body, title, desc)
 
 def brand_page():
  tiles=[('stacked-color-transparent.png','Stacked display','Transparent PNG for square spaces.',''),('one-color-cobalt-transparent.png','Cobalt display','A tonal display reduction for light backgrounds.',''),('one-color-white-transparent.png','White display','Textured lettering for dark campaign backgrounds.','brand-stage-dark'),('utility-wordmark-cobalt.svg','Utility wordmark','Native outlined SVG, with cobalt, navy and white variants.','')]
@@ -947,9 +1007,9 @@ def brand_page():
  simple_page('The brand, all in one place.','Our identity and launch kit. A useful creative shelf with a little personality.',content,'/brand/')
 
 def skill_page():
- repo='https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&utm_medium=referral&utm_campaign=skill'
+ repo='https://github.com/basslinelabs/agentswipefile-skill?utm_source=agentswipefile&utm_medium=referral&utm_campaign=skill'
  body=f'''<div class="page-width">{breadcrumbs([('Home','/'),('The agent skill',None)])}</div><section class="skill-hero page-width"><div><span class="eyebrow">YOUR NEXT GREAT STARTING POINT</span><h1>Good references.<br>One simple ask.</h1><p>Meet <strong>/agentswipefile</strong>. A free skill that finds creative libraries for your task, your budget, and the way your agent works.</p><div class="resource-actions"><a class="button button-dark" href="{E(repo)}" target="_blank" rel="noopener">Get it on GitHub {icon('arrow',16)}</a><a class="button button-white" href="/downloads/agentswipefile-skill.zip" download>Download the skill {icon('download',16)}</a></div><small>No account. No API key. No MCP server required.</small></div><img src="/images/brand-banner-transparent-v1.webp" srcset="/images/responsive/brand-banner-transparent-v1-320.webp 320w, /images/responsive/brand-banner-transparent-v1-480.webp 480w, /images/responsive/brand-banner-transparent-v1-800.webp 800w, /images/responsive/brand-banner-transparent-v1-1200.webp 1200w, /images/brand-banner-transparent-v1.webp 1600w" sizes="(max-width:980px) calc(100vw - 36px), calc(100vw - 580px)" alt="Agent Swipe File. Good references. Better starting points." width="1600" height="533" fetchpriority="high"></section><div class="prose page-width"><section class="skill-example"><span class="eyebrow">START WITH WHAT YOU NEED</span><div class="prompt-copy" id="skill-example">/agentswipefile Find an email reference library with a Figma plugin and a free tier.</div><button class="button button-dark" data-copy-target="skill-example">{icon('copy',16)} Copy example</button></section><section><h2>A shortlist with the useful details.</h2><p>The skill compares the job you are doing with each resource’s purpose, documented connections, supported platforms, pricing evidence and practical limits. You get a few relevant options, the reason each fits, and an honest note about what still needs checking.</p><p>Featured placements do not influence the skill’s matching. A native MCP is different from browser access. A free gallery is different from the paid platform around it. Those distinctions stay visible.</p></section><section><h2>Add it to your agent.</h2><ol><li>Download the package or open the GitHub repository.</li><li>Copy <code>skills/agentswipefile</code> into your agent’s skills folder.</li><li>For Codex, use <code>~/.codex/skills/agentswipefile</code>. For Claude Code, use <code>~/.claude/skills/agentswipefile</code>.</li><li>Invoke <code>/agentswipefile</code> or <code>$agentswipefile</code>, depending on your host.</li></ol><p>Other agents can read the same <a href="/skills/agentswipefile/SKILL.md">SKILL.md instructions</a> and public catalog. The optional helper uses standard Python and filters locally.</p></section><section><h2>Free to find. Clear about access.</h2><p>The skill and directory need no authentication. Individual products may require an account, a paid plan or permission to connect. The skill helps you choose; it does not install plugins, connect accounts, subscribe or spend money for you.</p><div class="brief-downloads"><a class="button button-white" href="/catalog.json">Read the catalog {icon('arrow',14)}</a><a class="button button-white" href="/for-agents/">Explore the toolkit {icon('arrow',14)}</a></div></section></div>'''
- schema={'@context':'https://schema.org','@type':'SoftwareSourceCode','name':'Agent Swipe File skill','description':'An open agent skill for finding creative reference libraries by task, budget and documented integrations.','codeRepository':'https://github.com/ramon-chanco/agentswipefile-skill','license':'https://opensource.org/license/mit','programmingLanguage':'Python','url':SITE+'/skill/','isAccessibleForFree':True}
+ schema={'@context':'https://schema.org','@type':'SoftwareSourceCode','name':'Agent Swipe File skill','description':'An open agent skill for finding creative reference libraries by task, budget and documented integrations.','codeRepository':'https://github.com/basslinelabs/agentswipefile-skill','license':'https://opensource.org/license/mit','programmingLanguage':'Python','url':SITE+'/skill/','isAccessibleForFree':True}
  write('/skill/index.html',layout('The free Agent Swipe File skill','Find the right creative reference library for your task, budget and agent workflow. Download the free skill. No authentication or API key required.',body,'/skill/',[crumb_schema([('Home','/'),('The agent skill',None)]),schema]))
 
 def agent_pages():
@@ -957,7 +1017,7 @@ def agent_pages():
  ('Copy a research brief','Every listing gives your agent a specific task, a source, and a clear output.','/#collection','copy','Explore resources'),
  ('Read the Markdown','A readable version of each resource page, with the same editorial context.','/resources/posts-design.md','terminal','See an example'),
  ('Use the JSON catalog','Browse the public resource catalog as structured data. No account or API key.','/catalog.json','layers','Open the catalog')])
- content=f'''<section class="skill-callout"><span class="eyebrow">A SKILL FOR YOUR CREATIVE WORKFLOW</span><h2>Find the right reference. In one ask.</h2><p>Use /agentswipefile to match creative libraries to your task, budget and documented integrations. No directory login or API key.</p><a class="button button-dark" href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">Get the free skill {icon('arrow',15)}</a><a class="text-link skill-setup-link" href="/skill/">Setup instructions</a></section><div class="toolkit-grid">{cards}</div><details class="r-more"><summary>How to brief an agent</summary><div class="r-more-body"><p>A source becomes useful when an agent understands the job. Tell it what you are making, who it is for, and which brand facts are fixed. Then ask it to compare a few references and explain its choices before creating an original direction.</p><ol><li><strong>Choose the asset.</strong> An ad, a welcome email, a landing page, or a product flow.</li><li><strong>Choose the source.</strong> Check its purpose and current access requirements.</li><li><strong>Copy the brief.</strong> Add your product, audience, brand voice, and goal.</li><li><strong>Review the evidence.</strong> Keep original links and mark anything the agent could not inspect.</li><li><strong>Make it your own.</strong> Use the pattern to develop a direction grounded in your brand.</li></ol></div></details><div class="note-box"><h2>Browser access and agent access are different.</h2><p>Some sources provide MCP, APIs, Markdown, or prompts. Others work in the browser with your own account. Each listing labels the access the vendor publishes.</p></div><section><h2>Two useful starting briefs.</h2><div class="brief-downloads"><a class="button button-dark" href="/briefs/creative-research.md" download>{icon('download',17)} Creative research brief</a><a class="button button-white" href="/briefs/brand-context.md" download>{icon('download',17)} Brand context template</a></div></section><p>The site's original visuals, and the catalog entries behind each one, are listed on <a href="/built-with/">Built with the catalog</a>.</p>'''
+ content=f'''<section class="skill-callout"><span class="eyebrow">A SKILL FOR YOUR CREATIVE WORKFLOW</span><h2>Find the right reference. In one ask.</h2><p>Use /agentswipefile to match creative libraries to your task, budget and documented integrations. No directory login or API key.</p><a class="button button-dark" href="https://github.com/basslinelabs/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">Get the free skill {icon('arrow',15)}</a><a class="text-link skill-setup-link" href="/skill/">Setup instructions</a></section><div class="toolkit-grid">{cards}</div><details class="r-more"><summary>How to brief an agent</summary><div class="r-more-body"><p>A source becomes useful when an agent understands the job. Tell it what you are making, who it is for, and which brand facts are fixed. Then ask it to compare a few references and explain its choices before creating an original direction.</p><ol><li><strong>Choose the asset.</strong> An ad, a welcome email, a landing page, or a product flow.</li><li><strong>Choose the source.</strong> Check its purpose and current access requirements.</li><li><strong>Copy the brief.</strong> Add your product, audience, brand voice, and goal.</li><li><strong>Review the evidence.</strong> Keep original links and mark anything the agent could not inspect.</li><li><strong>Make it your own.</strong> Use the pattern to develop a direction grounded in your brand.</li></ol></div></details><div class="note-box"><h2>Browser access and agent access are different.</h2><p>Some sources provide MCP, APIs, Markdown, or prompts. Others work in the browser with your own account. Each listing labels the access the vendor publishes.</p></div><section><h2>Two useful starting briefs.</h2><div class="brief-downloads"><a class="button button-dark" href="/briefs/creative-research.md" download>{icon('download',17)} Creative research brief</a><a class="button button-white" href="/briefs/brand-context.md" download>{icon('download',17)} Brand context template</a></div></section><p>The site's original visuals, and the catalog entries behind each one, are listed on <a href="/built-with/">Built with the catalog</a>.</p>'''
  simple_page('A little more context. A much better start.','A creative reference toolkit for you and your agent. Browse in a browser, copy a brief, or read the collection as Markdown and JSON.',content,'/for-agents/','MADE FOR PEOPLE. READY FOR AGENTS.')
  write('/briefs/creative-research.md','# Creative reference research brief\n\n## Our task\nAsset: [ad / email / website / app / deck]\nGoal: [one outcome]\nAudience: [who and what they know]\nBrand context: [voice, visual rules, product facts, approved claims]\nSource: [resource URL from Agent Swipe File]\n\n## Research\nFind three relevant examples within my access. Return source links, the opening, structure, visual/narrative choices, and CTA. Explain why each fits. Mark anything you could not inspect.\n\n## Create\nPropose three original directions using our facts and voice. Explain the tradeoffs. Do not copy another brand\'s language, claims, identity, or assets. Ask for missing facts rather than inventing them.\n\n## Review\nWhich direction best fits our task? What needs a human check before production?\n')
  write('/briefs/brand-context.md','# Brand context for a creative agent\n\n## Brand\nName:\nAudience:\nWhat we offer:\nPrimary difference:\n\n## Voice\nThree characteristics:\nWords we use:\nWords we avoid:\nTwo approved writing examples:\n\n## Visual direction\nColors:\nTypography:\nComposition:\nProduct and logo references:\n\n## Facts and claims\nVerified product facts:\nApproved claims and evidence:\nClaims we cannot make:\n\n## This project\nAsset type:\nGoal:\nPrimary action:\nReference links and what we like about each:\nFixed requirements:\nDeliverable format:\n\n## Review\nDo not invent product details or results. Flag missing information. Keep the work original and explain how references inform it.\n')
@@ -1063,6 +1123,7 @@ GUIDE_GROUPS=(
   '/guides/creative-brief-template/',
  )),
  ('Connect your agent',(
+  '/guides/swipe-file-for-ai-agents/',
   '/guides/design-inspiration-mcp/',
   '/guides/claude-skills-for-marketing/',
   '/guides/agent-skills-directory/',
@@ -1109,7 +1170,8 @@ def write_guide_index(cards):
   blocks.append('<section class="gi-group"><h2>More</h2><div class="gi-list">'+rows+'</div></section>')
   ordered.extend(rest)
  guide_index={'@type':'CollectionPage','mainEntity':{'@type':'ItemList','numberOfItems':len(ordered),'itemListElement':[{'@type':'ListItem','position':i+1,'name':by[path][0],'url':SITE+path} for i,path in enumerate(ordered)]}}
- simple_page('A few notes for the creative process.','Short, practical guides to finding useful references and turning them into original work.','<div class="guide-index">'+''.join(blocks)+'</div>','/guides/',schemas=[guide_index])
+ guide_md='# Field notes\n\nShort, practical guides to finding useful references and turning them into original work.\n\n'+'\n'.join(f'- [{by[path][0]}]({SITE}{path})' for path in ordered)+'\n'
+ simple_page('A few notes for the creative process.','Short, practical guides to finding useful references and turning them into original work.','<div class="guide-index">'+''.join(blocks)+'</div>','/guides/',schemas=[guide_index],markdown_body=guide_md)
 
 def form_page(kind,title,desc,question):
  crumb=[('Home','/'),(title,None)]
@@ -1239,6 +1301,16 @@ def section_pages(folder):
   pages.append('/'+parent+'/')
  return sorted(set(pages))
 
+def twin_index():
+ """JSON twins that sit beside a human page and its Markdown twin."""
+ rows=[]
+ for page in sorted(OUT.rglob('index.html')):
+  if page.parent==OUT:continue
+  stem=page.parent.relative_to(OUT).as_posix()
+  if not (OUT/f'{stem}.md').is_file() or not (OUT/f'{stem}.json').is_file():continue
+  rows.append(('/'+stem+'.json', page_label('/'+stem+'/')))
+ return rows
+
 def page_label(path):
  file=OUT/'index.html' if path=='/' else OUT/path.strip('/')/'index.html'
  match=re.search(r'<title>(.*?)</title>',file.read_text(encoding='utf-8'),re.S)
@@ -1267,8 +1339,8 @@ def add_homepage_browse_section():
 def growth_pages():
  simple_page('The catalog, for agents.','How to read the Agent Swipe File feeds and connect the read-only MCP server.',agents_page_body(),'/agents/','FOR AGENTS AND TOOLS')
  simple_page('Featured on Agent Swipe File.','Copy a badge that links back to a resource page.',badges_page_body(RES),'/badges/','A CREDIT, NOT AN ENDORSEMENT')
- simple_page('Swipe packs.','Short sequences of resources already in the catalog.',pack_index_body(),'/packs/','A WORKING ORDER')
- simple_page('The DTC UGC ad stack','Catalog resources for researching, scripting, and generating DTC UGC ads.',pack_page_body(RES),'/packs/dtc-ugc-ad-stack/','A SWIPE PACK')
+ simple_page('Swipe packs.','Short sequences of resources already in the catalog.',pack_index_body(),'/packs/','A WORKING ORDER',markdown_body='# Swipe packs\n\nShort sequences of resources already in the catalog.\n\n- [The DTC UGC ad stack]('+SITE+'/packs/dtc-ugc-ad-stack/)\n')
+ simple_page('The DTC UGC ad stack','Catalog resources for researching, scripting, and generating DTC UGC ads.',pack_page_body(RES),'/packs/dtc-ugc-ad-stack/','A SWIPE PACK',markdown_body='# The DTC UGC ad stack\n\nCatalog resources for researching, scripting, and generating DTC UGC ads.\n')
 
 def site_routes():
  import landing_pages
@@ -1302,7 +1374,7 @@ def built_with_page():
  body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="text-hero page-width"><h1>{E(built_with.HUB_H1)}</h1><p class="built-with-intro">{E(built_with.HUB_INTRO)} Updated <time datetime="{E(updated)}">{E(shown)}</time>.</p></section><div class="prose page-width"><div class="built-with-list">{cards}</div></div>'
  schema=built_with.schema_graph(RES,built_with_label,SITE)
  write('/built-with/index.html',layout(built_with.HUB_TITLE,built_with.HUB_META,body,'/built-with/',[crumb_schema(crumb),schema],document_title=built_with.HUB_TITLE,markdown=True))
- write('/built-with.md',built_with.hub_markdown(by,built_with_label,SITE))
+ publish_twin('/built-with', built_with.hub_markdown(by,built_with_label,SITE), built_with.HUB_TITLE, built_with.HUB_META)
  write('/api/built-with.json',json.dumps(built_with.api_document(RES,SITE),indent=2,ensure_ascii=False)+'\n')
 
 def main():
@@ -1316,14 +1388,18 @@ def main():
  sms_marketing_examples.install(landing_pages)
  home();category_pages();collection_pages();resource_pages();agent_pages();skill_page();guide_cards=guide_pages();guide_cards+=landing_pages.publish(sys.modules[__name__]);write_guide_index(guide_cards);info_pages();brand_page();growth_pages();built_with_page();built_with.append_guide_notes(OUT,RES,SITE)
  starter_prompts.publish_hub(write,layout,crumb_schema,breadcrumbs,RES,CATEGORIES,icon('copy',16),SITE)
- public_fields=['collections','sectionTypes','subcategories','workflow','slug','name','url','outboundUrl','description','categories','kind','bestFor','editorialNote','pricing','access','agentPrompt','checkedAt','sourceStatus','image','icon','featured']
+ public_fields=['collections','sectionTypes','subcategories','workflow','slug','name','url','outboundUrl','description','categories','kind','bestFor','editorialNote','pricing','access','agentPrompt','checkedAt','lastChecked','sourceStatus','image','icon','featured']
  catalog_resources=[]
  for r in RES:
-  record={k:r[k] for k in public_fields}
+  record={k:r[k] for k in public_fields if k in r or k=='lastChecked'}
+  record['lastChecked']=r.get('lastChecked')
+  if r.get('status'):record['status']=r['status']
+  if r.get('unavailableSince'):record['unavailableSince']=r['unavailableSince']
+  if is_unavailable(r) and r.get('reason'):record['reason']=r['reason']
   record['starterPrompts']=starter_prompts.public_entry(r['slug'])
   catalog_resources.append(record)
  write('/catalog.json',json.dumps({'schemaVersion':'2.0','name':'Agent Swipe File','url':SITE,'updatedAt':PUBLICATION['contentModifiedAt'][:10],'resourceCount':len(RES),'taxonomy':{'categories':{k:v[0] for k,v in CATEGORIES.items()},'subcategories':SUBCATEGORIES,'collections':{k:{'label':c['label'],'description':c['description'],'url':SITE+'/collections/'+k+'/'} for k,c in COLLECTIONS.items()},'sectionTypes':SECTION_TYPES},'resources':catalog_resources},indent=2,ensure_ascii=False))
- write_machine_files(write,ROOT,RES,index_categories(),SUBCATEGORIES,COLLECTIONS,PUBLICATION['contentModifiedAt'][:10],guide_cards,comparisons=landing_pages.COMPARISONS,full_records=catalog_resources)
+ write_machine_files(write,ROOT,RES,index_categories(),SUBCATEGORIES,COLLECTIONS,PUBLICATION['contentModifiedAt'][:10],guide_cards,comparisons=landing_pages.COMPARISONS,full_records=catalog_resources,twins=twin_index())
  write('/robots.txt',robots_txt())
  add_homepage_browse_section()
  paths=['/']+['/'+str(p.relative_to(OUT)).replace('index.html','') for p in OUT.rglob('index.html') if p.parent!=OUT and p.parent.name!='thanks']

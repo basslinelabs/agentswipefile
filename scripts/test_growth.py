@@ -36,7 +36,7 @@ def main():
   if record['url']!=f'{SITE}/resources/{record["id"]}/':fail('Page URL')
   if record['officialUrl']!=original['url']:fail('Official URL')
   if record['categories']!=original['categories']:fail('Categories')
-  if record['lastChecked']!=original['checkedAt']:fail('Last checked')
+  if record['lastChecked']!=original.get('lastChecked'):fail('Last checked')
   if record['reviewBeforeInstalling']!=bool(original.get('reviewBeforeInstalling')):fail('Review flag')
   if 'warning' in record or 'reviewWarning' in document:fail('Review warning was published')
  if seen!=set(generated):fail('Feed ids diverged from the catalog')
@@ -46,13 +46,18 @@ def main():
  llms=(DIST/'llms.txt').read_text()
  for needle in ['# Agent Swipe File','> A curated directory','## Start here','## Guides','## Packs','## Categories','## Collections','## Featured resources',f'{SITE}/llms-full.txt',f'{SITE}/api/resources.json',f'{SITE}/api/categories.json',f'{SITE}/feed.xml',f'{SITE}/mcp',f'{SITE}/agents/',f'{SITE}/catalog.json',f'{SITE}/guides/ugc-reference-to-brief/',f'{SITE}/packs/dtc-ugc-ad-stack/',f'- [Built with the catalog]({SITE}/built-with/): assets this site made from its own catalog, with the references used.',f'{SITE}/api/built-with.json']:
   if needle not in llms:fail(f'llms.txt missing {needle}')
- if llms.count('\n- [')>=len(SOURCE):fail('llms.txt should stay an index, with the full list in llms-full.txt')
+ index_only=llms.split('## JSON twins')[0]
+ if index_only.count('\n- [')>=len(SOURCE):fail('llms.txt should stay an index, with the full list in llms-full.txt')
  full=(DIST/'llms-full.txt').read_text().splitlines()
  entries=[line for line in full if line.startswith('- [')]
  if len(entries)!=len(SOURCE):fail(f'llms-full entries {len(entries)}')
  for record in document['resources']:
   line=next(item for item in entries if f']({record["url"]})' in item)
-  if record['description'] not in line or f'Last checked: {record["lastChecked"]}' not in line:fail(f'Compact entry {record["id"]}')
+  if record['description'] not in line:fail(f'Compact entry {record["id"]}')
+  if record['lastChecked']:
+   if f'Last checked: {record["lastChecked"]}' not in line:fail(f'Compact entry date {record["id"]}')
+  elif 'Last checked:' in line:fail(f'Compact entry invented a date for {record["id"]}')
+  if f'JSON: {record["markdownUrl"][:-3]}.json' not in line:fail(f'Compact entry JSON twin {record["id"]}')
   if 'Review before installing' in line:fail('Compact entry surfaces the review label')
  feed=ET.fromstring((DIST/'feed.xml').read_text())
  items=feed.findall('./channel/item')

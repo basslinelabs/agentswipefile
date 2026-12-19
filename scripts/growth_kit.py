@@ -68,8 +68,14 @@ def public_resource(resource):
   'pricingSourceUrl':pricing.get('sourceUrl') or '',
   'access':public_access(resource),
   'reviewBeforeInstalling':bool(resource.get('reviewBeforeInstalling')),
-  'lastChecked':resource['checkedAt'],
+  'lastChecked':resource.get('lastChecked'),
  }
+ if resource.get('status'):
+  record['status']=resource['status']
+ if resource.get('unavailableSince'):
+  record['unavailableSince']=resource['unavailableSince']
+ if resource.get('status')=='unavailable' and resource.get('reason'):
+  record['reason']=resource['reason']
  return record
 
 def legend(resources,categories,subcategories,collections):
@@ -103,7 +109,7 @@ def catalog_document(resources,categories,subcategories,collections,updated_at):
   'updatedAt':updated_at,
   'resourceCount':len(records),
   'maxLimit':MAX_LIMIT,
-  'dateNote':'lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.',
+  'dateNote':'lastChecked is the capture or verification date stored on the record. It is null when the record has no such date. It is not the catalog checkedAt date.',
   'categories':category_rows,
   'tags':tag_rows,
   'resources':records,
@@ -120,7 +126,7 @@ def llms_guide_line(entry):
   path,title,desc=f'/guides/{entry[0]}/',entry[1],entry[2]
  return f'- [{title}]({SITE}{path}): {desc}'
 
-def llms_txt(resources,categories,collections,guides,comparisons=None):
+def llms_txt(resources,categories,collections,guides,comparisons=None,twins=None):
  by_slug={resource['slug']:resource for resource in resources}
  lines=[
   '# Agent Swipe File',
@@ -164,9 +170,13 @@ def llms_txt(resources,categories,collections,guides,comparisons=None):
   lines.append(f'- [{collection["label"]}]({SITE}/collections/{key}/): {collection["description"]}')
  lines+=['','Resources can appear in more than one evidenced collection. A missing label is not evidence of absence.','','## Featured resources','']
  for resource in resources:
-  if resource.get('featured'):
+  if resource.get('featured') and resource.get('status')!='unavailable':
    lines.append(f'- [{resource["name"]}]({SITE}/resources/{resource["slug"]}.md): featured resource. Read the Markdown guide, then the catalog record.')
  lines+=['','## Optional','',f'- [Free directory skill]({SITE}/skill/): task matching from the public catalog. No MCP server is required for the skill.',f'- [How we curate]({SITE}/about/)',f'- [Privacy]({SITE}/privacy/)','']
+ if twins:
+  lines+=['','## JSON twins','','Each line is the JSON twin of a human page. The Markdown twin uses the same path with .md.','']
+  for path,title in twins:
+   lines.append(f'- [{title}]({SITE}{path})')
  if not by_slug:raise SystemExit('llms.txt needs the catalog.')
  return '\n'.join(lines)
 
@@ -174,13 +184,17 @@ def compact_entry(record):
  tags=f' Tags: {", ".join(record["tags"])}.' if record['tags'] else ''
  categories=', '.join(record['categories'])
  description=' '.join(record['description'].split())
- return f'- [{record["name"]}]({record["url"]}): {description} Categories: {categories}.{tags} Last checked: {record["lastChecked"]}.'
+ checked=f' Last checked: {record["lastChecked"]}.' if record.get('lastChecked') else ''
+ status=' Status: unavailable.' if record.get('status')=='unavailable' else ''
+ json_url=record['markdownUrl'].removesuffix('.md')+'.json' if record.get('markdownUrl','').endswith('.md') else ''
+ twin=f' JSON: {json_url}.' if json_url else ''
+ return f'- [{record["name"]}]({record["url"]}): {description} Categories: {categories}.{tags}{checked}{status}{twin}'
 
 def llms_full_txt(records):
  body='\n'.join(compact_entry(record) for record in records)
  return f'''# Agent Swipe File — full resource index
 
-> One compact entry per catalog resource. Descriptions, categories, tags, and dates are copied from the catalog at build time. Last checked is the catalog checkedAt date.
+> One compact entry per catalog resource. Descriptions, categories, tags, and dates are copied from the catalog at build time. Last checked is the record evidence date, and it is omitted when that date is null.
 
 {body}
 '''
@@ -189,16 +203,20 @@ def rss_datetime(day):
  parsed=datetime.strptime(day,'%Y-%m-%d').replace(tzinfo=timezone.utc)
  return format_datetime(parsed)
 
-def feed_xml(records,updated_at):
+def feed_xml(records,updated_at,checked_at=None):
+ """RSS stays on checkedAt so every item has a date. lastChecked can be null."""
+ checked_at=checked_at or {}
  grouped={}
  for record in records:
-  grouped.setdefault(record['lastChecked'],[]).append(record)
+  day=checked_at.get(record['id']) or record.get('lastChecked')
+  if not day:continue
+  grouped.setdefault(day,[]).append(record)
  items=[]
  for day in sorted(grouped,reverse=True):
   for record in sorted(grouped[day],key=lambda item: item['id']):
    description=E(record['description'])
    categories=''.join(f'<category>{E(key)}</category>' for key in record['categories'])
-   items.append(f'''<item><title>{E(record["name"])}</title><link>{E(record["url"])}</link><guid isPermaLink="false">{E(record["url"]+"#"+record["lastChecked"])}</guid><pubDate>{rss_datetime(record["lastChecked"])}</pubDate><description>{description}</description>{categories}</item>''')
+   items.append(f'''<item><title>{E(record["name"])}</title><link>{E(record["url"])}</link><guid isPermaLink="false">{E(record["url"]+"#"+day)}</guid><pubDate>{rss_datetime(day)}</pubDate><description>{description}</description>{categories}</item>''')
  updated=rss_datetime(updated_at[:10])
  return f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>New on Agent Swipe File</title><link>{E(SITE)}/</link><description>Resources in the Agent Swipe File catalog, newest by the catalog check date. pubDate is that date at 00:00:00 UTC because the catalog stores a date, not a clock time.</description><language>en</language><lastBuildDate>{updated}</lastBuildDate><atom:link href="{E(SITE)}/feed.xml" rel="self" type="application/rss+xml"/>{''.join(items)}</channel></rss>
@@ -370,19 +388,20 @@ def write_category_shards(write,records,categories,updated_at):
  for key,(label,_title,_desc,_glyph) in categories.items():
   write(f'/api/categories/{key}.json',json.dumps(category_shard(key,label,records,updated_at),indent=2,ensure_ascii=False)+'\n')
 
-def write_machine_files(write,root,resources,categories,subcategories,collections,updated_at,guides,supplement='',comparisons=None,full_records=None):
+def write_machine_files(write,root,resources,categories,subcategories,collections,updated_at,guides,supplement='',comparisons=None,full_records=None,twins=None):
  document=catalog_document(resources,categories,subcategories,collections,updated_at)
  payload=json.dumps(document,indent=2,ensure_ascii=False)+'\n'
  write('/api/resources.json',payload)
  write('/api/categories.json',json.dumps(categories_document(document),indent=2,ensure_ascii=False)+'\n')
  if full_records is not None:
   write_category_shards(write,full_records,categories,updated_at)
- index=llms_txt(resources,categories,collections,guides,comparisons).rstrip()+'\n'
+ index=llms_txt(resources,categories,collections,guides,comparisons,twins).rstrip()+'\n'
  if supplement.strip():
   index+=supplement.strip()+'\n'
  write('/llms.txt',index)
  write('/llms-full.txt',llms_full_txt(document['resources']))
- write('/feed.xml',feed_xml(document['resources'],updated_at))
+ checked_at={resource['slug']:resource.get('checkedAt') for resource in resources}
+ write('/feed.xml',feed_xml(document['resources'],updated_at,checked_at))
  write('/badges/featured.svg',badge_svg(False))
  write('/badges/featured-dark.svg',badge_svg(True))
  write('/server.json',(root/'server.json').read_text())

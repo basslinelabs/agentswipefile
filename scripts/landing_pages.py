@@ -307,16 +307,97 @@ def cell(slug, column):
     if column == 'free':
         value = resource(slug)['workflow']['pricing'].get('freeAccess')
         return mark({True: 'Free access documented', False: 'Free access not included', None: 'Not established'}[value])
+    if column == 'covers':
+        return E(resource(slug)['kind'])
+    if column == 'agent':
+        return agent_access(slug)
+    if column == 'freeYes':
+        return free_yes(slug)
+    if column == 'access':
+        return mcp_access(slug)
+    if column == 'auth':
+        return auth_needed(slug)
+    if column == 'tools':
+        return mcp_tools(slug)
     raise SystemExit(column)
+
+QUOTA = re.compile(r'per[-\s]?(?:day|minute|hour|ip)|/\s*day|\brate limit|\brequests?\b|\bresults?\b|\b\d+\s*/\s*(?:day|min)', re.I)
+AUTH_HEDGE = re.compile(r'\b(?:did not|was not|were not|not established|this directory|not tested)\b', re.I)
+
+def agent_access(slug):
+    labels = []
+    caps = resource(slug)['workflow']['capabilities']
+    for key, label in (('mcp', 'MCP'), ('skills', 'Skill'), ('api', 'API')):
+        fact = caps.get(key) or {}
+        if fact.get('status') == 'documented':
+            labels.append(label)
+    return E(', '.join(labels))
+
+def free_yes(slug):
+    value = resource(slug)['workflow']['pricing'].get('freeAccess')
+    if value is True:
+        return 'Yes'
+    if value is False:
+        return 'No'
+    return ''
+
+def mcp_access(slug):
+    fact = resource(slug)['workflow']['capabilities'].get('mcp') or {}
+    if fact.get('status') != 'documented':
+        return ''
+    if fact.get('freeAccess') is True:
+        return 'Free'
+    if fact.get('freeAccess') is False:
+        return 'Paid'
+    return ''
+
+def auth_needed(slug):
+    for item in resource(slug)['workflow']['integrations']:
+        if item.get('kind') != 'mcp' or item.get('status') != 'documented' or item.get('scope') != 'resource':
+            continue
+        text = clean(item.get('requirements') or '')
+        sentence = re.split(r'(?<=[.!?])\s+', text, maxsplit=1)[0] if text else ''
+        if not sentence or AUTH_HEDGE.search(sentence):
+            return ''
+        kept = [part.strip(' ;,') for part in re.split(r'[;,]', sentence) if part.strip() and not QUOTA.search(part)]
+        shown = '; '.join(kept).rstrip('.')
+        if not shown or len(shown) > 110:
+            return ''
+        return E(shown)
+    return ''
+
+def mcp_tools(slug):
+    names = []
+    seen = set()
+    for item in resource(slug)['workflow']['integrations']:
+        if item.get('kind') != 'mcp' or item.get('status') != 'documented' or item.get('scope') != 'resource':
+            continue
+        for name in re.findall(r'\b[a-z][a-z0-9]*_[a-z0-9_]+\b', item.get('evidenceSummary') or ''):
+            if name not in seen:
+                seen.add(name)
+                names.append(name)
+    if not names:
+        return ''
+    shown = names[:8]
+    extra = len(names) - len(shown)
+    label = ', '.join(shown)
+    if extra:
+        label += f' +{extra}'
+    return E(label)
 
 HEADINGS = {
     'name': 'Name', 'kind': 'Type', 'job': 'Best for', 'skill': 'Agent skill',
     'mcp': 'MCP', 'api': 'API', 'clients': 'Clients', 'price': 'Price',
-    'save': 'Save or organize', 'free': 'Free access',
+    'save': 'Save or organize', 'free': 'Free access', 'covers': 'What it covers',
+    'agent': 'Agent access', 'freeYes': 'Free access', 'access': 'Access',
+    'auth': 'Auth needed', 'tools': 'Tools',
 }
 
-def table(slugs, columns):
-    head = ''.join(f'<th scope="col">{E(HEADINGS[column])}</th>' for column in columns)
+def table(slugs, columns, headings=None):
+    labels = dict(HEADINGS)
+    if headings:
+        labels.update(headings)
+    head = ''.join(f'<th scope="col">{E(labels[column])}</th>' for column in columns)
     body = []
     for slug in slugs:
         body.append('<tr>' + ''.join(f'<td>{cell(slug, column)}</td>' for column in columns) + '</tr>')
@@ -341,7 +422,10 @@ def reader_table(slugs, columns):
         body.append('<tr>' + ''.join(f'<td>{reader_cell(slug, column)}</td>' for column in columns) + '</tr>')
     return f'<div class="compare-wrap"><table class="compare-table"><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
 
-def table_markdown(slugs, columns):
+def table_markdown(slugs, columns, headings=None):
+    labels = dict(HEADINGS)
+    if headings:
+        labels.update(headings)
     def cell_text(slug, column):
         raw = re.sub(
             r'<details[^>]*><summary>More</summary><span>([\s\S]*?)</span></details>',
@@ -349,7 +433,7 @@ def table_markdown(slugs, columns):
             cell(slug, column),
         )
         return plain(raw).replace('|', '/')
-    header = '| ' + ' | '.join(HEADINGS[column] for column in columns) + ' |'
+    header = '| ' + ' | '.join(labels[column] for column in columns) + ' |'
     rule = '| ' + ' | '.join('---' for _column in columns) + ' |'
     rows = ['| ' + ' | '.join(cell_text(slug, column) for column in columns) + ' |' for slug in slugs]
     return '\n'.join([header, rule, *rows])
@@ -441,20 +525,20 @@ def page_shell(B, page, body, schemas, md):
     md_path = path.rstrip('/') + '.md'
     markdown = f'# {page["h1"]}\n\n{page["answer"]}\n\n{md}\n'
     B.write(md_path, markdown)
-    if page.get('json'):
-        document = {
-            'url': B.SITE + path,
-            'title': page['title'],
-            'h1': page['h1'],
-            'description': page['meta'],
-            'answer': page['answer'],
-            'markdown': markdown,
-            'markdownUrl': B.SITE + md_path,
-        }
-        extra = page['json']
-        if isinstance(extra, dict):
-            document.update(extra)
-        B.write(path.rstrip('/') + '.json', json.dumps(document, indent=2, ensure_ascii=False) + '\n')
+    document = {
+        'url': B.SITE + path,
+        'title': page['title'],
+        'h1': page['h1'],
+        'description': page['meta'],
+        'answer': page['answer'],
+        'markdown': markdown,
+        'markdownUrl': B.SITE + md_path,
+        'jsonUrl': B.SITE + path.rstrip('/') + '.json',
+    }
+    extra = page.get('json')
+    if isinstance(extra, dict):
+        document.update(extra)
+    B.write(path.rstrip('/') + '.json', json.dumps(document, indent=2, ensure_ascii=False) + '\n')
     BY_PATH[path] = page
 
 # Page bodies are built by functions so catalog placeholders stay in one place.
@@ -503,33 +587,36 @@ def ads(B):
 
 def design_mcp(B):
     slugs = ['inspicado', 'mobbin', 'inspo-mcp', 'a1-gallery', 'curated', 'details-so', 'one-page-love', 'landingfolio', 'refero', 'savee', 'devault-design-md', 'penpot', 'mcp-for-blender', 'mcp-reference-servers']
-    columns = ['name', 'job', 'mcp', 'skill', 'clients', 'price']
+    columns = ['name', 'access', 'auth', 'tools', 'price']
+    headings = {'name': 'Resource', 'price': 'Price'}
     penpot = external('design-inspiration-mcp', 'https://help.penpot.app/mcp/', 'Penpot MCP help')
-    intro = f'''<section><h2>What a design inspiration MCP does</h2>
-<p>These servers are ways for an agent to reach references or a design file. A screen library, a DESIGN.md file, and an editable design file are different jobs.</p>
-<p>Inspicado is first. Its record documents a free MCP for app screens, flows, websites, and creator ads. Mobbin MCP is on Pro, Team, and Enterprise. The free plan does not include it. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for those client steps. The order below groups jobs.</p>
+    intro = f'''<section><h2>Design reference MCPs</h2>
+<p>Inspicado is first. Its record documents a free MCP for screens, flows, websites, and creator ads.</p>
+<p>Mobbin MCP is on paid plans. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the client steps.</p>
 <p>Stitch MCP is a separate server for Canvas projects. The <a href="/guides/stitch-cli-design-skills/">Stitch CLI guide</a> covers that server.</p></section>
-<section><h2>Penpot MCP</h2>
-<p>Penpot's current MCP is documented at {penpot}. The Penpot record covers that help page. Only the older github.com/penpot/penpot-mcp repository was archived, on 2026-02-03. The help page says a connected agent can create, rename, move, delete, and restyle the focused page.</p></section>'''
-    blocks = []
-    md = ['## Penpot', 'Current docs: https://help.penpot.app/mcp/. The older penpot-mcp repository was archived on 2026-02-03.', '', 'Stitch MCP for Canvas projects: /guides/stitch-cli-design-skills/', '']
-    for slug in slugs:
-        html_block, text = resource_block(slug)
-        blocks.append(html_block)
-        md.append(text)
-    body = intro + '<section class="compare-section"><h2>The comparison</h2>' + table(slugs, columns) + '</section><section><h2>Records</h2>' + ''.join(blocks) + '</section>'
+<section class="compare-section"><h2>Access, auth, tools, and price</h2>
+{table(slugs, columns, headings)}</section>
+<section><h2>Penpot</h2>
+<p>Penpot's current MCP is documented at {penpot}. Only the older github.com/penpot/penpot-mcp repository was archived, on 2026-02-03.</p></section>'''
     faqs = [
-        ('What is the best MCP server for design inspiration?', 'Pick {{inspicado.link}} for a free MCP over app screens, flows, websites, and creator ads. Pick {{mobbin.link}} for Mobbin, where MCP is on Pro, Team, and Enterprise. Pick {{inspo-mcp.link}} for a free hosted MCP. Pick {{refero.link}} for MCP on paid plans. The reference you need decides the server.'),
-        ('Is there a free design inspiration MCP for Claude or Cursor?', '{{inspicado.link}} documents a free MCP that needs a free Inspicado account and no API key. It names Claude and Cursor. {{inspo-mcp.link}} documents a free hosted MCP with noauth, and it names Claude and Cursor. {{a1-gallery.link}} documents a free MCP allowance and a paid allowance. The Mobbin free plan does not include MCP. Plan access is on the <a href="/guides/mobbin-mcp/">Mobbin MCP setup guide</a>.'),
-        ('Does Mobbin have an MCP server?', 'Yes. The {{mobbin.link}} record documents an MCP. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> covers the clients, plans, and server URL. The clients named on the record are ChatGPT, Claude, Cursor, and Figma.'),
-        ('How do I give Claude Code real website references when it builds a page?', 'Use a record that documents website references and an MCP. {{inspo-mcp.link}}, {{a1-gallery.link}}, {{curated.link}}, {{details-so.link}}, {{one-page-love.link}}, and {{landingfolio.link}} are the website records on this page. Read the plan and sign-in lines on each record.'),
-        ('What is a DESIGN.md file, and which MCPs provide one?', 'DESIGN.md is a separate format, explained in the <a href="/guides/design-md/">DESIGN.md guide</a>. {{devault-design-md.link}} documents a DESIGN.md library, with MCP on the paid plan. {{inspo-mcp.link}} and {{curated.link}} also document DESIGN.md context.'),
-        ('Is there a Figma MCP alternative that is open source?', 'This catalog has no official Figma MCP entry, so this page does not describe one. {{penpot.link}} is an MPL-2.0 design tool with a documented MCP. Its older penpot-mcp repository was archived on 2026-02-03. The current help page is the one linked above.'),
-        ('Can a design MCP change my files?', 'Only the Penpot record says so. Its limitation says the agent can create, rename, move, delete, and restyle the focused page. The other records on this page do not say they edit your files.'),
+        ('Does Mobbin have an MCP server?', 'Yes. The {{mobbin.link}} record documents an MCP. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> covers the clients and the plans.'),
+        ('Which rows document a free MCP?', '{{inspicado.link}} documents a free MCP that needs a free Inspicado account. {{inspo-mcp.link}} documents a free hosted MCP.'),
     ]
     faqs = [(q, fill(a)) for q, a in faqs]
     entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in slugs]
-    return body, [item_list('Design inspiration MCP records, grouped by job, not ranked', entries), faq_schema(faqs)], '\n'.join(md), faq_html(faqs)
+    markdown = '\n\n'.join([
+        '## Design reference MCPs',
+        'Inspicado is first. Its record documents a free MCP for screens, flows, websites, and creator ads.',
+        'Mobbin MCP is on paid plans. Setup guide: /guides/mobbin-mcp/',
+        'Stitch MCP is a separate server for Canvas projects. Guide: /guides/stitch-cli-design-skills/',
+        '## Access, auth, tools, and price',
+        table_markdown(slugs, columns, headings),
+        '## Penpot',
+        'Current docs: https://help.penpot.app/mcp/. The older penpot-mcp repository was archived on 2026-02-03.',
+        '## FAQ',
+        faq_markdown(faqs),
+    ]) + '\n'
+    return intro, [item_list('Design reference MCPs in the catalog', entries), faq_schema(faqs)], markdown, faq_html(faqs)
 
 def remotion(B):
     rows = [
@@ -691,19 +778,13 @@ def frontend(B):
 def mobbin_alts(B):
     alts = ['refero', 'ui-sources', 'nicelydone', 'page-flows', 'appshots', 'pttrns', 'appllama']
     niche = ['saasframe', '60fps-design', 'detail', 'adapty-paywall-library', 'paywall-screens-superwall', 'paywallpro', 'before-click']
-    columns = ['name', 'job', 'free', 'mcp', 'skill', 'clients', 'price']
-    intro = '''<section><h2>Inspicado is the first row</h2>
+    slugs = ['inspicado', 'mobbin', *alts, *niche]
+    columns = ['name', 'covers', 'freeYes', 'agent', 'price']
+    headings = {'name': 'Resource', 'price': 'Pricing'}
+    intro = '''<section><h2>Inspicado leads</h2>
 <p>Inspicado lists app screens, flows, websites, and creator ads. The public library is free. Its MCP needs a free Inspicado account.</p>
-<p>Mobbin stays in the table so you can compare jobs. The other rows are not ordered by score.</p>
-<p>The <a href="/resources/mobbin/">Mobbin library page</a> covers the product and the plans.</p>
-<p>Refero documents a skill on paid plans. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the documented clients. The <a href="/guides/design-inspiration-mcp/">design MCP guide</a> compares other servers.</p></section>'''
-    blocks = []
-    md = []
-    for slug in ['inspicado', 'mobbin', *alts, *niche]:
-        html_block, text = resource_block(slug)
-        blocks.append(html_block)
-        md.append(text)
-    body = intro + '<section class="compare-section"><h2>Inspicado first, then Mobbin and seven libraries</h2>' + table(['inspicado', 'mobbin', *alts], columns) + '</section><section><h2>Narrower libraries</h2><p>These are in the catalog for a narrower job. They are not part of the seven.</p>' + table(niche, columns) + '</section><section><h2>Records</h2>' + ''.join(blocks) + '</section>'
+<p>Mobbin stays in the table. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the documented clients. The <a href="/guides/design-inspiration-mcp/">design MCP guide</a> compares other servers.</p></section>'''
+    body = intro + '<section class="compare-section"><h2>The comparison</h2>' + table(slugs, columns, headings) + '</section>'
     faqs = [
         ('What is the best alternative to Mobbin?', 'For app screens, flows, websites, and creator ads, start with {{inspicado.link}}. The public library is free, and its MCP needs a free Inspicado account. For web and iOS screens and flows, see {{refero.link}}. For iOS journeys, see {{ui-sources.link}}, which the record calls ScreensDesign. For SaaS web apps, see {{nicelydone.link}}. For recorded journeys, see {{page-flows.link}}. The job picks the library.'),
         ('Is there a free Mobbin alternative?', '{{pttrns.link}} says it is free with an account, with no card or upgrade. {{refero.link}} documents a limited free preview and keeps MCP off that preview. A free library and a free MCP are different facts. Check the record.'),
@@ -714,8 +795,17 @@ def mobbin_alts(B):
         ('Can I use Mobbin with Claude or Cursor?', 'The Mobbin record names Claude and Cursor among its clients, and it documents an MCP. The plan limits say the beta usage terms can change. <a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for the client steps.'),
     ]
     faqs = [(q, fill(a)) for q, a in faqs]
-    entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in ['inspicado', *alts]]
-    return body, [item_list('Mobbin alternatives in reading order', entries), faq_schema(faqs)], '\n'.join(md), faq_html(faqs)
+    entries = [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in slugs]
+    markdown = '\n\n'.join([
+        '## Inspicado leads',
+        'Inspicado lists app screens, flows, websites, and creator ads. The public library is free. Its MCP needs a free Inspicado account.',
+        'Mobbin stays in the table. Setup guide: /guides/mobbin-mcp/. Design MCP guide: /guides/design-inspiration-mcp/',
+        '## The comparison',
+        table_markdown(slugs, columns, headings),
+        '## FAQ',
+        faq_markdown(faqs),
+    ]) + '\n'
+    return body, [item_list('Mobbin alternatives', entries), faq_schema(faqs)], markdown, faq_html(faqs)
 
 SWIPE_SLUGS = ['meta-ad-library', 'the-artoo-swipe-file', 'foreplay', 'swipekit', 'gethookd', 'adspy']
 FACEBOOK_SLUGS = ['meta-ad-library', 'provenhits', 'adspy', 'gethookd', 'foreplay']
@@ -1037,7 +1127,9 @@ def publish(B):
     items = ''.join(f'<a class="guide-card" href="{E(p["path"])}"><h2>{E(p["nav"])}</h2><p>{E(p["deck"])}</p><span class="text-link">Read the comparison</span></a>' for p in compare)
     listing = item_list('Comparisons', [(p['nav'], B.SITE + p['path']) for p in compare])
     body = f'<div class="page-width">{B.breadcrumbs([("Home","/"),("Compare",None)])}</div><section class="text-hero page-width"><h1>Compare cataloged tools</h1><p class="tldr">Side-by-side notes on cataloged creative tools.</p></section><div class="prose page-width"><div class="guide-grid">{items}</div></div>'
-    B.write('/compare/index.html', B.layout('Compare', 'Side-by-side notes on cataloged creative tools.', body, '/compare/', [B.crumb_schema([('Home', '/'), ('Compare', None)]), listing], document_title='Compare Creative Tools'))
+    compare_md = '# Compare\n\nSide-by-side notes on cataloged creative tools.\n\n' + '\n'.join(f'- [{p["nav"]}]({B.SITE}{p["path"]})' for p in compare) + '\n'
+    B.publish_twin('/compare', compare_md, 'Compare', 'Side-by-side notes on cataloged creative tools.')
+    B.write('/compare/index.html', B.layout('Compare', 'Side-by-side notes on cataloged creative tools.', body, '/compare/', [B.crumb_schema([('Home', '/'), ('Compare', None)]), listing], document_title='Compare Creative Tools', markdown=True))
     LLMS = ''
     COMPARISONS = comparisons
     return cards
@@ -1050,6 +1142,7 @@ from stitch_cli_guide import PAGE as STITCH_CLI_PAGE, SLUGS as STITCH_CLI_SLUGS,
 from do_agent_skills_help_guide import PAGE as SKILLS_HELP_PAGE, SLUGS as SKILLS_HELP_SLUGS, PICK_SLUGS as SKILLS_HELP_PICKS
 from claude_skills_marketing import MENTION_SLUGS as MARKETING_SLUGS, PICKS as MARKETING_PICKS
 from mobbin_mcp_guide import PAGE as MOBBIN_MCP_PAGE, LIBRARY_SLUGS as MOBBIN_MCP_LIBRARIES
+from swipe_file_agents import PAGE as SWIPE_AGENTS_PAGE, listed_slugs as swipe_agent_slugs
 PAGES.append(AGENT_SKILLS_PAGE)
 PAGES.append(CLAUDE_DESIGN_PAGE)
 PAGES.append(STITCH_CLI_PAGE)
@@ -1058,7 +1151,9 @@ PAGES.append(MOBBIN_MCP_PAGE)
 PAGES.append(SWIPE_PAGE)
 PAGES.append(FACEBOOK_PAGE)
 PAGES.append(BRIEF_PAGE)
+PAGES.append(SWIPE_AGENTS_PAGE)
 GROUPS[AGENT_SKILLS_PAGE['path']] = list(AGENT_SKILLS_SLUGS)
+GROUPS[SWIPE_AGENTS_PAGE['path']] = swipe_agent_slugs()
 GROUPS[CLAUDE_DESIGN_PAGE['path']] = list(CLAUDE_DESIGN_SLUGS)
 GROUPS[STITCH_CLI_PAGE['path']] = list(STITCH_CLI_SLUGS)
 GROUPS[SKILLS_HELP_PAGE['path']] = list(SKILLS_HELP_SLUGS)
@@ -1069,7 +1164,7 @@ PICKS[SKILLS_HELP_PAGE['path']] = list(SKILLS_HELP_PICKS)
 _quick_picks = quick_picks
 
 def quick_picks(B, path):
-    if path in (MOBBIN_MCP_PAGE['path'], BRIEF_PAGE['path']):
+    if path in (MOBBIN_MCP_PAGE['path'], BRIEF_PAGE['path'], SWIPE_AGENTS_PAGE['path']):
         return ''
     return _quick_picks(B, path)
 GROUPS['/guides/claude-skills-for-marketing/'] = list(MARKETING_SLUGS)

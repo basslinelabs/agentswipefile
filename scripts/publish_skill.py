@@ -7,7 +7,7 @@ import subprocess
 
 ROOT=Path(__file__).resolve().parents[1]
 PACKAGE=ROOT/'public-skill'
-REPO='ramon-chanco/agentswipefile-skill'
+REPO='basslinelabs/agentswipefile-skill'
 TOKEN=subprocess.run(['gh','auth','token','--hostname','github.com','--user','ramon-chanco'],capture_output=True,text=True,check=True).stdout.strip()
 ENV=dict(os.environ,GH_TOKEN=TOKEN)
 
@@ -26,7 +26,7 @@ def main():
     try:repo=api('repos/'+REPO)
     except RuntimeError as error:
         if '404' not in str(error):raise
-        repo=api('user/repos',{'name':'agentswipefile-skill','description':'Find creative reference libraries by task, budget and documented agent integrations. No authentication required.','homepage':'https://agentswipefile.com','private':False,'auto_init':False},'POST')
+        repo=api('orgs/basslinelabs/repos',{'name':'agentswipefile-skill','description':'Find creative reference libraries by task, budget and documented agent integrations. No authentication required.','homepage':'https://agentswipefile.com','private':False,'auto_init':False},'POST')
     assert repo['full_name']==REPO and not repo['private']
     try:api('repos/'+REPO+'/git/ref/heads/main')
     except RuntimeError as error:

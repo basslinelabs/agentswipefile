@@ -193,7 +193,7 @@ for file in OUT.rglob('*.html'):
     if canonical==SITE+'/skill/':
         code=lookup[page['mainEntity']['@id']]
         assert code['@type']=='SoftwareSourceCode' and code['isAccessibleForFree'] is True
-        assert code['codeRepository']=='https://github.com/ramon-chanco/agentswipefile-skill'
+        assert code['codeRepository']=='https://github.com/basslinelabs/agentswipefile-skill'
         assert (OUT/'downloads/agentswipefile-skill.zip').is_file()
         counts['code']+=1
     # Resolve authors and check chronology/content across all editorial templates.
@@ -256,7 +256,7 @@ with Image.open(OUT/'images/brand-banner-transparent-v1.webp') as banner:
 home=BeautifulSoup((OUT/'index.html').read_text(),'html.parser')
 collections=json.loads((ROOT/'data/collections.json').read_text())
 assert len(home.select('.studio-categories a[href^="/collections/"]'))==len(collections)
-assert home.select_one('.masthead-link')['href'].startswith('https://github.com/ramon-chanco/agentswipefile-skill')
+assert home.select_one('.masthead-link')['href'].startswith('https://github.com/basslinelabs/agentswipefile-skill')
 with zipfile.ZipFile(OUT/'downloads/agentswipefile-brand-kit.zip') as kit:
     assert kit.testzip() is None
     for name in kit.namelist():

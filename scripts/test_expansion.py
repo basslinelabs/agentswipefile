@@ -91,6 +91,8 @@ class ExpansionTests(unittest.TestCase):
 
  def comparable(self,record):
   data=copy.deepcopy(without_taxonomy(record))
+  self.assertIn('lastChecked', data)
+  data.pop('lastChecked')
   shot=data['workflow']['screenshot']
   data['workflow']['screenshot']={k:shot[k] for k in SHOT_CORE}
   return data

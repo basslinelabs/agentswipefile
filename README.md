@@ -14,7 +14,7 @@ Last deploy trigger: 2026-10-29
 
 Purchased primary domain: https://agentswipefile.com (DNS and managed HTTPS verified).
 
-Public skill: https://github.com/ramon-chanco/agentswipefile-skill
+Public skill: https://github.com/basslinelabs/agentswipefile-skill
 
 Skill page: https://agentswipefile.com/skill/
 

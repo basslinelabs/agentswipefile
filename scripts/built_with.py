@@ -396,4 +396,10 @@ def append_guide_notes(out, resources, site):
         marker = '## Made with these references'
         if marker in text:
             continue
-        md.write_text(text.rstrip() + '\n\n' + block, encoding='utf-8')
+        updated = text.rstrip() + '\n\n' + block
+        md.write_text(updated, encoding='utf-8')
+        js = md.with_suffix('.json')
+        if js.is_file():
+            document = json.loads(js.read_text(encoding='utf-8'))
+            document['markdown'] = updated
+            js.write_text(json.dumps(document, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
