@@ -1,0 +1,11 @@
+{
+  "runId": "2026-12-19-do-agent-skills-help",
+  "date": "2026-12-19",
+  "task": "Add one guide at /guides/do-agent-skills-help/. Do not add catalog records.",
+  "outcome": "added",
+  "inputs": [
+    "https://relai.ai/blog/1-2m-github-stars-6-skills-most-made-claude-code-codex-and-antigravity-worse",
+    "https://x.com/FeiziSoheil/status/2133615160140992996",
+    "https://github.com/relai-ai/agent-eval-loop"
+  ]
+}

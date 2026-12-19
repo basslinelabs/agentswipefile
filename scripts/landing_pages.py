@@ -35,7 +35,7 @@ GUIDE_LINKS = {
     'websites': [('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
     'apps': [('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers')],
     'context': [('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md')],
-    'agent-skills': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/claude-design/', 'Claude Design'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI')],
+    'agent-skills': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/do-agent-skills-help/', 'Do agent skills help'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/claude-design/', 'Claude Design'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI')],
     'design-context': [('/guides/design-md/', 'DESIGN.md'), ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'), ('/guides/claude-design/', 'Claude Design'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI')],
     'motion-interactions': [('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')],
     'repos': [('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')],
@@ -1047,11 +1047,13 @@ def publish(B):
 from agent_skills_directory import PAGE as AGENT_SKILLS_PAGE, SLUGS as AGENT_SKILLS_SLUGS
 from claude_design_guide import PAGE as CLAUDE_DESIGN_PAGE, SLUGS as CLAUDE_DESIGN_SLUGS, PICK_SLUGS as CLAUDE_DESIGN_PICKS
 from stitch_cli_guide import PAGE as STITCH_CLI_PAGE, SLUGS as STITCH_CLI_SLUGS, PICK_SLUGS as STITCH_CLI_PICKS
+from do_agent_skills_help_guide import PAGE as SKILLS_HELP_PAGE, SLUGS as SKILLS_HELP_SLUGS, PICK_SLUGS as SKILLS_HELP_PICKS
 from claude_skills_marketing import MENTION_SLUGS as MARKETING_SLUGS, PICKS as MARKETING_PICKS
 from mobbin_mcp_guide import PAGE as MOBBIN_MCP_PAGE, LIBRARY_SLUGS as MOBBIN_MCP_LIBRARIES
 PAGES.append(AGENT_SKILLS_PAGE)
 PAGES.append(CLAUDE_DESIGN_PAGE)
 PAGES.append(STITCH_CLI_PAGE)
+PAGES.append(SKILLS_HELP_PAGE)
 PAGES.append(MOBBIN_MCP_PAGE)
 PAGES.append(SWIPE_PAGE)
 PAGES.append(FACEBOOK_PAGE)
@@ -1059,9 +1061,11 @@ PAGES.append(BRIEF_PAGE)
 GROUPS[AGENT_SKILLS_PAGE['path']] = list(AGENT_SKILLS_SLUGS)
 GROUPS[CLAUDE_DESIGN_PAGE['path']] = list(CLAUDE_DESIGN_SLUGS)
 GROUPS[STITCH_CLI_PAGE['path']] = list(STITCH_CLI_SLUGS)
+GROUPS[SKILLS_HELP_PAGE['path']] = list(SKILLS_HELP_SLUGS)
 GROUPS[MOBBIN_MCP_PAGE['path']] = list(MOBBIN_MCP_LIBRARIES)
 PICKS[CLAUDE_DESIGN_PAGE['path']] = list(CLAUDE_DESIGN_PICKS)
 PICKS[STITCH_CLI_PAGE['path']] = list(STITCH_CLI_PICKS)
+PICKS[SKILLS_HELP_PAGE['path']] = list(SKILLS_HELP_PICKS)
 _quick_picks = quick_picks
 
 def quick_picks(B, path):
