@@ -1066,6 +1066,7 @@ GUIDE_GROUPS=(
   '/guides/design-inspiration-mcp/',
   '/guides/claude-skills-for-marketing/',
   '/guides/agent-skills-directory/',
+  '/guides/do-agent-skills-help/',
  )),
  ('Design systems and comparisons',(
   '/guides/claude-design/',

@@ -41,6 +41,7 @@ class PageSeoTests(unittest.TestCase):
             '/guides/frontend-design-skill/',
             '/guides/claude-design/',
             '/guides/stitch-cli-design-skills/',
+            '/guides/do-agent-skills-help/',
             '/guides/mobbin-alternatives/',
             '/guides/what-is-a-swipe-file/',
             '/guides/facebook-ad-examples/',

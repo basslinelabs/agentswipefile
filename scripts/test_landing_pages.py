@@ -21,6 +21,7 @@ PATHS = [
     '/guides/frontend-design-skill/',
     '/guides/claude-design/',
     '/guides/stitch-cli-design-skills/',
+    '/guides/do-agent-skills-help/',
     '/guides/mobbin-alternatives/',
 ]
 DEFERRED = ['Revideo', 'Motion Canvas', 'adswipefile.com', 'Atria', 'designtaste', 'inspoai', 'Banani', 'Screenlane', 'designmd.co', 'designmd.sh', 'md-design.io']
@@ -802,6 +803,116 @@ class LandingTests(unittest.TestCase):
             self.assertIsNotNone(page.select_one(f'a[href="{path}"]'), other)
         self.assertNotIn('stitch-cli-design-skills', BY)
         self.assertNotIn('google-stitch', BY)
+
+    def test_do_agent_skills_help_guide(self):
+        path = '/guides/do-agent-skills-help/'
+        page = OUT / 'guides/do-agent-skills-help/index.html'
+        self.assertTrue(page.is_file(), path)
+        html = page.read_text()
+        soup = BeautifulSoup(html, 'html.parser')
+        self.assertEqual(soup.h1.get_text(), 'Do agent skills help on real bug-fix PRs')
+        self.assertEqual(soup.title.get_text(), 'Do agent skills help | Agent Swipe File')
+        self.assertLess(len(soup.title.get_text()), 60)
+        meta = soup.select_one('meta[name="description"]')['content']
+        self.assertLess(len(meta), 155)
+        answer = soup.select_one('.direct-answer.tldr').get_text(' ', strip=True)
+        self.assertTrue(answer.startswith('Most popular coding-agent skills produced fewer merge-ready fixes than no skills.'))
+        self.assertIn('18 of 24', answer)
+        byline = soup.select_one('.editorial-byline')
+        self.assertIn('Updated', byline.get_text())
+        self.assertEqual(byline.select_one('time').get_text(), 'Dec 19, 2026')
+        self.assertEqual(byline.select_one('time')['datetime'], '2026-12-19T00:00:00Z')
+        self.assertGreaterEqual(len(soup.select('.quick-pick')), 6)
+        self.assertGreaterEqual(len(soup.select('.icon-table')), 2)
+        headers = [header.get_text(strip=True) for header in soup.select('.icon-table')[0].select('thead th')]
+        self.assertEqual(headers, [
+            'Agent', 'No skills', 'mattpocock/skills', 'superpowers',
+            'andrej-karpathy-skills', 'ponytail', 'agent-skills', 'pstack',
+        ])
+        opus = soup.select('.icon-table')[0].find('th', string='Claude Code, Opus 5.5').find_parent('tr')
+        self.assertEqual([cell.get_text(strip=True) for cell in opus.find_all('td')], ['20/45', '16', '22', '17', '17', '17', '17'])
+        text = soup.get_text(' ', strip=True)
+        for phrase in (
+            'December 17, 2026',
+            'MergeReady-Bench',
+            '1,260 runs',
+            '18 of 24',
+            'GPT-6.3 Astra',
+            'Gemini 4 Neon',
+            '48 percent',
+            '138 percent',
+            '184 percent',
+            '81 percent',
+            '94 percent',
+            '15 unattended bug-fix tasks',
+            'agent-eval-loop',
+            'DESIGN.md',
+        ):
+            self.assertIn(phrase, text, phrase)
+        self.assertNotIn('Not stated', text)
+        self.assertNotIn('Ramon', text)
+        self.assertNotIn('x.com', html)
+        self.assertNotIn('\u2014', text)
+        self.assertNotIn('\u2013', text)
+        self.assertIsNone(re.search(r'\bstars?\b', text))
+        for href in (
+            '/guides/agent-skills-directory/',
+            '/guides/design-md/',
+            '/guides/frontend-design-skill/',
+            '/compare/impeccable-vs-ui-ux-pro-max/',
+            '/guides/stitch-cli-design-skills/',
+            '/resources/skills-sh/',
+            '/resources/anthropic-skills/',
+            '/resources/impeccable/',
+            '/resources/ui-ux-pro-max/',
+            '/resources/taste-skill/',
+            '/resources/ui-skills/',
+        ):
+            self.assertIsNotNone(soup.select_one(f'a[href="{href}"]'), href)
+        linked = {anchor['href'].strip('/').split('/')[-1] for anchor in soup.select('a[href^="/resources/"]')}
+        self.assertEqual(linked, {
+            'skills-sh', 'anthropic-skills', 'impeccable', 'ui-ux-pro-max', 'taste-skill', 'ui-skills',
+        })
+        for anchor in soup.select('a[href^="http"]'):
+            if 'agentswipefile.' in anchor['href']:
+                continue
+            self.assertIn('utm_source=agentswipefile', anchor['href'], anchor['href'])
+        alternate = soup.select_one('link[rel="alternate"][type="text/markdown"]')
+        self.assertEqual(alternate['href'], SITE + '/guides/do-agent-skills-help.md')
+        graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+        article = next(node for node in graph if node.get('@type') == 'Article')
+        self.assertEqual(article['dateModified'], '2026-12-19T00:00:00Z')
+        self.assertEqual(article['datePublished'], '2026-12-19T00:00:00Z')
+        twin = (OUT / 'guides/do-agent-skills-help.md').read_text()
+        self.assertIn('https://x.com/FeiziSoheil/status/2133615160140992996', twin)
+        self.assertIn('348K GitHub stars', twin)
+        self.assertIn('| Claude Code, Opus 5.5 |', twin)
+        document = json.loads((OUT / 'guides/do-agent-skills-help.json').read_text())
+        self.assertEqual(document['h1'], soup.h1.get_text())
+        self.assertEqual(document['answer'], answer)
+        self.assertEqual(len(document['comparison']), 4)
+        self.assertEqual(document['comparison'][0]['superpowers'], '22')
+        self.assertEqual(document['comparison'][2]['ponytail'], '24')
+        self.assertEqual(document['skills'][0]['githubStarsCited'], '348K')
+        self.assertTrue(any(source['url'].endswith('2133615160140992996') for source in document['sources']))
+        self.assertIn('MergeReady-Bench', document['markdown'])
+        self.assertIn(SITE + path, (OUT / 'sitemap.xml').read_text())
+        llms = (OUT / 'llms.txt').read_text()
+        self.assertIn(path.rstrip('/'), llms)
+        full = (OUT / 'llms-full.txt').read_text()
+        self.assertNotIn('/guides/do-agent-skills-help', full)
+        self.assertEqual(len([line for line in full.splitlines() if line.startswith('- [')]), len(BY))
+        index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        card = index.select_one(f'a[href="{path}"]')
+        self.assertIsNotNone(card)
+        self.assertEqual(card.select_one('.gi-title').get_text(), 'Do agent skills help')
+        group = next(section for section in index.select('.gi-group') if section.h2.get_text(strip=True) == 'Connect your agent')
+        self.assertIsNotNone(group.select_one(f'a[href="{path}"]'))
+        directory = BeautifulSoup((OUT / 'guides/agent-skills-directory/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(directory.select_one(f'a[href="{path}"]'))
+        self.assertNotIn('do-agent-skills-help', BY)
+        self.assertNotIn('agent-eval-loop', BY)
+        self.assertNotIn('relai-ai', BY)
 
 
 if __name__ == '__main__':
