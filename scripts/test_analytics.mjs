@@ -54,8 +54,10 @@ for (const unsafe of ['linkedin','x-twitter','X / Twitter','private@example.com'
 const site=readFileSync(new URL('../assets/site.js',import.meta.url),'utf8');
 assert.match(site,/new URLSearchParams\(new FormData\(form\)\)/);
 assert.match(site,/track\('generate_lead',\{form_id:form\.getAttribute\('name'\) \|\| 'directory_contact'\}\)/);
-assert.doesNotMatch(site,/referral_source|referral-source|referral-detail|referral_detail|referralSources/);
-assert.doesNotMatch(source,/referral_source|referralSources/);
+assert.match(site,/\[name="referral-source"\]/);
+assert.match(site,/detail\.disabled = !show/);
+assert.doesNotMatch(site,/track\([^)]*referral/);
+assert.doesNotMatch(source,/referral_source|referralSources|referral-source|referral-detail|referral_detail/);
 granted.window.basslineAnalytics.track('search',{search_term:'private@example.com email inspiration '+ 'x'.repeat(80),email:'private@example.com',name:'Ada Lovelace'});
 const searched=granted.events().filter(x=>x[1]==='search').at(-1)[2];
 assert.equal(searched.search_term.includes('@'),false);
