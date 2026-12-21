@@ -3,8 +3,8 @@
   "name": "Agent Swipe File",
   "url": "https://agentswipefile.com",
   "generatedFrom": "data/resources.json",
-  "updatedAt": "2026-12-14",
-  "resourceCount": 141,
+  "updatedAt": "2026-12-21",
+  "resourceCount": 143,
   "maxLimit": 25,
   "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
   "categories": [
@@ -12,7 +12,7 @@
       "id": "ads",
       "label": "Ads",
       "url": "https://agentswipefile.com/libraries/ads/",
-      "count": 28
+      "count": 29
     },
     {
       "id": "ugc",
@@ -24,7 +24,7 @@
       "id": "emails",
       "label": "Emails",
       "url": "https://agentswipefile.com/libraries/emails/",
-      "count": 14
+      "count": 15
     },
     {
       "id": "sms",
@@ -36,19 +36,19 @@
       "id": "websites",
       "label": "Websites",
       "url": "https://agentswipefile.com/libraries/websites/",
-      "count": 43
+      "count": 44
     },
     {
       "id": "apps",
       "label": "Apps",
       "url": "https://agentswipefile.com/libraries/apps/",
-      "count": 22
+      "count": 23
     },
     {
       "id": "social",
       "label": "Social",
       "url": "https://agentswipefile.com/libraries/social/",
-      "count": 13
+      "count": 14
     },
     {
       "id": "presentations",
@@ -138,7 +138,7 @@
       "kinds": [
         "subcategory"
       ],
-      "count": 17
+      "count": 18
     },
     {
       "id": "landing-pages",
@@ -164,7 +164,7 @@
       "kinds": [
         "collection"
       ],
-      "count": 17,
+      "count": 18,
       "url": "https://agentswipefile.com/collections/product-ui/"
     },
     {
@@ -6055,6 +6055,78 @@
       ],
       "reviewBeforeInstalling": true,
       "lastChecked": "2026-12-11"
+    },
+    {
+      "id": "marketing-examples",
+      "name": "Marketing Examples",
+      "url": "https://agentswipefile.com/resources/marketing-examples/",
+      "officialUrl": "https://marketingexamples.com/",
+      "markdownUrl": "https://agentswipefile.com/resources/marketing-examples.md",
+      "description": "Browse punchy copywriting lessons and annotated ads, emails, landing pages and social campaigns.",
+      "kind": "Marketing example library",
+      "bestFor": [
+        "Copywriting techniques",
+        "Landing page messaging",
+        "Email and ad inspiration"
+      ],
+      "categories": [
+        "ads",
+        "emails",
+        "websites",
+        "social"
+      ],
+      "subcategories": [],
+      "collections": [],
+      "tags": [],
+      "pricing": "Free",
+      "pricingSourceUrl": "https://marketingexamples.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=marketing-examples",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://marketingexamples.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=marketing-examples",
+          "status": "public"
+        }
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "growth-design",
+      "name": "Growth.Design",
+      "url": "https://agentswipefile.com/resources/growth-design/",
+      "officialUrl": "https://growth.design/case-studies",
+      "markdownUrl": "https://agentswipefile.com/resources/growth-design.md",
+      "description": "Study illustrated UX case studies of onboarding, checkout, retention and subscription flows.",
+      "kind": "UX case study library",
+      "bestFor": [
+        "Onboarding flow critiques",
+        "Checkout and retention patterns",
+        "Product psychology research"
+      ],
+      "categories": [
+        "apps"
+      ],
+      "subcategories": [
+        "product-flows"
+      ],
+      "collections": [
+        "product-ui"
+      ],
+      "tags": [
+        "product-flows",
+        "product-ui"
+      ],
+      "pricing": "Free",
+      "pricingSourceUrl": "https://growth.design/case-studies?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=growth-design",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://growth.design/case-studies?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=growth-design",
+          "status": "public"
+        }
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-12-21"
     }
   ]
 }

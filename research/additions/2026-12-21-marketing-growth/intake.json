@@ -1,0 +1,38 @@
+{
+  "inputs": [
+    {
+      "label": "godly.website",
+      "suppliedUrl": "https://t.co/Ox3qbyOeqf"
+    },
+    {
+      "label": "paywallscreens.com",
+      "suppliedUrl": "https://t.co/98hKkhbgb5"
+    },
+    {
+      "label": "marketingexamples.com",
+      "suppliedUrl": "https://t.co/QsCczeTOJv"
+    },
+    {
+      "label": "growth.design",
+      "suppliedUrl": "https://t.co/goQ8AIdJ9d"
+    },
+    {
+      "label": "reallygoodemails.com",
+      "suppliedUrl": "https://t.co/4cUhlaLQFy"
+    },
+    {
+      "label": "swiped.co",
+      "suppliedUrl": "https://t.co/StKuFlLwj6"
+    },
+    {
+      "label": "saaslandingpage.com",
+      "suppliedUrl": "https://t.co/AgpIiHihUt"
+    },
+    {
+      "label": "ugcformats.com",
+      "suppliedUrl": "https://t.co/wFMidmK2e4"
+    }
+  ],
+  "scope": "Add missing resources to branch for approval",
+  "date": "2026-12-21"
+}

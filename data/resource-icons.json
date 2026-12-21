@@ -922,5 +922,23 @@
     "height": 80,
     "sha256": "8dfbd7012dd0fee0b90b1566b6f42131339a573f193d744641779fcd5e5c3f0c",
     "note": "Official icon.svg linked from the homepage. The dark-mode media query was removed locally so the tile stays #121212 and the mark stays white, then rasterized to 80x80 WebP. The SVG has no external references."
+  },
+  "marketing-examples": {
+    "icon": "/icons/marketing-examples-62823c27a5.webp",
+    "sourceUrl": "https://s3.amazonaws.com/harrydry/gdmarketing/meFav.png",
+    "sourcePage": "https://marketingexamples.com/",
+    "checkedAt": "2026-12-21T18:10:14.131771+00:00",
+    "width": 80,
+    "height": 80,
+    "sha256": "62823c27a5ca97d490c78529cea1f6554af8720ca8ce6e6ba18f2461e9d21dee"
+  },
+  "growth-design": {
+    "icon": "/icons/growth-design-6f649db1e3.webp",
+    "sourceUrl": "https://growth.design/favicon-96x96.png",
+    "sourcePage": "https://growth.design/case-studies",
+    "checkedAt": "2026-12-21T18:10:14.131771+00:00",
+    "width": 80,
+    "height": 80,
+    "sha256": "6f649db1e3d041d3c800b1b0e200762acb0ca80dbb3ed4ac2216339c3a7cfc97"
   }
 }

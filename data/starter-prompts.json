@@ -3384,6 +3384,54 @@
           "bestFor": "A team lead setting a weekly screen check."
         }
       ]
+    },
+    "marketing-examples": {
+      "directAnswer": "The fastest way to use Marketing Examples for your brand is to start with copywriting techniques.",
+      "intro": "How to use Marketing Examples for your brand, with Marketing Examples prompts for three research workflows.",
+      "prompts": [
+        {
+          "title": "Copywriting techniques",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Marketing Examples to copywriting techniques?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Marketing Examples (https://marketingexamples.com/). Listing: https://agentswipefile.com/resources/marketing-examples/. Compare three examples and extract the techniques that fit my offer. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A marketer choosing practical references."
+        },
+        {
+          "title": "Landing page messaging",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Marketing Examples to landing page messaging?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Marketing Examples (https://marketingexamples.com/). Listing: https://agentswipefile.com/resources/marketing-examples/. Find three headline examples and draft alternatives using our product benefits. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A team shaping one deliverable."
+        },
+        {
+          "title": "Email and ad inspiration",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Marketing Examples to email and ad inspiration?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Marketing Examples (https://marketingexamples.com/). Listing: https://agentswipefile.com/resources/marketing-examples/. Choose a weekly set of examples and turn each lesson into an original test. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A lead building a weekly research routine."
+        }
+      ]
+    },
+    "growth-design": {
+      "directAnswer": "The fastest way to use Growth.Design for your brand is to start with onboarding flow critiques.",
+      "intro": "How to use Growth.Design for your brand, with Growth.Design prompts for three research workflows.",
+      "prompts": [
+        {
+          "title": "Onboarding flow critiques",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Growth.Design to onboarding flow critiques?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Growth.Design (https://growth.design/case-studies). Listing: https://agentswipefile.com/resources/growth-design/. Compare three case studies and identify the friction points relevant to our onboarding. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A marketer choosing practical references."
+        },
+        {
+          "title": "Checkout and retention patterns",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Growth.Design to checkout and retention patterns?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Growth.Design (https://growth.design/case-studies). Listing: https://agentswipefile.com/resources/growth-design/. Find purchase and retention cases, then propose a transparent flow for my product. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A team shaping one deliverable."
+        },
+        {
+          "title": "Product psychology research",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Growth.Design to product psychology research?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Growth.Design (https://growth.design/case-studies). Listing: https://agentswipefile.com/resources/growth-design/. Choose a weekly case study and turn its design principle into an experiment brief. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A lead building a weekly research routine."
+        }
+      ]
     }
   }
 }

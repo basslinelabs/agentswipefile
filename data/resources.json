@@ -21125,5 +21125,233 @@
       "agent-skills"
     ],
     "sectionTypes": []
+  },
+  {
+    "slug": "marketing-examples",
+    "name": "Marketing Examples",
+    "url": "https://marketingexamples.com/",
+    "outboundUrl": "https://marketingexamples.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=marketing-examples",
+    "description": "Browse punchy copywriting lessons and annotated ads, emails, landing pages and social campaigns.",
+    "categories": [
+      "ads",
+      "emails",
+      "websites",
+      "social"
+    ],
+    "kind": "Marketing example library",
+    "bestFor": [
+      "Copywriting techniques",
+      "Landing page messaging",
+      "Email and ad inspiration"
+    ],
+    "editorialNote": "Use its short examples to identify the persuasive technique before writing your own version.",
+    "pricing": "Free",
+    "access": [
+      {
+        "label": "Browser",
+        "url": "https://marketingexamples.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=marketing-examples",
+        "status": "public"
+      }
+    ],
+    "agentPrompt": "Use Marketing Examples (https://marketingexamples.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=marketing-examples) to research [product] for [audience]. Compare three examples and extract the techniques that fit my offer. Link the original references and propose three original directions.",
+    "checkedAt": "2026-12-21",
+    "sourceStatus": "public",
+    "sourceTitle": "Marketing Examples",
+    "image": "/images/marketing-examples.webp",
+    "icon": "/icons/marketing-examples-62823c27a5.webp",
+    "featured": false,
+    "discoveryUrl": "",
+    "workflow": {
+      "primaryJob": "Browse creative references",
+      "included": "Browse punchy copywriting lessons and annotated ads, emails, landing pages and social campaigns.",
+      "capabilities": {
+        "mcp": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "api": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "figmaPlugin": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "browserExtension": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "markdown": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "skills": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        }
+      },
+      "integrations": [],
+      "platforms": [],
+      "pricing": {
+        "accessLabel": "Free",
+        "freeAccess": true,
+        "summary": "Public examples and copywriting inspiration are free to browse.",
+        "plans": [
+          {
+            "name": "Public examples",
+            "price": "Free",
+            "billing": "Free",
+            "included": [
+              "Marketing example library"
+            ],
+            "limits": "",
+            "planType": "free",
+            "sourceUrl": "https://marketingexamples.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=marketing-examples",
+            "checkedAt": "2026-12-21",
+            "status": "documented"
+          }
+        ],
+        "sourceUrl": "https://marketingexamples.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=marketing-examples",
+        "checkedAt": "2026-12-21",
+        "status": "documented",
+        "scope": "resource"
+      },
+      "limitations": [],
+      "reviewedAt": "2026-12-21",
+      "screenshot": {
+        "url": "/images/marketing-examples.webp",
+        "kind": "source-page preview",
+        "checkedAt": "2026-12-21",
+        "thumbnail": "/images/thumbs/marketing-examples.webp",
+        "sourceUrl": "https://marketingexamples.com/",
+        "capturedAt": "2026-12-21",
+        "viewport": "1360x761",
+        "method": "Chrome DevTools"
+      }
+    },
+    "subcategories": [],
+    "collections": [],
+    "sectionTypes": []
+  },
+  {
+    "slug": "growth-design",
+    "name": "Growth.Design",
+    "url": "https://growth.design/case-studies",
+    "outboundUrl": "https://growth.design/case-studies?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=growth-design",
+    "description": "Study illustrated UX case studies of onboarding, checkout, retention and subscription flows.",
+    "categories": [
+      "apps"
+    ],
+    "kind": "UX case study library",
+    "bestFor": [
+      "Onboarding flow critiques",
+      "Checkout and retention patterns",
+      "Product psychology research"
+    ],
+    "editorialNote": "Compare the original interaction and suggested improvement to identify friction and design a better flow.",
+    "pricing": "Free",
+    "access": [
+      {
+        "label": "Browser",
+        "url": "https://growth.design/case-studies?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=growth-design",
+        "status": "public"
+      }
+    ],
+    "agentPrompt": "Use Growth.Design (https://growth.design/case-studies?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=growth-design) to research [product] for [audience]. Compare three case studies and identify the friction points relevant to our onboarding. Link the original references and propose three original directions.",
+    "checkedAt": "2026-12-21",
+    "sourceStatus": "public",
+    "sourceTitle": "52 UX Case Studies To Improve Your Product Skills | Growth.Design",
+    "image": "/images/growth-design.webp",
+    "icon": "/icons/growth-design-6f649db1e3.webp",
+    "featured": false,
+    "discoveryUrl": "",
+    "workflow": {
+      "primaryJob": "Browse creative references",
+      "included": "Study illustrated UX case studies of onboarding, checkout, retention and subscription flows.",
+      "capabilities": {
+        "mcp": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "api": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "figmaPlugin": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "browserExtension": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "markdown": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "skills": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        }
+      },
+      "integrations": [],
+      "platforms": [],
+      "pricing": {
+        "accessLabel": "Free",
+        "freeAccess": true,
+        "summary": "Case studies are available with free signup.",
+        "plans": [
+          {
+            "name": "Case studies",
+            "price": "Free",
+            "billing": "Free",
+            "included": [
+              "UX case study library"
+            ],
+            "limits": "Interactive stories may require a free account.",
+            "planType": "free",
+            "sourceUrl": "https://growth.design/case-studies?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=growth-design",
+            "checkedAt": "2026-12-21",
+            "status": "documented"
+          }
+        ],
+        "sourceUrl": "https://growth.design/case-studies?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=growth-design",
+        "checkedAt": "2026-12-21",
+        "status": "documented",
+        "scope": "resource"
+      },
+      "limitations": [],
+      "reviewedAt": "2026-12-21",
+      "screenshot": {
+        "url": "/images/growth-design.webp",
+        "kind": "source-page preview",
+        "checkedAt": "2026-12-21",
+        "thumbnail": "/images/thumbs/growth-design.webp",
+        "sourceUrl": "https://growth.design/case-studies",
+        "capturedAt": "2026-12-21",
+        "viewport": "1360x761",
+        "method": "Chrome DevTools"
+      }
+    },
+    "subcategories": [
+      "product-flows"
+    ],
+    "collections": [
+      "product-ui"
+    ],
+    "sectionTypes": [],
+    "caveat": "Viewing interactive case studies can require a free account."
   }
 ]

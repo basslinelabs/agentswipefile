@@ -1,0 +1,11 @@
+{
+  "main": "509164a",
+  "resourceCount": 141,
+  "hashes": {
+    "collection-review.json": "be663a1a62a28d90a571321dafbed437cc0d73c64af6447b0c57524830b32b4c",
+    "resources.json": "55b6fecaa7d1c97f3b086fbd98aa35f8c6c39ae0da5fd152ff33dc0c32c1f9dc",
+    "resource-icons.json": "bd1968320ffe1f53327d6de598d7272f19dd16abc62c17c3d51a600474f08058",
+    "publication.json": "243956d8b0b66f4f3d8ae31d4b8de147006a2f598b77e837f556939a78b61554",
+    "starter-prompts.json": "9f16fe69f2a7c7b6d163099d012096d9703d559c1239fc156941eab2ffc2aa6a"
+  }
+}

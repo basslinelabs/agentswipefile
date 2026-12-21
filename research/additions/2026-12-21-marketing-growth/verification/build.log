@@ -1,0 +1,5 @@
+
+> agent-swipe-file@1.0.0 build
+> python3 scripts/build.py
+
+Built 201 indexable HTML pages, 143 Markdown resources, JSON catalog, and contact forms at https://agentswipefile.com.
