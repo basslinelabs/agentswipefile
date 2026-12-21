@@ -40,8 +40,8 @@ def main():
     assert DOCUMENT['schemaVersion'] == '1.0'
     slugs = [resource['slug'] for resource in RESOURCES]
     assert list(DOCUMENT['resources']) == slugs
-    # 141 existing records plus Marketing Examples and Growth.Design.
-    assert len(slugs) == len(set(slugs)) == 143
+    # 141 original records plus two marketing and UX resources and five icon libraries.
+    assert len(slugs) == len(set(slugs)) == 148
     assert 'cinematic-ui' in slugs
     assert 'provenhits' in slugs
     assert 'ugc-formats' in slugs

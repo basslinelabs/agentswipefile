@@ -21353,5 +21353,682 @@
     ],
     "sectionTypes": [],
     "caveat": "Viewing interactive case studies can require a free account."
+  },
+  {
+    "slug": "lucide",
+    "name": "Lucide",
+    "url": "https://lucide.dev/icons/",
+    "outboundUrl": "https://lucide.dev/icons/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=lucide",
+    "description": "Clean, consistent outline SVG icons for product UI and visual content, licensed under ISC and MIT.",
+    "categories": [
+      "design"
+    ],
+    "kind": "Open-source icon library",
+    "bestFor": [
+      "Product interface icons",
+      "Consistent line icons",
+      "Website and content callouts"
+    ],
+    "editorialNote": "Use shared stroke widths and a consistent size to make a clear family of interface symbols.",
+    "pricing": "Free",
+    "access": [
+      {
+        "label": "Browser",
+        "url": "https://lucide.dev/icons/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=lucide",
+        "status": "public"
+      }
+    ],
+    "agentPrompt": "Use Lucide (https://lucide.dev/icons/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=lucide) for [brand], [product] and [goal]. Pick a minimal icon palette for our main product actions and explain each choice. Return exact Lucide names, sources and intended UI roles. Follow the license at https://lucide.dev/license.",
+    "checkedAt": "2026-12-21",
+    "sourceStatus": "public",
+    "sourceTitle": "Icons – Lucide",
+    "image": "/images/lucide.webp",
+    "icon": "/icons/lucide-35b20caa80.webp",
+    "featured": false,
+    "discoveryUrl": "",
+    "workflow": {
+      "primaryJob": "Create or adapt creative work",
+      "included": "Clean, consistent outline SVG icons for product UI and visual content, licensed under ISC and MIT.",
+      "capabilities": {
+        "mcp": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "api": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "figmaPlugin": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "browserExtension": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "markdown": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "skills": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        }
+      },
+      "integrations": [],
+      "platforms": [],
+      "pricing": {
+        "accessLabel": "Free",
+        "freeAccess": true,
+        "summary": "Free SVG downloads and open-source packages under ISC and MIT licenses.",
+        "plans": [
+          {
+            "name": "Open-source assets",
+            "price": "Free",
+            "billing": "Free",
+            "included": [
+              "Customizable SVG icons",
+              "Official code packages",
+              "Icon search and categories"
+            ],
+            "limits": "",
+            "planType": "free",
+            "sourceUrl": "https://lucide.dev/guide/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=lucide",
+            "checkedAt": "2026-12-21",
+            "status": "documented"
+          }
+        ],
+        "sourceUrl": "https://lucide.dev/guide/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=lucide",
+        "checkedAt": "2026-12-21",
+        "status": "documented",
+        "scope": "resource"
+      },
+      "limitations": [],
+      "reviewedAt": "2026-12-21",
+      "screenshot": {
+        "url": "/images/lucide.webp",
+        "kind": "source-page preview",
+        "checkedAt": "2026-12-21",
+        "thumbnail": "/images/thumbs/lucide.webp",
+        "sourceUrl": "https://lucide.dev/icons/",
+        "capturedAt": "2026-12-21",
+        "viewport": "1360x761",
+        "method": "Chrome DevTools"
+      }
+    },
+    "subcategories": [],
+    "collections": [],
+    "sectionTypes": [],
+    "caveat": "Keep the copyright and license notices, including MIT for Feather-derived icons."
+  },
+  {
+    "slug": "phosphor-icons",
+    "name": "Phosphor Icons",
+    "url": "https://phosphoricons.com/",
+    "outboundUrl": "https://phosphoricons.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=phosphor-icons",
+    "description": "MIT-licensed icon family with thin, light, regular, bold, fill and duotone styles for UI, diagrams and decks.",
+    "categories": [
+      "design"
+    ],
+    "kind": "Open-source icon library",
+    "bestFor": [
+      "Presentation and diagram icons",
+      "Flexible interface icon weights",
+      "Social graphics and visual hierarchy"
+    ],
+    "editorialNote": "Use matching icon weights across the project and choose duotone or fill for intentional emphasis.",
+    "pricing": "Free",
+    "access": [
+      {
+        "label": "Browser",
+        "url": "https://phosphoricons.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=phosphor-icons",
+        "status": "public"
+      },
+      {
+        "label": "Figma plugin",
+        "url": "https://www.figma.com/community/plugin/898620911119764089/Phosphor-Icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=phosphor-icons",
+        "status": "documented"
+      },
+      {
+        "label": "Figma file",
+        "url": "https://www.figma.com/community/file/903830135544202908/Phosphor-Icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=phosphor-icons",
+        "status": "public"
+      }
+    ],
+    "agentPrompt": "Use Phosphor Icons (https://phosphoricons.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=phosphor-icons) for [brand], [product] and [goal]. Choose a diagram icon family from Phosphor and match weights to the information hierarchy. Return Phosphor icon names, weights and visual roles. Follow the license at https://github.com/phosphor-icons/core/blob/main/LICENSE.",
+    "checkedAt": "2026-12-21",
+    "sourceStatus": "public",
+    "sourceTitle": "Phosphor Icons",
+    "image": "/images/phosphor-icons.webp",
+    "icon": "/icons/phosphor-icons-3625e4878d.webp",
+    "featured": false,
+    "discoveryUrl": "",
+    "workflow": {
+      "primaryJob": "Create or adapt creative work",
+      "included": "MIT-licensed icon family with thin, light, regular, bold, fill and duotone styles for UI, diagrams and decks.",
+      "capabilities": {
+        "mcp": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "api": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "figmaPlugin": {
+          "status": "documented",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "browserExtension": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "markdown": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "skills": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        }
+      },
+      "integrations": [
+        {
+          "kind": "figmaPlugin",
+          "label": "Figma plugin",
+          "url": "https://www.figma.com/community/plugin/898620911119764089/Phosphor-Icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=phosphor-icons",
+          "sourceUrl": "https://github.com/phosphor-icons/figma?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=phosphor-icons",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "checkedAt": "2026-12-21",
+          "evidenceSummary": "Search and insert icons through the official Figma plugin.",
+          "requirements": "Requires Figma."
+        }
+      ],
+      "platforms": [
+        {
+          "platform": "Figma",
+          "sourceUrl": "https://github.com/phosphor-icons/figma?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=phosphor-icons",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        }
+      ],
+      "pricing": {
+        "accessLabel": "Free",
+        "freeAccess": true,
+        "summary": "Free open-source SVG assets and icon catalog, with optional donations.",
+        "plans": [
+          {
+            "name": "Open-source assets",
+            "price": "Free",
+            "billing": "Free",
+            "included": [
+              "Thin, light, regular, bold, fill and duotone SVGs",
+              "Icon catalog and code libraries"
+            ],
+            "limits": "",
+            "planType": "free",
+            "sourceUrl": "https://github.com/phosphor-icons/core?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=phosphor-icons",
+            "checkedAt": "2026-12-21",
+            "status": "documented"
+          }
+        ],
+        "sourceUrl": "https://github.com/phosphor-icons/core?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=phosphor-icons",
+        "checkedAt": "2026-12-21",
+        "status": "documented",
+        "scope": "resource"
+      },
+      "limitations": [],
+      "reviewedAt": "2026-12-21",
+      "screenshot": {
+        "url": "/images/phosphor-icons.webp",
+        "kind": "source-page preview",
+        "checkedAt": "2026-12-21",
+        "thumbnail": "/images/thumbs/phosphor-icons.webp",
+        "sourceUrl": "https://phosphoricons.com/",
+        "capturedAt": "2026-12-21",
+        "viewport": "1360x761",
+        "method": "Chrome DevTools"
+      }
+    },
+    "subcategories": [],
+    "collections": [],
+    "sectionTypes": [],
+    "caveat": "Retain the MIT copyright and license notice with distributed assets."
+  },
+  {
+    "slug": "tabler-icons",
+    "name": "Tabler Icons",
+    "url": "https://tabler.io/icons",
+    "outboundUrl": "https://tabler.io/icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=tabler-icons",
+    "description": "MIT-licensed outline and filled SVG icons for interfaces, ecommerce, charts, websites and visual assets.",
+    "categories": [
+      "design"
+    ],
+    "kind": "Open-source icon library",
+    "bestFor": [
+      "Broad product and ecommerce icons",
+      "Dashboard and charts symbols",
+      "Clean web and content graphics"
+    ],
+    "editorialNote": "Tabler offers broad subject coverage on a consistent grid for complex product and commerce projects.",
+    "pricing": "Free SVGs + paid bundles",
+    "access": [
+      {
+        "label": "Browser",
+        "url": "https://tabler.io/icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=tabler-icons",
+        "status": "public"
+      },
+      {
+        "label": "Figma plugin",
+        "url": "https://www.figma.com/community/plugin/1169807996149376642/Tabler-Icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=tabler-icons",
+        "status": "documented"
+      }
+    ],
+    "agentPrompt": "Use Tabler Icons (https://tabler.io/icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=tabler-icons) for [brand], [product] and [goal]. Select symbols from Tabler for our product taxonomy and ecommerce controls. Return Tabler SVG names, variant choices and source links. Follow the license at https://github.com/tabler/tabler-icons/blob/main/LICENSE.",
+    "checkedAt": "2026-12-21",
+    "sourceStatus": "public",
+    "sourceTitle": "Tabler Icons: free vector icons for web design",
+    "image": "/images/tabler-icons.webp",
+    "icon": "/icons/tabler-icons-894017bcd3.webp",
+    "featured": false,
+    "discoveryUrl": "",
+    "workflow": {
+      "primaryJob": "Create or adapt creative work",
+      "included": "MIT-licensed outline and filled SVG icons for interfaces, ecommerce, charts, websites and visual assets.",
+      "capabilities": {
+        "mcp": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "api": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "figmaPlugin": {
+          "status": "documented",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "browserExtension": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "markdown": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "skills": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        }
+      },
+      "integrations": [
+        {
+          "kind": "figmaPlugin",
+          "label": "Figma plugin",
+          "url": "https://www.figma.com/community/plugin/1169807996149376642/Tabler-Icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=tabler-icons",
+          "sourceUrl": "https://tabler.io/icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=tabler-icons",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "checkedAt": "2026-12-21",
+          "evidenceSummary": "Search and insert icons through the official Figma plugin.",
+          "requirements": "Requires Figma."
+        }
+      ],
+      "platforms": [
+        {
+          "platform": "Figma",
+          "sourceUrl": "https://tabler.io/icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=tabler-icons",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        }
+      ],
+      "pricing": {
+        "accessLabel": "Free SVGs + paid bundles",
+        "freeAccess": true,
+        "summary": "Free MIT SVG source, with optional one-time payments for compiled bundles.",
+        "plans": [
+          {
+            "name": "Open-source assets",
+            "price": "Free",
+            "billing": "Free",
+            "included": [
+              "Free SVG source",
+              "Outline and filled styles",
+              "Customizable color and stroke"
+            ],
+            "limits": "",
+            "planType": "free",
+            "sourceUrl": "https://tabler.io/icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=tabler-icons",
+            "checkedAt": "2026-12-21",
+            "status": "documented"
+          },
+          {
+            "name": "Bundle",
+            "price": "$9",
+            "billing": "One-time payment",
+            "included": [
+              "Compiled icons",
+              "PNG and PDF",
+              "Webfont"
+            ],
+            "limits": "Regular listed price; vendor may offer promotions.",
+            "planType": "paid",
+            "sourceUrl": "https://tabler.io/icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=tabler-icons",
+            "checkedAt": "2026-12-21",
+            "status": "documented"
+          },
+          {
+            "name": "All Package",
+            "price": "$69",
+            "billing": "One-time payment",
+            "included": [
+              "Premium icon package",
+              "HTML admin template",
+              "SVG illustrations",
+              "Email templates"
+            ],
+            "limits": "Regular listed price; vendor may offer promotions.",
+            "planType": "paid",
+            "sourceUrl": "https://tabler.io/icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=tabler-icons",
+            "checkedAt": "2026-12-21",
+            "status": "documented"
+          }
+        ],
+        "sourceUrl": "https://tabler.io/icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=tabler-icons",
+        "checkedAt": "2026-12-21",
+        "status": "documented",
+        "scope": "resource",
+        "paidPlansAvailable": true,
+        "model": "freemium"
+      },
+      "limitations": [],
+      "reviewedAt": "2026-12-21",
+      "screenshot": {
+        "url": "/images/tabler-icons.webp",
+        "kind": "source-page preview",
+        "checkedAt": "2026-12-21",
+        "thumbnail": "/images/thumbs/tabler-icons.webp",
+        "sourceUrl": "https://tabler.io/icons",
+        "capturedAt": "2026-12-21",
+        "viewport": "1360x761",
+        "method": "Chrome DevTools"
+      }
+    },
+    "subcategories": [],
+    "collections": [],
+    "sectionTypes": [],
+    "caveat": "The SVG source is free; compiled PNG, PDF and webfont bundles are available for purchase."
+  },
+  {
+    "slug": "doodle-icons",
+    "name": "Doodle Icons",
+    "url": "https://khushmeen.com/icons.html",
+    "outboundUrl": "https://khushmeen.com/icons.html?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=doodle-icons",
+    "description": "Hand-drawn CC0 icons in SVG, PNG and Figma format for playful social graphics, presentations and websites.",
+    "categories": [
+      "design"
+    ],
+    "kind": "Open-source icon library",
+    "bestFor": [
+      "Playful social media graphics",
+      "Hand-drawn visual accents",
+      "Illustrated presentation elements"
+    ],
+    "editorialNote": "The imperfect linework gives educational content and informal brand graphics a warm, approachable style.",
+    "pricing": "Free",
+    "access": [
+      {
+        "label": "Browser",
+        "url": "https://khushmeen.com/icons.html?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=doodle-icons",
+        "status": "public"
+      },
+      {
+        "label": "Figma file",
+        "url": "https://www.figma.com/community/file/1019353050314527791?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=doodle-icons",
+        "status": "public"
+      },
+      {
+        "label": "Download pack",
+        "url": "https://khushmeen.gumroad.com/l/doodleicons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=doodle-icons",
+        "status": "public"
+      }
+    ],
+    "agentPrompt": "Use Doodle Icons (https://khushmeen.com/icons.html?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=doodle-icons) for [brand], [product] and [goal]. Choose playful icons to carry the message in three social media graphics. Return specific Doodle filenames and the content each supports. Follow the license at https://khushmeen.com/icons.html.",
+    "checkedAt": "2026-12-21",
+    "sourceStatus": "public",
+    "sourceTitle": "Doodle icons by Khushmeen",
+    "image": "/images/doodle-icons.webp",
+    "icon": "/icons/doodle-icons-f46db3e4f9.webp",
+    "featured": false,
+    "discoveryUrl": "",
+    "workflow": {
+      "primaryJob": "Create or adapt creative work",
+      "included": "Hand-drawn CC0 icons in SVG, PNG and Figma format for playful social graphics, presentations and websites.",
+      "capabilities": {
+        "mcp": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "api": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "figmaPlugin": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "browserExtension": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "markdown": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "skills": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        }
+      },
+      "integrations": [],
+      "platforms": [
+        {
+          "platform": "Figma",
+          "sourceUrl": "https://khushmeen.com/icons.html?utm_source=agentswipefile&utm_medium=referral&utm_campaign=platform-source&utm_content=doodle-icons",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "freeAccess": true,
+          "checkedAt": "2026-12-21"
+        }
+      ],
+      "pricing": {
+        "accessLabel": "Free",
+        "freeAccess": true,
+        "summary": "CC0 icons are free through a pay-what-you-want download starting at $0.",
+        "plans": [
+          {
+            "name": "Open-source assets",
+            "price": "$0+",
+            "billing": "Pay what you want",
+            "included": [
+              "SVG files",
+              "PNG files",
+              "Figma file"
+            ],
+            "limits": "",
+            "planType": "free",
+            "sourceUrl": "https://khushmeen.gumroad.com/l/doodleicons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=doodle-icons",
+            "checkedAt": "2026-12-21",
+            "status": "documented"
+          }
+        ],
+        "sourceUrl": "https://khushmeen.gumroad.com/l/doodleicons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=doodle-icons",
+        "checkedAt": "2026-12-21",
+        "status": "documented",
+        "scope": "resource"
+      },
+      "limitations": [],
+      "reviewedAt": "2026-12-21",
+      "screenshot": {
+        "url": "/images/doodle-icons.webp",
+        "kind": "source-page preview",
+        "checkedAt": "2026-12-21",
+        "thumbnail": "/images/thumbs/doodle-icons.webp",
+        "sourceUrl": "https://khushmeen.com/icons.html",
+        "capturedAt": "2026-12-21",
+        "viewport": "1360x761",
+        "method": "Chrome DevTools"
+      }
+    },
+    "subcategories": [],
+    "collections": [],
+    "sectionTypes": []
+  },
+  {
+    "slug": "openmoji",
+    "name": "OpenMoji",
+    "url": "https://openmoji.org/library/",
+    "outboundUrl": "https://openmoji.org/library/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=openmoji",
+    "description": "Open-source color and monochrome emoji and icon artwork in PNG and SVG, licensed CC BY-SA 4.0.",
+    "categories": [
+      "design"
+    ],
+    "kind": "Open-source icon library",
+    "bestFor": [
+      "Expressive social content",
+      "Emoji and reaction graphics",
+      "Illustrated pictograms for presentations"
+    ],
+    "editorialNote": "Color and monochrome variants support expressive or restrained content without changing the underlying visual vocabulary.",
+    "pricing": "Free",
+    "access": [
+      {
+        "label": "Browser",
+        "url": "https://openmoji.org/library/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=openmoji",
+        "status": "public"
+      }
+    ],
+    "agentPrompt": "Use OpenMoji (https://openmoji.org/library/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=openmoji) for [brand], [product] and [goal]. Choose expressive emoji for our social content and describe their intended meanings. Return the OpenMoji codes, variant choices and attribution credit. Follow the license at https://github.com/hfg-gmuend/openmoji/blob/master/FAQ.md.",
+    "checkedAt": "2026-12-21",
+    "sourceStatus": "public",
+    "sourceTitle": "Library · OpenMoji",
+    "image": "/images/openmoji.webp",
+    "icon": "/icons/openmoji-b5091b6fa6.webp",
+    "featured": false,
+    "discoveryUrl": "",
+    "workflow": {
+      "primaryJob": "Create or adapt creative work",
+      "included": "Open-source color and monochrome emoji and icon artwork in PNG and SVG, licensed CC BY-SA 4.0.",
+      "capabilities": {
+        "mcp": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "api": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "figmaPlugin": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "browserExtension": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "markdown": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        },
+        "skills": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-21"
+        }
+      },
+      "integrations": [],
+      "platforms": [],
+      "pricing": {
+        "accessLabel": "Free",
+        "freeAccess": true,
+        "summary": "Free PNG and SVG artwork under CC BY-SA 4.0.",
+        "plans": [
+          {
+            "name": "Open-source assets",
+            "price": "Free",
+            "billing": "Free",
+            "included": [
+              "Color and black PNGs",
+              "Color and black SVGs",
+              "Emoji catalog and font files"
+            ],
+            "limits": "",
+            "planType": "free",
+            "sourceUrl": "https://github.com/hfg-gmuend/openmoji?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=openmoji",
+            "checkedAt": "2026-12-21",
+            "status": "documented"
+          }
+        ],
+        "sourceUrl": "https://github.com/hfg-gmuend/openmoji?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=openmoji",
+        "checkedAt": "2026-12-21",
+        "status": "documented",
+        "scope": "resource"
+      },
+      "limitations": [],
+      "reviewedAt": "2026-12-21",
+      "screenshot": {
+        "url": "/images/openmoji.webp",
+        "kind": "source-page preview",
+        "checkedAt": "2026-12-21",
+        "thumbnail": "/images/thumbs/openmoji.webp",
+        "sourceUrl": "https://openmoji.org/library/",
+        "capturedAt": "2026-12-21",
+        "viewport": "1360x761",
+        "method": "Chrome DevTools"
+      }
+    },
+    "subcategories": [],
+    "collections": [],
+    "sectionTypes": [],
+    "caveat": "Credit OpenMoji and license distributed adaptations under CC BY-SA 4.0."
   }
 ]

@@ -1,0 +1,221 @@
+
+> agent-swipe-file@1.0.0 check
+> python3 scripts/test_check_copy.py && python3 scripts/test_starter_prompts.py && python3 scripts/check_site.py && python3 scripts/check_schema.py && python3 scripts/test_skill_matching.py && python3 scripts/test_pricing.py && python3 scripts/test_discovery.py && python3 scripts/test_landing_pages.py && python3 scripts/test_resource_seo.py && python3 scripts/test_page_seo.py && python3 scripts/test_expansion.py && python3 scripts/test_visual.py && python3 scripts/test_growth.py && python3 tests/test_built_with.py && python3 tests/test_agent_surface.py && node scripts/test_search.mjs && node scripts/test_analytics.mjs && node scripts/test_measure.mjs && node scripts/test_ui_actions.mjs && node scripts/test_mcp.mjs && node --test tests/tools.test.mjs && node scripts/test_agent_log.mjs && node scripts/test_indexnow.mjs && python3 tests/test_index_trims.py && python3 tests/test_copy_cleanup.py && python3 tests/test_hub_tags_and_guide_dates.py && python3 scripts/check_copy.py
+
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK
+{
+  "resources": 148,
+  "prompts": 444,
+  "sourceSidePaste": 27
+}
+{
+  "htmlPages": 208,
+  "resources": 148,
+  "markdownPages": 148,
+  "forms": 3,
+  "internalLinks": "passed",
+  "schema": "valid JSON-LD",
+  "outboundAttribution": "passed",
+  "privateDataBoundary": "passed"
+}
+Favicon declarations, packaged identity bytes, ICO sizes and app manifest passed.
+{
+  "pages": 208,
+  "collections": 22,
+  "guides": 18,
+  "resources": 148,
+  "code": 1,
+  "indexablePages": 206,
+  "graphReferences": "resolved",
+  "catalogFidelity": "148 complete records preserved",
+  "sitemap": "matches all canonical indexable pages",
+  "richResults": "requires independent Google evaluation"
+}
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.006s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.580s
+
+OK
+............
+----------------------------------------------------------------------
+Ran 12 tests in 2.256s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.652s
+
+OK
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.723s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 2.363s
+
+OK
+Built 206 indexable HTML pages, 148 Markdown resources, JSON catalog, and contact forms at https://agentswipefile.com.
+{
+  "htmlPages": 208,
+  "resources": 148,
+  "markdownPages": 148,
+  "forms": 3,
+  "internalLinks": "passed",
+  "schema": "valid JSON-LD",
+  "outboundAttribution": "passed",
+  "privateDataBoundary": "passed"
+}
+Favicon declarations, packaged identity bytes, ICO sizes and app manifest passed.
+{
+  "pages": 208,
+  "collections": 22,
+  "guides": 18,
+  "resources": 148,
+  "code": 1,
+  "indexablePages": 206,
+  "graphReferences": "resolved",
+  "catalogFidelity": "148 complete records preserved",
+  "sitemap": "matches all canonical indexable pages",
+  "richResults": "requires independent Google evaluation"
+}
+{
+  "resources": 148,
+  "llms": "index plus full file",
+  "feed": 148,
+  "badges": 2,
+  "pack": "dtc-ugc-ad-stack",
+  "newsletter": "hidden until connected"
+}
+{
+  "beehiivBuild": "/var/folders/w0/jy4_s8qs3mn5bmrzm6qgmvyh0000gn/T/agentswipefile-beehiiv-f4y1e70f",
+  "form": "https subscribe action",
+  "checks": "site and schema passed"
+}
+built-with receipts, hub, API, and sitemap passed
+agent surface: guides, twins, shards, and og-folio fields passed
+Domain, accent, task, alias, relevance, no-hit and free-entitlement search checks passed.
+GA4 opt-in, opt-out, GPC, resource enrichment, event classification and query privacy passed.
+gtag('event', 'search', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/","search_term":"email inspiration"})
+gtag('event', 'zero_result_search', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/","search_term":"only"})
+gtag('event', 'search', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/","search_term":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"})
+gtag('event', 'filter_used', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/","filter_name":"access","value":"mcp"})
+gtag('event', 'goal_selected', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/","goal":"write_an_ad"})
+gtag('event', 'resource_open', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/","resource_id":"mobbin","page":"collection"})
+gtag('event', 'outbound_click', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/","resource_id":"mobbin","link_domain":"mobbin.com","position":"card","page_type":"collection"})
+gtag('event', 'snippet_copy', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/","resource_id":"mobbin"})
+gtag('event', 'submit_resource', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/"})
+gtag('event', 'sponsor_inquiry', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/"})
+gtag('event', 'resource_open', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/","resource_id":"mobbin","page":"collection"})
+gtag('event', 'outbound_click', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/","resource_id":"mobbin","link_domain":"mobbin.com","position":"card","page_type":"collection"})
+gtag('event', 'goal_selected', {"send_to":"G-BB0R42K5CP","site_id":"swipefile","page_location":"https://agentswipefile.com/collections/product-ui/","page_referrer":"https://agentswipefile.com/","goal":"landing-page"})
+GA4 helper events, search cap, email redaction, and click wiring passed.
+Clipboard success, repeated clicks, permission fallback and retry passed.
+{
+  "tools": [
+    "search_resources",
+    "get_resource",
+    "list_categories",
+    "list_recent"
+  ],
+  "limitCap": 25,
+  "transport": "streamable-http-json",
+  "getSse": 405
+}
+✔ get_resource og-folio includes pricing and access copied from the record (0.716584ms)
+✔ hero image includes unsection (18.624667ms)
+✔ og image includes og-folio (8.898667ms)
+✔ infographic x post includes diagram-design or posts-design (10.723542ms)
+✔ directory page layout includes the-component-gallery or unsection (14.8015ms)
+✔ a nonsense query returns no results (2.175125ms)
+✔ limit stays capped at 25 (1.40675ms)
+✔ terms under 3 characters and raw substrings do not match (0.237292ms)
+✔ added fields match when the record has them (4.917084ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 125.336875
+{
+  "reads": [
+    {
+      "date": "2026-12-11",
+      "path": "/llms.txt",
+      "family": "GPTBot",
+      "status": 200,
+      "context": "production",
+      "count": 20
+    },
+    {
+      "date": "2026-12-11",
+      "path": "/resources/mobbin.md",
+      "family": "ClaudeBot",
+      "status": 200,
+      "context": "deploy-preview",
+      "count": 1
+    }
+  ],
+  "tools": [
+    {
+      "date": "2026-12-11",
+      "tool": "search_resources",
+      "library": "ads",
+      "kind": "Ad research platform",
+      "context": "production",
+      "count": 1
+    }
+  ],
+  "totals": {
+    "reads": 21,
+    "tools": 1,
+    "readsByFamily": {
+      "GPTBot": 20,
+      "ClaudeBot": 1
+    },
+    "toolsByName": {
+      "search_resources": 1
+    }
+  }
+}
+Agent read families, coarse tool categories, and daily aggregates passed.
+IndexNow key file and production gate passed.
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.767s
+
+OK
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.008s
+
+OK
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.707s
+
+OK
+copy check (fail, STRICT=True)
+dates_outside_time: 0
+stale_counts: 0
+process_words: 0
+repeated_sentences: 0
+em_dashes: 0
+eyebrows: 0

@@ -494,6 +494,7 @@ class LandingTests(unittest.TestCase):
                 'awwwards', 'godly', 'a1-gallery', 'maxibestof', 'detail', 'savee',
                 'inspora-design', 'recent-design', 'backgrounds-supply-freebies',
             ]),
+            ('icons', 'Icons', ['lucide', 'phosphor-icons', 'tabler-icons', 'doodle-icons', 'openmoji']),
             ('systems', 'Systems', ['the-component-gallery', 'design-systems-surf', 'penpot']),
             ('identity', 'Identity', [
                 'brand-guidelines-brandguidelines-net', 'brand-new-underconsideration', 'rebrand-gallery',
@@ -514,7 +515,7 @@ class LandingTests(unittest.TestCase):
         self.assertFalse(row.find(['h2', 'h3', 'p']))
         chips = row.find_all('button')
         labels = [chip.get_text(strip=True) for chip in chips]
-        self.assertEqual(labels, ['All 27'] + [f'{label} {len(slugs)}' for _job, label, slugs in jobs])
+        self.assertEqual(labels, ['All 32'] + [f'{label} {len(slugs)}' for _job, label, slugs in jobs])
         self.assertEqual(chips[0]['data-job'], '')
         self.assertEqual(chips[0]['aria-pressed'], 'true')
         for chip, (job_id, _label, _slugs) in zip(chips[1:], jobs):
@@ -526,7 +527,7 @@ class LandingTests(unittest.TestCase):
         self.assertNotIn('review', code.get_text(' ', strip=True).casefold())
         self.assertNotIn('install', code.get_text(' ', strip=True).casefold())
         cards = soup.select('.resource-grid .resource-card')
-        self.assertEqual(len(cards), 27)
+        self.assertEqual(len(cards), 32)
         by_job = {job_id: slugs for job_id, _label, slugs in jobs}
         seen = []
         for card in cards:
