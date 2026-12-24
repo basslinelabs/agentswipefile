@@ -37,10 +37,12 @@ function boot(href) {
   };
   const location = new URL(href);
   const window = {addEventListener() {}};
-  const context = {window, document, location, navigator: {globalPrivacyControl: false}, localStorage: {getItem: () => 'granted', setItem() {}}, URL, innerHeight: 900, scrollY: 0, WeakSet, Date};
+  const beacons = [];
+  const navigator = {globalPrivacyControl: false, sendBeacon(url, body) { beacons.push({url, body}); return true; }};
+  const context = {window, document, location, navigator, localStorage: {getItem: () => 'granted', setItem() {}}, URL, innerHeight: 900, scrollY: 0, WeakSet, Date, Blob, fetch() { throw new Error('fetch should not run when sendBeacon exists'); }};
   vm.runInNewContext(analytics, context);
   vm.runInNewContext(measure, context);
-  return {window, listeners, scripts, events: () => window.dataLayer.map(entry => Array.from(entry)).filter(entry => entry[0] === 'event')};
+  return {window, listeners, scripts, beacons, events: () => window.dataLayer.map(entry => Array.from(entry)).filter(entry => entry[0] === 'event')};
 }
 
 const page = boot('https://agentswipefile.com/collections/product-ui/');
@@ -93,6 +95,14 @@ assert.equal(outbound.resource_id, 'mobbin');
 assert.equal(outbound.link_domain, 'mobbin.com');
 assert.equal(outbound.position, 'card');
 assert.equal(outbound.page_type, 'collection');
+assert.equal(page.beacons.length, 1);
+assert.equal(page.beacons[0].url, '/api/stats/click');
+page.listeners.click.at(-1)({target: {closest: selector => selector === 'a[href]' ? anchor('https://glama.ai/mcp/connectors/com.agentswipefile/agent-swipe-file?utm_source=agentswipefile') : null}});
+const glama = page.events().filter(entry => entry[1] === 'outbound_click').at(-1)[2];
+assert.equal(glama.resource_id, 'glama-ai');
+assert.equal(glama.link_domain, 'glama.ai');
+assert.equal(page.beacons.length, 2);
+assert.doesNotMatch(measure, /localStorage|document\.cookie|googletagmanager/i);
 const chooser = {value: 'landing-page', closest: () => chooser};
 page.listeners.change.at(-1)({target: chooser});
 assert.equal(page.events().filter(entry => entry[1] === 'goal_selected').at(-1)[2].goal, 'landing-page');

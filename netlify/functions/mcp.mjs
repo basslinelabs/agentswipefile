@@ -8,7 +8,7 @@ import {McpServer} from '@modelcontextprotocol/sdk/server/mcp.js';
 import {WebStandardStreamableHTTPServerTransport} from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js';
 import {z} from 'zod';
 import catalog from './catalog.json' with {type: 'json'};
-import {botFamily, classifyToolCall, normalizeContext} from '../agent-measure.mjs';
+import {botFamily, callerFamily, classifyToolCall, normalizeContext} from '../agent-measure.mjs';
 import {recordMcpRead, recordQueuedTools} from '../agent-store.mjs';
 import {getResource, listCategories, listRecent, searchResources, toolText} from './tools.mjs';
 
@@ -94,7 +94,7 @@ function scheduleMcpLog(request, status, context, queued = []) {
   if (request.method === 'OPTIONS') return;
   const deploy = normalizeContext(context?.deployContext || process.env.CONTEXT);
   const job = (async () => {
-    try { await recordQueuedTools(queued, {context: deploy}); }
+    try { await recordQueuedTools(queued, {context: deploy, caller: callerFamily(request.headers.get('user-agent'))}); }
     catch { /* fail open */ }
     try {
       await recordMcpRead({

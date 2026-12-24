@@ -22,8 +22,9 @@ export async function recordQueuedTools(entries, meta = {}) {
   if (!store) return;
   const context = meta.context;
   const now = meta.now || new Date();
+  const caller = meta.caller;
   for (const entry of entries) {
-    try { await recordTool(store, {...entry, context, now}); }
+    try { await recordTool(store, {...entry, context, caller, now}); }
     catch { /* fail open: one failed counter does not drop the rest */ }
   }
 }

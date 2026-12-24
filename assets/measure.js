@@ -60,6 +60,11 @@
     if (node.closest('footer')) return 'footer';
     return 'content';
   }
+  function slugFromHost(hostname) {
+    const host = String(hostname || '').replace(/^www\./, '').toLowerCase();
+    const slug = host.replace(/\./g, '-');
+    return /^[a-z0-9-]{1,80}$/.test(slug) ? slug : '';
+  }
   function resourceIdFor(node, url) {
     const selected = node.closest('[data-selected]')?.dataset.selected || '';
     const card = node.closest('[data-resource]')?.dataset.resource || '';
@@ -67,7 +72,21 @@
     const fromPage = (location.pathname.match(/^\/resources\/([a-z0-9-]+)\/$/) || [])[1] || '';
     const utm = url.searchParams.get('utm_content') || '';
     const candidate = [selected, card, fromPath, fromPage, utm].find(value => /^[a-z0-9-]{1,80}$/.test(value));
-    return candidate || 'unknown';
+    return candidate || slugFromHost(url.hostname) || 'outbound';
+  }
+  function countOutbound(slug, domain) {
+    const host = String(location.hostname || '');
+    if (host === '127.0.0.1' || host === 'localhost') return;
+    const body = JSON.stringify({slug, domain});
+    try {
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon('/api/stats/click', new Blob([body], {type: 'application/json'}));
+        return;
+      }
+    } catch {}
+    try {
+      fetch('/api/stats/click', {method: 'POST', body, headers: {'content-type': 'application/json'}, keepalive: true, credentials: 'omit'});
+    } catch {}
   }
   window.agentSwipeMeasure = {search, filterUsed, goalSelected, resourceOpen, outboundClick, snippetCopy, submitResource, sponsorInquiry, searchTerm, pageType, resourceIdFromCopy};
   document.addEventListener('change', event => {
@@ -86,6 +105,9 @@
     }
     if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
     if (url.hostname === location.hostname) return;
-    outboundClick(resourceIdFor(link, url), url.hostname, positionOf(link), pageType());
+    const slug = resourceIdFor(link, url);
+    const domain = String(url.hostname || '').replace(/^www\./, '').toLowerCase();
+    outboundClick(slug, domain, positionOf(link), pageType());
+    countOutbound(slug, domain);
   });
 })();

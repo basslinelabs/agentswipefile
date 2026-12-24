@@ -30,7 +30,7 @@ denied.listeners.click({target:{closest:selector=>selector==='a'?anchor:null}});
 assert.ok(denied.events().some(x=>x[1]==='resource_documentation_click' && x[2].link_type==='pricing'));
 anchor.href='https://mobbin.com/?utm_source=agentswipefile&utm_campaign=directory&utm_content=mobbin';
 denied.listeners.click({target:{closest:selector=>selector==='a'?anchor:null}});
-assert.ok(denied.events().some(x=>x[1]==='resource_outbound_click' && x[2].resource_name==='Mobbin'));
+assert.equal(denied.events().some(x=>x[1]==='resource_outbound_click'),false);
 denied.window.basslineAnalytics.showChoice();
 denied.elements.get('analytics-choice').querySelector('[data-decline]').onclick();
 const before=denied.events().length;denied.window.basslineAnalytics.track('resource_save',{resource_id:'mobbin'});

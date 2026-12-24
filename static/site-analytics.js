@@ -20,7 +20,7 @@
   try { consent = localStorage.getItem(key) || 'unknown'; } catch {}
   if (navigator.globalPrivacyControl === true) consent = 'denied';
   let initialized = false, lastPage = '', scrolled = false;
-  const allowed = new Set(['page_view','scroll','cta_click','beta_form_start','inquiry_start','generate_lead','form_error','booking_start','appointment_booked','view_service','view_case_study','resource_preview','resource_view','resource_save','resource_unsave','agent_brief_copy','resource_outbound_click','resource_documentation_click','agent_skill_click','collection_select','filter_apply','search_results_view','contact_click','search','zero_result_search','filter_used','goal_selected','resource_open','outbound_click','snippet_copy','submit_resource','sponsor_inquiry']);
+  const allowed = new Set(['page_view','scroll','cta_click','beta_form_start','inquiry_start','generate_lead','form_error','booking_start','appointment_booked','view_service','view_case_study','resource_preview','resource_view','resource_save','resource_unsave','agent_brief_copy','resource_documentation_click','agent_skill_click','collection_select','filter_apply','search_results_view','contact_click','search','zero_result_search','filter_used','goal_selected','resource_open','outbound_click','snippet_copy','submit_resource','sponsor_inquiry']);
   const paramKeys = new Set(['form_id','placement','service_id','resource_id','resource_name','category','collection_id','section_type','destination_host','access_filter','result_count','error_type','percent_scrolled','link_type']);
   const measurementParams = {search:['search_term'],zero_result_search:['search_term'],filter_used:['filter_name','value'],goal_selected:['goal'],resource_open:['resource_id','page'],outbound_click:['resource_id','link_domain','position','page_type'],snippet_copy:['resource_id'],submit_resource:[],sponsor_inquiry:[]};
   function searchTerm(value) {
@@ -28,6 +28,10 @@
     return Array.from(stripped).slice(0, 100).join('');
   }
   const clean = value => typeof value === 'number' ? value : String(value).replace(/[^a-zA-Z0-9_.\-/]/g, '_').slice(0,80);
+  function slugFromHost(hostname) {
+    const slug = String(hostname || '').replace(/^www\./, '').toLowerCase().replace(/\./g, '-');
+    return /^[a-z0-9-]{1,80}$/.test(slug) ? slug : 'outbound';
+  }
   function safeUrl(raw, campaign = false) {
     try {
       const url = new URL(raw, location.origin);
@@ -159,7 +163,7 @@
         const resourceId=a.closest('[data-selected]')?.dataset.selected || (location.pathname.startsWith('/resources/')?location.pathname.split('/')[2]:null) || u.searchParams.get('utm_content');
         const campaign=u.searchParams.get('utm_campaign');
         const documentation=['pricing','integration','platform-source','workflow-source'].includes(campaign);
-        track(documentation?'resource_documentation_click':'resource_outbound_click',{resource_id:resourceId || 'unknown',destination_host:u.hostname,placement,link_type:documentation?campaign:'vendor'});
+        if (documentation) track('resource_documentation_click',{resource_id:resourceId || slugFromHost(u.hostname),destination_host:u.hostname,placement,link_type:campaign});
       }
     }
   });
