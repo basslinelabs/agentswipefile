@@ -66,12 +66,20 @@ def setup_html():
     claude = link(docs + '/mcp/clients/claude-desktop-web', 'Claude Desktop and Web')
     intro = (
         '<section><h2>What the Mobbin MCP is</h2>'
-        '<p>The Mobbin MCP lets an AI tool search real screens, multi-step flows, and website sections, and manage collections on the signed-in Mobbin account. Results can include a preview image, a high-resolution image URL, the product name, and a link back to Mobbin.</p>'
-        '<p>It uses Streamable HTTP and OAuth. The first connection opens a browser window so you can sign in. No API key is required. The server URL is ' + code('https://api.mobbin.com/mcp') + '.</p>'
+        '<p>The Mobbin MCP lets an AI tool search real screens, multi-step flows, and website sections. It can also manage collections on the signed-in Mobbin account.</p>'
+        '<p>Results can include a preview image, a high-resolution image URL, the product name, and a link back to Mobbin.</p>'
+        '<p>It uses Streamable HTTP and OAuth. The first connection opens a browser window so you can sign in. No API key is required.</p>'
+        '<p>The server URL is ' + code('https://api.mobbin.com/mcp') + '.</p>'
         '<p>The <a href="/resources/mobbin/">Mobbin library page</a> covers the product and the plan prices.</p>'
-        '<p>Pro, Team, and Enterprise include it. The Free plan does not. Documented clients include Claude, Cursor, and ChatGPT, plus the longer list below. The '
+        '<p>Pro, Team, and Enterprise include the MCP. The Free plan does not. Documented clients include Claude, Cursor, and ChatGPT.</p>'
+        '<p>The '
         + link(docs + '/mcp/introduction', 'introduction') + ' and the '
         + link(docs + '/mcp/clients/overview', 'client list') + ' are the source for the steps.</p></section>'
+        '<section><h2>MCP, API, or another library</h2>'
+        '<p>Use the Mobbin MCP when an agent should search Mobbin screens, flows, and website sections. It needs Pro, Team, or Enterprise.</p>'
+        '<p>The REST API is a separate path. Team and Enterprise include it. Free and Pro do not. MCP uses OAuth and needs no API key.</p>'
+        '<p>Inspicado documents a free MCP that needs a free Inspicado account. Other UI libraries are on the <a href="/guides/mobbin-alternatives/">Mobbin alternatives</a> guide.</p>'
+        '<p>Other design servers, including Penpot, are on the <a href="/guides/design-inspiration-mcp/">design inspiration MCP comparison</a>.</p></section>'
     )
     plans = (
         '<section><h2>Which plan includes it</h2>'
@@ -389,7 +397,7 @@ def libraries_html(B):
         '<p>These catalog records also document an MCP for UI references. The order is a reading order.</p>'
         + library_picks(B)
         + library_table()
-        + '<p>A wider set of design servers, including Penpot, is on the <a href="/guides/design-inspiration-mcp/">design MCP comparison</a>. UI libraries without an MCP are on the <a href="/guides/mobbin-alternatives/">Mobbin alternatives</a> page.</p>'
+        + '<p>A wider set of design servers, including Penpot, is on the <a href="/guides/design-inspiration-mcp/">design inspiration MCP comparison</a>. UI libraries without an MCP are on the <a href="/guides/mobbin-alternatives/">Mobbin alternatives</a> guide.</p>'
         '</section>'
     )
 
@@ -431,14 +439,15 @@ def build(B):
 PAGE = {
     'path': PATH,
     'nav': 'Set up the Mobbin MCP',
-    'title': 'Mobbin MCP setup guide',
-    'h1': 'Mobbin MCP: how to connect your agent',
-    'meta': 'Mobbin MCP searches real app screens, flows, and website sections on Pro, Team, and Enterprise. Setup is documented for Claude, Cursor, and ChatGPT.',
-    'answer': 'The Mobbin MCP searches real app screens, flows, and website sections from Pro, Team, and Enterprise. Setup is documented for Claude, Cursor, ChatGPT, and other clients.',
+    'title': 'Mobbin MCP plans, setup, and clients',
+    'h1': 'Mobbin MCP: plans, setup, and clients',
+    'meta': 'Mobbin MCP searches app screens, flows, and website sections on Pro, Team, and Enterprise. Setup covers Claude, Cursor, and ChatGPT.',
+    'answer': 'Mobbin MCP lets an agent search screens, flows, and website sections. It is included on Pro, Team, and Enterprise, not the Free plan.',
+    'updated': '2026-12-24',
     'related': [
         ('/resources/mobbin/', 'Mobbin listing'),
-        ('/guides/mobbin-alternatives/', 'Mobbin alternatives'),
-        ('/guides/design-inspiration-mcp/', 'Design MCP comparison'),
+        ('/guides/mobbin-alternatives/', 'Mobbin alternatives for screens and flows'),
+        ('/guides/design-inspiration-mcp/', 'Design inspiration MCP servers'),
         ('/libraries/apps/', 'App libraries'),
         ('/collections/product-ui/', 'Product UI'),
     ],

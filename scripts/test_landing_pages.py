@@ -287,8 +287,8 @@ class LandingTests(unittest.TestCase):
         self.assertTrue(page.is_file(), path)
         soup = BeautifulSoup(page.read_text(), 'html.parser')
         self.assertEqual(len(soup.find_all('h1')), 1)
-        self.assertEqual(soup.h1.get_text(), 'Mobbin MCP: how to connect your agent')
-        self.assertEqual(soup.title.get_text(), 'Mobbin MCP setup guide | Agent Swipe File')
+        self.assertEqual(soup.h1.get_text(), 'Mobbin MCP: plans, setup, and clients')
+        self.assertEqual(soup.title.get_text(), 'Mobbin MCP plans, setup, and clients | Agent Swipe File')
         self.assertLess(len(soup.title.get_text()), 60)
         meta = soup.select_one('meta[name="description"]')['content']
         self.assertLessEqual(len(meta), 155)
@@ -811,7 +811,7 @@ class LandingTests(unittest.TestCase):
         html = page.read_text()
         soup = BeautifulSoup(html, 'html.parser')
         self.assertEqual(soup.h1.get_text(), 'Do agent skills help on real bug-fix PRs')
-        self.assertEqual(soup.title.get_text(), 'Do agent skills help | Agent Swipe File')
+        self.assertEqual(soup.title.get_text(), 'Do agent skills help? RELAI scores | Agent Swipe File')
         self.assertLess(len(soup.title.get_text()), 60)
         meta = soup.select_one('meta[name="description"]')['content']
         self.assertLess(len(meta), 155)
@@ -820,8 +820,8 @@ class LandingTests(unittest.TestCase):
         self.assertIn('18 of 24', answer)
         byline = soup.select_one('.editorial-byline')
         self.assertIn('Updated', byline.get_text())
-        self.assertEqual(byline.select_one('time').get_text(), 'Dec 19, 2026')
-        self.assertEqual(byline.select_one('time')['datetime'], '2026-12-19T00:00:00Z')
+        self.assertEqual(byline.select_one('time').get_text(), 'Dec 24, 2026')
+        self.assertEqual(byline.select_one('time')['datetime'], '2026-12-24T00:00:00Z')
         self.assertGreaterEqual(len(soup.select('.quick-pick')), 6)
         self.assertGreaterEqual(len(soup.select('.icon-table')), 2)
         headers = [header.get_text(strip=True) for header in soup.select('.icon-table')[0].select('thead th')]
@@ -881,7 +881,7 @@ class LandingTests(unittest.TestCase):
         self.assertEqual(alternate['href'], SITE + '/guides/do-agent-skills-help.md')
         graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
         article = next(node for node in graph if node.get('@type') == 'Article')
-        self.assertEqual(article['dateModified'], '2026-12-19T00:00:00Z')
+        self.assertEqual(article['dateModified'], '2026-12-24T00:00:00Z')
         self.assertEqual(article['datePublished'], '2026-12-19T00:00:00Z')
         twin = (OUT / 'guides/do-agent-skills-help.md').read_text()
         self.assertIn('https://x.com/FeiziSoheil/status/2133615160140992996', twin)

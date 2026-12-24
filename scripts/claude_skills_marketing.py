@@ -111,7 +111,7 @@ def build(B):
 <section><h2>Email</h2>
 <p>Marketing Skills is also filed under Emails. That is a catalog category, not a list of email skills.</p>
 <p>{{{{email-love.description}}}} It names {{{{email-love.clients}}}}. {{{{email-love.summary}}}}</p>
-<p>Campaign archives are on the <a href="/guides/email-inspiration-by-campaign/">email inspiration</a> note.</p></section>
+<p>Campaign archives are on the <a href="/guides/email-inspiration-by-campaign/">email inspiration</a> note. Text-message examples are on the <a href="/guides/sms-marketing-examples/">SMS marketing examples</a> guide.</p></section>
 <section><h2>Ads and short-form</h2>
 <p>{{{{before-click.description}}}} It publishes an ASO research skill.</p>
 <p>{{{{gethookd.description}}}} It names {{{{gethookd.clients}}}}. {{{{gethookd.summary}}}}</p>
