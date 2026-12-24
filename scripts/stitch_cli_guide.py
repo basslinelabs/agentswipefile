@@ -100,13 +100,13 @@ def catalog_table(B):
     rows = []
     for slug in SLUGS:
         record = L.resource(slug)
-        job = '; '.join(record['bestFor'])
+        import table_cells
         rows.append(
             '<tr>'
             f'<td><span class="name-cell">{B.vendor_icon(record)}'
             f'<a href="/resources/{slug}/">{L.E(record["name"])}</a></span></td>'
             f'<td>{L.E(record["kind"])}</td>'
-            f'<td>{L.E(job)}</td>'
+            f'<td>{table_cells.best_for_html(record)}</td>'
             '</tr>'
         )
     return (
@@ -145,7 +145,7 @@ def build(B):
     skills = ext(SKILLS, 'skills docs')
     tools = ext(TOOLS, 'MCP tools')
     systems = ext(SYSTEMS, 'design systems doc')
-    changed = f'''<section><h2>What changed</h2>
+    changed = f'''<section><h2>What changed in Stitch CLI design skills?</h2>
 <p>On {dec17}, Google Stitch updated the design skills in its CLI.</p>
 <p>Interactive use works with {code('stitch login')}, one Google OAuth sign-in.</p>
 <p>Agents can leave or act on Canvas comments, tidy screens, and adjust layouts.</p>
@@ -153,7 +153,7 @@ def build(B):
 <p>The export menu adds one-click agent handoff.</p>
 <p>Read the {overview}, the {skills}, the {tools}, and the {systems}.</p>
 </section>'''
-    sign = f'''<section><h2>Sign in and install</h2>
+    sign = f'''<section><h2>How do I sign in and install Stitch CLI?</h2>
 <p>The package is {npm}.</p>
 <p>The source repo is {repo}.</p>
 <p>It needs Node.js 20 or later.</p>
@@ -165,7 +165,7 @@ def build(B):
 <p>Set {code('STITCH_API_KEY')}, or run {code('stitch config set apiKey --global')}.</p>
 <p>The key stays optional for headless and CI file, node, and comment work.</p>
 </section>'''
-    skill = f'''<section><h2>The bundled skill</h2>
+    skill = f'''<section><h2>What does the bundled Stitch skill include?</h2>
 <p>Install it with {code('stitch agent-skills add')}. That writes {code('.agents/skills/stitch/')}.</p>
 <p>For a user folder, run {code('stitch agent-skills add --user')}. That writes {code('~/.agents/skills/stitch/')}.</p>
 <p>Pass {code('--target claude')}, {code('--target antigravity')}, {code('--target all')}, or {code('--dir')}.</p>
@@ -178,7 +178,7 @@ def build(B):
 <p>{code('stitch enable loop')} adds codebase prototyping in {code('flows/prototype.md')}.</p>
 <p>{code('stitch agent-skills list')} shows what is installed. {code('stitch agent-skills update')} keeps local edits.</p>
 </section>'''
-    nouns = f'''<section><h2>Canvas commands</h2>
+    nouns = f'''<section><h2>Which Canvas commands does Stitch CLI use?</h2>
 <ul>
 <li>{code('file')} stores HTML screens, DESIGN.md, and assets.</li>
 <li>{code('--etag')} on file handles concurrency.</li>
@@ -188,7 +188,8 @@ def build(B):
 </ul>
 </section>'''
     table_html = comparison_table()
-    compare = f'''<section><h2>Compare the three paths</h2>
+    compare = f'''<section><h2>How do the CLI skill, Stitch MCP, and non-Canvas MCP compare?</h2>
+<p>The table compares auth, Canvas, and design-system support for the three paths. Use the CLI or the /stitch skill on a default Canvas project.</p>
 {table_html}
 <p>On a Canvas project, the design system is the project's {ext(SYSTEMS, 'DESIGN.md')} file.</p>
 <p>The file appears as a design_system node.</p>
@@ -206,7 +207,7 @@ def build(B):
 <p>Pass {code('--target antigravity')}, {code('--target claude')}, {code('--target cursor')}, or {code('--target vscode')}.</p>
 <p>Pass {code('--dry-run')} to preview the install.</p>
 </section>'''
-    checklist = f'''<section><h2>Set it up</h2>
+    checklist = f'''<section><h2>How do I set up Stitch CLI?</h2>
 <p>These steps follow the {overview} and the {skills}.</p>
 <ol>
 <li>Install {code('@google/stitch')} on Node.js 20 or later.</li>
@@ -218,8 +219,8 @@ def build(B):
 </ol>
 </section>'''
     catalog_html = catalog_table(B)
-    catalog = f'''<section><h2>Records already in the catalog</h2>
-<p>These records cover DESIGN.md files, design skills, and design inspiration MCPs.</p>
+    catalog = f'''<section><h2>Which catalog records sit next to Stitch?</h2>
+<p>These records cover DESIGN.md files, design skills, and design inspiration MCPs. Open a name when you need that record's listing.</p>
 {catalog_html}
 <p>Read the <a href="/guides/design-md/">DESIGN.md guide</a> and the <a href="/guides/design-inspiration-mcp/">design inspiration MCP guide</a>.</p>
 <p>Open the <a href="/guides/agent-skills-directory/">agent skills directory</a> and the <a href="/collections/agent-skills/">agent skills</a> collection.</p>

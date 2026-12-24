@@ -104,13 +104,13 @@ def catalog_table(B):
     rows = []
     for slug in SLUGS:
         record = L.resource(slug)
-        job = '; '.join(record['bestFor'])
+        import table_cells
         rows.append(
             '<tr>'
             f'<td><span class="name-cell">{B.vendor_icon(record)}'
             f'<a href="/resources/{slug}/">{L.E(record["name"])}</a></span></td>'
             f'<td>{L.E(record["kind"])}</td>'
-            f'<td>{L.E(job)}</td>'
+            f'<td>{table_cells.best_for_html(record)}</td>'
             '</tr>'
         )
     return (
@@ -159,7 +159,7 @@ def build(B):
     L = _lp()
     dec17 = when('2026-12-17', 'December 17, 2026')
     eval_tool = ext(EVAL, 'agent-eval-loop')
-    setup = f'''<section><h2>What RELAI tested</h2>
+    setup = f'''<section><h2>What did RELAI test?</h2>
 <p>On {dec17}, RELAI published a benchmark of six popular coding-agent skill repos.</p>
 <p>Soheil Feizi wrote the RELAI post that reports the scores below.</p>
 <p>The six repos are {code('mattpocock/skills')}, {code('superpowers')}, {code('andrej-karpathy-skills')}, {code('ponytail')}, {code('agent-skills')}, and {code('pstack')}.</p>
@@ -173,7 +173,7 @@ def build(B):
 <p>That review covers scope, codebase fit, and test quality.</p>
 </section>'''
     table_html = comparison_table()
-    results = f'''<section><h2>Merge-ready scores</h2>
+    results = f'''<section><h2>What were the merge-ready scores?</h2>
 <p>18 of 24 skill-agent combinations produced fewer merge-ready fixes than no skills.</p>
 <p>Two combinations tied. Four improved.</p>
 <p>No skill came out ahead on more than two of the four agents.</p>
@@ -185,35 +185,35 @@ def build(B):
 <p>Pstack reached 22 on Codex.</p>
 <p>On Antigravity, no skills reached 17 of 45. Mattpocock/skills tied at 17.</p>
 </section>'''
-    cost = '''<section><h2>Cost and token use</h2>
+    cost = '''<section><h2>How did skills change cost and token use?</h2>
 <p>On Opus 5.5, four of six skills raised run cost. Pstack rose 48 percent, superpowers 29 percent, agent-skills 23 percent, and mattpocock/skills 14 percent.</p>
 <p>On Codex, all six skills raised cost. The range ran from 6 percent for andrej-karpathy-skills to 138 percent for pstack.</p>
 <p>Pstack used about 80 percent more tokens per run on Opus and Sonnet, and 184 percent more on Codex.</p>
 <p>On Antigravity, five of six skills used 4 percent to 11 percent fewer tokens. Ponytail used 30 percent fewer.</p>
 <p>Those Antigravity token drops came with no gain in merge-readiness.</p>
 </section>'''
-    reports = f'''<section><h2>Report accuracy with a TDD skill</h2>
+    reports = f'''<section><h2>Did a TDD skill improve report accuracy?</h2>
 <p>With the TDD skill from {code('mattpocock/skills')}, Sonnet reports were accurate in 81 percent of runs.</p>
 <p>Without skills, Sonnet reports were accurate in 94 percent of runs.</p>
 <p>In five runs the agent said the new tests failed before the fix. Its own test runs showed otherwise.</p>
 </section>'''
-    why = '''<section><h2>Why generic process skills missed</h2>
+    why = '''<section><h2>Why did generic process skills miss?</h2>
 <p>These skills teach a general process: reproduce the bug, write a failing test, fix, then verify.</p>
 <p>Frontier models already follow that process.</p>
 <p>Agents failed on repo-specific knowledge instead. That includes project rules, formatters, and existing helpers.</p>
 </section>'''
-    caveat = '''<section><h2>What the benchmark left out</h2>
+    caveat = '''<section><h2>What did the benchmark leave out?</h2>
 <p>RELAI tested 15 unattended bug-fix tasks only.</p>
 <p>The set left out interactive sessions, planning skills, and review skills.</p>
 <p>It also left out domain-specific design and reference skills, such as DESIGN.md specs, UI component rules, and visual swipe files.</p>
 </section>'''
-    measure = f'''<section><h2>Measure a skill on your own repo</h2>
+    measure = f'''<section><h2>How do I measure a skill on my own repo?</h2>
 <p>RELAI open-sourced {eval_tool} for this job.</p>
 <p>The tool builds evals from your merged pull requests.</p>
 <p>It compares your coding agent with and without a candidate skill.</p>
 </section>'''
     catalog_html = catalog_table(B)
-    catalog = f'''<section><h2>Where this fits in Agent Swipe File</h2>
+    catalog = f'''<section><h2>Where do design skills fit in Agent Swipe File?</h2>
 <p>Domain design skills and reference libraries sit in the catalog. They were outside RELAI's bug-fix set.</p>
 {catalog_html}
 <p>Read the <a href="/guides/agent-skills-directory/">agent skills directory</a>, the <a href="/guides/design-md/">DESIGN.md guide</a>, and the <a href="/guides/frontend-design-skill/">frontend design skill guide</a>.</p>

@@ -117,13 +117,13 @@ def catalog_table(B):
     rows = []
     for slug in SLUGS:
         record = L.resource(slug)
-        job = '; '.join(record['bestFor'])
+        import table_cells
         rows.append(
             '<tr>'
             f'<td><span class="name-cell">{B.vendor_icon(record)}'
             f'<a href="/resources/{slug}/">{L.E(record["name"])}</a></span></td>'
             f'<td>{L.E(record["kind"])}</td>'
-            f'<td>{L.E(job)}</td>'
+            f'<td>{table_cells.best_for_html(record)}</td>'
             '</tr>'
         )
     return (
@@ -158,7 +158,7 @@ def build(B):
     closed = when('2026-12-14', 'December 14, 2026')
     nov30 = when('2026-11-30', 'November 30, 2026')
     dec8 = when('2026-12-08', 'December 8, 2026')
-    where = f'''<section><h2>Where it lives now</h2>
+    where = f'''<section><h2>Where does Claude Design live now?</h2>
 <p>{ext(CHANGELOG, "Claude Design")} is built into Claude. You can start a design in any chat, in Claude Code, or from the Artifacts page.</p>
 <p>New designs open on a full canvas. Claude Design is on Free, Pro, Max, Ultra, Team, and Enterprise plans.</p>
 <p>Anthropic closed claude.ai/design on {closed}. That address now opens Claude.</p>
@@ -169,7 +169,8 @@ def build(B):
 <p>On Enterprise, design systems stay off until an owner turns them on. The path is Organization settings, then Artifacts.</p>
 <p>On Team and Enterprise, only an Owner or Primary Owner can share a design system. The same role sets the organization default.</p>
 </section>'''
-    compare = f'''<section><h2>Compare the three tools</h2>
+    compare = f'''<section><h2>How do Claude Design, Figma, and Framer skills compare?</h2>
+<p>The table compares format, invoke, scope, and plans for the three tools. A blank plans cell stays blank.</p>
 {comparison_table()}
 <p>The Free plan does not include design systems in Claude. You can download design systems you own.</p>
 <p>{ext(FIGMA, "Figma skills")} are Markdown files that follow the Agent Skills specification. You invoke one with a slash command.</p>
@@ -180,7 +181,7 @@ def build(B):
 <p>A skill can always apply, or run on demand. Admins and editors add one under Workspace Settings, then Skills, or ask the Agent to create one.</p>
 <p>A Framer skill has a {ext(FRAMER_SKILLS, "name, a short description, and instructions")} in a Content field. The {ext(FRAMER_ACADEMY, "title is the slash command")}.</p>
 </section>'''
-    checklist = f'''<section><h2>If you used claude.ai/design</h2>
+    checklist = f'''<section><h2>What if I used claude.ai/design?</h2>
 <p>These steps are from the {ext(CHANGELOG, "Claude changelog")} and the {ext(SETUP, "design system setup")}.</p>
 <ol>
 <li>Anthropic closed claude.ai/design on {closed}, and that address now opens Claude.</li>
@@ -191,7 +192,7 @@ def build(B):
 <li>Under the HIPAA-ready configuration, only an Owner or Primary Owner can use Move everything.</li>
 </ol>
 </section>'''
-    catalog = f'''<section><h2>Skills already in the catalog</h2>
+    catalog = f'''<section><h2>Which design skills are already in the catalog?</h2>
 <p>These records are design skills and design-system files already in the catalog. Anthropic Skills is the catalog record for example Agent Skills and the specification.</p>
 {catalog_table(B)}
 <p>Read the <a href="/guides/design-md/">DESIGN.md guide</a>, the <a href="/guides/frontend-design-skill/">frontend design skill guide</a>, and the <a href="/compare/impeccable-vs-ui-ux-pro-max/">Impeccable skill comparison</a>.</p>

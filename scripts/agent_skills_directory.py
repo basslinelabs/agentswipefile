@@ -60,12 +60,12 @@ def icon_table(B):
         rows.append(f'<tr class="job-band"><th colspan="3" scope="colgroup">{L.E(label)}</th></tr>')
         for slug in slugs:
             record = L.resource(slug)
-            job = '; '.join(record['bestFor'])
+            import table_cells
             rows.append(
                 '<tr>'
                 f'<td><span class="name-cell">{B.vendor_icon(record)}<a href="/resources/{slug}/">{L.E(record["name"])}</a></span></td>'
                 f'<td>{L.E(record["kind"])}</td>'
-                f'<td>{L.E(job)}</td>'
+                f'<td>{table_cells.best_for_html(record)}</td>'
                 '</tr>'
             )
     head = '<th scope="col">Name</th><th scope="col">Type</th><th scope="col">Best for</th>'
@@ -82,19 +82,19 @@ def build(B):
     claude_note = L.E(note_text('awesome-claude-code'))
     mcp_note = L.E(sentences('awesome-mcp-servers', 2))
     cookbook = L.E(limitation('claude-cookbooks', 'skill marketplace'))
-    intro = '''<section class="compare-section"><h2>Best agent skills, grouped by job</h2>
-<p>The groups follow the job, in reading order.</p>
+    intro = '''<section class="compare-section"><h2>Which agent skills are grouped by job?</h2>
+<p>The groups follow the job, in reading order. Open a name to see that record's license, clients, and install notes.</p>
 ''' + icon_table(B) + f'''<p>Claude Cookbooks is in its own group. {cookbook}</p></section>
-<section><h2>Awesome Claude Code</h2>
+<section><h2>What is Awesome Claude Code?</h2>
 <p>{{{{awesome-claude-code.description}}}}</p>
 <p>{claude_note}</p>
 <p>The subagent list is a separate record. {{{{awesome-claude-code-subagents.description}}}} Open {{{{awesome-claude-code.link}}}} and {{{{awesome-claude-code-subagents.link}}}}.</p></section>
-<section><h2>Awesome MCP Servers</h2>
+<section><h2>What are Awesome MCP Servers?</h2>
 <p>{{{{awesome-mcp-servers.description}}}}</p>
 <p>{mcp_note}</p>
 <p>{{{{awesome-mcp-servers.summary}}}}</p>
 <p>{{{{inspo-mcp.link}}}} is not that list. {{{{inspo-mcp.description}}}} Its pricing summary says: {{{{inspo-mcp.summary}}}} Clients named on the record: {{{{inspo-mcp.clients}}}}. Design inspiration servers are on the <a href="/guides/design-inspiration-mcp/">design inspiration MCP comparison</a>.</p></section>
-<section><h2>For a DTC brand team</h2>
+<section><h2>Which skills fit a DTC brand team?</h2>
 <p>{{{{marketing-skills.link}}}} is the marketing record. {{{{marketing-skills.description}}}}</p>
 <p>The design skill records are {{{{ui-skills.link}}}}, {{{{impeccable.link}}}}, {{{{taste-skill.link}}}}, and {{{{ui-ux-pro-max.link}}}}.</p>
 <p>Use those records when the job is copy, content, or interface direction. The <a href="/guides/claude-skills-for-marketing/">Claude skills for marketing</a> guide groups the DTC jobs.</p>
@@ -113,18 +113,18 @@ def build(B):
         ('What are Awesome MCP Servers?', '{{awesome-mcp-servers.description}} ' + L.E(sentences('awesome-mcp-servers', 2)) + ' {{awesome-mcp-servers.summary}} {{awesome-mcp-servers.link}} is the resource page. {{inspo-mcp.link}} is a separate documented design server.'),
     ]
     faqs = [(question, L.fill(answer)) for question, answer in faqs]
-    md_lines = ['## Quick picks', '']
+    md_lines = ['## Which resources should I open first?', '']
     for slug, job in PICKS:
         record = L.resource(slug)
         md_lines.append(f'- {record["name"]} ({job}): /resources/{slug}/')
-    md_lines += ['', '## Grouped by job', '']
+    md_lines += ['', '## Which agent skills are grouped by job?', '']
     for label, slugs in JOBS:
         md_lines.append(f'### {label}')
         for slug in slugs:
             record = L.resource(slug)
             md_lines.append(f'- {record["name"]}: {L.clean(record["description"])} /resources/{slug}/')
         md_lines.append('')
-    md_lines += ['## Awesome Claude Code', '', L.clean(L.resource('awesome-claude-code')['description']), '', note_text('awesome-claude-code'), '', '## Awesome MCP Servers', '', L.clean(L.resource('awesome-mcp-servers')['description']), '', sentences('awesome-mcp-servers', 2), '', 'Google Stitch ships a bundled /stitch skill for Canvas projects. Read the Stitch CLI guide: /guides/stitch-cli-design-skills/', '', 'RELAI scored six popular coding-agent skills on bug-fix tasks. Read the agent skills benchmark: /guides/do-agent-skills-help/', '']
+    md_lines += ['## What is Awesome Claude Code?', '', L.clean(L.resource('awesome-claude-code')['description']), '', note_text('awesome-claude-code'), '', '## What are Awesome MCP Servers?', '', L.clean(L.resource('awesome-mcp-servers')['description']), '', sentences('awesome-mcp-servers', 2), '', 'Google Stitch ships a bundled /stitch skill for Canvas projects. Read the Stitch CLI guide: /guides/stitch-cli-design-skills/', '', 'RELAI scored six popular coding-agent skills on bug-fix tasks. Read the agent skills benchmark: /guides/do-agent-skills-help/', '']
     return body, [L.item_list('Agent skills directory, grouped by job, not ranked', entries), L.faq_schema(faqs)], '\n'.join(md_lines), L.faq_html(faqs)
 
 
