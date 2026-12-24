@@ -93,38 +93,36 @@ def build(B):
     remotion_mcp = L.E(limitation('remotion', 'deprecated'))
     remotion_free = L.E(limitation('remotion', 'eligibility test'))
     filed = L.E(filed_under(B, 'marketing-skills'))
-    intro = f'''<section class="compare-section"><h2>Grouped by marketing job</h2>
-<p>The groups follow the marketing job, in reading order for a DTC brand team.</p>
+    intro = f'''<section class="compare-section"><h2>Which Claude skills cover which marketing job?</h2>
+<p>The table groups catalog records by the marketing job, in reading order for a DTC brand team. Open a name to see that record's price, clients, and install notes.</p>
 {icon_table(B)}</section>
-<section><h2>Copy and content</h2>
-<p>{{{{marketing-skills.description}}}}</p>
-<p>It is filed under {filed}. It publishes an agent skill. Read the license on {{{{marketing-skills.link}}}} before you add it.</p></section>
-<section><h2>Official Claude skill files</h2>
+<section><h2>Which skill is for copy and content?</h2>
+<p>{{{{marketing-skills.description}}}} It publishes an agent skill for copy, content strategy, SEO, and related tasks.</p>
+<p>It is filed under {filed}. Read the license on {{{{marketing-skills.link}}}} before you add it.</p></section>
+<section><h2>Does Anthropic publish official Claude skill files?</h2>
 <p>{{{{anthropic-skills.description}}}} It names {{{{anthropic-skills.clients}}}}.</p>
-<p>The repository includes brand-guidelines, frontend-design, and pdf among 19 skill folders.</p></section>
-<section><h2>Landing pages and brand design</h2>
-<p>{{{{curated.description}}}} It names {{{{curated.clients}}}}, and it publishes an MCP and an agent skill.</p>
-<p>{{{{impeccable.description}}}} It names Claude Code among {{{{impeccable.count}}}} clients.</p>
-<p>{{{{taste-skill.description}}}} It names {{{{taste-skill.clients}}}}.</p>
-<p>{{{{ui-ux-pro-max.description}}}} It names Claude Code among {{{{ui-ux-pro-max.count}}}} clients.</p>
-<p>A longer design-skill comparison is on the <a href="/guides/frontend-design-skill/">frontend design skill</a> guide.</p></section>
-<section><h2>Email</h2>
-<p>Marketing Skills is also filed under Emails. That is a catalog category, not a list of email skills.</p>
+<p>The repository includes brand-guidelines, frontend-design, and pdf among 19 skill folders. It is Anthropic's examples repository.</p></section>
+<section><h2>Which skills cover landing pages and brand design?</h2>
+<p>Curated covers landing-page research, and Impeccable gives a coding agent design rules plus a detector. Taste Skill and UI UX Pro Max are the other brand-and-interface records in the table.</p>
+<p>{{{{curated.description}}}} It names {{{{curated.clients}}}}, and it publishes an MCP and an agent skill. {{{{impeccable.description}}}} It names Claude Code among {{{{impeccable.count}}}} clients.</p>
+<p>{{{{taste-skill.description}}}} It names {{{{taste-skill.clients}}}}. {{{{ui-ux-pro-max.description}}}} It names Claude Code among {{{{ui-ux-pro-max.count}}}} clients. A longer design-skill comparison is on the <a href="/guides/frontend-design-skill/">frontend design skill</a> guide.</p></section>
+<section><h2>Which skill covers email?</h2>
+<p>Email Love is the table record for email campaign research. Marketing Skills is also filed under Emails, which is a catalog category.</p>
 <p>{{{{email-love.description}}}} It names {{{{email-love.clients}}}}. {{{{email-love.summary}}}}</p>
 <p>Campaign archives are on the <a href="/guides/email-inspiration-by-campaign/">email inspiration</a> note. Text-message examples are on the <a href="/guides/sms-marketing-examples/">SMS marketing examples</a> guide.</p></section>
-<section><h2>Ads and short-form</h2>
-<p>{{{{before-click.description}}}} It publishes an ASO research skill.</p>
-<p>{{{{gethookd.description}}}} It names {{{{gethookd.clients}}}}. {{{{gethookd.summary}}}}</p>
-<p>{{{{hookest.description}}}} It names {{{{hookest.clients}}}}. {{{{hookest.summary}}}}</p>
-<p>Other ad libraries are on the <a href="/guides/ad-swipe-file/">ad swipe file</a> guide.</p></section>
-<section><h2>Product video</h2>
+<section><h2>Which skills cover ads and short-form creative?</h2>
+<p>before.click covers App Store creative, and GetHookd covers Meta ad references. Hookest is the table record for opening hooks.</p>
+<p>{{{{before-click.description}}}} It publishes an ASO research skill. {{{{gethookd.description}}}} It names {{{{gethookd.clients}}}}.</p>
+<p>{{{{hookest.description}}}} It names {{{{hookest.clients}}}}. Other ad libraries are on the <a href="/guides/ad-swipe-file/">ad swipe file</a> guide.</p></section>
+<section><h2>Which skills cover product video?</h2>
+<p>video-shotcraft, Remotion, and HyperFrames are the product-video records in the table. Each one publishes agent skills for a different production path.</p>
 <p>{{{{video-shotcraft.description}}}} It names {{{{video-shotcraft.clients}}}} and publishes an agent skill.</p>
 <p>{{{{remotion.description}}}} {remotion_free} {remotion_mcp} It names {{{{remotion.clients}}}}.</p>
 <p>{{{{hyperframes.description}}}} It names {{{{hyperframes.clients}}}} and publishes agent skills.</p></section>
-<section><h2>Left off the table</h2>
-<p>{{{{ui-skills.description}}}} It publishes agent skills and an MCP.</p>
-<p>{{{{marketing-mcp.description}}}} It publishes an MCP for marketing guidance.</p>
-<p>Neither listing includes a Claude client, so both stay off the table. Open {{{{ui-skills.link}}}} and {{{{marketing-mcp.link}}}}. Skill directories for other jobs are on the <a href="/guides/agent-skills-directory/">agent skills directory</a>.</p></section>'''
+<section><h2>Why are some skills left off the table?</h2>
+<p>UI Skills and Marketing MCP stay off the table because neither listing includes a Claude client. Open those records if you still want the skill or MCP notes.</p>
+<p>{{{{ui-skills.description}}}} It publishes agent skills and an MCP. {{{{marketing-mcp.description}}}} It publishes an MCP for marketing guidance.</p>
+<p>Open {{{{ui-skills.link}}}} and {{{{marketing-mcp.link}}}}. Skill directories for other jobs are on the <a href="/guides/agent-skills-directory/">agent skills directory</a>.</p></section>'''
     body = L.fill(intro.replace('{{{{', '{{').replace('}}}}', '}}'))
     if STAR.search(L.plain(body)) or 'Review before installing' in body or 'Not established' in body or 'Not stated' in body:
         raise SystemExit('marketing guide rendered a star count, an install warning, or an empty-fact label')
@@ -137,16 +135,6 @@ def build(B):
         ('Which records document product-video skills?', '{{video-shotcraft.description}} It names {{video-shotcraft.clients}}. {{remotion.description}} It names {{remotion.clients}}. {{hyperframes.description}} It names {{hyperframes.clients}}.'),
     ]
     faqs = [(question, L.fill(answer)) for question, answer in faqs]
-    md_lines = ['## Quick picks', '']
-    for slug, job in PICKS:
-        record = L.resource(slug)
-        md_lines.append(f'- {record["name"]} ({job}): /resources/{slug}/')
-    md_lines += ['', '## Grouped by marketing job', '']
-    for label, slugs in JOBS:
-        md_lines.append(f'### {label}')
-        for slug in slugs:
-            record = L.resource(slug)
-            md_lines.append(f'- {record["name"]}: {L.clean(record["description"])} /resources/{slug}/')
-        md_lines.append('')
-    md_lines += ['## Left off the table', '', 'UI Skills and Marketing MCP do not list a Claude client.', '']
-    return body, [L.item_list('Claude skills for marketing, grouped by job, not ranked', entries), L.faq_schema(faqs)], '\n'.join(md_lines), L.faq_html(faqs)
+    faq_block = L.faq_html(faqs, 'What else do people ask about Claude skills for marketing?', 'These answers use the catalog records grouped on this page. Open a listing when you need that skill\'s license and install notes.')
+    markdown = L.html_to_markdown(body) + '\n\n## What else do people ask about Claude skills for marketing?\n\n' + L.faq_markdown(faqs) + '\n'
+    return body, [L.item_list('Claude skills for marketing, grouped by job, not ranked', entries), L.faq_schema(faqs)], markdown, faq_block

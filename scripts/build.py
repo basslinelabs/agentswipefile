@@ -22,6 +22,7 @@ from growth_kit import agents_page_body,badges_page_body,newsletter_block,pack_i
 ROOT=Path(__file__).resolve().parents[1]
 OUT=Path(os.environ.get('BUILD_DIR',str(ROOT/'dist'))).resolve()
 SITE=os.environ.get('SITE_URL','https://agentswipefile.com').rstrip('/')
+ENTITY_SENTENCE='Agent Swipe File is a curated directory of creative reference libraries for people and AI agents.'
 RES=json.loads((ROOT/'data/resources.json').read_text())
 PUBLICATION=json.loads((ROOT/'data/publication.json').read_text())
 STUDIO_ORDER=['inspicado','mobbin','bassline','refero','posts-design','foreplay','really-good-emails','email-love','deck-gallery','getdesign-ai']
@@ -189,7 +190,7 @@ def page_graph(title,description,path,schemas):
  """Join publisher, site, page and editorial entities with stable canonical IDs."""
  absolute=SITE+path
  page={'@type':'WebPage','@id':absolute+'#webpage','url':absolute,'name':title,'description':description,'inLanguage':'en','isPartOf':{'@id':SITE+'/#website'},'publisher':{'@id':SITE+'/#publisher'}}
- graph=[{'@type':'Organization','@id':SITE+'/#publisher','name':'Agent Swipe File','url':SITE+'/','description':'A curated directory of creative reference libraries for people and AI agents.','logo':{'@type':'ImageObject','url':SITE+'/images/publisher-mark-512.png','contentUrl':SITE+'/images/publisher-mark-512.png','width':512,'height':512,'caption':'Agent Swipe File'},'publishingPrinciples':SITE+'/about/','contactPoint':[{'@type':'ContactPoint','contactType':'Editorial corrections and removal','url':SITE+'/removal/'},{'@type':'ContactPoint','contactType':'Sponsorship','url':SITE+'/sponsor/'}]}, {'@type':'WebSite','@id':SITE+'/#website','name':'Agent Swipe File','url':SITE+'/','description':'A curated directory of creative reference libraries for people and AI agents.','inLanguage':'en','publisher':{'@id':SITE+'/#publisher'},'potentialAction':{'@type':'SearchAction','target':{'@type':'EntryPoint','urlTemplate':SITE+'/?q={search_term_string}'},'query-input':'required name=search_term_string'}}]
+ graph=[{'@type':'Organization','@id':SITE+'/#publisher','name':'Agent Swipe File','url':SITE+'/','description':ENTITY_SENTENCE,'logo':{'@type':'ImageObject','url':SITE+'/images/publisher-mark-512.png','contentUrl':SITE+'/images/publisher-mark-512.png','width':512,'height':512,'caption':'Agent Swipe File'},'publishingPrinciples':SITE+'/about/','contactPoint':[{'@type':'ContactPoint','contactType':'Editorial corrections and removal','url':SITE+'/removal/'},{'@type':'ContactPoint','contactType':'Sponsorship','url':SITE+'/sponsor/'}]}, {'@type':'WebSite','@id':SITE+'/#website','name':'Agent Swipe File','url':SITE+'/','description':ENTITY_SENTENCE,'inLanguage':'en','publisher':{'@id':SITE+'/#publisher'},'potentialAction':{'@type':'SearchAction','target':{'@type':'EntryPoint','urlTemplate':SITE+'/?q={search_term_string}'},'query-input':'required name=search_term_string'}}]
  for original in schemas or []:
   node={k:v for k,v in original.items() if k!='@context'}
   kind=node.get('@type')
@@ -664,8 +665,8 @@ def collection(active='all',heading='The collection',summary=None,show_review=Fa
  home_links=priority_pages() if active=='all' else ''
  return f'''{studio_rail(active)}<section class="studio-main" id="collection" data-catalog><div class="studio-toolbar finder"><div class="search-control"><label class="search-box">{icon('search',19)}<span class="sr-only">Search resources</span><input type="search" id="resource-search" aria-label="Search resources" placeholder="Search names, tasks or tools…" autocomplete="off"><kbd>/</kbd></label><button type="button" class="search-clear" id="clear-search" aria-label="Clear search" hidden>{icon("close",16)}</button></div><label class="access-filter"><span class="sr-only">Filter access</span><select id="access-filter" aria-label="Filter access">{''.join(f'<option value="{k}">{v}</option>' for k,v in options)}</select></label><label class="sort-label">{icon('grid',17)}<span class="sr-only">Sort resources</span><select id="resource-sort" aria-label="Sort resources"><option value="curated">Curated</option><option value="relevance">Best match</option><option value="az">Name A–Z</option></select></label>{topic_filter}</div>{masthead}<header class="studio-collection-heading {'collection-summary' if active=='all' else ''}">{breadcrumbs([("Home","/"),(label,None)]) if active!="all" else ""}{('<h1>'+E(heading)+'</h1>') if active!='all' else ''}<div><p id="result-count" aria-live="polite">{len(selected)} resources to explore</p><button type="button" class="saved-filter" id="saved-filter" aria-pressed="false">{icon('bookmark',15)} Saved</button></div>{'<p class="category-description">'+E(desc)+'</p>' if active!='all' else ''}</header><div class="active-filters" id="active-filters" hidden aria-label="Applied filters"><span id="filter-summary"></span><button type="button" id="reset-filters">Clear all</button></div>{figure}{shortlist}<div class="studio-mobile-inspector-slot"></div>{job_row}<div class="resource-grid studio-grid">{''.join(studio_card(r,i,show_review,job_of.get(r['slug'],'')) for i,r in enumerate(selected))}</div><div class="empty-state" hidden>{icon('search',30)}<h2>No matching resources.</h2><p>Try another search.</p><button class="button button-blue" type="button" id="clear-filters">Clear filters</button></div>{category_guidance(active)}<noscript><p class="noscript-note">Open any resource title for its complete guide. Enable JavaScript for search, filters and quick previews.</p></noscript>{home_links}<footer class="studio-footer">{newsletter_block("compact")}<p>{E(desc)}</p><nav aria-label="Directory information"><a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">Free agent skill</a><a href="/for-agents/">Agent toolkit</a><a href="/agents/">Agent catalog</a><a href="/catalog.json">JSON catalog</a><a href="/api/resources.json">Resource feed</a><a href="/feed.xml">RSS</a><a href="/packs/">Swipe packs</a><a href="/guides/">Field notes</a><a href="/compare/">Compare</a><a href="/prompts/">Prompts</a><a href="/built-with/">Built with the catalog</a><a href="/suggest/">List your product</a><a href="/sponsor/">Sponsorship</a><a href="/brand/">Brand assets</a><a href="/about/">How we curate</a><a href="/removal/">Corrections & removal</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav><small>© {date.today().year} Agent Swipe File</small></footer></section><div class="studio-inspector-slot"><aside class="studio-inspector" aria-label="Resource preview" data-selected="{initial['slug']}">{inspector_content(initial)}</aside></div>{templates}{compare_templates}'''
 def home():
- schema={'@type':'CollectionPage','name':'Creative reference libraries for people and AI agents','url':SITE+'/','description':'Find curated reference libraries for ads, UGC, emails, SMS, websites, apps, presentations, and agent context.','mainEntity':item_list(RES)}
- write('/index.html',layout('Agent Swipe File | Creative Reference Libraries','Find curated ad libraries, UGC references, email inspiration, SMS examples, website galleries, app screens, and creative context for AI agents.',collection(heading='Creative reference libraries'),schemas=[schema],catalog=True))
+ schema={'@type':'CollectionPage','name':'Creative reference libraries for people and AI agents','url':SITE+'/','description':ENTITY_SENTENCE,'mainEntity':item_list(RES)}
+ write('/index.html',layout('Agent Swipe File | Creative Reference Libraries',ENTITY_SENTENCE,collection(heading='Creative reference libraries'),schemas=[schema],catalog=True))
 
 def resource_logo(r):
  width,height=image_dimensions(r['icon'])
@@ -970,10 +971,11 @@ def agent_pages():
 
 GUIDES=[
  ('choose-ad-inspiration','Where to find your next ad reference.','A practical way to choose ad libraries, swipe-file tools, and creative-strategy resources.','ads',[
- ('Start with the research question.','Are you looking for a competitor’s current message, a new visual format, or a way to organize your own saved examples? Official ad libraries, creative-strategy collections, and swipe-file tools solve different parts of the job.'),
- ('Use official sources for the original ad.','Meta Ad Library and TikTok’s commercial-content and creative resources help you inspect what the platform publishes. Their market coverage, date windows, and available metrics differ. An active ad does not establish that it is profitable.'),
- ('Use a workflow tool when retrieval is the problem.','Foreplay and Swipekit help organize references around boards and projects. A useful board needs a reason for saving each example: the hook, format, promise, demonstration, or call to action.'),
- ('Give your agent something to compare.','Choose three references serving a similar job. Ask for the original links and an explanation of their structure. Then develop new directions around your actual product facts. Keep research and original production as distinct steps.')]),
+ ('What research question should I start with?','Start by naming the job: a competitor’s current message, a new visual format, or a board of saved examples. Official ad libraries, creative-strategy collections, and swipe-file tools each cover a different part of that job.'),
+ ('How do official ad libraries and swipe-file tools compare?','Official libraries show the live ad a platform publishes. Swipe-file tools save examples for the next brief.'),
+ ('When should I use an official ad library?','Use Meta Ad Library or TikTok Creative Center Top Ads when you need the original ad. An active ad does not show that it made money.'),
+ ('How do Foreplay and free ad libraries compare?','Meta Ad Library, TikTok Creative Center Top Ads, and The Artoo Swipe File are free to open. Foreplay is a paid research board with a free trial, and Swipekit is a board tool for saved ads.'),
+ ('How do I give an agent ad references to compare?','Choose three references that serve a similar job, and keep each original link. Ask the agent to explain structure, then write new directions from your own product facts.')]),
  ('email-inspiration-by-campaign','Email design inspiration by campaign','Choose email inspiration by the job the message needs to do, not just the visual style.','emails',[
  ('Name the lifecycle moment.','A welcome email, an abandoned-cart reminder, a product announcement, and a newsletter answer different questions. Start with the recipient’s context and the next action the message should support.'),
  ('Look at more than the hero image.','Study the subject, opening, information hierarchy, proof, and primary action. Email Love, Really Good Emails, Milled, and other archives give you different ways to explore those choices.'),
@@ -988,10 +990,38 @@ GUIDES=[
 
 PAGE_SEO=load_page_seo(GUIDES)
 
-def quick_pick_row(resources):
+def quick_pick_row(resources, heading='Quick picks'):
  if not resources:return ''
  items=''.join(f'<a class="quick-pick" href="/resources/{r["slug"]}/">{image(r,"quick-pick-shot",thumb=True)}<span class="quick-pick-meta">{vendor_icon(r)}<strong>{E(r["name"])}</strong><em>{E(r["description"])}</em></span></a>' for r in resources)
- return f'<section class="quick-picks"><h2>Quick picks</h2><div class="quick-pick-row">{items}</div></section>'
+ return f'<section class="quick-picks"><h2>{E(heading)}</h2><div class="quick-pick-row">{items}</div></section>'
+
+AD_COMPARE_SLUGS=['meta-ad-library','tiktok-creative-center-top-ads','the-artoo-swipe-file','motion-creative-strategy-library','foreplay','swipekit']
+
+def ad_compare_table():
+ """Human comparison table from catalog fields already on each record."""
+ import landing_pages
+ landing_pages.RES={r['slug']:r for r in RES}
+ rows=[]
+ md=['| Name | Type | Best for | Price | MCP |','| --- | --- | --- | --- | --- |']
+ for slug in AD_COMPARE_SLUGS:
+  record=landing_pages.resource(slug)
+  price=record.get('pricing') or ''
+  mcp=((record.get('workflow') or {}).get('capabilities') or {}).get('mcp') or {}
+  mcp_label='Documented' if mcp.get('status')=='documented' else ''
+  job='; '.join(record.get('bestFor') or [])
+  rows.append('<tr>'
+   f'<td>{landing_pages.cell(slug,"name")}</td>'
+   f'<td>{E(record["kind"])}</td>'
+   f'<td>{E(job)}</td>'
+   f'<td>{E(price)}</td>'
+   f'<td>{E(mcp_label)}</td>'
+   '</tr>')
+  md.append('| '+' | '.join([record['name'],record['kind'],job.replace('|','/'),price,mcp_label])+' |')
+ html=('<div class="compare-wrap"><table class="compare-table"><thead><tr>'
+  '<th scope="col">Name</th><th scope="col">Type</th><th scope="col">Best for</th>'
+  '<th scope="col">Price</th><th scope="col">MCP</th></tr></thead><tbody>'
+  +''.join(rows)+'</tbody></table></div>')
+ return html,'\n'.join(md)
 
 def index_categories():
  out={}
@@ -1000,7 +1030,7 @@ def index_categories():
   out[key]=(label,seo.get('h1') or title,seo.get('description') or desc,glyph)
  return out
 
-def guide_markdown(title,meta,sections,related,cat,seo,sms=False,extra_lines=None):
+def guide_markdown(title,meta,sections,related,cat,seo,sms=False,extra_lines=None,table_md=None,sources_heading='Sources worth exploring',practice_heading='Put it into practice',practice_answer='Choose a source, then give your agent the context it needs.'):
  """Guide twin from the same sections, figure, and source list the page renders."""
  lines=[f'# {title}','',meta,'']
  figure=(seo or {}).get('figure') or {}
@@ -1009,10 +1039,14 @@ def guide_markdown(title,meta,sections,related,cat,seo,sms=False,extra_lines=Non
  for heading,paragraph in sections:
   head=heading[:-1] if heading.endswith('.') else heading
   lines+=[f'## {head}','',paragraph,'']
- lines+=['## Sources worth exploring','']
+  if table_md and heading.startswith('How do official ad libraries'):
+   lines+=[table_md,'']
+ lines+=[f'## {sources_heading}','']
+ if sources_heading=='Which sources should I open next?':
+  lines+=['Open a catalog listing when you need the price, access, and documented agent tools for that source. The cards below are the first three ads records in catalog order.','']
  for resource in related:
   lines.append(f'- [{resource["name"]}]({SITE}/resources/{resource["slug"]}/): {resource["description"]}')
- lines+=['','## Put it into practice','','Choose a source, then give your agent the context it needs.','']
+ lines+=['',f'## {practice_heading}','',practice_answer,'']
  if sms:
   lines+=[f'For text messages, use [SMS marketing examples]({SITE}/guides/sms-marketing-examples/).','']
  if extra_lines:
@@ -1032,10 +1066,25 @@ def guide_pages():
   elif slug=='ugc-reference-to-brief' and seo.get('description'):lead=link_phrase(meta,'UGC examples','/libraries/ugc/')
   else:lead=None
   related=[r for r in RES if cat in r['categories']][:3]
-  picks=quick_pick_row(related)
-  heads=[h[:-1] if h.endswith('.') else h for h,_ in sections]+['Sources worth exploring','Put it into practice']
+  picks_heading='Which ad libraries should I open first?' if slug=='choose-ad-inspiration' else 'Quick picks'
+  sources_heading='Which sources should I open next?' if slug=='choose-ad-inspiration' else 'Sources worth exploring'
+  practice_heading='How do I turn ad references into a brief?' if slug=='choose-ad-inspiration' else 'Put it into practice'
+  practice_answer='Choose a source, then give your agent the product facts and the original links. Keep research and original production as separate steps.' if slug=='choose-ad-inspiration' else 'Choose a source, then give your agent the context it needs.'
+  picks=quick_pick_row(related, picks_heading)
+  if slug=='choose-ad-inspiration':
+   picks=picks.replace('<div class="quick-pick-row">','<p>These cards are the first three ads-library records in catalog order. Open a card when you want that source\'s listing before you compare the table below.</p><div class="quick-pick-row">',1)
+  table_html=''
+  table_md=None
+  if slug=='choose-ad-inspiration':
+   table_html,table_md=ad_compare_table()
+  heads=[h[:-1] if h.endswith('.') else h for h,_ in sections]+[sources_heading,practice_heading]
   toc='<nav class="page-toc" aria-label="On this page">'+''.join(f'<a href="#note-{i}">{E(h)}</a>' for i,h in enumerate(heads))+'</nav>'
-  content=picks+page_figure(seo)+toc+''.join(f'<section><h2 id="note-{i}">{E(h[:-1] if h.endswith(".") else h)}</h2><p>{E(p)}</p></section>' for i,(h,p) in enumerate(sections))+f'<section><h2 id="note-{len(sections)}">Sources worth exploring</h2><div class="resource-grid related-grid">'+''.join(card(r) for r in related)+'</div></section>'+newsletter_block('page')
+  section_html=[]
+  for i,(heading,paragraph) in enumerate(sections):
+   head=heading[:-1] if heading.endswith('.') else heading
+   extra=table_html if slug=='choose-ad-inspiration' and heading.startswith('How do official ad libraries') else ''
+   section_html.append(f'<section><h2 id="note-{i}">{E(head)}</h2><p>{E(paragraph)}</p>{extra}</section>')
+  content=picks+page_figure(seo)+toc+''.join(section_html)+f'<section><h2 id="note-{len(sections)}">{E(sources_heading)}</h2>'+(f'<p>Open a catalog listing when you need the price, access, and documented agent tools for that source. The cards below are the first three ads records in catalog order.</p>' if slug=='choose-ad-inspiration' else '')+f'<div class="resource-grid related-grid">'+''.join(card(r) for r in related)+'</div></section>'+newsletter_block('page')
   sms_note='<p>For text messages, use <a href="/guides/sms-marketing-examples/">SMS marketing examples</a>.</p>' if slug=='email-inspiration-by-campaign' else ''
   extra_html=''
   extra_lines=None
@@ -1045,10 +1094,13 @@ def guide_pages():
   elif slug=='ugc-reference-to-brief':
    extra_html='<p>When the reference becomes an ad, fill in a <a href="/guides/creative-brief-template/">creative brief template</a>.</p>'
    extra_lines=['When the reference becomes an ad, fill in a creative brief template: '+SITE+'/guides/creative-brief-template/']
-  content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">Put it into practice</h2><p>Choose a source, then give your agent the context it needs.</p>{sms_note}{extra_html}<div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
+  content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">{E(practice_heading)}</h2><p>{E(practice_answer)}</p>{sms_note}{extra_html}<div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
   schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':meta,'author':{'@id':SITE+'/#publisher'},'publisher':{'@id':SITE+'/#publisher'},'mainEntityOfPage':SITE+'/guides/'+slug+'/'}
   if seo.get('image'):schema['image']=SITE+seo['image']
-  simple_page(title,meta,content,f'/guides/{slug}/',schemas=[schema],lead_html=lead,markdown_body=guide_markdown(title,meta,sections,related,cat,seo,sms=slug=='email-inspiration-by-campaign',extra_lines=extra_lines))
+  markdown_body=guide_markdown(title,meta,sections,related,cat,seo,sms=slug=='email-inspiration-by-campaign',extra_lines=extra_lines,table_md=table_md,sources_heading=sources_heading,practice_heading=practice_heading,practice_answer=practice_answer)
+  simple_page(title,meta,content,f'/guides/{slug}/',schemas=[schema],lead_html=lead,markdown_body=markdown_body)
+  if slug=='choose-ad-inspiration':
+   write('/guides/choose-ad-inspiration.json', json.dumps({'url':SITE+'/guides/choose-ad-inspiration/','title':title,'h1':title,'description':meta,'answer':meta,'markdown':markdown_body if markdown_body.endswith('\n') else markdown_body+'\n','markdownUrl':SITE+'/guides/choose-ad-inspiration.md'}, indent=2, ensure_ascii=False)+'\n')
   cards.append((f'/guides/{slug}/',title,meta))
  return cards
 

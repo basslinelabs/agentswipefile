@@ -65,7 +65,7 @@ def setup_html():
     docs = 'https://docs.mobbin.com'
     claude = link(docs + '/mcp/clients/claude-desktop-web', 'Claude Desktop and Web')
     intro = (
-        '<section><h2>What the Mobbin MCP is</h2>'
+        '<section><h2>What is the Mobbin MCP?</h2>'
         '<p>The Mobbin MCP lets an AI tool search real screens, multi-step flows, and website sections. It can also manage collections on the signed-in Mobbin account.</p>'
         '<p>Results can include a preview image, a high-resolution image URL, the product name, and a link back to Mobbin.</p>'
         '<p>It uses Streamable HTTP and OAuth. The first connection opens a browser window so you can sign in. No API key is required.</p>'
@@ -75,14 +75,10 @@ def setup_html():
         '<p>The '
         + link(docs + '/mcp/introduction', 'introduction') + ' and the '
         + link(docs + '/mcp/clients/overview', 'client list') + ' are the source for the steps.</p></section>'
-        '<section><h2>MCP, API, or another library</h2>'
-        '<p>Use the Mobbin MCP when an agent should search Mobbin screens, flows, and website sections. It needs Pro, Team, or Enterprise.</p>'
-        '<p>The REST API is a separate path. Team and Enterprise include it. Free and Pro do not. MCP uses OAuth and needs no API key.</p>'
-        '<p>Inspicado documents a free MCP that needs a free Inspicado account. Other UI libraries are on the <a href="/guides/mobbin-alternatives/">Mobbin alternatives</a> guide.</p>'
-        '<p>Other design servers, including Penpot, are on the <a href="/guides/design-inspiration-mcp/">design inspiration MCP comparison</a>.</p></section>'
     )
     plans = (
-        '<section><h2>Which plan includes it</h2>'
+        '<section><h2>How much does the Mobbin MCP cost?</h2>'
+        '<p>The Mobbin MCP is included on Pro, Team, and Enterprise. The Free plan does not include it, and the REST API is on Team and Enterprise only.</p>'
         '<div class="compare-wrap"><table class="compare-table icon-table"><caption class="sr-only">Mobbin plans and whether MCP and the REST API are included.</caption>'
         '<thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">MCP</th><th scope="col">REST API</th></tr></thead><tbody>'
         '<tr><th scope="row">Free</th><td>$0</td><td>Not included</td><td>Not included</td></tr>'
@@ -92,9 +88,15 @@ def setup_html():
         '</tbody></table></div>'
         '<p>The ' + link('https://mobbin.com/pricing', 'pricing page') + ' offers yearly and quarterly billing. There is no monthly billing interval. Yearly billing is the price shown first, and it is about 33% less than quarterly at those rates.</p>'
         '<p>Eligible students and educators can get 50% off an individual Pro plan. The ' + link('https://mobbin.com/education', 'education page') + ' shows Student Pro from $5 per month. The discount lasts 2 years, applies at checkout when the school is recognized, and does not apply to Team.</p></section>'
+        '<section><h2>Should I use the MCP, the API, or another library?</h2>'
+        '<p>Use the Mobbin MCP when an agent should search Mobbin screens, flows, and website sections. It needs Pro, Team, or Enterprise.</p>'
+        '<p>The REST API is a separate path. Team and Enterprise include it. Free and Pro do not. MCP uses OAuth and needs no API key.</p>'
+        '<p>Inspicado documents a free MCP that needs a free Inspicado account. Other UI libraries are on the <a href="/guides/mobbin-alternatives/">Mobbin alternatives</a> guide.</p>'
+        '<p>Other design servers, including Penpot, are on the <a href="/guides/design-inspiration-mcp/">design inspiration MCP comparison</a>.</p></section>'
     )
     claude_html = (
-        '<section><h2>Connect Claude</h2>'
+        '<section><h2>How do I connect the Mobbin MCP in Claude?</h2>'
+        '<p>Claude Desktop, Claude on the web, Claude Design, and Claude Code can connect after you sign in with a Mobbin account. Mobbin is a verified connector, and the first connection opens a browser window.</p>'
         + client('Claude Desktop and Web',
             '<p>Mobbin is a verified connector. The same steps work in Claude Desktop and on the web. On desktop, the connector is also available in Claude Cowork and Claude Code.</p>'
             + steps([
@@ -121,8 +123,8 @@ def setup_html():
         + '</section>'
     )
     cursor_html = (
-        '<section><h2>Connect Cursor</h2>'
-        '<p>Mobbin is a plugin in the Cursor Marketplace.</p>'
+        '<section><h2>How do I connect the Mobbin MCP in Cursor?</h2>'
+        '<p>Mobbin is a plugin in the Cursor Marketplace. Add the plugin, then authenticate with your Mobbin account.</p>'
         + steps([
             'Open the ' + link('https://cursor.com/marketplace/mobbin', 'Mobbin plugin') + ' and click Add to Cursor.',
             'Click Add Plugin.',
@@ -133,7 +135,8 @@ def setup_html():
         + '</section>'
     )
     chatgpt_html = (
-        '<section><h2>Connect ChatGPT</h2>'
+        '<section><h2>How do I connect the Mobbin MCP in ChatGPT?</h2>'
+        '<p>Mobbin is a ChatGPT plugin, and the Codex app shares those credentials. Install the plugin, then sign in with your Mobbin account.</p>'
         + client('ChatGPT',
             '<p>Mobbin is a ChatGPT plugin.</p>'
             + steps([
@@ -154,7 +157,7 @@ def setup_html():
     )
     zed_json = '{\n  "context_servers": {\n    "mobbin": {\n      "url": "https://api.mobbin.com/mcp"\n    }\n  }\n}'
     more = (
-        '<section><h2>More documented clients</h2>'
+        '<section><h2>Which other clients can connect to the Mobbin MCP?</h2>'
         '<p>Mobbin publishes a setup page for each client below. The server URL, when a client asks you to paste one, is ' + code('https://api.mobbin.com/mcp') + '.</p>'
         + client('Figma agent and Figma Make', steps([
             'In a Figma agent or Figma Make chat, click the plus icon.',
@@ -301,8 +304,8 @@ def setup_html():
         + '</section>'
     )
     other = (
-        '<section><h2>Any other client</h2>'
-        '<p>Any MCP client that supports Streamable HTTP and OAuth can connect.</p>'
+        '<section><h2>How do I connect any other MCP client?</h2>'
+        '<p>Any MCP client that supports Streamable HTTP and OAuth can connect. Add the server URL, then sign in with your Mobbin account on first use.</p>'
         + steps([
             "Find the MCP or integrations section in the tool's settings.",
             'Add a new HTTP MCP server.',
@@ -314,7 +317,8 @@ def setup_html():
         + link(docs + '/mcp/build-an-integration', 'integration guide') + ' has the sequence.</p></section>'
     )
     revoke = (
-        '<section><h2>Revoke access</h2>'
+        '<section><h2>How do I revoke Mobbin MCP access?</h2>'
+        '<p>Revoke a client from Account Settings, then MCP, on the signed-in Mobbin account. The client loses access immediately, and you can authorize it again later.</p>'
         + steps([
             'Go to ' + link('https://mobbin.com/settings/mcp', 'Account Settings, then MCP') + '.',
             'Under Connected, open the menu next to the client.',
@@ -351,7 +355,8 @@ def ask_html():
         ),
     ]
     cards = ''.join(prompt_card(*item) for item in prompts)
-    return f'''<section><h2>What you can ask</h2>
+    return f'''<section><h2>What can I ask an agent with the Mobbin MCP?</h2>
+<p>An agent can search screens, flows, and website sections, and it can manage collections on the signed-in account. Standard search uses 0 AI credits, and a successful Deep Search uses 5 credits.</p>
 <p>Search tools cover individual screens, ordered flows such as onboarding and checkout, and website sections such as heroes, pricing, testimonials, navigation, and footers. Saved-content tools list and read collections, create a collection, save screens, flows, or sections, and add a comment. They act on the signed-in account.</p>
 <p>ChatGPT, Claude Desktop and Web, and the Codex app can show search results as an interactive gallery. Other clients that support MCP Apps can too. Each result includes a low-resolution preview and a high-resolution image URL. Image URLs expire after 30 days.</p>
 {cards}
@@ -393,8 +398,8 @@ def library_table():
 
 def libraries_html(B):
     return (
-        '<section><h2>Other UI libraries with an MCP</h2>'
-        '<p>These catalog records also document an MCP for UI references. The order is a reading order.</p>'
+        '<section><h2>Which other UI libraries have an MCP?</h2>'
+        '<p>These catalog records also document an MCP for UI references. The order is a reading order, and each row keeps the clients and price from that listing.</p>'
         + library_picks(B)
         + library_table()
         + '<p>A wider set of design servers, including Penpot, is on the <a href="/guides/design-inspiration-mcp/">design inspiration MCP comparison</a>. UI libraries without an MCP are on the <a href="/guides/mobbin-alternatives/">Mobbin alternatives</a> guide.</p>'
@@ -424,16 +429,9 @@ def build(B):
         ),
     ]
     entries = [(L.resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in LIBRARY_SLUGS]
-    md = [
-        '## Plans',
-        'Free does not include MCP. Pro, Team, and Enterprise do. REST API is Team and Enterprise.',
-        'Server: https://api.mobbin.com/mcp',
-        '',
-        '## Other UI libraries with an MCP',
-    ]
-    for slug in LIBRARY_SLUGS:
-        md.append(f'- {L.resource(slug)["name"]}: /resources/{slug}/')
-    return body, [L.item_list('Other UI libraries with a documented MCP', entries), L.faq_schema(faqs)], '\n'.join(md) + '\n', L.faq_html(faqs)
+    faq_block = L.faq_html(faqs, 'What else do people ask about the Mobbin MCP?', 'These answers use Mobbin plan facts and the setup steps on this page. Open the Mobbin listing when you need the product record.')
+    markdown = L.html_to_markdown(body) + '\n\n## What else do people ask about the Mobbin MCP?\n\n' + L.faq_markdown(faqs) + '\n'
+    return body, [L.item_list('Other UI libraries with a documented MCP', entries), L.faq_schema(faqs)], markdown, faq_block
 
 
 PAGE = {
@@ -444,6 +442,8 @@ PAGE = {
     'meta': 'Mobbin MCP searches app screens, flows, and website sections on Pro, Team, and Enterprise. Setup covers Claude, Cursor, and ChatGPT.',
     'answer': 'Mobbin MCP lets an agent search screens, flows, and website sections. It is included on Pro, Team, and Enterprise, not the Free plan.',
     'updated': '2026-12-24',
+    'related_heading': 'Which guides sit next to the Mobbin MCP setup?',
+    'related_answer': 'These pages cover the Mobbin listing, Mobbin alternatives, and other design MCP servers. Open the alternatives guide when you need a library without Mobbin MCP.',
     'related': [
         ('/resources/mobbin/', 'Mobbin listing'),
         ('/guides/mobbin-alternatives/', 'Mobbin alternatives for screens and flows'),
@@ -453,4 +453,5 @@ PAGE = {
     ],
     'build': build,
     'deck': 'How to connect the Mobbin MCP, which plans include it, and what to ask an agent.',
+    'json': True,
 }
