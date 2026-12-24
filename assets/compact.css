@@ -55,7 +55,7 @@
 .compare-table{width:100%;border-collapse:collapse;font-size:var(--fs-sm);line-height:var(--lh-sm)}
 .compare-table th,.compare-table td{padding:var(--sp-2);border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .compare-table th{font-size:var(--fs-xs);background:#f4f1e9}
-.name-cell{display:inline-flex;align-items:center;gap:var(--sp-1);font-weight:700}
+.name-cell{display:inline-flex;align-items:center;gap:var(--sp-1);font-weight:700;max-width:100%}
 .name-cell .vendor-icon{width:22px;height:22px}
 .mark{display:inline-flex;align-items:flex-start;gap:4px}
 .mark svg{margin-top:2px}

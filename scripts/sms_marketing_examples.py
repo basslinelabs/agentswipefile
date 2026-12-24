@@ -62,10 +62,10 @@ def install(landing_pages):
         return
     original = landing_pages.quick_picks
 
-    def quick_picks(B, path):
+    def quick_picks(B, path, heading='Quick picks', answer=None):
         if path == PATH:
             return card_row(B)
-        return original(B, path)
+        return original(B, path, heading, answer)
 
     quick_picks._sms_cards = True
     landing_pages.quick_picks = quick_picks

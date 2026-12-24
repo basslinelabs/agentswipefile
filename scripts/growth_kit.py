@@ -125,7 +125,7 @@ def llms_txt(resources,categories,collections,guides,comparisons=None):
  lines=[
   '# Agent Swipe File',
   '',
-  '> A curated directory of creative reference libraries for people and AI agents.',
+  '> Agent Swipe File is a curated directory of creative reference libraries for people and AI agents.',
   '',
   '## Start here',
   '',
@@ -178,9 +178,11 @@ def compact_entry(record):
 
 def llms_full_txt(records):
  body='\n'.join(compact_entry(record) for record in records)
- return f'''# Agent Swipe File — full resource index
+ return f'''# Agent Swipe File full resource index
 
-> One compact entry per catalog resource. Descriptions, categories, tags, and dates are copied from the catalog at build time. Last checked is the catalog checkedAt date.
+> Agent Swipe File is a curated directory of creative reference libraries for people and AI agents.
+
+One compact entry per catalog resource. Descriptions, categories, tags, and dates are copied from the catalog at build time. Last checked is the catalog checkedAt date.
 
 {body}
 '''

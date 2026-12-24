@@ -341,7 +341,8 @@ details.r-more[open]>summary::after{content:"–"}
 .guide-main .compare-table{background:none;font-size:var(--fs-md);line-height:var(--lh-md)}
 .guide-main .compare-table th{background:none;font-size:var(--fs-sm);color:var(--ink);border-bottom:1px solid var(--ink)}
 .guide-main .compare-table td{padding:var(--sp-2);border:0;border-bottom:1px solid var(--line)}
-.guide-main .compare-table .name-cell{white-space:nowrap}
+.guide-main .compare-table td:first-child{min-width:12rem}
+.guide-main .compare-table .name-cell{white-space:normal}
 .cell-more{display:inline}
 .cell-more summary{display:inline;color:var(--blue);cursor:pointer;font-weight:600;list-style:none}
 .cell-more summary::-webkit-details-marker,.cell-more summary::marker{display:none;content:""}

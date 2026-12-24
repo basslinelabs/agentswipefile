@@ -71,8 +71,10 @@ def test_markdown_alternates_exist():
         if heading not in design:
             fail(f'design-md.md is missing {heading}')
     choose = (DIST / 'guides/choose-ad-inspiration.md').read_text(encoding='utf-8')
-    if '## Start with the research question' not in choose:
+    if '## What research question should I start with?' not in choose:
         fail('choose-ad-inspiration.md is missing its first section')
+    if '| Name | Type | Best for | Price | MCP |' not in choose:
+        fail('choose-ad-inspiration.md is missing its comparison table')
     library = (DIST / 'libraries/design.md').read_text(encoding='utf-8')
     if not library.startswith('# '):
         fail('libraries/design.md is missing its heading')
