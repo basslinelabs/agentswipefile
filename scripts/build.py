@@ -16,6 +16,7 @@ import sys
 import display
 import starter_prompts
 import built_with
+import related as related_links
 from growth_kit import agents_page_body,badges_page_body,newsletter_block,pack_index_body,pack_page_body,privacy_newsletter_note,robots_txt,write_machine_files
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -876,9 +877,11 @@ def mobbin_markdown(r, guide):
 def resource_pages():
  import landing_pages
  mentioned=landing_pages.mentions()
+ related_picks=related_links.assign(RES)
+ by_slug={item['slug']:item for item in RES}
  for r in RES:
   crumb=[('Home','/'),(CATEGORIES[r['categories'][0]][0],'/libraries/'+r['categories'][0]+'/'),(r['name'],None)]
-  related=[s for s in RES if s['slug']!=r['slug'] and any(c in r['categories'] for c in s['categories'])][:3]
+  related=[by_slug[slug] for slug in related_picks.get(r['slug'],[])]
   access=''.join(f'<div class="access-row"><span>{icon("terminal" if a["label"]!="Browser" else "globe",18)}<strong>{E(a["label"])}</strong></span><a href="{E(track_doc(a["url"],r["slug"]))}" target="_blank" rel="noopener">View source</a></div>' for a in r['access'])
   visit='Join the waitlist' if is_waitlist(r) else 'Visit resource'
   featured='<span class="tag tag-blue">Featured</span>' if r['featured'] else ''
