@@ -292,6 +292,30 @@
   const resourceParam = params.get('resource');
   const resourceField = document.querySelector('#resource-url');
   if (resourceParam && resourceField && /^[a-z0-9-]+$/.test(resourceParam)) resourceField.value = `${location.origin}/resources/${resourceParam}/`;
+  const referralLabels = {
+    'ChatGPT, Claude or another AI assistant': 'Which assistant?',
+    'A newsletter': 'Which newsletter?',
+    'A directory': 'Which directory?',
+    'Other': 'Where exactly?'
+  };
+  document.querySelectorAll('form[name="suggest-resource"]').forEach(form => {
+    const source = form.querySelector('[name="referral-source"]');
+    const detailWrap = form.querySelector('[data-referral-detail]');
+    const detail = form.querySelector('[name="referral-detail"]');
+    const detailLabel = form.querySelector('[data-referral-detail-label]');
+    if (!source || !detailWrap || !detail) return;
+    const syncReferralDetail = () => {
+      const label = referralLabels[source.value];
+      const show = Boolean(label);
+      detailWrap.hidden = !show;
+      detail.disabled = !show;
+      detail.required = show;
+      if (!show) detail.value = '';
+      if (detailLabel) detailLabel.textContent = label || 'Referral detail';
+    };
+    syncReferralDetail();
+    source.addEventListener('change', syncReferralDetail);
+  });
   document.querySelectorAll('form[data-contact-form]').forEach(form => form.addEventListener('submit', async event => {
     event.preventDefault();
     if (!form.reportValidity()) return;

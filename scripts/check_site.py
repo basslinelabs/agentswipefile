@@ -62,25 +62,39 @@ for page in pages:
         if form.get('name')=='suggest-resource':
             sources=form.select('[name="referral-source"]')
             source=sources[0] if len(sources)==1 else None
-            check(len(sources)==1 and source is not None and source.name=='input','listing form must have exactly one referral-source input')
-            check('referral-detail' not in names and form.select_one('select[name="referral-source"]') is None,'listing form must not include a referral select or detail field')
-            if source is not None and source.name=='input' and 'name' in names:
-                check(not source.has_attr('required'),'referral source must stay optional')
-                check(source.get('type')=='text','referral source must be a visible text input')
-                check(source.get('maxlength')=='200','referral source maxlength')
-                check(source.get('placeholder')=='e.g. a post on X, a friend, Google','referral source placeholder')
+            details=form.select('[name="referral-detail"]')
+            detail=details[0] if len(details)==1 else None
+            check(len(sources)==1 and source is not None and source.name=='select','listing form must have exactly one referral-source select')
+            check(len(details)==1 and detail is not None and detail.name=='input','listing form must have exactly one referral-detail input')
+            if source is not None and source.name=='select' and 'name' in names:
+                check(source.has_attr('required'),'referral source must be required')
+                options=[option.get('value','') for option in source.find_all('option')]
+                expected=['','Google or another search engine','ChatGPT, Claude or another AI assistant','X / Twitter','LinkedIn','A newsletter','A directory','A friend or colleague','GitHub','Other']
+                check(options==expected,'referral source options')
                 name_at=names.index('name')
                 check(names.index('referral-source')<name_at and names.index('referral-source')<names.index('email'),'referral source must sit before name and email')
+                check('referral-detail' in names and names.index('referral-detail')==names.index('referral-source')+1,'referral detail must sit directly under referral source')
                 source_label=source.find_parent('label')
                 label_text=source_label.get_text(' ',strip=True) if source_label else ''
                 check(label_text.startswith('How did you hear about us?'),'referral source label')
-                check('Where exactly?' not in label_text,'referral source is the only referral question')
+                check('Optional.' not in label_text,'referral source must not say Optional')
                 check(source.find_parent(class_='honeypot') is None,'referral source must not be a honeypot field')
                 check(form.get('data-netlify')=='true' and form.get('method','').upper()=='POST','listing form must stay detectable by Netlify')
                 check(form.get('netlify-honeypot')=='website-company' and form.select_one('input[name="website-company"]') is not None,'listing form honeypot changed')
-                check(source.get('aria-describedby')=='referral-source-help','referral source missing optional description')
+                check('integrations' not in names,'listing form must not include an integrations field')
+            if detail is not None and detail.name=='input':
+                check(detail.get('type')=='text','referral detail must be a text input')
+                check(detail.get('maxlength')=='200','referral detail maxlength')
+                check(not detail.has_attr('required'),'referral detail must stay optional without JavaScript')
+                check(not detail.has_attr('disabled'),'referral detail must stay enabled without JavaScript')
+                detail_label=detail.find_parent('label')
+                check(detail_label is not None and not detail_label.has_attr('hidden'),'referral detail must stay visible without JavaScript')
+                detail_text=detail_label.get_text(' ',strip=True) if detail_label else ''
+                check(detail_text.startswith('Referral detail'),'referral detail label')
+                check(detail.find_parent(class_='honeypot') is None,'referral detail must not be a honeypot field')
         else:
             check('referral-source' not in names and 'referral-detail' not in names,'referral fields belong only on the listing form')
+            check('integrations' not in names,'integrations field must not appear on contact forms')
     banned=voice_violations(page.read_text())
     check(not banned,'voice rule: '+', '.join(banned))
 
