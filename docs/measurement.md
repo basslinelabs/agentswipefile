@@ -1,6 +1,6 @@
 # Measurement
 
-Agent Swipe File records two kinds of use. Consented browser actions go to the existing Google Analytics 4 tag. Machine-readable reads and MCP tool calls are counted in Netlify Blobs and published as daily totals.
+Agent Swipe File records three kinds of use. Consented browser actions go to the existing Google Analytics 4 tag. Cookieless page views and outbound clicks are counted on the server. Machine-readable reads and MCP tool calls are counted in Netlify Blobs and published as daily totals.
 
 The browser tag is the script already in `static/site-analytics.js` (`G-BB0R42K5CP` on agentswipefile.com). No second analytics script and no new cookie were added. Events fire only after the visitor allows analytics. Deploy previews on `*.--agentswipefile.netlify.app` and `agentswipefile.netlify.app` use that same tag so a preview can show the events. Localhost does not.
 
@@ -16,6 +16,29 @@ The browser tag is the script already in `static/site-analytics.js` (`G-BB0R42K5
 | `goal_selected` | A `[data-goal-chooser]` control changes, or `goalSelected(goal)` is called. No goal chooser is on the site today. | `goal` |
 | `resource_open` | A same-site link to `/resources/{id}/` is clicked, including a card that opens the preview. | `resource_id`, `page` |
 | `outbound_click` | A click leaves the site over http or https. | `resource_id`, `link_domain`, `position`, `page_type` |
+
+`resource_id` is the catalog slug when the link belongs to a resource. Any other outbound link uses a slug made from the destination host, such as `glama-ai` for `glama.ai`. The older `resource_outbound_click` name is no longer sent.
+
+The same click also posts `{slug, domain}` to `/api/stats/click`. That request sets no cookie and does not wait on the analytics choice. Localhost skips the post.
+
+## Cookieless traffic
+
+An edge function counts a human HTML page view after the origin responds. It stores the path and the referring domain. Query strings are dropped. Direct visits use `direct`. Same-site referrers use `internal`. Crawlers are not counted. The write uses `waitUntil`. If the counter throws, the page is still returned.
+
+`GET /api/stats/traffic?days=28` returns page-view totals, outbound-click totals, top paths, top referrer domains, and top outbound-clicked slugs. `days` defaults to 28 and is capped at 90.
+
+```json
+{
+  "days": 28,
+  "from": "2026-11-14",
+  "to": "2026-12-11",
+  "timezone": "UTC",
+  "totals": {"pageviews": 12, "outboundClicks": 3},
+  "topPaths": [{"path": "/agents", "count": 4}],
+  "topReferrers": [{"domain": "google.com", "count": 5}],
+  "topOutbound": [{"slug": "mobbin", "domain": "mobbin.com", "count": 2}]
+}
+```
 | `snippet_copy` | A copy succeeds for a starter prompt, agent brief, badge snippet, MCP config, or other `data-copy-kind="snippet"` control. | `resource_id` |
 | `submit_resource` | The list-your-product form (`suggest-resource`) is accepted. | none |
 | `sponsor_inquiry` | The sponsorship form (`sponsorship`) is accepted. | none |
@@ -74,11 +97,15 @@ Each tool call on the MCP server adds a counter after the result is built. The l
 | `library` | A catalog library id (`ads`, `ugc`, `emails`, `sms`, `websites`, `apps`, `social`, `presentations`, `context`, `design`) when the call was filtered to one or every returned resource shares one. `mixed` when the results span libraries. `unspecified` otherwise. A category string that is not a library id is not stored. |
 | `kind` | A `kind` string from the catalog when every returned resource shares it. `mixed` or `unspecified` otherwise. |
 | `context` | Same deploy contexts as the read log. |
-| `count` | For search, the match total before the 25-row cap. For the other tools, the number of returned rows, or `0` when the resource id is missing. |
+| `caller` | Coarse MCP client or user-agent family: `Cursor`, `Claude`, `ChatGPT`, `VSCode`, `Node`, `Python`, `curl`, `browser`, a named crawler, `other`, or `unspecified`. The raw user agent is discarded. |
+| `count` | Tool invocations. Each call adds 1. |
+| `results` | Returned row count for that bucket. Search uses the match total before the 25-row cap. This is not a call count. |
 
 ## Daily totals
 
 `GET /api/stats/agents?days=28` returns those counters and nothing else. `days` defaults to 28, and values above 90 are capped at 90. There is no access secret. The response is `Cache-Control: public, max-age=120`.
+
+Each read row includes `kind`: `cleanAgentRead`, `mcpError`, `mcpEmpty`, `crawlerSweep`, or `other`. Raw `totals.reads` still counts every logged request. `cleanAgentReads` keeps successful Markdown and JSON feed reads that are not crawler sweeps. `mcpErrors` counts `/mcp` HTTP errors. `mcpEmpty` counts empty `/mcp` responses such as 202. `crawlerSweeps` counts named crawlers, catalog-dump fetches from other bots, and a same-day Markdown sweep of 15 or more resource files.
 
 ```json
 {
@@ -90,13 +117,19 @@ Each tool call on the MCP server adds a counter after the result is built. The l
     {"date": "2026-12-11", "path": "/llms.txt", "family": "GPTBot", "status": 200, "context": "production", "count": 4}
   ],
   "tools": [
-    {"date": "2026-12-11", "tool": "search_resources", "library": "ads", "kind": "mixed", "context": "production", "count": 2}
+    {"date": "2026-12-11", "tool": "search_resources", "library": "ads", "kind": "mixed", "context": "production", "caller": "Cursor", "count": 2, "results": 18}
   ],
   "totals": {
     "reads": 4,
     "tools": 2,
+    "results": 18,
+    "cleanAgentReads": 3,
+    "mcpErrors": 1,
+    "mcpEmpty": 0,
+    "crawlerSweeps": 0,
     "readsByFamily": {"GPTBot": 4},
-    "toolsByName": {"search_resources": 2}
+    "toolsByName": {"search_resources": 2},
+    "toolsByCaller": {"Cursor": 2}
   }
 }
 ```
