@@ -30,5 +30,11 @@
     "description": "A third-party Blender addon and MCP server for coding agents. It is not a Blender Foundation product.",
     "h1": "Blender MCP (MCP for Blender)",
     "directAnswer": "MCP for Blender is a third-party MIT addon and MCP server for creating and editing a 3D scene. It is not a Blender Foundation product."
+  },
+  "darkugc": {
+    "title": "DarkUGC: app UGC video examples",
+    "description": "DarkUGC is a library of creator-style app videos. Browse by brand, creator, and creative format for UGC scripts and short-form research.",
+    "h1": "DarkUGC",
+    "subtitle": "DarkUGC is a library of creator-style app videos. Browse by brand, creator, and creative format."
   }
 }

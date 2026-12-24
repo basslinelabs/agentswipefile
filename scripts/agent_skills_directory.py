@@ -93,7 +93,7 @@ def build(B):
 <p>{{{{awesome-mcp-servers.description}}}}</p>
 <p>{mcp_note}</p>
 <p>{{{{awesome-mcp-servers.summary}}}}</p>
-<p>{{{{inspo-mcp.link}}}} is not that list. {{{{inspo-mcp.description}}}} Its pricing summary says: {{{{inspo-mcp.summary}}}} Clients named on the record: {{{{inspo-mcp.clients}}}}. Design inspiration servers are on the <a href="/guides/design-inspiration-mcp/">Mobbin MCP guide</a>.</p></section>
+<p>{{{{inspo-mcp.link}}}} is not that list. {{{{inspo-mcp.description}}}} Its pricing summary says: {{{{inspo-mcp.summary}}}} Clients named on the record: {{{{inspo-mcp.clients}}}}. Design inspiration servers are on the <a href="/guides/design-inspiration-mcp/">design inspiration MCP comparison</a>.</p></section>
 <section><h2>For a DTC brand team</h2>
 <p>{{{{marketing-skills.link}}}} is the marketing record. {{{{marketing-skills.description}}}}</p>
 <p>The design skill records are {{{{ui-skills.link}}}}, {{{{impeccable.link}}}}, {{{{taste-skill.link}}}}, and {{{{ui-ux-pro-max.link}}}}.</p>
@@ -141,7 +141,8 @@ PAGE = {
         ('/guides/claude-design/', 'Claude Design'),
         ('/guides/stitch-cli-design-skills/', 'Stitch CLI'),
         ('/guides/do-agent-skills-help/', 'Do agent skills help'),
-        ('/guides/design-inspiration-mcp/', 'Mobbin MCP and design MCP servers'),
+        ('/guides/design-inspiration-mcp/', 'Design inspiration MCP servers'),
+        ('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'),
         ('/collections/agent-skills/', 'Agent skills'),
         ('/skill/', 'The directory skill'),
     ],

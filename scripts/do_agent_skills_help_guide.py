@@ -296,11 +296,11 @@ def build(B):
 PAGE = {
     'path': PATH,
     'nav': 'Do agent skills help',
-    'title': 'Do agent skills help',
+    'title': 'Do agent skills help? RELAI scores',
     'h1': 'Do agent skills help on real bug-fix PRs',
-    'meta': 'RELAI tested six popular coding-agent skills on 15 bug-fix tasks. 18 of 24 skill-agent pairs produced fewer merge-ready fixes than no skills.',
+    'meta': 'RELAI tested six coding-agent skills on 15 bug-fix tasks. In 18 of 24 skill-agent pairs, merge-ready fixes fell below the no-skill baseline.',
     'answer': 'Most popular coding-agent skills produced fewer merge-ready fixes than no skills. RELAI found 18 of 24 skill-agent pairs below the no-skill baseline.',
-    'updated': '2026-12-19',
+    'updated': '2026-12-24',
     'related': [
         ('/guides/agent-skills-directory/', 'Agent skills directory'),
         ('/guides/design-md/', 'DESIGN.md'),

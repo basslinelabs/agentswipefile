@@ -1,4 +1,4 @@
-"""Search-title overrides for six resource pages, and the unchanged title format everywhere else."""
+"""Search-title overrides for resource pages, and the unchanged title format everywhere else."""
 from pathlib import Path
 import json
 import os
@@ -12,7 +12,7 @@ OUT = Path(os.environ.get('BUILD_DIR', str(ROOT / 'dist')))
 SITE = 'https://agentswipefile.com'
 RESOURCES = {r['slug']: r for r in json.loads((ROOT / 'data/resources.json').read_text())}
 SEO = json.loads((ROOT / 'data/resource-seo.json').read_text())
-OVERRIDES = ('impeccable', 'mobbin', 'taste-skill', 'remotion', 'penpot', 'mcp-for-blender')
+OVERRIDES = ('impeccable', 'mobbin', 'taste-skill', 'remotion', 'penpot', 'mcp-for-blender', 'darkugc')
 SAMPLE = ('bassline', 'refero', 'posts-design', 'hyperframes', 'awesome-mcp-servers')
 NO_MCP = ('impeccable', 'taste-skill', 'remotion')
 VOLUME = re.compile(r'search volume|DataForSEO|searches/mo|\b1,900\b|\b1,300\b|\b5,400\b')
@@ -35,13 +35,13 @@ def page(slug):
 
 
 class ResourceSeoTests(unittest.TestCase):
-    def test_override_file_is_exactly_the_six_slugs(self):
+    def test_override_file_is_exactly_the_listed_slugs(self):
         self.assertEqual(list(SEO), list(OVERRIDES))
         for entry in SEO.values():
             self.assertLessEqual(len(entry['description']), 155)
             self.assertNotIn('Agent Swipe File', entry['title'])
 
-    def test_six_pages_render_search_title_and_h1(self):
+    def test_override_pages_render_search_title_and_h1(self):
         for slug in OVERRIDES:
             entry = SEO[slug]
             record = RESOURCES[slug]
@@ -63,7 +63,7 @@ class ResourceSeoTests(unittest.TestCase):
             self.assertEqual(article['description'], record['description'], slug)
             hero = soup.select_one('.resource-hero')
             self.assertEqual(hero.p.get_text(), entry.get('subtitle') or record['description'], slug)
-            self.assertLessEqual(len(title), 60, slug) if slug == 'mobbin' else None
+            self.assertLessEqual(len(title), 60, slug) if slug in ('mobbin', 'darkugc') else None
             self.assertEqual(soup.select_one('link[rel=canonical]')['href'], f'{SITE}/resources/{slug}/', slug)
             twin = (OUT / 'resources' / f'{slug}.md').read_text()
             if slug == 'mobbin':

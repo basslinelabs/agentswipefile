@@ -609,6 +609,7 @@ def category_guidance(key):
  # The bullet lists stay in CATEGORY_GUIDANCE and collections.json. Hubs show the intro and the guide link.
  paired=' DTC retention programs run email and SMS together. See <a href="/guides/sms-marketing-examples/">SMS marketing examples</a>.' if key=='emails' else ''
  if key=='ugc':action='Turn a UGC reference into a brief'
+ elif key=='sms':action='See SMS marketing examples for DTC brands'
  elif guide=='/for-agents/':action='Explore the agent toolkit'
  else:action='Read the related research guide'
  return f'<section class="category-guide"><h2>{E(title)}</h2><p>{E(intro)}</p><p><a href="{guide}">{action}</a> or <a href="https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&amp;utm_medium=referral&amp;utm_campaign=skill">ask the free agent skill for a shortlist</a>.{extra}{paired}</p></section>'
@@ -619,7 +620,9 @@ def priority_pages():
   ('/libraries/presentations/','Presentation inspiration libraries'),
   ('/agents/','The catalog, for agents'),
   ('/guides/mobbin-alternatives/','Mobbin alternatives for screens and flows'),
-  ('/guides/design-inspiration-mcp/','Mobbin MCP and other design inspiration MCP servers'),
+  ('/guides/mobbin-mcp/','Mobbin MCP plans, setup, and clients'),
+  ('/guides/design-inspiration-mcp/','Design inspiration MCP servers'),
+  ('/guides/sms-marketing-examples/','SMS marketing examples for DTC brands'),
   ('/guides/claude-skills-for-marketing/','Claude skills for marketing, by job'),
   ('/guides/ad-swipe-file/','Ad swipe file: where to find DTC ad examples and how to keep your own'),
   ('/guides/agent-skills-directory/','Agent skills directory: browse skills, Claude Code lists, and MCP servers'),
@@ -691,7 +694,7 @@ def library_markdown(key,h1,meta,items):
  lines+=[f'## {title}','',intro,'']
  lines+=[f'- {point}' for point in points]
  lines.append('')
- link='Turn a UGC reference into a brief' if key=='ugc' else 'Explore the agent toolkit' if guide=='/for-agents/' else 'Read the related research guide'
+ link='Turn a UGC reference into a brief' if key=='ugc' else 'See SMS marketing examples for DTC brands' if key=='sms' else 'Explore the agent toolkit' if guide=='/for-agents/' else 'Read the related research guide'
  lines.append(f'{link}: {SITE}{guide}')
  lines.append('Ask the free agent skill for a shortlist: https://github.com/ramon-chanco/agentswipefile-skill?utm_source=agentswipefile&utm_medium=referral&utm_campaign=skill')
  for href,label in landing_pages.GUIDE_LINKS.get(key,[]):
