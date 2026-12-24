@@ -138,7 +138,7 @@ def test_hub():
         fail('/libraries/design/ should not render the receipts block')
     design_visible = design.get_text(' ', strip=True)
     for phrase in (
-        'Made with these references',
+        'Which references made these visuals?',
         'Name chips on each job row',
         'Five labelled jobs',
         'Grouped by the job',
@@ -150,7 +150,7 @@ def test_hub():
         fail('libraries/design.md still includes the explainer receipt')
     for path in PAGES:
         twin = (DIST / (path.strip('/') + '.md')).read_text(encoding='utf-8')
-        if '## Made with these references' not in twin:
+        if '## Which references made these visuals?' not in twin:
             fail(f'{path} twin is missing the receipts section')
     log = (DIST / 'built-with.md').read_text(encoding='utf-8')
     api = json.loads((DIST / 'api/built-with.json').read_text(encoding='utf-8'))

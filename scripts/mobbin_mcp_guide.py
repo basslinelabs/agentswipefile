@@ -374,18 +374,13 @@ def library_table():
         record = L.resource(slug)
         icon = f'<img class="vendor-icon" src="{L.E(record["icon"])}" width="27" height="27" alt="">' if record.get('icon') else ''
         name = f'<span class="name-cell">{icon}<a href="/resources/{slug}/">{L.E(record["name"])}</a></span>'
-        fact = record['workflow']['capabilities'].get('mcp') or {}
-        access = {True: 'Includes free access', False: 'Not on the free plan', None: ''}[fact.get('freeAccess')]
-        mcp = 'Documented' + ('. ' + access if access else '')
-        clients = L.clients(slug)
-        if clients == 'Not established':
-            clients = ''
-        price = L.clean(record['workflow']['pricing']['summary'])
-        if 'not established' in price.lower():
-            price = ''
+        import table_cells
         rows.append(
             '<tr>'
-            f'<td>{name}</td><td>{L.E(mcp)}</td><td>{L.E(clients)}</td><td>{L.E(price)}</td>'
+            f'<td>{name}</td>'
+            f'<td>{table_cells.capability_html(record, "mcp")}</td>'
+            f'<td>{table_cells.clients_html(record)}</td>'
+            f'<td>{table_cells.price_html(record)}</td>'
             '</tr>'
         )
     head = ''.join(f'<th scope="col">{label}</th>' for label in ('Library', 'MCP', 'Clients', 'Price'))

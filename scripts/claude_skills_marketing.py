@@ -66,12 +66,12 @@ def icon_table(B):
             record = L.resource(slug)
             if not record.get('icon') or not (record.get('image') or (record.get('workflow') or {}).get('screenshot')):
                 raise SystemExit(f'{slug} is missing an icon or preview')
-            job = '; '.join(record['bestFor'])
+            import table_cells
             rows.append(
                 '<tr>'
                 f'<td><span class="name-cell">{B.vendor_icon(record)}<a href="/resources/{slug}/">{L.E(record["name"])}</a></span></td>'
                 f'<td>{L.E(record["kind"])}</td>'
-                f'<td>{L.E(job)}</td>'
+                f'<td>{table_cells.best_for_html(record)}</td>'
                 '</tr>'
             )
     head = '<th scope="col">Name</th><th scope="col">Type</th><th scope="col">Best for</th>'

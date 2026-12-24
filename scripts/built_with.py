@@ -205,7 +205,7 @@ def receipts_html(path, resources):
     )
     return (
         '<aside class="receipts" aria-labelledby="receipts-h">'
-        '<h2 id="receipts-h">Made with these references</h2>'
+        '<h2 id="receipts-h">Which references made these visuals?</h2>'
         f'<p>{E(RECEIPTS_INTRO)}</p>'
         f'<ul>{items}</ul>'
         f'<a class="text-link" href="/built-with/">{E(RECEIPTS_LINK)}</a>'
@@ -374,7 +374,7 @@ def markdown_receipts(path, resources, site):
     rows = page_references(load(), path, resources)
     if not rows:
         return ''
-    lines = ['## Made with these references', '', RECEIPTS_INTRO, '']
+    lines = ['## Which references made these visuals?', '', RECEIPTS_INTRO, '']
     for slug, took, name in rows:
         lines.append(f'- [{name}]({site}/resources/{slug}/): {took}')
     lines.append('')
@@ -393,7 +393,7 @@ def append_guide_notes(out, resources, site):
             continue
         block = markdown_receipts(path, resources, site)
         text = md.read_text(encoding='utf-8')
-        marker = '## Made with these references'
+        marker = '## Which references made these visuals?'
         if marker in text:
             continue
         md.write_text(text.rstrip() + '\n\n' + block, encoding='utf-8')

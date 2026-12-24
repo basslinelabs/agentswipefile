@@ -5,6 +5,7 @@ import html
 import re
 import json
 from display import public_text, mark
+import table_cells
 
 ROOT = Path(__file__).resolve().parents[1]
 CHECKED = '2026-10-27'
@@ -137,6 +138,13 @@ def external(page, url, label):
 def plain(value):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', value))).strip()
 
+def table_cell_text(value):
+    """Markdown table cell text. Stacked HTML lists become compact middots."""
+    items = re.findall(r'<li[^>]*>([\s\S]*?)</li>', value)
+    if items:
+        return ' · '.join(plain(item) for item in items if plain(item))
+    return plain(value)
+
 def html_to_markdown(fragment):
     """Markdown from a slice of page HTML. Same words, tags removed."""
     blocks = []
@@ -160,7 +168,7 @@ def html_to_markdown(fragment):
     def take_table(match):
         rows = []
         for tr in re.findall(r'<tr[^>]*>([\s\S]*?)</tr>', match.group(0)):
-            cells = [plain(cell).replace('|', '/') for cell in re.findall(r'<t[hd][^>]*>([\s\S]*?)</t[hd]>', tr)]
+            cells = [table_cell_text(cell).replace('|', '/') for cell in re.findall(r'<t[hd][^>]*>([\s\S]*?)</t[hd]>', tr)]
             if cells:
                 rows.append(cells)
         if not rows:
@@ -306,23 +314,19 @@ def resource_block(slug):
     return body, text
 
 def cell(slug, column):
+    record = resource(slug)
     if column == 'name':
-        r = resource(slug)
-        icon = f'<img class="vendor-icon" src="{E(r["icon"])}" width="27" height="27" alt="">' if r.get('icon') else ''
-        return f'<span class="name-cell">{icon}<a href="/resources/{slug}/">{E(r["name"])}</a></span>'
-    if column == 'kind': return E(resource(slug)['kind'])
-    if column == 'job': return E('; '.join(resource(slug)['bestFor']))
-    if column == 'skill': return mark(E(cap_phrase(slug, 'skills')))
-    if column == 'mcp': return mark(E(cap_phrase(slug, 'mcp')))
-    if column == 'api': return mark(E(cap_phrase(slug, 'api')))
-    if column == 'clients':
-        names = clients(slug)
-        return '' if names == 'Not established' else E(names)
-    if column == 'price': return price_html(shown_price(slug))
-    if column == 'save': return mark('Described on the record' if saves_own(slug) else '')
-    if column == 'free':
-        value = resource(slug)['workflow']['pricing'].get('freeAccess')
-        return mark({True: 'Free access documented', False: 'Free access not included', None: 'Not established'}[value])
+        icon = f'<img class="vendor-icon" src="{E(record["icon"])}" width="27" height="27" alt="">' if record.get('icon') else ''
+        return f'<span class="name-cell">{icon}<a href="/resources/{slug}/">{E(record["name"])}</a></span>'
+    if column == 'kind': return E(record['kind'])
+    if column == 'job': return table_cells.best_for_html(record)
+    if column == 'skill': return table_cells.capability_html(record, 'skills')
+    if column == 'mcp': return table_cells.capability_html(record, 'mcp')
+    if column == 'api': return table_cells.capability_html(record, 'api')
+    if column == 'clients': return table_cells.clients_html(record)
+    if column == 'price': return table_cells.price_html(record)
+    if column == 'save': return E(table_cells.save_label(record))
+    if column == 'free': return E(table_cells.free_access_label(record))
     raise SystemExit(column)
 
 HEADINGS = {
@@ -340,26 +344,6 @@ def table(slugs, columns):
 
 def scan_cell(slug, column):
     """Short human-table cells. Unknown facts stay blank."""
-    if column == 'name':
-        return cell(slug, column)
-    if column in ('mcp', 'skill', 'api'):
-        key = 'skills' if column == 'skill' else column
-        fact = resource(slug)['workflow']['capabilities'].get(key) or {}
-        if fact.get('status') != 'documented':
-            return ''
-        access = {True: 'Free', False: 'Not on free plan'}.get(fact.get('freeAccess'))
-        return 'Documented' + (f'. {access}' if access else '')
-    if column == 'free':
-        value = resource(slug)['workflow']['pricing'].get('freeAccess')
-        return {True: 'Yes', False: 'No'}.get(value, '')
-    if column == 'clients':
-        names = clients(slug)
-        return '' if names == 'Not established' else E(names)
-    if column == 'price':
-        text = shown_price(slug)
-        if not text or 'not established' in text.lower():
-            return ''
-        return price_html(text)
     return cell(slug, column)
 
 def scan_table(slugs, columns):
@@ -370,16 +354,8 @@ def scan_table(slugs, columns):
     return f'<div class="compare-wrap"><table class="compare-table"><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
 
 def reader_cell(slug, column):
-    """Yes, No, or Not listed for the human table. Twins keep cell()."""
-    if column == 'free':
-        value = resource(slug)['workflow']['pricing'].get('freeAccess')
-        return {True: 'Yes', False: 'No'}.get(value, 'Not listed')
-    if column == 'save':
-        return 'Yes' if saves_own(slug) else 'Not listed'
-    rendered = cell(slug, column)
-    if column == 'price' and not plain(rendered):
-        return 'Not listed'
-    return rendered
+    """Human table cells. Unknown facts stay blank."""
+    return cell(slug, column)
 
 def reader_table(slugs, columns):
     head = ''.join(f'<th scope="col">{E(HEADINGS[column])}</th>' for column in columns)
@@ -390,19 +366,58 @@ def reader_table(slugs, columns):
 
 def table_markdown(slugs, columns):
     def cell_text(slug, column):
-        raw = re.sub(
-            r'<details[^>]*><summary>More</summary><span>([\s\S]*?)</span></details>',
-            r' \1',
-            cell(slug, column),
-        )
-        return plain(raw).replace('|', '/')
+        record = resource(slug)
+        if column == 'name':
+            return record['name']
+        if column == 'kind':
+            return record['kind']
+        if column == 'job':
+            return table_cells.best_for_md(record)
+        if column == 'skill':
+            return table_cells.capability_md(record, 'skills')
+        if column == 'mcp':
+            return table_cells.capability_md(record, 'mcp')
+        if column == 'api':
+            return table_cells.capability_md(record, 'api')
+        if column == 'clients':
+            return table_cells.clients_md(record)
+        if column == 'price':
+            return table_cells.price_md(record)
+        if column == 'save':
+            return table_cells.save_label(record)
+        if column == 'free':
+            return table_cells.free_access_label(record)
+        return table_cell_text(cell(slug, column)).replace('|', '/')
     header = '| ' + ' | '.join(HEADINGS[column] for column in columns) + ' |'
     rule = '| ' + ' | '.join('---' for _column in columns) + ' |'
-    rows = ['| ' + ' | '.join(cell_text(slug, column) for column in columns) + ' |' for slug in slugs]
+    rows = ['| ' + ' | '.join(cell_text(slug, column).replace('|', '/') for column in columns) + ' |' for slug in slugs]
     return '\n'.join([header, rule, *rows])
 
+def versus_value(slug, kind):
+    record = resource(slug)
+    if kind == 'price':
+        return table_cells.price_html(record)
+    if kind == 'mcp':
+        return table_cells.capability_html(record, 'mcp')
+    if kind == 'skill':
+        return table_cells.capability_html(record, 'skills')
+    if kind == 'clients':
+        return table_cells.clients_html(record)
+    if kind == 'job':
+        return table_cells.best_for_html(record)
+    raise SystemExit(kind)
+
 def versus(left, right, rows):
-    html_rows = [f'<tr><th scope="row">{E(label)}</th><td>{fill(a)}</td><td>{fill(b)}</td></tr>' for label, a, b in rows]
+    html_rows = []
+    for row in rows:
+        label = row[0]
+        if len(row) == 4 and row[3] in {'price', 'mcp', 'skill', 'clients', 'job'}:
+            left_html = versus_value(left, row[3])
+            right_html = versus_value(right, row[3])
+        else:
+            left_html = fill(row[1])
+            right_html = fill(row[2])
+        html_rows.append(f'<tr><th scope="row">{E(label)}</th><td>{left_html}</td><td>{right_html}</td></tr>')
     return f'<div class="compare-wrap"><table class="compare-table"><thead><tr><th scope="col">Attribute</th><th scope="col">{E(resource(left)["name"])}</th><th scope="col">{E(resource(right)["name"])}</th></tr></thead><tbody>{"".join(html_rows)}</tbody></table></div>'
 
 def item_list(name, entries):
@@ -421,7 +436,7 @@ def article(B, h1, answer, image=None):
         node['image'] = image if str(image).startswith('http') else B.SITE + image
     return node
 
-def related_html(links, heading='Related on this site', answer=None):
+def related_html(links, heading='Which related pages should I open next?', answer=None):
     lead = f'<p>{answer}</p>' if answer else ''
     return f'<section><h2>{E(heading)}</h2>{lead}<ul>' + ''.join(f'<li><a href="{E(href)}">{E(label)}</a></li>' for href, label in links) + '</ul></section>'
 
@@ -436,7 +451,7 @@ def toc_parts(body):
     nav = '<nav class="page-toc" aria-label="On this page">' + ''.join(f'<a href="#s{i}">{E(title)}</a>' for i, title in enumerate(titles, 1)) + '</nav>'
     return nav, body
 
-def quick_picks(B, path, heading='Quick picks', answer=None):
+def quick_picks(B, path, heading='Which resources should I open first?', answer=None):
     slugs = PICKS.get(path) or GROUPS.get(path, [])
     if not slugs:
         return ''
@@ -484,7 +499,9 @@ def page_shell(B, page, body, schemas, md):
             if count != 1:
                 raise SystemExit(f'{path} {label} contains {phrase!r} {count} times')
     label = 'In this guide' if path.startswith('/guides/') else 'On this page'
-    nav, main = toc_parts(quick_picks(B, path, page.get('quick_heading', 'Quick picks'), page.get('quick_answer')) + body + related_html(page['related'], page.get('related_heading', 'Related on this site'), page.get('related_answer')))
+    pick_heading = page.get('quick_heading') or f'Which {page["nav"]} resources should I open first?'
+    related_heading = page.get('related_heading') or f'Which pages sit next to {page["nav"]}?'
+    nav, main = toc_parts(quick_picks(B, path, pick_heading, page.get('quick_answer')) + body + related_html(page['related'], related_heading, page.get('related_answer')))
     hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width guide-hero"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p>{guide_byline(B, page)}</section>{B.guide_frame(nav, main, label)}'''
     B.write(path + 'index.html', B.layout(page['h1'], page['meta'], hero, path, [B.crumb_schema(crumb), article(B, page['h1'], page['answer'], image), *schemas], document_title=page['title'], markdown=True, share_image=image, share_alt=seo.get('imageAlt')))
     md_path = path.rstrip('/') + '.md'
@@ -524,8 +541,8 @@ def ads(B):
     browse = ['the-artoo-swipe-file', 'sprites-ads-library', 'swipe-worthy', 'motion-creative-strategy-library', 'meta-ad-library', 'tiktok-creative-center-top-ads', 'billo-creative-insider']
     tools = ['foreplay', 'swipekit', 'gethookd', 'trendtrack']
     columns = ['name', 'free', 'save', 'mcp', 'api', 'clients', 'price']
-    intro = '''<section><h2>Browse a library, or save your own</h2>
-<p>Official libraries show what a platform publishes. Other records are study libraries. A save-or-organize cell is filled when the record describes saving or organizing.</p>
+    intro = '''<section><h2>Should I browse a library or save my own ads?</h2>
+<p>Official libraries show what a platform publishes. Other records are study libraries you can save from.</p>
 <p>The <a href="/libraries/ads/">ads library</a> is the full catalog list. <a href="/guides/choose-ad-inspiration/">Choosing an ad reference</a> is the research method. This page is the swipe-file job.</p>
 <p>Next, read <a href="/guides/what-is-a-swipe-file/">what a swipe file is</a>, see <a href="/guides/facebook-ad-examples/">Facebook ad examples</a>, or fill a <a href="/guides/creative-brief-template/">creative brief template</a>.</p></section>'''
     blocks = []
@@ -534,7 +551,7 @@ def ads(B):
         html_block, text = resource_block(slug)
         blocks.append(html_block)
         md.append(text)
-    body = intro + '<section class="compare-section"><h2>The comparison</h2>' + table(browse + tools, columns) + '</section><section><h2>Records</h2>' + ''.join(blocks) + '</section>'
+    body = intro + '<section class="compare-section"><h2>How do these ad libraries compare?</h2><p>The table lists free access, save tools, MCP, API, clients, and price from each catalog record. Open a name when you need that library\'s full listing.</p>' + table(browse + tools, columns) + '</section><section><h2>What does each ad library record include?</h2><p>Each ad record keeps the catalog description, price, and documented agent tools. Open the listing when you need that library\'s access notes.</p>' + ''.join(blocks) + '</section>'
     lists = [
         item_list('Ad libraries to browse', [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in browse]),
         item_list('Ad tools with a documented connector or a described save workflow', [(resource(s)['name'], B.SITE + f'/resources/{s}/') for s in tools]),
@@ -555,20 +572,21 @@ def design_mcp(B):
     slugs = ['inspicado', 'mobbin', 'inspo-mcp', 'a1-gallery', 'curated', 'details-so', 'one-page-love', 'landingfolio', 'refero', 'savee', 'devault-design-md', 'penpot', 'mcp-for-blender', 'mcp-reference-servers']
     columns = ['name', 'job', 'mcp', 'skill', 'clients', 'price']
     penpot = external('design-inspiration-mcp', 'https://help.penpot.app/mcp/', 'Penpot MCP help')
-    intro = f'''<section><h2>What a design inspiration MCP does</h2>
-<p>These servers are ways for an agent to reach references or a design file. A screen library, a DESIGN.md file, and an editable design file are different jobs.</p>
+    intro = f'''<section><h2>What does a design inspiration MCP do?</h2>
+<p>These servers let an agent reach references or a design file. A screen library, a DESIGN.md file, and an editable design file are different jobs.</p>
 <p>Inspicado is first. Its record documents a free MCP for app screens, flows, websites, and creator ads. Mobbin MCP is on Pro, Team, and Enterprise. The free plan does not include it.</p>
 <p><a href="/guides/mobbin-mcp/">Set up the Mobbin MCP</a> for Claude, Cursor, ChatGPT, and the other documented clients. The order below groups jobs.</p>
 <p>Stitch MCP is a separate server for Canvas projects. The <a href="/guides/stitch-cli-design-skills/">Stitch CLI guide</a> covers that server.</p></section>
-<section><h2>Penpot MCP</h2>
-<p>Penpot's current MCP is documented at {penpot}. The Penpot record covers that help page. Only the older github.com/penpot/penpot-mcp repository was archived, on 2026-02-03. The help page says a connected agent can create, rename, move, delete, and restyle the focused page.</p></section>'''
+<section><h2>Where is the current Penpot MCP documented?</h2>
+<p>Penpot's current MCP is documented at {penpot}. The Penpot record covers that help page.</p>
+<p>Only the older github.com/penpot/penpot-mcp repository was archived, on 2026-02-03. The help page says a connected agent can create, rename, move, delete, and restyle the focused page.</p></section>'''
     blocks = []
     md = ['## Penpot', 'Current docs: https://help.penpot.app/mcp/. The older penpot-mcp repository was archived on 2026-02-03.', '', 'Stitch MCP for Canvas projects: /guides/stitch-cli-design-skills/', '']
     for slug in slugs:
         html_block, text = resource_block(slug)
         blocks.append(html_block)
         md.append(text)
-    body = intro + '<section class="compare-section"><h2>The comparison</h2>' + table(slugs, columns) + '</section><section><h2>Records</h2>' + ''.join(blocks) + '</section>'
+    body = intro + '<section class="compare-section"><h2>How do these design inspiration MCP servers compare?</h2><p>The table lists the job, MCP, agent skill, clients, and price from each catalog record. Open a name when you need that server\'s setup notes.</p>' + table(slugs, columns) + '</section><section><h2>What does each MCP record include?</h2><p>Each MCP record keeps the catalog description, price, and documented clients. Open the listing when you need that server\'s plan notes.</p>' + ''.join(blocks) + '</section>'
     faqs = [
         ('What is the best MCP server for design inspiration?', 'Pick {{inspicado.link}} for a free MCP over app screens, flows, websites, and creator ads. Pick {{mobbin.link}} for Mobbin, where MCP is on Pro, Team, and Enterprise. Pick {{inspo-mcp.link}} for a free hosted MCP. Pick {{refero.link}} for MCP on paid plans. The reference you need decides the server.'),
         ('Is there a free design inspiration MCP for Claude or Cursor?', '{{inspicado.link}} documents a free MCP that needs a free Inspicado account and no API key. It names Claude and Cursor. {{inspo-mcp.link}} documents a free hosted MCP with noauth, and it names Claude and Cursor. {{a1-gallery.link}} documents a free MCP allowance and a paid allowance. The Mobbin free plan does not include MCP. Plan access is on the <a href="/guides/mobbin-mcp/">Mobbin MCP setup guide</a>.'),
@@ -585,14 +603,15 @@ def design_mcp(B):
 def remotion(B):
     rows = [
         ('What you write', '{{remotion.description}}', '{{hyperframes.description}}'),
-        ('License and price', '{{remotion.summary}} {{remotion.display}}', '{{hyperframes.display}} {{hyperframes.summary}}'),
-        ('Agent skills', '{{remotion.skills}} The skills repository is cited on the record.', '{{hyperframes.skills}}'),
-        ('MCP', '{{remotion.mcp}} The record says the MCP is deprecated. Do not treat it as a current connector.', '{{hyperframes.mcp}}'),
-        ('Clients named', '{{remotion.clients}}', '{{hyperframes.clients}}'),
+        ('License and price', '', '', 'price'),
+        ('Agent skills', '', '', 'skill'),
+        ('MCP', '', '', 'mcp'),
+        ('Clients named', '', '', 'clients'),
     ]
     skills = ['video-shotcraft', 'lemo-opuscar', 'img2threejs']
-    intro = '''<section><h2>Remotion Claude skill</h2>
-<p>The Remotion record cites github.com/remotion-dev/skills. That citation is the Remotion Claude skill covered here. The skills repository has no LICENSE file on the record. Remotion itself is not described as open source. The free license is an eligibility test for individuals, non-profits, non-commercial evaluation, and for-profits up to three employees.</p>
+    intro = '''<section><h2>Does Remotion publish a Claude skill?</h2>
+<p>The Remotion record cites github.com/remotion-dev/skills. That citation is the Remotion Claude skill covered here.</p>
+<p>The skills repository has no LICENSE file on the record. Remotion itself is not described as open source. The free license is an eligibility test for individuals, non-profits, non-commercial evaluation, and for-profits up to three employees.</p>
 <p>HyperFrames is published by HeyGen. Its README includes HyperFrames' own comparison with Remotion. Studio and HeyGen media prices are not on the record.</p></section>'''
     blocks = []
     md = []
@@ -600,7 +619,7 @@ def remotion(B):
         html_block, text = resource_block(slug)
         blocks.append(html_block)
         md.append(text)
-    body = intro + '<section class="compare-section"><h2>Side by side</h2>' + versus('remotion', 'hyperframes', rows) + '</section><section><h2>Cataloged skills and alternatives</h2>' + ''.join(blocks) + '</section>'
+    body = intro + '<section class="compare-section"><h2>How do Remotion and HyperFrames compare?</h2><p>The table compares what you write, price, agent skills, MCP, and clients from the two catalog records. Open a listing when you need the longer license notes.</p>' + versus('remotion', 'hyperframes', rows) + '</section><section><h2>Which cataloged skills sit next to Remotion?</h2><p>These records are cataloged video skills and alternatives. Open a listing when you need that project\'s license and install notes.</p>' + ''.join(blocks) + '</section>'
     faqs = [
         ('What is the difference between Remotion and HyperFrames?', '{{remotion.link}} is a React framework for video. {{hyperframes.link}} renders HTML, CSS, and seekable animation to MP4. Both document agent skills. The Remotion MCP is needs review and the record calls it deprecated. HyperFrames MCP is not established.'),
         ('Is Remotion free for commercial use?', 'The record describes a free license for eligible entities, including for-profits of up to three people. Larger teams use paid licenses. The summary lists Automators, Creators, and Enterprise prices. Free use is an eligibility test, not a promise that every company qualifies.'),
@@ -617,12 +636,12 @@ def remotion(B):
 def impeccable(B):
     rows = [
         ('What it gives the agent', '{{impeccable.description}}', '{{ui-ux-pro-max.description}}'),
-        ('License and price', '{{impeccable.summary}}', '{{ui-ux-pro-max.summary}}'),
-        ('Clients named', '{{impeccable.count}} clients: {{impeccable.clients}}', '{{ui-ux-pro-max.count}} clients: {{ui-ux-pro-max.clients}}'),
-        ('MCP', '{{impeccable.mcp}}', '{{ui-ux-pro-max.mcp}}'),
+        ('License and price', '', '', 'price'),
+        ('Clients named', '', '', 'clients'),
+        ('MCP', '', '', 'mcp'),
     ]
     alts = ['taste-skill', 'ui-skills', 'anthropic-skills', 'curated']
-    intro = '''<section><h2>Frontend design skill, and Taste Skill for Claude Code</h2>
+    intro = '''<section><h2>How do the Impeccable skill and Taste Skill differ?</h2>
 <p>The Impeccable skill is the primary comparison. A detector result is not an accessibility or visual-quality proof. That limit is on the Impeccable record. UI UX Pro Max writes a per-project MASTER.md, which the record says is not a single published design system. On 2026-10-24 the README and the uupm.cc page disagreed on style, palette, and stack counts. Neither count was audited, so this page does not repeat the numbers.</p>
 <p>Taste Skill is a separate MIT skill. Its clients are Claude Code and Codex. UI Skills names no clients.</p></section>'''
     blocks = []
@@ -631,7 +650,7 @@ def impeccable(B):
         html_block, text = resource_block(slug)
         blocks.append(html_block)
         md.append(text)
-    body = intro + '<section class="compare-section"><h2>Side by side</h2>' + versus('impeccable', 'ui-ux-pro-max', rows) + '</section><section><h2>Other cataloged skills</h2>' + ''.join(blocks) + '</section>'
+    body = intro + '<section class="compare-section"><h2>How do Impeccable and UI UX Pro Max compare?</h2><p>The table compares price, clients, and MCP from the two catalog records. Open a listing when you need the longer license notes.</p>' + versus('impeccable', 'ui-ux-pro-max', rows) + '</section><section><h2>Which other design skills are in the catalog?</h2><p>These records are cataloged alternatives to UI UX Pro Max. Open a listing when you need that skill\'s license and clients.</p>' + ''.join(blocks) + '</section>'
     faqs = [
         ('What is the difference between the Impeccable skill and UI UX Pro Max?', 'The {{impeccable.link}} skill gives shared design rules, a detector, and project setup, under Apache-2.0, with no subscription price on the record. {{ui-ux-pro-max.link}} is MIT and searches a style database. It can write MASTER.md. Its premium tier has no public price on the record.'),
         ('Which design skill is best for Claude Code?', 'Pick Impeccable, UI UX Pro Max, or {{taste-skill.link}} when the record names Claude Code. Taste Skill names Claude Code and Codex only. Read the source and the license before installing.'),
@@ -650,8 +669,8 @@ def design_md(B):
     slugs = ['getdesign-md', 'getdesign-ai', 'devault-design-md', 'inspo-mcp', 'curated', 'katagami']
     columns = ['name', 'job', 'free', 'mcp', 'skill', 'clients', 'price']
     figure = B.page_figure(B.PAGE_SEO.get('/guides/design-md/', {}))
-    intro = f'''<section><h2>What DESIGN.md is</h2>
-<p>The format below is from {spec}. The LICENSE file is Apache 2.0.</p>
+    intro = f'''<section><h2>What is DESIGN.md?</h2>
+<p>DESIGN.md is a file that tells coding agents how an interface should look. The format below is from {spec}, and the LICENSE file is Apache 2.0.</p>
 <p>For interface work, read the <a href="/guides/frontend-design-skill/">frontend design skill guide</a>.</p>
 <p>Canvas projects keep the design system in DESIGN.md. The steps are on the <a href="/guides/stitch-cli-design-skills/">Stitch CLI guide</a>.</p>
 <p>The README describes DESIGN.md as YAML tokens plus Markdown prose. The token schema comment says the current version is alpha, and the Status section says the format is at version alpha. The LICENSE file begins with Apache License Version 2.0.</p>
@@ -659,7 +678,7 @@ def design_md(B):
 <p>The README documents <code>npx @google/design.md lint DESIGN.md</code>, a diff command, and export formats json-tailwind, css-tailwind, tailwind, and dtcg.</p>
 <p>DESIGN.md is a design-system file. A project README, CLAUDE.md, or AGENTS.md has a different job. It is not a standard this catalog says every agent vendor has adopted.</p>
 {figure}</section>
-<section><h2>An original example for a fictional brand</h2>
+<section><h2>What does a DESIGN.md example look like?</h2>
 <p>Northwind Pantry is fictional. This fragment shows the kind of sections the spec names.</p>
 <pre class="prompt-copy">## Overview
 Northwind Pantry is a mail-order pantry. The page should feel like a printed label.
@@ -673,7 +692,7 @@ A serif for the name. A plain sans for the ingredients. Prices stay in sentence 
 ## Do's and Don'ts
 Do show the product name before the offer. Don't borrow another brand's label or claims.</pre>
 </section>'''
-    mention = '''<section><h2>A similar file that is not DESIGN.md</h2>
+    mention = '''<section><h2>Is MASTER.md the same as DESIGN.md?</h2>
 <p>UI UX Pro Max writes MASTER.md, and the record says that file is not a single published design system. See the <a href="/compare/impeccable-vs-ui-ux-pro-max/">Impeccable skill comparison</a>.</p></section>'''
     blocks = []
     records = []
@@ -681,7 +700,7 @@ Do show the product name before the offer. Don't borrow another brand's label or
         html_block, text = resource_block(slug)
         blocks.append(html_block)
         records.append(text)
-    body = intro + '<section class="compare-section"><h2>Examples in the catalog</h2><p>getdesign.md and getdesign.ai are separate products.</p>' + table(slugs, columns) + '</section>' + mention + '<section><h2>Records</h2>' + ''.join(blocks) + '</section>'
+    body = intro + '<section class="compare-section"><h2>Which DESIGN.md examples are in the catalog?</h2><p>getdesign.md and getdesign.ai are separate products. The table lists best for, free access, MCP, agent skill, clients, and price from each record.</p>' + table(slugs, columns) + '</section>' + mention + '<section><h2>What does each DESIGN.md record include?</h2><p>Each DESIGN.md record keeps the catalog description, price, and documented agent tools. Open the listing when you need that library\'s access notes.</p>' + ''.join(blocks) + '</section>'
     faqs = [
         ('What is a DESIGN.md file?', 'It is a plain-text design description for coding agents. The Google repository README, read on 2026-10-27, says it pairs YAML tokens with Markdown prose. The version comment says alpha. The LICENSE file begins with Apache License Version 2.0.'),
         ('Who created the DESIGN.md format?', f'The spec this page cites is {spec}. There is no catalog entry for that repository. This page does not call the format a standard that agent vendors have adopted.'),
@@ -698,9 +717,9 @@ Do show the product name before the offer. Don't borrow another brand's label or
         '## Spec',
         'Read from github.com/google-labs-code/design.md on 2026-10-27. Apache-2.0 LICENSE. Version alpha.',
         html_to_markdown(intro),
-        '## Examples in the catalog\n\ngetdesign.md and getdesign.ai are separate products.\n\n' + table_markdown(slugs, columns),
+        '## Which DESIGN.md examples are in the catalog?\n\ngetdesign.md and getdesign.ai are separate products.\n\n' + table_markdown(slugs, columns),
         html_to_markdown(mention),
-        '## Records\n\n' + '\n\n'.join(records),
+        '## What does each DESIGN.md record include?\n\n' + '\n\n'.join(records),
         '## FAQ\n\n' + faq_md,
     ])
     markdown = re.sub(r'\n{3,}', '\n\n', markdown).strip() + '\n'
@@ -829,10 +848,10 @@ def faq_markdown(faqs):
 def swipe_file(B):
     wiki = external('what-is-a-swipe-file', 'https://en.wikipedia.org/wiki/Swipe_file', "Wikipedia's swipe file article")
     columns = ['name', 'job', 'free', 'save', 'price']
-    intro = f'''<section><h2>The habit</h2>
-<p>{wiki} says copywriters and creative directors keep a swipe file as a reference of ideas for projects.</p>
-<p>Agent Swipe File lists these libraries in one place. You open a library, save the examples you want to study, and write the next piece from your own facts.</p></section>
-<section class="compare-section"><h2>Which library for which job</h2>
+    intro = f'''<section><h2>How do people keep a swipe file?</h2>
+<p>{wiki} says copywriters and creative directors keep a swipe file as a reference of ideas for projects. Agent Swipe File lists these libraries in one place.</p>
+<p>You open a library, save the examples you want to study, and write the next piece from your own facts.</p></section>
+<section class="compare-section"><h2>Which library should I open for which job?</h2>
 <p>Pick the Meta Ad Library when you need the live ad. Pick a save tool when you need a board.</p>
 {reader_table(SWIPE_SLUGS, columns)}</section>'''
     faqs = [
@@ -844,10 +863,10 @@ def swipe_file(B):
     body = intro + twin_links('/guides/what-is-a-swipe-file/')
     entries = [(resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in SWIPE_SLUGS]
     markdown = '\n\n'.join([
-        '## The habit',
+        '## How do people keep a swipe file?',
         "Wikipedia's swipe file article (https://en.wikipedia.org/wiki/Swipe_file) says copywriters and creative directors keep a swipe file as a reference of ideas for projects.",
         'Agent Swipe File lists these libraries in one place. You open a library, save the examples you want to study, and write the next piece from your own facts.',
-        '## Which library for which job',
+        '## Which library should I open for which job?',
         'Pick the Meta Ad Library when you need the live ad. Pick a save tool when you need a board.',
         table_markdown(SWIPE_SLUGS, columns),
         '## FAQ',
@@ -863,12 +882,12 @@ def facebook_ads(B):
     note = clean(resource('meta-ad-library')['editorialNote'])
     if profit not in note:
         raise SystemExit('Meta Ad Library caveat moved')
-    intro = f'''<section><h2>The official library</h2>
+    intro = f'''<section><h2>Where is the official Facebook ad library?</h2>
 <p>{{{{meta-ad-library.link}}}} is the official library. {{{{meta-ad-library.description}}}}</p>
 <p>Meta's {tools} page describes ads with an impression in the EU or associated territories. Those ads stay in the library while active, then for one year after the last impression.</p>
 <p>The same page lists a search for active public branded content on Facebook and Instagram with a paid partnership label.</p>
 <p>{E(profit)} Use a specific advertiser and market to keep the research manageable.</p></section>
-<section class="compare-section"><h2>Catalog libraries</h2>
+<section class="compare-section"><h2>Which catalog libraries show Facebook ad examples?</h2>
 <p>These records name Facebook, Instagram, or Meta ads, or a way to save paid-social ads. The full ads list is the <a href="/libraries/ads/">ads library</a>.</p>
 {reader_table(FACEBOOK_SLUGS, columns)}
 <p>{{{{tiktok-creative-center-top-ads.link}}}} is the official library for TikTok ads. The <a href="/guides/ad-swipe-file/">ad swipe file</a> guide compares more libraries.</p></section>'''
@@ -881,14 +900,14 @@ def facebook_ads(B):
     body = fill(intro.replace('{{{{', '{{').replace('}}}}', '}}')) + twin_links('/guides/facebook-ad-examples/')
     entries = [(resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in FACEBOOK_SLUGS]
     markdown = '\n\n'.join([
-        '## The official library',
+        '## Where is the official Facebook ad library?',
         resource('meta-ad-library')['name'] + ': ' + clean(resource('meta-ad-library')['description']),
         'Record: /resources/meta-ad-library/',
         'Meta Ad Library tools: https://transparency.meta.com/researchtools/ad-library-tools/',
         'Ads with an impression in the EU or associated territories stay in the library while active, then for one year after the last impression.',
         'The same page lists a search for active public branded content on Facebook and Instagram with a paid partnership label.',
         profit + ' Use a specific advertiser and market to keep the research manageable.',
-        '## Catalog libraries',
+        '## Which catalog libraries show Facebook ad examples?',
         table_markdown(FACEBOOK_SLUGS, columns),
         'TikTok Creative Center Top Ads is the official library for TikTok ads: /resources/tiktok-creative-center-top-ads/',
         '## FAQ',
@@ -926,10 +945,10 @@ def creative_brief(B):
         f'</tr></thead><tbody>{body_rows}</tbody></table></div>'
     )
     shown = E(markdown_file)
-    intro = f'''<section class="compare-section"><h2>What you write</h2>
+    intro = f'''<section class="compare-section"><h2>What do I write in the brief?</h2>
 <p>Write your audience, your offer, and claims you can support. The reference keeps its wording, footage, and likeness.</p>
 {table_html}</section>
-<section><h2>The file</h2>
+<section><h2>Where do I download the brief file?</h2>
 <p>This file is original to Agent Swipe File. Fill the blanks with your product facts.</p>
 <div class="resource-actions"><a class="button button-dark" href="{BRIEF_MD_URL}" download>Download Markdown</a><a class="button button-white" href="{BRIEF_TXT_URL}" download>Download plain text</a></div>
 <pre class="prompt-copy">{shown}</pre>
@@ -946,10 +965,10 @@ def creative_brief(B):
     ]
     md_table += [f'| {field} | {yours} | {reference} |' for field, yours, reference in rows]
     markdown = '\n\n'.join([
-        '## What you write',
+        '## What do I write in the brief?',
         'Write your audience, your offer, and claims you can support. The reference keeps its wording, footage, and likeness.',
         '\n'.join(md_table),
-        '## The file',
+        '## Where do I download the brief file?',
         'This file is original to Agent Swipe File. Fill the blanks with your product facts.',
         f'Markdown: {BRIEF_MD_URL}',
         f'Plain text: {BRIEF_TXT_URL}',
@@ -1136,7 +1155,7 @@ PICKS[STITCH_CLI_PAGE['path']] = list(STITCH_CLI_PICKS)
 PICKS[SKILLS_HELP_PAGE['path']] = list(SKILLS_HELP_PICKS)
 _quick_picks = quick_picks
 
-def quick_picks(B, path, heading='Quick picks', answer=None):
+def quick_picks(B, path, heading='Which resources should I open first?', answer=None):
     if path in (MOBBIN_MCP_PAGE['path'], BRIEF_PAGE['path']):
         return ''
     page = next((item for item in PAGES if item['path'] == path), {})

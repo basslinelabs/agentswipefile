@@ -977,20 +977,20 @@ GUIDES=[
  ('How do Foreplay and free ad libraries compare?','Meta Ad Library, TikTok Creative Center Top Ads, and The Artoo Swipe File are free to open. Foreplay is a paid research board with a free trial, and Swipekit is a board tool for saved ads.'),
  ('How do I give an agent ad references to compare?','Choose three references that serve a similar job, and keep each original link. Ask the agent to explain structure, then write new directions from your own product facts.')]),
  ('email-inspiration-by-campaign','Email design inspiration by campaign','Choose email inspiration by the job the message needs to do, not just the visual style.','emails',[
- ('Name the lifecycle moment.','A welcome email, an abandoned-cart reminder, a product announcement, and a newsletter answer different questions. Start with the recipient’s context and the next action the message should support.'),
- ('Look at more than the hero image.','Study the subject, opening, information hierarchy, proof, and primary action. Email Love, Really Good Emails, Milled, and other archives give you different ways to explore those choices.'),
- ('Read a sequence as a sequence.','If the message belongs to onboarding or a post-purchase journey, the surrounding emails matter. Record the trigger, delay, and purpose of each step. A beautiful isolated message may be a poor fit for the customer’s actual stage.'),
- ('Turn the research into a useful brief.','Ask your agent to compare three examples for the same lifecycle job. Have it explain the structural choices, then draft original versions in your brand voice. Do not import unsupported claims, discounts, or product details from the reference.')]),
+ ('Which lifecycle moment should I start with?','A welcome email, an abandoned-cart reminder, a product announcement, and a newsletter answer different questions. Start with the recipient’s context and the next action the message should support.'),
+ ('What should I study besides the hero image?','Study the subject, opening, information hierarchy, proof, and primary action. Email Love, Really Good Emails, Milled, and other archives give you different ways to explore those choices.'),
+ ('Why should I read a sequence as a sequence?','If the message belongs to onboarding or a post-purchase journey, the surrounding emails matter. Record the trigger, delay, and purpose of each step.'),
+ ('How do I turn email research into a brief?','Ask your agent to compare three examples for the same lifecycle job. Have it explain the structural choices, then draft original versions in your brand voice.')]),
  ('ugc-reference-to-brief','Turn UGC examples into an original brief','Use creator examples to explain execution without copying a creator’s identity or footage.','ugc',[
- ('Break the video into decisions.','What happens in the first seconds? When does the product appear? Is the proof a demonstration, a story, or an explanation? Note the shot sequence and how the creator moves toward the close.'),
- ('Choose a relevant source.','Monroe connects creator posts to brands. Platform libraries show their own commercial-content collections. Billo’s Creative Insider offers creator-ad resources. Check what each source actually includes and whether your account can access it.'),
- ('Separate a pattern from an asset.','A hook structure or shot sequence can help communicate a new idea. The original creator’s recording, voice, likeness, copy, and licensed usage are separate. Viewing content does not automatically authorize commercial reuse.'),
- ('Write the brief around your own facts.','Give your agent the audience, goal, product facts, approved claims, and a few original source links. Ask for a new script and shot list, with assumptions marked. Review the proposed claims and execution before commissioning or producing it.')])
+ ('How do I break a UGC video into decisions?','Note what happens in the first seconds and when the product appears. Record whether the proof is a demonstration, a story, or an explanation, plus the shot sequence toward the close.'),
+ ('Which UGC source should I open?','Monroe connects creator posts to brands. Platform libraries show their own commercial-content collections, and Billo’s Creative Insider offers creator-ad resources.'),
+ ('Can I reuse a creator pattern as my own asset?','A hook structure or shot sequence can help communicate a new idea. The original creator’s recording, voice, likeness, copy, and licensed usage stay separate.'),
+ ('How do I write the brief around my own facts?','Give your agent the audience, goal, product facts, approved claims, and a few original source links. Ask for a new script and shot list, with assumptions marked.')])
 ]
 
 PAGE_SEO=load_page_seo(GUIDES)
 
-def quick_pick_row(resources, heading='Quick picks'):
+def quick_pick_row(resources, heading='Which sources should I open first?'):
  if not resources:return ''
  items=''.join(f'<a class="quick-pick" href="/resources/{r["slug"]}/">{image(r,"quick-pick-shot",thumb=True)}<span class="quick-pick-meta">{vendor_icon(r)}<strong>{E(r["name"])}</strong><em>{E(r["description"])}</em></span></a>' for r in resources)
  return f'<section class="quick-picks"><h2>{E(heading)}</h2><div class="quick-pick-row">{items}</div></section>'
@@ -1005,18 +1005,24 @@ def ad_compare_table():
  md=['| Name | Type | Best for | Price | MCP |','| --- | --- | --- | --- | --- |']
  for slug in AD_COMPARE_SLUGS:
   record=landing_pages.resource(slug)
-  price=record.get('pricing') or ''
-  mcp=((record.get('workflow') or {}).get('capabilities') or {}).get('mcp') or {}
-  mcp_label='Documented' if mcp.get('status')=='documented' else ''
-  job='; '.join(record.get('bestFor') or [])
+  import table_cells
+  price_html=table_cells.price_html(record)
+  mcp_html=table_cells.capability_html(record,'mcp')
+  job_html=table_cells.best_for_html(record)
   rows.append('<tr>'
    f'<td>{landing_pages.cell(slug,"name")}</td>'
    f'<td>{E(record["kind"])}</td>'
-   f'<td>{E(job)}</td>'
-   f'<td>{E(price)}</td>'
-   f'<td>{E(mcp_label)}</td>'
+   f'<td>{job_html}</td>'
+   f'<td>{price_html}</td>'
+   f'<td>{mcp_html}</td>'
    '</tr>')
-  md.append('| '+' | '.join([record['name'],record['kind'],job.replace('|','/'),price,mcp_label])+' |')
+  md.append('| '+' | '.join([
+   record['name'],
+   record['kind'],
+   table_cells.best_for_md(record).replace('|','/'),
+   table_cells.price_md(record).replace('|','/'),
+   table_cells.capability_md(record,'mcp').replace('|','/'),
+  ])+' |')
  html=('<div class="compare-wrap"><table class="compare-table"><thead><tr>'
   '<th scope="col">Name</th><th scope="col">Type</th><th scope="col">Best for</th>'
   '<th scope="col">Price</th><th scope="col">MCP</th></tr></thead><tbody>'
@@ -1066,10 +1072,10 @@ def guide_pages():
   elif slug=='ugc-reference-to-brief' and seo.get('description'):lead=link_phrase(meta,'UGC examples','/libraries/ugc/')
   else:lead=None
   related=[r for r in RES if cat in r['categories']][:3]
-  picks_heading='Which ad libraries should I open first?' if slug=='choose-ad-inspiration' else 'Quick picks'
-  sources_heading='Which sources should I open next?' if slug=='choose-ad-inspiration' else 'Sources worth exploring'
-  practice_heading='How do I turn ad references into a brief?' if slug=='choose-ad-inspiration' else 'Put it into practice'
-  practice_answer='Choose a source, then give your agent the product facts and the original links. Keep research and original production as separate steps.' if slug=='choose-ad-inspiration' else 'Choose a source, then give your agent the context it needs.'
+  picks_heading='Which ad libraries should I open first?' if slug=='choose-ad-inspiration' else 'Which sources should I open first?'
+  sources_heading='Which sources should I open next?' if slug=='choose-ad-inspiration' else 'Which sources should I open next?'
+  practice_heading='How do I turn ad references into a brief?' if slug=='choose-ad-inspiration' else 'How do I put these references into a brief?'
+  practice_answer='Choose a source, then give your agent the product facts and the original links. Keep research and original production as separate steps.' if slug=='choose-ad-inspiration' else 'Choose a source, then give your agent the context it needs. Keep the original links with the brief.'
   picks=quick_pick_row(related, picks_heading)
   if slug=='choose-ad-inspiration':
    picks=picks.replace('<div class="quick-pick-row">','<p>These cards are the first three ads-library records in catalog order. Open a card when you want that source\'s listing before you compare the table below.</p><div class="quick-pick-row">',1)

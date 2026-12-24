@@ -60,11 +60,11 @@ def test_markdown_alternates_exist():
         fail('markdown alternate missing a file:\n' + '\n'.join(missing))
     design = (DIST / 'guides/design-md.md').read_text(encoding='utf-8')
     for heading in (
-        'What DESIGN.md is',
-        'An original example for a fictional brand',
-        'Examples in the catalog',
-        'A similar file that is not DESIGN.md',
-        '## Records',
+        'What is DESIGN.md?',
+        'What does a DESIGN.md example look like?',
+        'Which DESIGN.md examples are in the catalog?',
+        'Is MASTER.md the same as DESIGN.md?',
+        '## What does each DESIGN.md record include?',
         '## FAQ',
         'Northwind Pantry',
     ):
