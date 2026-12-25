@@ -288,6 +288,8 @@ def hub_markdown(resources, page_label, site):
         '',
         f'Machine-readable log: {site}/api/built-with.json',
         '',
+        f'AI UGC ad workflow: {site}/guides/ai-ugc-ad-workflow/',
+        '',
     ]
     for item in sorted_items(document):
         lines += [

@@ -1103,8 +1103,8 @@ def guide_pages():
    extra_html='<p>Read <a href="/guides/what-is-a-swipe-file/">what a swipe file is</a>, where to see <a href="/guides/facebook-ad-examples/">Facebook ad examples</a>, and a <a href="/guides/creative-brief-template/">creative brief template for ads</a>.</p>'
    extra_lines=['Read what a swipe file is: '+SITE+'/guides/what-is-a-swipe-file/','Where to see Facebook ad examples: '+SITE+'/guides/facebook-ad-examples/','A creative brief template for ads: '+SITE+'/guides/creative-brief-template/']
   elif slug=='ugc-reference-to-brief':
-   extra_html='<p>When the reference becomes an ad, fill in a <a href="/guides/creative-brief-template/">creative brief template</a>.</p>'
-   extra_lines=['When the reference becomes an ad, fill in a creative brief template: '+SITE+'/guides/creative-brief-template/']
+   extra_html='<p>When the reference becomes an ad, fill in a <a href="/guides/creative-brief-template/">creative brief template</a>.</p><p>To take a brief through generation, use the <a href="/guides/ai-ugc-ad-workflow/">AI UGC ad workflow</a>.</p>'
+   extra_lines=['When the reference becomes an ad, fill in a creative brief template: '+SITE+'/guides/creative-brief-template/','To take a brief through generation, use the AI UGC ad workflow: '+SITE+'/guides/ai-ugc-ad-workflow/']
   import verdict
   catalog={item['slug']:item for item in RES}
   path=f'/guides/{slug}/'
@@ -1139,6 +1139,7 @@ GUIDE_GROUPS=(
   '/guides/email-inspiration-by-campaign/',
   '/guides/sms-marketing-examples/',
   '/guides/ugc-reference-to-brief/',
+  '/guides/ai-ugc-ad-workflow/',
   '/guides/what-is-a-swipe-file/',
   '/guides/facebook-ad-examples/',
   '/guides/creative-brief-template/',
@@ -1382,7 +1383,7 @@ def built_with_page():
  by={resource['slug']:resource for resource in RES}
  cards=built_with.hub_cards(by,built_with_label,ROOT/'static')
  crumb=[('Home','/'),(built_with.HUB_TITLE,None)]
- body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="text-hero page-width"><h1>{E(built_with.HUB_H1)}</h1><p class="built-with-intro">{E(built_with.HUB_INTRO)} Updated <time datetime="{E(updated)}">{E(shown)}</time>.</p></section><div class="prose page-width"><div class="built-with-list">{cards}</div></div>'
+ body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="text-hero page-width"><h1>{E(built_with.HUB_H1)}</h1><p class="built-with-intro">{E(built_with.HUB_INTRO)} Updated <time datetime="{E(updated)}">{E(shown)}</time>.</p></section><div class="prose page-width"><div class="built-with-list">{cards}</div><p>The <a href="/guides/ai-ugc-ad-workflow/">AI UGC ad workflow</a> is the playbook from catalog references to a finished video.</p></div>'
  schema=built_with.schema_graph(RES,built_with_label,SITE)
  write('/built-with/index.html',layout(built_with.HUB_TITLE,built_with.HUB_META,body,'/built-with/',[crumb_schema(crumb),schema],document_title=built_with.HUB_TITLE,markdown=True))
  write('/built-with.md',built_with.hub_markdown(by,built_with_label,SITE))
