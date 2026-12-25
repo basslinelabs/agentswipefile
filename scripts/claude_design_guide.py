@@ -119,7 +119,7 @@ def catalog_table(B):
         record = L.resource(slug)
         import table_cells
         rows.append(
-            '<tr>'
+            f'<tr id="row-{slug}">'
             f'<td><span class="name-cell">{B.vendor_icon(record)}'
             f'<a href="/resources/{slug}/">{L.E(record["name"])}</a></span></td>'
             f'<td>{L.E(record["kind"])}</td>'
@@ -251,6 +251,8 @@ def build(B):
 PAGE = {
     'path': PATH,
     'nav': 'Claude Design',
+    'quick_heading': 'Which Claude Design resources should I open first?',
+    'related_heading': 'Which pages sit next to the Claude Design guide?',
     'title': 'Claude Design moved into Claude',
     'h1': 'Claude Design moved into Claude',
     'meta': 'Claude Design now lives inside Claude. This page compares design systems and design skills in Claude, Figma, and Framer.',

@@ -19,7 +19,7 @@ class TableCellTests(unittest.TestCase):
         )
         self.assertEqual(
             table_cells.price_lines(RES['mobbin']),
-            ['Pro: $10/mo (billed yearly)'],
+            ['Free plan', 'Pro: $10/mo (billed yearly)'],
         )
         self.assertEqual(
             table_cells.price_lines(RES['refero'])[:2],
@@ -64,7 +64,7 @@ class TableCellTests(unittest.TestCase):
         self.assertEqual(table_cells.free_access_label(RES['inspicado']), 'Yes')
         self.assertEqual(table_cells.free_access_label(RES['refero']), 'Limited')
         self.assertEqual(table_cells.free_access_label(RES['foreplay']), 'Trial')
-        self.assertEqual(table_cells.free_access_label(RES['mobbin']), '')
+        self.assertEqual(table_cells.free_access_label(RES['mobbin']), 'Yes')
         self.assertEqual(table_cells.free_access_label(RES['page-flows']), '')
 
     def test_markdown_twins_keep_compact_cells_without_html(self):

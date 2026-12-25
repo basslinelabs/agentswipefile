@@ -246,29 +246,11 @@ def limits(slug):
 
 def resource_block(slug):
     r = resource(slug)
-    cap_items = []
     chips = []
-    md_caps = []
     for key, fact in r['workflow']['capabilities'].items():
-        if fact.get('status') == 'not_established': continue
-        label = CHIP_LABELS.get(key, key)
-        phrase = cap_phrase(slug, key)
-        cap_items.append(f'<li><strong>{E(label)}</strong> {E(phrase)}</li>')
-        md_caps.append(f'- {label}: {phrase}')
         if fact.get('status') == 'documented':
-            chips.append(label)
-    limit_lines = limits(slug)
-    ints = []
-    md_ints = []
-    for item in r['workflow']['integrations']:
-        if item.get('scope') == 'resource' and item.get('status') == 'documented':
-            requirement = clean(item.get('requirements') or '')
-            ints.append(f'<li><strong>{E(item["label"])}</strong> {E(requirement)}</li>')
-            md_ints.append(f'- {item["label"]}: {requirement}')
+            chips.append(CHIP_LABELS.get(key, key))
     price = r['workflow']['pricing']
-    summary = shown_price(slug)
-    plan_text = plans(slug)
-    visible_plans = '' if plan_text.startswith('No plan rows') else plan_text
     icon = f'<img class="vendor-icon" src="{E(r["icon"])}" width="32" height="32" alt="">' if r.get('icon') else '<span class="vendor-icon" aria-hidden="true"></span>'
     chip_html = ''.join(f'<span class="rec-chip">{E(chip)}</span>' for chip in chips)
     note = clean(r['editorialNote'])
@@ -276,25 +258,24 @@ def resource_block(slug):
     rows = []
     if note:
         rows.append(rec_row('How to use it', f'<p>{E(note)}</p>'))
-    price_bits = []
-    if summary:
-        price_bits.append(f'<p>{price_html(summary)}</p>')
-    if visible_plans:
-        price_bits.append(f'<p>{E(visible_plans)}</p>')
-    if price_bits:
-        rows.append(rec_row('Pricing', ''.join(price_bits)))
-    access_bits = []
-    if cap_items:
-        access_bits.append('<ul>' + ''.join(cap_items) + '</ul>')
-    named_clients = clients(slug)
-    if named_clients != 'Not established':
-        access_bits.append(f'<p>Clients: {E(named_clients)}.</p>')
-    if ints:
-        access_bits.append('<ul>' + ''.join(ints) + '</ul>')
-    if access_bits:
-        rows.append(rec_row('Access', ''.join(access_bits)))
-    if limit_lines:
-        rows.append(rec_row('Limits', '<ul>' + ''.join(f'<li>{E(item)}</li>' for item in limit_lines) + '</ul>'))
+    price_html_value = table_cells.price_html(r)
+    if price_html_value:
+        rows.append(rec_row('Pricing', price_html_value))
+    best_html = table_cells.best_for_html(r)
+    if best_html:
+        rows.append(rec_row('Best for', best_html))
+    mcp_html = table_cells.capability_html(r, 'mcp')
+    if mcp_html:
+        rows.append(rec_row('MCP', mcp_html))
+    skill_html = table_cells.capability_html(r, 'skills')
+    if skill_html:
+        rows.append(rec_row('Agent skill', skill_html))
+    free = table_cells.free_access_label(r)
+    if free:
+        rows.append(rec_row('Free access', E(free)))
+    clients_html = table_cells.clients_html(r)
+    if clients_html:
+        rows.append(rec_row('Clients', clients_html))
     links = (
         f'<p class="rec-links"><a href="/resources/{slug}/">Resource page</a>'
         f' · <a href="{E(r["outboundUrl"])}" target="_blank" rel="noopener">Official source</a>'
@@ -306,10 +287,23 @@ def resource_block(slug):
         f'<span class="rec-desc">{E(desc)}</span></summary>'
         f'<div class="rec-body">{"".join(rows)}{links}</div></details>'
     )
+    md_rows = []
+    if table_cells.price_md(r):
+        md_rows.append(f'Pricing: {table_cells.price_md(r)}')
+    if table_cells.best_for_md(r):
+        md_rows.append(f'Best for: {table_cells.best_for_md(r)}')
+    if table_cells.capability_md(r, 'mcp'):
+        md_rows.append(f'MCP: {table_cells.capability_md(r, "mcp")}')
+    if table_cells.capability_md(r, 'skills'):
+        md_rows.append(f'Agent skill: {table_cells.capability_md(r, "skills")}')
+    if free:
+        md_rows.append(f'Free access: {free}')
+    if table_cells.clients_md(r):
+        md_rows.append(f'Clients: {table_cells.clients_md(r)}')
     text = (
-        f'### {r["name"]}\n\n{desc}\n\n{note}\n\n{clean(price["summary"])}\n\n{plan_text}\n\n'
-        f'{chr(10).join(md_caps)}\n\nClients: {named_clients}\n\n{chr(10).join(f"- {line}" for line in limit_lines)}\n\n'
-        f'{chr(10).join(md_ints)}\n\nResource: /resources/{slug}/\nOfficial: {r["outboundUrl"]}\nPricing source: {price["sourceUrl"]}\n'
+        f'### {r["name"]}\n\n{desc}\n\n{note}\n\n'
+        + '\n'.join(md_rows)
+        + f'\n\nResource: /resources/{slug}/\nOfficial: {r["outboundUrl"]}\nPricing source: {price["sourceUrl"]}\n'
     )
     return body, text
 
@@ -339,7 +333,7 @@ def table(slugs, columns):
     head = ''.join(f'<th scope="col">{E(HEADINGS[column])}</th>' for column in columns)
     body = []
     for slug in slugs:
-        body.append('<tr>' + ''.join(f'<td>{cell(slug, column)}</td>' for column in columns) + '</tr>')
+        body.append(f'<tr id="row-{E(slug)}">' + ''.join(f'<td>{cell(slug, column)}</td>' for column in columns) + '</tr>')
     return f'<div class="compare-wrap"><table class="compare-table"><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
 
 def scan_cell(slug, column):
@@ -350,7 +344,7 @@ def scan_table(slugs, columns):
     head = ''.join(f'<th scope="col">{E(HEADINGS[column])}</th>' for column in columns)
     body = []
     for slug in slugs:
-        body.append('<tr>' + ''.join(f'<td>{scan_cell(slug, column)}</td>' for column in columns) + '</tr>')
+        body.append(f'<tr id="row-{E(slug)}">' + ''.join(f'<td>{scan_cell(slug, column)}</td>' for column in columns) + '</tr>')
     return f'<div class="compare-wrap"><table class="compare-table"><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
 
 def reader_cell(slug, column):
@@ -361,7 +355,7 @@ def reader_table(slugs, columns):
     head = ''.join(f'<th scope="col">{E(HEADINGS[column])}</th>' for column in columns)
     body = []
     for slug in slugs:
-        body.append('<tr>' + ''.join(f'<td>{reader_cell(slug, column)}</td>' for column in columns) + '</tr>')
+        body.append(f'<tr id="row-{E(slug)}">' + ''.join(f'<td>{reader_cell(slug, column)}</td>' for column in columns) + '</tr>')
     return f'<div class="compare-wrap"><table class="compare-table"><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
 
 def table_markdown(slugs, columns):
@@ -418,7 +412,9 @@ def versus(left, right, rows):
             left_html = fill(row[1])
             right_html = fill(row[2])
         html_rows.append(f'<tr><th scope="row">{E(label)}</th><td>{left_html}</td><td>{right_html}</td></tr>')
-    return f'<div class="compare-wrap"><table class="compare-table"><thead><tr><th scope="col">Attribute</th><th scope="col">{E(resource(left)["name"])}</th><th scope="col">{E(resource(right)["name"])}</th></tr></thead><tbody>{"".join(html_rows)}</tbody></table></div>'
+    pair = scan_table([left, right], ['name', 'job', 'free', 'mcp', 'skill', 'clients', 'price'])
+    versus_html = f'<div class="compare-wrap"><table class="compare-table"><thead><tr><th scope="col">Attribute</th><th scope="col">{E(resource(left)["name"])}</th><th scope="col">{E(resource(right)["name"])}</th></tr></thead><tbody>{"".join(html_rows)}</tbody></table></div>'
+    return pair + versus_html
 
 def item_list(name, entries):
     return {'@type': 'ItemList', 'name': name, 'numberOfItems': len(entries), 'itemListElement': [
@@ -499,13 +495,19 @@ def page_shell(B, page, body, schemas, md):
             if count != 1:
                 raise SystemExit(f'{path} {label} contains {phrase!r} {count} times')
     label = 'In this guide' if path.startswith('/guides/') else 'On this page'
-    pick_heading = page.get('quick_heading') or f'Which {page["nav"]} resources should I open first?'
-    related_heading = page.get('related_heading') or f'Which pages sit next to {page["nav"]}?'
-    nav, main = toc_parts(quick_picks(B, path, pick_heading, page.get('quick_answer')) + body + related_html(page['related'], related_heading, page.get('related_answer')))
-    hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width guide-hero"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p>{guide_byline(B, page)}</section>{B.guide_frame(nav, main, label)}'''
+    pick_heading = page.get('quick_heading') or f'Which {page["h1"].split(":")[0].rstrip(".")} picks should I open first?'
+    related_heading = page.get('related_heading') or f'Where should I go after {page["h1"].split(":")[0].rstrip(".")}?'
+    import verdict
+    catalog = RES
+    body = verdict.ensure_row_ids(body)
+    body = verdict.insert_jump_list(body, path, catalog)
+    choose = verdict.choose_link_html()
+    nav, main = toc_parts(quick_picks(B, path, pick_heading, page.get('quick_answer')) + body + related_html(page['related'], related_heading, page.get('related_answer')) + choose)
+    verdict_block = verdict.verdict_html(path, catalog)
+    hero = f'''<div class="page-width">{B.breadcrumbs(crumb)}</div><section class="text-hero page-width guide-hero"><h1>{E(page["h1"])}</h1><p class="direct-answer tldr">{E(page["answer"])}</p>{verdict_block}{guide_byline(B, page)}</section>{B.guide_frame(nav, main, label)}'''
     B.write(path + 'index.html', B.layout(page['h1'], page['meta'], hero, path, [B.crumb_schema(crumb), article(B, page['h1'], page['answer'], image), *schemas], document_title=page['title'], markdown=True, share_image=image, share_alt=seo.get('imageAlt')))
     md_path = path.rstrip('/') + '.md'
-    markdown = f'# {page["h1"]}\n\n{page["answer"]}\n\n{md}\n'
+    markdown = f'# {page["h1"]}\n\n{page["answer"]}\n\n{verdict.verdict_md(path, catalog)}{verdict.jump_md(path, catalog)}{md}\n\n{verdict.choose_link_md()}'
     B.write(md_path, markdown)
     if page.get('json'):
         document = {
@@ -985,6 +987,8 @@ def creative_brief(B):
 SWIPE_PAGE = {
     'path': '/guides/what-is-a-swipe-file/',
     'nav': 'What is a swipe file',
+    'quick_heading': 'Which swipe-file libraries should I open first?',
+    'related_heading': 'Which pages sit next to this swipe-file guide?',
     'title': 'What is a swipe file',
     'h1': 'What is a swipe file',
     'meta': 'A swipe file is a saved collection of ads, emails and pages you study before you make new work.',
@@ -1005,6 +1009,8 @@ SWIPE_PAGE = {
 FACEBOOK_PAGE = {
     'path': '/guides/facebook-ad-examples/',
     'nav': 'Facebook ad examples',
+    'quick_heading': 'Which Facebook ad libraries should I open first?',
+    'related_heading': 'Which pages sit next to the Facebook ad examples guide?',
     'title': 'Facebook ad examples',
     'h1': 'Facebook ad examples to study',
     'meta': 'Facebook ad examples are live ads you can look up in the Meta Ad Library. Other catalog libraries also keep Meta ads you can study.',
@@ -1024,6 +1030,8 @@ FACEBOOK_PAGE = {
 BRIEF_PAGE = {
     'path': '/guides/creative-brief-template/',
     'nav': 'Creative brief template',
+    'quick_heading': 'Which ad libraries should I open before the brief?',
+    'related_heading': 'Which pages sit next to the creative brief template?',
     'title': 'Creative brief template',
     'h1': 'Creative brief template for ads',
     'meta': 'A creative brief template for an ad names the product, the offer, and claims you can support. Download the original file and fill it in.',
@@ -1043,11 +1051,11 @@ BRIEF_PAGE = {
 
 PAGES = [
     {'path': '/guides/claude-skills-for-marketing/', 'nav': 'Claude skills for marketing', 'title': 'Claude Skills for Marketing', 'h1': 'Claude skills for marketing, by job', 'quick_heading': 'Which Claude marketing skills should I open first?', 'quick_answer': 'Start with the skill that matches the job: copy, landing pages, brand, email, ads, or product video. Each card opens the catalog listing for that record.', 'related_heading': 'Which guides sit next to Claude skills for marketing?', 'related_answer': 'These pages cover the agent skills directory, ad swipe files, and the frontend design skill. Open the marketing guide\'s related skill pages when you need another job.', 'meta': 'Claude skills for marketing are instruction folders grouped by job: copy, pages, brand, email, ads, and product video.', 'answer': 'Claude skills for marketing are instruction folders, not one official DTC pack. This page groups catalog records by the job, from copy to product video.', 'related': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/email-inspiration-by-campaign/', 'Email inspiration by campaign'), ('/guides/sms-marketing-examples/', 'SMS marketing examples for DTC brands'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/skill/', 'The directory skill')], 'build': claude, 'deck': 'A DTC reading order of catalog records for copy, landing pages, brand design, email, ads, and product video.', 'json': True},
-    {'path': '/guides/ad-swipe-file/', 'nav': 'Ad swipe file', 'title': 'Ad Swipe File: Static and DTC Ad Libraries Compared', 'h1': 'Ad swipe file: where to find DTC ad examples and how to keep your own', 'meta': 'Where to find DTC and static ad examples, and which swipe file tools let you save, tag and hand ads to an AI agent. Free and paid options compared.', 'answer': 'An ad swipe file is a set of ads you study before a new brief. This page compares DTC libraries, official ad libraries, and tools for saving your own.', 'related': [('/libraries/ads/', 'Ads library'), ('/guides/what-is-a-swipe-file/', 'What is a swipe file'), ('/guides/facebook-ad-examples/', 'Facebook ad examples'), ('/guides/creative-brief-template/', 'Creative brief template'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': ads, 'deck': 'Browse official and curated ad libraries, and see which records describe saving your own.'},
-    {'path': '/guides/design-inspiration-mcp/', 'nav': 'Design MCP servers', 'title': 'Design inspiration MCP servers', 'h1': 'Design inspiration MCP servers', 'meta': 'Compare design inspiration MCP servers for Claude, Cursor, and Codex. Inspicado MCP is free. Mobbin MCP needs Pro, Team, or Enterprise.', 'answer': 'A design inspiration MCP lets an agent pull screens, flows, or website references. Inspicado is free, and Mobbin MCP needs a paid plan.', 'updated': '2026-12-24', 'related': [('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives for screens and flows'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': design_mcp, 'deck': 'Inspicado first, then Mobbin MCP and other cataloged design MCP servers, including Penpot.'},
-    {'path': '/compare/remotion-vs-hyperframes/', 'nav': 'Remotion vs HyperFrames', 'title': 'Remotion vs HyperFrames: Code-to-Video for AI Agents', 'h1': 'Remotion vs HyperFrames: which code-to-video framework should your agent use?', 'meta': 'Remotion vs HyperFrames for AI video: how each works, license and pricing facts, the Remotion Claude skill, and which fits your team.', 'answer': 'Remotion and HyperFrames both turn code into video and publish agent skills. HyperFrames is Apache-2.0 from HeyGen, and Remotion\'s MCP is marked needs review.', 'related': [('/collections/repos/', 'Repos'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': remotion, 'deck': 'A side-by-side of Remotion and HyperFrames from catalog records.'},
-    {'path': '/compare/impeccable-vs-ui-ux-pro-max/', 'nav': 'Impeccable skill', 'title': 'Impeccable vs UI UX Pro Max skills', 'h1': 'Impeccable vs UI UX Pro Max for coding agents', 'meta': 'Impeccable is a free Apache-2.0 design skill with a detector. UI UX Pro Max is MIT and can write MASTER.md. Compare license and clients.', 'answer': 'Impeccable is a free Apache-2.0 design skill with a detector. UI UX Pro Max is an MIT skill that can write MASTER.md.', 'related': [('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/claude-design/', 'Claude Design'), ('/guides/do-agent-skills-help/', 'Do agent skills help'), ('/collections/agent-skills/', 'Agent skills'), ('/collections/design-systems/', 'Design systems')], 'build': impeccable, 'deck': 'The Impeccable skill beside UI UX Pro Max and other cataloged design skills.'},
-    {'path': '/guides/design-md/', 'nav': 'DESIGN.md', 'title': 'DESIGN.md examples and the spec', 'h1': 'DESIGN.md examples and the spec', 'meta': "DESIGN.md is a file that tells coding agents how your interface should look. Google's spec is alpha, and the license is Apache 2.0.", 'answer': "DESIGN.md is a file that tells coding agents how your interface should look.", 'related': [('/guides/stitch-cli-design-skills/', 'Stitch CLI'), ('/guides/design-inspiration-mcp/', 'Design inspiration MCP servers'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-design/', 'Claude Design'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')], 'build': design_md, 'deck': 'What DESIGN.md is, from the Google spec, plus cataloged examples.'},
+    {'path': '/guides/ad-swipe-file/', 'nav': 'Ad swipe file', 'quick_heading': 'Which ad swipe file libraries should I open first?', 'related_heading': 'Which pages sit next to the ad swipe file guide?', 'title': 'Ad Swipe File: Static and DTC Ad Libraries Compared', 'h1': 'Ad swipe file: where to find DTC ad examples and how to keep your own', 'meta': 'Where to find DTC and static ad examples, and which swipe file tools let you save, tag and hand ads to an AI agent. Free and paid options compared.', 'answer': 'An ad swipe file is a set of ads you study before a new brief. This page compares DTC libraries, official ad libraries, and tools for saving your own.', 'related': [('/libraries/ads/', 'Ads library'), ('/guides/what-is-a-swipe-file/', 'What is a swipe file'), ('/guides/facebook-ad-examples/', 'Facebook ad examples'), ('/guides/creative-brief-template/', 'Creative brief template'), ('/guides/choose-ad-inspiration/', 'Choosing an ad reference'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': ads, 'deck': 'Browse official and curated ad libraries, and see which records describe saving your own.'},
+    {'path': '/guides/design-inspiration-mcp/', 'nav': 'Design MCP servers', 'quick_heading': 'Which design MCP servers should I open first?', 'related_heading': 'Which pages sit next to the design MCP comparison?', 'title': 'Design inspiration MCP servers', 'h1': 'Design inspiration MCP servers', 'meta': 'Compare design inspiration MCP servers for Claude, Cursor, and Codex. Inspicado MCP is free. Mobbin MCP needs Pro, Team, or Enterprise.', 'answer': 'A design inspiration MCP lets an agent pull screens, flows, or website references. Inspicado is free, and Mobbin MCP needs a paid plan.', 'updated': '2026-12-24', 'related': [('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives for screens and flows'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': design_mcp, 'deck': 'Inspicado first, then Mobbin MCP and other cataloged design MCP servers, including Penpot.'},
+    {'path': '/compare/remotion-vs-hyperframes/', 'nav': 'Remotion vs HyperFrames', 'quick_heading': 'Which Remotion or HyperFrames resources should I open first?', 'related_heading': 'Which pages sit next to the Remotion comparison?', 'title': 'Remotion vs HyperFrames: Code-to-Video for AI Agents', 'h1': 'Remotion vs HyperFrames: which code-to-video framework should your agent use?', 'meta': 'Remotion vs HyperFrames for AI video: how each works, license and pricing facts, the Remotion Claude skill, and which fits your team.', 'answer': 'Remotion and HyperFrames both turn code into video and publish agent skills. HyperFrames is Apache-2.0 from HeyGen, and Remotion\'s MCP is marked needs review.', 'related': [('/collections/repos/', 'Repos'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing')], 'build': remotion, 'deck': 'A side-by-side of Remotion and HyperFrames from catalog records.'},
+    {'path': '/compare/impeccable-vs-ui-ux-pro-max/', 'nav': 'Impeccable skill', 'quick_heading': 'Which Impeccable alternatives should I open first?', 'related_heading': 'Which pages sit next to the Impeccable comparison?', 'title': 'Impeccable vs UI UX Pro Max skills', 'h1': 'Impeccable vs UI UX Pro Max for coding agents', 'meta': 'Impeccable is a free Apache-2.0 design skill with a detector. UI UX Pro Max is MIT and can write MASTER.md. Compare license and clients.', 'answer': 'Impeccable is a free Apache-2.0 design skill with a detector. UI UX Pro Max is an MIT skill that can write MASTER.md.', 'related': [('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/claude-design/', 'Claude Design'), ('/guides/do-agent-skills-help/', 'Do agent skills help'), ('/collections/agent-skills/', 'Agent skills'), ('/collections/design-systems/', 'Design systems')], 'build': impeccable, 'deck': 'The Impeccable skill beside UI UX Pro Max and other cataloged design skills.'},
+    {'path': '/guides/design-md/', 'nav': 'DESIGN.md', 'quick_heading': 'Which DESIGN.md examples should I open first?', 'related_heading': 'Which pages sit next to the DESIGN.md guide?', 'title': 'DESIGN.md examples and the spec', 'h1': 'DESIGN.md examples and the spec', 'meta': "DESIGN.md is a file that tells coding agents how your interface should look. Google's spec is alpha, and the license is Apache 2.0.", 'answer': "DESIGN.md is a file that tells coding agents how your interface should look.", 'related': [('/guides/stitch-cli-design-skills/', 'Stitch CLI'), ('/guides/design-inspiration-mcp/', 'Design inspiration MCP servers'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-design/', 'Claude Design'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')], 'build': design_md, 'deck': 'What DESIGN.md is, from the Google spec, plus cataloged examples.'},
     {'path': '/guides/frontend-design-skill/', 'nav': 'Frontend design skill', 'title': 'Frontend design skill guide', 'h1': 'Frontend design skill for interface work', 'quick_heading': 'Which frontend design skills should I open first?', 'quick_answer': 'Start with Anthropic Skills, then compare Impeccable, UI UX Pro Max, and Taste Skill. Each card opens the catalog listing for that skill.', 'related_heading': 'Which guides sit next to the frontend design skill?', 'related_answer': 'These pages cover nearby jobs: DESIGN.md, Claude skills for marketing, and other design-skill comparisons. Open the frontend-design comparison when that is the next job.', 'meta': "A frontend design skill is a SKILL.md for UI work. Compare Anthropic's file with Impeccable, UI UX Pro Max, and Taste Skill.", 'answer': "A frontend design skill is a SKILL.md for distinctive UI, and Anthropic's file is Apache 2.0. Impeccable, UI UX Pro Max, and Taste Skill are separate options.", 'related': [('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/claude-design/', 'Claude Design'), ('/guides/design-inspiration-mcp/', 'Design inspiration MCP servers'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/guides/agent-skills-directory/', 'Agent skills directory')], 'build': frontend, 'deck': "Anthropic's frontend-design skill beside cataloged alternatives.", 'json': True},
     {'path': '/guides/mobbin-alternatives/', 'nav': 'Mobbin alternatives', 'title': 'Mobbin alternatives compared', 'h1': 'Mobbin alternatives for screens and flows', 'quick_heading': 'Which Mobbin alternatives should I open first?', 'quick_answer': 'Start with Inspicado for a free library of screens, flows, websites, and creator ads. The other cards open catalog listings for Refero, ScreensDesign, and the other compared libraries.', 'related_heading': 'Which guides sit next to these Mobbin alternatives?', 'related_answer': 'These pages cover Mobbin MCP setup, app libraries, and other design MCP servers. Open the Mobbin MCP guide when you need client setup steps.', 'meta': 'Inspicado, Refero, ScreensDesign, Nicelydone, Page Flows, Appshots, Pttrns, and Appllama are Mobbin alternatives for app and web UI.', 'answer': 'Inspicado is a free library of app screens, flows, websites, and creator ads. Other Mobbin alternatives include Refero, ScreensDesign, Nicelydone, and Appllama, which publish an MCP.', 'updated': '2026-12-24', 'related': [('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'), ('/libraries/apps/', 'App libraries'), ('/collections/product-ui/', 'Product UI'), ('/collections/motion-interactions/', 'Motion and interaction'), ('/guides/design-inspiration-mcp/', 'Design inspiration MCP servers'), ('/guides/design-md/', 'DESIGN.md'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/ad-swipe-file/', 'Ad swipe file'), ('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison')], 'build': mobbin_alts, 'deck': 'Inspicado first, then Mobbin and seven cataloged UI libraries.', 'json': True},
 ]

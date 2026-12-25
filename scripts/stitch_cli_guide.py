@@ -102,7 +102,7 @@ def catalog_table(B):
         record = L.resource(slug)
         import table_cells
         rows.append(
-            '<tr>'
+            f'<tr id="row-{slug}">'
             f'<td><span class="name-cell">{B.vendor_icon(record)}'
             f'<a href="/resources/{slug}/">{L.E(record["name"])}</a></span></td>'
             f'<td>{L.E(record["kind"])}</td>'
@@ -283,6 +283,8 @@ def build(B):
 PAGE = {
     'path': PATH,
     'nav': 'Stitch CLI',
+    'quick_heading': 'Which Stitch CLI resources should I open first?',
+    'related_heading': 'Which pages sit next to the Stitch CLI guide?',
     'title': 'Stitch CLI design skills',
     'h1': 'Stitch CLI design skills use Google sign-in',
     'meta': 'Stitch CLI design skills now use one Google sign-in. Use the /stitch skill on Canvas projects, and use Stitch MCP after Canvas is off.',

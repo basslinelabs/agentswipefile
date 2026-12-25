@@ -61,7 +61,13 @@ def _blob(record):
         display.get('detail') or '',
     ]
     for plan in pricing.get('plans') or []:
-        parts.extend([plan.get('name') or '', plan.get('price') or '', plan.get('billing') or ''])
+        parts.extend([
+            plan.get('name') or '',
+            plan.get('price') or '',
+            plan.get('billing') or '',
+            plan.get('limits') or '',
+        ])
+        parts.extend(plan.get('included') or [])
     return ' '.join(parts)
 
 
@@ -227,6 +233,8 @@ def _free_line(record):
             return 'Free'
     if pricing.get('freeAccess') is True or label == 'Free':
         return 'Free'
+    if re.search(r'\bfree plan\b', blob, re.I):
+        return 'Free plan'
     if label == 'Open source':
         return 'Open source'
     return ''
@@ -294,6 +302,8 @@ def free_access_label(record):
     if pricing.get('freeAccess') is True:
         if PREVIEW.search(blob):
             return 'Limited'
+        return 'Yes'
+    if re.search(r'\bfree plan\b', blob, re.I):
         return 'Yes'
     if _has_trial(blob) and label in {'', 'Paid', 'Free trial'}:
         return 'Trial'
@@ -373,3 +383,51 @@ def save_label(record):
         *list(record.get('bestFor') or []),
     ]).lower()
     return 'Yes' if re.search(r'\bsav(?:e|ing)\b|\borganiz', text) else ''
+
+
+FACT_STRIP = (
+    ('Price', 'price'),
+    ('Free access', 'free'),
+    ('MCP', 'mcp'),
+    ('Agent skill', 'skill'),
+    ('Clients', 'clients'),
+)
+
+
+def fact_strip_html(record):
+    """Five comparison-table facts for a resource page. Blank when unverified."""
+    values = {
+        'price': price_html(record),
+        'free': E(free_access_label(record)),
+        'mcp': capability_html(record, 'mcp'),
+        'skill': capability_html(record, 'skills'),
+        'clients': clients_html(record),
+    }
+    cells = []
+    for label, key in FACT_STRIP:
+        inner = values[key] or ''
+        cells.append(
+            f'<div class="r-cell"><span class="r-label">{E(label)}</span>'
+            f'<span class="r-value">{inner}</span></div>'
+        )
+    return (
+        '<section class="r-glance r-facts page-width" aria-label="At a glance">'
+        + ''.join(cells)
+        + '</section>'
+    )
+
+
+def fact_strip_md(record):
+    rows = [
+        ('Price', price_md(record)),
+        ('Free access', free_access_label(record)),
+        ('MCP', capability_md(record, 'mcp')),
+        ('Agent skill', capability_md(record, 'skills')),
+        ('Clients', clients_md(record)),
+    ]
+    lines = ['## Facts', '']
+    for label, value in rows:
+        if value:
+            lines.append(f'- {label}: {value}')
+    lines.append('')
+    return '\n'.join(lines)

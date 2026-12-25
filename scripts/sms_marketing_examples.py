@@ -99,7 +99,7 @@ def icon_table(B):
         cells = CELLS.get(slug, {})
         body = ''.join(f'<td>{L.E(cells[job]) if cells.get(job) else ""}</td>' for job in JOBS)
         rows.append(
-            '<tr>'
+            f'<tr id="row-{slug}">'
             f'<td><span class="name-cell">{B.vendor_icon(record)}<a href="/resources/{slug}/">{L.E(record["name"])}</a></span></td>'
             f'{body}</tr>'
         )
@@ -173,6 +173,8 @@ If the offer or our opt-in status is missing, ask before you draft.</pre>
 PAGE = {
     'path': PATH,
     'nav': 'SMS marketing examples',
+    'quick_heading': 'Which SMS libraries should I open first?',
+    'related_heading': 'Which pages sit next to the SMS examples guide?',
     'title': 'SMS Marketing Examples: Libraries for DTC Brands',
     'h1': 'SMS marketing examples: libraries for DTC brands',
     'meta': 'SMS marketing examples for DTC brands: catalog libraries for welcome, cart, launch, and BFCM texts, and how to brief an agent.',
