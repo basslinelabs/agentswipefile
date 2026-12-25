@@ -364,11 +364,14 @@ class LandingTests(unittest.TestCase):
         shown = site_builder.caveat_html({'caveat': 'Footage stays with its owners. Link to posts; do not download them.'})
         self.assertIn('class="r-caveat"', shown)
         self.assertIn('Footage stays with its owners.', shown)
-        self.assertEqual(site_builder.glance_values(BY['ugc-formats']), (
-            'Free',
-            'Browser · MCP · API · Agent skill',
-            'Claude, ChatGPT, Cursor, Claude Code +3',
-        ))
+        glance = site_builder.glance_html(BY['ugc-formats'])
+        self.assertIn('>Price<', glance)
+        self.assertIn('>Free access<', glance)
+        self.assertIn('>MCP<', glance)
+        self.assertIn('>Agent skill<', glance)
+        self.assertIn('>Clients<', glance)
+        self.assertNotIn('Not stated', glance)
+        self.assertNotIn('Unknown', glance)
         removed = (
             'A few things to check',
             'Use the reference. Keep the work yours.',
@@ -383,7 +386,12 @@ class LandingTests(unittest.TestCase):
             slug = record['slug']
             soup = BeautifulSoup((OUT / 'resources' / slug / 'index.html').read_text(), 'html.parser')
             text = soup.get_text(' ', strip=True)
-            self.assertEqual(len(soup.select('.r-glance .r-cell')), 3, slug)
+            self.assertEqual(len(soup.select('.r-glance .r-cell')), 5, slug)
+            self.assertEqual(
+                [cell.select_one('.r-label').get_text() for cell in soup.select('.r-glance .r-cell')],
+                ['Price', 'Free access', 'MCP', 'Agent skill', 'Clients'],
+                slug,
+            )
             self.assertEqual(len(soup.select('.r-best li')), 3, slug)
             titles = [node.get_text(strip=True) for node in soup.select('details.r-more > summary > span')]
             self.assertEqual(titles, ['Pricing, access and clients', 'Agent brief', '3 starter prompts'], slug)

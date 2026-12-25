@@ -53,7 +53,7 @@ for file in OUT.rglob('*.html'):
         if set(node)=={'@id'} and node['@id'].startswith(SITE+'/' ):
             assert node['@id'] in lookup,f'Dangling reference {node} in {file}'
         if node.get('@type')=='FAQPage':
-            assert '/guides/' in canonical or '/compare/' in canonical, file
+            assert '/guides/' in canonical or '/compare/' in canonical or '/resources/' in canonical, file
             for question in node.get('mainEntity',[]):
                 assert question.get('@type')=='Question', file
                 assert question['name'] in soup.get_text(), file
@@ -160,7 +160,14 @@ for file in OUT.rglob('*.html'):
             assert target and 'starter-prompt-copy' in target['class'] and step['text'] in target.get_text()
         assert starter_prompts.public_entry(slug)['directAnswer'] in (OUT/'resources'/f'{slug}.md').read_text()
         assert article['articleBody'] and article['articleBody'] in soup.get_text(' ',strip=True)
-        assert not any(node.get('@type')=='FAQPage' for node in graph)
+        faq=next((node for node in graph if node.get('@type')=='FAQPage'), None)
+        assert faq, file
+        visible_questions=[node.get_text(strip=True) for node in soup.select('.r-faq h2')]
+        schema_questions=[item['name'] for item in faq.get('mainEntity',[])]
+        assert schema_questions==visible_questions, file
+        for item in faq.get('mainEntity',[]):
+            assert item['name'] in soup.get_text(), file
+            assert item['acceptedAnswer']['text'] in soup.get_text(), file
         counts['resources']+=1
     if canonical==SITE+'/guides/':
         assert page['@type']=='CollectionPage'

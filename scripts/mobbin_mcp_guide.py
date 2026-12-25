@@ -376,7 +376,7 @@ def library_table():
         name = f'<span class="name-cell">{icon}<a href="/resources/{slug}/">{L.E(record["name"])}</a></span>'
         import table_cells
         rows.append(
-            '<tr>'
+            f'<tr id="row-{slug}">'
             f'<td>{name}</td>'
             f'<td>{table_cells.capability_html(record, "mcp")}</td>'
             f'<td>{table_cells.clients_html(record)}</td>'
@@ -432,6 +432,7 @@ def build(B):
 PAGE = {
     'path': PATH,
     'nav': 'Set up the Mobbin MCP',
+    'quick_heading': 'Which Mobbin MCP resources should I open first?',
     'title': 'Mobbin MCP plans, setup, and clients',
     'h1': 'Mobbin MCP: plans, setup, and clients',
     'meta': 'Mobbin MCP searches app screens, flows, and website sections on Pro, Team, and Enterprise. Setup covers Claude, Cursor, and ChatGPT.',

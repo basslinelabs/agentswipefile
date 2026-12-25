@@ -379,10 +379,8 @@ def glance_values(r):
  return price,access,works
 
 def glance_html(r):
- price,access,works=glance_values(r)
- def cell(label,value):
-  return f'<div class="r-cell"><span class="r-label">{label}</span><span class="r-value">{E(value)}</span></div>'
- return f'<section class="r-glance page-width" aria-label="At a glance">{cell("Price",price)}{cell("Access",access)}{cell("Works with",works)}</section>'
+ import table_cells
+ return table_cells.fact_strip_html(r)
 
 def more_details(title,body,note=''):
  small=f'<small>{E(note)}</small>' if note else ''
@@ -897,16 +895,19 @@ def resource_pages():
   sources=f'<aside class="resource-facts r-links"><div class="facts-card"><h2>Sources</h2>{access}<a class="text-link" href="/removal/?resource={E(r["slug"])}">Suggest a correction</a></div></aside>'
   foot=f'<p class="r-foot page-width"><a href="/resources/{r["slug"]}.md">Markdown</a> · <a href="/catalog.json">JSON</a> · <a href="/removal/?resource={E(r["slug"])}">Suggest a correction</a> · {editorial_byline("span")}</p>'
   explain=mobbin_sections(r) if r['slug']=='mobbin' else ''
-  body=f'<div class="page-width">{breadcrumbs(crumb)}</div>{hero}{explain}{glance_html(r)}<div class="resource-detail-layout r-main page-width"><div>{best}{pricing}{brief}{starter_prompts.section_html(r,icon("copy",16))}</div>{sources}</div>{foot}<section class="related-section page-width"><div class="section-heading"><div><h2>Related</h2></div></div><div class="resource-grid related-grid">{"".join(card(s) for s in related)}</div></section>'
+  import review
+  review_block,faqs=review.review_html(r, related)
+  body=f'<div class="page-width">{breadcrumbs(crumb)}</div>{hero}{glance_html(r)}{explain}{review_block}<div class="resource-detail-layout r-main page-width"><div>{best}{pricing}{brief}{starter_prompts.section_html(r,icon("copy",16))}</div>{sources}</div>{foot}<section class="related-section page-width"><div class="section-heading"><div><h2>Related</h2></div></div><div class="resource-grid related-grid">{"".join(card(s) for s in related)}</div></section>'
   doc_title,meta,page_name,headline,body=apply_resource_seo(r,body)
   if r['slug'] in mentioned:
    links=', '.join(f'<a href="{E(href)}">{E(label)}</a>' for href,label in mentioned[r['slug']])
    body=body.replace('<p class="r-foot page-width">',f'<p class="r-mentioned page-width">Mentioned in {links}</p><p class="r-foot page-width">',1)
   entity={'@type':'CreativeWork','@id':r['url'].rstrip('/')+'/#resource','name':r['name'],'url':r['url'],'description':r['description'],'genre':[CATEGORIES[c][0] for c in r['categories']]+[COLLECTIONS[c]['label'] for c in r.get('collections',[])]+[SECTION_TYPES[c] for c in r.get('sectionTypes',[])],'image':SITE+r['image'],'thumbnailUrl':SITE+r['icon']}
   schema={'@context':'https://schema.org','@type':'WebPage','name':page_name,'url':SITE+'/resources/'+r['slug']+'/','description':r['description'],'dateModified':r['checkedAt'],'publisher':{'@id':SITE+'/#publisher'},'about':entity,'mainEntity':{'@type':'Article','headline':headline,'description':r['description'],'dateModified':r['checkedAt'],'author':{'@id':SITE+'/#publisher'},'articleBody':visible_article_body(r),'articleSection':[CATEGORIES[c][0] for c in r['categories']],'citation':list(dict.fromkeys([r['outboundUrl'],r['workflow']['pricing']['sourceUrl']]+[a['url'] for a in r['access']]))}}
-  write(f'/resources/{r["slug"]}/index.html',layout(r['name']+' Guide',meta,body,f'/resources/{r["slug"]}/',[crumb_schema(crumb),schema,starter_prompts.howto(r,SITE)],document_title=doc_title))
+  write(f'/resources/{r["slug"]}/index.html',layout(r['name']+' Guide',meta,body,f'/resources/{r["slug"]}/',[crumb_schema(crumb),schema,starter_prompts.howto(r,SITE),review.faq_schema(faqs)],document_title=doc_title))
   guide=markdown(r).replace('## Research brief for an agent',workflow_markdown(r)+'\n## Research brief for an agent')
   guide=guide.replace('## Keep the work original',starter_prompts.markdown_block(r)+'\n## Keep the work original')
+  guide=guide.replace('## Best for', review.review_md(r, related)+'\n## Best for', 1)
   if r['slug']=='mobbin':guide=mobbin_markdown(r, guide)
   write(f'/resources/{r["slug"]}.md',guide)
 
@@ -940,7 +941,11 @@ def simple_page(title,desc,content,path,eyebrow='FIELD NOTES',schemas=None,lead_
  guide=bool(markdown_body) or (path.startswith('/guides/') and path!='/guides/')
  hero='text-hero page-width guide-hero' if guide else 'text-hero page-width'
  inner=frame_guide_content(content) if path.startswith('/guides/') and path!='/guides/' else f'<div class="prose page-width">{content}</div>'
- body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="{hero}"><span class="eyebrow">{E(eyebrow)}</span><h1>{E(title)}</h1><p class="tldr">{tldr}</p>{byline}</section>{inner}'
+ verdict_block=''
+ if path.startswith('/guides/') and path!='/guides/':
+  import verdict
+  verdict_block=verdict.verdict_html(path, {item['slug']:item for item in RES})
+ body=f'<div class="page-width">{breadcrumbs(crumb)}</div><section class="{hero}"><span class="eyebrow">{E(eyebrow)}</span><h1>{E(title)}</h1><p class="tldr">{tldr}</p>{verdict_block}{byline}</section>{inner}'
  write(path+'index.html',layout(title,desc,body,path,[crumb_schema(crumb)]+(schemas or []),markdown=guide,share_image=seo.get('image'),share_alt=seo.get('imageAlt')))
  if markdown_body:
   text=markdown_body if str(markdown_body).endswith('\n') else markdown_body+'\n'
@@ -1009,7 +1014,7 @@ def ad_compare_table():
   price_html=table_cells.price_html(record)
   mcp_html=table_cells.capability_html(record,'mcp')
   job_html=table_cells.best_for_html(record)
-  rows.append('<tr>'
+  rows.append(f'<tr id="row-{slug}">'
    f'<td>{landing_pages.cell(slug,"name")}</td>'
    f'<td>{E(record["kind"])}</td>'
    f'<td>{job_html}</td>'
@@ -1100,10 +1105,22 @@ def guide_pages():
   elif slug=='ugc-reference-to-brief':
    extra_html='<p>When the reference becomes an ad, fill in a <a href="/guides/creative-brief-template/">creative brief template</a>.</p>'
    extra_lines=['When the reference becomes an ad, fill in a creative brief template: '+SITE+'/guides/creative-brief-template/']
+  import verdict
+  catalog={item['slug']:item for item in RES}
+  path=f'/guides/{slug}/'
+  if slug=='choose-ad-inspiration':
+   content=verdict.ensure_row_ids(content)
+   jump=verdict.jump_html(path, catalog)
+   if jump:
+    content=content.replace('<div class="compare-wrap">', jump+'<div class="compare-wrap">', 1)
   content+=f'<section class="guide-next-step"><h2 id="note-{len(sections)+1}">{E(practice_heading)}</h2><p>{E(practice_answer)}</p>{sms_note}{extra_html}<div class="resource-actions"><a class="button button-dark" href="/libraries/{cat}/">Explore {E(CATEGORIES[cat][0])} libraries</a><a class="button button-white" href="/briefs/creative-research.md" download>{icon("download",16)} Research brief template</a></div></section>'
+  content+=verdict.choose_link_html()
   schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':meta,'author':{'@id':SITE+'/#publisher'},'publisher':{'@id':SITE+'/#publisher'},'mainEntityOfPage':SITE+'/guides/'+slug+'/'}
   if seo.get('image'):schema['image']=SITE+seo['image']
   markdown_body=guide_markdown(title,meta,sections,related,cat,seo,sms=slug=='email-inspiration-by-campaign',extra_lines=extra_lines,table_md=table_md,sources_heading=sources_heading,practice_heading=practice_heading,practice_answer=practice_answer)
+  if slug=='choose-ad-inspiration':
+   markdown_body=verdict.verdict_md(path, catalog)+verdict.jump_md(path, catalog)+markdown_body
+  markdown_body=markdown_body.rstrip()+'\n\n'+verdict.choose_link_md()
   simple_page(title,meta,content,f'/guides/{slug}/',schemas=[schema],lead_html=lead,markdown_body=markdown_body)
   if slug=='choose-ad-inspiration':
    write('/guides/choose-ad-inspiration.json', json.dumps({'url':SITE+'/guides/choose-ad-inspiration/','title':title,'h1':title,'description':meta,'answer':meta,'markdown':markdown_body if markdown_body.endswith('\n') else markdown_body+'\n','markdownUrl':SITE+'/guides/choose-ad-inspiration.md'}, indent=2, ensure_ascii=False)+'\n')
@@ -1193,7 +1210,7 @@ def form_page(kind,title,desc,question):
  write(f'/{route}/index.html',layout(title,desc,body,f'/{route}/',[crumb_schema(crumb)]))
 
 def info_pages():
- simple_page('A thoughtfully edited shelf.','Agent Swipe File helps people and their AI agents find better references for creative work.','''<section><h2>Organized around what you are making.</h2><p>We collect libraries, galleries, tools, and context resources for ads, creator content, emails, SMS, websites, apps, presentations, and design. Every listing explains its purpose, a few useful tasks, and how to start researching with it.</p></section><section><h2>What you will find.</h2><p>Each listing covers what the library is for, a few tasks it supports, and how to open it. Prices and connectors are included when the vendor publishes them.</p></section><section><h2>Featured resources and sponsorship.</h2><p>Featured placements are editorial or promotional selections. They are labeled and are separate from alphabetical sorting. Inclusion does not certify a resource or imply that a vendor endorses this directory.</p><p>Interested in a placement? <a href="/sponsor/">Tell us about your resource.</a></p></section><section><h2>Keep the source close.</h2><p>Library previews and brand names identify the resources being discussed. Resource content and marks belong to their respective owners. Outbound resource links include referral parameters identifying Agent Swipe File as the traffic source.</p><p>See something outdated or need a preview removed? <a href="/removal/">Request a correction or removal.</a> Have something useful to add? <a href="/suggest/">List your product.</a></p></section>''','/about/','HOW WE CURATE')
+ simple_page('A thoughtfully edited shelf.','Agent Swipe File helps people and their AI agents find better references for creative work.','''<section><h2>Organized around what you are making.</h2><p>We collect libraries, galleries, tools, and context resources for ads, creator content, emails, SMS, websites, apps, presentations, and design. Every listing explains its purpose, a few useful tasks, and how to start researching with it.</p></section><section id="how-we-choose"><h2>How we choose and verify</h2><p>We include creative reference libraries, swipe files, and design, ad, copy, and skill collections for people and AI agents. Generic generation tools stay out.</p><p>Facts, pricing, and MCP or skill documentation are checked against the vendor's own pages and docs. A listing states a catalog fact or leaves the cell blank.</p><p>Featured or sponsored listings are labeled. Placement stays separate from the verification facts on the record.</p><p>We refresh catalog facts on a 90-day cycle.</p></section><section><h2>What you will find.</h2><p>Each listing covers what the library is for, a few tasks it supports, and how to open it. Prices and connectors are included when the vendor publishes them.</p></section><section><h2>Featured resources and sponsorship.</h2><p>Featured placements are editorial or promotional selections. They are labeled and are separate from alphabetical sorting. Inclusion does not certify a resource or imply that a vendor endorses this directory.</p><p>Interested in a placement? <a href="/sponsor/">Tell us about your resource.</a></p></section><section><h2>Keep the source close.</h2><p>Library previews and brand names identify the resources being discussed. Resource content and marks belong to their respective owners. Outbound resource links include referral parameters identifying Agent Swipe File as the traffic source.</p><p>See something outdated or need a preview removed? <a href="/removal/">Request a correction or removal.</a> Have something useful to add? <a href="/suggest/">List your product.</a></p></section>''','/about/','HOW WE CURATE')
  simple_page('Privacy, plainly.','Here is what this directory stores and how contact requests are handled.','''<section><h2>Browsing the directory.</h2><p>You do not need an account. Saved resources are stored in your browser’s local storage and stay on that device. You can remove them using the bookmark buttons or clear local storage in your browser. Your saved list is not sent to a directory account.</p><p>The site does not install advertising trackers or collect the text of the briefs you copy. The hosting provider processes ordinary request information to serve and protect the site. Daily counts of catalog-feed reads and MCP tool calls are public at /api/stats/agents. Those counts store a path or tool name, a bot family or catalog category, a status or result count, and the day. They do not store IP addresses or the full user agent.</p></section><section><h2>Optional analytics.</h2><p>With your permission, Google Analytics uses cookies to measure visits, referral sources, page views, resource previews, saves, successful brief copies, outbound resource clicks, searches, filters, and accepted contact requests. A search sends the search text, cut off at 100 characters, with email addresses removed. We do not send names, contact emails, free-text form fields, or copied briefs to Google Analytics. Use Analytics choices to allow or decline analytics at any time. We respect Global Privacy Control. <a href="https://policies.google.com/technologies/partner-sites?utm_source=agentswipefile&amp;utm_medium=referral">How Google processes information from sites using its services</a>.</p></section><section><h2>When you send a form.</h2><p>We collect the name, contact email, website or resource URL, product name, category, message, and consent you submit. A listing request asks how you heard about the directory. Some choices also ask for a name. The hosting provider, Netlify, processes form submissions and spam checks. Requests are delivered privately to the team so they can be reviewed and answered. Do not include passwords, payment details, or confidential customer material.</p><p>We use request details to respond, investigate a correction or removal, or discuss a resource or sponsorship. We do not publish your contact details in the directory or sell them to advertisers. Request deletion or ask a privacy question through the <a href="/removal/">contact form</a>.</p></section><section><h2>When you visit a resource.</h2><p>Outbound links include UTM parameters identifying Agent Swipe File as the referral source. These parameters identify the directory and placement, not your identity. The destination site has its own privacy practices.</p></section>'''+privacy_newsletter_note()+'''<section><h2>Updates.</h2><p>This notice may change as the directory develops. Last updated: '''+TODAY+'''.</p></section>''','/privacy/','THE SMALL PRINT')
  simple_page('A few sensible terms.','Use the directory as a starting point, then check the original source.','''<section><h2>About the information.</h2><p>Agent Swipe File publishes editorial resource summaries, links, and original research briefs. Information can change. We do not guarantee availability, pricing, capabilities, performance, or suitability for a particular task.</p></section><section><h2>Original sources and rights.</h2><p>Resources, brand names, previews, and third-party content belong to their respective owners. A listing does not grant a license to reuse the vendor’s content or assets. Follow the original source’s terms, access requirements, and licenses.</p><p>You may use the original downloadable brief templates for your own work. Do not represent the directory’s summaries as authenticated vendor integrations or product tests.</p></section><section><h2>Suggestions and requests.</h2><p>Sending a resource or sponsorship inquiry does not guarantee inclusion, placement, or a commercial agreement. Do not send unlawful, abusive, or confidential material. You may request corrections and removal through the <a href="/removal/">request form</a>.</p></section><section><h2>Responsibility.</h2><p>Review any work made from a brief before using it. You are responsible for the accuracy of your claims and the permissions needed for your final creative. Last updated: '''+TODAY+'''.</p></section>''','/terms/','THE SMALL PRINT')
  form_page('sponsorship','A good place to be discovered.','Put your resource in front of people looking for their next creative starting point. Tell us what you are building.','What would you like to feature?')

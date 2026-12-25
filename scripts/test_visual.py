@@ -82,8 +82,8 @@ class VisualTests(unittest.TestCase):
     def test_resource_page_is_a_decision_layout(self):
         soup = BeautifulSoup((DIST / 'resources/ugc-formats/index.html').read_text(), 'html.parser')
         self.assertEqual(soup.select_one('.resource-hero h1').get_text(), 'UGC Formats')
-        self.assertEqual(len(soup.select('.r-glance .r-cell')), 3)
-        self.assertEqual([cell.select_one('.r-label').get_text() for cell in soup.select('.r-cell')], ['Price', 'Access', 'Works with'])
+        self.assertEqual(len(soup.select('.r-glance .r-cell')), 5)
+        self.assertEqual([cell.select_one('.r-label').get_text() for cell in soup.select('.r-cell')], ['Price', 'Free access', 'MCP', 'Agent skill', 'Clients'])
         self.assertEqual(soup.select_one('.r-best h2').get_text(), 'Best for')
         self.assertEqual(len(soup.select('.r-best li')), 3)
         titles = [node.get_text(strip=True) for node in soup.select('details.r-more > summary > span')]

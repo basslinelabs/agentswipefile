@@ -68,7 +68,7 @@ def icon_table(B):
                 raise SystemExit(f'{slug} is missing an icon or preview')
             import table_cells
             rows.append(
-                '<tr>'
+                f'<tr id="row-{slug}">'
                 f'<td><span class="name-cell">{B.vendor_icon(record)}<a href="/resources/{slug}/">{L.E(record["name"])}</a></span></td>'
                 f'<td>{L.E(record["kind"])}</td>'
                 f'<td>{table_cells.best_for_html(record)}</td>'
