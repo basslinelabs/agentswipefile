@@ -152,6 +152,19 @@ def _reason(record):
     return f'{bits[0]} and {bits[1]}'
 
 
+def _email_gated(record):
+    pricing = ((record.get('workflow') or {}).get('pricing') or {})
+    blob = ' '.join([
+        record.get('editorialNote') or '',
+        record.get('caveat') or '',
+        pricing.get('summary') or '',
+    ])
+    return bool(
+        re.search(r'\bemail\b', blob, re.I)
+        and re.search(r'\b(?:opt-in|opts in|agreement|agree|messages|gated)\b', blob, re.I)
+    )
+
+
 def _does_not_fit(record):
     mcp = ((record.get('workflow') or {}).get('capabilities') or {}).get('mcp') or {}
     if mcp.get('status') == 'documented' and mcp.get('freeAccess') is False:
@@ -180,7 +193,7 @@ def jump_items(slugs, catalog):
 
     for slug in slugs:
         record = _record(slug, catalog)
-        if table_cells.free_access_label(record) == 'Yes':
+        if table_cells.free_access_label(record) == 'Yes' and not _email_gated(record):
             add('Best free', slug)
             break
     for slug in slugs:
@@ -274,10 +287,17 @@ TWENTYFIRST_VERDICT = (
     'Pick Inspicado when the job is a free MCP for app screens, flows, websites, and ads.'
 )
 
+AD_SWIPE_VERDICT = (
+    'Meta Ad Library is free to browse without an email. '
+    'The Artoo Swipe File asks for an email and vendor opt-in.'
+)
+
 
 def verdict_html(path, catalog):
     if path == '/guides/21st-dev-mcp/':
         return f'<p class="guide-verdict">{E(TWENTYFIRST_VERDICT)}</p>'
+    if path == '/guides/ad-swipe-file/':
+        return f'<p class="guide-verdict">{E(AD_SWIPE_VERDICT)}</p>'
     slugs = slugs_for(path)
     if not slugs:
         return ''
@@ -290,6 +310,8 @@ def verdict_html(path, catalog):
 def verdict_md(path, catalog):
     if path == '/guides/21st-dev-mcp/':
         return f'{TWENTYFIRST_VERDICT}\n\n'
+    if path == '/guides/ad-swipe-file/':
+        return f'{AD_SWIPE_VERDICT}\n\n'
     slugs = slugs_for(path)
     if not slugs:
         return ''

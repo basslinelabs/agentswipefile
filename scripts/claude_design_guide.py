@@ -252,7 +252,7 @@ PAGE = {
     'path': PATH,
     'nav': 'Claude Design',
     'quick_heading': 'Which Claude Design resources should I open first?',
-    'related_heading': 'Which pages sit next to the Claude Design guide?',
+    'related_heading': 'Related pages',
     'title': 'Claude Design moved into Claude',
     'h1': 'Claude Design moved into Claude',
     'meta': 'Claude Design now lives inside Claude. This page compares design systems and design skills in Claude, Figma, and Framer.',

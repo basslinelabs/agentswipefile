@@ -297,7 +297,7 @@ PAGE = {
     'path': PATH,
     'nav': 'Do agent skills help',
     'quick_heading': 'Which skill directories should I open first?',
-    'related_heading': 'Which pages sit next to the agent skills benchmark?',
+    'related_heading': 'Related pages',
     'title': 'Do agent skills help? RELAI scores',
     'h1': 'Do agent skills help on real bug-fix PRs',
     'meta': 'RELAI tested six coding-agent skills on 15 bug-fix tasks. In 18 of 24 skill-agent pairs, merge-ready fixes fell below the no-skill baseline.',
