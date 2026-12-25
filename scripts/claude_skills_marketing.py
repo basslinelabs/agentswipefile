@@ -135,6 +135,6 @@ def build(B):
         ('Which records document product-video skills?', '{{video-shotcraft.description}} It names {{video-shotcraft.clients}}. {{remotion.description}} It names {{remotion.clients}}. {{hyperframes.description}} It names {{hyperframes.clients}}.'),
     ]
     faqs = [(question, L.fill(answer)) for question, answer in faqs]
-    faq_block = L.faq_html(faqs, 'What else do people ask about Claude skills for marketing?', 'These answers use the catalog records grouped on this page. Open a listing when you need that skill\'s license and install notes.')
-    markdown = L.html_to_markdown(body) + '\n\n## What else do people ask about Claude skills for marketing?\n\n' + L.faq_markdown(faqs) + '\n'
+    faq_block = L.faq_html(faqs, 'FAQ', 'These answers use the catalog records grouped on this page. Open a listing when you need that skill\'s license and install notes.')
+    markdown = L.html_to_markdown(body) + '\n\n## FAQ\n\n' + L.faq_markdown(faqs) + '\n'
     return body, [L.item_list('Claude skills for marketing, grouped by job, not ranked', entries), L.faq_schema(faqs)], markdown, faq_block

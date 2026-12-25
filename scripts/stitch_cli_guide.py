@@ -219,7 +219,7 @@ def build(B):
 </ol>
 </section>'''
     catalog_html = catalog_table(B)
-    catalog = f'''<section><h2>Which catalog records sit next to Stitch?</h2>
+    catalog = f'''<section><h2>Related resources</h2>
 <p>These records cover DESIGN.md files, design skills, and design inspiration MCPs. Open a name when you need that record's listing.</p>
 {catalog_html}
 <p>Read the <a href="/guides/design-md/">DESIGN.md guide</a> and the <a href="/guides/design-inspiration-mcp/">design inspiration MCP guide</a>.</p>
@@ -284,7 +284,7 @@ PAGE = {
     'path': PATH,
     'nav': 'Stitch CLI',
     'quick_heading': 'Which Stitch CLI resources should I open first?',
-    'related_heading': 'Which pages sit next to the Stitch CLI guide?',
+    'related_heading': 'Related pages',
     'title': 'Stitch CLI design skills',
     'h1': 'Stitch CLI design skills use Google sign-in',
     'meta': 'Stitch CLI design skills now use one Google sign-in. Use the /stitch skill on Canvas projects, and use Stitch MCP after Canvas is off.',

@@ -174,7 +174,7 @@ PAGE = {
     'path': PATH,
     'nav': 'SMS marketing examples',
     'quick_heading': 'Which SMS libraries should I open first?',
-    'related_heading': 'Which pages sit next to the SMS examples guide?',
+    'related_heading': 'Related pages',
     'title': 'SMS Marketing Examples: Libraries for DTC Brands',
     'h1': 'SMS marketing examples: libraries for DTC brands',
     'meta': 'SMS marketing examples for DTC brands: catalog libraries for welcome, cart, launch, and BFCM texts, and how to brief an agent.',

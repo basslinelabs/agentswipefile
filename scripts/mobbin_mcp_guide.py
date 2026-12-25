@@ -425,8 +425,8 @@ def build(B):
         ),
     ]
     entries = [(L.resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in LIBRARY_SLUGS]
-    faq_block = L.faq_html(faqs, 'What else do people ask about the Mobbin MCP?', 'These answers use Mobbin plan facts and the setup steps on this page. Open the Mobbin listing when you need the product record.')
-    markdown = L.html_to_markdown(body) + '\n\n## What else do people ask about the Mobbin MCP?\n\n' + L.faq_markdown(faqs) + '\n'
+    faq_block = L.faq_html(faqs, 'FAQ', 'These answers use Mobbin plan facts and the setup steps on this page. Open the Mobbin listing when you need the product record.')
+    markdown = L.html_to_markdown(body) + '\n\n## FAQ\n\n' + L.faq_markdown(faqs) + '\n'
     return body, [L.item_list('Other UI libraries with a documented MCP', entries), L.faq_schema(faqs)], markdown, faq_block
 
 
@@ -439,7 +439,7 @@ PAGE = {
     'meta': 'Mobbin MCP searches app screens, flows, and website sections on Pro, Team, and Enterprise. Setup covers Claude, Cursor, and ChatGPT.',
     'answer': 'Mobbin MCP lets an agent search screens, flows, and website sections. It is included on Pro, Team, and Enterprise, not the Free plan.',
     'updated': '2026-12-25',
-    'related_heading': 'Which guides sit next to the Mobbin MCP setup?',
+    'related_heading': 'Related guides',
     'related_answer': 'These pages cover the Mobbin listing, Mobbin alternatives, and other design MCP servers. Open the alternatives guide when you need a library without Mobbin MCP.',
     'related': [
         ('/resources/mobbin/', 'Mobbin listing'),

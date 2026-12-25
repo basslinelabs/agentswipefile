@@ -132,7 +132,7 @@ PAGE = {
     'path': PATH,
     'nav': 'Agent skills directory',
     'quick_heading': 'Which agent skill directories should I open first?',
-    'related_heading': 'Which pages sit next to the agent skills directory?',
+    'related_heading': 'Related pages',
     'title': 'Agent Skills Directory: Claude Code and MCP',
     'h1': 'Agent skills directory: browse skills, Claude Code lists, and MCP servers',
     'meta': 'Browse an agent skills directory built from catalog records, grouped by job: skill indexes, official repos, design packs, Awesome Claude Code, and Awesome MCP Servers.',
