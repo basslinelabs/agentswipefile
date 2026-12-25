@@ -1,0 +1,48 @@
+[
+  {
+    "slug": "marketing-examples",
+    "screenshot": {
+      "url": "/images/marketing-examples.webp",
+      "kind": "source-page preview",
+      "checkedAt": "2026-12-21",
+      "thumbnail": "/images/thumbs/marketing-examples.webp",
+      "sourceUrl": "https://marketingexamples.com/",
+      "capturedAt": "2026-12-21",
+      "viewport": "1360x761",
+      "method": "Chrome DevTools"
+    },
+    "sha256": "826aa63bf65cd2f503f1ba30c69b286400e85e40a328ac548f46055077202685",
+    "icon": {
+      "icon": "/icons/marketing-examples-62823c27a5.webp",
+      "sourceUrl": "https://s3.amazonaws.com/harrydry/gdmarketing/meFav.png",
+      "sourcePage": "https://marketingexamples.com/",
+      "checkedAt": "2026-12-21T18:10:14.131771+00:00",
+      "width": 80,
+      "height": 80,
+      "sha256": "62823c27a5ca97d490c78529cea1f6554af8720ca8ce6e6ba18f2461e9d21dee"
+    }
+  },
+  {
+    "slug": "growth-design",
+    "screenshot": {
+      "url": "/images/growth-design.webp",
+      "kind": "source-page preview",
+      "checkedAt": "2026-12-21",
+      "thumbnail": "/images/thumbs/growth-design.webp",
+      "sourceUrl": "https://growth.design/case-studies",
+      "capturedAt": "2026-12-21",
+      "viewport": "1360x761",
+      "method": "Chrome DevTools"
+    },
+    "sha256": "5ebe241b8ad5ea8e72c3a1050b0d1d25022f550ce0576f8d397a0f7f01fd45d0",
+    "icon": {
+      "icon": "/icons/growth-design-6f649db1e3.webp",
+      "sourceUrl": "https://growth.design/favicon-96x96.png",
+      "sourcePage": "https://growth.design/case-studies",
+      "checkedAt": "2026-12-21T18:10:14.131771+00:00",
+      "width": 80,
+      "height": 80,
+      "sha256": "6f649db1e3d041d3c800b1b0e200762acb0ca80dbb3ed4ac2216339c3a7cfc97"
+    }
+  }
+]

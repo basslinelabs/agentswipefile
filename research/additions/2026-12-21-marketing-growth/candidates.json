@@ -1,0 +1,42 @@
+[
+  {
+    "domain": "godly.website",
+    "outcome": "duplicate",
+    "reason": "Redirects to Recent.design; both Recent and Godly already listed."
+  },
+  {
+    "domain": "paywallscreens.com",
+    "outcome": "duplicate",
+    "reason": "paywall-screens-superwall"
+  },
+  {
+    "domain": "marketingexamples.com",
+    "outcome": "added",
+    "reason": "marketing-examples"
+  },
+  {
+    "domain": "growth.design",
+    "outcome": "added",
+    "reason": "growth-design"
+  },
+  {
+    "domain": "reallygoodemails.com",
+    "outcome": "duplicate",
+    "reason": "really-good-emails"
+  },
+  {
+    "domain": "swiped.co",
+    "outcome": "duplicate",
+    "reason": "swipe-worthy"
+  },
+  {
+    "domain": "saaslandingpage.com",
+    "outcome": "duplicate",
+    "reason": "saas-landing-page"
+  },
+  {
+    "domain": "ugcformats.com",
+    "outcome": "duplicate",
+    "reason": "ugc-formats"
+  }
+]

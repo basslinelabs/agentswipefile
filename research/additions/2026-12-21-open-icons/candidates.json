@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "lucide",
+    "url": "https://lucide.dev/icons/",
+    "outcome": "added",
+    "reason": "Use shared stroke widths and a consistent size to make a clear family of interface symbols."
+  },
+  {
+    "slug": "phosphor-icons",
+    "url": "https://phosphoricons.com/",
+    "outcome": "added",
+    "reason": "Use matching icon weights across the project and choose duotone or fill for intentional emphasis."
+  },
+  {
+    "slug": "tabler-icons",
+    "url": "https://tabler.io/icons",
+    "outcome": "added",
+    "reason": "Tabler offers broad subject coverage on a consistent grid for complex product and commerce projects."
+  },
+  {
+    "slug": "doodle-icons",
+    "url": "https://khushmeen.com/icons.html",
+    "outcome": "added",
+    "reason": "The imperfect linework gives educational content and informal brand graphics a warm, approachable style."
+  },
+  {
+    "slug": "openmoji",
+    "url": "https://openmoji.org/library/",
+    "outcome": "added",
+    "reason": "Color and monochrome variants support expressive or restrained content without changing the underlying visual vocabulary."
+  },
+  {
+    "name": "Iconoir",
+    "url": "https://iconoir.com/",
+    "outcome": "deferred",
+    "reason": "MIT, regular and solid icons, useful minimalist alternative; overlap with Lucide and Phosphor."
+  },
+  {
+    "name": "Heroicons",
+    "url": "https://heroicons.com/",
+    "outcome": "deferred",
+    "reason": "MIT outline and solid UI icons; smaller and overlapping with established selections."
+  },
+  {
+    "name": "Iconify",
+    "url": "https://iconify.design/",
+    "outcome": "deferred",
+    "reason": "Cross-library discovery framework; asset licensing varies by set."
+  },
+  {
+    "name": "Simple Icons",
+    "url": "https://simpleicons.org/",
+    "outcome": "deferred",
+    "reason": "Brand marks and associated trademark restrictions; narrower than general design and content assets."
+  },
+  {
+    "name": "Pixelarticons",
+    "url": "https://pixelarticons.com/",
+    "outcome": "deferred",
+    "reason": "Distinct pixel style but the website offers free and premium packs; verify exact open-source subset."
+  },
+  {
+    "name": "Remix Icon",
+    "url": "https://remixicon.com/",
+    "outcome": "deferred",
+    "reason": "Recent license transition reported; current terms need separate review before claiming open licensing."
+  },
+  {
+    "name": "Material Symbols",
+    "url": "https://fonts.google.com/icons",
+    "outcome": "deferred",
+    "reason": "Useful Apache-licensed interface candidate; prioritize broader visual styles this batch."
+  },
+  {
+    "name": "Feather",
+    "url": "https://feathericons.com/",
+    "outcome": "deferred",
+    "reason": "MIT lightweight outlines; Lucide grew from Feather and provides broader coverage."
+  }
+]

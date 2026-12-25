@@ -3,8 +3,8 @@
   "name": "Agent Swipe File",
   "url": "https://agentswipefile.com",
   "generatedFrom": "data/resources.json",
-  "updatedAt": "2026-12-14",
-  "resourceCount": 141,
+  "updatedAt": "2026-12-21",
+  "resourceCount": 148,
   "maxLimit": 25,
   "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
   "categories": [
@@ -12,7 +12,7 @@
       "id": "ads",
       "label": "Ads",
       "url": "https://agentswipefile.com/libraries/ads/",
-      "count": 28
+      "count": 29
     },
     {
       "id": "ugc",
@@ -24,7 +24,7 @@
       "id": "emails",
       "label": "Emails",
       "url": "https://agentswipefile.com/libraries/emails/",
-      "count": 14
+      "count": 15
     },
     {
       "id": "sms",
@@ -36,19 +36,19 @@
       "id": "websites",
       "label": "Websites",
       "url": "https://agentswipefile.com/libraries/websites/",
-      "count": 43
+      "count": 44
     },
     {
       "id": "apps",
       "label": "Apps",
       "url": "https://agentswipefile.com/libraries/apps/",
-      "count": 22
+      "count": 23
     },
     {
       "id": "social",
       "label": "Social",
       "url": "https://agentswipefile.com/libraries/social/",
-      "count": 13
+      "count": 14
     },
     {
       "id": "presentations",
@@ -66,7 +66,7 @@
       "id": "design",
       "label": "Design assets",
       "url": "https://agentswipefile.com/libraries/design/",
-      "count": 27
+      "count": 32
     }
   ],
   "tags": [
@@ -138,7 +138,7 @@
       "kinds": [
         "subcategory"
       ],
-      "count": 17
+      "count": 18
     },
     {
       "id": "landing-pages",
@@ -164,7 +164,7 @@
       "kinds": [
         "collection"
       ],
-      "count": 17,
+      "count": 18,
       "url": "https://agentswipefile.com/collections/product-ui/"
     },
     {
@@ -6055,6 +6055,258 @@
       ],
       "reviewBeforeInstalling": true,
       "lastChecked": "2026-12-11"
+    },
+    {
+      "id": "marketing-examples",
+      "name": "Marketing Examples",
+      "url": "https://agentswipefile.com/resources/marketing-examples/",
+      "officialUrl": "https://marketingexamples.com/",
+      "markdownUrl": "https://agentswipefile.com/resources/marketing-examples.md",
+      "description": "Browse punchy copywriting lessons and annotated ads, emails, landing pages and social campaigns.",
+      "kind": "Marketing example library",
+      "bestFor": [
+        "Copywriting techniques",
+        "Landing page messaging",
+        "Email and ad inspiration"
+      ],
+      "categories": [
+        "ads",
+        "emails",
+        "websites",
+        "social"
+      ],
+      "subcategories": [],
+      "collections": [],
+      "tags": [],
+      "pricing": "Free",
+      "pricingSourceUrl": "https://marketingexamples.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=marketing-examples",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://marketingexamples.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=marketing-examples",
+          "status": "public"
+        }
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "growth-design",
+      "name": "Growth.Design",
+      "url": "https://agentswipefile.com/resources/growth-design/",
+      "officialUrl": "https://growth.design/case-studies",
+      "markdownUrl": "https://agentswipefile.com/resources/growth-design.md",
+      "description": "Study illustrated UX case studies of onboarding, checkout, retention and subscription flows.",
+      "kind": "UX case study library",
+      "bestFor": [
+        "Onboarding flow critiques",
+        "Checkout and retention patterns",
+        "Product psychology research"
+      ],
+      "categories": [
+        "apps"
+      ],
+      "subcategories": [
+        "product-flows"
+      ],
+      "collections": [
+        "product-ui"
+      ],
+      "tags": [
+        "product-flows",
+        "product-ui"
+      ],
+      "pricing": "Free",
+      "pricingSourceUrl": "https://growth.design/case-studies?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=growth-design",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://growth.design/case-studies?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=growth-design",
+          "status": "public"
+        }
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "lucide",
+      "name": "Lucide",
+      "url": "https://agentswipefile.com/resources/lucide/",
+      "officialUrl": "https://lucide.dev/icons/",
+      "markdownUrl": "https://agentswipefile.com/resources/lucide.md",
+      "description": "Clean, consistent outline SVG icons for product UI and visual content, licensed under ISC and MIT.",
+      "kind": "Open-source icon library",
+      "bestFor": [
+        "Product interface icons",
+        "Consistent line icons",
+        "Website and content callouts"
+      ],
+      "categories": [
+        "design"
+      ],
+      "subcategories": [],
+      "collections": [],
+      "tags": [],
+      "pricing": "Free",
+      "pricingSourceUrl": "https://lucide.dev/guide/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=lucide",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://lucide.dev/icons/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=lucide",
+          "status": "public"
+        }
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "phosphor-icons",
+      "name": "Phosphor Icons",
+      "url": "https://agentswipefile.com/resources/phosphor-icons/",
+      "officialUrl": "https://phosphoricons.com/",
+      "markdownUrl": "https://agentswipefile.com/resources/phosphor-icons.md",
+      "description": "MIT-licensed icon family with thin, light, regular, bold, fill and duotone styles for UI, diagrams and decks.",
+      "kind": "Open-source icon library",
+      "bestFor": [
+        "Presentation and diagram icons",
+        "Flexible interface icon weights",
+        "Social graphics and visual hierarchy"
+      ],
+      "categories": [
+        "design"
+      ],
+      "subcategories": [],
+      "collections": [],
+      "tags": [],
+      "pricing": "Free",
+      "pricingSourceUrl": "https://github.com/phosphor-icons/core?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=phosphor-icons",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://phosphoricons.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=phosphor-icons",
+          "status": "public"
+        },
+        {
+          "label": "Figma plugin",
+          "url": "https://www.figma.com/community/plugin/898620911119764089/Phosphor-Icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=phosphor-icons",
+          "status": "documented"
+        },
+        {
+          "label": "Figma file",
+          "url": "https://www.figma.com/community/file/903830135544202908/Phosphor-Icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=phosphor-icons",
+          "status": "public"
+        }
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "tabler-icons",
+      "name": "Tabler Icons",
+      "url": "https://agentswipefile.com/resources/tabler-icons/",
+      "officialUrl": "https://tabler.io/icons",
+      "markdownUrl": "https://agentswipefile.com/resources/tabler-icons.md",
+      "description": "MIT-licensed outline and filled SVG icons for interfaces, ecommerce, charts, websites and visual assets.",
+      "kind": "Open-source icon library",
+      "bestFor": [
+        "Broad product and ecommerce icons",
+        "Dashboard and charts symbols",
+        "Clean web and content graphics"
+      ],
+      "categories": [
+        "design"
+      ],
+      "subcategories": [],
+      "collections": [],
+      "tags": [],
+      "pricing": "Free SVGs + paid bundles",
+      "pricingSourceUrl": "https://tabler.io/icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=tabler-icons",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://tabler.io/icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=tabler-icons",
+          "status": "public"
+        },
+        {
+          "label": "Figma plugin",
+          "url": "https://www.figma.com/community/plugin/1169807996149376642/Tabler-Icons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=tabler-icons",
+          "status": "documented"
+        }
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "doodle-icons",
+      "name": "Doodle Icons",
+      "url": "https://agentswipefile.com/resources/doodle-icons/",
+      "officialUrl": "https://khushmeen.com/icons.html",
+      "markdownUrl": "https://agentswipefile.com/resources/doodle-icons.md",
+      "description": "Hand-drawn CC0 icons in SVG, PNG and Figma format for playful social graphics, presentations and websites.",
+      "kind": "Open-source icon library",
+      "bestFor": [
+        "Playful social media graphics",
+        "Hand-drawn visual accents",
+        "Illustrated presentation elements"
+      ],
+      "categories": [
+        "design"
+      ],
+      "subcategories": [],
+      "collections": [],
+      "tags": [],
+      "pricing": "Free",
+      "pricingSourceUrl": "https://khushmeen.gumroad.com/l/doodleicons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=doodle-icons",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://khushmeen.com/icons.html?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=doodle-icons",
+          "status": "public"
+        },
+        {
+          "label": "Figma file",
+          "url": "https://www.figma.com/community/file/1019353050314527791?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=doodle-icons",
+          "status": "public"
+        },
+        {
+          "label": "Download pack",
+          "url": "https://khushmeen.gumroad.com/l/doodleicons?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=doodle-icons",
+          "status": "public"
+        }
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "openmoji",
+      "name": "OpenMoji",
+      "url": "https://agentswipefile.com/resources/openmoji/",
+      "officialUrl": "https://openmoji.org/library/",
+      "markdownUrl": "https://agentswipefile.com/resources/openmoji.md",
+      "description": "Open-source color and monochrome emoji and icon artwork in PNG and SVG, licensed CC BY-SA 4.0.",
+      "kind": "Open-source icon library",
+      "bestFor": [
+        "Expressive social content",
+        "Emoji and reaction graphics",
+        "Illustrated pictograms for presentations"
+      ],
+      "categories": [
+        "design"
+      ],
+      "subcategories": [],
+      "collections": [],
+      "tags": [],
+      "pricing": "Free",
+      "pricingSourceUrl": "https://github.com/hfg-gmuend/openmoji?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=openmoji",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://openmoji.org/library/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=openmoji",
+          "status": "public"
+        }
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-12-21"
     }
   ]
 }

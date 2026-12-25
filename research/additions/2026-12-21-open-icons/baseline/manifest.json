@@ -1,0 +1,14 @@
+{
+  "branch": "add-marketing-examples-growth-design",
+  "head": "a3a0c0e",
+  "liveBaselineCount": 141,
+  "branchBaselineCount": 143,
+  "hashes": {
+    "collection-review.json": "6e62399a1b9cce711f420a03f2ebdb72374117bef62e5d28250e65747c7c454c",
+    "resources.json": "ca15f8350221d49e766bfaece7685a78676ccc79d89537f6cf10381f7cbf7443",
+    "library-jobs.json": "a1de18473dc7eb996036965e968848f0f42467caeb3205f5ca636a24096b3161",
+    "resource-icons.json": "5d350ceecaa39535ea05353cb9d76c3480d2f85a3df6b6079a6ac8b6bcb39de7",
+    "publication.json": "4441f3aa12840224ebf756536c4b6d8e674361f075fd2eabdd96a5cc887f0f17",
+    "starter-prompts.json": "a0da32b390cab7c2cb01b6b30fefc7ab04900b2b2a53a7b66e8e9421739766e8"
+  }
+}

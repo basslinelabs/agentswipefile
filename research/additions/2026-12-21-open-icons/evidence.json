@@ -1,0 +1,82 @@
+{
+  "checkedAt": "2026-12-21T20:20:01.583436+00:00",
+  "sources": [
+    {
+      "slug": "lucide",
+      "source": "https://lucide.dev/icons/",
+      "officialLicense": "https://lucide.dev/license",
+      "license": "ISC; MIT for listed Feather-derived icons",
+      "pricingSource": "https://lucide.dev/guide/",
+      "examples": [
+        "Search, calendar and navigation icons; SVG copy controls and stroke customizer.",
+        "Categories include communication, charts, shopping and multimedia."
+      ],
+      "access": "Free SVG downloads and open-source packages under ISC and MIT licenses.",
+      "pluginEvidence": null,
+      "nativeAgentMcpOrApi": "Not established; Lucide page marks MCP as forthcoming. No integration tested.",
+      "selectionReason": "Use shared stroke widths and a consistent size to make a clear family of interface symbols."
+    },
+    {
+      "slug": "phosphor-icons",
+      "source": "https://phosphoricons.com/",
+      "officialLicense": "https://github.com/phosphor-icons/core/blob/main/LICENSE",
+      "license": "MIT",
+      "pricingSource": "https://github.com/phosphor-icons/core",
+      "examples": [
+        "Homepage gallery lists acorn, address book and airplane icons.",
+        "Core repository exposes SVGs by weight and confirms duotone; homepage links the official Figma plugin and library."
+      ],
+      "access": "Free open-source SVG assets and icon catalog, with optional donations.",
+      "pluginEvidence": "https://github.com/phosphor-icons/figma",
+      "nativeAgentMcpOrApi": "Not established; Lucide page marks MCP as forthcoming. No integration tested.",
+      "selectionReason": "Use matching icon weights across the project and choose duotone or fill for intentional emphasis."
+    },
+    {
+      "slug": "tabler-icons",
+      "source": "https://tabler.io/icons",
+      "officialLicense": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "license": "MIT",
+      "pricingSource": "https://tabler.io/icons",
+      "examples": [
+        "Library filter includes ecommerce, charts, document, media and photography.",
+        "Official gallery allows outline and filled style selection on 24px grid.",
+        "Current price card regular Bundle $9 and All Package $69; optional seasonal displayed prices $6 and $48."
+      ],
+      "access": "Free MIT SVG source, with optional one-time payments for compiled bundles.",
+      "pluginEvidence": "https://tabler.io/icons",
+      "nativeAgentMcpOrApi": "Not established; Lucide page marks MCP as forthcoming. No integration tested.",
+      "selectionReason": "Tabler offers broad subject coverage on a consistent grid for complex product and commerce projects."
+    },
+    {
+      "slug": "doodle-icons",
+      "source": "https://khushmeen.com/icons.html",
+      "officialLicense": "https://khushmeen.com/icons.html",
+      "license": "CC0",
+      "pricingSource": "https://khushmeen.gumroad.com/l/doodleicons",
+      "examples": [
+        "Public artwork preview shows hand-drawn document, burger, arrow, and lightning symbols.",
+        "Creator page and Gumroad listing confirm free personal and commercial use and SVG, PNG and Figma formats."
+      ],
+      "access": "CC0 icons are free through a pay-what-you-want download starting at $0.",
+      "pluginEvidence": null,
+      "nativeAgentMcpOrApi": "Not established; Lucide page marks MCP as forthcoming. No integration tested.",
+      "selectionReason": "The imperfect linework gives educational content and informal brand graphics a warm, approachable style."
+    },
+    {
+      "slug": "openmoji",
+      "source": "https://openmoji.org/library/",
+      "officialLicense": "https://github.com/hfg-gmuend/openmoji/blob/master/FAQ.md",
+      "license": "CC BY-SA 4.0",
+      "pricingSource": "https://github.com/hfg-gmuend/openmoji",
+      "examples": [
+        "Browser gallery renders emotion symbols and individual SVG and PNG downloads.",
+        "Filter categories include food, objects, travel, animals, activities and extras.",
+        "Official FAQ explains commercial use, attribution, and share-alike requirements."
+      ],
+      "access": "Free PNG and SVG artwork under CC BY-SA 4.0.",
+      "pluginEvidence": null,
+      "nativeAgentMcpOrApi": "Not established; Lucide page marks MCP as forthcoming. No integration tested.",
+      "selectionReason": "Color and monochrome variants support expressive or restrained content without changing the underlying visual vocabulary."
+    }
+  ]
+}

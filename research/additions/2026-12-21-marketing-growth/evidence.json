@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-12-21T18:10:14.131771+00:00",
+  "sources": [
+    {
+      "slug": "marketing-examples",
+      "source": "https://marketingexamples.com/",
+      "examples": [
+        {
+          "url": "https://marketingexamples.com/copywriting/adjectives",
+          "observation": "Copywriting lesson with an Apple ad example and emphasis on demonstrating value."
+        },
+        {
+          "url": "https://marketingexamples.com/landing-page/labels",
+          "observation": "Checkout copy example showing tangible choices."
+        },
+        {
+          "url": "https://marketingexamples.com/sales/lizzy",
+          "observation": "Cold email breakdown with a specific message example."
+        },
+        {
+          "url": "https://marketingexamples.com/inspiration",
+          "observation": "Filterable visual copywriting library with headers, features, social proof, and ads."
+        }
+      ],
+      "pricing": "Public examples and copywriting inspiration are free to browse.",
+      "access": "",
+      "connectors": "No resource-specific integration documentation established in public research.",
+      "rationale": "Annotated copy examples across ads, email, websites and social; broad editorial teaching library."
+    },
+    {
+      "slug": "growth-design",
+      "source": "https://growth.design/case-studies",
+      "examples": [
+        {
+          "url": "https://growth.design/case-studies/blinkist-user-onboarding",
+          "observation": "Text case study describes permissions, value discovery, and onboarding choices."
+        },
+        {
+          "url": "https://growth.design/case-studies/amazon-purchase-ux",
+          "observation": "Text case study analyzes subscription defaults, anchors, and interaction targets."
+        },
+        {
+          "url": "https://growth.design/case-studies/adobe-cancel-subscription",
+          "observation": "Text case study analyzes renewal communication and cancellation friction."
+        }
+      ],
+      "pricing": "Case studies are available with free signup.",
+      "access": "Interactive stories may require a free account.",
+      "connectors": "No resource-specific integration documentation established in public research.",
+      "rationale": "Illustrated actual app user journeys support product-ui and product-flows."
+    }
+  ],
+  "liveBaseline": {
+    "resourceCount": 141,
+    "retrieved": "2026-12-21"
+  },
+  "redirect": {
+    "input": "https://godly.website/",
+    "final": "https://recent.design/?ref=godly"
+  }
+}

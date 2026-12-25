@@ -3384,6 +3384,174 @@
           "bestFor": "A team lead setting a weekly screen check."
         }
       ]
+    },
+    "marketing-examples": {
+      "directAnswer": "The fastest way to use Marketing Examples for your brand is to start with copywriting techniques.",
+      "intro": "How to use Marketing Examples for your brand, with Marketing Examples prompts for three research workflows.",
+      "prompts": [
+        {
+          "title": "Copywriting techniques",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Marketing Examples to copywriting techniques?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Marketing Examples (https://marketingexamples.com/). Listing: https://agentswipefile.com/resources/marketing-examples/. Compare three examples and extract the techniques that fit my offer. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A marketer choosing practical references."
+        },
+        {
+          "title": "Landing page messaging",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Marketing Examples to landing page messaging?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Marketing Examples (https://marketingexamples.com/). Listing: https://agentswipefile.com/resources/marketing-examples/. Find three headline examples and draft alternatives using our product benefits. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A team shaping one deliverable."
+        },
+        {
+          "title": "Email and ad inspiration",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Marketing Examples to email and ad inspiration?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Marketing Examples (https://marketingexamples.com/). Listing: https://agentswipefile.com/resources/marketing-examples/. Choose a weekly set of examples and turn each lesson into an original test. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A lead building a weekly research routine."
+        }
+      ]
+    },
+    "growth-design": {
+      "directAnswer": "The fastest way to use Growth.Design for your brand is to start with onboarding flow critiques.",
+      "intro": "How to use Growth.Design for your brand, with Growth.Design prompts for three research workflows.",
+      "prompts": [
+        {
+          "title": "Onboarding flow critiques",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Growth.Design to onboarding flow critiques?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Growth.Design (https://growth.design/case-studies). Listing: https://agentswipefile.com/resources/growth-design/. Compare three case studies and identify the friction points relevant to our onboarding. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A marketer choosing practical references."
+        },
+        {
+          "title": "Checkout and retention patterns",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Growth.Design to checkout and retention patterns?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Growth.Design (https://growth.design/case-studies). Listing: https://agentswipefile.com/resources/growth-design/. Find purchase and retention cases, then propose a transparent flow for my product. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A team shaping one deliverable."
+        },
+        {
+          "title": "Product psychology research",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Growth.Design to product psychology research?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Growth.Design (https://growth.design/case-studies). Listing: https://agentswipefile.com/resources/growth-design/. Choose a weekly case study and turn its design principle into an experiment brief. Link sources and ask me about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand context, or ChatGPT with memory.",
+          "bestFor": "A lead building a weekly research routine."
+        }
+      ]
+    },
+    "lucide": {
+      "directAnswer": "The fastest way to use Lucide for your brand is to start with product interface icons.",
+      "intro": "How to use Lucide for your brand, with Lucide prompts for three practical workflows.",
+      "prompts": [
+        {
+          "title": "Product interface icons",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Lucide to product interface icons?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Lucide (https://lucide.dev/icons/). Listing: https://agentswipefile.com/resources/lucide/. Pick a minimal icon palette for our main product actions and explain each choice. Link the icons, follow https://lucide.dev/license, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Designers selecting icon references."
+        },
+        {
+          "title": "Consistent line icons",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Lucide to consistent line icons?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Lucide (https://lucide.dev/icons/). Listing: https://agentswipefile.com/resources/lucide/. Find a consistent group for a website callout and specify size, color and stroke. Link the icons, follow https://lucide.dev/license, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Content teams making a visual asset."
+        },
+        {
+          "title": "Website and content callouts",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Lucide to website and content callouts?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Lucide (https://lucide.dev/icons/). Listing: https://agentswipefile.com/resources/lucide/. Define a reusable icon selection routine with names and style rules. Link the icons, follow https://lucide.dev/license, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Creative leads organizing repeatable work."
+        }
+      ]
+    },
+    "phosphor-icons": {
+      "directAnswer": "The fastest way to use Phosphor Icons for your brand is to start with presentation and diagram icons.",
+      "intro": "How to use Phosphor Icons for your brand, with Phosphor Icons prompts for three practical workflows.",
+      "prompts": [
+        {
+          "title": "Presentation and diagram icons",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Phosphor Icons to presentation and diagram icons?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Phosphor Icons (https://phosphoricons.com/). Listing: https://agentswipefile.com/resources/phosphor-icons/. Choose a diagram icon family from Phosphor and match weights to the information hierarchy. Link the icons, follow https://github.com/phosphor-icons/core/blob/main/LICENSE, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Designers selecting icon references."
+        },
+        {
+          "title": "Flexible interface icon weights",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Phosphor Icons to flexible interface icon weights?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Phosphor Icons (https://phosphoricons.com/). Listing: https://agentswipefile.com/resources/phosphor-icons/. Plan a coherent icon set for our product screens and detail when to use fill. Link the icons, follow https://github.com/phosphor-icons/core/blob/main/LICENSE, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Content teams making a visual asset."
+        },
+        {
+          "title": "Social graphics and visual hierarchy",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Phosphor Icons to social graphics and visual hierarchy?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Phosphor Icons (https://phosphoricons.com/). Listing: https://agentswipefile.com/resources/phosphor-icons/. Create a list of duotone symbols for recurring visual content and a usage rule for each. Link the icons, follow https://github.com/phosphor-icons/core/blob/main/LICENSE, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Creative leads organizing repeatable work."
+        }
+      ]
+    },
+    "tabler-icons": {
+      "directAnswer": "The fastest way to use Tabler Icons for your brand is to start with broad product and ecommerce icons.",
+      "intro": "How to use Tabler Icons for your brand, with Tabler Icons prompts for three practical workflows.",
+      "prompts": [
+        {
+          "title": "Broad product and ecommerce icons",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Tabler Icons to broad product and ecommerce icons?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Tabler Icons (https://tabler.io/icons). Listing: https://agentswipefile.com/resources/tabler-icons/. Select symbols from Tabler for our product taxonomy and ecommerce controls. Link the icons, follow https://github.com/tabler/tabler-icons/blob/main/LICENSE, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Designers selecting icon references."
+        },
+        {
+          "title": "Dashboard and charts symbols",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Tabler Icons to dashboard and charts symbols?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Tabler Icons (https://tabler.io/icons). Listing: https://agentswipefile.com/resources/tabler-icons/. Find a matching group of chart, document and dashboard icons for our design. Link the icons, follow https://github.com/tabler/tabler-icons/blob/main/LICENSE, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Content teams making a visual asset."
+        },
+        {
+          "title": "Clean web and content graphics",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Tabler Icons to clean web and content graphics?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Tabler Icons (https://tabler.io/icons). Listing: https://agentswipefile.com/resources/tabler-icons/. Make a recurring list of icon names for website and content graphics, with consistent appearance. Link the icons, follow https://github.com/tabler/tabler-icons/blob/main/LICENSE, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Creative leads organizing repeatable work."
+        }
+      ]
+    },
+    "doodle-icons": {
+      "directAnswer": "The fastest way to use Doodle Icons for your brand is to start with playful social media graphics.",
+      "intro": "How to use Doodle Icons for your brand, with Doodle Icons prompts for three practical workflows.",
+      "prompts": [
+        {
+          "title": "Playful social media graphics",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Doodle Icons to playful social media graphics?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Doodle Icons (https://khushmeen.com/icons.html). Listing: https://agentswipefile.com/resources/doodle-icons/. Choose playful icons to carry the message in three social media graphics. Link the icons, follow https://khushmeen.com/icons.html, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Designers selecting icon references."
+        },
+        {
+          "title": "Hand-drawn visual accents",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Doodle Icons to hand-drawn visual accents?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Doodle Icons (https://khushmeen.com/icons.html). Listing: https://agentswipefile.com/resources/doodle-icons/. Find hand-drawn arrows, cues and annotations for my content sequence. Link the icons, follow https://khushmeen.com/icons.html, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Content teams making a visual asset."
+        },
+        {
+          "title": "Illustrated presentation elements",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply Doodle Icons to illustrated presentation elements?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse Doodle Icons (https://khushmeen.com/icons.html). Listing: https://agentswipefile.com/resources/doodle-icons/. Make a reusable visual vocabulary for illustrated presentation content. Link the icons, follow https://khushmeen.com/icons.html, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Creative leads organizing repeatable work."
+        }
+      ]
+    },
+    "openmoji": {
+      "directAnswer": "The fastest way to use OpenMoji for your brand is to start with expressive social content.",
+      "intro": "How to use OpenMoji for your brand, with OpenMoji prompts for three practical workflows.",
+      "prompts": [
+        {
+          "title": "Expressive social content",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply OpenMoji to expressive social content?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse OpenMoji (https://openmoji.org/library/). Listing: https://agentswipefile.com/resources/openmoji/. Choose expressive emoji for our social content and describe their intended meanings. Link the icons, follow https://github.com/hfg-gmuend/openmoji/blob/master/FAQ.md, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Designers selecting icon references."
+        },
+        {
+          "title": "Emoji and reaction graphics",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply OpenMoji to emoji and reaction graphics?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse OpenMoji (https://openmoji.org/library/). Listing: https://agentswipefile.com/resources/openmoji/. Plan a coherent sequence of reaction graphics and identify the color or black variant to use. Link the icons, follow https://github.com/hfg-gmuend/openmoji/blob/master/FAQ.md, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Content teams making a visual asset."
+        },
+        {
+          "title": "Illustrated pictograms for presentations",
+          "prompt": "Based on my company, brand, or what you know about me, how can I apply OpenMoji to illustrated pictograms for presentations?\n\nBrand: [brand]. Product: [product]. Audience: [audience]. Channel: [channel]. Goal: [goal].\n\nUse OpenMoji (https://openmoji.org/library/). Listing: https://agentswipefile.com/resources/openmoji/. Create a presentation pictogram vocabulary and include the appropriate OpenMoji attribution. Link the icons, follow https://github.com/hfg-gmuend/openmoji/blob/master/FAQ.md, and ask about missing context.",
+          "howToUse": "Paste into a Claude Project with your brand docs or ChatGPT with memory.",
+          "bestFor": "Creative leads organizing repeatable work."
+        }
+      ]
     }
   }
 }

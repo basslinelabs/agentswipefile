@@ -18,6 +18,17 @@
           ]
         },
         {
+          "id": "icons",
+          "label": "Icons",
+          "resources": [
+            "lucide",
+            "phosphor-icons",
+            "tabler-icons",
+            "doodle-icons",
+            "openmoji"
+          ]
+        },
+        {
           "id": "systems",
           "label": "Systems",
           "resources": [
