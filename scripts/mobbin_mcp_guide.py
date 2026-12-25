@@ -398,6 +398,7 @@ def libraries_html(B):
         + library_picks(B)
         + library_table()
         + '<p>A wider set of design servers, including Penpot, is on the <a href="/guides/design-inspiration-mcp/">design inspiration MCP comparison</a>. UI libraries without an MCP are on the <a href="/guides/mobbin-alternatives/">Mobbin alternatives</a> guide.</p>'
+        + '<p>The <a href="/guides/21st-dev-mcp/">21st.dev MCP guide</a> covers setup, pricing, and the Magic MCP rename.</p>'
         '</section>'
     )
 
@@ -437,13 +438,14 @@ PAGE = {
     'h1': 'Mobbin MCP: plans, setup, and clients',
     'meta': 'Mobbin MCP searches app screens, flows, and website sections on Pro, Team, and Enterprise. Setup covers Claude, Cursor, and ChatGPT.',
     'answer': 'Mobbin MCP lets an agent search screens, flows, and website sections. It is included on Pro, Team, and Enterprise, not the Free plan.',
-    'updated': '2026-12-24',
+    'updated': '2026-12-25',
     'related_heading': 'Which guides sit next to the Mobbin MCP setup?',
     'related_answer': 'These pages cover the Mobbin listing, Mobbin alternatives, and other design MCP servers. Open the alternatives guide when you need a library without Mobbin MCP.',
     'related': [
         ('/resources/mobbin/', 'Mobbin listing'),
         ('/guides/mobbin-alternatives/', 'Mobbin alternatives for screens and flows'),
         ('/guides/design-inspiration-mcp/', 'Design inspiration MCP servers'),
+        ('/guides/21st-dev-mcp/', '21st.dev MCP setup and pricing'),
         ('/libraries/apps/', 'App libraries'),
         ('/collections/product-ui/', 'Product UI'),
     ],

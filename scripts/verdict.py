@@ -58,6 +58,9 @@ COMPARE_SLUGS = {
     '/guides/agent-skills-directory/': None,
     '/guides/sms-marketing-examples/': None,
     '/guides/do-agent-skills-help/': None,
+    '/guides/21st-dev-mcp/': [
+        'inspicado', 'mobbin', 'refero', 'curated', 'inspo-mcp',
+    ],
     '/compare/remotion-vs-hyperframes/': ['remotion', 'hyperframes'],
     '/compare/impeccable-vs-ui-ux-pro-max/': ['impeccable', 'ui-ux-pro-max'],
 }
@@ -266,7 +269,15 @@ def verdict_sentences(slugs, catalog):
     return f'{first} {second}'
 
 
+TWENTYFIRST_VERDICT = (
+    'Use 21st MCP when an agent should search Inspiration, keep Taste, and draw on a canvas. '
+    'Pick Inspicado when the job is a free MCP for app screens, flows, websites, and ads.'
+)
+
+
 def verdict_html(path, catalog):
+    if path == '/guides/21st-dev-mcp/':
+        return f'<p class="guide-verdict">{E(TWENTYFIRST_VERDICT)}</p>'
     slugs = slugs_for(path)
     if not slugs:
         return ''
@@ -277,6 +288,8 @@ def verdict_html(path, catalog):
 
 
 def verdict_md(path, catalog):
+    if path == '/guides/21st-dev-mcp/':
+        return f'{TWENTYFIRST_VERDICT}\n\n'
     slugs = slugs_for(path)
     if not slugs:
         return ''

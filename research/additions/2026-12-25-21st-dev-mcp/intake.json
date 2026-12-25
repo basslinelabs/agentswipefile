@@ -1,0 +1,16 @@
+{
+  "runId": "2026-12-25-21st-dev-mcp",
+  "date": "2026-12-25",
+  "task": "Add /guides/21st-dev-mcp/ for the renamed Magic MCP. Do not add catalog records.",
+  "inputs": [
+    "https://x.com/korablev/status/2135846288990347456",
+    "https://21st.dev/",
+    "https://21st.dev/mcp",
+    "https://21st.dev/pricing",
+    "https://21st.dev/changelog",
+    "https://21st.dev/llms.txt"
+  ],
+  "actionScope": "Guide page, twins, sitemap, llms.txt, inbound links from two existing guides. No catalog merge.",
+  "cliInstalled": false,
+  "signedIn": false
+}

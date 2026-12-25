@@ -66,7 +66,7 @@
   },
   "/guides/mobbin-mcp/": {
     "published": "2026-12-10",
-    "modified": "2026-12-24"
+    "modified": "2026-12-25"
   },
   "/guides/claude-skills-for-marketing/": {
     "published": "2026-10-27",
@@ -78,7 +78,7 @@
   },
   "/guides/design-inspiration-mcp/": {
     "published": "2026-10-27",
-    "modified": "2026-12-24"
+    "modified": "2026-12-25"
   },
   "/guides/frontend-design-skill/": {
     "published": "2026-10-27",
@@ -111,5 +111,9 @@
   "/guides/creative-brief-template/": {
     "published": "2026-12-12",
     "modified": "2026-12-12"
+  },
+  "/guides/21st-dev-mcp/": {
+    "published": "2026-12-25",
+    "modified": "2026-12-25"
   }
 }
