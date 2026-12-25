@@ -924,6 +924,93 @@ class LandingTests(unittest.TestCase):
         self.assertNotIn('agent-eval-loop', BY)
         self.assertNotIn('relai-ai', BY)
 
+    def test_21st_dev_mcp_guide(self):
+        path = '/guides/21st-dev-mcp/'
+        page = OUT / 'guides/21st-dev-mcp/index.html'
+        self.assertTrue(page.is_file(), path)
+        html = page.read_text()
+        soup = BeautifulSoup(html, 'html.parser')
+        self.assertEqual(soup.h1.get_text(), '21st.dev MCP: setup, pricing, and what changed')
+        self.assertEqual(soup.title.get_text(), '21st.dev MCP setup and pricing | Agent Swipe File')
+        self.assertLess(len(soup.title.get_text()), 60)
+        meta = soup.select_one('meta[name="description"]')['content']
+        self.assertLessEqual(len(meta), 155)
+        answer = soup.select_one('.direct-answer.tldr').get_text(' ', strip=True)
+        sentences = [part for part in re.split(r'(?<=[.!?])\s+', answer) if part.strip()]
+        self.assertTrue(1 <= len(sentences) <= 2, answer)
+        verdict = soup.select_one('.guide-verdict')
+        self.assertIsNotNone(verdict)
+        verdict_sentences = [part for part in re.split(r'(?<=[.!?])\s+', verdict.get_text(' ', strip=True)) if part]
+        self.assertEqual(len(verdict_sentences), 2, verdict.get_text())
+        byline = soup.select_one('.editorial-byline')
+        self.assertIn('Updated', byline.get_text())
+        self.assertEqual(byline.select_one('time').get_text(), 'Dec 25, 2026')
+        self.assertEqual(byline.select_one('time')['datetime'], '2026-12-25T00:00:00Z')
+        text = soup.get_text(' ', strip=True)
+        for phrase in (
+            'December 23, 2026',
+            'December 24, 2026',
+            'Classic 21st',
+            'npx -y @21st-dev/cli@latest setup',
+            'https://21st.dev/api/mcp',
+            '21st doctor',
+            '@21st-dev/magic',
+            '$10',
+            '$15',
+            '$45',
+            '$120',
+            '20 unlocks a day',
+            'Find a pricing section with a yearly switch',
+            'Check my last commit for UI bugs',
+        ):
+            self.assertIn(phrase, text, phrase)
+        self.assertNotIn('Not stated', text)
+        self.assertNotIn('Last checked', text)
+        self.assertNotIn('We did not', text)
+        self.assertNotIn('\u2014', text)
+        self.assertNotIn('x.com', html)
+        figure = soup.select_one('figure.page-figure')
+        self.assertIsNotNone(figure)
+        self.assertEqual(figure.select_one('img')['src'], '/images/21st-dev-mcp.webp')
+        self.assertIn('21st.dev/mcp', figure.figcaption.get_text())
+        self.assertIsNotNone(soup.select_one('.best-for-jump'))
+        headers = [header.get_text(strip=True) for header in soup.select('.icon-table')[-1].select('thead th')]
+        self.assertEqual(headers, ['Library', 'Pricing', 'Best for', 'Free access', 'MCP', 'Agent skill', 'Clients'])
+        linked = {anchor['href'].strip('/').split('/')[-1] for anchor in soup.select('a[href^="/resources/"]')}
+        self.assertEqual(linked, {'inspicado', 'mobbin', 'refero', 'curated', 'inspo-mcp'})
+        for href in ('/guides/design-inspiration-mcp/', '/guides/mobbin-mcp/'):
+            self.assertIsNotNone(soup.select_one(f'a[href="{href}"]'), href)
+        for anchor in soup.select('a[href^="http"]'):
+            if 'agentswipefile.' in anchor['href']:
+                continue
+            self.assertIn('utm_source=agentswipefile', anchor['href'], anchor['href'])
+            self.assertNotIn('21st.dev/api/mcp', anchor['href'])
+        graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+        article = next(node for node in graph if node.get('@type') == 'Article')
+        self.assertEqual(article['dateModified'], '2026-12-25T00:00:00Z')
+        faq = next(node for node in graph if node.get('@type') == 'FAQPage')
+        self.assertGreaterEqual(len(faq['mainEntity']), 3)
+        for question in faq['mainEntity']:
+            self.assertIn(question['name'], text)
+            self.assertIn(question['acceptedAnswer']['text'], text)
+        twin = (OUT / 'guides/21st-dev-mcp.md').read_text()
+        self.assertIn('https://x.com/korablev/status/2135846288990347456', twin)
+        document = json.loads((OUT / 'guides/21st-dev-mcp.json').read_text())
+        self.assertEqual(document['h1'], soup.h1.get_text())
+        self.assertEqual(document['screenshot']['sourceUrl'], 'https://21st.dev/mcp')
+        self.assertIn(SITE + path, (OUT / 'sitemap.xml').read_text())
+        self.assertIn(path.rstrip('/'), (OUT / 'llms.txt').read_text())
+        index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        card = index.select_one(f'a[href="{path}"]')
+        self.assertIsNotNone(card)
+        self.assertEqual(card.select_one('.gi-title').get_text(), '21st.dev MCP')
+        for other in ('/guides/design-inspiration-mcp/', '/guides/mobbin-mcp/'):
+            other_page = BeautifulSoup((OUT / other.strip('/') / 'index.html').read_text(), 'html.parser')
+            self.assertIsNotNone(other_page.select_one(f'a[href="{path}"]'), other)
+        self.assertNotIn('21st-dev', BY)
+        self.assertNotIn('21st', BY)
+        self.assertEqual(len(BY), 141)
+
 
 if __name__ == '__main__':
     unittest.main()

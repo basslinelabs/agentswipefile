@@ -1,0 +1,22 @@
+{
+  "screenshot": {
+    "src": "/images/21st-dev-mcp.webp",
+    "sourceUrl": "https://21st.dev/mcp",
+    "captured": "2026-12-25",
+    "viewport": "1280x1600",
+    "method": "headless Chrome screenshot of the public MCP page, cropped and saved as WebP",
+    "width": 1200,
+    "height": 1331,
+    "sha256": "7a3883730590f71e73edd72cbb6af1516fb3a380d6af7be58213614cf340696a",
+    "previewKind": "public page capture"
+  },
+  "icon": {
+    "src": "/icons/21st-dev-61cbdcf260.webp",
+    "sourceUrl": "https://21st.dev/apple-touch-icon.png",
+    "sourcePage": "https://21st.dev/",
+    "captured": "2026-12-25",
+    "width": 80,
+    "height": 80,
+    "sha256": "61cbdcf26014eb05116266269453145fb3bc299f3c718e3c27ba54a6393c74d3"
+  }
+}

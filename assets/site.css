@@ -353,7 +353,8 @@ details.r-more[open]>summary::after{content:"–"}
 .guide-main p,.guide-main ul,.guide-main ol{font-size:var(--fs-prose);line-height:var(--lh-prose);margin-bottom:var(--sp-3)}
 .guide-main p a,.guide-main li a{color:var(--blue);text-decoration:underline}
 .guide-main .quick-pick{border-radius:var(--r-md)}
-.guide-main .compare-wrap{border:0;border-radius:0;background:none;margin:var(--sp-1) 0 var(--sp-3);border-top:1px solid var(--ink)}
+.guide-main .compare-wrap,.guide-main .plan-wrap{border:0;border-radius:0;background:none;margin:var(--sp-1) 0 var(--sp-3);border-top:1px solid var(--ink)}
+.plan-wrap{overflow-x:auto}
 .guide-main .compare-table{background:none;font-size:var(--fs-md);line-height:var(--lh-md)}
 .guide-main .compare-table th{background:none;font-size:var(--fs-sm);color:var(--ink);border-bottom:1px solid var(--ink);white-space:nowrap}
 .guide-main .compare-table td{padding:var(--sp-2);border:0;border-bottom:1px solid var(--line)}
