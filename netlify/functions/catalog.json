@@ -3,8 +3,8 @@
   "name": "Agent Swipe File",
   "url": "https://agentswipefile.com",
   "generatedFrom": "data/resources.json",
-  "updatedAt": "2026-12-14",
-  "resourceCount": 141,
+  "updatedAt": "2026-12-18",
+  "resourceCount": 142,
   "maxLimit": 25,
   "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
   "categories": [
@@ -12,7 +12,7 @@
       "id": "ads",
       "label": "Ads",
       "url": "https://agentswipefile.com/libraries/ads/",
-      "count": 28
+      "count": 29
     },
     {
       "id": "ugc",
@@ -6055,6 +6055,42 @@
       ],
       "reviewBeforeInstalling": true,
       "lastChecked": "2026-12-11"
+    },
+    {
+      "id": "good-statics",
+      "name": "Good Statics",
+      "url": "https://agentswipefile.com/resources/good-statics/",
+      "officialUrl": "https://goodstatics.com/",
+      "markdownUrl": "https://agentswipefile.com/resources/good-statics.md",
+      "description": "Facebook and Instagram static ads, shown with the landing page each ad sends people to.",
+      "kind": "Static ad library",
+      "bestFor": [
+        "Ad and landing-page pairs",
+        "Static ads by brand or format",
+        "Offer changes after the click"
+      ],
+      "categories": [
+        "ads"
+      ],
+      "subcategories": [],
+      "collections": [],
+      "tags": [],
+      "pricing": "Free",
+      "pricingSourceUrl": "https://goodstatics.com/about?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=good-statics",
+      "access": [
+        {
+          "label": "Browser",
+          "url": "https://goodstatics.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=good-statics",
+          "status": "public"
+        },
+        {
+          "label": "Library Markdown",
+          "url": "https://goodstatics.com/llms.txt?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=good-statics",
+          "status": "Vendor documented; connection not tested"
+        }
+      ],
+      "reviewBeforeInstalling": false,
+      "lastChecked": "2026-12-18"
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "runId": "2026-12-18-good-statics",
+  "date": "2026-12-18",
+  "task": "Add one owner-approved inbound submission to Agent Swipe File and to the ad swipe file comparison guide.",
+  "approvedBy": "Ramon",
+  "approvedOn": "2026-12-18",
+  "actionScope": "Local catalog addition, guide comparison, build, check, and pull request. No production deploy.",
+  "paidBudget": null,
+  "inputs": [
+    {
+      "name": "Good Statics",
+      "officialUrl": "https://goodstatics.com/",
+      "submittedBy": "Marcin Mleczko",
+      "submitterEmail": "marcin@goodadvertorials.com",
+      "assetType": "ads",
+      "submitterDescription": "Good Statics helps ecommerce teams compare a Facebook or Instagram image ad with the first mobile screen shoppers see after clicking. Browse by brand or format, check dates and see where an offer changes between the ad and the page.",
+      "exampleGuide": "https://goodstatics.com/guides/skincare-ad-examples"
+    }
+  ],
+  "hardRequirements": [
+    "Do not add any other submitted product.",
+    "Do not change the suggest form, tracking, Netlify, DNS, build config, or any URL.",
+    "connectionTested stays false.",
+    "No paid APIs, sign-ups, or vendor logins."
+  ]
+}

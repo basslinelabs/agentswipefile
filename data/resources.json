@@ -21125,5 +21125,156 @@
       "agent-skills"
     ],
     "sectionTypes": []
+  },
+  {
+    "slug": "good-statics",
+    "name": "Good Statics",
+    "url": "https://goodstatics.com/",
+    "outboundUrl": "https://goodstatics.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=good-statics",
+    "description": "Facebook and Instagram static ads, shown with the landing page each ad sends people to.",
+    "categories": [
+      "ads"
+    ],
+    "kind": "Static ad library",
+    "bestFor": [
+      "Ad and landing-page pairs",
+      "Static ads by brand or format",
+      "Offer changes after the click"
+    ],
+    "editorialNote": "Compare each static ad with the first screen of the page it opens, then save ads to a free board with an email.",
+    "caveat": "Some category lists open after a free email. No card.",
+    "pricing": "Free",
+    "access": [
+      {
+        "label": "Browser",
+        "url": "https://goodstatics.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=good-statics",
+        "status": "public"
+      },
+      {
+        "label": "Library Markdown",
+        "url": "https://goodstatics.com/llms.txt?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=good-statics",
+        "status": "Vendor documented; connection not tested"
+      }
+    ],
+    "agentPrompt": "I am making [asset and goal] for [brand, audience, and product]. Use Good Statics (https://goodstatics.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=good-statics) to compare Facebook and Instagram static ads with the landing page each ad opens. Browsing is free. A free email opens full category lists and a saved board. Keep each ad link. Rewrite the idea for my product. Do not copy the ad. The library is a snapshot, so check Meta Ad Library for whether an ad is still running.",
+    "checkedAt": "2026-12-18",
+    "sourceStatus": "public",
+    "sourceTitle": "Browse 110,000+ live Facebook & Instagram static ads by landing page, free | GoodStatics",
+    "image": "/images/good-statics.webp",
+    "icon": "/icons/good-statics-a37a3bc129.webp",
+    "featured": false,
+    "discoveryUrl": "https://goodstatics.com/",
+    "reviewBeforeInstalling": false,
+    "workflow": {
+      "primaryJob": "Browse creative references",
+      "included": "Facebook and Instagram static ads, shown with the landing page each ad sends people to.",
+      "capabilities": {
+        "mcp": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-18"
+        },
+        "api": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-18"
+        },
+        "figmaPlugin": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-18"
+        },
+        "browserExtension": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-18"
+        },
+        "markdown": {
+          "status": "documented",
+          "freeAccess": true,
+          "checkedAt": "2026-12-18"
+        },
+        "skills": {
+          "status": "not_established",
+          "freeAccess": null,
+          "checkedAt": "2026-12-18"
+        }
+      },
+      "integrations": [
+        {
+          "kind": "markdown",
+          "label": "Library Markdown",
+          "url": "https://goodstatics.com/llms.txt?utm_source=agentswipefile&utm_medium=referral&utm_campaign=integration&utm_content=good-statics",
+          "sourceUrl": "https://goodstatics.com/llms.txt?utm_source=agentswipefile&utm_medium=referral&utm_campaign=workflow-source&utm_content=good-statics",
+          "scope": "resource",
+          "status": "documented",
+          "connectionTested": false,
+          "checkedAt": "2026-12-18",
+          "evidenceSummary": "https://goodstatics.com/llms.txt is a public plain-text guide to the ad library, search URLs, category pages, and related sections. The ads library page links to that file.",
+          "requirements": "The file is public. Search URLs return HTML. No MCP or public JSON API was documented on the pages checked."
+        }
+      ],
+      "platforms": [],
+      "pricing": {
+        "accessLabel": "Free",
+        "summary": "Browsing is free. A free email opens full category lists and a saved board.",
+        "freeAccess": true,
+        "paidPlansAvailable": false,
+        "display": {
+          "headline": "Free",
+          "detail": "A free email opens full category lists and a saved board."
+        },
+        "plans": [
+          {
+            "name": "Free library",
+            "price": "Free",
+            "billing": "No charge is listed for browsing.",
+            "included": [
+              "Browse the public ad library",
+              "Category pages show longest-running ads",
+              "Full category lists and a saved board after a free email"
+            ],
+            "limits": "Some category lists open after a free email. No card.",
+            "planType": "free",
+            "billingCycle": "free",
+            "sourceUrl": "https://goodstatics.com/about?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=good-statics",
+            "checkedAt": "2026-12-18",
+            "status": "documented"
+          }
+        ],
+        "sourceUrl": "https://goodstatics.com/about?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=good-statics",
+        "checkedAt": "2026-12-18",
+        "status": "documented",
+        "scope": "resource",
+        "unknowns": [
+          "Whether free email access expires",
+          "Taxes and regional checkout terms for the separate ad-making service"
+        ]
+      },
+      "limitations": [
+        "Some category lists open after a free email. No card.",
+        "The library is a snapshot from the last ad collection, not a live feed. Check Meta Ad Library for whether an ad is still running.",
+        "Static Facebook and Instagram image ads only. Video ads are left out.",
+        "Format, awareness, proof, and angle labels come from a model, so a few can be off.",
+        "Ads belong to the brands named on them. Study them. Do not copy them.",
+        "Paid starter and monthly plans make ads for a brand. They are separate from library access.",
+        "Saving an ad to a board needs a free email sign-in.",
+        "No MCP or public API page was found."
+      ],
+      "reviewedAt": "2026-12-18",
+      "screenshot": {
+        "url": "/images/good-statics.webp",
+        "kind": "source-page preview",
+        "checkedAt": "2026-12-18",
+        "thumbnail": "/images/thumbs/good-statics.webp",
+        "sourceUrl": "https://goodstatics.com/",
+        "capturedAt": "2026-12-18",
+        "viewport": "1280x800",
+        "method": "headless Chrome"
+      }
+    },
+    "subcategories": [],
+    "collections": [],
+    "sectionTypes": []
   }
 ]
