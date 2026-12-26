@@ -1,0 +1,13 @@
+{
+  "screenshot": {
+    "src": "/images/higgsfield-mcp.webp",
+    "sourceUrl": "https://higgsfield.ai/mcp",
+    "captured": "2026-12-26",
+    "viewport": "1280x1600",
+    "method": "Headless Chrome screenshot of the public MCP page after dismissing the cookie notice and opening the Claude tab, resized to 1200 px wide and saved as WebP. The PNG capture stayed local.",
+    "width": 1200,
+    "height": 1500,
+    "sha256": "c5b9a655ecaccb3d16fd9ab7bd824bd6b9ec8e881db1f78eff7bb3b991522c57",
+    "previewKind": "public page capture"
+  }
+}

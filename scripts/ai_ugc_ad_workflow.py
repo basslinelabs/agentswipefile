@@ -337,7 +337,7 @@ def body_html():
 <p>Nano Banana 3 is not on the BytePlus trusted list. A Nano Banana 3 face frame can be blocked on the BytePlus API.</p>
 <p>Two routes keep Nano Banana 3 as the default character step, or swap when you call BytePlus directly:</p>
 <ul>
-<li>Consumer apps: run Nano Banana 3 in Dreamina, CapCut, Arcads, or Higgsfield. Those apps host both models.</li>
+<li>Consumer apps: run Nano Banana 3 in Dreamina, CapCut, Arcads, or Higgsfield. Those apps host both models. The <a href="/guides/higgsfield-mcp/">Higgsfield MCP guide</a> covers setup, credits, and an ad workflow.</li>
 <li>BytePlus API: make the character sheet and start frame in Seedream 5.0 on ModelArk, then send them to Seedance 2.6.</li>
 </ul>
 </section>'''
