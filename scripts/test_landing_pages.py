@@ -1011,6 +1011,111 @@ class LandingTests(unittest.TestCase):
         self.assertNotIn('21st', BY)
         self.assertEqual(len(BY), 141)
 
+    def test_higgsfield_mcp_guide(self):
+        path = '/guides/higgsfield-mcp/'
+        page = OUT / 'guides/higgsfield-mcp/index.html'
+        self.assertTrue(page.is_file(), path)
+        html = page.read_text()
+        soup = BeautifulSoup(html, 'html.parser')
+        self.assertEqual(soup.h1.get_text(), 'Higgsfield MCP: setup, credits, and an ad workflow')
+        self.assertEqual(soup.title.get_text(), 'Higgsfield MCP setup and credits | Agent Swipe File')
+        self.assertLess(len(soup.title.get_text()), 60)
+        meta = soup.select_one('meta[name="description"]')['content']
+        self.assertLessEqual(len(meta), 155)
+        answer = soup.select_one('.direct-answer.tldr').get_text(' ', strip=True)
+        sentences = [part for part in re.split(r'(?<=[.!?])\s+', answer) if part.strip()]
+        self.assertTrue(1 <= len(sentences) <= 2, answer)
+        byline = soup.select_one('.editorial-byline')
+        self.assertIn('Updated', byline.get_text())
+        self.assertEqual(byline.select_one('time').get_text(), 'Dec 26, 2026')
+        self.assertEqual(byline.select_one('time')['datetime'], '2026-12-26T00:00:00Z')
+        text = soup.get_text(' ', strip=True)
+        for phrase in (
+            'https://mcp.higgsfield.ai/mcp',
+            'claude.ai/customize/connectors',
+            'chatgpt.com/plugins',
+            'npm i -g @higgsfield/cli',
+            'higgsfield auth login',
+            'npx skills add higgsfield-ai/skills',
+            '/plugin marketplace add higgsfield-ai/skills',
+            '/plugin install higgsfield@higgsfield',
+            'What is my Higgsfield credit balance?',
+            'Before generating anything, tell me the credit cost and wait for my confirmation.',
+            'Use my free generations for this image.',
+            '/ugc-flow',
+            '/marketing-resize-ads',
+            '1,200',
+            '$30/mo',
+            '$47 first month, then $59/mo',
+            'December 21, 2026',
+            'December 24, 2026',
+            'December 25, 2026',
+        ):
+            self.assertIn(phrase, text, phrase)
+        headings = [node.get_text(' ', strip=True) for node in soup.find_all('h2')]
+        for heading in (
+            'Setup',
+            'MCP or CLI',
+            'Credits and plans',
+            'Workflow',
+            'Games and 3D',
+            'FAQ',
+            'Related guides',
+            'Sources',
+        ):
+            self.assertIn(heading, headings, heading)
+        self.assertNotIn('Not stated', text)
+        self.assertNotIn('Last checked', text)
+        self.assertNotIn('We did not', text)
+        self.assertNotIn('\u2014', text)
+        figure = soup.select_one('figure.page-figure')
+        self.assertIsNotNone(figure)
+        self.assertEqual(figure.select_one('img')['src'], '/images/higgsfield-mcp.webp')
+        self.assertIn('higgsfield.ai/mcp', figure.figcaption.get_text())
+        linked = {anchor['href'].strip('/').split('/')[-1] for anchor in soup.select('a[href^="/resources/"]')}
+        self.assertEqual(linked, {'meta-ad-library', 'tiktok-creative-center-top-ads', 'ugc-formats', 'foreplay'})
+        for href in (
+            '/guides/ai-ugc-ad-workflow/',
+            '/guides/ugc-reference-to-brief/',
+            '/guides/claude-skills-for-marketing/',
+            '/libraries/ads/',
+        ):
+            self.assertIsNotNone(soup.select_one(f'a[href="{href}"]'), href)
+        for anchor in soup.select('a[href^="http"]'):
+            if 'agentswipefile.' in anchor['href']:
+                continue
+            self.assertIn('utm_source=agentswipefile', anchor['href'], anchor['href'])
+            self.assertNotIn('mcp.higgsfield.ai/mcp', anchor['href'])
+        graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)['@graph']
+        article = next(node for node in graph if node.get('@type') == 'Article')
+        self.assertEqual(article['dateModified'], '2026-12-26T00:00:00Z')
+        faq = next(node for node in graph if node.get('@type') == 'FAQPage')
+        self.assertGreaterEqual(len(faq['mainEntity']), 5)
+        for question in faq['mainEntity']:
+            self.assertIn(question['name'], text)
+            self.assertIn(question['acceptedAnswer']['text'], text)
+        twin = (OUT / 'guides/higgsfield-mcp.md').read_text()
+        self.assertIn('https://x.com/higgsfield_ai/status/2136174087902748699', twin)
+        self.assertIn('https://x.com/higgsfield_ai/status/2136478641848463818', twin)
+        document = json.loads((OUT / 'guides/higgsfield-mcp.json').read_text())
+        self.assertEqual(document['h1'], soup.h1.get_text())
+        self.assertEqual(document['screenshot']['sourceUrl'], 'https://higgsfield.ai/mcp')
+        self.assertEqual(document['serverUrl'], 'https://mcp.higgsfield.ai/mcp')
+        self.assertIn(SITE + path, (OUT / 'sitemap.xml').read_text())
+        self.assertIn(path.rstrip('/'), (OUT / 'llms.txt').read_text())
+        index = BeautifulSoup((OUT / 'guides/index.html').read_text(), 'html.parser')
+        card = index.select_one(f'a[href="{path}"]')
+        self.assertIsNotNone(card)
+        self.assertEqual(card.select_one('.gi-title').get_text(), 'Higgsfield MCP')
+        group = next(section for section in index.select('.gi-group') if section.h2.get_text(strip=True) == 'Connect your agent')
+        self.assertIsNotNone(group.select_one(f'a[href="{path}"]'))
+        ugc = BeautifulSoup((OUT / 'guides/ai-ugc-ad-workflow/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(ugc.select_one(f'a[href="{path}"]'))
+        ads = BeautifulSoup((OUT / 'libraries/ads/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(ads.select_one(f'a[href="{path}"]'))
+        self.assertNotIn('higgsfield', BY)
+        self.assertEqual(len(BY), 141)
+
 
 if __name__ == '__main__':
     unittest.main()

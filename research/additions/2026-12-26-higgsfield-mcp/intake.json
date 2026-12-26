@@ -1,0 +1,20 @@
+{
+  "runId": "2026-12-26-higgsfield-mcp",
+  "date": "2026-12-26",
+  "task": "Add /guides/higgsfield-mcp/ for Higgsfield MCP setup, credits, and an ad workflow. Do not add catalog records.",
+  "inputs": [
+    "https://higgsfield.ai/mcp",
+    "https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent",
+    "https://higgsfield.ai/creator-hub/help-center/integrations/what-is-higgsfield-mcp",
+    "https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-access-higgsfield-via-cli",
+    "https://higgsfield.ai/pricing.md",
+    "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-marketing-studio-to-create-video-ads",
+    "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-ads-studio",
+    "https://higgsfield.ai/ad-multiplier",
+    "https://github.com/higgsfield-ai/skills",
+    "https://www.anthropic.com/news/claude-opus-5-6",
+    "https://x.com/higgsfield_ai/status/2136174087902748699",
+    "https://x.com/higgsfield_ai/status/2136478641848463818"
+  ],
+  "actionScope": "local guide page, twins, indexes, inbound links, screenshot. No catalog merge. No CLI install. No vendor login."
+}

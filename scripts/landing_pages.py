@@ -28,6 +28,7 @@ GUIDE_LINKS = {
         ('/guides/what-is-a-swipe-file/', 'What is a swipe file'),
         ('/guides/facebook-ad-examples/', 'Facebook ad examples'),
         ('/guides/creative-brief-template/', 'Creative brief template for ads'),
+        ('/guides/higgsfield-mcp/', 'Higgsfield MCP setup and credits'),
     ],
     'ugc': [
         ('/guides/ad-swipe-file/', 'Compare ad swipe files'),
@@ -1149,6 +1150,7 @@ from claude_skills_marketing import MENTION_SLUGS as MARKETING_SLUGS, PICKS as M
 from mobbin_mcp_guide import PAGE as MOBBIN_MCP_PAGE, LIBRARY_SLUGS as MOBBIN_MCP_LIBRARIES
 from twentyfirst_mcp_guide import PAGE as TWENTYFIRST_MCP_PAGE, LIBRARY_SLUGS as TWENTYFIRST_MCP_LIBRARIES
 from ai_ugc_ad_workflow import PAGE as AI_UGC_PAGE, LIBRARY_SLUGS as AI_UGC_LIBRARIES
+from higgsfield_mcp_guide import PAGE as HIGGSFIELD_MCP_PAGE, LIBRARY_SLUGS as HIGGSFIELD_MCP_LIBRARIES
 PAGES.append(AGENT_SKILLS_PAGE)
 PAGES.append(CLAUDE_DESIGN_PAGE)
 PAGES.append(STITCH_CLI_PAGE)
@@ -1156,6 +1158,7 @@ PAGES.append(SKILLS_HELP_PAGE)
 PAGES.append(MOBBIN_MCP_PAGE)
 PAGES.append(TWENTYFIRST_MCP_PAGE)
 PAGES.append(AI_UGC_PAGE)
+PAGES.append(HIGGSFIELD_MCP_PAGE)
 PAGES.append(SWIPE_PAGE)
 PAGES.append(FACEBOOK_PAGE)
 PAGES.append(BRIEF_PAGE)
@@ -1170,6 +1173,8 @@ PICKS[SKILLS_HELP_PAGE['path']] = list(SKILLS_HELP_PICKS)
 PICKS[TWENTYFIRST_MCP_PAGE['path']] = list(TWENTYFIRST_MCP_LIBRARIES)
 GROUPS[AI_UGC_PAGE['path']] = list(AI_UGC_LIBRARIES)
 PICKS[AI_UGC_PAGE['path']] = list(AI_UGC_LIBRARIES)
+GROUPS[HIGGSFIELD_MCP_PAGE['path']] = list(HIGGSFIELD_MCP_LIBRARIES)
+PICKS[HIGGSFIELD_MCP_PAGE['path']] = list(HIGGSFIELD_MCP_LIBRARIES)
 _quick_picks = quick_picks
 
 def quick_picks(B, path, heading='Which resources should I open first?', answer=None):

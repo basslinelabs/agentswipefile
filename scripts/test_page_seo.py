@@ -48,6 +48,7 @@ class PageSeoTests(unittest.TestCase):
             '/guides/creative-brief-template/',
             '/guides/21st-dev-mcp/',
             '/guides/ai-ugc-ad-workflow/',
+            '/guides/higgsfield-mcp/',
         }
         self.assertEqual(set(SEO), {LIBRARY, UGC, '/libraries/design/'} | guides)
         for path in guides:

@@ -1147,6 +1147,7 @@ GUIDE_GROUPS=(
  ('Connect your agent',(
   '/guides/design-inspiration-mcp/',
   '/guides/21st-dev-mcp/',
+  '/guides/higgsfield-mcp/',
   '/guides/claude-skills-for-marketing/',
   '/guides/agent-skills-directory/',
   '/guides/do-agent-skills-help/',
