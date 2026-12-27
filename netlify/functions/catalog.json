@@ -3,7 +3,7 @@
   "name": "Agent Swipe File",
   "url": "https://agentswipefile.com",
   "generatedFrom": "data/resources.json",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-27",
   "resourceCount": 141,
   "maxLimit": 25,
   "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
@@ -3856,7 +3856,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-12-27"
     },
     {
       "id": "prompts-chat",

@@ -62,7 +62,7 @@
   },
   "/guides/agent-skills-directory/": {
     "published": "2026-10-29",
-    "modified": "2026-12-11"
+    "modified": "2026-12-27"
   },
   "/guides/mobbin-mcp/": {
     "published": "2026-12-10",
@@ -123,5 +123,9 @@
   "/guides/higgsfield-mcp/": {
     "published": "2026-12-26",
     "modified": "2026-12-26"
+  },
+  "/guides/skills-sh-malware/": {
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
   }
 }

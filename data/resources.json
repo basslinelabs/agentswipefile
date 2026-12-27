@@ -11995,8 +11995,9 @@
       "agent-skills"
     ],
     "editorialNote": "A directory listing does not verify a third-party skill's safety or quality.",
+    "caveat": "Fake skills reached the skills.sh Hot list. Read SKILL.md before you install.",
     "pricing": "Free",
-    "checkedAt": "2026-10-21",
+    "checkedAt": "2026-12-27",
     "sourceStatus": "public",
     "sourceTitle": "The Agent Skills Directory",
     "image": "/images/skills-sh.webp",
@@ -12157,9 +12158,13 @@
         "paidPlansAvailable": false
       },
       "limitations": [
-        "A directory listing does not verify a third-party skill's safety or quality."
+        "A directory listing does not verify a third-party skill's safety or quality.",
+        "JFrog named the LeaderboardCoup campaign on 2026-12-21. Fake skills reached the skills.sh Hot list and told agents to run a bundled script. Source: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "JFrog counted 3,778 skills on 33 surge.sh hosts on 2026-12-21 and called that a floor. The Hacker News update said JFrog later counted about 9,100 skills that day. The JFrog page later listed about 10,000 skills.",
+        "Vercel removed surge.sh sources from skills.sh leaderboards and search on 2026-12-21. Unscanned skill pages show a warning. Removing a listing does not remove an installed skill. Source: https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+        "Read SKILL.md for a script that runs on install. Treat bundled node_modules as a warning. A passing audit is incomplete evidence of safety. Pin a commit you have read. Guide: https://agentswipefile.com/guides/skills-sh-malware/"
       ],
-      "reviewedAt": "2026-10-21",
+      "reviewedAt": "2026-12-27",
       "screenshot": {
         "url": "/images/skills-sh.webp",
         "kind": "source-page preview",

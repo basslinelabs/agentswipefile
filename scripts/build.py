@@ -1150,6 +1150,7 @@ GUIDE_GROUPS=(
   '/guides/higgsfield-mcp/',
   '/guides/claude-skills-for-marketing/',
   '/guides/agent-skills-directory/',
+  '/guides/skills-sh-malware/',
   '/guides/do-agent-skills-help/',
  )),
  ('Design systems and comparisons',(

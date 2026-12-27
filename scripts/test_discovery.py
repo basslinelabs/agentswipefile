@@ -51,6 +51,13 @@ class DiscoveryTests(unittest.TestCase):
     compare['access']=[a for a in compare['access'] if a.get('label')!='Refero Skill']
     self.assertEqual(new['workflow']['capabilities']['skills'],{'status':'documented','freeAccess':False,'checkedAt':'2026-10-27'})
     self.assertEqual(new['workflow']['pricing']['checkedAt'],old['workflow']['pricing']['checkedAt'])
+   if old['slug']=='skills-sh':
+    self.assertEqual(new.get('caveat'),'Fake skills reached the skills.sh Hot list. Read SKILL.md before you install.')
+    self.assertEqual(new['checkedAt'],'2026-12-27')
+    self.assertEqual(new['workflow']['reviewedAt'],'2026-12-27')
+    compare.pop('caveat',None)
+    compare['checkedAt']=old['checkedAt']
+    compare['workflow']['reviewedAt']=old['workflow']['reviewedAt']
    left={k:v for k,v in old.items() if k not in ('collections','sectionTypes')}
    right={k:v for k,v in compare.items() if k not in ('collections','sectionTypes')}
    self.assertEqual(copy_facts(left),copy_facts(right))
