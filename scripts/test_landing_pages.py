@@ -1116,6 +1116,60 @@ class LandingTests(unittest.TestCase):
         self.assertNotIn('higgsfield', BY)
         self.assertEqual(len(BY), 141)
 
+    def test_skills_sh_malware_guide(self):
+        path = '/guides/skills-sh-malware/'
+        page = OUT / 'guides/skills-sh-malware/index.html'
+        self.assertTrue(page.is_file(), path)
+        html = page.read_text()
+        soup = BeautifulSoup(html, 'html.parser')
+        self.assertEqual(soup.h1.get_text(), 'skills.sh malware: how to check an agent skill before you install it')
+        self.assertEqual(soup.title.get_text(), 'skills.sh malware check | Agent Swipe File')
+        self.assertLess(len(soup.title.get_text()), 60)
+        meta = soup.select_one('meta[name="description"]')['content']
+        self.assertLess(len(meta), 155)
+        answer = soup.select_one('.direct-answer.tldr').get_text(' ', strip=True)
+        self.assertTrue(answer.startswith('Fake skills on skills.sh told coding agents to run a bundled script.'))
+        text = soup.get_text(' ', strip=True)
+        for phrase in (
+            'LeaderboardCoup',
+            '21 December 2026',
+            '24 December 2026',
+            'dxgibudget.exe',
+            'SKILL.md',
+            'node_modules',
+            'Is skills.sh safe?',
+            'skills.sh malware',
+        ):
+            self.assertIn(phrase, text, phrase)
+        self.assertNotIn('Not stated', text)
+        self.assertNotIn('Ramon', text)
+        self.assertNotIn('x.com', html)
+        self.assertNotIn('\u2014', text)
+        for href in (
+            '/guides/agent-skills-directory/',
+            '/collections/agent-skills/',
+            '/resources/skills-sh/',
+            '/resources/anthropic-skills/',
+            '/resources/awesome-agent-skills/',
+        ):
+            self.assertIsNotNone(soup.select_one(f'a[href="{href}"]'), href)
+        twin = (OUT / 'guides/skills-sh-malware.md').read_text()
+        self.assertIn('https://x.com/JFrogSecurity/status/2136045810638835742', twin)
+        self.assertIn('about 9,100', twin)
+        document = json.loads((OUT / 'guides/skills-sh-malware.json').read_text())
+        self.assertEqual(document['h1'], soup.h1.get_text())
+        self.assertEqual(document['counts']['thnUpdateSkills'], 'about 9,100')
+        self.assertIn(SITE + path, (OUT / 'sitemap.xml').read_text())
+        self.assertIn(path.rstrip('/'), (OUT / 'llms.txt').read_text())
+        directory = BeautifulSoup((OUT / 'guides/agent-skills-directory/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(directory.select_one(f'a[href="{path}"]'))
+        listing = BeautifulSoup((OUT / 'resources/skills-sh/index.html').read_text(), 'html.parser')
+        self.assertIsNotNone(listing.select_one('.r-caveat'))
+        self.assertIn('Fake skills reached the skills.sh Hot list', listing.get_text())
+        self.assertIsNotNone(listing.select_one(f'a[href="{path}"]'))
+        self.assertNotIn('skills-sh-malware', BY)
+        self.assertEqual(len(BY), 141)
+
 
 if __name__ == '__main__':
     unittest.main()

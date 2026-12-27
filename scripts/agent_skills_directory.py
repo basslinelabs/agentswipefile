@@ -99,7 +99,8 @@ def build(B):
 <p>The design skill records are {{{{ui-skills.link}}}}, {{{{impeccable.link}}}}, {{{{taste-skill.link}}}}, and {{{{ui-ux-pro-max.link}}}}.</p>
 <p>Use those records when the job is copy, content, or interface direction. The <a href="/guides/claude-skills-for-marketing/">Claude skills for marketing</a> guide groups the DTC jobs.</p>
 <p>Google Stitch ships a bundled /stitch skill for Canvas projects. Read the <a href="/guides/stitch-cli-design-skills/">Stitch CLI guide</a>.</p>
-<p>RELAI scored six popular coding-agent skills on bug-fix tasks. Read the <a href="/guides/do-agent-skills-help/">agent skills benchmark</a>.</p></section>'''
+<p>RELAI scored six popular coding-agent skills on bug-fix tasks. Read the <a href="/guides/do-agent-skills-help/">agent skills benchmark</a>.</p>
+<p>Fake skills reached the skills.sh Hot list. Read the <a href="/guides/skills-sh-malware/">skills.sh malware guide</a> before you install a skill.</p></section>'''
     # The shared guide shell adds the short answer, quick picks, and contents row.
     # Doubled braces keep catalog placeholders intact until fill().
     body = L.fill(intro.replace('{{{{', '{{').replace('}}}}', '}}'))
@@ -124,7 +125,7 @@ def build(B):
             record = L.resource(slug)
             md_lines.append(f'- {record["name"]}: {L.clean(record["description"])} /resources/{slug}/')
         md_lines.append('')
-    md_lines += ['## What is Awesome Claude Code?', '', L.clean(L.resource('awesome-claude-code')['description']), '', note_text('awesome-claude-code'), '', '## What are Awesome MCP Servers?', '', L.clean(L.resource('awesome-mcp-servers')['description']), '', sentences('awesome-mcp-servers', 2), '', 'Google Stitch ships a bundled /stitch skill for Canvas projects. Read the Stitch CLI guide: /guides/stitch-cli-design-skills/', '', 'RELAI scored six popular coding-agent skills on bug-fix tasks. Read the agent skills benchmark: /guides/do-agent-skills-help/', '']
+    md_lines += ['## What is Awesome Claude Code?', '', L.clean(L.resource('awesome-claude-code')['description']), '', note_text('awesome-claude-code'), '', '## What are Awesome MCP Servers?', '', L.clean(L.resource('awesome-mcp-servers')['description']), '', sentences('awesome-mcp-servers', 2), '', 'Google Stitch ships a bundled /stitch skill for Canvas projects. Read the Stitch CLI guide: /guides/stitch-cli-design-skills/', '', 'RELAI scored six popular coding-agent skills on bug-fix tasks. Read the agent skills benchmark: /guides/do-agent-skills-help/', '', 'Fake skills reached the skills.sh Hot list. Read the skills.sh malware guide: /guides/skills-sh-malware/', '']
     return body, [L.item_list('Agent skills directory, grouped by job, not ranked', entries), L.faq_schema(faqs)], '\n'.join(md_lines), L.faq_html(faqs)
 
 
@@ -143,6 +144,7 @@ PAGE = {
         ('/guides/claude-design/', 'Claude Design'),
         ('/guides/stitch-cli-design-skills/', 'Stitch CLI'),
         ('/guides/do-agent-skills-help/', 'Do agent skills help'),
+        ('/guides/skills-sh-malware/', 'skills.sh malware'),
         ('/guides/design-inspiration-mcp/', 'Design inspiration MCP servers'),
         ('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'),
         ('/collections/agent-skills/', 'Agent skills'),

@@ -38,7 +38,7 @@ GUIDE_LINKS = {
     'websites': [('/guides/design-inspiration-mcp/', 'Design inspiration MCP servers')],
     'apps': [('/guides/mobbin-mcp/', 'Set up the Mobbin MCP'), ('/guides/mobbin-alternatives/', 'Mobbin alternatives for screens and flows'), ('/guides/design-inspiration-mcp/', 'Design inspiration MCP servers')],
     'context': [('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/guides/design-md/', 'DESIGN.md')],
-    'agent-skills': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/do-agent-skills-help/', 'Do agent skills help'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/claude-design/', 'Claude Design'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI')],
+    'agent-skills': [('/guides/agent-skills-directory/', 'Agent skills directory'), ('/guides/skills-sh-malware/', 'skills.sh malware'), ('/guides/do-agent-skills-help/', 'Do agent skills help'), ('/guides/claude-skills-for-marketing/', 'Claude skills for marketing'), ('/guides/frontend-design-skill/', 'Frontend design skill'), ('/compare/impeccable-vs-ui-ux-pro-max/', 'Impeccable skill comparison'), ('/guides/claude-design/', 'Claude Design'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI')],
     'design-context': [('/guides/design-md/', 'DESIGN.md'), ('/guides/design-inspiration-mcp/', 'Design inspiration MCP servers'), ('/guides/claude-design/', 'Claude Design'), ('/guides/stitch-cli-design-skills/', 'Stitch CLI')],
     'motion-interactions': [('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')],
     'repos': [('/compare/remotion-vs-hyperframes/', 'Remotion vs HyperFrames')],
@@ -1151,6 +1151,7 @@ from mobbin_mcp_guide import PAGE as MOBBIN_MCP_PAGE, LIBRARY_SLUGS as MOBBIN_MC
 from twentyfirst_mcp_guide import PAGE as TWENTYFIRST_MCP_PAGE, LIBRARY_SLUGS as TWENTYFIRST_MCP_LIBRARIES
 from ai_ugc_ad_workflow import PAGE as AI_UGC_PAGE, LIBRARY_SLUGS as AI_UGC_LIBRARIES
 from higgsfield_mcp_guide import PAGE as HIGGSFIELD_MCP_PAGE, LIBRARY_SLUGS as HIGGSFIELD_MCP_LIBRARIES
+from skills_sh_malware_guide import PAGE as SKILLS_SH_MALWARE_PAGE, SLUGS as SKILLS_SH_MALWARE_SLUGS, PICK_SLUGS as SKILLS_SH_MALWARE_PICKS
 PAGES.append(AGENT_SKILLS_PAGE)
 PAGES.append(CLAUDE_DESIGN_PAGE)
 PAGES.append(STITCH_CLI_PAGE)
@@ -1159,6 +1160,7 @@ PAGES.append(MOBBIN_MCP_PAGE)
 PAGES.append(TWENTYFIRST_MCP_PAGE)
 PAGES.append(AI_UGC_PAGE)
 PAGES.append(HIGGSFIELD_MCP_PAGE)
+PAGES.append(SKILLS_SH_MALWARE_PAGE)
 PAGES.append(SWIPE_PAGE)
 PAGES.append(FACEBOOK_PAGE)
 PAGES.append(BRIEF_PAGE)
@@ -1175,6 +1177,8 @@ GROUPS[AI_UGC_PAGE['path']] = list(AI_UGC_LIBRARIES)
 PICKS[AI_UGC_PAGE['path']] = list(AI_UGC_LIBRARIES)
 GROUPS[HIGGSFIELD_MCP_PAGE['path']] = list(HIGGSFIELD_MCP_LIBRARIES)
 PICKS[HIGGSFIELD_MCP_PAGE['path']] = list(HIGGSFIELD_MCP_LIBRARIES)
+GROUPS[SKILLS_SH_MALWARE_PAGE['path']] = list(SKILLS_SH_MALWARE_SLUGS)
+PICKS[SKILLS_SH_MALWARE_PAGE['path']] = list(SKILLS_SH_MALWARE_PICKS)
 _quick_picks = quick_picks
 
 def quick_picks(B, path, heading='Which resources should I open first?', answer=None):
