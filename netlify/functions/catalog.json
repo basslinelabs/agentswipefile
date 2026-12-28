@@ -3,7 +3,7 @@
   "name": "Agent Swipe File",
   "url": "https://agentswipefile.com",
   "generatedFrom": "data/resources.json",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "resourceCount": 141,
   "maxLimit": 25,
   "dateNote": "lastChecked is the catalog checkedAt date. The catalog does not store a per-resource clock time or a separate publish timestamp.",
@@ -5892,7 +5892,7 @@
       "tags": [
         "hooks"
       ],
-      "pricing": "Free + paid",
+      "pricing": "Free trial",
       "pricingSourceUrl": "https://www.adspy.sh/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=adspy",
       "access": [
         {
@@ -5917,7 +5917,7 @@
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-11-10"
+      "lastChecked": "2026-12-28"
     },
     {
       "id": "cinematic-ui",

@@ -64,6 +64,13 @@ class TableCellTests(unittest.TestCase):
         self.assertEqual(table_cells.free_access_label(RES['inspicado']), 'Yes')
         self.assertEqual(table_cells.free_access_label(RES['refero']), 'Limited')
         self.assertEqual(table_cells.free_access_label(RES['foreplay']), 'Trial')
+        self.assertEqual(
+            table_cells.price_lines(RES['adspy'])[:3],
+            ['Free trial', 'Starter: $19/mo', 'Pro: $39/mo'],
+        )
+        self.assertEqual(table_cells.free_access_label(RES['adspy']), 'Trial')
+        self.assertNotIn('Free plan', table_cells.price_lines(RES['adspy']))
+        self.assertNotIn('Free preview', table_cells.price_lines(RES['adspy']))
         self.assertEqual(table_cells.free_access_label(RES['mobbin']), 'Yes')
         self.assertEqual(table_cells.free_access_label(RES['page-flows']), '')
 

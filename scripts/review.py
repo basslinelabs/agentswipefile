@@ -46,7 +46,13 @@ def _pricing_blob(record):
 
 
 def _free_plan_mentioned(record):
-    return bool(re.search(r'\bfree plan\b', _pricing_blob(record), re.I))
+    blob = re.sub(
+        r'\b(?:no|not a|without a)\s+free plan\b',
+        ' ',
+        _pricing_blob(record),
+        flags=re.I,
+    )
+    return bool(re.search(r'\bfree plan\b', blob, re.I))
 
 
 def _plain_join(items):
