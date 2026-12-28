@@ -552,51 +552,52 @@
     "freeAccess": true
   },
   "adspy": {
-    "pricingSummary": "Public brand pages are free to read. Starter is $19 a month for one source and 2,000 credits, Pro is $39 a month for every source and 6,000 credits, and Unlimited is $99 a month with no credit count. Prices are in US dollars and billed monthly. There is no free plan. A first subscription starts with a 3-day trial, 100 credits, and a card. Enterprise is a contract with the REST API.",
+    "pricingSummary": "No free plan. Starter is $19, Pro is $39, and Scale is $99 a month. First subscription starts with a 3-day trial; card required.",
     "plans": [
       {
         "name": "Starter",
         "price": "$19 a month",
         "billing": "Monthly, in US dollars. One user included.",
         "included": [
-          "One source: Meta, Google, or TikTok",
-          "2,000 credits a month",
-          "MCP in Claude, Claude Code, and Codex",
-          "Browsing, shared collections, and notes"
+          "One source: Meta, Google, TikTok, or Pinterest",
+          "5 followed brands",
+          "5 new brands a month",
+          "MCP in Claude, ChatGPT, Claude Code, and Codex"
         ],
-        "limits": "TikTok is posts, not ads. An extra user is $5 a month and adds no credits. A first subscription includes a 3-day trial with 100 credits and a card."
+        "limits": "TikTok ads cover Europe, the UK, Switzerland, Turkey, and Brazil. Pinterest is ads only. An extra user is $5 a month. A first subscription starts with a 3-day trial; card required."
       },
       {
         "name": "Pro",
         "price": "$39 a month",
         "billing": "Monthly, in US dollars. One user included.",
         "included": [
-          "Meta, Google, and TikTok",
-          "6,000 credits a month",
-          "MCP in Claude, Claude Code, and Codex",
-          "Brand comparisons across every source"
+          "Meta, Google, TikTok, and Pinterest",
+          "15 followed brands",
+          "15 new brands a month",
+          "Studio, plus MCP in Claude, ChatGPT, Claude Code, and Codex"
         ],
-        "limits": "TikTok is posts, not ads. An extra user is $15 a month and adds no credits."
+        "limits": "TikTok ads cover Europe, the UK, Switzerland, Turkey, and Brazil. Pinterest is ads only. An extra user is $15 a month. Weekly deliveries to Drive, Dropbox, or OneDrive."
       },
       {
-        "name": "Unlimited",
+        "name": "Scale",
         "price": "$99 a month",
-        "billing": "Monthly, in US dollars. One user included.",
+        "billing": "Monthly, in US dollars. Three users included.",
         "included": [
-          "Meta, Google, and TikTok",
-          "No credit count, with fair use",
-          "MCP in Claude, Claude Code, and Codex"
+          "Meta, Google, TikTok, and Pinterest",
+          "100 followed brands",
+          "50 new brands a month",
+          "Studio, followed-brands report, and MCP"
         ],
-        "limits": "TikTok is posts, not ads. An extra user is $29 a month and adds no credits. Past fair use, new items wait for the reset."
+        "limits": "An extra user is $29 a month. Daily deliveries to Drive, Dropbox, or OneDrive. Past fair use, new items wait for the reset."
       },
       {
         "name": "Enterprise",
         "price": "Custom",
         "billing": "Contract, billed by invoice.",
         "included": [
-          "Everything in Unlimited, within the contract",
+          "Everything in Scale, within the contract",
           "REST API with API keys",
-          "MCP in Claude, Claude Code, and Codex"
+          "MCP in Claude, ChatGPT, Claude Code, and Codex"
         ],
         "limits": "Price, users, and limits are set in the contract. Instagram is not in the REST API."
       }

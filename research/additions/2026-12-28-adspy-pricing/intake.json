@@ -1,0 +1,17 @@
+{
+  "runId": "2026-12-28-adspy-pricing",
+  "date": "2026-12-28",
+  "task": "Correct the Adspy catalog record after the owner reported that Adspy has had no free plan since 3 December 2026.",
+  "inputs": [
+    {
+      "url": "https://agentswipefile.com/resources/adspy/",
+      "note": "Correction request for the existing adspy listing."
+    },
+    {
+      "url": "https://www.adspy.sh/pricing.md",
+      "note": "Owner-cited pricing source."
+    }
+  ],
+  "scope": "Update the existing adspy record and any public copy that still says Adspy has a free plan or lists Free + paid. Do not add or remove listings. Do not change page titles, H1s, or the homepage entity sentence.",
+  "paidBudget": null
+}

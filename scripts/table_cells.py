@@ -51,6 +51,10 @@ def _caps(record):
     return (record.get('workflow') or {}).get('capabilities') or {}
 
 
+def _without_negated_free_plan(text):
+    return re.sub(r'\b(?:no|not a|without a)\s+free plan\b', ' ', text or '', flags=re.I)
+
+
 def _blob(record):
     pricing = _pricing(record)
     display = pricing.get('display') or {}
@@ -233,7 +237,7 @@ def _free_line(record):
             return 'Free'
     if pricing.get('freeAccess') is True or label == 'Free':
         return 'Free'
-    if re.search(r'\bfree plan\b', blob, re.I):
+    if re.search(r'\bfree plan\b', _without_negated_free_plan(blob), re.I):
         return 'Free plan'
     if label == 'Open source':
         return 'Open source'
@@ -303,7 +307,7 @@ def free_access_label(record):
         if PREVIEW.search(blob):
             return 'Limited'
         return 'Yes'
-    if re.search(r'\bfree plan\b', blob, re.I):
+    if re.search(r'\bfree plan\b', _without_negated_free_plan(blob), re.I):
         return 'Yes'
     if _has_trial(blob) and label in {'', 'Paid', 'Free trial'}:
         return 'Trial'

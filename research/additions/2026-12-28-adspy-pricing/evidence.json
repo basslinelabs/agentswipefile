@@ -1,0 +1,43 @@
+{
+  "runId": "2026-12-28-adspy-pricing",
+  "retrievedAt": "2026-12-28T00:22:00Z",
+  "sources": [
+    {
+      "id": "pricing-md",
+      "url": "https://www.adspy.sh/pricing.md",
+      "excerpt": "No free plan: the first subscription starts with a 3-day free trial, card required. Starter $19 a month. Pro $39 a month. Scale $99 a month. Enterprise custom, on contract. Starter, Pro and Scale are billed monthly."
+    },
+    {
+      "id": "pricing-html",
+      "url": "https://www.adspy.sh/pricing",
+      "excerpt": "There is no free plan, but your first subscription starts with a 3-day free trial, card required. Otherwise, monthly prices apply (Starter $19, Pro $39 and Scale $99)."
+    },
+    {
+      "id": "homepage",
+      "url": "https://www.adspy.sh/",
+      "excerpt": "Free for 3 days, card required. Then from $19/month. There is no free plan, but your first subscription starts with a 3-day free trial, card required."
+    },
+    {
+      "id": "library",
+      "url": "https://www.adspy.sh/library",
+      "excerpt": "Brands get a public page here in releases of 200, free for everyone to read, no account needed."
+    },
+    {
+      "id": "llms",
+      "url": "https://www.adspy.sh/llms.txt",
+      "excerpt": "Plans: Starter $19 a month, Pro $39, Scale $99 and Enterprise on contract. No free plan; the first subscription starts with a 3-day free trial, card required."
+    }
+  ],
+  "claims": [
+    {
+      "field": "workflow.pricing.freeAccess",
+      "decision": false,
+      "rationale": "Official pricing pages state there is no free plan. The first subscription is a 3-day trial with a card. Public brand pages remain a separate free read and are not a free plan."
+    },
+    {
+      "field": "plans",
+      "decision": "Starter $19/month, Pro $39/month, Scale $99/month, Enterprise custom",
+      "rationale": "Prices, monthly cadence, and trial terms match pricing.md, the pricing page, the homepage FAQ, and llms.txt."
+    }
+  ]
+}
