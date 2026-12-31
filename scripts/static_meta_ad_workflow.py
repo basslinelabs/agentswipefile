@@ -182,10 +182,6 @@ def catalog_link(slug):
     return f'<a href="/resources/{slug}/">{_lp().E(record["name"])}</a>'
 
 
-def catalog_price(slug):
-    return _lp().E(_lp().resource(slug).get('pricing') or '')
-
-
 def guard(fragment):
     if '\u2014' in fragment:
         raise SystemExit('static-meta-ad-workflow copy contains an em dash')
@@ -234,53 +230,54 @@ def body_html():
         ('Nano Banana', 'Nano Banana 3, announced by Google DeepMind ' + when('2026-12-08', 'Dec 8, 2026'), code('gemini-nano-banana-3'), src('S-GEMINI-IMG') + ', ' + src('S-NB3-CLOUD')),
         ('Older Nano Banana', 'Nano Banana 2.1, Nano Banana 2, Nano Banana Pro, Nano Banana 2 Lite, Nano Banana (legacy) still listed. Google says to use Nano Banana 3 for new projects', code('gemini-nano-banana-2.1') + ', ' + code('gemini-3.1-flash-image') + ', ' + code('gemini-3-pro-image') + ', ' + code('gemini-3.1-flash-lite-image') + ', ' + code('gemini-2.5-flash-image'), src('S-GEMINI-IMG')),
         ('GPT Image', 'GPT-Image-2.6, in two variants: Sunburst for detailed image editing and Flare for fast iteration. GPT-Image-2.5 and GPT-Image-2 still listed', code('gpt-image-2.6-sunburst') + ', ' + code('gpt-image-2.6-flare'), src('S-OAI-IMG') + ', ' + src('S-OAI-SUN') + ', ' + src('S-OAI-FLARE')),
-        ('Ideogram', 'Ideogram 4.6, released ' + when('2026-11-19', 'Nov 19, 2026') + '. Ideogram 4.6 Layerize turns an image into layers. Ideogram 4.5 and 3.0 still listed', '', src('S-IDEO-46')),
-        ('FLUX', 'FLUX 3.1 Image, generally available ' + when('2026-12-03', 'Dec 3, 2026') + '. FLUX 3 Image still listed', code('flux-3.1-image'), src('S-BFL-NOTES') + ', ' + src('S-BFL-31')),
-        ('Seedream', 'Seedream 5.5 is the newest on the BytePlus ModelArk model list. Seedream 5.0 pro, flash, and lite still listed', code('dola-seedream-5-5-261028'), src('S-BP-MODELS')),
     ],
     'Current model names, versions, and IDs.',
 )}
 <h3>Specs for this playbook</h3>
 {table(
-    ('Spec', 'Nano Banana 3', 'GPT-Image-2.6 Sunburst and Flare', 'FLUX 3.1 Image', 'Ideogram 4.6'),
+    ('Spec', 'Nano Banana 3', 'GPT-Image-2.6 Sunburst and Flare'),
     [
-        ('1:1 output', '1K 1024x1024, 2K 2048x2048, 4K 4096x4096', 'recommended 1024x1024', 'exact width and height, 0.25 to 16.82 MP', 'up to 2K or 4K'),
-        ('4:5 output', '1K 895x1120, 2K 1817x2272, 4K 3634x4544', 'custom size, e.g. 1024x1280 or 1440x1808', 'exact width and height, e.g. 1440x1800', 'up to 2K or 4K'),
-        ('9:16 output', '1K 756x1344, 2K 1530x2720, 4K 3060x5440', 'custom size, e.g. 1152x2048 or 1440x2560', 'exact width and height, e.g. 1440x2560', 'up to 2K or 4K'),
-        ('Resolution tiers', '1K (default), 2K, 4K, 8K', 'quality low, medium, high, xhigh, max, auto', '1MP to 16MP, 1k/2k/4k', 'Very low, Low, Medium, High'),
-        ('References', 'up to 14 reference images', 'image inputs on the edits endpoint', 'up to 10 reference images', 'up to 5 reference images'),
-        ('Layers and edits', 'layer decomposition into 3 to 6 PNG layers, object segmentation, mask edit, native alpha', 'markup-guided edits, SVG output', 'painted masks, bounding boxes for layout', 'Precise Edit with optional mask, Layerize'),
-        ('Price (API list)', '$0.0336 per 1K image, $0.0504 per 2K, $0.113 per 4K, $0.3402 per 8K (paid tier)', 'token based: $30 per 1M image output tokens', '', ''),
+        ('1:1 output', '1K 1024x1024, 2K 2048x2048, 4K 4096x4096', 'recommended 1024x1024'),
+        ('4:5 output', '1K 895x1120, 2K 1817x2272, 4K 3634x4544', 'custom size, e.g. 1024x1280 or 1440x1808'),
+        ('9:16 output', '1K 756x1344, 2K 1530x2720, 4K 3060x5440', 'custom size, e.g. 1152x2048 or 1440x2560'),
+        ('Resolution tiers', '1K (default), 2K, 4K, 8K', 'quality low, medium, high, xhigh, max, auto'),
+        ('References', 'up to 14 reference images', 'image inputs on the edits endpoint'),
+        ('Layers and edits', 'layer decomposition into 3 to 6 PNG layers, object segmentation, mask edit, native alpha', 'markup-guided edits, SVG output'),
+        ('Price (API list)', '$0.0336 per 1K image, $0.0504 per 2K, $0.113 per 4K, $0.3402 per 8K (paid tier)', 'token based: $30 per 1M image output tokens'),
     ],
-    'Nano Banana 3, GPT-Image-2.6, FLUX 3.1 Image, and Ideogram 4.6 specs.',
+    'Nano Banana 3 and GPT-Image-2.6 specs.',
 )}
-<p>Sources: {src('S-GEMINI-IMG')}, {src('S-NB3-CLOUD')}, {src('S-GEMINI-PRICE')}.</p>
-<p>Also: {src('S-OAI-IMG')}, {src('S-BFL-NOTES')}, {src('S-IDEO-46')}.</p>
+<p>Sources: {src('S-GEMINI-IMG')}, {src('S-NB3-CLOUD')}, {src('S-GEMINI-PRICE')}, {src('S-OAI-IMG')}.</p>
 <p>Nano Banana 3 lists 4:5 and 9:16 as native aspect ratios. Generate each ratio directly.</p>
 <p>GPT-Image-2.6 custom sizes must be multiples of 16. The ratio sits between 1:3 and 3:1. No edge over 3840 px. Total pixels run from 655,360 to 8,294,400. Source: {src('S-OAI-IMG')}.</p>
 <p>1080 is not a multiple of 16. Generate 4:5 at 1024x1280 or 1440x1808, then resize to 1440x1800 on export.</p>
 <p>GPT-Image-2.6 has a separate complexity setting: low, medium, or high, default high. Higher complexity can help with dense text and complex layouts. Source: {src('S-OAI-IMG')}.</p>
-<p>Seedream 5.5 does interactive editing and layer decomposition. It returns 1 base image plus up to 99 layers, with rich-text OCR. Source: {src('S-BP-MODELS')}.</p>
+<h3>Other current image models</h3>
+<ul>
+<li>Ideogram 4.6, released {when('2026-11-19', 'Nov 19, 2026')}. {src('S-IDEO-46')}.</li>
+<li>FLUX 3.1 Image, generally available {when('2026-12-03', 'Dec 3, 2026')}. {src('S-BFL-31')}.</li>
+<li>Seedream 5.5, the newest Seedream on the BytePlus ModelArk model list. {src('S-BP-MODELS')}.</li>
+</ul>
 </section>'''
 
     chain_rows = [
-        ('1', catalog_link('the-artoo-swipe-file'), 'DTC static ads sorted by format, awareness level, and emotion', catalog_price('the-artoo-swipe-file'), '<a href="/resources/the-artoo-swipe-file/">Catalog listing</a>'),
-        ('1', catalog_link('meta-ad-library'), 'Check which competitor static ads are running now and since when', catalog_price('meta-ad-library'), '<a href="/resources/meta-ad-library/">Catalog listing</a>'),
-        ('1', catalog_link('sprites-ads-library'), 'Public ad examples with hook, CTA, and creative context', catalog_price('sprites-ads-library'), '<a href="/resources/sprites-ads-library/">Catalog listing</a>'),
-        ('1', catalog_link('foreplay'), 'Save static references into boards with source, format, and hook', catalog_price('foreplay'), '<a href="/resources/foreplay/">Catalog listing</a>'),
-        ('1', catalog_link('provenhits'), 'Facebook, Instagram, and Google image ads ranked by days running and version count', catalog_price('provenhits'), '<a href="/resources/provenhits/">Catalog listing</a>'),
-        ('1', catalog_link('adspy'), 'Pull a brand\'s public Meta ads, hooks, and formats through MCP in Claude, Claude Code, or Codex', catalog_price('adspy'), '<a href="/resources/adspy/">Catalog listing</a>'),
-        ('1', catalog_link('motion-creative-strategy-library'), 'Name the visual format and the audience angle behind a reference', catalog_price('motion-creative-strategy-library'), '<a href="/resources/motion-creative-strategy-library/">Catalog listing</a>'),
-        ('2', 'A multimodal chat model (Claude or ChatGPT)', 'Break references into pattern cards and write concepts and copy', '', src('X-ADRIANO') + ', ' + src('X-MIKE-MONID')),
-        ('3', 'Nano Banana 3', 'Product sheet, base ad image per concept and ratio', '$0.0504 per 2K image (API)', src('S-GEMINI-PRICE')),
-        ('3', 'GPT-Image-2.6 Sunburst, FLUX 3.1 Image, Ideogram 4.6, Seedream 5.5', 'Alternative image models for layouts and edits', '', src('S-OAI-SUN') + ', ' + src('S-BFL-31') + ', ' + src('S-IDEO-46') + ', ' + src('S-BP-MODELS')),
-        ('4', 'Nano Banana 3 layer decomposition, or Figma, Canva, Photoshop', 'Headline, price, offer, review, CTA as editable layers', '', src('S-GEMINI-IMG') + ', ' + src('X-OMA')),
-        ('5', 'Meta Ads Manager', 'Upload the set, place 4:5, 1:1, and 9:16 per placement, preview', 'Free', src('S-META-FB-FEED') + ', ' + src('S-META-IG-STORIES')),
-        ('5', 'Meta AI info label', 'Meta labels ad images made or edited with third-party AI tools', 'Free', src('S-META-AI')),
+        ('1', catalog_link('the-artoo-swipe-file'), 'DTC static ads sorted by format, awareness level, and emotion', '<a href="/resources/the-artoo-swipe-file/">Catalog listing</a>'),
+        ('1', catalog_link('meta-ad-library'), 'Check which competitor static ads are running now and since when', '<a href="/resources/meta-ad-library/">Catalog listing</a>'),
+        ('1', catalog_link('sprites-ads-library'), 'Public ad examples with hook, CTA, and creative context', '<a href="/resources/sprites-ads-library/">Catalog listing</a>'),
+        ('1', catalog_link('foreplay'), 'Save static references into boards with source, format, and hook', '<a href="/resources/foreplay/">Catalog listing</a>'),
+        ('1', catalog_link('provenhits'), 'Facebook, Instagram, and Google image ads ranked by days running and version count', '<a href="/resources/provenhits/">Catalog listing</a>'),
+        ('1', catalog_link('adspy'), 'Pull a brand\'s public Meta ads, hooks, and formats through MCP in Claude, Claude Code, or Codex', '<a href="/resources/adspy/">Catalog listing</a>'),
+        ('1', catalog_link('motion-creative-strategy-library'), 'Name the visual format and the audience angle behind a reference', '<a href="/resources/motion-creative-strategy-library/">Catalog listing</a>'),
+        ('2', 'A multimodal chat model (Claude or ChatGPT)', 'Break references into pattern cards and write concepts and copy', src('X-ADRIANO') + ', ' + src('X-MIKE-MONID')),
+        ('3', 'Nano Banana 3', 'Product sheet, base ad image per concept and ratio', src('S-GEMINI-PRICE')),
+        ('3', 'GPT-Image-2.6 Sunburst, FLUX 3.1 Image, Ideogram 4.6, Seedream 5.5', 'Alternative image models for layouts and edits', src('S-OAI-SUN') + ', ' + src('S-BFL-31') + ', ' + src('S-IDEO-46') + ', ' + src('S-BP-MODELS')),
+        ('4', 'Nano Banana 3 layer decomposition, or Figma, Canva, Photoshop', 'Headline, price, offer, review, CTA as editable layers', src('S-GEMINI-IMG') + ', ' + src('X-OMA')),
+        ('5', 'Meta Ads Manager', 'Upload the set, place 4:5, 1:1, and 9:16 per placement, preview', src('S-META-FB-FEED') + ', ' + src('S-META-IG-STORIES')),
+        ('5', 'Meta AI info label', 'Meta labels ad images made or edited with third-party AI tools', src('S-META-AI')),
     ]
     chain = f'''<section><h2>Full chain</h2>
 <p>Catalog listings stay reference libraries. Generation tools are named as workflow steps.</p>
-{table(('Step', 'Library, tool, or model', 'Role', 'Access or price', 'Source'), chain_rows, 'Five-step chain from static references to a finished ad set.')}
+{table(('Step', 'Library, tool, or model', 'Role', 'Source'), chain_rows, 'Five-step chain from static references to a finished ad set.')}
 </section>'''
 
     step1 = f'''<section><h2>Step 1: Pull winning static references</h2>
@@ -518,6 +515,10 @@ def body_html():
 
     fragment = job + models + chain + step1 + step2 + step3 + step4 + step5 + limits + sources
     guard(fragment)
+    for cell in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', fragment, flags=re.S):
+        text = re.sub(r'<[^>]+>', '', cell).strip()
+        if not text or text in {'-', '—', '–', 'n/a', 'N/A', 'NA'}:
+            raise SystemExit('static-meta-ad-workflow table has a blank or placeholder cell')
     return fragment
 
 
