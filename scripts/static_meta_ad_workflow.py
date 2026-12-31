@@ -603,6 +603,7 @@ PAGE = {
     'related': [
         ('/workflows/', 'AI content workflows'),
         ('/guides/ai-ugc-ad-workflow/', 'AI UGC ad workflow'),
+        ('/guides/ai-lifecycle-email-workflow/', 'Lifecycle email workflow'),
         ('/guides/ad-swipe-file/', 'Compare ad swipe files'),
         ('/guides/choose-ad-inspiration/', 'Choose ad inspiration'),
         ('/guides/facebook-ad-examples/', 'Facebook ad examples'),

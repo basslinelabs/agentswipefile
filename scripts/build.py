@@ -1152,6 +1152,7 @@ GUIDE_GROUPS=(
   '/guides/ugc-reference-to-brief/',
   '/guides/ai-ugc-ad-workflow/',
   '/guides/static-meta-ad-workflow/',
+  '/guides/ai-lifecycle-email-workflow/',
   '/guides/what-is-a-swipe-file/',
   '/guides/facebook-ad-examples/',
   '/guides/creative-brief-template/',

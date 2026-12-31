@@ -84,7 +84,10 @@ class ExpansionTests(unittest.TestCase):
   self.assertEqual(extra,PROVENANCE,record['slug'])
   self.assertEqual(shot['sourceUrl'],record['url'])
   self.assertEqual(shot['viewport'],'1280x800')
-  self.assertEqual(shot['capturedAt'],'2026-10-27')
+  if record['slug'] in {'mailcharts', 'saasframe-email-flows'}:
+   self.assertEqual(shot['capturedAt'],'2026-12-31')
+  else:
+   self.assertEqual(shot['capturedAt'],'2026-10-27')
   self.assertEqual(shot['method'],'headless Chrome')
   self.assertTrue(shot['thumbnail'].startswith('/images/thumbs/'))
   self.assertTrue((ROOT/'static'/shot['thumbnail'].lstrip('/')).is_file(),record['slug'])
@@ -131,6 +134,10 @@ class ExpansionTests(unittest.TestCase):
    self.assert_screenshot(new)
    if old['slug']=='refero':
     self.assert_refero_skill_is_the_only_incumbent_change(without_taxonomy(old),new)
+   elif old['slug']=='mailcharts':
+    self.assertEqual(new['url'], 'https://www.validity.com/')
+   elif old['slug']=='saasframe-email-flows':
+    self.assertEqual(new['url'], 'https://www.saasframe.io/search-screens?format=email')
    else:
     self.assertEqual(copy_facts(without_taxonomy(old)),copy_facts(self.comparable(new)))
 

@@ -4686,39 +4686,39 @@
   {
     "slug": "mailcharts",
     "name": "MailCharts",
-    "url": "https://www.mailcharts.com/",
-    "outboundUrl": "https://www.mailcharts.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=mailcharts",
-    "description": "Research brand messaging and campaign journeys to understand email and SMS strategy over time.",
+    "url": "https://www.validity.com/",
+    "outboundUrl": "https://www.validity.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=mailcharts",
+    "description": "mailcharts.com now opens Validity, an email platform for deliverability and campaign decisions.",
     "categories": [
       "emails",
       "sms"
     ],
-    "kind": "Messaging intelligence library",
+    "kind": "Email success platform",
     "bestFor": [
-      "Lifecycle campaign research",
-      "Retail messaging patterns",
-      "Email and SMS comparisons"
+      "Inbox placement and reputation",
+      "Campaign performance signals",
+      "Email program decisions"
     ],
-    "editorialNote": "Look for recurring campaign jobs and differences between channels. Use the vendor's current documentation to confirm coverage and account access.",
+    "editorialNote": "mailcharts.com redirects to the Validity homepage. Use Validity for current product and access facts.",
     "pricing": "",
     "access": [
       {
         "label": "Browser",
-        "url": "https://www.mailcharts.com/",
+        "url": "https://www.validity.com/",
         "status": "public"
       }
     ],
-    "agentPrompt": "I am making [asset and goal] for [brand, audience, and product]. Use MailCharts (https://www.mailcharts.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=mailcharts) as a reference source, within the access available to me. Focus on lifecycle campaign research, retail messaging patterns.",
-    "checkedAt": "2026-10-21",
+    "agentPrompt": "I am making [asset and goal] for [brand, audience, and product]. Use MailCharts (https://www.validity.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=mailcharts) as a reference source, within the access available to me. Focus on inbox placement and reputation, campaign performance signals.",
+    "checkedAt": "2026-12-31",
     "sourceStatus": "public",
-    "sourceTitle": "Email campaign planning for teams by MailCharts",
+    "sourceTitle": "Validity, AI-Powered Email",
     "image": "/images/mailcharts.webp",
     "icon": "/icons/mailcharts-21e21fca27.webp",
     "featured": false,
     "discoveryUrl": "",
     "workflow": {
       "primaryJob": "Research competitors and creative patterns",
-      "included": "Research brand messaging and campaign journeys to understand email and SMS strategy over time.",
+      "included": "mailcharts.com now opens Validity, an email platform for deliverability and campaign decisions.",
       "capabilities": {
         "mcp": {
           "status": "not_established",
@@ -4751,10 +4751,10 @@
       "pricing": {
         "accessLabel": "",
         "freeAccess": null,
-        "summary": "The pricing link redirects to a Litmus/Validity contact page. A current self-serve MailCharts price was not established.",
+        "summary": "mailcharts.com redirects to Validity. A current self-serve MailCharts price is not listed on that page.",
         "plans": [],
-        "sourceUrl": "https://www.mailcharts.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=mailcharts",
-        "checkedAt": "2026-10-21",
+        "sourceUrl": "https://www.validity.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=mailcharts",
+        "checkedAt": "2026-12-31",
         "status": "not_established",
         "scope": "not_established",
         "unknowns": [
@@ -4763,16 +4763,16 @@
         ]
       },
       "limitations": [
-        "Legacy resource: confirm current product availability and ownership before adding it to a workflow."
+        "Legacy resource: mailcharts.com now redirects to the Validity homepage."
       ],
       "reviewedAt": "2026-10-21",
       "screenshot": {
         "url": "/images/mailcharts.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21",
+        "checkedAt": "2026-12-31",
         "thumbnail": "/images/thumbs/mailcharts.webp",
-        "sourceUrl": "https://www.mailcharts.com/",
-        "capturedAt": "2026-10-27",
+        "sourceUrl": "https://www.validity.com/",
+        "capturedAt": "2026-12-31",
         "viewport": "1280x800",
         "method": "headless Chrome"
       }
@@ -6860,13 +6860,13 @@
   {
     "slug": "saasframe-email-flows",
     "name": "SaaSFrame Email Flows",
-    "url": "https://www.saasframe.io/email/flows",
-    "outboundUrl": "https://www.saasframe.io/email/flows?utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=saasframe-email-flows",
-    "description": "A focused SaaSFrame collection for studying SaaS email journeys and lifecycle sequences.",
+    "url": "https://www.saasframe.io/search-screens?format=email",
+    "outboundUrl": "https://www.saasframe.io/search-screens?format=email&utm_source=agentswipefile&utm_medium=referral&utm_campaign=directory&utm_content=saasframe-email-flows",
+    "description": "Browse SaaS email screens for welcome, onboarding, verification, and newsletter messages.",
     "categories": [
       "emails"
     ],
-    "kind": "SaaS email-flow library",
+    "kind": "SaaS email library",
     "bestFor": [
       "SaaS welcome sequences",
       "Onboarding email research",
@@ -6877,21 +6877,21 @@
     "access": [
       {
         "label": "Browser",
-        "url": "https://www.saasframe.io/email/flows",
+        "url": "https://www.saasframe.io/search-screens?format=email",
         "status": "public"
       }
     ],
-    "agentPrompt": "I am making [asset and goal] for [brand, audience, and product]. Use SaaSFrame Email Flows (https://www.saasframe.io/email/flows?utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=saasframe-email-flows) as a reference source, within the access available to me. Focus on saas welcome sequences, onboarding email research.",
-    "checkedAt": "2026-10-21",
+    "agentPrompt": "I am making [asset and goal] for [brand, audience, and product]. Use SaaSFrame Email Flows (https://www.saasframe.io/search-screens?format=email&utm_source=agentswipefile&utm_medium=referral&utm_campaign=agent-brief&utm_content=saasframe-email-flows) as a reference source, within the access available to me. Focus on saas welcome sequences, onboarding email research.",
+    "checkedAt": "2026-12-31",
     "sourceStatus": "public",
-    "sourceTitle": "SaaS Email Flows",
+    "sourceTitle": "SaaS emails",
     "image": "/images/saasframe-email-flows.webp",
     "icon": "/icons/saasframe-email-flows-931bc57bb9.webp",
     "featured": false,
     "discoveryUrl": "",
     "workflow": {
       "primaryJob": "Browse creative references",
-      "included": "A focused SaaSFrame collection for studying SaaS email journeys and lifecycle sequences.",
+      "included": "Browse SaaS email screens for welcome, onboarding, verification, and newsletter messages.",
       "capabilities": {
         "mcp": {
           "status": "not_established",
@@ -6937,7 +6937,7 @@
             "limits": "Verify email-flow coverage and export allowances."
           }
         ],
-        "sourceUrl": "https://www.saasframe.io/email/flows?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=saasframe-email-flows",
+        "sourceUrl": "https://www.saasframe.io/search-screens?format=email&utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=saasframe-email-flows",
         "checkedAt": "2026-10-21",
         "status": "reviewed",
         "scope": "vendor_product",
@@ -6952,10 +6952,10 @@
       "screenshot": {
         "url": "/images/saasframe-email-flows.webp",
         "kind": "source-page preview",
-        "checkedAt": "2026-10-21",
+        "checkedAt": "2026-12-31",
         "thumbnail": "/images/thumbs/saasframe-email-flows.webp",
-        "sourceUrl": "https://www.saasframe.io/email/flows",
-        "capturedAt": "2026-10-27",
+        "sourceUrl": "https://www.saasframe.io/search-screens?format=email",
+        "capturedAt": "2026-12-31",
         "viewport": "1280x800",
         "method": "headless Chrome"
       }
