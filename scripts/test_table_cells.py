@@ -74,6 +74,24 @@ class TableCellTests(unittest.TestCase):
         self.assertEqual(table_cells.free_access_label(RES['mobbin']), 'Yes')
         self.assertEqual(table_cells.free_access_label(RES['page-flows']), '')
 
+    def test_monthly_price_keeps_its_own_billing_cycle(self):
+        email = table_cells.price_lines(RES['email-love'])
+        self.assertIn(
+            'Figma plugin Starter: $19/user/mo, or $15.20/user/mo billed yearly',
+            email,
+        )
+        self.assertNotIn('Figma plugin Starter: $19/user/mo (billed yearly)', email)
+        minea = table_cells.price_lines(RES['minea'])
+        self.assertEqual(minea, ['Starter: $49/mo, or $39/mo billed quarterly'])
+        self.assertNotIn('Starter: $49/mo (quarterly)', minea)
+        # Quarterly-only equivalent stays labeled quarterly.
+        self.assertEqual(table_cells.price_lines(RES['page-flows']), ['$13/user/mo (quarterly)'])
+        # Yearly-equivalent monthly rates still say billed yearly.
+        self.assertEqual(
+            table_cells.price_lines(RES['mobbin']),
+            ['Free plan', 'Pro: $10/mo (billed yearly)'],
+        )
+
     def test_markdown_twins_keep_compact_cells_without_html(self):
         pages = [
             OUT / 'guides/mobbin-alternatives.md',
