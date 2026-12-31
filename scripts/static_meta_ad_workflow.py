@@ -561,26 +561,6 @@ def howto_schema():
 def build(B):
     L = _lp()
     body = body_html()
-    faqs = [
-        (
-            'Which model makes the static ads?',
-            'Nano Banana 3 is the default image model. Use gemini-nano-banana-3 at 2K, and generate 4:5, 1:1, and 9:16 directly.',
-        ),
-        (
-            'Which files do I export for Meta?',
-            'Export 4:5 at 1440 x 1800 and 9:16 at 1440 x 2560. Keep 1:1 at 2048 x 2048. Assign each file to its placements in Ads Manager.',
-        ),
-        (
-            'Where do price and review text go?',
-            'Set price, discount, review quote, rating, and logo in the editor. Use only real approved reviews, word for word.',
-        ),
-        (
-            'Which libraries start this workflow?',
-            'Open The Artoo Swipe File, Meta Ad Library, Sprites Ads Library, Foreplay, ProvenHits, Adspy, and Motion Creative Strategy Library. Keep structure only.',
-        ),
-    ]
-    for _question, answer in faqs:
-        guard(f'<p>{answer}</p>')
     entries = [(L.resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in LIBRARY_SLUGS]
     PAGE['json'] = {
         'prompts': PROMPTS,
@@ -595,9 +575,6 @@ def build(B):
     }
     md_parts = [
         L.html_to_markdown(body),
-        '## FAQ',
-        '',
-        L.faq_markdown(faqs),
         sources_markdown(),
     ]
     markdown = re.sub(r'\n{3,}', '\n\n', '\n\n'.join(md_parts)).strip() + '\n'
@@ -609,8 +586,7 @@ def build(B):
     return body, [
         L.item_list('Static ad libraries that start this playbook', entries),
         howto_schema(),
-        L.faq_schema(faqs),
-    ], markdown, L.faq_html(faqs, 'FAQ')
+    ], markdown, ''
 
 
 PAGE = {
