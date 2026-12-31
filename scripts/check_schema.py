@@ -247,6 +247,12 @@ assert about.select_one('nav.top-nav a[href="/prompts/"]')
 assert about.select_one('footer.site-footer a[href="/prompts/"]')
 assert home.select_one('nav[aria-label=More] a[href="/prompts/"]')
 assert home.select_one('footer.studio-footer a[href="/prompts/"]')
+assert about.select_one('nav.top-nav a[href="/workflows/"]')
+assert about.select_one('footer.site-footer a[href="/workflows/"]')
+assert home.select_one('nav[aria-label=More] a[href="/workflows/"]')
+assert home.select_one('footer.studio-footer a[href="/workflows/"]')
+assert SITE+'/workflows/' in llms
+assert SITE+'/workflows/' in locations
 lastmods=[node.text for node in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod')]
 assert len(lastmods)==len(locations)
 w3c_date=re.compile(r'^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2}))?$')

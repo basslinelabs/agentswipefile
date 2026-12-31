@@ -118,7 +118,11 @@
   },
   "/guides/ai-ugc-ad-workflow/": {
     "published": "2026-12-25",
-    "modified": "2026-12-25"
+    "modified": "2026-12-31"
+  },
+  "/guides/static-meta-ad-workflow/": {
+    "published": "2026-12-31",
+    "modified": "2026-12-31"
   },
   "/guides/higgsfield-mcp/": {
     "published": "2026-12-26",

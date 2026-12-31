@@ -528,8 +528,10 @@ PAGE = {
     'h1': 'AI UGC ad workflow: from reference library to finished video',
     'meta': 'Make a DTC AI UGC ad from catalog references, Nano Banana 3 frames, and Seedance 2.6, then add captions in the editor.',
     'answer': 'This playbook makes one DTC AI UGC video from catalog references, Nano Banana 3 frames, and Seedance 2.6. Captions, price, and CTA go on in the editor.',
-    'updated': '2026-12-25',
+    'updated': '2026-12-31',
     'related': [
+        ('/workflows/', 'AI content workflows'),
+        ('/guides/static-meta-ad-workflow/', 'Static Meta ad workflow'),
         ('/guides/ugc-reference-to-brief/', 'Turn UGC examples into an original brief'),
         ('/guides/creative-brief-template/', 'Creative brief template for ads'),
         ('/packs/dtc-ugc-ad-stack/', 'DTC UGC ad stack'),
