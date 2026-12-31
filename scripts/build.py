@@ -64,6 +64,8 @@ def known_guide_slugs(guides):
  import sms_marketing_examples
  sms=sms_marketing_examples.PATH.strip('/').split('/')
  if len(sms)==2 and sms[0]=='guides':slugs.add(sms[1])
+ import examples_pages
+ slugs.update(examples_pages.SLUGS)
  return slugs
 
 def validate_page_figure(page,figure):
@@ -897,7 +899,16 @@ def resource_pages():
   explain=mobbin_sections(r) if r['slug']=='mobbin' else ''
   import review
   review_block,faqs=review.review_html(r, related)
-  body=f'<div class="page-width">{breadcrumbs(crumb)}</div>{hero}{glance_html(r)}{explain}{review_block}<div class="resource-detail-layout r-main page-width"><div>{best}{pricing}{brief}{starter_prompts.section_html(r,icon("copy",16))}</div>{sources}</div>{foot}<section class="related-section page-width"><div class="section-heading"><div><h2>Related</h2></div></div><div class="resource-grid related-grid">{"".join(card(s) for s in related)}</div></section>'
+  related_guides=''
+  if r['slug']!='darkugc':
+   import alternatives_pages
+   import examples_pages
+   pairs=[]
+   for href,label in alternatives_pages.RELATED.get(r['slug'],[])+examples_pages.RELATED.get(r['slug'],[]):
+    if (href,label) not in pairs:pairs.append((href,label))
+   if pairs:
+    related_guides='<ul class="related-guides">'+''.join(f'<li><a href="{E(href)}">{E(label)}</a></li>' for href,label in pairs)+'</ul>'
+  body=f'<div class="page-width">{breadcrumbs(crumb)}</div>{hero}{glance_html(r)}{explain}{review_block}<div class="resource-detail-layout r-main page-width"><div>{best}{pricing}{brief}{starter_prompts.section_html(r,icon("copy",16))}</div>{sources}</div>{foot}<section class="related-section page-width"><div class="section-heading"><div><h2>Related</h2></div></div><div class="resource-grid related-grid">{"".join(card(s) for s in related)}</div>{related_guides}</section>'
   doc_title,meta,page_name,headline,body=apply_resource_seo(r,body)
   if r['slug'] in mentioned:
    links=', '.join(f'<a href="{E(href)}">{E(label)}</a>' for href,label in mentioned[r['slug']])
@@ -1143,6 +1154,11 @@ GUIDE_GROUPS=(
   '/guides/what-is-a-swipe-file/',
   '/guides/facebook-ad-examples/',
   '/guides/creative-brief-template/',
+  '/guides/email-marketing-examples/',
+  '/guides/tiktok-ad-examples/',
+  '/guides/ugc-ad-examples/',
+  '/guides/saas-landing-page-examples/',
+  '/guides/social-media-ad-examples/',
  )),
  ('Connect your agent',(
   '/guides/design-inspiration-mcp/',
@@ -1265,6 +1281,9 @@ def guide_source(slug):
  landing=ROOT/'scripts'/'landing_pages.py'
  if needle in landing.read_text(encoding='utf-8'):
   return landing
+ examples=ROOT/'scripts'/'examples_pages.py'
+ if needle in examples.read_text(encoding='utf-8'):
+  return examples
  return None
 
 def pack_members(slug):
@@ -1399,7 +1418,11 @@ def main():
  shutil.copytree(ROOT/'assets',OUT/'assets',dirs_exist_ok=True)
  import landing_pages
  import sms_marketing_examples
+ import alternatives_pages
+ import examples_pages
  sms_marketing_examples.install(landing_pages)
+ alternatives_pages.install(landing_pages)
+ examples_pages.install(landing_pages)
  home();category_pages();collection_pages();resource_pages();agent_pages();skill_page();guide_cards=guide_pages();guide_cards+=landing_pages.publish(sys.modules[__name__]);write_guide_index(guide_cards);info_pages();brand_page();growth_pages();built_with_page();built_with.append_guide_notes(OUT,RES,SITE)
  starter_prompts.publish_hub(write,layout,crumb_schema,breadcrumbs,RES,CATEGORIES,icon('copy',16),SITE)
  public_fields=['collections','sectionTypes','subcategories','workflow','slug','name','url','outboundUrl','description','categories','kind','bestFor','editorialNote','pricing','access','agentPrompt','checkedAt','sourceStatus','image','icon','featured']

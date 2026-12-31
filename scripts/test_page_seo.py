@@ -50,6 +50,11 @@ class PageSeoTests(unittest.TestCase):
             '/guides/ai-ugc-ad-workflow/',
             '/guides/higgsfield-mcp/',
             '/guides/skills-sh-malware/',
+            '/guides/email-marketing-examples/',
+            '/guides/tiktok-ad-examples/',
+            '/guides/ugc-ad-examples/',
+            '/guides/saas-landing-page-examples/',
+            '/guides/social-media-ad-examples/',
         }
         self.assertEqual(set(SEO), {LIBRARY, UGC, '/libraries/design/'} | guides)
         for path in guides:
