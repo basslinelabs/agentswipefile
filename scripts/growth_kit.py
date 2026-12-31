@@ -149,6 +149,7 @@ def llms_txt(resources,categories,collections,guides,comparisons=None):
   '## Guides',
   '',
   f'- [Field notes]({SITE}/guides/): short research guides.',
+  f'- [Workflows]({SITE}/workflows/): end-to-end AI content workflows from catalog references.',
  ]
  for entry in guides:
   lines.append(llms_guide_line(entry))
