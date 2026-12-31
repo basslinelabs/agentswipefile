@@ -1683,14 +1683,14 @@
       "id": "mailcharts",
       "name": "MailCharts",
       "url": "https://agentswipefile.com/resources/mailcharts/",
-      "officialUrl": "https://www.mailcharts.com/",
+      "officialUrl": "https://www.validity.com/",
       "markdownUrl": "https://agentswipefile.com/resources/mailcharts.md",
-      "description": "Research brand messaging and campaign journeys to understand email and SMS strategy over time.",
-      "kind": "Messaging intelligence library",
+      "description": "mailcharts.com now opens Validity, an email platform for deliverability and campaign decisions.",
+      "kind": "Email success platform",
       "bestFor": [
-        "Lifecycle campaign research",
-        "Retail messaging patterns",
-        "Email and SMS comparisons"
+        "Inbox placement and reputation",
+        "Campaign performance signals",
+        "Email program decisions"
       ],
       "categories": [
         "emails",
@@ -1700,16 +1700,16 @@
       "collections": [],
       "tags": [],
       "pricing": "",
-      "pricingSourceUrl": "https://www.mailcharts.com/pricing?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=mailcharts",
+      "pricingSourceUrl": "https://www.validity.com/?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=mailcharts",
       "access": [
         {
           "label": "Browser",
-          "url": "https://www.mailcharts.com/",
+          "url": "https://www.validity.com/",
           "status": "public"
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-12-31"
     },
     {
       "id": "marketing-mcp",
@@ -2379,10 +2379,10 @@
       "id": "saasframe-email-flows",
       "name": "SaaSFrame Email Flows",
       "url": "https://agentswipefile.com/resources/saasframe-email-flows/",
-      "officialUrl": "https://www.saasframe.io/email/flows",
+      "officialUrl": "https://www.saasframe.io/search-screens?format=email",
       "markdownUrl": "https://agentswipefile.com/resources/saasframe-email-flows.md",
-      "description": "A focused SaaSFrame collection for studying SaaS email journeys and lifecycle sequences.",
-      "kind": "SaaS email-flow library",
+      "description": "Browse SaaS email screens for welcome, onboarding, verification, and newsletter messages.",
+      "kind": "SaaS email library",
       "bestFor": [
         "SaaS welcome sequences",
         "Onboarding email research",
@@ -2395,16 +2395,16 @@
       "collections": [],
       "tags": [],
       "pricing": "",
-      "pricingSourceUrl": "https://www.saasframe.io/email/flows?utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=saasframe-email-flows",
+      "pricingSourceUrl": "https://www.saasframe.io/search-screens?format=email&utm_source=agentswipefile&utm_medium=referral&utm_campaign=pricing&utm_content=saasframe-email-flows",
       "access": [
         {
           "label": "Browser",
-          "url": "https://www.saasframe.io/email/flows",
+          "url": "https://www.saasframe.io/search-screens?format=email",
           "status": "public"
         }
       ],
       "reviewBeforeInstalling": false,
-      "lastChecked": "2026-10-21"
+      "lastChecked": "2026-12-31"
     },
     {
       "id": "ui-sources",

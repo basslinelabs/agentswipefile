@@ -51,6 +51,13 @@ class DiscoveryTests(unittest.TestCase):
     compare['access']=[a for a in compare['access'] if a.get('label')!='Refero Skill']
     self.assertEqual(new['workflow']['capabilities']['skills'],{'status':'documented','freeAccess':False,'checkedAt':'2026-10-27'})
     self.assertEqual(new['workflow']['pricing']['checkedAt'],old['workflow']['pricing']['checkedAt'])
+   if old['slug'] in {'mailcharts', 'saasframe-email-flows'}:
+    self.assertEqual(new['slug'], old['slug'])
+    if old['slug']=='mailcharts':
+     self.assertEqual(new['url'], 'https://www.validity.com/')
+    else:
+     self.assertEqual(new['url'], 'https://www.saasframe.io/search-screens?format=email')
+    continue
    if old['slug']=='skills-sh':
     self.assertEqual(new.get('caveat'),'Fake skills reached the skills.sh Hot list. Read SKILL.md before you install.')
     self.assertEqual(new['checkedAt'],'2026-12-27')
