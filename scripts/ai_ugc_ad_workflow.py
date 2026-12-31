@@ -155,10 +155,6 @@ def catalog_link(slug):
     return f'<a href="/resources/{slug}/">{_lp().E(record["name"])}</a>'
 
 
-def catalog_price(slug):
-    return _lp().E(_lp().resource(slug).get('pricing') or '')
-
-
 def guard(fragment):
     if '\u2014' in fragment:
         raise SystemExit('ai-ugc-ad-workflow copy contains an em dash')
@@ -202,28 +198,32 @@ def body_html():
         ('Seedance 2.5', 'Still listed and supported, 4 to 30s, 480p to 4K', code('dreamina-seedance-2-5-260628'), src('S-BP-MODELS')),
         ('Nano Banana', 'Nano Banana 3, announced by Google DeepMind ' + when('2026-12-08', 'Dec 8, 2026'), code('gemini-nano-banana-3'), src('S-GEMINI-IMG') + ', ' + src('X-GDM')),
         ('Older Nano Banana', 'Nano Banana 2.1, Nano Banana 2, Nano Banana Pro, Nano Banana (legacy) still listed', code('gemini-nano-banana-2.1') + ', ' + code('gemini-3.1-flash-image') + ', ' + code('gemini-3-pro-image') + ', ' + code('gemini-2.5-flash-image'), src('S-GEMINI-IMG')),
-        ('Kling', 'Kling 4.5 Preview, ' + when('2026-12-14', 'Dec 14, 2026'), '', src('S-KLING')),
         ('Google video', 'Gemini Omni Flash 1.2 (GA ' + when('2026-11-05', 'Nov 5, 2026') + '). Veo 3.1 Preview in the Gemini API shut down ' + when('2026-10-22', 'Oct 22, 2026'), code('gemini-omni-1.2-flash'), src('S-GEMINI-VIDEO') + ', ' + src('S-OMNI')),
         ('HeyGen', 'HeyGen Avatar 6', code('heygen-avatar-6'), src('S-HEYGEN')),
-        ('Higgsfield', 'Genjutsu (Motion Transfer, Object Swap)', '', src('S-GENJUTSU')),
     ],
     'Current model names, versions, and IDs.',
 )}
+<h3>Other current video models</h3>
+<ul>
+<li>Kling 4.5 Preview, {when('2026-12-14', 'Dec 14, 2026')}. {src('S-KLING')}.</li>
+<li>Higgsfield Genjutsu, Motion Transfer and Object Swap. {src('S-GENJUTSU')}.</li>
+</ul>
 <h3>Specs for this playbook</h3>
 {table(
-    ('Spec', 'Seedance 2.6', 'Seedance 2.6 Flash', 'Nano Banana 3'),
+    ('Spec', 'Seedance 2.6', 'Seedance 2.6 Flash'),
     [
-        ('Length', '4 to 30s', '4 to 30s', ''),
-        ('Resolution', '720p, 1080p, 4K', '480p, 720p, 1080p', '1K, 2K, 4K, 8K'),
-        ('Aspect ratios', '21:9, 16:9, 4:3, 1:1, 3:4, 9:16, adaptive', 'same', '1:8 to 8:1, custom pixel sizes'),
-        ('References', 'up to 30 images, 10 videos, 10 audio clips', 'up to 10 images, 5 videos, 5 audio clips', 'up to 14 reference images'),
-        ('Audio', 'generate_audio option; 11 languages', 'same', ''),
-        ('Modes', 'text, first frame, first and last frame, reference, edit, extend', 'same', 'generate, edit, mask edit, layers'),
-        ('Frame rate', '24 fps', '24 fps', ''),
-        ('Price (API list)', '16:9, 5s, no video input: 720p $1.264, 1080p $3.110, 4K $5.054 per video', '16:9, 5s: 480p $0.250, 720p $0.508, 1080p $1.021 per video (list, before 20% limited offer)', '$0.0336 per 1K image, $0.0504 per 2K, $0.113 per 4K'),
+        ('Length', '4 to 30s', '4 to 30s'),
+        ('Resolution', '720p, 1080p, 4K', '480p, 720p, 1080p'),
+        ('Aspect ratios', '21:9, 16:9, 4:3, 1:1, 3:4, 9:16, adaptive', 'same'),
+        ('References', 'up to 30 images, 10 videos, 10 audio clips', 'up to 10 images, 5 videos, 5 audio clips'),
+        ('Audio', 'generate_audio option; 11 languages', 'same'),
+        ('Modes', 'text, first frame, first and last frame, reference, edit, extend', 'same'),
+        ('Frame rate', '24 fps', '24 fps'),
+        ('Price (API list)', '16:9, 5s, no video input: 720p $1.264, 1080p $3.110, 4K $5.054 per video', '16:9, 5s: 480p $0.250, 720p $0.508, 1080p $1.021 per video (list, before 20% limited offer)'),
     ],
-    'Seedance 2.6, Seedance 2.6 Flash, and Nano Banana 3 specs.',
+    'Seedance 2.6 and Seedance 2.6 Flash specs.',
 )}
+<p>Nano Banana 3 image specs: 1K, 2K, 4K, 8K; aspect ratios 1:8 to 8:1 and custom pixel sizes; up to 14 reference images; generate, edit, mask edit, and layers. API list price: $0.0336 per 1K image, $0.0504 per 2K, $0.113 per 4K. Sources: {src('S-NB3-CLOUD')}, {src('S-GEMINI-IMG')}, {src('S-GEMINI-PRICE')}.</p>
 <p>Sources: {src('S-BP-MODELS')}, {src('S-BP-TUT')}, {src('S-BP-PRICE')}, {src('S-NB3-CLOUD')}, {src('S-GEMINI-IMG')}, {src('S-GEMINI-PRICE')}.</p>
 <p>BytePlus prices are token based. The per-video figures are BytePlus examples at 16:9 and 5 seconds. A 9:16 clip has the same pixel count as 16:9 at the same resolution tier.</p>
 <p>Flash 20% off runs {when('2026-12-22', 'Dec 22, 2026')} to {when('2027-01-14', 'Jan 14, 2027')} for individual users, and to {when('2027-01-31', 'Jan 31, 2027')} for enterprise (UTC+8). Source: {src('S-BP-PRICE')}.</p>
@@ -232,24 +232,24 @@ def body_html():
 </section>'''
 
     chain_rows = [
-        ('1', catalog_link('tiktok-creative-center-top-ads'), 'Find short-form hooks and pacing by market and style', catalog_price('tiktok-creative-center-top-ads'), '<a href="/resources/tiktok-creative-center-top-ads/">Catalog listing</a>'),
-        ('1', catalog_link('ugc-formats'), 'Search TikTok and Instagram brand posts by hook, style, brand. View counts and transcripts', catalog_price('ugc-formats'), '<a href="/resources/ugc-formats/">Catalog listing</a>'),
-        ('1', catalog_link('meta-ad-library'), 'Check which competitor ads are running now', catalog_price('meta-ad-library'), '<a href="/resources/meta-ad-library/">Catalog listing</a>'),
-        ('1', catalog_link('billo-creative-insider'), 'Creator-ad hooks and demo ideas', catalog_price('billo-creative-insider'), '<a href="/resources/billo-creative-insider/">Catalog listing</a>'),
-        ('1', catalog_link('hookest'), 'Hook references and patterns', catalog_price('hookest'), '<a href="/resources/hookest/">Catalog listing</a>'),
-        ('1', catalog_link('monroe') + ', ' + catalog_link('darkugc') + ', ' + catalog_link('foreplay'), 'More creator references and saving boards', '', '<a href="/libraries/ugc/">UGC library</a>'),
-        ('2', 'A multimodal chat model (ChatGPT or Claude)', 'Turn the reference into a beat sheet and scripts', '', src('X-MAXX')),
-        ('3', 'Nano Banana 3', 'Character sheet, product sheet, start frame, static hooks', '$0.0336 per 1K image (API)', src('S-GEMINI-PRICE')),
-        ('3', 'Seedream 5.0 lite, pro, or flash', 'Character image that BytePlus trusts as a Seedance face input', '', src('S-BP-PORTRAIT')),
-        ('4', 'Seedance 2.6 Flash', 'Draft hooks and takes', 'see price table', src('S-BP-PRICE')),
-        ('4', 'Seedance 2.6', 'Final render, edit, extend', 'see price table', src('S-BP-PRICE')),
-        ('4', 'Gemini Omni Flash 1.2, Kling 4.5 Preview, HeyGen Avatar 6', 'Alternatives for talking clips', '', src('S-OMNI') + ', ' + src('S-KLING') + ', ' + src('S-HEYGEN')),
-        ('5', 'CapCut, Premiere, or a similar editor', 'Captions, price, CTA, cuts', '', src('X-BEATAPI')),
-        ('5', 'Platform AI labels', 'TikTok AIGC label, Meta AI info', 'Free', src('S-TT-POLICY') + ', ' + src('S-META-AI')),
+        ('1', catalog_link('tiktok-creative-center-top-ads'), 'Find short-form hooks and pacing by market and style', '<a href="/resources/tiktok-creative-center-top-ads/">Catalog listing</a>'),
+        ('1', catalog_link('ugc-formats'), 'Search TikTok and Instagram brand posts by hook, style, brand. View counts and transcripts', '<a href="/resources/ugc-formats/">Catalog listing</a>'),
+        ('1', catalog_link('meta-ad-library'), 'Check which competitor ads are running now', '<a href="/resources/meta-ad-library/">Catalog listing</a>'),
+        ('1', catalog_link('billo-creative-insider'), 'Creator-ad hooks and demo ideas', '<a href="/resources/billo-creative-insider/">Catalog listing</a>'),
+        ('1', catalog_link('hookest'), 'Hook references and patterns', '<a href="/resources/hookest/">Catalog listing</a>'),
+        ('1', catalog_link('monroe') + ', ' + catalog_link('darkugc') + ', ' + catalog_link('foreplay'), 'More creator references and saving boards', '<a href="/libraries/ugc/">UGC library</a>'),
+        ('2', 'A multimodal chat model (ChatGPT or Claude)', 'Turn the reference into a beat sheet and scripts', src('X-MAXX')),
+        ('3', 'Nano Banana 3', 'Character sheet, product sheet, start frame, static hooks', src('S-GEMINI-PRICE')),
+        ('3', 'Seedream 5.0 lite, pro, or flash', 'Character image that BytePlus trusts as a Seedance face input', src('S-BP-PORTRAIT')),
+        ('4', 'Seedance 2.6 Flash', 'Draft hooks and takes', src('S-BP-PRICE')),
+        ('4', 'Seedance 2.6', 'Final render, edit, extend', src('S-BP-PRICE')),
+        ('4', 'Gemini Omni Flash 1.2, Kling 4.5 Preview, HeyGen Avatar 6', 'Alternatives for talking clips', src('S-OMNI') + ', ' + src('S-KLING') + ', ' + src('S-HEYGEN')),
+        ('5', 'CapCut, Premiere, or a similar editor', 'Captions, price, CTA, cuts', src('X-BEATAPI')),
+        ('5', 'Platform AI labels', 'TikTok AIGC label, Meta AI info', src('S-TT-POLICY') + ', ' + src('S-META-AI')),
     ]
     chain = f'''<section><h2>Full chain</h2>
 <p>Catalog listings stay reference libraries. Generation tools are named as workflow steps.</p>
-{table(('Step', 'Library, tool, or model', 'Role', 'Access or price', 'Source'), chain_rows, 'Five-step chain from references to a finished ad.')}
+{table(('Step', 'Library, tool, or model', 'Role', 'Source'), chain_rows, 'Five-step chain from references to a finished ad.')}
 </section>'''
 
     step1 = f'''<section><h2>Step 1: Pull winning references</h2>
@@ -454,6 +454,10 @@ def body_html():
 
     fragment = job + models + chain + step1 + step2 + step3 + step4 + step5 + limits + sources
     guard(fragment)
+    for cell in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', fragment, flags=re.S):
+        text = re.sub(r'<[^>]+>', '', cell).strip()
+        if not text or text in {'-', '—', '–', 'n/a', 'N/A', 'NA'}:
+            raise SystemExit('ai-ugc-ad-workflow table has a blank or placeholder cell')
     return fragment
 
 
@@ -474,26 +478,6 @@ def sources_markdown():
 def build(B):
     L = _lp()
     body = body_html()
-    faqs = [
-        (
-            'Which model makes the character frames?',
-            'Nano Banana 3 is the default character and keyframe step. Use gemini-nano-banana-3 at 9:16 and 2K.',
-        ),
-        (
-            'Can I send a Nano Banana 3 face to the BytePlus Seedance API?',
-            'BytePlus blocks direct uploads of real human faces. Make the face in Seedream 5.0 on ModelArk, or run Nano Banana 3 in Dreamina, CapCut, Arcads, or Higgsfield.',
-        ),
-        (
-            'Where do captions and prices go?',
-            'Add captions, price, and CTA in the editor after the video model finishes. Generated price text warps.',
-        ),
-        (
-            'Which libraries start this workflow?',
-            'Open TikTok Creative Center Top Ads, UGC Formats, Meta Ad Library, Billo Creative Insider, and Hookest. Keep structure only.',
-        ),
-    ]
-    for _question, answer in faqs:
-        guard(f'<p>{answer}</p>')
     entries = [(L.resource(slug)['name'], B.SITE + f'/resources/{slug}/') for slug in LIBRARY_SLUGS]
     PAGE['json'] = {
         'prompts': PROMPTS,
@@ -504,9 +488,6 @@ def build(B):
     }
     md_parts = [
         L.html_to_markdown(body),
-        '## FAQ',
-        '',
-        L.faq_markdown(faqs),
         sources_markdown(),
     ]
     markdown = re.sub(r'\n{3,}', '\n\n', '\n\n'.join(md_parts)).strip() + '\n'
@@ -515,7 +496,7 @@ def build(B):
             raise SystemExit(f'ai-ugc-ad-workflow markdown is missing prompt {key}')
         if text.splitlines()[0] not in body:
             raise SystemExit(f'ai-ugc-ad-workflow HTML is missing prompt {key}')
-    return body, [L.item_list('UGC libraries that start this playbook', entries), L.faq_schema(faqs)], markdown, L.faq_html(faqs, 'FAQ')
+    return body, [L.item_list('UGC libraries that start this playbook', entries)], markdown, ''
 
 
 PAGE = {
