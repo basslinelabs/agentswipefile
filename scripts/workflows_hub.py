@@ -6,7 +6,7 @@ PATH = '/workflows/'
 TITLE = 'AI content workflows'
 H1 = 'AI content workflows'
 LEAD = 'End-to-end AI content workflows that start from real creative reference libraries.'
-META = 'End-to-end AI content workflows that start from real creative reference libraries in the catalog.'
+META = 'Two live playbooks turn catalog reference libraries into finished ads: AI UGC video ads and static Meta ads, with models, settings, and prompts.'
 PLAYBOOKS = (
     {
         'name': 'AI UGC ad workflow',

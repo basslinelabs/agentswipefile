@@ -119,6 +119,41 @@ def _plan_label(name):
     return label
 
 
+def _monthly_primary(price, billing):
+    """True when the plan price is the monthly rate, not a yearly equivalent."""
+    price = price or ''
+    billing = billing or ''
+    if re.search(r'\bequivalent\b', price, re.I):
+        return False
+    compact = compact_amount(price)
+    if '/mo' not in compact or '/yr' in compact:
+        return False
+    return bool(re.match(r'\s*monthly\b', billing, re.I))
+
+
+def _alternate_cycle(price, billing):
+    """Alternate billed rate named beside a monthly plan price."""
+    if not _monthly_primary(price, billing):
+        return ''
+    yearly = re.search(
+        r'\$\d[\d,]*(?:\.\d+)?(?:/(?:user|seat|editor|member))?/month billed yearly',
+        billing or '',
+        re.I,
+    )
+    if yearly:
+        return compact_amount(re.sub(r'\s+billed yearly$', '', yearly.group(0), flags=re.I)) + ' billed yearly'
+    quarterly = re.search(
+        r'\$\d[\d,]*(?:\.\d+)?/month(?: equivalent)? with quarterly(?: payment| billing)?',
+        billing or '',
+        re.I,
+    )
+    if quarterly:
+        amount = re.sub(r'\s+equivalent\b', '', quarterly.group(0), flags=re.I)
+        amount = re.sub(r'\s+with quarterly(?: payment| billing)?$', '', amount, flags=re.I)
+        return compact_amount(amount) + ' billed quarterly'
+    return ''
+
+
 def _billing_note(price, billing):
     price = price or ''
     billing = billing or ''
@@ -126,6 +161,11 @@ def _billing_note(price, billing):
     if '/yr' in compact or 'quarter' in compact.lower():
         return ''
     if re.search(r'option also listed|alternative', billing, re.I):
+        return ''
+    # A monthly list price stays monthly when billing only names another cycle.
+    if _monthly_primary(price, billing):
+        return ''
+    if re.search(r'\b(?:were not|not in the captured)\b', billing, re.I):
         return ''
     if QUARTERLY.search(billing) and not YEARLY.search(billing):
         return 'quarterly'
@@ -202,6 +242,9 @@ def _paid_line(plan):
             amount = compact_amount(re.sub(r'\s+yearly$', '', yearly_rate.group(0), flags=re.I))
             yearly_total = _yearly_total(price, billing)
             amount = f'{amount} ({yearly_total})' if yearly_total else f'{amount} (billed yearly)'
+        alternate = _alternate_cycle(price, billing)
+        if alternate and alternate not in amount:
+            amount = f'{amount}, or {alternate}'
         note = _billing_note(price, billing)
         if note and note not in amount and f'({note})' not in amount and '/yr' not in amount:
             amount = f'{amount} ({note})'

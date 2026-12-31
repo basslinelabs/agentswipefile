@@ -28,7 +28,7 @@ SOURCES = [
     {'id': 'S-IDEO-46', 'label': 'Ideogram 4.6', 'url': 'https://ideogram.ai/models/4.6/'},
     {'id': 'S-BFL-NOTES', 'label': 'Black Forest Labs release notes', 'url': 'https://docs.bfl.ai/release-notes'},
     {'id': 'S-BFL-31', 'label': 'FLUX 3.1 Image', 'url': 'https://docs.bfl.ai/flux_3_1/flux31_image_overview'},
-    {'id': 'S-BP-MODELS', 'label': 'BytePlus ModelArk model list', 'url': 'https://docs.byteplus.com/docs/en/modelark/model-list'},
+    {'id': 'S-BP-MODELS', 'label': 'BytePlus ModelArk model list', 'url': 'https://docs.byteplus.com/en/docs/ModelArk/model-list'},
     {'id': 'S-META-FB-FEED', 'label': 'Meta Ads Guide, Facebook Feed image ads', 'url': 'https://www.facebook.com/business/ads-guide/update/image/facebook-feed'},
     {'id': 'S-META-IG-FEED', 'label': 'Meta Ads Guide, Instagram Feed image ads', 'url': 'https://www.facebook.com/business/ads-guide/update/image/instagram-feed'},
     {'id': 'S-META-IG-STORIES', 'label': 'Meta Ads Guide, Instagram Stories image ads', 'url': 'https://www.facebook.com/business/ads-guide/update/image/instagram-story'},
