@@ -12,6 +12,7 @@ OUT = Path(os.environ.get('BUILD_DIR', str(ROOT / 'dist')))
 SITE = 'https://agentswipefile.com'
 RESOURCES = {r['slug']: r for r in json.loads((ROOT / 'data/resources.json').read_text())}
 SEO = json.loads((ROOT / 'data/resource-seo.json').read_text())
+META = json.loads((ROOT / 'data/resource-meta.json').read_text())
 OVERRIDES = ('impeccable', 'mobbin', 'taste-skill', 'remotion', 'penpot', 'mcp-for-blender', 'darkugc')
 SAMPLE = ('bassline', 'refero', 'posts-design', 'hyperframes', 'awesome-mcp-servers')
 NO_MCP = ('impeccable', 'taste-skill', 'remotion')
@@ -134,7 +135,9 @@ class ResourceSeoTests(unittest.TestCase):
             soup, webpage, article, about = page(slug)
             self.assertEqual(soup.title.get_text(), expected_default_title(record['name']), slug)
             self.assertEqual(soup.h1.get_text(), record['name'], slug)
-            self.assertEqual(soup.select_one('meta[name="description"]')['content'], record['description'], slug)
+            expected_meta = META.get(slug) or record['description']
+            self.assertEqual(soup.select_one('meta[name="description"]')['content'], expected_meta, slug)
+            self.assertEqual(soup.select_one('meta[property="og:description"]')['content'], expected_meta, slug)
             self.assertEqual(webpage['name'], record['name'] + ' resource guide', slug)
             self.assertEqual(article['headline'], record['name'] + ': reference guide and agent brief', slug)
             self.assertEqual(about['name'], record['name'], slug)

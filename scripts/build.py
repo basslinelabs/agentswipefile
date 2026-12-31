@@ -133,7 +133,23 @@ def load_page_seo(guides):
   if 'description' in entry and len(entry['description'])>155:raise SystemExit(f'data/page-seo.json {page} description is {len(entry["description"])} characters')
  return raw
 
+def load_resource_meta():
+ """Optional per-slug meta description. Used only for HTML meta tags."""
+ path=ROOT/'data/resource-meta.json'
+ if not path.exists():return {}
+ raw=json.loads(path.read_text())
+ if not isinstance(raw,dict):raise SystemExit('data/resource-meta.json must be an object keyed by resource slug')
+ by_slug={r['slug']:r for r in RES}
+ for slug,meta in raw.items():
+  if slug not in by_slug:raise SystemExit(f'data/resource-meta.json has unknown slug {slug}')
+  if not isinstance(meta,str) or not meta.strip():raise SystemExit(f'data/resource-meta.json {slug} must be text')
+  if not meta.startswith(by_slug[slug]['name']):raise SystemExit(f'data/resource-meta.json {slug} must start with the resource name')
+  if not 140<=len(meta)<=158:raise SystemExit(f'data/resource-meta.json {slug} is {len(meta)} characters')
+  if '\u2014' in meta:raise SystemExit(f'data/resource-meta.json {slug} contains an em dash')
+ return raw
+
 RESOURCE_SEO=load_resource_seo()
+RESOURCE_META=load_resource_meta()
 TODAY=date.today().isoformat()
 E=lambda x:html.escape(str(x),quote=True)
 CATEGORIES={
@@ -827,7 +843,7 @@ def apply_resource_seo(r,body):
  """Apply a search override without changing pages that are not in the map."""
  seo=RESOURCE_SEO.get(r['slug'])
  doc_title=None
- meta=r['description']
+ meta=RESOURCE_META.get(r['slug']) or r['description']
  page_name=r['name']+' resource guide'
  headline=r['name']+': reference guide and agent brief'
  if not seo:return doc_title,meta,page_name,headline,body
@@ -1293,7 +1309,8 @@ def sitemap_lastmod(path):
  if len(parts)==2 and parts[0]=='resources':
   stamp=resource_stamp(next((resource for resource in RES if resource['slug']==parts[1]),None))
   extra=git_committed_at(ROOT/'data'/'resource-seo.json') if parts[1] in RESOURCE_SEO else ''
-  return later_stamp(stamp, extra) or TODAY
+  meta_extra=git_committed_at(ROOT/'data'/'resource-meta.json') if parts[1] in RESOURCE_META else ''
+  return later_stamp(stamp, extra, meta_extra) or TODAY
  if len(parts)==2 and parts[0]=='libraries':
   stamp=newest_stamp([resource for resource in RES if parts[1] in resource['categories']])
   entry=PAGE_SEO.get(path) or {}
