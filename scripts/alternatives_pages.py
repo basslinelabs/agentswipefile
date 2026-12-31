@@ -26,7 +26,6 @@ SPECS = [
             'sprites-ads-library', 'the-artoo-swipe-file', 'adspy', 'provenhits',
         ],
         'lead': 'Foreplay is a paid-social research board with a free trial, documented MCP, and a documented API.',
-        'compare': 'The table keeps Foreplay in the first row, then libraries that save ads, show live ads, or research hooks.',
         'picks': [
             ('Meta Ad Library', 'meta-ad-library', 'you need the live Meta ad and the advertiser, free to open.'),
             ('Swipekit', 'swipekit', 'the job is saving ads into boards, folders, and tags.'),
@@ -55,17 +54,16 @@ SPECS = [
         'deck': 'Really Good Emails beside catalog email libraries for campaigns, brands, and journeys.',
         'peers': [
             'really-good-emails', 'email-love', 'milled', 'email-inspire',
-            'mailcharts', 'klaviyo-flow-library', 'saasframe-email-flows',
+            'panoramata', 'swipe-worthy', 'trendtrack',
         ],
         'lead': 'Really Good Emails organizes email design inspiration around welcome messages, launches, newsletters, and lifecycle moments.',
-        'compare': 'The table keeps Really Good Emails first, then archives that cover brand history, journeys, or flow structure.',
         'picks': [
             ('Email Love', 'email-love', 'you want campaign journeys plus a free MCP with an account.'),
             ('Milled', 'milled', 'the job is a brand newsletter archive and seasonal timing.'),
             ('Email Inspire', 'email-inspire', 'you are comparing message layouts across brand campaigns.'),
-            ('MailCharts', 'mailcharts', 'you need lifecycle research across email and SMS.'),
-            ('Klaviyo Flow Library', 'klaviyo-flow-library', 'the brief is a welcome, cart, or post-purchase sequence.'),
-            ('SaaSFrame Email Flows', 'saasframe-email-flows', 'the product is SaaS and the job is onboarding email.'),
+            ('Panoramata', 'panoramata', 'you need email beside SMS and ads for one brand.'),
+            ('Swipe-Worthy', 'swipe-worthy', 'you want annotated copy structure, not only the visual.'),
+            ('TrendTrack', 'trendtrack', 'you want ecommerce email and hook research in one tool.'),
         ],
         'related': [
             ('/libraries/emails/', 'Email library'),
@@ -89,7 +87,6 @@ SPECS = [
             'mailcharts', 'panoramata', 'swipe-worthy',
         ],
         'lead': 'Milled is a brand email archive for promotional timing, messaging, offers, and visual treatments.',
-        'compare': 'The table keeps Milled first, then galleries that cover the same campaign job from another angle.',
         'picks': [
             ('Really Good Emails', 'really-good-emails', 'you want emails grouped by welcome, launch, or newsletter.'),
             ('Email Love', 'email-love', 'you need the customer journey around each campaign.'),
@@ -120,7 +117,6 @@ SPECS = [
             'bigspy', 'pipiads', 'minea', 'trendtrack', 'provenhits',
         ],
         'lead': 'Adspy at adspy.sh researches public Meta and Google ads, plus organic TikTok, YouTube, and Instagram posts, through MCP.',
-        'compare': 'The table keeps Adspy first, then spy tools, swipe boards, and the official Meta library.',
         'picks': [
             ('Foreplay', 'foreplay', 'you want a research board with a free trial and documented MCP.'),
             ('GetHookd', 'gethookd', 'the job is Meta ad references and hook research.'),
@@ -150,17 +146,16 @@ SPECS = [
         'deck': 'DarkUGC beside catalog UGC libraries for app videos, hooks, and creator formats.',
         'peers': [
             'darkugc', 'ugc-formats', 'inspicado', 'monroe',
-            'hookest', 'billo-creative-insider', 'tiktok-creative-center-top-ads',
+            'tiktok-one-content-suite', 'pipiads', 'minea',
         ],
         'lead': 'DarkUGC is an app UGC video library you browse by brand, creator, and creative format.',
-        'compare': 'The table keeps DarkUGC first, then libraries that hold creator videos, hooks, or official TikTok ads.',
         'picks': [
             ('UGC Formats', 'ugc-formats', 'you need TikTok and Instagram posts by hook, style, brand, and creator.'),
             ('Inspicado', 'inspicado', 'the job is creator video ads for a similar app, with a free library.'),
             ('Monroe', 'monroe', 'you want creator posts connected to brands, by platform and format.'),
-            ('Hookest', 'hookest', 'the brief starts with opening hooks for short-form scripts.'),
-            ('Billo Creative Insider', 'billo-creative-insider', 'you need UGC script ideas and product demonstration references.'),
-            ('TikTok Creative Center Top Ads', 'tiktok-creative-center-top-ads', 'you want official TikTok ad examples by market and creative style.'),
+            ('TikTok One Content Suite', 'tiktok-one-content-suite', 'you need creator-led brand content and a route to authorized ad use.'),
+            ('PiPiADS', 'pipiads', 'the brief covers TikTok and Meta-oriented ad creatives.'),
+            ('Minea', 'minea', 'you need ecommerce ads tied to the product behind them.'),
         ],
         'related': [
             ('/libraries/ugc/', 'UGC examples'),
@@ -208,7 +203,6 @@ def build_for(spec):
         body = (
             f'<section class="compare-section"><h2>Comparison</h2>'
             f'<p>{catalog_tables.E(spec["lead"])}</p>'
-            f'<p>{catalog_tables.E(spec["compare"])}</p>'
             f'{table}'
             f'<p>Open a listing for the full record: {links}.</p></section>'
             f'<section><h2>Pick a library</h2>{_pick_html(spec["picks"])}</section>'
@@ -217,7 +211,6 @@ def build_for(spec):
         markdown = '\n\n'.join([
             '## Comparison',
             spec['lead'],
-            spec['compare'],
             catalog_tables.table_md(records, catalog_tables.ALT_COLUMNS),
             'Listings: ' + ', '.join(f'/resources/{slug}/' for slug in spec['peers']),
             '## Pick a library',

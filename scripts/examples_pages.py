@@ -22,14 +22,13 @@ SPECS = [
         'answer': 'Really Good Emails, Milled, and Email Love hold real email marketing examples you can browse by campaign job, brand, or journey.',
         'deck': 'Catalog email libraries for campaign examples, brand archives, and lifecycle journeys.',
         'peers': [
-            'really-good-emails', 'milled', 'email-love', 'email-inspire',
+            'really-good-emails', 'milled', 'email-love',
             'mailcharts', 'klaviyo-flow-library', 'saasframe-email-flows', 'inboox-ai',
         ],
         'filters': {
             'really-good-emails': 'Welcome, launches, newsletters, lifecycle',
             'milled': 'Brand campaigns and seasonal timing',
             'email-love': 'Campaigns and customer journeys',
-            'email-inspire': 'Brand campaigns and message layouts',
             'mailcharts': 'Lifecycle campaigns, email and SMS',
             'klaviyo-flow-library': 'Welcome, cart, post-purchase flows',
             'saasframe-email-flows': 'SaaS welcome and onboarding sequences',
@@ -43,9 +42,8 @@ SPECS = [
             'Use Email Love when the surrounding journey matters more than one isolated send.',
             'Keep three original links, then draft a new message in your brand voice.',
         ],
-        'workflow_note': 'Campaign-job notes sit on',
-        'workflow_href': '/guides/email-inspiration-by-campaign/',
-        'workflow_label': 'Email inspiration by campaign',
+        'workflow_html': 'For examples sorted by campaign type, see <a href="/guides/email-inspiration-by-campaign/">Email inspiration by campaign</a>.',
+        'workflow_md': 'For examples sorted by campaign type, see Email inspiration by campaign: /guides/email-inspiration-by-campaign/',
         'ugc_workflow': False,
         'related': [
             ('/libraries/emails/', 'Email library'),
@@ -83,11 +81,10 @@ SPECS = [
             'Open TikTok Creative Center Top Ads and set the market and creative style.',
             'Use the Commercial Content Library when you need the advertiser record.',
             'Search UGC Formats by hook, style, brand, or creator for nearby brand posts.',
-            'Write a new script from your product facts. Keep creator footage out of the draft.',
+            'Write a new script from your product facts.',
         ],
-        'workflow_note': 'A catalog reference can go through generation with',
-        'workflow_href': '/guides/ai-ugc-ad-workflow/',
-        'workflow_label': 'AI UGC ad workflow',
+        'workflow_html': 'Turn a reference into a finished ad with the <a href="/guides/ai-ugc-ad-workflow/">AI UGC ad workflow</a>.',
+        'workflow_md': 'Turn a reference into a finished ad with the AI UGC ad workflow: /guides/ai-ugc-ad-workflow/',
         'ugc_workflow': True,
         'related': [
             ('/libraries/ads/', 'Ads library'),
@@ -108,17 +105,19 @@ SPECS = [
         'answer': 'UGC Formats, DarkUGC, and Billo Creative Insider hold real UGC ad examples by hook, brand, creator, and format.',
         'deck': 'Catalog UGC libraries for creator ads, app videos, hooks, and product demonstrations.',
         'peers': [
-            'ugc-formats', 'darkugc', 'billo-creative-insider', 'monroe',
-            'inspicado', 'hookest', 'tiktok-creative-center-top-ads',
+            'ugc-formats', 'darkugc', 'billo-creative-insider', 'hookest',
+            'tiktok-creative-center-top-ads', 'tiktok-commercial-content-library',
+            'motion-creative-strategy-library', 'meta-ad-library',
         ],
         'filters': {
             'ugc-formats': 'Hook, style, brand, and creator',
             'darkugc': 'Brand, creator, and creative format',
             'billo-creative-insider': 'Hooks, demonstrations, and briefs',
-            'monroe': 'Brand, platform, and format',
-            'inspicado': 'Creator video ads for a similar app',
             'hookest': 'Opening hooks',
             'tiktok-creative-center-top-ads': 'Market and creative style',
+            'tiktok-commercial-content-library': 'Advertiser and commercial content',
+            'motion-creative-strategy-library': 'Ad formats and brand creative strategies',
+            'meta-ad-library': 'Advertiser and live Meta ads',
         },
         'lead': 'UGC ad examples are creator-style videos you study before you write a new script.',
         'compare': 'UGC Formats searches TikTok and Instagram brand posts. DarkUGC groups app videos by brand, creator, and format.',
@@ -128,9 +127,8 @@ SPECS = [
             'Open DarkUGC when the brief is an app video grouped by brand or format.',
             'Note the opening, the product reveal, and the close, then write an original shot list.',
         ],
-        'workflow_note': 'Take the brief through generation with',
-        'workflow_href': '/guides/ai-ugc-ad-workflow/',
-        'workflow_label': 'AI UGC ad workflow',
+        'workflow_html': 'Turn the brief into a finished video with the <a href="/guides/ai-ugc-ad-workflow/">AI UGC ad workflow</a>.',
+        'workflow_md': 'Turn the brief into a finished video with the AI UGC ad workflow: /guides/ai-ugc-ad-workflow/',
         'ugc_workflow': True,
         'related': [
             ('/libraries/ugc/', 'UGC examples'),
@@ -171,9 +169,8 @@ SPECS = [
             'Use SaaSFrame when you need marketing pages with filtering and search.',
             'Keep three live URLs, then brief an original page from your product facts.',
         ],
-        'workflow_note': 'Section-level references sit in',
-        'workflow_href': '/libraries/websites/',
-        'workflow_label': 'Website libraries',
+        'workflow_html': 'For hero, pricing and other single sections, browse <a href="/libraries/websites/">Website libraries</a>.',
+        'workflow_md': 'For hero, pricing and other single sections, browse Website libraries: /libraries/websites/',
         'ugc_workflow': False,
         'related': [
             ('/libraries/websites/', 'Website libraries'),
@@ -213,9 +210,8 @@ SPECS = [
             'Open TikTok Creative Center Top Ads for short-form ads by market and style.',
             'Save three comparable ads, then brief a new creative from your offer and claims.',
         ],
-        'workflow_note': 'When the social ad is a UGC video, continue with',
-        'workflow_href': '/guides/ai-ugc-ad-workflow/',
-        'workflow_label': 'AI UGC ad workflow',
+        'workflow_html': 'When the social ad is a UGC video, use the <a href="/guides/ai-ugc-ad-workflow/">AI UGC ad workflow</a>.',
+        'workflow_md': 'When the social ad is a UGC video, use the AI UGC ad workflow: /guides/ai-ugc-ad-workflow/',
         'ugc_workflow': True,
         'related': [
             ('/libraries/ads/', 'Ads library'),
@@ -247,10 +243,7 @@ def build_for(spec):
         records = _records(L.RES, spec['peers'])
         table = catalog_tables.table_html(records, catalog_tables.EX_COLUMNS, spec['filters'])
         steps = ''.join(f'<li>{catalog_tables.E(step)}</li>' for step in spec['steps'])
-        workflow = (
-            f'<p>{catalog_tables.E(spec["workflow_note"])} '
-            f'<a href="{spec["workflow_href"]}">{catalog_tables.E(spec["workflow_label"])}</a>.</p>'
-        )
+        workflow = f'<p>{spec["workflow_html"]}</p>'
         links = ', '.join(
             f'<a href="/resources/{slug}/">{catalog_tables.E(L.resource(slug)["name"])}</a>'
             for slug in spec['peers']
@@ -272,7 +265,7 @@ def build_for(spec):
             'Listings: ' + ', '.join(f'/resources/{slug}/' for slug in spec['peers']),
             '## Use as a reference',
             '\n'.join(f'{i}. {step}' for i, step in enumerate(spec['steps'], 1)),
-            f'{spec["workflow_note"]} {spec["workflow_href"]}',
+            spec['workflow_md'],
         ]) + '\n'
         return body, [L.item_list(spec['h1'], entries)], markdown, ''
     return build
