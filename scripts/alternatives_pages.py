@@ -54,16 +54,16 @@ SPECS = [
         'deck': 'Really Good Emails beside catalog email libraries for campaigns, brands, and journeys.',
         'peers': [
             'really-good-emails', 'email-love', 'milled', 'email-inspire',
-            'panoramata', 'swipe-worthy', 'trendtrack',
+            'trendtrack', 'klaviyo-flow-library', 'saasframe-email-flows',
         ],
         'lead': 'Really Good Emails organizes email design inspiration around welcome messages, launches, newsletters, and lifecycle moments.',
         'picks': [
             ('Email Love', 'email-love', 'you want campaign journeys plus a free MCP with an account.'),
             ('Milled', 'milled', 'the job is a brand newsletter archive and seasonal timing.'),
             ('Email Inspire', 'email-inspire', 'you are comparing message layouts across brand campaigns.'),
-            ('Panoramata', 'panoramata', 'you need email beside SMS and ads for one brand.'),
-            ('Swipe-Worthy', 'swipe-worthy', 'you want annotated copy structure, not only the visual.'),
             ('TrendTrack', 'trendtrack', 'you want ecommerce email and hook research in one tool.'),
+            ('Klaviyo Flow Library', 'klaviyo-flow-library', 'the brief is a welcome, cart, or post-purchase sequence.'),
+            ('SaaSFrame Email Flows', 'saasframe-email-flows', 'the product is SaaS and the job is onboarding email.'),
         ],
         'related': [
             ('/libraries/emails/', 'Email library'),
@@ -83,17 +83,17 @@ SPECS = [
         'answer': 'Really Good Emails, Email Love, and MailCharts are the closest Milled alternatives for lifecycle galleries, journeys, and campaign history.',
         'deck': 'Milled beside catalog email libraries for brand archives, journeys, and lifecycle research.',
         'peers': [
-            'milled', 'really-good-emails', 'email-love', 'email-inspire',
-            'mailcharts', 'panoramata', 'swipe-worthy',
+            'milled', 'really-good-emails', 'email-love', 'mailcharts',
+            'panoramata', 'swipe-worthy', 'inboox-ai',
         ],
         'lead': 'Milled is a brand email archive for promotional timing, messaging, offers, and visual treatments.',
         'picks': [
             ('Really Good Emails', 'really-good-emails', 'you want emails grouped by welcome, launch, or newsletter.'),
             ('Email Love', 'email-love', 'you need the customer journey around each campaign.'),
             ('MailCharts', 'mailcharts', 'you are comparing email and SMS strategy over time.'),
-            ('Email Inspire', 'email-inspire', 'the task is brand campaign research and layout comparison.'),
             ('Panoramata', 'panoramata', 'you need email beside SMS and ads for one brand.'),
             ('Swipe-Worthy', 'swipe-worthy', 'you want annotated copy structure, not only the visual.'),
+            ('Inboox.ai', 'inboox-ai', 'you want email-template discovery and campaign layouts.'),
         ],
         'related': [
             ('/libraries/emails/', 'Email library'),
