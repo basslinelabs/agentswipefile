@@ -4,6 +4,8 @@ Catalog rows come from data/resources.json. Generation tools are named as
 workflow steps, not catalog listings. Specs and prices cite the linked sources.
 """
 from pathlib import Path
+import html
+import json
 import re
 
 PATH = '/guides/static-meta-ad-workflow/'
@@ -133,6 +135,23 @@ serum_c1-proof_h1_9x16_20270104
 serum_c3-pain_h1_1x1_20270104''',
 }
 
+VISUALS = json.loads(
+    (ROOT / 'data' / 'playbooks' / 'static-meta-ad-workflow-visuals.json').read_text()
+)
+FIGURES = {
+    image['file']: image
+    for section in VISUALS['steps'].values()
+    for image in section['images']
+}
+EXTRA_PROMPTS = json.loads(
+    (ROOT / 'data' / 'playbooks' / 'static-meta-ad-workflow-prompts.json').read_text()
+)
+EXTRA_BY_KEY = {item['key']: item for item in EXTRA_PROMPTS}
+for item in EXTRA_PROMPTS:
+    if item['key'] in PROMPTS:
+        raise SystemExit(f"duplicate prompt key: {item['key']}")
+    PROMPTS[item['key']] = item['text']
+
 
 def _lp():
     import landing_pages
@@ -153,6 +172,25 @@ def pre(key):
 
 def copy_btn(key):
     return f'<button class="button button-white" type="button" data-copy-target="prompt-{key}" data-copy-kind="snippet">Copy prompt</button>'
+
+
+def figure(filename):
+    image = FIGURES[filename]
+    E = _lp().E
+    slug = filename.removesuffix('.webp')
+    return (
+        f'<figure class="page-figure playbook-figure" id="figure-{slug}">'
+        f'<img src="{E(image["sitePath"])}" loading="lazy" decoding="async" '
+        f'width="{image["width"]}" height="{image["height"]}" '
+        f'alt="{E(image["alt"])}">'
+        f'<figcaption>{E(image["caption"])}</figcaption>'
+        '</figure>'
+    )
+
+
+def extra_prompt(key):
+    label = _lp().E(EXTRA_BY_KEY[key]['label'])
+    return f'<p><strong>{label}</strong></p>' + pre(key) + copy_btn(key)
 
 
 def when(iso, label):
@@ -249,6 +287,8 @@ def body_html():
 )}
 <p>Sources: {src('S-GEMINI-IMG')}, {src('S-NB3-CLOUD')}, {src('S-GEMINI-PRICE')}, {src('S-OAI-IMG')}.</p>
 <p>Nano Banana 3 lists 4:5 and 9:16 as native aspect ratios. Generate each ratio directly.</p>
+{figure('00-model-docs.webp')}
+{extra_prompt('plan_settings')}
 <p>GPT-Image-2.6 custom sizes must be multiples of 16. The ratio sits between 1:3 and 3:1. No edge over 3840 px. Total pixels run from 655,360 to 8,294,400. Source: {src('S-OAI-IMG')}.</p>
 <p>1080 is not a multiple of 16. Generate 4:5 at 1024x1280 or 1440x1808, then resize to 1440x1800 on export.</p>
 <p>GPT-Image-2.6 has a separate complexity setting: low, medium, or high, default high. Higher complexity can help with dense text and complex layouts. Source: {src('S-OAI-IMG')}.</p>
@@ -277,18 +317,32 @@ def body_html():
     ]
     chain = f'''<section><h2>Full chain</h2>
 <p>Catalog listings stay reference libraries. Generation tools are named as workflow steps.</p>
+{figure('00-full-chain.webp')}
 {table(('Step', 'Library, tool, or model', 'Role', 'Source'), chain_rows, 'Five-step chain from static references to a finished ad set.')}
 </section>'''
 
     step1 = f'''<section><h2>Step 1: Pull winning static references</h2>
 <p>Collect 10 to 15 static ads in your niche. Log each hook, layout, offer, and proof. {src('X-ADRIANO')} starts the same way: pull 15 active image ads in the niche, top-ranked per advertiser, running 30+ days.</p>
 <p>{src('X-MIKE-MONID')} fed Claude Code one competitor Meta Ad Library link and a product mockup. The run returned 32 static ads.</p>
+{extra_prompt('search_terms')}
 <ol>
 <li>Open {catalog_link('the-artoo-swipe-file')}. Filter DTC static ads by format and awareness level. Full browsing asks for an email and agreement to receive Artoo messages.</li>
 <li>Open {catalog_link('meta-ad-library')} for 3 to 5 competitor brands. Keep image ads only. Note the start date and how many versions share the same creative. Active status does not prove profit.</li>
+</ol>
+{figure('01-meta-ad-library.webp')}
+<ol start="3">
 <li>Open {catalog_link('sprites-ads-library')} to compare hooks and CTAs across platforms.</li>
+</ol>
+{figure('01-sprites-ads-library.webp')}
+<ol start="4">
 <li>Use {catalog_link('provenhits')} to sort a niche by days running and version count, then read the hook, angle, and offer.</li>
+</ol>
+{figure('01-provenhits.webp')}
+<ol start="5">
 <li>Save the set in {catalog_link('foreplay')}, keeping source, format, hook, and reason for saving together. If your agent works in Claude or Codex, {catalog_link('adspy')} reads a brand\'s public Meta ads through MCP.</li>
+</ol>
+{figure('01-foreplay.webp')}
+<ol start="6">
 <li>Use {catalog_link('motion-creative-strategy-library')} to name the format and the audience angle.</li>
 </ol>
 {table(
@@ -306,6 +360,7 @@ def body_html():
     ],
     'Fields to log for each static reference.',
 )}
+{extra_prompt('log_references')}
 <p>Keep structure only. The reference brand photos, logo, wording, reviews, and claims stay with that brand. {catalog_link('provenhits')} gives the same advice: rebuild the angle with your own logo, colors, and offer.</p>
 </section>'''
 
@@ -327,10 +382,13 @@ def body_html():
 )}
 <p>{src('X-OLIM')} ranks a discount slapped on a product photo as the weakest type. The stronger types target a desire, an avatar, or a pain point.</p>
 <p>{src('X-STREUR')} asks for native pattern interrupts such as fake weather maps, search bars, receipts, or handwritten notes. Skip generic discount banners.</p>
+{figure('02-motion-formats.webp')}
 <h3>Extraction prompt</h3>
 <p>Template assembled for this playbook from the breakdown fields in {src('X-ADRIANO')} and the signal table above.</p>
 {pre('extract')}
 {copy_btn('extract')}
+{figure('02-reference-extraction.webp')}
+{extra_prompt('pattern_summary')}
 <h3>Concept prompt</h3>
 <p>Template assembled for this playbook. The 12-word cap on image text follows {src('X-ADRIANO')}.</p>
 {pre('concept')}
@@ -340,6 +398,8 @@ def body_html():
 <li>If someone reads only the biggest text, they should still get the message. Source: {src('X-HIERARCHY')}.</li>
 <li>Keep headlines short. {src('X-VIOLET')} aims for 3 to 5 words and says 8+ words asks the reader to work.</li>
 </ul>
+{figure('02-angle-and-headlines.webp')}
+{extra_prompt('angle_headlines')}
 </section>'''
 
     step3 = f'''<section><h2>Step 3: Generate the base ads in Nano Banana 3</h2>
@@ -353,15 +413,21 @@ def body_html():
 {pre('product')}
 {copy_btn('product')}
 <p>Start from real product photos.</p>
+<p>The example below uses DAILY SERUM, a fictional 30 ml serum. Its starting product image was generated in Nano Banana 3.</p>
+{figure('03-product-sheet.webp')}
+{extra_prompt('product_check')}
 <h3>Base ad, 4:5 master, text rendered by the model</h3>
 <p>Attach the product sheet, your logo file, and the reference ad for this concept, for layout only. Template assembled for this playbook.</p>
 {pre('master_text')}
 {copy_btn('master_text')}
+{figure('03-master-rendered-text.webp')}
+{figure('03-prompt-anatomy.webp')}
 <p>Google guidance: when generating text for an image, first generate the text, then ask for an image with the text. Source: {src('S-GEMINI-IMG')}. Step 2 writes the text before this prompt uses it.</p>
 <h3>Base ad, 4:5 master, text added in the editor</h3>
 <p>Use this route when the ad carries a price, a discount, a review quote, or small print. Template assembled for this playbook.</p>
 {pre('master_editor')}
 {copy_btn('master_editor')}
+{figure('03-editor-background.webp')}
 <p>Then add the logo, headline, price, review, and CTA as text layers in Figma, Canva, or Photoshop. {src('X-OMA')} makes product shots with Nano Banana and Figma.</p>
 <h3>Placement versions, 1:1 and 9:16</h3>
 <p>Once the 4:5 master passes QA, attach it and ask for the other ratios. Template assembled for this playbook.</p>
@@ -369,11 +435,20 @@ def body_html():
 {copy_btn('placement')}
 <p>The 9:16 margins follow Meta safe zone guidance for Stories and Reels. Leave roughly 14% of the top, 35% of the bottom, and 6% on each side free of text, logos, or key creative.</p>
 <p>Sources: {src('S-META-IG-STORIES')}, {src('S-META-IG-REELS')}, {src('S-META-FB-STORIES')}.</p>
+{figure('03-placement-safe-zones.webp')}
 <h3>Fix one thing</h3>
 <p>Nano Banana 3 supports conversational edits and mask edits. Source: {src('S-NB3-CLOUD')}. Change one element per follow-up.</p>
 <p>{src('X-MIKE-LAYERS')} describes the old problem. A good ad with one small flaw meant re-prompting the whole image.</p>
 {pre('fix')}
 {copy_btn('fix')}
+{extra_prompt('move_headline')}
+{figure('03-fix-first-edit.webp')}
+<p>These three edits to the serum ad each changed one thing. Attach the previous image for each edit.</p>
+{extra_prompt('fix_overlap')}
+{figure('03-fix-before-after.webp')}
+{extra_prompt('remove_panel')}
+{figure('03-fix-empty-panel.webp')}
+{extra_prompt('fix_label')}
 </section>'''
 
     step4 = f'''<section><h2>Step 4: Text, layers, variants, and copy</h2>
@@ -390,11 +465,14 @@ def body_html():
     ],
     'Where to set each text element on a static ad.',
 )}
+{figure('04-editor-text-added.webp')}
+{extra_prompt('editor_layout')}
 <h3>Layer route in Nano Banana 3</h3>
 <p>Nano Banana 3 layer decomposition splits one image into 3 to 6 full-canvas PNG layers in one request. Layer 0 is the inpainted background. Layers 1 to N are each foreground subject, prop, or graphic element on a transparent PNG at its original position. Source: {src('S-GEMINI-IMG')}.</p>
 <p>It runs on the v1beta API. Set mime_type to image/png, and leave background unset or auto. Practitioners use this to move, resize, recolor, or rewrite parts of a static ad. Sources: {src('X-MIKE-LAYERS')}, {src('X-MIKE-LAYERS-2')}, {src('X-LORENZO')}.</p>
 {pre('layers')}
 {copy_btn('layers')}
+{figure('04-layer-plan.webp')}
 <p>Then stack the layers in Figma or Photoshop. Replace the generated headline layer with a real text layer in your brand font if any letter is off.</p>
 <h3>Variant matrix</h3>
 {table(
@@ -408,10 +486,14 @@ def body_html():
 )}
 <p>Launch set: 4 concepts x 3 headlines = 12 creatives in 4:5. Add 1:1 and 9:16 for the 4 lead headlines, for 8 more files, 20 files in total.</p>
 <p>The minimum set is 4 concepts x 3 ratios = 12 files. Change one axis at a time. A headline test keeps the image fixed. A format test keeps the promise fixed.</p>
+{extra_prompt('headline_variant')}
+{figure('04-headline-variants.webp')}
+{extra_prompt('format_variant')}
 <h3>Naming</h3>
 <p>Template naming scheme for this playbook.</p>
 {pre('naming')}
 {copy_btn('naming')}
+{figure('04-file-naming.webp')}
 <p>Use the same name as the ad name in Ads Manager. Results then map back to the concept, headline, and ratio.</p>
 <h3>Ad copy</h3>
 <p>Write primary text and headline per concept. Facebook Feed recommends primary text of 50 to 150 characters and a headline of 27 characters. Instagram Feed lists primary text of 125 characters and a headline of 40 characters. Sources: {src('S-META-FB-FEED')}, {src('S-META-IG-FEED')}.</p>
@@ -419,6 +501,8 @@ def body_html():
 {pre('copy')}
 {copy_btn('copy')}
 <p>Match the landing page headline to the promise on the image. Source: {src('X-ADRIANO')}.</p>
+{figure('04-ad-copy.webp')}
+{extra_prompt('match_landing')}
 </section>'''
 
     step5 = f'''<section><h2>Step 5: Export, upload, QA, compliance</h2>
@@ -440,6 +524,8 @@ def body_html():
 <li>Export PNG for flat color and text-heavy ads, JPG for photo-heavy ads.</li>
 <li>Name each file with the naming scheme above.</li>
 </ol>
+{figure('05-export-sizes.webp')}
+{extra_prompt('export_list')}
 <h3>Upload in Meta Ads Manager</h3>
 <ol>
 <li>Create the campaign and ad set, then create one ad per concept and headline.</li>
@@ -449,6 +535,8 @@ def body_html():
 <li>Open the placement previews and check each ratio: text inside the safe zones, nothing covered by the profile icon or CTA.</li>
 <li>Use the file name as the ad name.</li>
 </ol>
+{figure('05-upload-plan.webp')}
+{extra_prompt('upload_sheet')}
 <h3>QA before launch</h3>
 {table(
     ('Check', 'Fail sign', 'Fix'),
@@ -466,6 +554,9 @@ def body_html():
     ],
     'QA checks for a generated static ad.',
 )}
+{figure('05-qa-checklist.webp')}
+{extra_prompt('qa_images')}
+{extra_prompt('fix_safe_zone')}
 <h3>Compliance</h3>
 {table(
     ('Rule', 'What it says', 'What to do in the ad'),
@@ -476,6 +567,8 @@ def body_html():
     ],
     'Disclosure rules for AI-made static ads.',
 )}
+{figure('05-compliance-check.webp')}
+{extra_prompt('compliance_check')}
 </section>'''
 
     limits = f'''<section><h2>Limitations</h2>
@@ -547,15 +640,53 @@ def howto_schema():
         ('Text, layers, variants, and copy', 'Set price, reviews, and logo in the editor. Write headlines, variants, and ad copy.'),
         ('Export, upload, QA, compliance', 'Export Meta sizes, assign placements in Ads Manager, then QA and expect the AI info label.'),
     ]
+    step_ids = ('step-1', 'step-2', 'step-3', 'step-4', 'step-5')
     return {
         '@type': 'HowTo',
         'name': 'Static Meta ad workflow',
         'description': PAGE['answer'],
         'step': [
-            {'@type': 'HowToStep', 'position': index, 'name': name, 'text': text}
+            {
+                '@type': 'HowToStep',
+                'position': index,
+                'name': name,
+                'text': text,
+                'image': VISUALS['steps'][step_ids[index - 1]]['images'][0]['url'],
+            }
             for index, (name, text) in enumerate(steps, 1)
         ],
     }
+
+
+def figures_markdown(body, site):
+    held = []
+
+    def stash(match):
+        held.append(match.group(0))
+        return f'\n\n@@PLAYBOOKFIG{len(held) - 1}@@\n\n'
+
+    stripped = re.sub(
+        r'<figure class="page-figure playbook-figure"[\s\S]*?</figure>',
+        stash,
+        body,
+    )
+    markdown = _lp().html_to_markdown(stripped)
+
+    def restore(match):
+        block = held[int(match.group(1))]
+        alt = re.search(r'\balt="([^"]*)"', block)
+        src = re.search(r'<img\b[^>]*\bsrc="([^"]*)"', block)
+        cap = re.search(r'<figcaption>([\s\S]*?)</figcaption>', block)
+        url = html.unescape(src.group(1))
+        if url.startswith('/'):
+            url = site + url
+        image_alt = html.unescape(alt.group(1)).replace('[', '\\[').replace(']', '\\]')
+        parts = [f'![{image_alt}]({url})']
+        if cap:
+            parts.append(_lp().plain(cap.group(1)))
+        return '\n\n'.join(parts)
+
+    return re.sub(r'@@PLAYBOOKFIG(\d+)@@', restore, markdown)
 
 
 def build(B):
@@ -572,9 +703,24 @@ def build(B):
             'feed1x1': '2048x2048',
             'storiesReels9x16': '1440x2560',
         },
+        'visuals': [
+            {
+                'stepId': sid,
+                'heading': section['heading'],
+                'images': [
+                    {
+                        **{key: image[key] for key in ('url', 'width', 'height', 'alt', 'caption', 'source')},
+                        **({'callouts': image['callouts']} if image.get('callouts') else {}),
+                    }
+                    for image in section['images']
+                ],
+            }
+            for sid, section in VISUALS['steps'].items()
+        ],
+        'imageGenerations': VISUALS['generations'],
     }
     md_parts = [
-        L.html_to_markdown(body),
+        figures_markdown(body, B.SITE),
         sources_markdown(),
     ]
     markdown = re.sub(r'\n{3,}', '\n\n', '\n\n'.join(md_parts)).strip() + '\n'

@@ -1,0 +1,135 @@
+[
+  {
+    "stepId": "model-check",
+    "key": "plan_settings",
+    "label": "Plan the generation set",
+    "placement": "In Model check, after the paragraph starting \"Nano Banana 3 lists 4:5 and 9:16\" (line 251) and its figure.",
+    "text": "Turn my static ad concepts into a generation plan for Nano Banana 3.\nConcepts: [paste concepts]. Placements: [Facebook Feed, Instagram Feed, Instagram Stories, Instagram Reels].\nFor each concept list the product sheet, the 4:5 master, and any 1:1 or 9:16 version.\nModel text route: headline, subline, and CTA only.\nEditor route: any ad with a price, discount, promo code, review quote, or small print.\nSet every generation to 2K. Feed: 4:5, exported at 1440 x 1800. Stories and Reels: 9:16, exported at 1440 x 2560. Square: 1:1, 2048 x 2048.\nReturn one table: concept, ratio, route, reference images to attach, export size."
+  },
+  {
+    "stepId": "step-1",
+    "key": "search_terms",
+    "label": "Build the reference search list",
+    "placement": "In Step 1, after the opening paragraphs and before the ordered list (line 286).",
+    "text": "My product: [product], sold to [buyer], in [country].\nDirect competitors: [list].\nWrite a search list for Meta Ad Library and the other ad libraries:\n- 3 to 5 competitor brand names\n- 3 searches for the product category\n- 3 searches for the buyer's problem, in the words the buyer uses\nSet country to [country], ad status to Active ads, and media type to Images.\nAim for 10 to 15 static ads, with no more than 3 ads from one advertiser."
+  },
+  {
+    "stepId": "step-1",
+    "key": "log_references",
+    "label": "Log and shortlist saved ads",
+    "placement": "In Step 1, after the reference fields table (ending line 308).",
+    "text": "Attached are screenshots of static ads. Here are their source links and the start dates or days running I recorded:\n[paste one line per ad]\nFill one row per ad with: source link, start date or days running, versions, format, hook copied word for word, layout zones from top to bottom, offer, proof, and ratio.\nWrite \"not shown\" when a field is missing from the screenshot. Do not guess dates or counts.\nThen pick 10 to 15 ads that cover different formats. Mark ads that repeat the same creative.\nGive each saved ad one sentence on why to keep its structure. Treat long running time as a signal to review the ad, not as proof that it sells."
+  },
+  {
+    "stepId": "step-2",
+    "key": "pattern_summary",
+    "label": "Compare repeated patterns",
+    "placement": "In Step 2, after the Extraction prompt's copy button (line 333) and the 02-reference-extraction.webp figure.",
+    "text": "Here is my extraction of [N] static ads:\n[paste extraction table]\nGroup the ads by format. For each group give the count and the rows included.\nFor each of the 3 most repeated layout patterns, write the zones in reading order and name where the product, headline, proof, offer, and CTA sit.\nPoint out formats that are missing from my set.\nEnd with 3 layout patterns I can reuse for [my product], each described as a structure with every reference brand, wording, and claim removed."
+  },
+  {
+    "stepId": "step-2",
+    "key": "angle_headlines",
+    "label": "Write angles and headline variants",
+    "placement": "In Step 2, after the Concept prompt's guidance list (line 342) and the 02-angle-and-headlines.webp figure.",
+    "text": "Product: [product and one-sentence description].\nBuyer: [buyer]. Situation when they see the ad: [moment or problem].\nApproved claims: [list]. Words and claims to avoid: [list].\nFor each of these 4 concepts, give one angle and one promise:\n[paste concept names and formats]\nFor each angle write 3 headlines of 3 to 5 words each:\n- H1: state the main promise directly\n- H2: put the buyer in the moment they use the product\n- H3: name the product and the action\nKeep the same promise across all 3 headlines for one concept.\nGive the word count beside each headline. Cut any headline that adds a claim outside the approved list."
+  },
+  {
+    "stepId": "step-3",
+    "key": "product_check",
+    "label": "Check the product sheet",
+    "placement": "In Step 3, after the sentence \"Start from real product photos.\" (line 355) and the 03-product-sheet.webp figure.",
+    "text": "Image 1 is my original product photo. Image 2 is the product sheet generated from it.\nCompare every panel of image 2 with image 1: shape, proportions, color, cap or closure, label position, and label text.\nCopy the label text from each panel exactly as it appears.\nReturn a table with panel, difference, and pass or fix.\nIf a panel fails, write one edit prompt that fixes the most important difference and keeps every other detail the same."
+  },
+  {
+    "stepId": "step-3",
+    "key": "move_headline",
+    "label": "Move the headline above the product",
+    "placement": "In Step 3 under Fix one thing, after the existing Fix prompt's copy button (line 376), immediately before 03-fix-first-edit.webp.",
+    "text": "Keep everything the same, but move the headline up into the empty area above the bottle, below the logo.\nKeep the product label text and all headline text exactly as they are."
+  },
+  {
+    "stepId": "step-3",
+    "key": "fix_overlap",
+    "label": "Fix an overlap",
+    "placement": "In Step 3, between 03-fix-first-edit.webp and 03-fix-before-after.webp.",
+    "text": "Keep everything the same, but make the bottle smaller, positioned in the center with the top of its dropper cap clearly below the subline.\nKeep the product label text and all headline text exactly as they are."
+  },
+  {
+    "stepId": "step-3",
+    "key": "remove_panel",
+    "label": "Remove an empty panel",
+    "placement": "In Step 3, between 03-fix-before-after.webp and 03-fix-empty-panel.webp.",
+    "text": "Keep everything the same, but remove the large empty white panel at the bottom and place only the existing CTA button in the bottom center.\nKeep the product label text and all headline text exactly as they are."
+  },
+  {
+    "stepId": "step-3",
+    "key": "fix_label",
+    "label": "Fix the product label",
+    "placement": "In Step 3, after 03-fix-empty-panel.webp and before the end of the section (line 377).",
+    "text": "Edit image 1. Image 2 is the product sheet with the correct label.\nKeep everything the same, but change only the product label to read exactly:\n\"[product name]\"\n\"[size]\"\nMatch the label position, shape, and color in image 2.\nKeep the scene, headline, subline, logo, and CTA exactly as they are."
+  },
+  {
+    "stepId": "step-4",
+    "key": "editor_layout",
+    "label": "Plan editable text layers",
+    "placement": "In Step 4, after the Model text or editor text table (line 392) and the 04-editor-text-added.webp figure.",
+    "text": "Attached is a 4:5 ad background with empty space for text.\nCreate a layer plan for Figma, Canva, or Photoshop on a 1440 x 1800 canvas.\nHeadline: \"[headline]\"\nSubline: \"[subline]\"\nPrice or offer: \"[price or offer, or none]\"\nSmall print: \"[terms, or none]\"\nCTA: \"[CTA]\"\nBrand colors: [hex codes]. Brand fonts: [fonts].\nFor each layer give: layer name, exact text, x and y position, width, font size, font weight, and color.\nPut the headline in the largest type. Keep every element at least [margin] px from the edges and off the product label.\nList the original logo file as its own layer."
+  },
+  {
+    "stepId": "step-4",
+    "key": "headline_variant",
+    "label": "Swap one headline",
+    "placement": "In Step 4 under Variant matrix, after the paragraph starting \"The minimum set\" (line 410) and before 04-headline-variants.webp.",
+    "text": "Keep everything the same, but replace the headline with the new headline below.\nNew headline: \"Start your morning here\"\nKeep the product label text, subline, logo, and CTA exactly as they are."
+  },
+  {
+    "stepId": "step-4",
+    "key": "format_variant",
+    "label": "Adapt a concept to another format",
+    "placement": "In Step 4, after 04-headline-variants.webp and before the Naming heading (line 411).",
+    "text": "My approved ad concept:\n[paste concept]\nKeep this promise: \"[promise]\".\nRewrite it in a different format: [image is the proof / avatar picker / pain callout / native objection-killer / pattern interrupt / text-only offer / caught-on-camera post].\nReturn the new layout from top to bottom, the scene, the product position, and all image text.\nUse 12 words or fewer for the headline. Use only these approved claims and reviews: [list].\nWrite the result so I can paste each field into the 4:5 master prompt."
+  },
+  {
+    "stepId": "step-4",
+    "key": "match_landing",
+    "label": "Match the ad to the landing page",
+    "placement": "In Step 4, after the sentence starting \"Match the landing page headline\" (line 421) and its figure.",
+    "text": "Attached is my ad. Here is the landing page copy:\nHeadline: [headline]\nSubheadline: [subheadline]\nOffer: [offer]\nButton: [button]\nCompare the ad and the page on product, promise, price, offer, and CTA.\nList each mismatch with the ad wording and the page wording side by side.\nThen write a landing page headline that repeats the promise on the ad, and a button label that continues the ad's CTA.\nUse only these approved claims: [list]."
+  },
+  {
+    "stepId": "step-5",
+    "key": "export_list",
+    "label": "Build the export checklist",
+    "placement": "In Step 5 under Export sizes, after the ordered export instructions (line 442) and the 05-export-sizes.webp figure.",
+    "text": "Here are my approved creatives and their ratios:\n[paste list: brand, concept number, format, headline number, ratio, image type]\nDate: [yyyymmdd].\nReturn an export table with one row per file: file name, source size, export size, and PNG or JPG.\nName files [brand]_[concept#]-[format]_[headline#]_[ratio]_[yyyymmdd].\n4:5: resize 1817x2272 to 1440 x 1800.\n9:16: resize 1530x2720 to 1440 x 2560.\n1:1: keep 2048 x 2048.\nUse PNG for flat color and text-heavy ads, JPG for photo-heavy ads.\nFlag duplicate names and lead ads missing a 1:1 or 9:16 file."
+  },
+  {
+    "stepId": "step-5",
+    "key": "upload_sheet",
+    "label": "Prepare the upload sheet",
+    "placement": "In Step 5 under Upload in Meta Ads Manager, after the ordered upload instructions (line 451) and the 05-upload-plan.webp figure.",
+    "text": "Prepare an upload sheet for my Meta ads.\nFiles: [paste file names]\nCopy: [paste primary text, post headline, and Reels text per concept]\nLanding page: [URL]\nReturn one row per concept and headline with: ad name, main 4:5 file, square 1:1 file, Stories and Reels 9:16 file, primary text, post headline, Reels primary text, and landing page URL.\nUse the 4:5 file name without its extension as the ad name. Leave the square or vertical column as \"none\" when that ad has no such file.\nFlag primary text over 125 characters, post headlines over 27 characters, Reels text over 40 characters, and files assigned to the wrong concept."
+  },
+  {
+    "stepId": "step-5",
+    "key": "qa_images",
+    "label": "Run QA on the ad set",
+    "placement": "In Step 5 under QA before launch, after the QA table (line 467) and the 05-qa-checklist.webp figure.",
+    "text": "Attached are my product sheet and the exported ads for this concept: 4:5, 1:1, and 9:16.\nExpected headline: \"[headline]\"\nExpected subline: \"[subline]\"\nExpected price or offer: \"[price or offer, or none]\"\nApproved proof: [list, or none]\nCTA: \"[CTA]\"\nLanding page headline: \"[headline]\"\nCheck each ad for: product match, label spelling, headline spelling, price and offer, invented proof, visual hierarchy, safe zones, readability at phone size, distorted hands or props, and landing page match.\nFor 9:16, fail any text, logo, or key creative in the top 14%, bottom 35%, or 6% on either side. On a 1440 x 2560 file, keep those elements between y=359 and y=1664, and between x=87 and x=1353.\nReturn a table: file, check, pass or fail, what you see, fix.\nFor the first failed check, write one follow-up edit prompt that changes only that element."
+  },
+  {
+    "stepId": "step-5",
+    "key": "fix_safe_zone",
+    "label": "Fix a 9:16 safe zone",
+    "placement": "In Step 5, after the qa_images prompt and before the Compliance heading (line 469).",
+    "text": "The attached 9:16 ad has [element] outside the safe area.\nPlan a corrected layout on a 1440 x 2560 canvas for Figma, Canva, or Photoshop.\nPlace the logo just below the top 14%. Stack the headline, subline, product, and CTA underneath in that order.\nKeep every text element, the logo, the CTA, and the product label between y=359 and y=1664, and between x=87 and x=1353.\nFill the top 14% and bottom 35% with background only.\nReturn the top and bottom y coordinate for each element.\nSet the headline, subline, and CTA as live text, and use the original logo file."
+  },
+  {
+    "stepId": "step-5",
+    "key": "compliance_check",
+    "label": "Check claims and disclosures",
+    "placement": "In Step 5 under Compliance, after the Compliance table (line 478) and the 05-compliance-check.webp figure.",
+    "text": "Attached are the final ads. Here is their ad copy:\n[paste primary text, headlines, and Reels text]\nApproved claims: [paste word for word]\nApproved reviews: [paste word for word, or none]\nList every product claim, review, rating, badge, price, and offer that appears in the images or copy.\nMatch each one against the approved lists, word for word.\nMark it approved, mismatched, or missing, and quote the text.\nFor each mismatch, give the replacement text from the approved list or say to remove it.\nDo not create new reviews, ratings, or claims."
+  }
+]
