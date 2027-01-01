@@ -1155,6 +1155,7 @@ GUIDE_GROUPS=(
   '/guides/ai-lifecycle-email-workflow/',
   '/guides/ai-landing-page-workflow/',
   '/guides/ai-video-product-ad-workflow/',
+  '/guides/ai-app-onboarding-paywall-workflow/',
   '/guides/what-is-a-swipe-file/',
   '/guides/facebook-ad-examples/',
   '/guides/creative-brief-template/',
