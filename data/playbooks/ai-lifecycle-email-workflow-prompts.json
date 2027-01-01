@@ -1,0 +1,142 @@
+[
+  {
+    "stepId": "model-check",
+    "key": "plan_email_images",
+    "label": "Plan the hero image set",
+    "placement": "After the paragraph starting \"Nano Banana 3 is $0.0504\" (line 277) and its figure.",
+    "text": "Plan the images for 13 lifecycle emails: welcome (3), browse abandonment (1), abandoned cart (3), post-purchase (3), win-back (3).\nBrand: [brand]. Colors: [hex codes]. Main product: [product]. Related products: [list].\nAttached product photos: [describe each photo].\nUse Nano Banana 3, gemini-nano-banana-3, at 16:9 and 2K.\nList each unique scene once and say which emails reuse it. Mark text-led emails that need no hero.\nFor each image give: file name, surface, background, props, lighting, product placement, calm area, and alt text."
+  },
+  {
+    "stepId": "step-1",
+    "key": "reference_search",
+    "label": "Choose lifecycle reference categories",
+    "placement": "After the opening paragraph (line 310), before the paragraph about Klaviyo's Claude workflow.",
+    "text": "My store sells [product] to [buyer] at [price]. Competitors: [3 to 5 brands].\nBuild a reference search plan for these 13 emails: Welcome 1 to 3, Browse 1, Cart 1 to 3, Post-purchase 1 to 3, Win-back 1 to 3.\nUse Really Good Emails, Email Love, Milled, Email Inspire, Panoramata, and Swipe-Worthy.\nFor each flow, give the category or search term to open and the detail to look for.\nCollect 3 to 5 references per email position. Return a table with flow, email position, library, search, and what to record."
+  },
+  {
+    "stepId": "step-1",
+    "key": "log_email_references",
+    "label": "Log attached lifecycle email references",
+    "placement": "After the reference fields table (line 337) and the reference log figure, before the paragraph \"Keep structure only.\"",
+    "text": "Attached are [number] screenshots of lifecycle emails. Their library URLs, subject lines, and send dates are below:\n[paste one line per screenshot]\nFor each screenshot, fill one row with:\n- Source link\n- Flow and position\n- Subject line and preview text, word for word\n- Section order, top to bottom\n- Offer\n- Proof\n- CTA text and position\n- Design: image-led or text-led, colors, product photo style\n- Send date\nWrite \"not shown\" for any field the screenshot and my notes do not show.\nGroup the rows by flow."
+  },
+  {
+    "stepId": "step-1",
+    "key": "competitor_cadence",
+    "label": "Read one brand's email cadence",
+    "placement": "After the log_email_references prompt, before the paragraph \"Keep structure only.\"",
+    "text": "Below are the emails from [competitor brand], in date order, from Milled or Panoramata.\n[paste date, channel, subject line, and what the email shows]\nGroup them into welcome, browse, cart, post-purchase, win-back, and campaign emails where the content identifies the flow. Mark unclear emails as unknown.\nFor each lifecycle sequence, list the order of messages and the time between them.\nNote where email and SMS arrive close together.\nDescribe cadence and structure only. Do not copy the brand's wording."
+  },
+  {
+    "stepId": "step-2",
+    "key": "reference_patterns",
+    "label": "Turn the reference log into patterns",
+    "placement": "After copy_btn('flow') (line 386) and the reference patterns figure.",
+    "text": "Here is my reference log: [paste log from Step 1].\nFor each flow, identify the section orders, types of proof, CTA positions, and image styles that repeat.\nCount how many logged references use each pattern.\nThen choose one section order for each of my 13 emails.\nMy brand facts: [brand, product, offers, approved proof].\nReturn one line per email: email name, section order, and the pattern it uses."
+  },
+  {
+    "stepId": "step-2",
+    "key": "winback_timing",
+    "label": "Calculate the win-back start date",
+    "placement": "After the Job of each email table (line 381), before the paragraph starting \"Klaviyo suggests holding back a welcome discount\".",
+    "text": "Calculate when to start my win-back flow.\nMy data comes from customers with at least 2 orders in the last 2 years.\nAverage Time Between Orders values, in days: [paste values].\nAverage these values, add [number] days, and use that as the first delay.\nPost-purchase timing: orders ship [shipping window] and usually arrive [delivery window] after the order.\nReturn the full 13-email timing table with trigger, delay before each email, and cumulative days from the trigger.\nThen flag any two flows that could send the same customer marketing emails within 16 hours."
+  },
+  {
+    "stepId": "step-2",
+    "key": "customer_scenarios",
+    "label": "Trace customers through the flow filters",
+    "placement": "After the reference_patterns prompt, before </section> ends Step 2.",
+    "text": "My lifecycle flow map and filters: [paste].\nTrace these customers through the flows:\n1. A new subscriber who joins [main list] and does not buy.\n2. A subscriber who views [product] and leaves.\n3. A subscriber who views [product], starts checkout, and leaves.\n4. A subscriber who starts checkout, then places an order 2 hours later.\n5. A first-time buyer.\n6. A returning buyer.\n7. A past buyer who places no order for [days] days.\nFor each customer, list every email they enter, every email they skip, and the filter that skips it.\nFlag any customer who receives two overlapping flows."
+  },
+  {
+    "stepId": "step-3",
+    "key": "welcome_voice",
+    "label": "Split the post-purchase thank-you",
+    "placement": "After the subject line starters table (line 425), before </section> ends Step 3.",
+    "text": "Write two versions of my first post-purchase email.\nBrand: [brand]. Voice: [3 adjectives]. Product: [product].\nShipping: [when orders ship]. Usage instructions: [approved instructions].\nNew customer: Placed Order equals 1 over all time.\nReturning customer: more than 1 order over all time.\nFor each version write subject line, preview text, headline, body copy of 2 short paragraphs, and a 2 to 4 word CTA.\nKeep this email separate from order and shipping confirmations. Use only the facts above."
+  },
+  {
+    "stepId": "step-3",
+    "key": "subject_variants",
+    "label": "Write and compare subject line pairs",
+    "placement": "After copy_btn('copy') (line 404) and the inbox figure.",
+    "text": "Here is my copy deck: [paste subject lines, preview text, and headlines for all emails].\nFor the first email of each flow, write 3 subject line options, each using a different detail from that email's body.\nAdd preview text to each option that adds information instead of repeating the subject.\nSender name: [brand or person].\nDo not use Re:, Fwd:, fake urgency, or an offer that is absent from the email.\nReturn a table with the email, subject line, subject character count, and preview text. Mark the two options I should use as A and B."
+  },
+  {
+    "stepId": "step-3",
+    "key": "copy_claim_check",
+    "label": "Check email copy against approved facts",
+    "placement": "After the subject_variants prompt, before <h3>Subject line starters by flow</h3>.",
+    "text": "Check this lifecycle copy deck: [paste copy deck].\nApproved claims: [list]. Approved reviews: [word-for-word reviews or \"none\"].\nOffers and real end dates: [list]. Shipping and returns: [paste policy].\nFor every email, check:\n- One CTA goal\n- CTA button text of 2 to 4 words\n- Preview text adds to the subject line\n- Claims and reviews match the approved wording\n- Discounts and end dates match the offers\n- Cart and browse emails name the product as {{ product_name }}\nReturn only the lines that need a change, with the current line, the issue, and a replacement line."
+  },
+  {
+    "stepId": "step-3",
+    "key": "plain_text_version",
+    "label": "Write plain-text versions of the emails",
+    "placement": "After the welcome_voice prompt, before </section> ends Step 3.",
+    "text": "Write a plain-text version of each email in this copy deck: [paste copy deck].\nKeep the headline, body, offer, and product details in the same order.\nWrite each CTA as its button text followed by its link: [paste destination links].\nKeep every Klaviyo variable exactly as written, including {{ product_name }}, {{ event.Name }}, and {{ event.extra.checkout_url }}.\nEnd each email with [postal address] and the unsubscribe link.\nReturn one plain-text block per email, labeled with the email name."
+  },
+  {
+    "stepId": "step-4",
+    "key": "cross_sell_image",
+    "label": "Generate the related product image",
+    "placement": "After the paragraph starting \"Keep headlines, prices, and buttons as live text\" (line 434), before the 04-hero-set.webp figure.",
+    "text": "Create a 16:9 email hero image for [brand].\nScene: [surface, background, props, lighting], in our brand colors [hex codes].\nProduct: [describe the related product, its container, lid, label color, and exact label text]. No other products.\nProduct placement: center, label facing camera.\nLeave the left third as a calm, low-detail area.\nDo not render any headline, price, button, logo, or watermark. The headline and button are live text in the email."
+  },
+  {
+    "stepId": "step-4",
+    "key": "hero_alt_check",
+    "label": "Check hero images and write alt text",
+    "placement": "After the 04-hero-set.webp figure, before <h3>Section plan</h3> (line 435).",
+    "text": "Attached are my original product photos followed by the generated 16:9 email hero images.\nThe product label must read exactly: [label text].\nFor each hero, compare the bottle or container shape, cap, color, and label with the original photos.\nCheck that the calm area requested in this prompt list is present: [paste the prompts].\nFlag any added headline, price, button, logo, or watermark.\nThen write alt text for each hero in one sentence that describes the product and the scene.\nReturn a table: image, product match, issues, alt text."
+  },
+  {
+    "stepId": "step-4",
+    "key": "section_plan",
+    "label": "Plan sections for all 13 emails",
+    "placement": "After the section plan table (line 450) and the section plan figure.",
+    "text": "Plan the sections for every email in my copy deck: [paste copy deck].\nAvailable images: [list file names and alt text].\nUse only these sections: preview text, logo, hero, headline and body, product block, proof, CTA, footer.\nAssign MJML components to each section.\nSkip the hero when an email is text-led. Skip proof when there is no approved proof for that email.\nUse cart items for cart emails and the viewed product for the browse email.\nEnd Win-back 3 with a prominent unsubscribe link as well as the footer.\nReturn one ordered section list per email."
+  },
+  {
+    "stepId": "step-4",
+    "key": "remaining_mjml",
+    "label": "Build the remaining emails from one approved file",
+    "placement": "After copy_btn('compile') (line 462), before the 04-post-purchase.webp figure.",
+    "text": "This is my approved base email in MJML 5: [paste MJML].\nBuild [email names] using the same logo, colors, font stack, button style, and footer.\nCopy: [paste copy for those emails].\nSection plans: [paste section plans].\nImages and alt text: [list].\nWrite each preview text in <mj-preview> inside <mj-head>.\nUse <mj-body> at 600px. Keep all headlines, prices, and buttons as live text.\nFor cart emails, insert this saved block unchanged: [paste saved Klaviyo cart block].\nFor the browse email, use {{ event.ImageURL }}, {{ event.Name }}, {{ event.Price }}, and {{ event.URL }}.\nKeep this unsubscribe link: <a href=\"{% unsubscribe_link %}\">Unsubscribe</a>\nName each file [flow]-[position]_[email-name]_[yyyymmdd].mjml and return a separate MJML block for each file."
+  },
+  {
+    "stepId": "step-4",
+    "key": "mobile_email_review",
+    "label": "Review desktop and mobile email renders",
+    "placement": "After copy_btn('fix') (line 469) and the single-change figure, before </section> ends Step 4.",
+    "text": "Attached are screenshots of [file].html: first the 800 px desktop render, then the 375 px mobile render.\nThe MJML source is below: [paste MJML].\nCheck both screenshots for horizontal overflow, cut-off text, overlapping elements, missing images, unreadable text, and buttons too small to tap.\nCompare the visible headline, body, prices, and CTA with the source.\nList each problem and the smallest MJML change that fixes it. Start with the problem that affects the most emails."
+  },
+  {
+    "stepId": "step-5",
+    "key": "import_package",
+    "label": "Prepare the Klaviyo import checklist",
+    "placement": "After the paragraph starting \"MJML writes the preview text from mj-preview\" (line 490) and the import figure.",
+    "text": "Prepare a Klaviyo import checklist from this list of email files and images:\n[paste file names]\nImage hosting: [full URLs / upload a zip].\nSender name: [name]. Sender address: [address].\nUse the same name for the MJML file, the HTML file, and the Klaviyo template.\nFor each email, check that the HTML is under 102 KB, every image has alt text, and the footer contains {% unsubscribe_link %} in the unsubscribe href or {% unsubscribe %}.\nReturn a table: Klaviyo template name, HTML file, images, subject line, preview text, sender.\nSubject lines and preview text: [paste copy deck]."
+  },
+  {
+    "stepId": "step-5",
+    "key": "klaviyo_flow_setup",
+    "label": "Write the Klaviyo setup sheet",
+    "placement": "After the Build each flow ordered list (line 500) and the flow setup figure.",
+    "text": "Turn my flow map into a setup sheet for Klaviyo: [paste flow map].\nTemplate names: [paste list].\nFor each of the 5 flows, list in order:\n1. Trigger\n2. Profile filters\n3. Delays\n4. Splits and the condition for each branch\n5. Email template, subject line, preview text, and sender\nUse a pre-built abandoned cart flow to keep its dynamic cart block.\nTurn on Smart Sending for the browse email.\nSet every message to Draft or Manual.\nWrite the sheet only. Do not change my Klaviyo account or send any email."
+  },
+  {
+    "stepId": "step-5",
+    "key": "email_qa",
+    "label": "Run the pre-launch email QA",
+    "placement": "After the QA before turning on table (line 530) and the QA figure.",
+    "text": "Review my lifecycle emails before launch.\nAttached: desktop and mobile previews, including a browse event and a checkout event.\nCopy deck and flow map: [paste].\nHTML and image file sizes: [paste].\nActive sitewide promotions: [list or \"none\"].\nCheck subject lines, preview text, dynamic blocks, links, unsubscribe links, image width and size, HTML size under 102 KB, mobile layout, filters that skip buyers, message status, and overlapping discounts.\nFor anything the attached material does not show, mark it for a manual check.\nReturn a table with check, result, affected email, and the fix."
+  },
+  {
+    "stepId": "step-5",
+    "key": "delivery_setup",
+    "label": "Review sender and unsubscribe setup",
+    "placement": "After the Deliverability and compliance table (line 543) and the compliance figure.",
+    "text": "Review the sending setup for [brand].\nFrom address: [address]. Branded sending domain: [domain or status].\nSPF, DKIM, and DMARC status: [paste current status].\nDaily volume to personal Gmail accounts: [number].\nMain list opt-in setting: [single or double opt-in].\nFooter code: [paste footer].\nCompare this setup with the Gmail and Yahoo sender requirements and Klaviyo's requirements.\nList each item as ready or needing a change, and give the action for each change.\nUse only the information I provided."
+  }
+]
