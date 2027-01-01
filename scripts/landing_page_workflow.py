@@ -328,6 +328,7 @@ def body_html():
     'The seven steps from catalog references to a deployed landing page.',
 )}
 <p>Related playbooks: <a href="/guides/ai-ugc-ad-workflow/">AI UGC ad workflow</a>, <a href="/guides/static-meta-ad-workflow/">Static Meta ad workflow</a>, and <a href="/guides/ai-lifecycle-email-workflow/">Lifecycle email workflow</a>. The hub is <a href="/workflows/">AI content workflows</a>.</p>
+<p>If the product is a mobile app, continue with the <a href="/guides/ai-app-onboarding-paywall-workflow/">AI app onboarding workflow</a> after the landing page ships.</p>
 </section>'''
 
     step1 = f'''<section><h2>Step 1. Pull landing page references</h2>
@@ -568,6 +569,7 @@ def body_html():
 <li><a href="/guides/ai-ugc-ad-workflow/">AI UGC ad workflow</a></li>
 <li><a href="/guides/static-meta-ad-workflow/">Static Meta ad workflow</a></li>
 <li><a href="/guides/ai-lifecycle-email-workflow/">Lifecycle email workflow</a></li>
+<li><a href="/guides/ai-app-onboarding-paywall-workflow/">AI app onboarding workflow</a></li>
 <li><a href="/guides/saas-landing-page-examples/">SaaS landing page examples</a></li>
 <li><a href="/libraries/websites/">Websites library</a></li>
 {catalog_items}
@@ -593,6 +595,7 @@ def sources_markdown():
         '- AI UGC ad workflow: /guides/ai-ugc-ad-workflow/',
         '- Static Meta ad workflow: /guides/static-meta-ad-workflow/',
         '- Lifecycle email workflow: /guides/ai-lifecycle-email-workflow/',
+        '- AI app onboarding workflow: /guides/ai-app-onboarding-paywall-workflow/',
         '- SaaS landing page examples: /guides/saas-landing-page-examples/',
         '- Websites library: /libraries/websites/',
         '',
@@ -663,6 +666,7 @@ PAGE = {
         ('/guides/ai-ugc-ad-workflow/', 'AI UGC ad workflow'),
         ('/guides/static-meta-ad-workflow/', 'Static Meta ad workflow'),
         ('/guides/ai-lifecycle-email-workflow/', 'Lifecycle email workflow'),
+        ('/guides/ai-app-onboarding-paywall-workflow/', 'AI app onboarding workflow'),
         ('/guides/saas-landing-page-examples/', 'SaaS landing page examples'),
         ('/libraries/websites/', 'Websites library'),
     ],
