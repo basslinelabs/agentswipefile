@@ -253,7 +253,7 @@ def body_html():
         ('RevenueCat Paywalls', 'Remotely configure the whole paywall view without code changes or app updates; a paywall is an optional feature of an Offering', src('S-RC-PAYWALLS')),
         ('Multi-step paywalls', 'A Flow of up to 10 screens whose final screen is the paywall; needs purchases-ios 5.83.0 or react-native-purchases 10.6.0', src('S-RC-PAYWALLS') + ', ' + src('S-RC-FLOWS')),
         ('Paywall platforms', 'iOS 15.0+, Android 7.0 API 24+, macOS 12.0+, web via Web Purchase Links', src('S-RC-PAYWALLS')),
-        ('Personalization variables', '{{{{ custom.first_name }}}} personalizes copy; {{{{ product.price }}}} and {{{{ product.relative_discount }}}} insert prices', src('S-RC-CREATE')),
+        ('Personalization variables', '{{ custom.first_name }} personalizes copy; {{ product.price }} and {{ product.relative_discount }} insert prices', src('S-RC-CREATE')),
         ('Restore purchases', 'RevenueCat recommends every app has a way to trigger restorePurchases', src('S-RC-RESTORE')),
         ('Superwall placements', 'Standard placements include app_install, paywall_decline, and transaction_abandon', src('S-SW-STD')),
         ('Superwall holdouts', 'A holdout is a share of an audience that sees no paywall, used as a control', src('S-SW-EXP')),
