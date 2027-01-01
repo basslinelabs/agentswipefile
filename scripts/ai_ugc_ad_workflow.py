@@ -513,6 +513,7 @@ PAGE = {
     'related': [
         ('/workflows/', 'AI content workflows'),
         ('/guides/static-meta-ad-workflow/', 'Static Meta ad workflow'),
+        ('/guides/ai-video-product-ad-workflow/', 'AI video product ad workflow'),
         ('/guides/ai-lifecycle-email-workflow/', 'Lifecycle email workflow'),
         ('/guides/ai-landing-page-workflow/', 'AI landing page workflow'),
         ('/guides/ugc-reference-to-brief/', 'Turn UGC examples into an original brief'),
