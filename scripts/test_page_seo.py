@@ -50,6 +50,7 @@ class PageSeoTests(unittest.TestCase):
             '/guides/ai-ugc-ad-workflow/',
             '/guides/static-meta-ad-workflow/',
             '/guides/ai-lifecycle-email-workflow/',
+            '/guides/ai-landing-page-workflow/',
             '/guides/higgsfield-mcp/',
             '/guides/skills-sh-malware/',
             '/guides/email-marketing-examples/',

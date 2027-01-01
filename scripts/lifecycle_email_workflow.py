@@ -672,6 +672,7 @@ PAGE = {
         ('/workflows/', 'AI content workflows'),
         ('/guides/ai-ugc-ad-workflow/', 'AI UGC ad workflow'),
         ('/guides/static-meta-ad-workflow/', 'Static Meta ad workflow'),
+        ('/guides/ai-landing-page-workflow/', 'AI landing page workflow'),
         ('/guides/email-marketing-examples/', 'Email marketing examples'),
         ('/guides/email-inspiration-by-campaign/', 'Email inspiration by campaign'),
         ('/libraries/emails/', 'Emails library'),
