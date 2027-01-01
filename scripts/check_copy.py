@@ -125,7 +125,7 @@ def add_prose(found, value):
 def public_strings(resource, prompt_entry):
     """Prose that renders or ships in the public catalog. Skips URLs and enums."""
     found = []
-    for key in ('description', 'kind', 'editorialNote', 'agentPrompt', 'sourceStatus', 'pricing'):
+    for key in ('description', 'metaDescription', 'kind', 'editorialNote', 'agentPrompt', 'sourceStatus', 'pricing'):
         add_prose(found, resource.get(key))
     add_prose(found, resource.get('bestFor'))
     for access in resource.get('access') or []:
@@ -248,6 +248,14 @@ def main():
     resources = json.loads((ROOT / 'data' / 'resources.json').read_text())
     document = json.loads((ROOT / 'data' / 'starter-prompts.json').read_text())
     prompts = document.get('resources') or {}
+    meta_path = ROOT / 'data' / 'resource-meta.json'
+    if meta_path.exists():
+        meta_map = json.loads(meta_path.read_text())
+        by_slug = {resource.get('slug'): resource for resource in resources}
+        for slug, meta in meta_map.items():
+            if slug in by_slug and isinstance(meta, str):
+                by_slug[slug] = dict(by_slug[slug], metaDescription=meta)
+        resources = [by_slug.get(resource.get('slug'), resource) for resource in resources]
     counts = scan(dist, resources, prompts)
     print(format_report(counts))
     raise SystemExit(exit_code(counts))
