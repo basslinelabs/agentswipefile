@@ -1,0 +1,1826 @@
+{
+  "page": "/guides/static-meta-ad-workflow/",
+  "repository": "basslinelabs/agentswipefile",
+  "basedOnCommit": "98e4da0",
+  "imageCount": 26,
+  "steps": {
+    "model-check": {
+      "stepId": "model-check",
+      "heading": "Model check",
+      "images": [
+        {
+          "file": "00-model-docs.webp",
+          "subsection": "Specs for this playbook",
+          "after": "API settings",
+          "alt": "Google documentation for image generation showing Nano Banana 3 and its model ID",
+          "caption": "Google's image generation documentation lists Nano Banana 3 under the model ID gemini-nano-banana-3.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://aistudio.google.com/docs/image-generation",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:14:21-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Check the model name and gemini-nano-banana-3 ID"
+            }
+          ],
+          "order": 1,
+          "sitePath": "/images/guides/static-meta-ad-workflow/00-model-docs.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/00-model-docs.webp",
+          "width": 1440,
+          "height": 495,
+          "bytes": 38564,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "models",
+            "referenceLine": 251,
+            "instruction": "After the paragraph \"Nano Banana 3 lists 4:5 and 9:16 as native aspect ratios. Generate each ratio directly.\""
+          }
+        }
+      ],
+      "liveHeadingIdAtCapture": "s3",
+      "promptKeys": [
+        "plan_settings"
+      ]
+    },
+    "full-chain": {
+      "stepId": "full-chain",
+      "heading": "Full chain",
+      "images": [
+        {
+          "file": "00-full-chain.webp",
+          "subsection": null,
+          "after": "Full chain table",
+          "alt": "Five-stage flow from ad reference libraries to concepts, generated serum ads, variants, and Meta upload",
+          "caption": "The five steps take saved ad references through concept writing, image generation, finishing, and upload.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Process flow from the Full chain section",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-clean",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "variant-h2",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "placement-1x1",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "1:1",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2048,
+                    "height": 2048
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "placement-9x16-retry",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "screenshot",
+                  "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=image&q=daily%20serum&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+                  "date": "2026-12-31"
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "00-full-chain.svg",
+            "00-full-chain.png"
+          ],
+          "order": 2,
+          "sitePath": "/images/guides/static-meta-ad-workflow/00-full-chain.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/00-full-chain.webp",
+          "width": 1600,
+          "height": 760,
+          "bytes": 70522,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "chain",
+            "referenceLine": 279,
+            "instruction": "Before the Full chain table, after the paragraph \"Catalog listings stay reference libraries. Generation tools are named as workflow steps.\""
+          }
+        }
+      ],
+      "liveHeadingIdAtCapture": "s4",
+      "promptKeys": []
+    },
+    "step-1": {
+      "stepId": "step-1",
+      "heading": "Step 1: Pull winning static references",
+      "images": [
+        {
+          "file": "01-meta-ad-library.webp",
+          "subsection": null,
+          "after": "Meta Ad Library bullet",
+          "alt": "Meta Ad Library search for Glossier with active image ads, start dates, and a shared-creative count",
+          "caption": "Meta Ad Library shows active image ads for the Glossier search, with each ad's start date and shared creative count.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=image&q=glossier&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:13:20-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Search a competitor or product in the US"
+            },
+            {
+              "number": 2,
+              "text": "Keep Active ads and Images only"
+            },
+            {
+              "number": 3,
+              "text": "Note the start date"
+            },
+            {
+              "number": 4,
+              "text": "Count ads using the same creative"
+            }
+          ],
+          "order": 3,
+          "sitePath": "/images/guides/static-meta-ad-workflow/01-meta-ad-library.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/01-meta-ad-library.webp",
+          "width": 1440,
+          "height": 1137,
+          "bytes": 98720,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step1",
+            "referenceLine": 288,
+            "instruction": "After Meta Ad Library list item 2. Split the ordered list and continue Sprites with <ol start=\"3\">."
+          }
+        },
+        {
+          "file": "01-sprites-ads-library.webp",
+          "subsection": null,
+          "after": "Sprites Ads Library bullet",
+          "alt": "Sprites Ads Library company search, platform filters, and long-running public ads",
+          "caption": "Sprites Ads Library lets you search a company, choose a platform, and compare ads by how long they have run.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://www.sprites.ai/ads-library",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:06:38-0800"
+            },
+            {
+              "type": "screenshot",
+              "url": "https://www.sprites.ai/ads-library",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:06:38-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Search for a company"
+            },
+            {
+              "number": 2,
+              "text": "Choose the ad platform"
+            },
+            {
+              "number": 3,
+              "text": "Compare how long each ad has run"
+            }
+          ],
+          "order": 4,
+          "sitePath": "/images/guides/static-meta-ad-workflow/01-sprites-ads-library.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/01-sprites-ads-library.webp",
+          "width": 1440,
+          "height": 1136,
+          "bytes": 76808,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step1",
+            "referenceLine": 289,
+            "instruction": "After Sprites Ads Library list item 3. Split the ordered list and continue ProvenHits with <ol start=\"4\">."
+          }
+        },
+        {
+          "file": "01-provenhits.webp",
+          "subsection": null,
+          "after": "ProvenHits bullet",
+          "alt": "ProvenHits public homepage example showing days running, ad versions, and hook analysis",
+          "caption": "ProvenHits' public homepage illustrates how it compares ads by days running and versions.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://provenhits.com/",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:14:11-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Days running and version count"
+            },
+            {
+              "number": 2,
+              "text": "Read the hook, angle, and offer"
+            }
+          ],
+          "order": 5,
+          "sitePath": "/images/guides/static-meta-ad-workflow/01-provenhits.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/01-provenhits.webp",
+          "width": 1440,
+          "height": 1237,
+          "bytes": 68668,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step1",
+            "referenceLine": 290,
+            "instruction": "After ProvenHits list item 4. Split the ordered list and continue Foreplay with <ol start=\"5\">."
+          }
+        },
+        {
+          "file": "01-foreplay.webp",
+          "subsection": "",
+          "after": "Foreplay bullet",
+          "alt": "Foreplay public homepage showing an example swipe file with several saved ads",
+          "caption": "Foreplay's public homepage shows its Swipe File, where ads saved from different sources sit together.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://www.foreplay.co/",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:13:42-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Browse saved ads in the Swipe File"
+            },
+            {
+              "number": 2,
+              "text": "Save ads from your phone"
+            }
+          ],
+          "order": 6,
+          "sitePath": "/images/guides/static-meta-ad-workflow/01-foreplay.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/01-foreplay.webp",
+          "width": 1440,
+          "height": 1016,
+          "bytes": 77526,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step1",
+            "referenceLine": 291,
+            "instruction": "After Foreplay list item 5. Split the ordered list and continue Motion with <ol start=\"6\">."
+          }
+        }
+      ],
+      "liveHeadingIdAtCapture": "s5",
+      "promptKeys": [
+        "search_terms",
+        "log_references"
+      ]
+    },
+    "step-2": {
+      "stepId": "step-2",
+      "heading": "Step 2: Extract the pattern and write concepts",
+      "images": [
+        {
+          "file": "02-motion-formats.webp",
+          "subsection": "Static formats to name",
+          "after": "Static formats table",
+          "alt": "Motion Creative Strategy Library listing visual ad formats and audience personas",
+          "caption": "Motion separates visual ad formats from audience personas, the two labels to record for each reference.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://runneth.com/library/",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:13:53-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Name the visual format"
+            },
+            {
+              "number": 2,
+              "text": "Name the audience persona"
+            }
+          ],
+          "order": 7,
+          "sitePath": "/images/guides/static-meta-ad-workflow/02-motion-formats.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/02-motion-formats.webp",
+          "width": 1440,
+          "height": 1163,
+          "bytes": 79718,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step2",
+            "referenceLine": 329,
+            "instruction": "After the paragraph citing X-STREUR, before <h3>Extraction prompt</h3>."
+          }
+        },
+        {
+          "file": "02-reference-extraction.webp",
+          "subsection": "Extraction prompt",
+          "after": "Extraction prompt",
+          "alt": "A Meta skincare ad annotated by product and headline zones, with an extraction record beside it",
+          "caption": "The extraction record keeps the structure of a public skincare ad and discards its brand, product, and wording.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Annotated extraction of the layout reference used for the example ads",
+              "derivedFrom": [
+                {
+                  "type": "screenshot",
+                  "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=image&q=daily%20serum&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+                  "date": "2026-12-31",
+                  "note": "Ad creative downloaded from the public Meta Ad Library search results."
+                }
+              ]
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Product zone"
+            },
+            {
+              "number": 2,
+              "text": "Headline zone"
+            }
+          ],
+          "diagramFiles": [
+            "02-reference-extraction.svg",
+            "02-reference-extraction.png"
+          ],
+          "order": 8,
+          "sitePath": "/images/guides/static-meta-ad-workflow/02-reference-extraction.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/02-reference-extraction.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 52224,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step2",
+            "referenceLine": 333,
+            "instruction": "After copy_btn('extract'), before the new pattern_summary prompt."
+          }
+        },
+        {
+          "file": "02-angle-and-headlines.webp",
+          "subsection": "Concept prompt",
+          "after": "Concept prompt guidance",
+          "alt": "Diagram connecting serum product facts and a morning promise to three short headline options",
+          "caption": "Three headline options express the same morning-routine promise in four words each.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Example concept and headline options for the fictional serum",
+              "derivedFrom": []
+            }
+          ],
+          "diagramFiles": [
+            "02-angle-and-headlines.svg",
+            "02-angle-and-headlines.png"
+          ],
+          "order": 9,
+          "sitePath": "/images/guides/static-meta-ad-workflow/02-angle-and-headlines.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/02-angle-and-headlines.webp",
+          "width": 1440,
+          "height": 690,
+          "bytes": 42736,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step2",
+            "referenceLine": 342,
+            "instruction": "After the unordered list at the end of Step 2, before the new angle_headlines prompt."
+          }
+        }
+      ],
+      "liveHeadingIdAtCapture": "s6",
+      "promptKeys": [
+        "pattern_summary",
+        "angle_headlines"
+      ]
+    },
+    "step-3": {
+      "stepId": "step-3",
+      "heading": "Step 3: Generate the base ads in Nano Banana 3",
+      "images": [
+        {
+          "file": "03-product-sheet.webp",
+          "subsection": "Product sheet",
+          "after": "Product sheet prompt",
+          "alt": "Fictional amber serum bottle beside a six-angle product reference sheet generated from that image",
+          "caption": "Nano Banana 3 made this six-angle product sheet from a generated image of the fictional serum.",
+          "source": [
+            {
+              "type": "generated",
+              "generationId": "product-photo",
+              "model": "Nano Banana 3",
+              "modelId": "gemini-nano-banana-3",
+              "settings": {
+                "imageSize": "2K",
+                "aspectRatio": "1:1",
+                "responseModalities": [
+                  "IMAGE"
+                ],
+                "returnedMimeType": "image/jpeg",
+                "width": 2048,
+                "height": 2048
+              }
+            },
+            {
+              "type": "generated",
+              "generationId": "product-sheet",
+              "model": "Nano Banana 3",
+              "modelId": "gemini-nano-banana-3",
+              "settings": {
+                "imageSize": "2K",
+                "aspectRatio": "16:9",
+                "responseModalities": [
+                  "IMAGE"
+                ],
+                "returnedMimeType": "image/jpeg",
+                "width": 2720,
+                "height": 1530
+              }
+            }
+          ],
+          "order": 10,
+          "sitePath": "/images/guides/static-meta-ad-workflow/03-product-sheet.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/03-product-sheet.webp",
+          "width": 1600,
+          "height": 720,
+          "bytes": 39560,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 355,
+            "instruction": "After <p>Start from real product photos.</p>, before the new product_check prompt."
+          }
+        },
+        {
+          "file": "03-master-rendered-text.webp",
+          "subsection": "Base ad, 4:5 master, text rendered by the model",
+          "after": "Model-rendered master prompt",
+          "alt": "Product sheet, fictional wordmark, and layout reference beside the generated blue serum ad",
+          "caption": "The first 4:5 master uses the product sheet for the bottle, the fictional wordmark, and the reference ad only for layout.",
+          "source": [
+            {
+              "type": "generated",
+              "generationId": "master-text",
+              "model": "Nano Banana 3",
+              "modelId": "gemini-nano-banana-3",
+              "settings": {
+                "imageSize": "2K",
+                "aspectRatio": "4:5",
+                "responseModalities": [
+                  "IMAGE"
+                ],
+                "returnedMimeType": "image/jpeg",
+                "width": 1817,
+                "height": 2272
+              }
+            },
+            {
+              "type": "inputs",
+              "items": {
+                "logo": {
+                  "file": "gen/input-wordmark.png",
+                  "mime": "image/png",
+                  "description": "Wordmark drawn for the fictional DAILY SERUM product"
+                },
+                "layout": {
+                  "file": "gen/input-layout.jpg",
+                  "mime": "image/jpeg",
+                  "description": "Public Meta Ad Library image for layout only",
+                  "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=image&q=daily%20serum&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+                  "date": "2026-12-31"
+                }
+              }
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Product sheet"
+            },
+            {
+              "number": 2,
+              "text": "Fictional wordmark"
+            },
+            {
+              "number": 3,
+              "text": "Layout reference only"
+            }
+          ],
+          "order": 11,
+          "sitePath": "/images/guides/static-meta-ad-workflow/03-master-rendered-text.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/03-master-rendered-text.webp",
+          "width": 1440,
+          "height": 1040,
+          "bytes": 57012,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 359,
+            "instruction": "After copy_btn('master_text')."
+          }
+        },
+        {
+          "file": "03-prompt-anatomy.webp",
+          "subsection": "Base ad, 4:5 master, text rendered by the model",
+          "after": "Master output image",
+          "alt": "Generated serum ad with five numbered parts of its prompt mapped to the logo, scene, product, text, and layout",
+          "caption": "Each part of the master prompt controls a specific part of the generated ad.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Prompt anatomy over the first 4:5 master",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-text",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                }
+              ]
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Attached images"
+            },
+            {
+              "number": 2,
+              "text": "Scene"
+            },
+            {
+              "number": 3,
+              "text": "Product"
+            },
+            {
+              "number": 4,
+              "text": "Exact text"
+            },
+            {
+              "number": 5,
+              "text": "Type and layout"
+            }
+          ],
+          "diagramFiles": [
+            "03-prompt-anatomy.svg",
+            "03-prompt-anatomy.png"
+          ],
+          "order": 12,
+          "sitePath": "/images/guides/static-meta-ad-workflow/03-prompt-anatomy.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/03-prompt-anatomy.webp",
+          "width": 1600,
+          "height": 1060,
+          "bytes": 67966,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 359,
+            "instruction": "Immediately after 03-master-rendered-text.webp, before the Google guidance paragraph."
+          }
+        },
+        {
+          "file": "03-editor-background.webp",
+          "subsection": "Base ad, 4:5 master, text added in the editor",
+          "after": "Editor master prompt",
+          "alt": "Generated sage green serum ad background with marked empty areas for headline, offer, and CTA",
+          "caption": "The editor route returns a product scene with empty areas at the top, bottom left, and bottom right.",
+          "source": [
+            {
+              "type": "generated",
+              "generationId": "master-editor",
+              "model": "Nano Banana 3",
+              "modelId": "gemini-nano-banana-3",
+              "settings": {
+                "imageSize": "2K",
+                "aspectRatio": "4:5",
+                "responseModalities": [
+                  "IMAGE"
+                ],
+                "returnedMimeType": "image/jpeg",
+                "width": 1817,
+                "height": 2272
+              }
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Top third for headline"
+            },
+            {
+              "number": 2,
+              "text": "Bottom left for price or offer"
+            },
+            {
+              "number": 3,
+              "text": "Bottom right for CTA"
+            }
+          ],
+          "order": 13,
+          "sitePath": "/images/guides/static-meta-ad-workflow/03-editor-background.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/03-editor-background.webp",
+          "width": 1440,
+          "height": 1190,
+          "bytes": 39348,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 364,
+            "instruction": "After copy_btn('master_editor')."
+          }
+        },
+        {
+          "file": "03-fix-first-edit.webp",
+          "subsection": "Fix one thing",
+          "after": "Fix one thing prompt",
+          "alt": "First serum ad with text below the bottle beside a revision that moves the headline above the bottle",
+          "caption": "The first edit moved the headline and subline above the bottle, but the dropper overlapped the subline.",
+          "source": [
+            {
+              "type": "generated",
+              "generationId": "master-text",
+              "model": "Nano Banana 3",
+              "modelId": "gemini-nano-banana-3",
+              "settings": {
+                "imageSize": "2K",
+                "aspectRatio": "4:5",
+                "responseModalities": [
+                  "IMAGE"
+                ],
+                "returnedMimeType": "image/jpeg",
+                "width": 1817,
+                "height": 2272
+              }
+            },
+            {
+              "type": "generated",
+              "generationId": "master-fixed",
+              "model": "Nano Banana 3",
+              "modelId": "gemini-nano-banana-3",
+              "settings": {
+                "imageSize": "2K",
+                "aspectRatio": "4:5",
+                "responseModalities": [
+                  "IMAGE"
+                ],
+                "returnedMimeType": "image/jpeg",
+                "width": 1817,
+                "height": 2272
+              }
+            }
+          ],
+          "order": 14,
+          "sitePath": "/images/guides/static-meta-ad-workflow/03-fix-first-edit.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/03-fix-first-edit.webp",
+          "width": 1600,
+          "height": 840,
+          "bytes": 66960,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 376,
+            "instruction": "After copy_btn('fix') and the new move_headline prompt."
+          }
+        },
+        {
+          "file": "03-fix-before-after.webp",
+          "subsection": "Fix one thing",
+          "after": "Fix one thing prompt",
+          "alt": "Before and after serum ads with the revision prompt between them, showing the smaller bottle below the subline",
+          "caption": "The revision made the bottle smaller so the dropper no longer covers the subline.",
+          "source": [
+            {
+              "type": "generated",
+              "generationId": "master-fixed",
+              "model": "Nano Banana 3",
+              "modelId": "gemini-nano-banana-3",
+              "settings": {
+                "imageSize": "2K",
+                "aspectRatio": "4:5",
+                "responseModalities": [
+                  "IMAGE"
+                ],
+                "returnedMimeType": "image/jpeg",
+                "width": 1817,
+                "height": 2272
+              }
+            },
+            {
+              "type": "generated",
+              "generationId": "master-final",
+              "model": "Nano Banana 3",
+              "modelId": "gemini-nano-banana-3",
+              "settings": {
+                "imageSize": "2K",
+                "aspectRatio": "4:5",
+                "responseModalities": [
+                  "IMAGE"
+                ],
+                "returnedMimeType": "image/jpeg",
+                "width": 1817,
+                "height": 2272
+              }
+            }
+          ],
+          "order": 15,
+          "sitePath": "/images/guides/static-meta-ad-workflow/03-fix-before-after.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/03-fix-before-after.webp",
+          "width": 1600,
+          "height": 840,
+          "bytes": 71180,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 376,
+            "instruction": "In <h3>Fix one thing</h3>, after the new fix_overlap prompt and before the new remove_panel prompt."
+          }
+        },
+        {
+          "file": "03-fix-empty-panel.webp",
+          "subsection": "Fix one thing",
+          "after": "First before-and-after image",
+          "alt": "Before and after serum ads showing removal of an empty white panel and a centered CTA button",
+          "caption": "A second single-element edit removed the empty panel and centered the CTA button.",
+          "source": [
+            {
+              "type": "generated",
+              "generationId": "master-final",
+              "model": "Nano Banana 3",
+              "modelId": "gemini-nano-banana-3",
+              "settings": {
+                "imageSize": "2K",
+                "aspectRatio": "4:5",
+                "responseModalities": [
+                  "IMAGE"
+                ],
+                "returnedMimeType": "image/jpeg",
+                "width": 1817,
+                "height": 2272
+              }
+            },
+            {
+              "type": "generated",
+              "generationId": "master-clean",
+              "model": "Nano Banana 3",
+              "modelId": "gemini-nano-banana-3",
+              "settings": {
+                "imageSize": "2K",
+                "aspectRatio": "4:5",
+                "responseModalities": [
+                  "IMAGE"
+                ],
+                "returnedMimeType": "image/jpeg",
+                "width": 1817,
+                "height": 2272
+              }
+            }
+          ],
+          "order": 16,
+          "sitePath": "/images/guides/static-meta-ad-workflow/03-fix-empty-panel.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/03-fix-empty-panel.webp",
+          "width": 1600,
+          "height": 840,
+          "bytes": 70952,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 376,
+            "instruction": "In <h3>Fix one thing</h3>, after the new remove_panel prompt and before the new fix_label prompt."
+          }
+        },
+        {
+          "file": "03-placement-safe-zones.webp",
+          "subsection": "Placement versions, 1:1 and 9:16",
+          "after": "Placement prompt",
+          "alt": "Three ratios of the same serum ad, with Meta Stories and Reels safe zones overlaid on the 9:16 version",
+          "caption": "The same ad is recomposed at 4:5, 1:1, and 9:16, and the 9:16 overlay reveals that its CTA sits below the safe area.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Meta placement and safe-zone diagram over generated ads",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-clean",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "placement-1x1",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "1:1",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2048,
+                    "height": 2048
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "placement-9x16-retry",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "03-placement-safe-zones.svg",
+            "03-placement-safe-zones.png"
+          ],
+          "order": 17,
+          "sitePath": "/images/guides/static-meta-ad-workflow/03-placement-safe-zones.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/03-placement-safe-zones.webp",
+          "width": 1600,
+          "height": 992,
+          "bytes": 84610,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 371,
+            "instruction": "After the placement Sources paragraph, before <h3>Fix one thing</h3>."
+          }
+        }
+      ],
+      "liveHeadingIdAtCapture": "s7",
+      "promptKeys": [
+        "product_check",
+        "move_headline",
+        "fix_overlap",
+        "remove_panel",
+        "fix_label"
+      ]
+    },
+    "step-4": {
+      "stepId": "step-4",
+      "heading": "Step 4: Text, layers, variants, and copy",
+      "images": [
+        {
+          "file": "04-editor-text-added.webp",
+          "subsection": "Model text or editor text",
+          "after": "Model text or editor text table",
+          "alt": "Sage green generated background beside the same image with headline, product details, and CTA added as editor layers",
+          "caption": "The headline, product detail, and CTA were added to the generated background as text and shapes in an editor.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Editor composite made with Pillow from the generated background",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-editor",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                }
+              ],
+              "editorChanges": "Headline, subline, product detail text, and CTA button added locally with Pillow."
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Headline and subline as text layers"
+            },
+            {
+              "number": 2,
+              "text": "Product detail in the lower-left panel"
+            },
+            {
+              "number": 3,
+              "text": "CTA as a separate button"
+            }
+          ],
+          "order": 18,
+          "sitePath": "/images/guides/static-meta-ad-workflow/04-editor-text-added.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/04-editor-text-added.webp",
+          "width": 1440,
+          "height": 1094,
+          "bytes": 57800,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step4",
+            "referenceLine": 392,
+            "instruction": "After the table \"Where to set each text element on a static ad.\", before the new editor_layout prompt."
+          }
+        },
+        {
+          "file": "04-layer-plan.webp",
+          "subsection": "Layer route in Nano Banana 3",
+          "after": "Layer prompt",
+          "alt": "Finished serum ad beside a diagram of its logo, CTA, headline, product, and background layers",
+          "caption": "This diagram maps the generated ad to the layers requested by the decomposition prompt, using cropped details from the finished image.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Schematic layer order using crops of the flattened ad; not a model decomposition",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-clean",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-layer-plan.svg",
+            "04-layer-plan.png"
+          ],
+          "order": 19,
+          "sitePath": "/images/guides/static-meta-ad-workflow/04-layer-plan.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/04-layer-plan.webp",
+          "width": 1600,
+          "height": 850,
+          "bytes": 59352,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step4",
+            "referenceLine": 397,
+            "instruction": "After copy_btn('layers')."
+          }
+        },
+        {
+          "file": "04-headline-variants.webp",
+          "subsection": "Variant matrix",
+          "after": "Variant matrix table",
+          "alt": "Two serum ads with different headlines and identical scenes, beside the counts for a 20-file launch set",
+          "caption": "The H2 variant changes only the headline, keeping the product, scene, and CTA fixed.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Headline comparison and variant matrix",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-clean",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "variant-h2",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-headline-variants.svg",
+            "04-headline-variants.png"
+          ],
+          "order": 20,
+          "sitePath": "/images/guides/static-meta-ad-workflow/04-headline-variants.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/04-headline-variants.webp",
+          "width": 1600,
+          "height": 1000,
+          "bytes": 76026,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step4",
+            "referenceLine": 410,
+            "instruction": "After the new headline_variant prompt under <h3>Variant matrix</h3>; before the new format_variant prompt."
+          }
+        },
+        {
+          "file": "04-file-naming.webp",
+          "subsection": "Naming",
+          "after": "Naming scheme",
+          "alt": "Serum ad beside the decoded file name serum_c1-proof_h1_4x5_20261231",
+          "caption": "The same file name identifies the brand, concept, headline, ratio, and date in both the export folder and Ads Manager.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "File naming scheme applied to the example ad",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-clean",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-file-naming.svg",
+            "04-file-naming.png"
+          ],
+          "order": 21,
+          "sitePath": "/images/guides/static-meta-ad-workflow/04-file-naming.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/04-file-naming.webp",
+          "width": 1440,
+          "height": 760,
+          "bytes": 46460,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step4",
+            "referenceLine": 414,
+            "instruction": "After copy_btn('naming')."
+          }
+        },
+        {
+          "file": "04-ad-copy.webp",
+          "subsection": "Ad copy",
+          "after": "Ad copy prompt",
+          "alt": "Serum ad beside example primary text, post headline, Reels text, and landing page headline with character counts",
+          "caption": "Each example text field repeats the morning-routine promise and stays within the playbook's character limits.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Example ad copy fields, not an Ads Manager screenshot",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-clean",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-ad-copy.svg",
+            "04-ad-copy.png"
+          ],
+          "order": 22,
+          "sitePath": "/images/guides/static-meta-ad-workflow/04-ad-copy.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/04-ad-copy.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 63926,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step4",
+            "referenceLine": 421,
+            "instruction": "After the paragraph \"Match the landing page headline...\", before the new match_landing prompt."
+          }
+        }
+      ],
+      "liveHeadingIdAtCapture": "s8",
+      "promptKeys": [
+        "editor_layout",
+        "headline_variant",
+        "format_variant",
+        "match_landing"
+      ]
+    },
+    "step-5": {
+      "stepId": "step-5",
+      "heading": "Step 5: Export, upload, QA, compliance",
+      "images": [
+        {
+          "file": "05-export-sizes.webp",
+          "subsection": "Export sizes",
+          "after": "Export instructions",
+          "alt": "Three exported serum ad files showing original generation dimensions and final Meta export dimensions",
+          "caption": "The 4:5 and 9:16 images were resized for Meta, and the 1:1 image kept its original 2048 x 2048 size.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Export comparison using the actual resized JPEG files",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-clean",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "placement-1x1",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "1:1",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2048,
+                    "height": 2048
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "placement-9x16-retry",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "05-export-sizes.svg",
+            "05-export-sizes.png"
+          ],
+          "order": 23,
+          "sitePath": "/images/guides/static-meta-ad-workflow/05-export-sizes.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/05-export-sizes.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 48390,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step5",
+            "referenceLine": 442,
+            "instruction": "After the ordered export instructions, before the new export_list prompt."
+          }
+        },
+        {
+          "file": "05-upload-plan.webp",
+          "subsection": "Upload in Meta Ads Manager",
+          "after": "Upload instructions",
+          "alt": "Diagram assigning 4:5, 1:1, and 9:16 serum ads to Meta placements, followed by copy, preview, and naming checks",
+          "caption": "In Ads Manager, upload the 4:5 image first, assign the other ratios by placement, then add copy and preview every placement.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Upload sequence based on Step 5; not an Ads Manager screenshot",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-clean",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "placement-1x1",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "1:1",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2048,
+                    "height": 2048
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "placement-9x16-retry",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "05-upload-plan.svg",
+            "05-upload-plan.png"
+          ],
+          "order": 24,
+          "sitePath": "/images/guides/static-meta-ad-workflow/05-upload-plan.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/05-upload-plan.webp",
+          "width": 1600,
+          "height": 1000,
+          "bytes": 63340,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step5",
+            "referenceLine": 451,
+            "instruction": "After the ordered upload instructions, before the new upload_sheet prompt."
+          }
+        },
+        {
+          "file": "05-qa-checklist.webp",
+          "subsection": "QA before launch",
+          "after": "QA table",
+          "alt": "QA checklist for the serum ads showing completed checks, remaining checks, and a safe-zone fix",
+          "caption": "The checklist records the example set's QA results, including the 9:16 CTA that needs to move into the safe area.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "QA checklist based on visual inspection of the example ads",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-clean",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "placement-9x16-retry",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "05-qa-checklist.svg",
+            "05-qa-checklist.png"
+          ],
+          "order": 25,
+          "sitePath": "/images/guides/static-meta-ad-workflow/05-qa-checklist.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/05-qa-checklist.webp",
+          "width": 1600,
+          "height": 1110,
+          "bytes": 84750,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step5",
+            "referenceLine": 467,
+            "instruction": "After the table \"QA checks for a generated static ad.\", before the new qa_images prompt."
+          }
+        },
+        {
+          "file": "05-compliance-check.webp",
+          "subsection": "Compliance",
+          "after": "Compliance table",
+          "alt": "Finished serum ad beside three compliance checks for Meta AI labeling, SynthID, and approved claims",
+          "caption": "Before launch, check AI labeling, preserve provenance signals, and compare every claim with the approved list.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Compliance steps based on the sources in the playbook's Compliance table",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "master-clean",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "4:5",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1817,
+                    "height": 2272
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "05-compliance-check.svg",
+            "05-compliance-check.png"
+          ],
+          "order": 26,
+          "sitePath": "/images/guides/static-meta-ad-workflow/05-compliance-check.webp",
+          "url": "https://agentswipefile.com/images/guides/static-meta-ad-workflow/05-compliance-check.webp",
+          "width": 1440,
+          "height": 850,
+          "bytes": 64608,
+          "placement": {
+            "generator": "scripts/static_meta_ad_workflow.py",
+            "variable": "step5",
+            "referenceLine": 478,
+            "instruction": "After the table \"Disclosure rules for AI-made static ads.\", before the new compliance_check prompt."
+          }
+        }
+      ],
+      "liveHeadingIdAtCapture": "s9",
+      "promptKeys": [
+        "export_list",
+        "upload_sheet",
+        "qa_images",
+        "fix_safe_zone",
+        "compliance_check"
+      ]
+    }
+  },
+  "generations": {
+    "master-clean": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Keep everything the same, but remove the large empty white panel at the bottom and place only the existing CTA button in the bottom center.\nKeep the product label text and all headline text exactly as they are.",
+      "playbookPromptKey": "fix",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "4:5",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1817,
+        "height": 2272
+      },
+      "references": [
+        {
+          "id": "master-final",
+          "type": "generated"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "variant-h2": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Keep everything the same, but replace the headline with the new headline below.\nNew headline: \"Start your morning here\"\nKeep the product label text, subline, logo, and CTA exactly as they are.",
+      "playbookPromptKey": null,
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "4:5",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1817,
+        "height": 2272
+      },
+      "references": [
+        {
+          "id": "master-clean",
+          "type": "generated"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "placement-1x1": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Recreate the attached 4:5 ad as a 1:1 version.\nKeep the same product, background, colors, lighting, and every text element exactly as written.\nRecompose for the new canvas: keep the headline above the product.\nFor 9:16, keep the top 14%, the bottom 35%, and 6% on each side free of text, logos, and the product label.\nDo not add new text, badges, or logos.",
+      "playbookPromptKey": "placement",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "1:1",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2048,
+        "height": 2048
+      },
+      "references": [
+        {
+          "id": "master-clean",
+          "type": "generated"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "placement-9x16-retry": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Recreate the attached 4:5 ad as a 9:16 version.\nKeep the same product, background, colors, lighting, and every text element exactly as written.\nRecompose for the new canvas: move the headline into the upper-middle area and the product into the center.\nFor 9:16, keep the top 14%, the bottom 35%, and 6% on each side free of text, logos, and the product label.\nDo not add new text, badges, or logos.\nExact canvas positions for this version:\n- Logo: 15% to 18% from the top\n- Headline and subline: 20% to 32% from the top\n- Product: 34% to 56% from the top\n- CTA button: 58% to 64% from the top\n- Bottom 35% of the canvas: empty background only",
+      "playbookPromptKey": "placement",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "9:16",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1530,
+        "height": 2720
+      },
+      "references": [
+        {
+          "id": "master-clean",
+          "type": "generated"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "product-photo": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a studio product photo of a fictional 30 ml daily hydrating face serum.\nOne upright amber glass dropper bottle, matte black dropper cap, plain cream paper label.\nThe label reads exactly, in plain black sans-serif type:\nDAILY SERUM\n30 ml\nNo brand name, no logo, no other text.\nBottle centered, front view, label straight on and readable.\nPlain light gray seamless background, soft studio lighting, small natural shadow under the bottle.",
+      "playbookPromptKey": null,
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "1:1",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2048,
+        "height": 2048
+      },
+      "references": [],
+      "date": "2026-12-31"
+    },
+    "product-sheet": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a reference sheet of the attached subject from multiple angles, preserve the exact appearance, proportions, colours and every identifying detail across all panels",
+      "playbookPromptKey": "product",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "16:9",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2720,
+        "height": 1530
+      },
+      "references": [
+        {
+          "id": "product-photo",
+          "type": "generated"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "master-text": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Make a 4:5 static ad for Meta feed.\nImage 1 is the product sheet: use the exact product, same shape, cap, color, and label text.\nImage 2 is our logo: place it small in top left corner.\nImage 3 is a layout reference only: copy its layout zones and visual hierarchy, not its brand, product, photos, or words.\n\nConcept: Morning moisture, format: image is the proof.\nScene: Pale blue seamless background, light stone surface, clear water droplets on the stone beside the bottle, soft morning light from the left.\nProduct: center middle, upright, label facing camera.\n\nRender this text exactly, spelled exactly as written:\nHeadline: \"One drop before breakfast\"\nSubline: \"A 30 ml serum for your morning routine\"\nCTA: \"See the serum\"\n\nType: headline in clean geometric sans-serif, bold, #223351 or white, the largest text on the image. High contrast against the background.\nLayout: keep a clear margin on every edge. Leave clean space around the headline.\nNo other text, no extra logos, no watermark, no invented badges or ratings.",
+      "playbookPromptKey": "master_text",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "4:5",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1817,
+        "height": 2272
+      },
+      "references": [
+        {
+          "id": "product-sheet",
+          "type": "generated"
+        },
+        {
+          "id": "logo",
+          "type": "input",
+          "mime": "image/png",
+          "description": "Wordmark drawn for the fictional DAILY SERUM product"
+        },
+        {
+          "id": "layout",
+          "type": "input",
+          "mime": "image/jpeg",
+          "description": "Public Meta Ad Library image for layout only",
+          "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=image&q=daily%20serum&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "master-editor": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Make a 4:5 static ad background for Meta feed.\nImage 1 is the product sheet: use the exact product, same shape, cap, color, and label text.\nImage 2 is a layout reference only: copy its layout zones, not its brand, product, photos, or words.\n\nConcept: Counter reset, format: text-only offer.\nScene: Plain soft sage green background, pale wood bathroom counter, warm even daylight, no other props.\nProduct: center right, lower middle, upright, label facing camera and readable.\n\nLeave empty space for text:\n- top third: plain, low-detail area for a headline\n- bottom left: plain area for a price or offer badge\n- bottom right: plain area for a CTA button\nDo not render any headline, price, offer, review, CTA, logo, or watermark. Product label text stays as in the product photo.",
+      "playbookPromptKey": "master_editor",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "4:5",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1817,
+        "height": 2272
+      },
+      "references": [
+        {
+          "id": "product-sheet",
+          "type": "generated"
+        },
+        {
+          "id": "layout",
+          "type": "input",
+          "mime": "image/jpeg",
+          "description": "Public Meta Ad Library image for layout only",
+          "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=image&q=daily%20serum&search_type=keyword_exact_phrase&sort_data[mode]=total_impressions&sort_data[direction]=desc"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "master-fixed": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Keep everything the same, but move the headline up into the empty area above the bottle, below the logo.\nKeep the product label text and all headline text exactly as they are.",
+      "playbookPromptKey": "fix",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "4:5",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1817,
+        "height": 2272
+      },
+      "references": [
+        {
+          "id": "master-text",
+          "type": "generated"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "master-final": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Keep everything the same, but make the bottle smaller, positioned in the center with the top of its dropper cap clearly below the subline.\nKeep the product label text and all headline text exactly as they are.",
+      "playbookPromptKey": "fix",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "4:5",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1817,
+        "height": 2272
+      },
+      "references": [
+        {
+          "id": "master-fixed",
+          "type": "generated"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "placement-9x16": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Recreate the attached 4:5 ad as a 9:16 version.\nKeep the same product, background, colors, lighting, and every text element exactly as written.\nRecompose for the new canvas: move the headline into the upper-middle area and the product into the center.\nFor 9:16, keep the top 14%, the bottom 35%, and 6% on each side free of text, logos, and the product label.\nDo not add new text, badges, or logos.",
+      "playbookPromptKey": "placement",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "9:16",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1530,
+        "height": 2720
+      },
+      "references": [
+        {
+          "id": "master-clean",
+          "type": "generated"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "placement-9x16-fixed": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Keep everything the same, but rearrange the vertical layout so every text element, the logo, the CTA button, and the product label sit between 14% and 65% of the image height and at least 6% in from each side. Put the logo just below 14%, the headline and subline beneath it, a smaller bottle in the middle, and the CTA button directly below the bottle, ending above 65%.\nKeep the product label text and all headline text exactly as they are.",
+      "playbookPromptKey": "fix",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "9:16",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1530,
+        "height": 2720
+      },
+      "references": [
+        {
+          "id": "placement-9x16",
+          "type": "generated"
+        }
+      ],
+      "date": "2026-12-31"
+    }
+  },
+  "skippedCaptures": [
+    {
+      "library": "the-artoo-swipe-file",
+      "reason": "Browsing requires an email and agreement to receive messages. No bypass was attempted."
+    },
+    {
+      "library": "adspy",
+      "reason": "Ad library access starts with a trial. Other public libraries cover Step 1."
+    }
+  ]
+}
