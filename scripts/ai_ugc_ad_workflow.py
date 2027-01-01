@@ -4,6 +4,8 @@ Catalog rows come from data/resources.json. Generation tools are named as
 workflow steps, not catalog listings. Specs and prices cite the linked sources.
 """
 from pathlib import Path
+import html
+import json
 import re
 
 PATH = '/guides/ai-ugc-ad-workflow/'
@@ -106,6 +108,23 @@ no subtitles, no music, no cinematic effects''',
 SOUND: Same voice and room tone as @Video1. No music.''',
 }
 
+VISUALS = json.loads(
+    (ROOT / 'data' / 'playbooks' / 'ai-ugc-ad-workflow-visuals.json').read_text()
+)
+FIGURES = {
+    image['file']: image
+    for section in VISUALS['steps'].values()
+    for image in section['images']
+}
+EXTRA_PROMPTS = json.loads(
+    (ROOT / 'data' / 'playbooks' / 'ai-ugc-ad-workflow-prompts.json').read_text()
+)
+EXTRA_BY_KEY = {item['key']: item for item in EXTRA_PROMPTS}
+for item in EXTRA_PROMPTS:
+    if item['key'] in PROMPTS:
+        raise SystemExit(f"duplicate prompt key: {item['key']}")
+    PROMPTS[item['key']] = item['text']
+
 
 def _lp():
     import landing_pages
@@ -126,6 +145,25 @@ def pre(key):
 
 def copy_btn(key):
     return f'<button class="button button-white" type="button" data-copy-target="prompt-{key}" data-copy-kind="snippet">Copy prompt</button>'
+
+
+def figure(filename):
+    image = FIGURES[filename]
+    E = _lp().E
+    slug = filename.removesuffix('.webp')
+    return (
+        f'<figure class="page-figure playbook-figure" id="figure-{slug}">'
+        f'<img src="{E(image["sitePath"])}" loading="lazy" decoding="async" '
+        f'width="{image["width"]}" height="{image["height"]}" '
+        f'alt="{E(image["alt"])}">'
+        f'<figcaption>{E(image["caption"])}</figcaption>'
+        '</figure>'
+    )
+
+
+def extra_prompt(key):
+    label = _lp().E(EXTRA_BY_KEY[key]['label'])
+    return f'<p><strong>{label}</strong></p>' + pre(key) + copy_btn(key)
 
 
 def when(iso, label):
@@ -224,6 +262,8 @@ def body_html():
     'Seedance 2.6 and Seedance 2.6 Flash specs.',
 )}
 <p>Nano Banana 3 image specs: 1K, 2K, 4K, 8K; aspect ratios 1:8 to 8:1 and custom pixel sizes; up to 14 reference images; generate, edit, mask edit, and layers. API list price: $0.0336 per 1K image, $0.0504 per 2K, $0.113 per 4K. Sources: {src('S-NB3-CLOUD')}, {src('S-GEMINI-IMG')}, {src('S-GEMINI-PRICE')}.</p>
+{figure('00-model-docs.webp')}
+{extra_prompt('plan_settings')}
 <p>Sources: {src('S-BP-MODELS')}, {src('S-BP-TUT')}, {src('S-BP-PRICE')}, {src('S-NB3-CLOUD')}, {src('S-GEMINI-IMG')}, {src('S-GEMINI-PRICE')}.</p>
 <p>BytePlus prices are token based. The per-video figures are BytePlus examples at 16:9 and 5 seconds. A 9:16 clip has the same pixel count as 16:9 at the same resolution tier.</p>
 <p>Flash 20% off runs {when('2026-12-22', 'Dec 22, 2026')} to {when('2027-01-14', 'Jan 14, 2027')} for individual users, and to {when('2027-01-31', 'Jan 31, 2027')} for enterprise (UTC+8). Source: {src('S-BP-PRICE')}.</p>
@@ -249,16 +289,29 @@ def body_html():
     ]
     chain = f'''<section><h2>Full chain</h2>
 <p>Catalog listings stay reference libraries. Generation tools are named as workflow steps.</p>
+{figure('00-full-chain.webp')}
 {table(('Step', 'Library, tool, or model', 'Role', 'Source'), chain_rows, 'Five-step chain from references to a finished ad.')}
 </section>'''
 
     step1 = f'''<section><h2>Step 1: Pull winning references</h2>
 <p>Collect 5 to 10 UGC ads in your niche. Note the hook, format, and product reveal. {src('X-MAXX')} describes the same research step: find 5 to 10 winning ads, then break down hooks, visual formats, and how they introduce the product.</p>
+{extra_prompt('search_terms')}
 <ol>
 <li>Open {catalog_link('tiktok-creative-center-top-ads')}. Filter to your market and category. Watch the opening, transitions, product demo, and close separately.</li>
+</ol>
+{figure('01-tiktok-top-ads.webp')}
+<ol start="2">
 <li>Open {catalog_link('ugc-formats')}. Filter by hook, style, or a nearby brand. Open each post transcript to read the spoken hook word for word. Bookmarks and MCP need a free account.</li>
+</ol>
+{figure('01-ugc-formats.webp')}
+<ol start="3">
 <li>Open {catalog_link('meta-ad-library')} for 2 or 3 competitor brands. Look for ads that have run a long time. Active status does not prove profit.</li>
+</ol>
+{figure('01-meta-ad-library.webp')}
+<ol start="4">
 <li>Use {catalog_link('billo-creative-insider')} and {catalog_link('hookest')} to name the hook type and demo style.</li>
+{figure('01-billo-creative-insider.webp')}
+{figure('01-hookest.webp')}
 </ol>
 {table(
     ('Field', 'What to write'),
@@ -273,6 +326,8 @@ def body_html():
     ],
     'Fields to log for each UGC reference.',
 )}
+{figure('01-reference-log.webp')}
+{extra_prompt('log_references')}
 <p>Keep structure only. The creator footage, voice, likeness, and claims stay with the creator. The <a href="/guides/ugc-reference-to-brief/">UGC reference guide</a> says the same.</p>
 </section>'''
 
@@ -281,6 +336,8 @@ def body_html():
 <h3>Extraction prompt</h3>
 {pre('extract')}
 {copy_btn('extract')}
+{figure('02-extraction-to-scripts.webp')}
+{extra_prompt('pattern_summary')}
 <h3>Script prompt</h3>
 <p>Quoted from {src('X-MAXX')}.</p>
 {pre('script')}
@@ -297,35 +354,48 @@ def body_html():
     ],
     'Fifteen-second beat sheet for a talking UGC take.',
 )}
+{figure('02-beat-sheet-storyboard.webp')}
+{extra_prompt('fill_beat_sheet')}
 <ul>
 <li>One camera move per shot at most. Static tripod holds labels best. Source: {src('X-BEATAPI')}.</li>
 <li>Timestamps do not overlap and add up to the clip length.</li>
 <li>Keep hooks under 8 spoken words.</li>
 </ul>
+{extra_prompt('claim_check')}
 </section>'''
 
     step3 = f'''<section><h2>Step 3: Character, product, and start frame</h2>
 <p>Default character and keyframe step: Nano Banana 3. API settings: model {code('gemini-nano-banana-3')}, response_format type image, aspect_ratio 9:16, image_size 2K. Up to 14 reference images per call. Sources: {src('S-GEMINI-IMG')}, {src('S-NB3-CLOUD')}.</p>
 <p>In the Gemini app or Flow, pick the same ratio and size in the UI.</p>
 <p>Build the character first, then the same character with the product. {src('X-KY')} uses that order: natural lighting, vertical, iPhone-style framing, then the product in hand, then animate with speech.</p>
+{extra_prompt('character_brief')}
 <h3>Character sheet</h3>
 <p>Template from {src('X-LUFEI')} 3x3 sheet prompt and {src('X-MAXX')} advice to ask for imperfections.</p>
 {pre('character')}
 {copy_btn('character')}
+{figure('03-character-sheet.webp')}
+{extra_prompt('character_check')}
 <p>{src('X-LUFEI')} says never use gray studio backdrops, and to lock face and hands on the start frame before animating. Some shared character-sheet prompts use studio backdrops and editorial lighting, for example {src('X-SUMMER')} JSON sheet ({src('X-SUMMER-JSON')}). For UGC, the room background fits the phone-video look.</p>
 <p>{src('X-YETI')} says image models make creators look like a perfect render, and casts avatars by generating a 4-second 9:16 clip in Seedance 2.5, then saving the best frame. Run that A/B if the Nano Banana face looks too polished.</p>
 <h3>Product sheet</h3>
 <p>Attach your real product photos. Prompt quoted from {src('X-MAXX')}.</p>
 {pre('product')}
 {copy_btn('product')}
+{figure('03-product-sheet.webp')}
 <p>Start from a real product photo. Lay the real label back on in the editor if it warps. Source: {src('X-TOBY')}.</p>
+{extra_prompt('product_label_fix')}
 <h3>Start frame</h3>
 <p>Attach the character sheet and the product photo. Template adapted from {src('X-LUFEI-2')}.</p>
 {pre('start')}
 {copy_btn('start')}
+{figure('03-start-frame-inputs.webp')}
 <p>Check before animating: same face as the sheet, correct label text, five fingers per hand, product shape matches the real item. A weak first frame drags the video down. Source: {src('X-BOWTIED')}.</p>
+{figure('03-start-frame-check.webp')}
+{extra_prompt('start_frame_check')}
 <h3>Static hooks</h3>
 <p>Make 3 stills from the same references, one per hook angle. Add the hook text in the editor or with Nano Banana 3 text rendering. Keep claims to approved product facts.</p>
+{figure('03-static-hooks.webp')}
+{extra_prompt('static_hooks')}
 <h3>BytePlus face-upload constraint</h3>
 <p>BytePlus does not support direct uploads of reference images or videos that contain real human faces for Seedance 2.6, 2.5, and 2.0. Source: {src('S-BP-PORTRAIT')}.</p>
 <p>Allowed routes on ModelArk:</p>
@@ -340,6 +410,8 @@ def body_html():
 <li>Consumer apps: run Nano Banana 3 in Dreamina, CapCut, Arcads, or Higgsfield. Those apps host both models. The <a href="/guides/higgsfield-mcp/">Higgsfield MCP guide</a> covers setup, credits, and an ad workflow.</li>
 <li>BytePlus API: make the character sheet and start frame in Seedream 5.0 on ModelArk, then send them to Seedance 2.6.</li>
 </ul>
+{figure('03-face-upload-routes.webp')}
+{extra_prompt('face_route')}
 </section>'''
 
     step4 = f'''<section><h2>Step 4: Animate with Seedance 2.6</h2>
@@ -355,16 +427,22 @@ def body_html():
     'Seedance reference slots for a talking product take.',
 )}
 <p>Roles and wording follow {src('X-BEATAPI')} and {src('X-MAXX')}. BytePlus prompt syntax refers to assets as Image 1, @Image1, or @Video1 by order within each type. Sources: {src('S-BP-PORTRAIT')}, {src('S-BP-TUT')}.</p>
+{figure('04-reference-roles.webp')}
+{extra_prompt('reference_roles')}
 <h3>Draft settings</h3>
 <ul>
 <li>Model: {code('dreamina-seedance-2-6-flash-261215')} for drafts at 480p or 720p, then {code('dreamina-seedance-2-6-261215')} for the final at 1080p.</li>
 <li>ratio 9:16, duration 15, generate_audio true, omni_reference_task_type reference.</li>
 <li>Draft cheap, render winners. Sources: {src('X-MAXX')}, {src('X-FMSTUDIO')}, {src('S-ARCADS-26')}.</li>
 </ul>
+{figure('04-draft-settings.webp')}
+{extra_prompt('draft_plan')}
 <h3>Main take prompt</h3>
 <p>Template from the {src('X-MAXX')} base prompt and the {src('X-BEATAPI')} 3-reference prompt.</p>
 {pre('main')}
 {copy_btn('main')}
+{figure('04-main-take-timeline.webp')}
+{extra_prompt('filled_main_take')}
 <h3>Performance reference prompt</h3>
 <p>Quoted from {src('X-MAXX')}. Use it when you add a performance reference video.</p>
 {pre('performance')}
@@ -375,11 +453,14 @@ def body_html():
 <p>Template adapted from the prequel example in {src('X-BEATAPI')}.</p>
 {pre('extend')}
 {copy_btn('extend')}
+{figure('04-hook-variants-extend.webp')}
 <p>To change the room or the spoken hook inside an approved take, use edit mode: reference video, ratio adaptive, duration -1, and an edit word such as replace or change. Source: {src('S-BP-TUT')}. Name the label text again so the edit does not change the product. Source: {src('X-BEATAPI')}.</p>
+{extra_prompt('edit_take')}
 <h3>Voice and lip sync</h3>
 <p>Seedance 2.6 generates audio with the video when generate_audio is true, and supports 11 languages including English and Spanish. Source: {src('S-BP-TUT')}.</p>
 <p>Put the exact spoken line in quotes with a time mark. Source: {src('X-BEATAPI')}.</p>
 <p>If you use a separate voice tool, check lip sync on playback. {src('X-KY')} calls lip sync the part everyone skips.</p>
+{extra_prompt('voice_lines')}
 </section>'''
 
     step5 = f'''<section><h2>Step 5: Assemble, caption, QA, compliance</h2>
@@ -390,6 +471,9 @@ def body_html():
 <li>Keep slight handheld drift and one natural pause. Over-polished cuts give AI UGC away. Source: {src('X-VLABS')}.</li>
 <li>Keep faces and the label inside the middle of the frame, above the bottom caption area and away from the right-side icons. Source: {src('X-BEATAPI')}.</li>
 </ol>
+{figure('05-assembly-timeline.webp')}
+{figure('05-caption-safe-zone.webp')}
+{extra_prompt('captions_cta')}
 <h3>Frame-by-frame QA</h3>
 {table(
     ('Check', 'Fail sign', 'Fix'),
@@ -404,6 +488,8 @@ def body_html():
     ],
     'QA checks for a generated UGC take.',
 )}
+{figure('05-qa-checklist.webp')}
+{extra_prompt('qa_review')}
 <h3>Compliance</h3>
 {table(
     ('Rule', 'What it says', 'What to do in the ad'),
@@ -417,6 +503,8 @@ def body_html():
 )}
 <p>Google says all Nano Banana images carry a SynthID watermark. Source: {src('S-GEMINI-IMG')}.</p>
 <p>{src('X-ANU')} says their AI UGC videos made from Nano Banana start frames were tagged by TikTok as May contain AI generated media. Treat platform labeling as expected.</p>
+{figure('05-compliance-disclosure.webp')}
+{extra_prompt('compliance_check')}
 </section>'''
 
     limits = f'''<section><h2>Limitations</h2>
@@ -475,6 +563,37 @@ def sources_markdown():
     return '\n'.join(lines)
 
 
+def figures_markdown(body, site):
+    held = []
+
+    def stash(match):
+        held.append(match.group(0))
+        return f'\n\n@@PLAYBOOKFIG{len(held) - 1}@@\n\n'
+
+    stripped = re.sub(
+        r'<figure class="page-figure playbook-figure"[\s\S]*?</figure>',
+        stash,
+        body,
+    )
+    markdown = _lp().html_to_markdown(stripped)
+
+    def restore(match):
+        block = held[int(match.group(1))]
+        alt = re.search(r'\balt="([^"]*)"', block)
+        src = re.search(r'<img\b[^>]*\bsrc="([^"]*)"', block)
+        cap = re.search(r'<figcaption>([\s\S]*?)</figcaption>', block)
+        url = html.unescape(src.group(1))
+        if url.startswith('/'):
+            url = site + url
+        image_alt = html.unescape(alt.group(1)).replace('[', '\\[').replace(']', '\\]')
+        parts = [f'![{image_alt}]({url})']
+        if cap:
+            parts.append(_lp().plain(cap.group(1)))
+        return '\n\n'.join(parts)
+
+    return re.sub(r'@@PLAYBOOKFIG(\d+)@@', restore, markdown)
+
+
 def build(B):
     L = _lp()
     body = body_html()
@@ -485,9 +604,24 @@ def build(B):
         'defaultCharacterModel': 'gemini-nano-banana-3',
         'bytePlusFaceRule': 'Direct uploads of reference images or videos containing real human faces are not supported for Seedance 2.6. Use Seedream 5.0 on ModelArk, or run Nano Banana 3 in Dreamina, CapCut, Arcads, or Higgsfield.',
         'libraries': LIBRARY_SLUGS,
+        'visuals': [
+            {
+                'stepId': sid,
+                'heading': section['heading'],
+                'images': [
+                    {
+                        **{key: image[key] for key in ('url', 'width', 'height', 'alt', 'caption', 'source')},
+                        **({'callouts': image['callouts']} if image.get('callouts') else {}),
+                    }
+                    for image in section['images']
+                ],
+            }
+            for sid, section in VISUALS['steps'].items()
+        ],
+        'imageGenerations': VISUALS['generations'],
     }
     md_parts = [
-        L.html_to_markdown(body),
+        figures_markdown(body, B.SITE),
         sources_markdown(),
     ]
     markdown = re.sub(r'\n{3,}', '\n\n', '\n\n'.join(md_parts)).strip() + '\n'

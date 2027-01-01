@@ -1,0 +1,142 @@
+[
+  {
+    "stepId": "model-check",
+    "key": "plan_settings",
+    "label": "Plan the generation set",
+    "placement": "In Model check, after the paragraph starting \"Nano Banana 3 image specs\" (line 226) and its figure.",
+    "text": "Plan the image and video generations for one AI UGC ad.\nProduct: [product name, size, container]. Label reads: [exact label text].\nCreator: [age], [description], [hair], [outfit]. Room: [room].\nList each generation in order: character sheet, product sheet, start frame, 3 static hooks, then Seedance drafts and the final.\nFor each one give: model, ratio, size, reference images to attach, and the prompt key from this playbook.\nCharacter and frames: Nano Banana 3, gemini-nano-banana-3, 9:16, 2K.\nDrafts: Seedance 2.6 Flash at 480p or 720p. Final: Seedance 2.6 at 1080p.\nReturn one table: step, output, model, settings, references, prompt."
+  },
+  {
+    "stepId": "step-1",
+    "key": "search_terms",
+    "label": "Build the UGC reference search list",
+    "placement": "In Step 1, after the opening paragraph (line 256) and before the ordered list.",
+    "text": "My product: [product], sold to [buyer], in [country].\nDirect competitors: [list].\nWrite a search list for UGC references:\n- TikTok Creative Center Top Ads: market [country], industry [category], sort by CTR\n- UGC Formats: brand type [physical products], style [talking head], plus 2 nearby brands\n- Meta Ad Library: 2 or 3 competitor brand names, Active ads, Videos only\n- Billo Creative Insider and Hookest: hook types to look for\nAim for 5 to 10 UGC ads that show different hooks and formats."
+  },
+  {
+    "stepId": "step-1",
+    "key": "log_references",
+    "label": "Log and shortlist saved UGC references",
+    "placement": "In Step 1, after the reference fields table and the 01-reference-log.webp figure.",
+    "text": "Attached are screenshots or notes from [N] UGC ads. Here are their source links and the days running or views I recorded:\n[paste one line per ad]\nFill one row per ad with: source link, days running or views, hook in the first 3 seconds, format, product reveal second, camera, and close.\nWrite \"not shown\" when a field is missing. Do not guess dates or counts.\nThen pick 5 to 10 ads that cover different hooks and formats.\nKeep structure only. Do not reuse any creator's footage, voice, likeness, or claims."
+  },
+  {
+    "stepId": "step-2",
+    "key": "pattern_summary",
+    "label": "Compare repeated hook patterns",
+    "placement": "In Step 2, after the Extraction prompt's copy button (line 283) and the 02-extraction-to-scripts.webp figure.",
+    "text": "Here are my reference rows from [N] UGC ads:\n[paste the reference log]\nGroup the hooks by structure, such as routine, how-to, question, or problem.\nFor each group give: how many ads use it, the second the product appears, and the camera and framing.\nName the 3 structures that repeat most, and say which one fits [product] and [audience] best.\nDescribe patterns only. Do not reuse any creator's exact wording, name, or claims."
+  },
+  {
+    "stepId": "step-2",
+    "key": "fill_beat_sheet",
+    "label": "Fill the 15-second beat sheet",
+    "placement": "In Step 2, after the Beat sheet table and the 02-beat-sheet-storyboard.webp figure.",
+    "text": "Turn this script into a beat sheet for a 15-second vertical UGC take:\n[paste one script variation]\nUse four beats: 0.0 to 3.0s, 3.0 to 7.0s, 7.0 to 12.0s, and 12.0 to 15.0s.\nFor each beat give: shot, camera, hand action, product position, and the spoken line.\nRules: static camera, product upright with the label square to the lens, hook under 8 spoken words, timestamps that do not overlap and add up to 15 seconds.\nReturn a table: beat, time, shot, action, spoken line."
+  },
+  {
+    "stepId": "step-2",
+    "key": "claim_check",
+    "label": "Check script claims",
+    "placement": "In Step 2, after the beat sheet list ending \"Keep hooks under 8 spoken words.\" (line 303).",
+    "text": "Here are my script variations:\n[paste scripts]\nApproved product facts: [list].\nMark every claim in each script as approved, needs a source, or not allowed.\nFlag any line where the creator speaks as a customer describing a personal result.\nRewrite flagged lines as demo, explanation, or brand voice lines that use only approved facts.\nKeep each script around 40 words and each hook under 8 words."
+  },
+  {
+    "stepId": "step-3",
+    "key": "character_brief",
+    "label": "Write the creator brief",
+    "placement": "In Step 3, before the Character sheet heading (line 311).",
+    "text": "Write a creator brief for an AI UGC ad.\nProduct: [product]. Audience: [audience]. Platform: [TikTok, Reels, Meta].\nDescribe a fictional creator: age range, look, hair, skin details such as freckles or visible pores, and a simple everyday outfit.\nDescribe the room: a real room with window daylight and a few everyday objects.\nGive 3 creator options that fit the audience, and pick one.\nThen fill the character sheet prompt on this page with the chosen option."
+  },
+  {
+    "stepId": "step-3",
+    "key": "character_check",
+    "label": "Check the character sheet",
+    "placement": "In Step 3, after the character prompt copy button and the 03-character-sheet.webp figure.",
+    "text": "Attached is a 3x3 character sheet.\nCheck:\n1. Same face, hair, and outfit in all 9 panels\n2. Background is a real room, not a gray studio\n3. Skin shows natural texture, not a beauty filter\n4. Hands look natural where visible\n5. No text or watermark\nList each check as pass or fix. For each fix, write one edit instruction that keeps everything else the same."
+  },
+  {
+    "stepId": "step-3",
+    "key": "product_label_fix",
+    "label": "Fix a warped product label",
+    "placement": "In Step 3, after the paragraph \"Start from a real product photo. Lay the real label back on in the editor if it warps.\" (line 321).",
+    "text": "Edit the attached image. The product label is warped.\nKeep the person, pose, hands, room, lighting, and framing exactly the same.\nRedraw only the label so it matches the attached product photo: front label reads \"[exact label text]\", same font, colors, and position.\nKeep the bottle shape, cap, and colors from the product photo.\nDo not add text anywhere else."
+  },
+  {
+    "stepId": "step-3",
+    "key": "start_frame_check",
+    "label": "Check the start frame",
+    "placement": "In Step 3, after the start frame check paragraph (line 326) and the 03-start-frame-check.webp figure.",
+    "text": "Attached are the start frame, the character sheet, and the product photo.\nCompare them and answer:\n1. Is the face the same person as the character sheet?\n2. Does the label read \"[exact label text]\" and face the lens?\n3. Does each visible hand have five fingers?\n4. Does the product shape, cap, and color match the product photo?\n5. Is the product near chest height, with natural skin texture and window light?\nMark each pass or fix, and write an edit instruction for each fix."
+  },
+  {
+    "stepId": "step-3",
+    "key": "static_hooks",
+    "label": "Make three static hooks",
+    "placement": "In Step 3, after the Static hooks paragraph (line 328) and the 03-static-hooks.webp figure.",
+    "text": "Vertical 9:16 raw candid phone front-camera still of the exact same person from the reference sheet, in [room], holding the exact product from the product photo, label facing the lens and readable.\nHook angle: [routine, how-to, or question].\nAdd this hook text at the top of the frame: \"[hook, under 8 words]\".\nSoft daylight from a window. Natural skin texture, no studio light, no other text.\nMake one still per hook angle from the same references. Keep claims to approved product facts."
+  },
+  {
+    "stepId": "step-3",
+    "key": "face_route",
+    "label": "Choose the face-upload route",
+    "placement": "In Step 3, after the BytePlus routes list and the 03-face-upload-routes.webp figure.",
+    "text": "I plan to animate a start frame with Seedance 2.6 through [Dreamina, CapCut, Arcads, Higgsfield, or the BytePlus API].\nThe start frame shows [a fictional AI creator / a real person who authorized use].\nTell me which route fits:\n- Consumer app that hosts Nano Banana 3 and Seedance\n- Seedream 5.0 on ModelArk, then Seedance 2.6 on the BytePlus API\n- Preset digital character or authorized real-person asset\nList the files to prepare for that route and the reference order: Image 1 product, Image 2 creator, Image 3 room."
+  },
+  {
+    "stepId": "step-4",
+    "key": "reference_roles",
+    "label": "Assign the Seedance reference slots",
+    "placement": "In Step 4, after the reference roles paragraph (line 357) and the 04-reference-roles.webp figure.",
+    "text": "I have these files: [product photo or product sheet], [character sheet or start frame], [room photo], [optional performance clip I have rights to use].\nAssign each file to a Seedance slot:\nImage 1 product: lock shape and label text, no spinning.\nImage 2 creator: identity only.\nImage 3 room: light source, no readable background text.\nVideo 1 optional: performance, pacing, and camera only.\nList the upload order and one line per slot to add to the prompt."
+  },
+  {
+    "stepId": "step-4",
+    "key": "draft_plan",
+    "label": "Plan drafts and the final render",
+    "placement": "In Step 4, after the draft settings list and the 04-draft-settings.webp figure.",
+    "text": "Plan the Seedance runs for [N] script variations.\nDrafts: dreamina-seedance-2-6-flash-261215 at 480p or 720p, ratio 9:16, duration 15, generate_audio true, omni_reference_task_type reference.\nFinal: dreamina-seedance-2-6-261215 at 1080p, same references and prompt.\nMake a table: run, script variation, model, resolution, references.\nThen list the QA checks a draft must pass before the final render: face, hands, label, background text, lighting, speech."
+  },
+  {
+    "stepId": "step-4",
+    "key": "filled_main_take",
+    "label": "Fill the main take prompt",
+    "placement": "In Step 4, after the main take prompt copy button and the 04-main-take-timeline.webp figure.",
+    "text": "Fill the main take prompt on this page with my details.\nProduct: [name, size, container, colors, cap]. Label reads: [exact label text].\nCreator: from the attached start frame. Room: [room], daylight from [side].\nBeat sheet:\n[paste the filled beat sheet]\nReturn the full main take prompt with every bracket replaced, spoken lines in quotes with time marks, and the negatives kept as written."
+  },
+  {
+    "stepId": "step-4",
+    "key": "edit_take",
+    "label": "Edit the room or hook in an approved take",
+    "placement": "In Step 4, after the paragraph starting \"To change the room or the spoken hook inside an approved take\" (line 378).",
+    "text": "Edit @Video1, the approved take.\nChange only [the room to (new room) / the spoken hook to \"(new hook)\"].\nKeep the creator identity, outfit, framing, daylight direction, and timing the same.\nThe product stays the same: [product], front label reads \"[exact label text]\", label square to the lens, no spinning.\nSettings: reference video, ratio adaptive, duration -1.\nNo subtitles, no music."
+  },
+  {
+    "stepId": "step-4",
+    "key": "voice_lines",
+    "label": "Time the spoken lines",
+    "placement": "In Step 4, after the Voice and lip sync paragraphs (line 382).",
+    "text": "Here is my beat sheet:\n[paste beat sheet]\nWrite each spoken line in quotes with its time mark, one line per beat.\nKeep each line short enough to say within its beat at a natural pace.\nMark any line that is too long and shorten it without adding new claims.\nReturn: time mark, spoken line, word count."
+  },
+  {
+    "stepId": "step-5",
+    "key": "captions_cta",
+    "label": "Write captions and the CTA",
+    "placement": "In Step 5, after the Assembly list and the 05-assembly-timeline.webp and 05-caption-safe-zone.webp figures.",
+    "text": "Here is the final script of the approved take:\n[paste script]\nWrite burned-in captions as short phrases synced to the spoken lines.\nWrite one CTA of 2 to 4 words, such as [See the product].\nPrice line, if used: [price].\nKeep captions, price, and CTA in the middle of the frame, above the bottom caption area and away from the right-side icons.\nReturn: time range, caption text, position."
+  },
+  {
+    "stepId": "step-5",
+    "key": "qa_review",
+    "label": "Review a take frame by frame",
+    "placement": "In Step 5, after the QA table and the 05-qa-checklist.webp figure.",
+    "text": "Attached are frames from the generated take at [list timestamps], plus the character sheet and product photo.\nCheck each item and mark pass or fix:\n- Face: same as the sheet in every frame\n- Hands: five fingers, no warped knuckles\n- Label: reads \"[exact label text]\", not flipped or blurred\n- Background text: no readable letters\n- Lighting: creator matches the room light\n- Speech: words match the script and lips stay in sync\n- Cuts: no cut lands mid-sentence\nFor each fix, give the change from the QA table on this page."
+  },
+  {
+    "stepId": "step-5",
+    "key": "compliance_check",
+    "label": "Check disclosure and claims",
+    "placement": "In Step 5, after the Compliance paragraphs (line 419) and the 05-compliance-disclosure.webp figure.",
+    "text": "Here is the final ad: script, captions, CTA, and target placements [list, including whether New York is included].\nCheck:\n1. No line scripts the AI creator as a real customer giving a personal result\n2. Every claim is on the approved list: [approved claims]\n3. A clear AI-generated creator disclosure is present for NY placements\n4. TikTok placements use the AIGC label or a clear disclaimer\n5. Meta provenance signals stay in place\nList each item as pass or fix, and write the disclosure text to add where needed."
+  }
+]
