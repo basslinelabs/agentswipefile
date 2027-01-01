@@ -6,7 +6,7 @@ PATH = '/workflows/'
 TITLE = 'AI content workflows'
 H1 = 'AI content workflows'
 LEAD = 'End-to-end AI content workflows that start from real creative reference libraries.'
-META = 'Three live playbooks turn catalog libraries into finished work: AI UGC video ads, static Meta ads, and lifecycle email sequences, with models and prompts.'
+META = 'Four live playbooks turn catalog libraries into finished work: AI UGC ads, static Meta ads, lifecycle email, and landing pages, with prompts.'
 PLAYBOOKS = (
     {
         'name': 'AI UGC ad workflow',
@@ -22,6 +22,11 @@ PLAYBOOKS = (
         'name': 'Lifecycle email workflow',
         'path': '/guides/ai-lifecycle-email-workflow/',
         'summary': 'Catalog lifecycle emails to sendable Klaviyo flows.',
+    },
+    {
+        'name': 'AI landing page workflow',
+        'path': '/guides/ai-landing-page-workflow/',
+        'summary': 'Catalog landing pages to a deployed product page.',
     },
 )
 ROOT = Path(__file__).resolve().parents[1]

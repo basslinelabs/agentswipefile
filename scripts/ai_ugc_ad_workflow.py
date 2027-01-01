@@ -514,6 +514,7 @@ PAGE = {
         ('/workflows/', 'AI content workflows'),
         ('/guides/static-meta-ad-workflow/', 'Static Meta ad workflow'),
         ('/guides/ai-lifecycle-email-workflow/', 'Lifecycle email workflow'),
+        ('/guides/ai-landing-page-workflow/', 'AI landing page workflow'),
         ('/guides/ugc-reference-to-brief/', 'Turn UGC examples into an original brief'),
         ('/guides/creative-brief-template/', 'Creative brief template for ads'),
         ('/packs/dtc-ugc-ad-stack/', 'DTC UGC ad stack'),
