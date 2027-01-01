@@ -1,0 +1,1747 @@
+{
+  "page": "/guides/ai-ugc-ad-workflow/",
+  "repository": "basslinelabs/agentswipefile",
+  "basedOnCommit": "d08176c",
+  "imageCount": 24,
+  "steps": {
+    "model-check": {
+      "stepId": "model-check",
+      "heading": "Model check",
+      "images": [
+        {
+          "file": "00-model-docs.webp",
+          "subsection": "Specs for this playbook",
+          "after": "Nano Banana 3 specs paragraph",
+          "alt": "Google Cloud documentation for Gemini Nano Banana 3 showing the model name, the gemini-nano-banana-3 ID, and 2K output",
+          "caption": "The Google Cloud model page names Gemini Nano Banana 3, gives the gemini-nano-banana-3 ID, and lists 2K among its output resolutions.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:39:46-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Model name: Gemini Nano Banana 3"
+            },
+            {
+              "number": 2,
+              "text": "Model ID: gemini-nano-banana-3"
+            },
+            {
+              "number": 3,
+              "text": "Output sizes include 2K"
+            }
+          ],
+          "order": 1,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/00-model-docs.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/00-model-docs.webp",
+          "width": 1440,
+          "height": 1022,
+          "bytes": 98894,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "models",
+            "referenceLine": 226,
+            "instruction": "After the paragraph \"Nano Banana 3 image specs: 1K, 2K, 4K, 8K\" (line 226)."
+          }
+        }
+      ],
+      "promptKeys": [
+        "plan_settings"
+      ]
+    },
+    "full-chain": {
+      "stepId": "full-chain",
+      "heading": "Full chain",
+      "images": [
+        {
+          "file": "00-full-chain.webp",
+          "subsection": null,
+          "after": "Full chain table",
+          "alt": "Five-stage flow from UGC reference libraries to a beat sheet, Nano Banana 3 character and start frame, Seedance animation, and a captioned finished ad",
+          "caption": "The five steps take saved UGC references through a beat sheet and script, character and start frames, animation, and the final captioned edit.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Five-step chain from the playbook's Full chain table, illustrated with the fictional creator and serum",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "character-sheet",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "start-frame",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "00-full-chain.svg",
+            "00-full-chain.png"
+          ],
+          "order": 2,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/00-full-chain.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/00-full-chain.webp",
+          "width": 1600,
+          "height": 830,
+          "bytes": 87082,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "chain",
+            "referenceLine": 251,
+            "instruction": "Before the Full chain table, after the paragraph \"Catalog listings stay reference libraries. Generation tools are named as workflow steps.\""
+          }
+        }
+      ],
+      "promptKeys": []
+    },
+    "step-1": {
+      "stepId": "step-1",
+      "heading": "Step 1: Pull winning references",
+      "images": [
+        {
+          "file": "01-tiktok-top-ads.webp",
+          "subsection": null,
+          "after": "TikTok Creative Center Top Ads list item",
+          "alt": "TikTok Creative Center Top Ads dashboard for the United States with Region, Industry, and Objective filters and four top ads",
+          "caption": "TikTok Creative Center Top Ads lists high-performing TikTok ads for the United States, with filters for market and industry and a sort by Reach or CTR.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en?region=US",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:41:00-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Filter by market"
+            },
+            {
+              "number": 2,
+              "text": "Filter by industry"
+            },
+            {
+              "number": 3,
+              "text": "Sort by For You, Reach, or CTR"
+            },
+            {
+              "number": 4,
+              "text": "Open an ad to watch the opening, demo, and close"
+            }
+          ],
+          "order": 3,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/01-tiktok-top-ads.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/01-tiktok-top-ads.webp",
+          "width": 1440,
+          "height": 1274,
+          "bytes": 89140,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step1",
+            "referenceLine": 258,
+            "instruction": "After TikTok Creative Center Top Ads list item 1. Split the ordered list and continue UGC Formats with <ol start=\"2\">."
+          }
+        },
+        {
+          "file": "01-ugc-formats.webp",
+          "subsection": null,
+          "after": "UGC Formats list item",
+          "alt": "UGC Formats library filtered to physical products and talking head style, showing creator posts with view counts",
+          "caption": "UGC Formats filters brand posts by brand type and style. Physical products plus Talking head narrows the library to 3,741 videos, each with its view count.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://www.ugcformats.com/",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:38:27-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Physical products: 3,741 videos"
+            },
+            {
+              "number": 2,
+              "text": "Talking head style"
+            },
+            {
+              "number": 3,
+              "text": "Open a post to read its transcript"
+            },
+            {
+              "number": 4,
+              "text": "View count on each post"
+            }
+          ],
+          "order": 4,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/01-ugc-formats.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/01-ugc-formats.webp",
+          "width": 1440,
+          "height": 1246,
+          "bytes": 96490,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step1",
+            "referenceLine": 259,
+            "instruction": "After UGC Formats list item 2. Split the ordered list and continue Meta Ad Library with <ol start=\"3\">."
+          }
+        },
+        {
+          "file": "01-meta-ad-library.webp",
+          "subsection": null,
+          "after": "Meta Ad Library list item",
+          "alt": "Meta Ad Library search for serum showing active video ads with start dates and the number of ads using the same creative",
+          "caption": "Meta Ad Library shows active video ads for the serum search, with each ad's start date and how many ads use the same creative.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=video&q=serum&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:38:38-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Search 2 or 3 competitor brands"
+            },
+            {
+              "number": 2,
+              "text": "Active ads, Videos only"
+            },
+            {
+              "number": 3,
+              "text": "Start date of each ad"
+            },
+            {
+              "number": 4,
+              "text": "Number of ads using the same creative"
+            }
+          ],
+          "order": 5,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/01-meta-ad-library.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/01-meta-ad-library.webp",
+          "width": 1440,
+          "height": 1208,
+          "bytes": 79150,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step1",
+            "referenceLine": 260,
+            "instruction": "After Meta Ad Library list item 3. Split the ordered list and continue Billo with <ol start=\"4\">."
+          }
+        },
+        {
+          "file": "01-billo-creative-insider.webp",
+          "subsection": null,
+          "after": "Billo Creative Insider and Hookest list item",
+          "alt": "Billo Creative Insider page for the Thumb-stopper award showing a creator holding two products and a note on why the ad won",
+          "caption": "Billo Creative Insider groups winning creator ads by hook type, such as Thumb-stopper, and explains why each ad held attention.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://billo.app/creative-insider/inspiration-ideas/best-ugc-ads/",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:42:00-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Hook type named by the award"
+            },
+            {
+              "number": 2,
+              "text": "Creator ad with the product in hand"
+            },
+            {
+              "number": 3,
+              "text": "Why it won, from campaign results"
+            }
+          ],
+          "order": 6,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/01-billo-creative-insider.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/01-billo-creative-insider.webp",
+          "width": 1440,
+          "height": 1376,
+          "bytes": 77166,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step1",
+            "referenceLine": 261,
+            "instruction": "After list item 4 (Billo Creative Insider and Hookest)."
+          }
+        },
+        {
+          "file": "01-hookest.webp",
+          "subsection": null,
+          "after": "Billo Creative Insider and Hookest list item",
+          "alt": "Hookest hook library grid with named hook clips such as Water Tank Splash, Car Swerve Sing, and Ball Turbine Impact",
+          "caption": "Hookest lists short hook clips by name, a source of visual hook patterns to name when logging references.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://hookest.com/",
+              "date": "2026-12-31",
+              "capturedAt": "2026-12-31T18:39:01-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Hook clip preview"
+            },
+            {
+              "number": 2,
+              "text": "Hook name"
+            },
+            {
+              "number": 3,
+              "text": "Preview the hook"
+            }
+          ],
+          "order": 7,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/01-hookest.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/01-hookest.webp",
+          "width": 1440,
+          "height": 1318,
+          "bytes": 91430,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step1",
+            "referenceLine": 261,
+            "instruction": "Immediately after 01-billo-creative-insider.webp, before </ol>."
+          }
+        },
+        {
+          "file": "01-reference-log.webp",
+          "subsection": null,
+          "after": "Reference fields table",
+          "alt": "Three saved UGC reference thumbnails beside the seven fields to log for each reference",
+          "caption": "Each saved reference gets one row: source link, days running or views, hook, format, product reveal, camera, and close.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Reference log fields from the Step 1 table, beside public library captures",
+              "derivedFrom": [
+                {
+                  "type": "screenshot",
+                  "url": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en?region=US",
+                  "date": "2026-12-31",
+                  "capturedAt": "2026-12-31T18:41:00-0800"
+                },
+                {
+                  "type": "screenshot",
+                  "url": "https://www.ugcformats.com/",
+                  "date": "2026-12-31",
+                  "capturedAt": "2026-12-31T18:38:27-0800"
+                },
+                {
+                  "type": "screenshot",
+                  "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=video&q=serum&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc",
+                  "date": "2026-12-31",
+                  "capturedAt": "2026-12-31T18:38:38-0800"
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "01-reference-log.svg",
+            "01-reference-log.png"
+          ],
+          "order": 8,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/01-reference-log.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/01-reference-log.webp",
+          "width": 1440,
+          "height": 900,
+          "bytes": 70136,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step1",
+            "referenceLine": 275,
+            "instruction": "After the reference fields table, before the paragraph \"Keep structure only.\""
+          }
+        }
+      ],
+      "promptKeys": [
+        "search_terms",
+        "log_references"
+      ]
+    },
+    "step-2": {
+      "stepId": "step-2",
+      "heading": "Step 2: Beat sheet and script",
+      "images": [
+        {
+          "file": "02-extraction-to-scripts.webp",
+          "subsection": "Extraction prompt",
+          "after": "Extraction prompt copy button",
+          "alt": "Three-column flow from reference notes to three repeating hook structures and five script variations",
+          "caption": "The extraction prompt turns reference notes into three repeating hook structures, and the script prompt turns those into five 15-second variations.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Flow of the Step 2 extraction and script prompts",
+              "derivedFrom": []
+            }
+          ],
+          "diagramFiles": [
+            "02-extraction-to-scripts.svg",
+            "02-extraction-to-scripts.png"
+          ],
+          "order": 9,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/02-extraction-to-scripts.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/02-extraction-to-scripts.webp",
+          "width": 1600,
+          "height": 860,
+          "bytes": 52620,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step2",
+            "referenceLine": 283,
+            "instruction": "After copy_btn('extract')."
+          }
+        },
+        {
+          "file": "02-beat-sheet-storyboard.webp",
+          "subsection": "Beat sheet",
+          "after": "Beat sheet table",
+          "alt": "Four-beat storyboard of the fictional creator with the serum, timed 0 to 3, 3 to 7, 7 to 12, and 12 to 15 seconds",
+          "caption": "The beat sheet splits the 15-second take into four static shots, shown here with Nano Banana 3 stills of the fictional creator and serum.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Beat sheet table illustrated with generated stills of the fictional creator",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "start-frame",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hook-2",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "beat-3-texture",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "02-beat-sheet-storyboard.svg",
+            "02-beat-sheet-storyboard.png"
+          ],
+          "order": 10,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/02-beat-sheet-storyboard.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/02-beat-sheet-storyboard.webp",
+          "width": 1600,
+          "height": 1000,
+          "bytes": 88696,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step2",
+            "referenceLine": 300,
+            "instruction": "After the beat sheet table, before the list that starts \"One camera move per shot at most\"."
+          }
+        }
+      ],
+      "promptKeys": [
+        "pattern_summary",
+        "fill_beat_sheet",
+        "claim_check"
+      ]
+    },
+    "step-3": {
+      "stepId": "step-3",
+      "heading": "Step 3: Character, product, and start frame",
+      "images": [
+        {
+          "file": "03-character-sheet.webp",
+          "subsection": "Character sheet",
+          "after": "Character sheet copy button",
+          "alt": "3x3 character sheet of a fictional creator in an apartment living room, with callouts for consistent identity, room background, and skin texture",
+          "caption": "The character prompt returns nine candid panels of one fictional creator in the same room, with pores and freckles kept in.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Nano Banana 3 output of the page's character prompt, filled with a fictional creator",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "character-sheet",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Same person in all 9 panels"
+            },
+            {
+              "number": 2,
+              "text": "Room background, not a studio"
+            },
+            {
+              "number": 3,
+              "text": "Real skin texture"
+            }
+          ],
+          "diagramFiles": [
+            "03-character-sheet.svg",
+            "03-character-sheet.png"
+          ],
+          "order": 11,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/03-character-sheet.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/03-character-sheet.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 98962,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 314,
+            "instruction": "After copy_btn('character')."
+          }
+        },
+        {
+          "file": "03-product-sheet.webp",
+          "subsection": "Product sheet",
+          "after": "Product sheet copy button",
+          "alt": "Fictional DAILY SERUM product photo beside the six-angle product sheet generated from it",
+          "caption": "The product prompt turns the attached product photo into a multi-angle sheet that keeps the amber bottle, dropper, and DAILY SERUM label.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Nano Banana 3 output of the page's product prompt with the fictional product photo attached",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "product-photo",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "1:1",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2048,
+                    "height": 2048
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "product-sheet-ugc",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "03-product-sheet.svg",
+            "03-product-sheet.png"
+          ],
+          "order": 12,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/03-product-sheet.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/03-product-sheet.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 44250,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 320,
+            "instruction": "After copy_btn('product')."
+          }
+        },
+        {
+          "file": "03-start-frame-inputs.webp",
+          "subsection": "Start frame",
+          "after": "Start frame copy button",
+          "alt": "Character sheet and product photo of the fictional serum leading to the generated start frame of the creator holding the bottle",
+          "caption": "The start prompt attaches the character sheet and the product photo and returns one vertical phone-style frame of the same creator holding the serum.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Nano Banana 3 output of the page's start frame prompt with both references attached",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "character-sheet",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "product-photo",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "1:1",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2048,
+                    "height": 2048
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "start-frame",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "03-start-frame-inputs.svg",
+            "03-start-frame-inputs.png"
+          ],
+          "order": 13,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/03-start-frame-inputs.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/03-start-frame-inputs.webp",
+          "width": 1600,
+          "height": 1000,
+          "bytes": 87322,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 325,
+            "instruction": "After copy_btn('start')."
+          }
+        },
+        {
+          "file": "03-start-frame-check.webp",
+          "subsection": "Start frame",
+          "after": "Start frame check list",
+          "alt": "Generated start frame of the fictional creator holding the serum, with callouts on the face, label, fingers, and bottle shape",
+          "caption": "Before animating, check the start frame for the same face as the sheet, the correct label text, five fingers per hand, and the real product shape.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Start frame check list from Step 3, marked on the generated start frame",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "start-frame",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Same face as the sheet"
+            },
+            {
+              "number": 2,
+              "text": "Correct label text"
+            },
+            {
+              "number": 3,
+              "text": "Five fingers per hand"
+            },
+            {
+              "number": 4,
+              "text": "Product shape matches"
+            }
+          ],
+          "diagramFiles": [
+            "03-start-frame-check.svg",
+            "03-start-frame-check.png"
+          ],
+          "order": 14,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/03-start-frame-check.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/03-start-frame-check.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 99246,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 326,
+            "instruction": "After the paragraph \"Check before animating: same face as the sheet, correct label text, five fingers per hand, product shape matches the real item.\""
+          }
+        },
+        {
+          "file": "03-static-hooks.webp",
+          "subsection": "Static hooks",
+          "after": "Static hooks paragraph",
+          "alt": "Three vertical stills of the fictional creator holding the serum, each with a different hook caption",
+          "caption": "Three stills from the same character sheet and product photo, one per hook angle: a routine, a how-to, and a question.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Three Nano Banana 3 stills made for the Static hooks section",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hook-1",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hook-2",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hook-3",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "03-static-hooks.svg",
+            "03-static-hooks.png"
+          ],
+          "order": 15,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/03-static-hooks.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/03-static-hooks.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 96740,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 328,
+            "instruction": "After the Static hooks paragraph \"Make 3 stills from the same references, one per hook angle.\""
+          }
+        },
+        {
+          "file": "03-face-upload-routes.webp",
+          "subsection": "BytePlus face-upload constraint",
+          "after": "BytePlus routes list",
+          "alt": "Diagram of two routes for a Nano Banana 3 start frame: consumer apps that host both models, or Seedream 5.0 on the BytePlus API",
+          "caption": "A Nano Banana 3 face frame goes through a consumer app that hosts both models, or the character step moves to Seedream 5.0 when calling the BytePlus API.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Two routes listed under BytePlus face-upload constraint",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "start-frame",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "03-face-upload-routes.svg",
+            "03-face-upload-routes.png"
+          ],
+          "order": 16,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/03-face-upload-routes.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/03-face-upload-routes.webp",
+          "width": 1600,
+          "height": 860,
+          "bytes": 55890,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step3",
+            "referenceLine": 342,
+            "instruction": "After the two-route list ending with the BytePlus API item (line 341), before </section>."
+          }
+        }
+      ],
+      "promptKeys": [
+        "character_brief",
+        "character_check",
+        "product_label_fix",
+        "start_frame_check",
+        "static_hooks",
+        "face_route"
+      ]
+    },
+    "step-4": {
+      "stepId": "step-4",
+      "heading": "Step 4: Animate with Seedance 2.6",
+      "images": [
+        {
+          "file": "04-reference-roles.webp",
+          "subsection": "Reference roles",
+          "after": "Reference roles table",
+          "alt": "Four Seedance reference slots: the product sheet, the start frame of the fictional creator, the empty room, and an optional performance video",
+          "caption": "Seedance takes the product in Image 1, the creator in Image 2, and the room as the light source in Image 3. An optional Video 1 guides performance, pacing, and camera only.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Reference roles table illustrated with the generated product sheet, start frame, and room plate",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "product-sheet-ugc",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "start-frame",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "room-plate",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-reference-roles.svg",
+            "04-reference-roles.png"
+          ],
+          "order": 17,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/04-reference-roles.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/04-reference-roles.webp",
+          "width": 1600,
+          "height": 1000,
+          "bytes": 88450,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step4",
+            "referenceLine": 357,
+            "instruction": "After the reference roles table and the paragraph starting \"Roles and wording follow\"."
+          }
+        },
+        {
+          "file": "04-draft-settings.webp",
+          "subsection": "Draft settings",
+          "after": "Draft settings list",
+          "alt": "Two-stage flow: draft takes on Seedance 2.6 Flash at 480p or 720p, then render the takes that pass QA on Seedance 2.6 at 1080p",
+          "caption": "Drafts run on Seedance 2.6 Flash at 480p or 720p, and only the takes that pass QA are rendered on Seedance 2.6 at 1080p.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Draft settings list from Step 4",
+              "derivedFrom": []
+            }
+          ],
+          "diagramFiles": [
+            "04-draft-settings.svg",
+            "04-draft-settings.png"
+          ],
+          "order": 18,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/04-draft-settings.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/04-draft-settings.webp",
+          "width": 1600,
+          "height": 760,
+          "bytes": 52724,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step4",
+            "referenceLine": 362,
+            "instruction": "After the draft settings list, before <h3>Main take prompt</h3>."
+          }
+        },
+        {
+          "file": "04-main-take-timeline.webp",
+          "subsection": "Main take prompt",
+          "after": "Main take prompt copy button",
+          "alt": "Four-beat timeline of the main take with stills of the fictional creator holding, applying, and showing the serum",
+          "caption": "The main take prompt runs the four beats of the beat sheet in one 15-second vertical clip, with each spoken line in quotes and timed.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Beat sheet timing applied to the main take prompt, illustrated with generated stills",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "start-frame",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hook-2",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "beat-3-texture",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-main-take-timeline.svg",
+            "04-main-take-timeline.png"
+          ],
+          "order": 19,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/04-main-take-timeline.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/04-main-take-timeline.webp",
+          "width": 1600,
+          "height": 1040,
+          "bytes": 96746,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step4",
+            "referenceLine": 367,
+            "instruction": "After copy_btn('main')."
+          }
+        },
+        {
+          "file": "04-hook-variants-extend.webp",
+          "subsection": "Hook variants with extend",
+          "after": "Extend prompt copy button",
+          "alt": "Approved take of the fictional creator branching into three new openings, each with a different hook line",
+          "caption": "Once one take passes QA, extend adds new openings while the approved take stays the same.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Hook variants with extend, illustrated with the start frame and the three static hook stills",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "start-frame",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hook-1",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hook-2",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hook-3",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-hook-variants-extend.svg",
+            "04-hook-variants-extend.png"
+          ],
+          "order": 20,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/04-hook-variants-extend.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/04-hook-variants-extend.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 89504,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step4",
+            "referenceLine": 377,
+            "instruction": "After copy_btn('extend'), before the paragraph starting \"To change the room or the spoken hook\"."
+          }
+        }
+      ],
+      "promptKeys": [
+        "reference_roles",
+        "draft_plan",
+        "filled_main_take",
+        "edit_take",
+        "voice_lines"
+      ]
+    },
+    "step-5": {
+      "stepId": "step-5",
+      "heading": "Step 5: Assemble, caption, QA, compliance",
+      "images": [
+        {
+          "file": "05-assembly-timeline.webp",
+          "subsection": "Assembly",
+          "after": "Assembly list",
+          "alt": "Timeline of the finished ad with four stills of the fictional creator for the hook and the main take, plus caption, price and CTA, handheld drift, and safe area notes",
+          "caption": "Assembly puts the chosen hook in front of the main take, then adds captions, price, and CTA as editor text layers while keeping slight handheld drift.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Assembly list from Step 5, illustrated with generated stills of the fictional creator",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hook-1",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hook-2",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "beat-3-texture",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "start-frame",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "05-assembly-timeline.svg",
+            "05-assembly-timeline.png"
+          ],
+          "order": 21,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/05-assembly-timeline.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/05-assembly-timeline.webp",
+          "width": 1600,
+          "height": 1000,
+          "bytes": 85868,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step5",
+            "referenceLine": 392,
+            "instruction": "After the Assembly ordered list."
+          }
+        },
+        {
+          "file": "05-caption-safe-zone.webp",
+          "subsection": "Assembly",
+          "after": "Assembly list item 4",
+          "alt": "Start frame of the fictional creator with the safe area outlined, shaded zones at the top, bottom, and right, and a caption and CTA above the bottom area",
+          "caption": "Faces and the label stay in the middle of the frame, above the bottom caption area and away from the right-side icons.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Safe-area guidance from the Step 5 assembly list, drawn on the generated start frame",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "start-frame",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Top area"
+            },
+            {
+              "number": 2,
+              "text": "Safe area"
+            },
+            {
+              "number": 3,
+              "text": "Right-side icons"
+            },
+            {
+              "number": 4,
+              "text": "Bottom caption area"
+            }
+          ],
+          "diagramFiles": [
+            "05-caption-safe-zone.svg",
+            "05-caption-safe-zone.png"
+          ],
+          "order": 22,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/05-caption-safe-zone.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/05-caption-safe-zone.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 92366,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step5",
+            "referenceLine": 392,
+            "instruction": "Immediately after 05-assembly-timeline.webp, before <h3>Frame-by-frame QA</h3>."
+          }
+        },
+        {
+          "file": "05-qa-checklist.webp",
+          "subsection": "Frame-by-frame QA",
+          "after": "QA table",
+          "alt": "Beat 3 still of the fictional creator showing serum on her hand beside the seven QA checks for face, hands, label, background text, lighting, speech, and cuts",
+          "caption": "Frame-by-frame QA checks the face, hands, label, background text, and lighting on the stills, then speech and cuts on playback.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "QA table from Step 5 beside the generated beat 3 still",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "beat-3-texture",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "05-qa-checklist.svg",
+            "05-qa-checklist.png"
+          ],
+          "order": 23,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/05-qa-checklist.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/05-qa-checklist.webp",
+          "width": 1600,
+          "height": 1100,
+          "bytes": 86290,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step5",
+            "referenceLine": 406,
+            "instruction": "After the QA table, before <h3>Compliance</h3>."
+          }
+        },
+        {
+          "file": "05-compliance-disclosure.webp",
+          "subsection": "Compliance",
+          "after": "Compliance table",
+          "alt": "Finished ad still of the fictional creator with an AI-generated creator disclosure, beside the four disclosure rules for FTC, New York, TikTok, and Meta",
+          "caption": "The finished ad carries a clear AI-generated creator disclosure, and the script stays with demo, explanation, or brand voice lines.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Compliance table from Step 5 beside the generated start frame with a disclosure label",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "start-frame",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "9:16",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 1530,
+                    "height": 2720
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "05-compliance-disclosure.svg",
+            "05-compliance-disclosure.png"
+          ],
+          "order": 24,
+          "sitePath": "/images/guides/ai-ugc-ad-workflow/05-compliance-disclosure.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-ugc-ad-workflow/05-compliance-disclosure.webp",
+          "width": 1600,
+          "height": 1000,
+          "bytes": 89866,
+          "placement": {
+            "generator": "scripts/ai_ugc_ad_workflow.py",
+            "variable": "step5",
+            "referenceLine": 419,
+            "instruction": "After the paragraph citing X-ANU at the end of Compliance, before </section>."
+          }
+        }
+      ],
+      "promptKeys": [
+        "captions_cta",
+        "qa_review",
+        "compliance_check"
+      ]
+    }
+  },
+  "generations": {
+    "product-photo": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a studio product photo of a fictional 30 ml daily hydrating face serum.\nOne upright amber glass dropper bottle, matte black dropper cap, plain cream paper label.\nThe label reads exactly, in plain black sans-serif type:\nDAILY SERUM\n30 ml\nNo brand name, no logo, no other text.\nBottle centered, front view, label straight on and readable.\nPlain light gray seamless background, soft studio lighting, small natural shadow under the bottle.",
+      "playbookPromptKey": null,
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "1:1",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2048,
+        "height": 2048
+      },
+      "references": [],
+      "date": "2026-12-31",
+      "note": "Generated for the static Meta ads visual set on 2026-12-31 and reused as the fictional product reference."
+    },
+    "character-sheet": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Vertical 9:16 photo collage, 3x3 grid, 9 candid portrait panels of the exact same 28-year-old woman with a friendly, natural look: shoulder-length wavy dark brown hair, light olive skin with subtle freckles across the nose, visible pores, slight under-eye texture, a plain oatmeal crewneck sweater.\nPanels: (1) direct eye contact, (2) right profile, (3) left profile, (4) 3/4 left slight smile, (5) 3/4 right mid-sentence, (6) looking down with eyes up, (7) slight chin-up, (8) looking down naturally, (9) warm side gaze.\nShot on a phone front camera in soft window daylight against a real apartment living room with a window, a linen curtain and a small plant. Raw, unretouched, no beauty filter, no studio gloss, no text, no watermark.",
+      "playbookPromptKey": "character",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "9:16",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1530,
+        "height": 2720
+      },
+      "references": [],
+      "date": "2026-12-31"
+    },
+    "product-sheet-ugc": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a reference sheet of the attached subject from multiple angles, preserve the exact appearance, proportions, colours and every identifying detail across all panels",
+      "playbookPromptKey": "product",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "16:9",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2720,
+        "height": 1530
+      },
+      "references": [
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "start-frame": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Single vertical 9:16 raw candid phone front-camera photo of the exact same person from the reference sheet, in a real apartment living room with a window, a linen curtain and a small plant, holding the exact product from the product photo near chest height, label facing the lens and readable. Soft daylight from a window. Natural skin texture, slight handheld feel, no studio light, no text overlays.",
+      "playbookPromptKey": "start",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "9:16",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1530,
+        "height": 2720
+      },
+      "references": [
+        {
+          "id": "character-sheet",
+          "type": "generated"
+        },
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    "hook-1": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Vertical 9:16 raw candid phone front-camera still of the exact same person from the first reference sheet, in the same apartment living room with a window, a linen curtain and a small plant, holding the serum bottle near chest height with the label square to the lens. Keep the exact product from the product photo, label facing the lens and readable: \"DAILY SERUM\" and \"30 ml\". Soft daylight from a window. Natural skin texture, slight handheld feel, no studio light.\nRender this text exactly, spelled exactly as written, as a casual caption near the top of the frame, clear of the face and the product: \"My simple morning serum step\"\nNo other text, no watermark.",
+      "playbookPromptKey": null,
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "9:16",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1530,
+        "height": 2720
+      },
+      "references": [
+        {
+          "id": "character-sheet",
+          "type": "generated"
+        },
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        }
+      ],
+      "date": "2026-12-31",
+      "filledFrom": "Static hooks section"
+    },
+    "hook-2": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Vertical 9:16 raw candid phone front-camera still of the exact same person from the first reference sheet, in the same apartment living room with a window, a linen curtain and a small plant, squeezing one drop of serum from the dropper onto the back of her other hand, the bottle held upright beside it. Keep the exact product from the product photo, label facing the lens and readable: \"DAILY SERUM\" and \"30 ml\". Soft daylight from a window. Natural skin texture, slight handheld feel, no studio light.\nRender this text exactly, spelled exactly as written, as a casual caption near the top of the frame, clear of the face and the product: \"How I apply a face serum\"\nNo other text, no watermark.",
+      "playbookPromptKey": null,
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "9:16",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1530,
+        "height": 2720
+      },
+      "references": [
+        {
+          "id": "character-sheet",
+          "type": "generated"
+        },
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        }
+      ],
+      "date": "2026-12-31",
+      "filledFrom": "Static hooks section"
+    },
+    "hook-3": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Vertical 9:16 raw candid phone front-camera still of the exact same person from the first reference sheet, in the same apartment living room with a window, a linen curtain and a small plant, holding the serum bottle up beside her face, label facing the lens. Keep the exact product from the product photo, label facing the lens and readable: \"DAILY SERUM\" and \"30 ml\". Soft daylight from a window. Natural skin texture, slight handheld feel, no studio light.\nRender this text exactly, spelled exactly as written, as a casual caption near the top of the frame, clear of the face and the product: \"What is in this 30 ml bottle\"\nNo other text, no watermark.",
+      "playbookPromptKey": null,
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "9:16",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1530,
+        "height": 2720
+      },
+      "references": [
+        {
+          "id": "character-sheet",
+          "type": "generated"
+        },
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        }
+      ],
+      "date": "2026-12-31",
+      "filledFrom": "Static hooks section"
+    },
+    "room-plate": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Vertical 9:16 raw phone photo of the same real apartment living room from the reference image, with the window, the linen curtain and the small plant, soft daylight from the window on the left. No people, no products. Background objects show soft shapes only, zero readable letters or numbers. No text, no watermark.",
+      "playbookPromptKey": null,
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "9:16",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1530,
+        "height": 2720
+      },
+      "references": [
+        {
+          "id": "start-frame",
+          "type": "generated"
+        }
+      ],
+      "date": "2026-12-31",
+      "filledFrom": "Step 4 reference roles, Image 3"
+    },
+    "beat-3-texture": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Edit the attached start frame. Keep the exact same person, face, hair, oatmeal sweater, room and daylight. Change only the action: she holds the same DAILY SERUM bottle upright in one hand at chest height, label square to the lens and readable, and shows the back of her other hand with a small drop of serum on it, closer to the camera. Raw candid phone front-camera look, natural skin texture, no text overlays, no watermark.",
+      "playbookPromptKey": null,
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "9:16",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 1530,
+        "height": 2720
+      },
+      "references": [
+        {
+          "id": "start-frame",
+          "type": "generated"
+        },
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        }
+      ],
+      "date": "2026-12-31",
+      "filledFrom": "Beat sheet beat 3: shows texture or result on hand"
+    }
+  },
+  "skippedCaptures": [
+    {
+      "library": "darkugc",
+      "reason": "The public page displayed a notice that automated access is not allowed. The capture was not used."
+    },
+    {
+      "library": "monroe",
+      "reason": "Optional library. The homepage is a landing-page agency site, not a UGC reference view."
+    },
+    {
+      "library": "foreplay",
+      "reason": "Optional library, already shown on the static Meta ads playbook. The four numbered Step 1 libraries cover this step."
+    }
+  ]
+}
