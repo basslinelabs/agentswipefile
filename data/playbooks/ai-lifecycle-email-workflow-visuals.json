@@ -1,0 +1,1613 @@
+{
+  "page": "/guides/ai-lifecycle-email-workflow/",
+  "repository": "basslinelabs/agentswipefile",
+  "basedOnCommit": "7f30ab5",
+  "imageCount": 27,
+  "steps": {
+    "model-check": {
+      "stepId": "model-check",
+      "heading": "Model check",
+      "images": [
+        {
+          "file": "00-model-docs.webp",
+          "subsection": null,
+          "after": "Nano Banana 3 pricing paragraph",
+          "alt": "Google Cloud documentation showing Gemini Nano Banana 3, the gemini-nano-banana-3 model ID, and supported image resolutions and aspect ratios",
+          "caption": "The Google Cloud model page lists gemini-nano-banana-3 and its 2K output, the settings used for the 16:9 email heroes.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3",
+              "date": "2027-01-01",
+              "capturedAt": "2027-01-01T09:01:49-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Model name: Gemini Nano Banana 3"
+            },
+            {
+              "number": 2,
+              "text": "Model ID: gemini-nano-banana-3"
+            },
+            {
+              "number": 3,
+              "text": "2K resolution and aspect ratios"
+            }
+          ],
+          "order": 1,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/00-model-docs.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/00-model-docs.webp",
+          "width": 1440,
+          "height": 926,
+          "bytes": 94226,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "models",
+            "referenceLine": 277,
+            "instruction": "After the paragraph starting \"Nano Banana 3 is $0.0504\" (line 277), before the list of Klaviyo and Figma routes."
+          }
+        }
+      ],
+      "promptKeys": [
+        "plan_email_images"
+      ]
+    },
+    "full-chain": {
+      "stepId": "full-chain",
+      "heading": "Full chain",
+      "images": [
+        {
+          "file": "00-full-chain.webp",
+          "subsection": null,
+          "after": "Start of Full chain section",
+          "alt": "Five steps for the fictional Fernora skincare brand: reference emails, a map of five flows, written copy, a rendered email, and Klaviyo setup checks",
+          "caption": "Fernora, a fictional skincare brand, goes from saved reference emails to 13 emails across five flows.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Five-step lifecycle email chain with captured references and the fictional Fernora example",
+              "derivedFrom": [
+                {
+                  "type": "screenshot",
+                  "url": "https://reallygoodemails.com/categories/welcome",
+                  "date": "2027-01-01",
+                  "capturedAt": "2027-01-01T09:02:09-0800"
+                },
+                {
+                  "type": "screenshot",
+                  "url": "https://reallygoodemails.com/categories/abandoned-cart",
+                  "date": "2027-01-01",
+                  "capturedAt": "2027-01-01T09:02:16-0800"
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hero-welcome",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "00-full-chain.svg",
+            "00-full-chain.png"
+          ],
+          "order": 2,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/00-full-chain.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/00-full-chain.webp",
+          "width": 1600,
+          "height": 1020,
+          "bytes": 92740,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "chain",
+            "referenceLine": 285,
+            "instruction": "Before the Full chain table, directly after <h2>Full chain</h2> (line 285)."
+          }
+        }
+      ],
+      "promptKeys": []
+    },
+    "step-1": {
+      "stepId": "step-1",
+      "heading": "Step 1. Pull lifecycle references",
+      "images": [
+        {
+          "file": "01-really-good-emails-welcome.webp",
+          "subsection": null,
+          "after": "Really Good Emails list item",
+          "alt": "Really Good Emails Welcome category with the Pansy first-order welcome email and the Coach brand-story welcome email outlined",
+          "caption": "The Really Good Emails Welcome category has different layouts for a first welcome offer and a brand-story email.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://reallygoodemails.com/categories/welcome",
+              "date": "2027-01-01",
+              "capturedAt": "2027-01-01T09:02:09-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Welcome with a first-order offer"
+            },
+            {
+              "number": 2,
+              "text": "Brand story for Welcome 2"
+            }
+          ],
+          "order": 3,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/01-really-good-emails-welcome.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/01-really-good-emails-welcome.webp",
+          "width": 1440,
+          "height": 1251,
+          "bytes": 97112,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step1",
+            "referenceLine": 314,
+            "instruction": "After Really Good Emails list item 2 (line 314). Split the ordered list and continue with <ol start=\"3\">."
+          }
+        },
+        {
+          "file": "01-really-good-emails-cart.webp",
+          "subsection": null,
+          "after": "Welcome reference screenshot",
+          "alt": "Really Good Emails Abandoned Cart category with two marked emails: a MelloMe product reminder and a cart reminder showing several items",
+          "caption": "Open the Abandoned Cart category to compare a single-product reminder with an email that lists the cart contents.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://reallygoodemails.com/categories/abandoned-cart",
+              "date": "2027-01-01",
+              "capturedAt": "2027-01-01T09:09:27-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "One product, one reminder"
+            },
+            {
+              "number": 2,
+              "text": "Cart contents and a return button"
+            }
+          ],
+          "order": 4,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/01-really-good-emails-cart.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/01-really-good-emails-cart.webp",
+          "width": 1440,
+          "height": 1242,
+          "bytes": 87384,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step1",
+            "referenceLine": 314,
+            "instruction": "Immediately after 01-really-good-emails-welcome.webp, before the list continues with <ol start=\"3\">."
+          }
+        },
+        {
+          "file": "01-reference-email.webp",
+          "subsection": null,
+          "after": "Cart reference screenshot",
+          "alt": "Good Molecules welcome email on Really Good Emails beside a log recording its subject, section order, and purple image-led design",
+          "caption": "Record the subject and the order of visible sections, then carry only the structure into your own email.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Reference log for a public Good Molecules welcome email",
+              "derivedFrom": [
+                {
+                  "type": "screenshot",
+                  "url": "https://reallygoodemails.com/emails/good-molecules-welcome-brand-mission",
+                  "date": "2027-01-01",
+                  "capturedAt": "2027-01-01T09:03:28-0800"
+                }
+              ]
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Subject line"
+            },
+            {
+              "number": 2,
+              "text": "Logo"
+            },
+            {
+              "number": 3,
+              "text": "Headline and product image"
+            }
+          ],
+          "diagramFiles": [
+            "01-reference-email.svg",
+            "01-reference-email.png"
+          ],
+          "order": 5,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/01-reference-email.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/01-reference-email.webp",
+          "width": 1440,
+          "height": 956,
+          "bytes": 74568,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step1",
+            "referenceLine": 314,
+            "instruction": "Immediately after 01-really-good-emails-cart.webp, before the list continues with <ol start=\"3\">."
+          }
+        },
+        {
+          "file": "01-email-inspire.webp",
+          "subsection": null,
+          "after": "Email Inspire list item",
+          "alt": "Email Inspire public gallery with three marked campaign emails using one button, several category buttons, and a product image",
+          "caption": "The public Email Inspire gallery shows campaign emails with their senders and subject lines, where you can compare layouts and button placement.",
+          "source": [
+            {
+              "type": "screenshot",
+              "url": "https://www.emailinspire.com/",
+              "date": "2027-01-01",
+              "capturedAt": "2027-01-01T09:00:50-0800"
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "One prominent button"
+            },
+            {
+              "number": 2,
+              "text": "Several category buttons"
+            },
+            {
+              "number": 3,
+              "text": "Dark button below the image"
+            }
+          ],
+          "order": 6,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/01-email-inspire.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/01-email-inspire.webp",
+          "width": 1440,
+          "height": 804,
+          "bytes": 99972,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step1",
+            "referenceLine": 317,
+            "instruction": "After Email Inspire list item 5 (line 317). Split the ordered list and continue with <ol start=\"6\">."
+          }
+        },
+        {
+          "file": "01-reference-log.webp",
+          "subsection": null,
+          "after": "Reference fields table",
+          "alt": "Three logged Really Good Emails references grouped as Welcome 2, Browse 1, and Post-purchase 2, with subjects and visible sections",
+          "caption": "MelloMe appears in the Abandoned Cart category, but Really Good Emails describes it as a browse abandonment email, so the log files it under Browse 1.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Three reference log entries from public Really Good Emails detail pages",
+              "derivedFrom": [
+                {
+                  "type": "screenshot",
+                  "url": "https://reallygoodemails.com/emails/good-molecules-welcome-brand-mission",
+                  "date": "2027-01-01",
+                  "capturedAt": "2027-01-01T09:03:28-0800"
+                },
+                {
+                  "type": "screenshot",
+                  "url": "https://reallygoodemails.com/emails/mellome-abandoned-cart-wellness-shots",
+                  "date": "2027-01-01",
+                  "capturedAt": "2027-01-01T09:03:34-0800"
+                },
+                {
+                  "type": "screenshot",
+                  "url": "https://reallygoodemails.com/emails/what-did-you-think-of-wand",
+                  "date": "2027-01-01",
+                  "capturedAt": "2027-01-01T09:03:40-0800"
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "01-reference-log.svg",
+            "01-reference-log.png"
+          ],
+          "order": 7,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/01-reference-log.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/01-reference-log.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 87734,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step1",
+            "referenceLine": 337,
+            "instruction": "After the reference fields table (lines 322 to 337), before the paragraph \"Keep structure only.\" (line 338)."
+          }
+        }
+      ],
+      "promptKeys": [
+        "reference_search",
+        "log_email_references",
+        "competitor_cadence"
+      ]
+    },
+    "step-2": {
+      "stepId": "step-2",
+      "heading": "Step 2. Map the flows",
+      "images": [
+        {
+          "file": "02-flow-filters.webp",
+          "subsection": null,
+          "after": "Flow map table",
+          "alt": "Customer actions with the browse, cart, and win-back result, plus the post-purchase split between new and returning customers",
+          "caption": "A purchase stops browse, cart, and win-back reminders. The post-purchase split chooses the thank-you email.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Flow filters and post-purchase split applied to fictional customer scenarios",
+              "derivedFrom": []
+            }
+          ],
+          "diagramFiles": [
+            "02-flow-filters.svg",
+            "02-flow-filters.png"
+          ],
+          "order": 8,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/02-flow-filters.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/02-flow-filters.webp",
+          "width": 1440,
+          "height": 974,
+          "bytes": 67216,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step2",
+            "referenceLine": 361,
+            "instruction": "After the flow notes list (line 361), before <h3>Job of each email</h3> (line 362)."
+          }
+        },
+        {
+          "file": "02-flow-map.webp",
+          "subsection": "Flow map prompt",
+          "after": "Flow map copy button",
+          "alt": "Five horizontal flows for Fernora showing triggers, delays, and 13 emails from welcome through win-back",
+          "caption": "Each delay counts from the previous email or trigger. Fernora's post-purchase review request goes out 7 days after the order.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Filled Step 2 flow map for the fictional Fernora brand",
+              "derivedFrom": []
+            }
+          ],
+          "diagramFiles": [
+            "02-flow-map.svg",
+            "02-flow-map.png"
+          ],
+          "order": 9,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/02-flow-map.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/02-flow-map.webp",
+          "width": 1440,
+          "height": 1110,
+          "bytes": 76694,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step2",
+            "referenceLine": 386,
+            "instruction": "After copy_btn('flow') (line 386)."
+          }
+        },
+        {
+          "file": "02-reference-patterns.webp",
+          "subsection": "Flow map prompt",
+          "after": "Fernora flow map",
+          "alt": "MelloMe browse email beside Fernora's planned browse email sections: logo, headline, dynamic product block, body, one button, and footer",
+          "caption": "Fernora's browse email keeps the reference structure and fills the product block with Klaviyo event variables.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Transfer of section structure from a public browse email to the fictional Fernora email",
+              "derivedFrom": [
+                {
+                  "type": "screenshot",
+                  "url": "https://reallygoodemails.com/emails/mellome-abandoned-cart-wellness-shots",
+                  "date": "2027-01-01",
+                  "capturedAt": "2027-01-01T09:03:34-0800"
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "02-reference-patterns.svg",
+            "02-reference-patterns.png"
+          ],
+          "order": 10,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/02-reference-patterns.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/02-reference-patterns.webp",
+          "width": 1440,
+          "height": 912,
+          "bytes": 70346,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step2",
+            "referenceLine": 386,
+            "instruction": "Immediately after 02-flow-map.webp, before </section> ends Step 2."
+          }
+        }
+      ],
+      "promptKeys": [
+        "reference_patterns",
+        "winback_timing",
+        "customer_scenarios"
+      ]
+    },
+    "step-3": {
+      "stepId": "step-3",
+      "heading": "Step 3. Write subject lines and body copy",
+      "images": [
+        {
+          "file": "03-copy-deck.webp",
+          "subsection": "Copy prompt",
+          "after": "Copy prompt button",
+          "alt": "Fernora brand facts above a copy deck for welcome, browse, cart, post-purchase, and win-back emails",
+          "caption": "The copy deck uses only Fernora's fictional brand facts. Cart and browse copy keep the {{ product_name }} placeholder.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Filled Step 3 copy prompt and a selection from its 13-email copy deck",
+              "derivedFrom": []
+            }
+          ],
+          "diagramFiles": [
+            "03-copy-deck.svg",
+            "03-copy-deck.png"
+          ],
+          "order": 11,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/03-copy-deck.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/03-copy-deck.webp",
+          "width": 1440,
+          "height": 971,
+          "bytes": 83368,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step3",
+            "referenceLine": 404,
+            "instruction": "After copy_btn('copy') (line 404)."
+          }
+        },
+        {
+          "file": "03-inbox-subjects.webp",
+          "subsection": "Copy prompt",
+          "after": "Copy deck figure",
+          "alt": "Inbox layouts showing two subject line variants for the first email of each Fernora flow and a narrower mobile inbox",
+          "caption": "Each first email has two subject lines. The preview text adds a detail, such as the welcome code or the time the order ships.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Inbox diagram using subject lines and preview text from the Fernora copy deck",
+              "derivedFrom": []
+            }
+          ],
+          "diagramFiles": [
+            "03-inbox-subjects.svg",
+            "03-inbox-subjects.png"
+          ],
+          "order": 12,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/03-inbox-subjects.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/03-inbox-subjects.webp",
+          "width": 1440,
+          "height": 1150,
+          "bytes": 97890,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step3",
+            "referenceLine": 404,
+            "instruction": "Immediately after 03-copy-deck.webp, before <h3>Subject line starters by flow</h3> (line 405)."
+          }
+        }
+      ],
+      "promptKeys": [
+        "welcome_voice",
+        "subject_variants",
+        "copy_claim_check",
+        "plain_text_version"
+      ]
+    },
+    "step-4": {
+      "stepId": "step-4",
+      "heading": "Step 4. Design and build the emails",
+      "images": [
+        {
+          "file": "04-hero-inputs.webp",
+          "subsection": "Hero images in Nano Banana 3",
+          "after": "Hero prompt button",
+          "alt": "Three views of the fictional amber Daily Serum bottle and the resulting 16:9 Welcome hero, with the calm left third and the product on the right marked",
+          "caption": "The Welcome hero keeps the amber bottle, black dropper, and DAILY SERUM 30 ml label from the three attached views of the fictional product.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Hero prompt inputs and output; all product reference images are generated images of a fictional product",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "product-photo",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "1:1",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2048,
+                    "height": 2048
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hero-welcome",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "callouts": [
+            {
+              "number": 1,
+              "text": "Calm left third"
+            },
+            {
+              "number": 2,
+              "text": "Product in the right third"
+            }
+          ],
+          "diagramFiles": [
+            "04-hero-inputs.svg",
+            "04-hero-inputs.png"
+          ],
+          "order": 13,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/04-hero-inputs.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/04-hero-inputs.webp",
+          "width": 1440,
+          "height": 1120,
+          "bytes": 69392,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step4",
+            "referenceLine": 433,
+            "instruction": "After copy_btn('hero') (line 433)."
+          }
+        },
+        {
+          "file": "04-hero-set.webp",
+          "subsection": "Hero images in Nano Banana 3",
+          "after": "Hero input figure",
+          "alt": "Six generated 16:9 product scenes for Fernora: welcome, browse, cart, post-purchase, win-back, and a Daily Cream cross-sell scene",
+          "caption": "Five scenes use the existing hero prompt and the same serum references. The Daily Cream scene uses the related product image prompt.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Six image outputs from the filled hero prompts",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hero-welcome",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hero-browse",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hero-cart",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hero-post",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hero-winback",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hero-cream",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-hero-set.svg",
+            "04-hero-set.png"
+          ],
+          "order": 14,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/04-hero-set.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/04-hero-set.webp",
+          "width": 1440,
+          "height": 1538,
+          "bytes": 82116,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step4",
+            "referenceLine": 434,
+            "instruction": "After the paragraph starting \"Keep headlines, prices, and buttons as live text\" (line 434), before <h3>Section plan</h3> (line 435)."
+          }
+        },
+        {
+          "file": "04-section-plan.webp",
+          "subsection": "Section plan",
+          "after": "Section plan table",
+          "alt": "Rendered Fernora cart email beside a table mapping preview text, logo, hero, copy, cart items, button, and footer to MJML components",
+          "caption": "Cart 1 combines the hero image with live text for the headline, cart details, and button, followed by the compliance footer.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Section plan for Fernora Cart 1 beside its local email render",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hero-cart",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-section-plan.svg",
+            "04-section-plan.png"
+          ],
+          "order": 15,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/04-section-plan.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/04-section-plan.webp",
+          "width": 1440,
+          "height": 1044,
+          "bytes": 56960,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step4",
+            "referenceLine": 450,
+            "instruction": "After the section plan table (lines 437 to 450)."
+          }
+        },
+        {
+          "file": "04-browse-cart.webp",
+          "subsection": "MJML prompt",
+          "after": "Dynamic block explanation",
+          "alt": "Browse and cart emails on mobile: Browse 1, Cart 1, Cart 3",
+          "caption": "The browse email shows the viewed product. Both cart emails show the item, quantity, and price, and link back to the saved checkout.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Local renders of finished fictional Fernora emails",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hero-browse",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hero-cart",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-browse-cart.svg",
+            "04-browse-cart.png"
+          ],
+          "order": 16,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/04-browse-cart.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/04-browse-cart.webp",
+          "width": 1440,
+          "height": 1017,
+          "bytes": 63804,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step4",
+            "referenceLine": 455,
+            "instruction": "After the paragraph starting \"The unsubscribe URL tag\" (line 455), before <h3>MJML skeleton</h3> (line 456)."
+          }
+        },
+        {
+          "file": "04-welcome-desktop-mobile.webp",
+          "subsection": "MJML skeleton",
+          "after": "MJML skeleton copy button",
+          "alt": "Welcome 1 email for Fernora rendered on desktop and mobile: Welcome to Fernora, with the button Shop the serum",
+          "caption": "The Welcome 1 email fills the MJML skeleton with Fernora's logo, hero, welcome offer, and HELLO10 code.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Local desktop and mobile renders of welcome-1_intro_20270105 with fictional event data",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hero-welcome",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-welcome-desktop-mobile.svg",
+            "04-welcome-desktop-mobile.png"
+          ],
+          "order": 17,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/04-welcome-desktop-mobile.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/04-welcome-desktop-mobile.webp",
+          "width": 1440,
+          "height": 886,
+          "bytes": 65558,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step4",
+            "referenceLine": 459,
+            "instruction": "After copy_btn('skeleton') (line 459), before the paragraph \"MJML 5 turns off mj-include by default.\" (line 460)."
+          }
+        },
+        {
+          "file": "04-post-purchase.webp",
+          "subsection": "MJML skeleton",
+          "after": "Remaining email builds",
+          "alt": "Finished post-purchase emails on mobile: Post-purchase 1, Post-purchase 2, Post-purchase 3",
+          "caption": "Post-purchase thanks the customer, asks for a review without an incentive, and then recommends Daily Cream.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Local renders of finished fictional Fernora emails",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hero-post",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                },
+                {
+                  "type": "generated",
+                  "generationId": "hero-cream",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-post-purchase.svg",
+            "04-post-purchase.png"
+          ],
+          "order": 18,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/04-post-purchase.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/04-post-purchase.webp",
+          "width": 1440,
+          "height": 1085,
+          "bytes": 74822,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step4",
+            "referenceLine": 462,
+            "instruction": "After copy_btn('compile') (line 462) and the remaining_mjml prompt, before <h3>Design route through Figma</h3> (line 463)."
+          }
+        },
+        {
+          "file": "04-winback-mobile.webp",
+          "subsection": "MJML skeleton",
+          "after": "Post-purchase emails figure",
+          "alt": "Finished win-back emails on mobile: Win-back 1, Win-back 2, Win-back 3",
+          "caption": "Win-back 1 and 2 name the January 31, 2027 end date. Win-back 3 adds a prominent unsubscribe link above the footer.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Local renders of finished fictional Fernora emails",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hero-winback",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-winback-mobile.svg",
+            "04-winback-mobile.png"
+          ],
+          "order": 19,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/04-winback-mobile.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/04-winback-mobile.webp",
+          "width": 1440,
+          "height": 933,
+          "bytes": 67548,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step4",
+            "referenceLine": 462,
+            "instruction": "Immediately after 04-post-purchase.webp, before <h3>Design route through Figma</h3> (line 463)."
+          }
+        },
+        {
+          "file": "04-remaining-mobile.webp",
+          "subsection": "MJML skeleton",
+          "after": "Win-back emails figure",
+          "alt": "Welcome story, first-order reminder, and cart details: Welcome 2, Welcome 3, Cart 2",
+          "caption": "These three text-led emails put the headline directly below the logo and use a product row instead of a hero image.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Local renders of finished fictional Fernora emails",
+              "derivedFrom": []
+            }
+          ],
+          "diagramFiles": [
+            "04-remaining-mobile.svg",
+            "04-remaining-mobile.png"
+          ],
+          "order": 20,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/04-remaining-mobile.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/04-remaining-mobile.webp",
+          "width": 1440,
+          "height": 979,
+          "bytes": 76092,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step4",
+            "referenceLine": 462,
+            "instruction": "Immediately after 04-winback-mobile.webp, before <h3>Design route through Figma</h3> (line 463)."
+          }
+        },
+        {
+          "file": "04-fix-one-change.webp",
+          "subsection": "Fix one thing",
+          "after": "Fix prompt button",
+          "alt": "Welcome email before and after changing only the Shop the serum button from dark green to blue",
+          "caption": "The follow-up changes the Welcome 1 button from #1F3A2E to #163F8A and leaves the rest of the email unchanged.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Two local renders differing only in the CTA background color",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hero-welcome",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "04-fix-one-change.svg",
+            "04-fix-one-change.png"
+          ],
+          "order": 21,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/04-fix-one-change.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/04-fix-one-change.webp",
+          "width": 1440,
+          "height": 584,
+          "bytes": 41736,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step4",
+            "referenceLine": 469,
+            "instruction": "After copy_btn('fix') (line 469)."
+          }
+        }
+      ],
+      "promptKeys": [
+        "cross_sell_image",
+        "hero_alt_check",
+        "section_plan",
+        "remaining_mjml",
+        "mobile_email_review"
+      ]
+    },
+    "step-5": {
+      "stepId": "step-5",
+      "heading": "Step 5. Set up Klaviyo, test, and turn on",
+      "images": [
+        {
+          "file": "05-import-package.webp",
+          "subsection": "Import each email",
+          "after": "Preview text explanation",
+          "alt": "Fernora Welcome 1 MJML and HTML files, hero image, logo, and unsubscribe code beside the Klaviyo template import sequence",
+          "caption": "Welcome 1 uses the hosted-image route: the HTML refers to each image by its full URL. The template name matches the HTML file name.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Local export files and the import sequence from Klaviyo documentation",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hero-welcome",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "05-import-package.svg",
+            "05-import-package.png"
+          ],
+          "order": 22,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/05-import-package.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/05-import-package.webp",
+          "width": 1440,
+          "height": 952,
+          "bytes": 58084,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step5",
+            "referenceLine": 490,
+            "instruction": "After the paragraph starting \"MJML writes the preview text from mj-preview\" (line 490), before <h3>Build each flow</h3> (line 491)."
+          }
+        },
+        {
+          "file": "05-dynamic-preview.webp",
+          "subsection": "Build each flow",
+          "after": "Build each flow list",
+          "alt": "Klaviyo browse email variables mapped to a fictional Daily Serum product view beside the resulting mobile email and message settings",
+          "caption": "A fictional Viewed Product event fills the browse email for this local preview. The MJML file keeps the original Klaviyo variables.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Dynamic template values and local render using fictional event data",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hero-browse",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "05-dynamic-preview.svg",
+            "05-dynamic-preview.png"
+          ],
+          "order": 23,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/05-dynamic-preview.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/05-dynamic-preview.webp",
+          "width": 1440,
+          "height": 1094,
+          "bytes": 68814,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step5",
+            "referenceLine": 500,
+            "instruction": "After the Build each flow ordered list (line 500), before <h3>Preview and test</h3> (line 501)."
+          }
+        },
+        {
+          "file": "05-post-desktop-mobile.webp",
+          "subsection": "Preview and test",
+          "after": "Preview and test list",
+          "alt": "Post-purchase 3 email for Fernora rendered on desktop and mobile: Follow your serum with cream, with the button Shop Daily Cream",
+          "caption": "Check both previews for each email. On mobile, the Shop Daily Cream button expands to the width of the email.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Local desktop and mobile renders of the post-purchase cross-sell email",
+              "derivedFrom": [
+                {
+                  "type": "generated",
+                  "generationId": "hero-cream",
+                  "model": "Nano Banana 3",
+                  "modelId": "gemini-nano-banana-3",
+                  "settings": {
+                    "imageSize": "2K",
+                    "aspectRatio": "16:9",
+                    "responseModalities": [
+                      "IMAGE"
+                    ],
+                    "returnedMimeType": "image/jpeg",
+                    "width": 2720,
+                    "height": 1530
+                  }
+                }
+              ]
+            }
+          ],
+          "diagramFiles": [
+            "05-post-desktop-mobile.svg",
+            "05-post-desktop-mobile.png"
+          ],
+          "order": 24,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/05-post-desktop-mobile.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/05-post-desktop-mobile.webp",
+          "width": 1440,
+          "height": 1029,
+          "bytes": 62696,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step5",
+            "referenceLine": 508,
+            "instruction": "After the Preview and test ordered list (line 508), before <h3>Naming</h3> (line 509)."
+          }
+        },
+        {
+          "file": "05-file-naming.webp",
+          "subsection": "Naming",
+          "after": "Naming explanation",
+          "alt": "File naming pattern split into flow, position, email name, and date, followed by matching MJML, HTML, and Klaviyo template names",
+          "caption": "The same name identifies each email in the MJML folder, the HTML folder, and Klaviyo.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Fernora file names following the playbook naming pattern",
+              "derivedFrom": []
+            }
+          ],
+          "diagramFiles": [
+            "05-file-naming.svg",
+            "05-file-naming.png"
+          ],
+          "order": 25,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/05-file-naming.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/05-file-naming.webp",
+          "width": 1440,
+          "height": 1022,
+          "bytes": 64852,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step5",
+            "referenceLine": 512,
+            "instruction": "After the paragraph \"Use the same name for the MJML file, the HTML file, and the Klaviyo template.\" (line 512), before <h3>QA before turning on</h3> (line 513)."
+          }
+        },
+        {
+          "file": "05-qa-checklist.webp",
+          "subsection": "QA before turning on",
+          "after": "QA table",
+          "alt": "QA table for the 13 Fernora emails listing subject lines, preview text, dynamic blocks, unsubscribe links, image and HTML sizes, and mobile rendering",
+          "caption": "The local checks cover the email files and their desktop and mobile renders. Live unsubscribe links and flow entry are checked in Klaviyo.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Measurements from the local Fernora HTML files, exported images, and browser render report",
+              "derivedFrom": []
+            }
+          ],
+          "diagramFiles": [
+            "05-qa-checklist.svg",
+            "05-qa-checklist.png"
+          ],
+          "order": 26,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/05-qa-checklist.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/05-qa-checklist.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 68458,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step5",
+            "referenceLine": 530,
+            "instruction": "After the QA before turning on table (lines 514 to 530)."
+          }
+        },
+        {
+          "file": "05-compliance.webp",
+          "subsection": "Deliverability and compliance",
+          "after": "Deliverability and compliance table",
+          "alt": "Signup and sender authentication sequence above desktop and mobile crops showing the two unsubscribe links in Win-back 3",
+          "caption": "Win-back 3 shows an unsubscribe link below its main button and another in the footer on both desktop and mobile.",
+          "source": [
+            {
+              "type": "diagram",
+              "description": "Consent and sending requirements from the playbook, with local Win-back 3 renders",
+              "derivedFrom": []
+            }
+          ],
+          "diagramFiles": [
+            "05-compliance.svg",
+            "05-compliance.png"
+          ],
+          "order": 27,
+          "sitePath": "/images/guides/ai-lifecycle-email-workflow/05-compliance.webp",
+          "url": "https://agentswipefile.com/images/guides/ai-lifecycle-email-workflow/05-compliance.webp",
+          "width": 1440,
+          "height": 1007,
+          "bytes": 67102,
+          "placement": {
+            "generator": "scripts/lifecycle_email_workflow.py",
+            "variable": "step5",
+            "referenceLine": 543,
+            "instruction": "After the Deliverability and compliance table (lines 532 to 543), before </section> ends Step 5."
+          }
+        }
+      ],
+      "promptKeys": [
+        "import_package",
+        "klaviyo_flow_setup",
+        "email_qa",
+        "delivery_setup"
+      ]
+    }
+  },
+  "generations": {
+    "product-photo": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a studio product photo of a fictional 30 ml daily hydrating face serum.\nOne upright amber glass dropper bottle, matte black dropper cap, plain cream paper label.\nThe label reads exactly, in plain black sans-serif type:\nDAILY SERUM\n30 ml\nNo brand name, no logo, no other text.\nBottle centered, front view, label straight on and readable.\nPlain light gray seamless background, soft studio lighting, small natural shadow under the bottle.",
+      "playbookPromptKey": null,
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "1:1",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2048,
+        "height": 2048
+      },
+      "references": [],
+      "date": "2026-12-31",
+      "note": "Generated for the static Meta ads visual set on 2026-12-31 and reused as the fictional product reference."
+    },
+    "product-sheet": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a reference sheet of the attached subject from multiple angles, preserve the exact appearance, proportions, colours and every identifying detail across all panels",
+      "playbookPromptKey": null,
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "16:9",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2720,
+        "height": 1530
+      },
+      "references": [
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        }
+      ],
+      "date": "2026-12-31",
+      "note": "Generated for the static Meta ads visual set on 2026-12-31 and reused as the fictional product reference."
+    },
+    "hero-welcome": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a 16:9 email hero image for Fernora.\nImage 1 to 3 are real photos of our product: keep the exact bottle shape, cap, color, and label text.\nScene: A pale limestone surface in front of a soft sage green wall, a folded white cotton towel beside the bottle, a few water droplets, soft morning light from the left, in our brand colors #1F3A2E, #F6F4EF, #DCE7D3.\nProduct placement: right third, label facing camera.\nLeave the left third as a calm, low-detail area.\nDo not render any headline, price, button, logo, or watermark. The headline and button are live text in the email.",
+      "playbookPromptKey": "hero",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "16:9",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2720,
+        "height": 1530
+      },
+      "references": [
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        },
+        {
+          "id": "product-sheet",
+          "type": "generated",
+          "note": "Crop of the three-quarter front view from the fictional product sheet"
+        },
+        {
+          "id": "product-sheet",
+          "type": "generated",
+          "note": "Crop of the high-angle view from the fictional product sheet"
+        }
+      ],
+      "date": "2027-01-01",
+      "filledFrom": "Step 4 hero prompt, filled for the fictional brand Fernora and the welcome flow",
+      "note": "The attached views are generated images of a fictional product, standing in for the real product photos requested by the template."
+    },
+    "hero-browse": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a 16:9 email hero image for Fernora.\nImage 1 to 3 are real photos of our product: keep the exact bottle shape, cap, color, and label text.\nScene: A white bathroom shelf against a pale blue wall, one small glass of water, bright diffused daylight, in our brand colors #1F3A2E, #F6F4EF, #DCE7D3.\nProduct placement: right third, label facing camera.\nLeave the left third as a calm, low-detail area.\nDo not render any headline, price, button, logo, or watermark. The headline and button are live text in the email.",
+      "playbookPromptKey": "hero",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "16:9",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2720,
+        "height": 1530
+      },
+      "references": [
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        },
+        {
+          "id": "product-sheet",
+          "type": "generated",
+          "note": "Crop of the three-quarter front view from the fictional product sheet"
+        },
+        {
+          "id": "product-sheet",
+          "type": "generated",
+          "note": "Crop of the high-angle view from the fictional product sheet"
+        }
+      ],
+      "date": "2027-01-01",
+      "filledFrom": "Step 4 hero prompt, filled for the fictional brand Fernora and the browse flow",
+      "note": "The attached views are generated images of a fictional product, standing in for the real product photos requested by the template."
+    },
+    "hero-cart": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a 16:9 email hero image for Fernora.\nImage 1 to 3 are real photos of our product: keep the exact bottle shape, cap, color, and label text.\nScene: A light oak vanity against a muted green wall, an open plain cardboard shipping box with no printing, a folded off-white towel, soft even daylight, in our brand colors #1F3A2E, #F6F4EF, #DCE7D3.\nProduct placement: right third, label facing camera.\nLeave the left third as a calm, low-detail area.\nDo not render any headline, price, button, logo, or watermark. The headline and button are live text in the email.",
+      "playbookPromptKey": "hero",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "16:9",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2720,
+        "height": 1530
+      },
+      "references": [
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        },
+        {
+          "id": "product-sheet",
+          "type": "generated",
+          "note": "Crop of the three-quarter front view from the fictional product sheet"
+        },
+        {
+          "id": "product-sheet",
+          "type": "generated",
+          "note": "Crop of the high-angle view from the fictional product sheet"
+        }
+      ],
+      "date": "2027-01-01",
+      "filledFrom": "Step 4 hero prompt, filled for the fictional brand Fernora and the cart flow",
+      "note": "The attached views are generated images of a fictional product, standing in for the real product photos requested by the template."
+    },
+    "hero-post": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a 16:9 email hero image for Fernora.\nImage 1 to 3 are real photos of our product: keep the exact bottle shape, cap, color, and label text.\nScene: An open plain off-white shipping mailer with crumpled tissue paper on a light wood table, the bottle standing beside the mailer, dark green wall behind, warm daylight, in our brand colors #1F3A2E, #F6F4EF, #DCE7D3.\nProduct placement: right third, label facing camera.\nLeave the left third as a calm, low-detail area.\nDo not render any headline, price, button, logo, or watermark. The headline and button are live text in the email.",
+      "playbookPromptKey": "hero",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "16:9",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2720,
+        "height": 1530
+      },
+      "references": [
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        },
+        {
+          "id": "product-sheet",
+          "type": "generated",
+          "note": "Crop of the three-quarter front view from the fictional product sheet"
+        },
+        {
+          "id": "product-sheet",
+          "type": "generated",
+          "note": "Crop of the high-angle view from the fictional product sheet"
+        }
+      ],
+      "date": "2027-01-01",
+      "filledFrom": "Step 4 hero prompt, filled for the fictional brand Fernora and the post flow",
+      "note": "The attached views are generated images of a fictional product, standing in for the real product photos requested by the template."
+    },
+    "hero-winback": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a 16:9 email hero image for Fernora.\nImage 1 to 3 are real photos of our product: keep the exact bottle shape, cap, color, and label text.\nScene: A pale stone surface against a dusty blue wall, a small sprig of eucalyptus and a white ceramic dish, soft late afternoon light, in our brand colors #1F3A2E, #F6F4EF, #DCE7D3.\nProduct placement: right third, label facing camera.\nLeave the left third as a calm, low-detail area.\nDo not render any headline, price, button, logo, or watermark. The headline and button are live text in the email.",
+      "playbookPromptKey": "hero",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "16:9",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2720,
+        "height": 1530
+      },
+      "references": [
+        {
+          "id": "product-photo",
+          "type": "generated",
+          "note": "Fictional DAILY SERUM image from the static Meta ads visual set, Nano Banana 3, 2026-12-31"
+        },
+        {
+          "id": "product-sheet",
+          "type": "generated",
+          "note": "Crop of the three-quarter front view from the fictional product sheet"
+        },
+        {
+          "id": "product-sheet",
+          "type": "generated",
+          "note": "Crop of the high-angle view from the fictional product sheet"
+        }
+      ],
+      "date": "2027-01-01",
+      "filledFrom": "Step 4 hero prompt, filled for the fictional brand Fernora and the winback flow",
+      "note": "The attached views are generated images of a fictional product, standing in for the real product photos requested by the template."
+    },
+    "hero-cream": {
+      "model": "Nano Banana 3",
+      "modelId": "gemini-nano-banana-3",
+      "provider": "treg google-ai.image-gen.gemini-nano-banana-3",
+      "prompt": "Create a 16:9 email hero image for Fernora.\nScene: A white ceramic bathroom tray on a pale oak counter against a soft sage green wall, soft morning light from the left, in our brand colors #1F3A2E, #F6F4EF, #DCE7D3.\nProduct: one short white ceramic jar with a matte dark green screw lid and a plain cream label that reads exactly DAILY CREAM. No other products.\nProduct placement: center, label facing camera.\nLeave the left third as a calm, low-detail area.\nDo not render any headline, price, button, logo, or watermark. The headline and button are live text in the email.",
+      "playbookPromptKey": "cross_sell_image",
+      "settings": {
+        "imageSize": "2K",
+        "aspectRatio": "16:9",
+        "responseModalities": [
+          "IMAGE"
+        ],
+        "returnedMimeType": "image/jpeg",
+        "width": 2720,
+        "height": 1530
+      },
+      "references": [],
+      "date": "2027-01-01",
+      "filledFrom": "Step 4 related product image prompt, filled for the fictional Fernora DAILY CREAM"
+    }
+  },
+  "skippedCaptures": [
+    {
+      "library": "klaviyo-flow-library",
+      "reason": "The in-app Flow Library requires a Klaviyo account. Flow setup is shown as a diagram based on public Klaviyo instructions."
+    },
+    {
+      "library": "email-love",
+      "reason": "The public category pages returned HTTP 403. The captures were not used."
+    },
+    {
+      "library": "milled",
+      "reason": "The public page returned HTTP 403 with a bot challenge. The capture was not used."
+    },
+    {
+      "library": "panoramata",
+      "reason": "Optional library. The public page is a marketing page offering a free trial."
+    },
+    {
+      "library": "swipe-worthy",
+      "reason": "Optional library. The public archive shown was mostly direct mail and print ads."
+    },
+    {
+      "library": "inboox-ai",
+      "reason": "Requires an account."
+    },
+    {
+      "library": "saasframe-email-flows",
+      "reason": "Paid SaaS email library, optional for this DTC example."
+    }
+  ]
+}

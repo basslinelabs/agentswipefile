@@ -4,6 +4,8 @@ Catalog rows come from data/resources.json. Generation tools, MJML, and Klaviyo
 are named as workflow steps, not catalog listings. Specs cite the linked sources.
 """
 from pathlib import Path
+import html
+import json
 import re
 
 PATH = '/guides/ai-lifecycle-email-workflow/'
@@ -174,6 +176,23 @@ cart-1_reminder_20270105
 winback-3_last-call_20270105''',
 }
 
+VISUALS = json.loads(
+    (ROOT / 'data' / 'playbooks' / 'ai-lifecycle-email-workflow-visuals.json').read_text()
+)
+FIGURES = {
+    image['file']: image
+    for section in VISUALS['steps'].values()
+    for image in section['images']
+}
+EXTRA_PROMPTS = json.loads(
+    (ROOT / 'data' / 'playbooks' / 'ai-lifecycle-email-workflow-prompts.json').read_text()
+)
+EXTRA_BY_KEY = {item['key']: item for item in EXTRA_PROMPTS}
+for item in EXTRA_PROMPTS:
+    if item['key'] in PROMPTS:
+        raise SystemExit(f"duplicate prompt key: {item['key']}")
+    PROMPTS[item['key']] = item['text']
+
 
 def _lp():
     import landing_pages
@@ -194,6 +213,25 @@ def pre(key):
 
 def copy_btn(key):
     return f'<button class="button button-white" type="button" data-copy-target="prompt-{key}" data-copy-kind="snippet">Copy prompt</button>'
+
+
+def figure(filename):
+    image = FIGURES[filename]
+    E = _lp().E
+    slug = filename.removesuffix('.webp')
+    return (
+        f'<figure class="page-figure playbook-figure" id="figure-{slug}">'
+        f'<img src="{E(image["sitePath"])}" loading="lazy" decoding="async" '
+        f'width="{image["width"]}" height="{image["height"]}" '
+        f'alt="{E(image["alt"])}">'
+        f'<figcaption>{E(image["caption"])}</figcaption>'
+        '</figure>'
+    )
+
+
+def extra_prompt(key):
+    label = _lp().E(EXTRA_BY_KEY[key]['label'])
+    return f'<p><strong>{label}</strong></p>' + pre(key) + copy_btn(key)
 
 
 def src(source_id):
@@ -275,6 +313,8 @@ def body_html():
 )}
 <p>API list prices per 1M tokens: Claude Opus 5.6 $4 input / $20 output, Claude Sonnet 5.6 $2 / $10, GPT-6.3 Astra $8 / $40, GPT-6.2 Sol $2 / $10. {src('S-ANTH-MODELS')}, {src('S-OAI-MODELS')}.</p>
 <p>Nano Banana 3 is $0.0504 per 2K image on the API. {src('S-GEMINI-PRICE')}.</p>
+{figure('00-model-docs.webp')}
+{extra_prompt('plan_email_images')}
 <ul>
 <li>Claude Design, then Figma with the HTML to Design plug-in, then the Klaviyo plug-in in Figma. {src('S-KL-CLAUDE')}.</li>
 <li>Klaviyo flows, templates, preview, and test sends. {src('S-KL-FLOWS')}, {src('S-KL-HTML')}, {src('S-KL-PREVIEW')}.</li>
@@ -283,6 +323,7 @@ def body_html():
 </section>'''
 
     chain = f'''<section><h2>Full chain</h2>
+{figure('00-full-chain.webp')}
 {table(
     ('Step', 'Library, tool, or model', 'Role', 'Source'),
     [
@@ -308,13 +349,22 @@ def body_html():
 
     step1 = f'''<section><h2>Step 1. Pull lifecycle references</h2>
 <p>For each of the 5 flows, collect 3 to 5 reference emails per email position. Log subject line, section order, offer, proof, and CTA.</p>
+{extra_prompt('reference_search')}
 <p>Klaviyo's Claude workflow suggests attaching a screenshot of an email style you like, from your own sends or from a site like Really Good Emails. {src('S-KL-CLAUDE')}.</p>
 <ol>
 <li>Open {catalog_link('klaviyo-flow-library')}. In Klaviyo, go to Flows, click Create flow, and search the library for welcome series, abandoned cart, browse abandonment, post-purchase, and winback. Open each tile and record the trigger, the delays, and the number of messages. {src('S-KL-FLOWS')}.</li>
 <li>Open {catalog_link('really-good-emails')} by category: {ext('https://reallygoodemails.com/categories/welcome', 'Welcome')}, {ext('https://reallygoodemails.com/categories/abandoned-cart', 'Abandoned Cart')}, {ext('https://reallygoodemails.com/categories/recent-purchase', 'Post Purchase')}, {ext('https://reallygoodemails.com/categories/thank-you', 'Thank You')}, and {ext('https://reallygoodemails.com/categories/retention-reactivation', 'Retention / Re-engagement')}.</li>
+</ol>
+{figure('01-really-good-emails-welcome.webp')}
+{figure('01-really-good-emails-cart.webp')}
+{figure('01-reference-email.webp')}
+<ol start="3">
 <li>Open {catalog_link('email-love')} at {ext('https://emaillove.com/inspiration/welcome', 'Welcome')}, {ext('https://emaillove.com/inspiration/cart-abandonment', 'Cart Abandonment')}, {ext('https://emaillove.com/inspiration/browse-abandonment', 'Browse Abandonment')}, and {ext('https://emaillove.com/inspiration/re-engagement', 'Win-Back and Re-Engagement')}. The Email Love MCP is free with an account.</li>
 <li>Open {catalog_link('milled')} and search 3 to 5 competitor brands. Read each brand's emails in date order. Being in the archive does not show an email's revenue.</li>
 <li>Open {catalog_link('email-inspire')} to shortlist by the job the email does, then note hierarchy, imagery, and CTA logic.</li>
+</ol>
+{figure('01-email-inspire.webp')}
+<ol start="6">
 <li>Use {catalog_link('panoramata')} to see how a competitor spaces email and SMS in the same sequence.</li>
 <li>Use {catalog_link('swipe-worthy')} for annotated copy. Read the commentary, then write your own line.</li>
 <li>If you have an account, use {catalog_link('inboox-ai')} to keep a shortlist of templates. For a SaaS product, use {catalog_link('saasframe-email-flows')} for welcome and onboarding emails.</li>
@@ -335,6 +385,9 @@ def body_html():
     ],
     'Fields to log for each lifecycle reference.',
 )}
+{figure('01-reference-log.webp')}
+{extra_prompt('log_email_references')}
+{extra_prompt('competitor_cadence')}
 <p>Keep structure only. The reference brand's copy, photos, logo, reviews, and offers stay with that brand.</p>
 </section>'''
 
@@ -359,6 +412,7 @@ def body_html():
 <li>Win-back: segment customers with at least 2 orders in the last 2 years, export, and average the Average Time Between Orders column. Keep win-back to three emails per person. {src('S-KL-WINBACK')}.</li>
 <li>Smart Sending skips a marketing email if the person got another marketing email inside the window, 16 hours by default. Skipped messages are not rescheduled. {src('S-KL-SMART')}.</li>
 </ul>
+{figure('02-flow-filters.webp')}
 <h3>Job of each email</h3>
 {table(
     ('Email', 'Job', 'Content to include', 'Source'),
@@ -379,11 +433,16 @@ def body_html():
     ],
     'Job and content for each email in the five flows.',
 )}
+{extra_prompt('winback_timing')}
 <p>Klaviyo suggests holding back a welcome discount until the first few emails have had a chance to convert: split on Has Placed Order at least once since starting this flow and put the coupon email on the NO path. {src('S-KL-WELCOME')}.</p>
 <h3>Flow map prompt</h3>
 <p>Attach screenshots of the references from Step 1, grouped by flow.</p>
 {pre('flow')}
 {copy_btn('flow')}
+{figure('02-flow-map.webp')}
+{figure('02-reference-patterns.webp')}
+{extra_prompt('reference_patterns')}
+{extra_prompt('customer_scenarios')}
 </section>'''
 
     step3 = f'''<section><h2>Step 3. Write subject lines and body copy</h2>
@@ -402,6 +461,10 @@ def body_html():
 <h3>Copy prompt</h3>
 {pre('copy')}
 {copy_btn('copy')}
+{figure('03-copy-deck.webp')}
+{figure('03-inbox-subjects.webp')}
+{extra_prompt('subject_variants')}
+{extra_prompt('copy_claim_check')}
 <h3>Subject line starters by flow</h3>
 <p>Fill the brackets with your own product, offer, and brand facts.</p>
 {table(
@@ -423,6 +486,8 @@ def body_html():
     ],
     'Subject line and preview text starters for each email.',
 )}
+{extra_prompt('welcome_voice')}
+{extra_prompt('plain_text_version')}
 </section>'''
 
     step4 = f'''<section><h2>Step 4. Design and build the emails</h2>
@@ -431,7 +496,11 @@ def body_html():
 <p>Resize to 1200 px wide for a 600 px email shown at 2x. Keep each image at 1 MB or smaller. {src('S-KL-IMAGES')}. Attach 2 to 4 real product photos.</p>
 {pre('hero')}
 {copy_btn('hero')}
+{figure('04-hero-inputs.webp')}
 <p>Keep headlines, prices, and buttons as live text in the HTML. Outlook and Apple Mail can block images, which is why alt text matters. {src('S-KL-IMAGES')}.</p>
+{extra_prompt('cross_sell_image')}
+{figure('04-hero-set.webp')}
+{extra_prompt('hero_alt_check')}
 <h3>Section plan</h3>
 <p>Plan each email as an ordered list of sections before writing MJML. {src('X-DIEGO')}.</p>
 {table(
@@ -448,18 +517,26 @@ def body_html():
     ],
     'Section order and MJML components for one email.',
 )}
+{figure('04-section-plan.webp')}
+{extra_prompt('section_plan')}
 <h3>MJML prompt</h3>
 {pre('mjml')}
 {copy_btn('mjml')}
 <p>Klaviyo's pre-built abandoned cart emails include a dynamic block with each item's image, title, quantity, and price, and a Return to Cart button. Save those blocks before editing or swapping the template. Browse abandonment emails use a Static block with event.ImageURL, event.Name, event.Price, and event.URL. {src('S-KL-CART')}, {src('S-KL-BROWSE')}.</p>
 <p>The unsubscribe URL tag {{% unsubscribe_link %}} goes in the href. {{% unsubscribe %}} prints a full link. {src('S-KL-UNSUB')}.</p>
+{figure('04-browse-cart.webp')}
 <h3>MJML skeleton</h3>
 <p>Starting file for a welcome email, from MJML components. {src('S-MJML')}.</p>
 {pre('skeleton')}
 {copy_btn('skeleton')}
+{figure('04-welcome-desktop-mobile.webp')}
 <p>MJML 5 turns off mj-include by default. {src('S-MJML')}.</p>
 {pre('compile')}
 {copy_btn('compile')}
+{extra_prompt('remaining_mjml')}
+{figure('04-post-purchase.webp')}
+{figure('04-winback-mobile.webp')}
+{figure('04-remaining-mobile.webp')}
 <h3>Design route through Figma</h3>
 <p>Klaviyo's Claude workflow offers an alternate route: build the email in Claude Design, convert it to HTML, import it into Figma with the HTML to Design plug-in, edit in Figma, then export layers with the Klaviyo plug-in into a new email or flow. Leave Klaviyo's unsubscribe and manage-preferences blocks in place. {src('S-KL-CLAUDE')}.</p>
 <p>Practitioners also connect Figma and Klaviyo to Claude Code through MCP and build new emails from approved base templates. {src('X-PAUL')}, {src('X-NICOLAS-FIGMA')}.</p>
@@ -467,6 +544,8 @@ def body_html():
 <p>Change one element per follow-up so the rest of the email stays as approved.</p>
 {pre('fix')}
 {copy_btn('fix')}
+{figure('04-fix-one-change.webp')}
+{extra_prompt('mobile_email_review')}
 </section>'''
 
     step5 = f'''<section><h2>Step 5. Set up Klaviyo, test, and turn on</h2>
@@ -488,6 +567,8 @@ def body_html():
 {pre('preview')}
 {copy_btn('preview')}
 <p>MJML writes the preview text from mj-preview, so use this block only if the compiled HTML lacks it.</p>
+{figure('05-import-package.webp')}
+{extra_prompt('import_package')}
 <h3>Build each flow</h3>
 <ol>
 <li>Welcome: Flows, Create flow, pick a welcome series from the library or build your own with the Added to list trigger and your main list. Set email 1 right after the trigger, email 2 after a 3-day delay, email 3 after a 4-day delay. {src('S-KL-WELCOME')}.</li>
@@ -498,6 +579,8 @@ def body_html():
 <li>For each email, set the subject line, preview text, and sender, then pick the imported template. {src('S-KL-WINBACK')}.</li>
 <li>Pause the welcome series, set it to manual, before importing an old list, or imported contacts get scheduled for the first email. {src('S-KL-WELCOME')}.</li>
 </ol>
+{figure('05-dynamic-preview.webp')}
+{extra_prompt('klaviyo_flow_setup')}
 <h3>Preview and test</h3>
 <ol>
 <li>In each flow email, click Preview. Check Desktop and Mobile. {src('S-KL-PREVIEW')}.</li>
@@ -506,10 +589,12 @@ def body_html():
 <li>Use the flow trigger preview to check who enters each flow. To see who reaches a message without sending it, set the message to Manual and watch Needs Review. {src('S-KL-FLOWTEST')}.</li>
 <li>When ready, click Review and turn on, or Update status, choose Live, and Save. Messages left in draft do not send. {src('S-KL-FLOWS')}.</li>
 </ol>
+{figure('05-post-desktop-mobile.webp')}
 <h3>Naming</h3>
 {pre('naming')}
 {copy_btn('naming')}
 <p>Use the same name for the MJML file, the HTML file, and the Klaviyo template.</p>
+{figure('05-file-naming.webp')}
 <h3>QA before turning on</h3>
 {table(
     ('Check', 'Pass condition', 'Source'),
@@ -528,6 +613,8 @@ def body_html():
     ],
     'QA checks before turning lifecycle flows on.',
 )}
+{figure('05-qa-checklist.webp')}
+{extra_prompt('email_qa')}
 <h3>Deliverability and compliance</h3>
 {table(
     ('Rule', 'What it says', 'What to do', 'Source'),
@@ -541,6 +628,8 @@ def body_html():
     ],
     'Deliverability and compliance rules for lifecycle email.',
 )}
+{figure('05-compliance.webp')}
+{extra_prompt('delivery_setup')}
 </section>'''
 
     limits = f'''<section><h2>Limitations</h2>
@@ -611,15 +700,53 @@ def howto_schema():
         ('Design and build the emails', 'Make hero images in Nano Banana 3, then build each email in MJML and compile it to HTML.'),
         ('Set up Klaviyo, test, and turn on', 'Import the HTML, build the five flows, preview and test, then set messages live.'),
     ]
+    step_ids = ('step-1', 'step-2', 'step-3', 'step-4', 'step-5')
     return {
         '@type': 'HowTo',
         'name': 'Lifecycle email workflow',
         'description': PAGE['answer'],
         'step': [
-            {'@type': 'HowToStep', 'position': index, 'name': name, 'text': text}
+            {
+                '@type': 'HowToStep',
+                'position': index,
+                'name': name,
+                'text': text,
+                'image': VISUALS['steps'][step_ids[index - 1]]['images'][0]['url'],
+            }
             for index, (name, text) in enumerate(steps, 1)
         ],
     }
+
+
+def figures_markdown(body, site):
+    held = []
+
+    def stash(match):
+        held.append(match.group(0))
+        return f'\n\n@@PLAYBOOKFIG{len(held) - 1}@@\n\n'
+
+    stripped = re.sub(
+        r'<figure class="page-figure playbook-figure"[\s\S]*?</figure>',
+        stash,
+        body,
+    )
+    markdown = _lp().html_to_markdown(stripped)
+
+    def restore(match):
+        block = held[int(match.group(1))]
+        alt = re.search(r'\balt="([^"]*)"', block)
+        src = re.search(r'<img\b[^>]*\bsrc="([^"]*)"', block)
+        cap = re.search(r'<figcaption>([\s\S]*?)</figcaption>', block)
+        url = html.unescape(src.group(1))
+        if url.startswith('/'):
+            url = site + url
+        image_alt = html.unescape(alt.group(1)).replace('[', '\\[').replace(']', '\\]')
+        parts = [f'![{image_alt}]({url})']
+        if cap:
+            parts.append(_lp().plain(cap.group(1)))
+        return '\n\n'.join(parts)
+
+    return re.sub(r'@@PLAYBOOKFIG(\d+)@@', restore, markdown)
 
 
 def build(B):
@@ -639,9 +766,24 @@ def build(B):
             'postPurchase': 3,
             'winBack': 3,
         },
+        'visuals': [
+            {
+                'stepId': sid,
+                'heading': section['heading'],
+                'images': [
+                    {
+                        **{key: image[key] for key in ('url', 'width', 'height', 'alt', 'caption', 'source')},
+                        **({'callouts': image['callouts']} if image.get('callouts') else {}),
+                    }
+                    for image in section['images']
+                ],
+            }
+            for sid, section in VISUALS['steps'].items()
+        ],
+        'imageGenerations': VISUALS['generations'],
     }
     md_parts = [
-        L.html_to_markdown(body),
+        figures_markdown(body, B.SITE),
         sources_markdown(),
     ]
     markdown = re.sub(r'\n{3,}', '\n\n', '\n\n'.join(md_parts)).strip() + '\n'
